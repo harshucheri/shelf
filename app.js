@@ -20,6 +20,13 @@
   const allCats = () => DATA.groups.flatMap((g) => g.categories.map((c) => ({ ...c, group: g.name })));
   const catBySlug = (s) => allCats().find((c) => c.slug === s);
   const samePick = (a, b) => a && b && a.name === b.name && (a.url || '') === (b.url || '');
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const shortDate = (iso) => {
+    if (!iso) return '';
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso));
+    if (!m) return '';
+    return Number(m[3]) + ' ' + (MONTHS[Number(m[2]) - 1] || '');
+  };
   const listPicks = (b) => {
     const arr = Array.isArray(b.picks) ? b.picks.slice() : [];
     if (b.pick && !arr.some((p) => samePick(p, b.pick))) arr.push(b.pick);
@@ -197,6 +204,7 @@
             <span class="pick-brand">${esc(p.brand)}</span>
             <h4 class="pick-card-name">${esc(p.name)}</h4>
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
+            ${p.checked ? `<span class="checked-stamp">checked ${esc(shortDate(p.checked))}</span>` : ''}
             <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span></div>
             <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
             ${(p.beat || p.why) ? `<p class="pick-card-why2">${esc(p.beat || p.why)}</p>` : ''}
@@ -234,7 +242,9 @@
     renderRail(c); renderChips(c);
     const p = pl[idx];
     const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
-    const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
+    const specList = (p.specs || []).slice();
+    if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
+    const specs = specList.map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const photoNote = (p.images || []).length < 3
       ? `<p class="photo-note">${(p.images || []).length === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
     view.innerHTML = `<div class="page fade product-page">
@@ -274,7 +284,7 @@
           <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
         </a></div>` : ''}
       ${b.more && b.more.length ? `<details class="more"><summary>Also considered · ${b.more.length}</summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}
-      <div class="buybar"><div class="buybar-price">${p.price ? esc(inr(p.price)) : ''}<span>${esc(p.store)}</span></div>
+      <div class="buybar"><div class="buybar-price">${p.price ? esc(inr(p.price)) : ''}<span>${esc(p.store)}${p.checked ? ' · checked ' + esc(shortDate(p.checked)) : ''}</span></div>
         <a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>
     </div>`;
     wireGallery(view);
