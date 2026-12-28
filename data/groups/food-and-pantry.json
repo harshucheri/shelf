@@ -150,7 +150,7 @@
      "name": "Infused",
      "gate": "",
      "empty": "Infused honey is sold in small jars with small review counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "floor": {
@@ -247,15 +247,87 @@
     {
      "slug": "extra-virgin-olive",
      "name": "Extra-virgin olive",
-     "gate": ""
+     "gate": "First-press olive oil, unrefined, bought to use raw rather than to fry in.",
+     "picks": [
+      {
+       "brand": "Jivo",
+       "name": "Extra Virgin Olive Oil, imported from Spain, 1000 ml",
+       "price": 930,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1309,
+       "url": "https://www.flipkart.com/jivo-extra-virgin-olive-oil/p/itm15554e50d2115",
+       "image": "photos/p2/olive-jivo-evoo-1.jpg",
+       "images": [
+        "photos/p2/olive-jivo-evoo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Grade",
+         "v": "Extra virgin, first press"
+        },
+        {
+         "k": "Origin",
+         "v": "Imported from Spain"
+        },
+        {
+         "k": "Pack",
+         "v": "1000 ml PET bottle"
+        }
+       ],
+       "proof": "4.3 with 1,309 ratings on the Flipkart listing that carries the price, Rs 930 for 1 litre",
+       "what": "Unrefined first-press olive oil, bottled in Spain and sold here in a one-litre PET bottle. Extra virgin means no heat or solvent in extraction, so the oil keeps the fruit's polyphenols and its peppery back-of-the-throat finish.",
+       "does": "It is the oil for things you do not cook hard: a dressing, a spoon over a salad or hummus, a chutney ground cold, a finish on pasta. The pepperiness is a fair guide to freshness, because the compounds behind it fade as the oil ages and as light gets at it. Jivo's own page puts the pack sizes and the Spanish origin plainly, and the bottle carries the grade on the front label rather than in small print.",
+       "beat": "Where it loses is packaging and shelf life. A clear PET bottle in an Indian kitchen is the worst home for olive oil, since light and heat are what turn it flat, and one litre is a lot to get through if you only dress salads - the 500 ml is the better buy for a small kitchen, and the oil should live in a cupboard, not beside the stove. It is also not a frying oil: it costs too much per litre to heat, and the flavour you paid for is gone by the time the pan smokes. Against a cheaper extra virgin the difference is real but small; against refined olive oil it is worth paying for if you use it raw. Cost to own: Rs 930 a litre, and a household that dresses two or three salads a week gets through about two litres a year, so roughly Rs 1,900. Suits a kitchen that uses oil as a finish; for daily Indian cooking the fat to buy is a refined or cold-pressed groundnut oil.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "a2-ghee",
      "name": "A2 ghee",
-     "gate": ""
+     "gate": "A single-breed A2 ghee, churned from curd, in a jar you will finish before it turns.",
+     "picks": [
+      {
+       "brand": "Anveshan",
+       "name": "Bilona-Churned A2 Desi Cow Ghee, mason jar, 750 ml",
+       "price": 1336,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 1843,
+       "url": "https://www.flipkart.com/anveshan-bilona-churned-a2-ghee-mason-jar/p/itmbc0f42d0b84d1",
+       "image": "photos/p2/ghee-anveshan-a2-1.jpg",
+       "images": [
+        "photos/p2/ghee-anveshan-a2-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Milk",
+         "v": "A2, Hallikar cow"
+        },
+        {
+         "k": "Method",
+         "v": "Bilona, curd-churned"
+        },
+        {
+         "k": "Pack",
+         "v": "750 ml glass jar"
+        },
+        {
+         "k": "Made in",
+         "v": "Karnataka"
+        }
+       ],
+       "proof": "4.5 with 1,843 ratings on the Flipkart listing that carries the price, Rs 1,336 for 750 ml",
+       "what": "Ghee from Hallikar cows, made the long way: milk set to curd, curd churned to butter, butter simmered down. Hallikar is a single Karnataka draught breed, so the jar is one breed's milk rather than a blend of whatever the collection route brought in that morning. Anveshan's own page names the breed and the state, and the jar carries the net weight and FSSAI number.",
+       "does": "The curd route is what you taste. Butter churned from cultured curd carries a faint tang and a caramel smell that cream-separated ghee does not have, and the ghee sets grainy rather than smooth. It also means a lower yield from the same milk, which is most of why the jar costs what it does. For someone who eats ghee with a spoon over dal or on a hot roti, that aroma is the whole point; for someone using it as frying fat, it is money burned.",
+       "beat": "Where it loses is on price and on proof. At Rs 1,336 for 750 ml it works out to about Rs 1,780 a litre, roughly twice a supermarket tin, and the A2 claim rests on the brand's word, because no breed test travels with the jar. The mason jar is also a jar you spoon from, not a tin you can put on a flame. Cost to own: a tablespoon a day empties this in about seven weeks, so call it Rs 9,500 a year if ghee is a daily habit. Suits a household that treats ghee as a finish, not a cooking medium; if you fry in it, buy a plain tin and spend the difference on the good stuff for the table.",
+       "checked": "2026-12-28"
+      }
+     ]
     }
    ],
-   "blurb": "4 branches, two answered. Each one states what gets in."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "dry-fruits-and-nuts",
@@ -575,14 +647,14 @@
      "name": "Blends",
      "gate": "",
      "empty": "The blends on Flipkart are sold in small packs and reviewed in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin review counts. A blend is also the wrong thing to buy on a thin review base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "organic",
      "name": "Organic",
      "gate": "",
      "empty": "The organic spices here all have thin review counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has reviewed in numbers.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, four answered. Each one states what gets in."
@@ -676,7 +748,7 @@
      "name": "Beans",
      "gate": "",
      "empty": "Coffee beans are the one thing in this category that Flipkart sells in small numbers. Lavazza's Gusto Crema beans are 4.3 with 713 ratings for a kilo, Coffee Day's are 4.3 with 366, and the high-count listings that look like beans turn out to be instant coffee on the page. The branch stays empty rather than sending you to a stale kilo of beans.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "ground-coffee",

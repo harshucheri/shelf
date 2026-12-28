@@ -241,14 +241,14 @@
      "name": "Kits",
      "gate": "",
      "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "bandages",
      "name": "Bandages",
      "gate": "",
      "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.",
-     "emptyHead": "Nothing worth recommending yet"
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "antiseptics",
