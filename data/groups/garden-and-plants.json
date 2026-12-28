@@ -91,8 +91,8 @@
     {
      "slug": "potting-mix",
      "name": "Potting mix",
-     "gate": "A mix that prints what is in it and in what proportion, drains, and is not a bag of garden soil with a plant on the front.",
-     "empty": "The bags sold as potting mix on Flipkart go by weight with the recipe left out: coir powder sold as potting mix, a 5 in 1 blend that does not name the five, and compost-heavy mixes that do not say how much compost. A card here needs a maker who prints what is in the bag and in what proportion, the way a seed packet prints its variety. UGAOO and Vida de Jardin are the names that come up first and neither prints a ratio on the listing.",
+     "gate": "A mix that names what is in it and drains, and is not a bag of garden soil with a plant on the front.",
+     "empty": "Potting mix on Flipkart is sold on adjectives. The volume seller is UGAOO's organic potting mix, 5 kg at Rs 339 - Rs 68 a kilo - at 4.3 from 4,335 ratings, sold by UGAOO's own store, and its buyers rate what the mix does rather than what is in it: nutrient composition 4.2, effectiveness 4.1, texture 4.1, value for money 4.0. Neither the listing nor UGAOO's own page for the same mix names the contents: the page calls it a soil-less mix of organic matter, essential minerals and microorganisms and stops there, and Vida de Jardin's 4 kg five-in-one at Rs 775 does not name its five either. A bag at this price that will not say what is in it is what keeps the branch empty, and the card is one printed ingredient list away: a mix that names its contents, and ideally the proportions, from a maker whose buyers already back it.",
      "emptyHead": "Waiting on the recipe"
     },
     {
