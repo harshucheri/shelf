@@ -10,7 +10,49 @@
     {
      "slug": "hardshell",
      "name": "Hardshell",
-     "gate": ""
+     "gate": "A shell that takes the belt without cracking, in the size that holds a week.",
+     "picks": [
+      {
+       "brand": "American Tourister",
+       "name": "Circurity check-in hardshell suitcase, 68 cm, 4 wheels",
+       "price": 5390,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 989,
+       "url": "https://www.flipkart.com/american-tourister-circurity-check-in-suitcase-4-wheels-27-inch/p/itmdeda12f8b8dda",
+       "image": "photos/p6/luggage-circurity-68-1.jpg",
+       "images": [
+        "photos/p6/luggage-circurity-68-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "68 cm medium check-in"
+        },
+        {
+         "k": "Shell",
+         "v": "Hardshell polypropylene"
+        },
+        {
+         "k": "Wheels",
+         "v": "4, spinner"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years international, manufacturing defects"
+        },
+        {
+         "k": "Count",
+         "v": "989 ratings - just under the shelf's thousand"
+        }
+       ],
+       "proof": "4.4 from 989 ratings on the Flipkart listing that carries the Rs 5,390 price",
+       "what": "A 68 cm hardshell check-in at Rs 5,390, for a week's clothes and the trip where the bag goes in the hold.",
+       "does": "Sixty-eight centimetres is the size that takes a week of clothes plus shoes, and it is the largest that most airlines still call medium, so it avoids the oversized-bag fee on a domestic flight. The polypropylene shell takes baggage-handler treatment better than the thin ABS that most Rs 2,000 check-in bags use, and the four wheels roll it loaded without the wobble that eight small wheels get on carpet.",
+       "beat": "Four wheels rather than eight means it will not spin in a tight aisle, and at 5,390 it costs twice the Kamiliant medium, which is rated 3.8 from 236 - so the money is buying the record as much as the shell. 989 ratings sits a hair under this shelf's thousand, stated rather than rounded up. Suits one or two hold trips a year where the bag has to survive the belt; anyone flying monthly should look at a soft bag with a lifetime warranty instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "soft",
@@ -20,7 +62,85 @@
     {
      "slug": "cabin",
      "name": "Cabin",
-     "gate": ""
+     "gate": "A bag that fits the cabin gauge on an Indian domestic flight and survives a year of it.",
+     "picks": [
+      {
+       "brand": "American Tourister",
+       "name": "Hemis hardshell cabin suitcase, 55 cm, 8 wheels, combination lock",
+       "price": 2799,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 6856,
+       "url": "https://www.flipkart.com/american-tourister-combination-lock-hemis-cabin-suitcase-8-wheels-21-inch/p/itm82a77c1b63359",
+       "image": "photos/p6/luggage-hemis-cabin-1.jpg",
+       "images": [
+        "photos/p6/luggage-hemis-cabin-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "55 cm, cabin legal for Indian carriers"
+        },
+        {
+         "k": "Shell",
+         "v": "Hardshell polypropylene"
+        },
+        {
+         "k": "Wheels",
+         "v": "8, spinner"
+        },
+        {
+         "k": "Lock",
+         "v": "Combination, built in"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years international, manufacturing defects"
+        }
+       ],
+       "proof": "4.4 from 6,856 ratings on the Flipkart listing that carries the Rs 2,799 price; the three-year international warranty is American Tourister's own",
+       "what": "A 55 cm hardshell cabin bag on eight wheels at Rs 2,799, the size that goes in the overhead bin on an Indian domestic flight.",
+       "does": "Fifty-five centimetres is the number that matters: it clears the cabin limits of IndiGo, Air India and Vistara, so it never goes to the belt and never gets lost. Eight wheels let it roll upright beside you in a queue and spin in a tight aisle, which four wheels cannot do. The shell takes the knocks of a cabin bag without cracking, the lock is built in rather than a padlock to lose, and three years of international warranty covers the handles and wheels, which are what fail first.",
+       "beat": "Hardshell means no give: it will not squeeze into a full overhead bin the way a soft bag does, and it scratches visibly. At Rs 2,799 it costs Rs 1,100 more than the Kamiliant below for the same cabin size, and the difference is the shell thickness and the warranty rather than the space. Suits a frequent flyer who only travels cabin and wants one bag that survives a year of it.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Kamiliant by American Tourister",
+       "name": "Ather expandable hardshell cabin suitcase, 55 cm, 8 wheels",
+       "price": 1699,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 2138,
+       "url": "https://www.flipkart.com/kamiliant-american-tourister-combination-lock-ather-expandable-cabin-suitcase-8-wheels-21-inches/p/itmfdfc9be800d17",
+       "image": "photos/p6/luggage-kamiliant-ather-cabin-1.jpg",
+       "images": [
+        "photos/p6/luggage-kamiliant-ather-cabin-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "55 cm, cabin legal"
+        },
+        {
+         "k": "Shell",
+         "v": "Hardshell, expandable zip"
+        },
+        {
+         "k": "Wheels",
+         "v": "8, spinner"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years international, manufacturing defects"
+        }
+       ],
+       "proof": "4.3 from 2,138 ratings on the Flipkart listing that carries the Rs 1,699 price",
+       "what": "Kamiliant's cabin bag, same 55 cm and same eight wheels as the Hemis, at Rs 1,699, for anyone who wants a cabin bag without paying for the American Tourister name.",
+       "does": "It does the cabin job: legal size, spins upright, and the expansion zip buys about three centimetres of depth on the way home, which is the difference between closing it and sitting on it. Kamiliant is American Tourister's own budget brand, so the warranty is the same three years even though the shell is thinner.",
+       "beat": "The shell flexes more than the Hemis, and on a full flight the thinner polycarbonate is the part that dents rather than springs back. The wheels are the same design but the housings are lighter, and the expansion zip is a weak point that can split if it is over-packed every trip. Suits two or three trips a year and a tight budget; someone flying weekly should pay the extra Rs 1,100.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
