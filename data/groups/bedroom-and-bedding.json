@@ -74,8 +74,46 @@
      "slug": "linen",
      "name": "Linen",
      "gate": "Real flax linen, washed soft, in a weight heavy enough to drape.",
-     "empty": "Washed linen is the sheet that lasts twenty years and feels cool in summer, and in India it is a Rs 4,000 to Rs 12,000 import sold by specialist brands rather than on a marketplace. The linen listings here are either blends or have no counts. What would earn the place is a 100% washed linen sheet from a named maker with a real record.",
-     "emptyHead": "Linen bedding barely exists on this shelf"
+     "picks": [
+      {
+       "brand": "Kinavu Living",
+       "name": "Deep Indigo linen bedsheet set, king, 100% Euroflax linen, 150 GSM",
+       "price": 9499,
+       "store": "Kinavu Living",
+       "url": "https://www.kinavuliving.com/products/deep-indigo-linen-bedsheet-set",
+       "image": "photos/p6/bedsheet-kinavu-linen-king-1.jpg",
+       "images": [
+        "photos/p6/bedsheet-kinavu-linen-king-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fibre",
+         "v": "100% Euroflax linen, printed on the maker's page"
+        },
+        {
+         "k": "Weight",
+         "v": "150 GSM"
+        },
+        {
+         "k": "Thread count",
+         "v": "92 TC, which is normal for linen"
+        },
+        {
+         "k": "Set",
+         "v": "1 king bedsheet 106 x 106 in and 2 pillow covers 20 x 30 in"
+        },
+        {
+         "k": "Finish",
+         "v": "Pre-washed; OEKO-TEX certified"
+        }
+       ],
+       "proof": "Price, fibre, 150 GSM, 92 TC, the sizes and the OEKO-TEX claim read on Kinavu Living's own product page on 29 Dec 2026; the maker publishes no buyer rating for this set",
+       "what": "A king bedsheet set in 100% Euroflax linen from Kinavu Living, pre-washed and sold by the maker at Rs 9,499 with two pillow covers.",
+       "does": "Linen is the one bedding fibre that gets better with washing rather than thinner: the fibre is long and brittle in the yarn, so it breaks in at the fold lines and softens where you sleep. At 150 GSM it is a mid-weight cloth, heavy enough to drape over the mattress edge without going limp, and light enough to sleep under in a Delhi summer. The 92 thread count is not a weakness - linen is measured in GSM because its yarn is thick, and a linen sold on a high thread count is usually a cotton blend.",
+       "beat": "Where it loses: Rs 9,499 buys one bed, so a second bedroom is another nine and a half thousand, and there is one colour on the page. Linen creases from the first night and stays creased unless you iron it, which is the trade for the feel. The set is king only, with no double or queen, and the pillow covers are 20 x 30 in, so a standard 18 x 27 pillow will sit loose inside them. Suits someone who has already decided they want linen and would rather buy it once from a maker who prints the GSM than gamble on a marketplace blend.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "bamboo-or-modal",
