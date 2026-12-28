@@ -394,7 +394,7 @@
     {
      "slug": "sprays",
      "name": "Sprays",
-     "gate": "",
+     "gate": "A spray whose label names what is in it, for the places a hand cannot reach, with the cautions that come with the actives.",
      "picks": [
       {
        "brand": "Volini",
@@ -423,23 +423,24 @@
         }
        ],
        "proof": "4.4 with 5,082 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
-       "what": "A pain-relief spray in two 60 g cans. The point of a spray over a rub is reach and hygiene: you can get at a shoulder or a calf without help and without touching the skin.",
-       "does": "It delivers the same kind of relief as a rub in a form you can aim. That matters for a sports knock, a shoulder you cannot reach, or a house where two people use the same tube and one of them minds.",
-       "beat": "It wins on the one thing a gel cannot do: reach. Where it loses is dose control - a spray puts less on the skin than a measured rub, so for a large area a gel still does more per application - and it costs more per gram than the Moov tubes. Cost to own: the can is the cost, nothing else, and a 60 g can is roughly a month of daily use on one area. Suits a shoulder, a calf, or someone who will not rub cream into their own back; for a broad lower back the gel is the better buy.",
+       "what": "A spray rather than a rub, in two cans: diclofenac diethylamine with methyl salicylate at 10% w/w, menthol at 5% w/w and virgin linseed oil at 3% w/w, which is the same set of actives as the gel in a form you can aim. The can sprays at any angle, upside down included, which is the one thing it does that a tube cannot.",
+       "does": "For a shoulder you cannot reach, a calf, or a back you cannot twist to rub, it puts an anti-inflammatory on the spot without help and without touching the skin. The trade is dose: a spray lays down less per application than a measured rub, so a broad lower back takes more of it and the can empties faster.",
+       "beat": "The cautions matter more than the convenience. It is flammable, it does not go on broken skin, and heat must not go on top of it: no hot water bottle and no heating pad over the sprayed area, because the methyl salicylate is already warming the skin and stacking heat on that is how people burn themselves. It is not for under-12s without a doctor. Its weakness: for a large area, or for anyone who can reach the spot, the gel is cheaper per gram and puts down more per application.",
        "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The composition is read off the pack label as sold in India: diclofenac diethylamine, methyl salicylate 10% w/w, menthol 5% w/w, virgin linseed oil 3% w/w. The rating is the Flipkart listing's, 5,082 at 4.4, and it has not yet been re-read on a rendered page. The heat caution is on the label and repeated by the pharmacy that sells it."
       }
      ]
     },
     {
      "slug": "heat-and-cold-packs",
      "name": "Heat and cold packs",
-     "gate": "",
+     "gate": "Steady heat that does not need boiling water, with a thermostat you can trust and a cover between it and your skin.",
      "picks": [
       {
        "brand": "CRETO",
        "name": "Electric Gel Heating Pad, 1 L",
-       "price": 200,
+       "price": 216,
        "store": "Flipkart",
        "rating": 4.3,
        "ratings": 39715,
@@ -463,11 +464,12 @@
         }
        ],
        "proof": "4.3 with 39,715 ratings on the Flipkart listing that carries the price, Rs 200",
-       "what": "A gel pad that heats from the mains and holds warmth, rather than a rubber bottle filled from a kettle.",
-       "does": "It gives steady, dry heat over a broad area - a lower back, a shoulder, period cramps - and it keeps its temperature far longer than a hot water bottle that cools in twenty minutes. There is no boiling water to carry, which is the part that burns people.",
-       "beat": "It wins on safety and on staying warm: no kettle, no spill, and the gel holds heat across a whole back instead of one spot. Where it loses is that it needs a socket while it heats, so it is not the thing you take to a hotel or use on a sofa far from a plug, and the fabric cover is what wears first. Cost to own is a few units of electricity per use, nothing consumable, and the pad lasts years if the cover is kept clean. Suits a bad back or period pain at home; for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
+       "what": "A gel-filled electric pad sold as a hot water bag replacement: it heats from the mains, the gel holds the warmth, and one litre of it gives steady dry heat over a back or a shoulder. The listing says it cuts off automatically; that claim is the maker's and I could not verify it against a spec sheet.",
+       "does": "It stays warm far longer than a bottle filled from a kettle, and there is no boiling water to carry, which is the part that burns people. The published case series on body heating devices counted 1,343 burn patients from hot water bottles, hot wheat bags and heating pads, mostly on the legs and feet, so the whole point of a pad like this is that it removes the kettle from the routine rather than the heat.",
+       "beat": "Treat the cut-off as unproven: never sleep on it, never use it over an area you cannot feel, and keep the cover between it and bare skin. That is the weakness, and it is the one that matters, because a heat pad used past the point of comfort is how the burns in that case series happened. It also needs a socket while it heats, so it is not the thing for a hotel or a sofa away from a plug, and for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
        "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is the Flipkart listing's, 4.3 from 39,715. The price was 200 when the card was written and reads 216 on the same listing today, from the same read method, so treat it as awaiting the rendered-page check. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices."
       }
      ]
     },
