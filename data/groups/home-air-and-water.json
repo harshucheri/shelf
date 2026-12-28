@@ -22,12 +22,24 @@
          "v": "360 m³/h"
         },
         {
-         "k": "Filter",
-         "v": "3-stage composite"
-        },
-        {
          "k": "Coverage",
          "v": "up to 43 m²"
+        },
+        {
+         "k": "Noise",
+         "v": "33.4 dB on its quiet setting"
+        },
+        {
+         "k": "Filter",
+         "v": "3-stage composite, maker advises a change every 6 to 12 months"
+        },
+        {
+         "k": "Filter cost",
+         "v": "Rs 3,200 a filter, so about Rs 6,400 in a bad Delhi year"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
         }
        ],
        "brand": "Xiaomi",
@@ -40,13 +52,14 @@
        "image": "photos/p2/purifier-mi-1.jpg",
        "proof": "360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
        "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
-       "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
-       "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m³/h is a bedroom machine, not a whole-floor one.",
-       "checked": "2026-12-28"
+       "does": "In a Delhi December this is the machine that lets you shut the bedroom window and still breathe: 360 m³/h of clean air is enough for a room up to about 25 square metres, which is most bedrooms, and it turns that room over five times an hour. The quiet setting is 33.4 dB, which is a fridge hum and low enough to sleep through, so it runs all night instead of being switched off at bedtime. The 3-stage filter is the part that matters in smoke season: the pre-filter catches the visible dust, the HEPA takes the PM2.5 that the AQI is actually counting, and the carbon layer takes the smell of the stubble smoke.",
+       "beat": "It loses on the room it can hold and on the filter bill. A bad Delhi season means two filter changes, about Rs 6,400 for the year, on a machine that costs Rs 10,999, so it is not the cheap option it looks like. Its 43 square metres is a small flat's bedroom, not a hall, and at 360 m³/h it will not clear a living room with the door open. It also has no separate carbon weight to speak of, so it handles the smell of smoke but not a room that reeks. Buy it for one room you sleep in; buy the Philips below for a bigger room or an open plan.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. CADR, coverage and the 33.4 dB quiet figure are on that listing; the 6 to 12 month filter advice is Xiaomi's own on mi.com, and one filter sells around Rs 3,200 (MRP Rs 3,499), so a bad Delhi year is two of those."
       },
       {
        "images": [
-        "photos/p2/purifier-philips-1.jpg"
+        "photos/p2/purifier-philips-ac3221.jpg"
        ],
        "specs": [
         {
@@ -54,16 +67,28 @@
          "v": "520 m³/h"
         },
         {
-         "k": "Room",
+         "k": "Coverage",
          "v": "up to 62 m²"
         },
         {
+         "k": "Noise",
+         "v": "51.5 dB at full tilt"
+        },
+        {
+         "k": "Power",
+         "v": "36 W"
+        },
+        {
          "k": "Filter",
-         "v": "3-layer NanoProtect HEPA + carbon"
+         "v": "3-layer NanoProtect HEPA with active carbon"
         },
         {
          "k": "Filter cost",
-         "v": "Rs 4,995"
+         "v": "Rs 4,995 a year"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
         }
        ],
        "brand": "Philips",
@@ -73,19 +98,22 @@
        "rating": 4.4,
        "ratings": 1824,
        "url": "https://www.flipkart.com/philips-ac3221-63-covers-large-rooms-135-m2-1450-sqft-520-m3-h-cadr-dual-fan-quiet-silentwings-3-layer-hepa-nanoprotect-aerasense-pm2-5-temp-humidity-sensors-air-app-portable-room-air-purifier/p/itm77ec5c34c012e",
-       "image": "photos/p2/purifier-philips-1.jpg",
+       "image": "photos/p2/purifier-philips-ac3221.jpg",
        "proof": "520 m³/h particle CADR, rooms up to 62 m², 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 µm), PM2.5 and gas sensors, Air+ app, filter Rs 4,995",
        "what": "A 520 m³/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
-       "does": "It cleans a room up to 62 m², close to twice the floor the Xiaomi covers, and it senses gas and smoke as well as dust, so a kitchen spill or a bad-air night shows up instead of hiding under the particle number.",
-       "beat": "What the cheaper boxes cannot match is 520 m³/h with a gas sensor as well as a particle one, and Philips' service network is the one rated excellent for India rather than unknown. Know that Philips will not name a HEPA class: it claims 99.97% at 0.003 microns, which is H13 territory rather than the H14 the Sharps advertise, the filter is about Rs 4,995 a change, and top speed is loud.",
-       "checked": "2026-12-28"
+       "does": "It is the one to buy when the room is big or the flat is open plan. 520 m³/h is half again what the Xiaomi moves, so it holds a 40 square metre living room through a Delhi December evening when the AQI outside is over 400, and the NanoProtect filter is a three-layer stack with a real carbon bed, which is the layer that does the work on smoke rather than dust. 36 W means it costs about Rs 100 a month to run continuously, and the sleep mode drops the fan and the display so it does not light up the room.",
+       "beat": "It loses on the bill and on the night. Rs 4,995 for a filter every year is the highest running cost here, and 51.5 dB at full tilt is loud enough that you will not sleep next to it on anything above the lowest setting, so in a bedroom it has to be run hard before bed and turned down after. It is also Rs 17,799 against Rs 10,999, for a machine that does the same job in a smaller room. Buy it for the living room or a large bedroom; buy the Xiaomi for a bedroom you sleep in.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026, which also carries the 520 m³/h CADR, 62 m² coverage, 51.5 dB and 36 W figures and the Rs 4,995 filter price."
       }
      ]
     },
     {
      "slug": "smoke-and-delhi-winter",
      "name": "Smoke and Delhi winter",
-     "gate": ""
+     "gate": "A carbon bed sized for smoke, and a CADR that turns the room over five times an hour.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter."
     },
     {
      "slug": "car-purifiers",
@@ -98,7 +126,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, one answered with two picks. On H14: none of the four machines that carry it is worth a card - Sharp FP-J80M-H is 4.4 from 34 at Rs 17,400, Shark HP300 carries no ratings at Rs 27,999, Praan HIVE at Rs 49,999 has no marketplace rating I can read, and Smart Air Ladakh Pro 1500C at Rs 78,654 is out of stock."
+   "blurb": "4 branches, one answered with two picks. Smoke, car and replacement filters are still open."
   },
   {
    "slug": "water-purifiers",
