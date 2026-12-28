@@ -229,6 +229,7 @@
       <div class="p-section bar-block">
         <p class="floor-note">Bar for this category: ${barLine()}</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
+        ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
         <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
