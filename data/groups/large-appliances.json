@@ -48,22 +48,144 @@
      "slug": "front-load",
      "name": "Front load",
      "gate": "",
-     "empty": "The IFB 8 kg front loader clears the numbers: 4.4 from 26,203 ratings at Rs 33,890, with an eco inverter motor, a built-in heater and 2x power steam. What stops it is the photograph: every frame in its gallery is a printed board with the BEE label, the star rating and feature callouts over the machine, and IFB's own site publishes the same artwork. The Bosch 8 kg at 4.3 with 10,413 is the other serious build-led option and its gallery is the same. The branch waits for a clean frame of either."
+     "pick": {
+      "brand": "Bosch",
+      "name": "Series 2 Front Load Washing Machine, 7 kg, WAJ24266IN",
+      "price": 29390,
+      "store": "Flipkart",
+      "rating": 4.3,
+      "ratings": 10413,
+      "url": "https://www.flipkart.com/bosch-7-kg-steam-fully-automatic-front-load-washing-machine-in-built-heater-silver/p/itm956123c917c10",
+      "images": [
+       "photos/p6/wm-bosch-front.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "7 kg"
+       },
+       {
+        "k": "Spin",
+        "v": "1200 rpm"
+       },
+       {
+        "k": "Type",
+        "v": "Front load, steam"
+       },
+       {
+        "k": "Warranty",
+        "v": "2 years on the machine"
+       }
+      ],
+      "proof": "4.3 from 10,413 ratings on the Flipkart listing that carries the Rs 29,390 price",
+      "what": "A 7 kg front loader with an in-built heater and a steam cycle, in silver. Model WAJ24266IN, the code Bosch prints on its own product page.",
+      "does": "Front loaders wash by tumbling, so they use far less water than a top loader and are gentler on the fabric. The in-built heater is what lets it hold a hot wash properly, which is the difference on towels and on anything that needs sanitising.",
+      "beat": "IFB's 7 kg 9 Swirl Wash clears the same floor at 4.4 from 26,203 ratings for the same money and adds Wi-Fi and a steam refresh. Bosch wins on the machine itself: a brushless motor, a quieter spin, and a build that lasts. If the connected features matter more to you than the build, take the IFB.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Model code taken from Bosch's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
+     }
     },
     {
      "slug": "top-load",
      "name": "Top load",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "LG",
+      "name": "7.5 kg 5 Star Top Load Washing Machine, T75VBMB1Z",
+      "price": 21990,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 98473,
+      "url": "https://www.flipkart.com/lg-7-kg-5-star-smart-inverter-technology-turbodrum-diagnosis-soft-closing-door-fully-automatic-top-load-washing-machine-black/p/itma69f01a7f0c0a",
+      "images": [
+       "photos/p6/wm-lg-top.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "7.5 kg"
+       },
+       {
+        "k": "Type",
+        "v": "Top load, fully automatic"
+       },
+       {
+        "k": "Motor",
+        "v": "Smart inverter"
+       },
+       {
+        "k": "Star rating",
+        "v": "5 star"
+       }
+      ],
+      "proof": "4.4 from 98,473 ratings on the Flipkart listing that carries the Rs 21,990 price",
+      "what": "A 7.5 kg fully automatic top loader with LG's inverter motor and TurboDrum, in middle black. Model T75VBMB1Z.",
+      "does": "A top loader needs no bending to load and no plumbing change, and the inverter motor is the part that decides how long the machine lasts and how much noise it makes. TurboDrum moves the water harder than a plain pulsator, which is what shifts mud and grime out of cotton.",
+      "beat": "The 98,473 is the count on this TurboDrum listing rather than a per-model figure, and it is the largest count in the category by a wide margin. Whirlpool and Samsung top loaders that clear the floor cost about the same; LG's inverter motor and its service reach are why this one wins.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Model code taken from LG's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
+     }
     },
     {
      "slug": "semi-automatic",
      "name": "Semi-automatic",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "Samsung",
+      "name": "7.5 kg 5 Star Semi Automatic Washing Machine, WT75B3200GD/TL",
+      "price": 13590,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 51027,
+      "url": "https://www.flipkart.com/samsung-7-5-kg-5-star-air-turbo-drying-semi-automatic-top-load-washing-machine-grey-red/p/itm23dd5eeaad69d",
+      "images": [
+       "photos/p6/wm-samsung-semi.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "7.5 kg"
+       },
+       {
+        "k": "Type",
+        "v": "Semi automatic, top load"
+       },
+       {
+        "k": "Drying",
+        "v": "Air Turbo"
+       },
+       {
+        "k": "Star rating",
+        "v": "5 star"
+       }
+      ],
+      "proof": "4.4 from 51,027 ratings on the Flipkart listing that carries the Rs 13,590 price",
+      "what": "A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. Model WT75B3200GD/TL.",
+      "does": "Semi automatics do not need a permanent plumbing connection: you fill the tub, drain it, and move the clothes to the spin tub. That is what makes them work in a rented flat or through a water cut, and the separate spin tub dries far harder than a top loader's spin.",
+      "beat": "The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own, and it is the largest in the category. Whirlpool's ACE Wash Station clears the same floor and is the pick if you want the scrubber attachment for collars; Samsung wins on the drying cycle and on how easily the body resists rust in a wet bathroom.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
+     }
     },
     {
      "slug": "washer-dryer",
      "name": "Washer dryer",
-     "gate": ""
+     "gate": "",
+     "more": [
+      {
+       "name": "LG 11 kg washer dryer",
+       "why": "4.3 from 387 ratings: the rating clears, the count does not"
+      },
+      {
+       "name": "LG 10.5 kg washer dryer",
+       "why": "4.4 from 143 ratings: the rating clears, the count does not"
+      },
+      {
+       "name": "IFB 7 kg steam wash",
+       "why": "4.3 from 1,198 ratings: a washer, not a washer dryer"
+      }
+     ],
+     "empty": "Washer dryers do not have the buyer base that plain washers do: the best count in the category is LG's 11 kg at 387 ratings, and nothing comes near 1,000. The branch stays empty rather than being filled with a washer that has no dryer in it."
     }
    ],
    "blurb": "4 branches, none answered yet. The front loader that clears the bar is named, with what is missing."
