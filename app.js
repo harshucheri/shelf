@@ -17,7 +17,7 @@
   function rateParts(p) {
     if (!p.ratings) return { on: false, text: 'no public rating count' };
     // A note that already opens with the rating and count replaces the prefix rather than following it.
-    if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: !!p.rating, text: p.ratingsNote };
+    if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: false, text: p.ratingsNote };
     const bits = [];
     if (p.ratingsNote) bits.push(p.ratingsNote);
     const namesStore = p.ratingsNote && /\bon\b/.test(p.ratingsNote);
