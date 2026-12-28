@@ -237,7 +237,45 @@
     {
      "slug": "foam-rollers",
      "name": "Foam rollers",
-     "gate": ""
+     "gate": "Something that gets into a tight muscle at home, without a massage appointment.",
+     "picks": [
+      {
+       "brand": "Dr Trust",
+       "name": "Grid foam roller, 33 cm, high-density EVA",
+       "price": 599,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 2915,
+       "url": "https://www.flipkart.com/trust-grid-foam-roller/p/itmff024e6c2d941",
+       "image": "photos/p6/roller-drtrust-grid-1.jpg",
+       "images": [
+        "photos/p6/roller-drtrust-grid-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Length",
+         "v": "33 cm"
+        },
+        {
+         "k": "Surface",
+         "v": "Grid pattern, three densities along the roll"
+        },
+        {
+         "k": "Material",
+         "v": "High-density EVA foam"
+        },
+        {
+         "k": "Cost",
+         "v": "Rs 599 once; nothing to replace"
+        }
+       ],
+       "proof": "4.4 from 2,915 ratings on the Flipkart listing that carries the Rs 599 price",
+       "what": "A 33 cm hollow grid foam roller at Rs 599, for loosening a tight back, calf or thigh at home instead of paying for a massage.",
+       "does": "The grid does the work: the raised blocks dig in deeper than a smooth roller, and rolling a tight quad or calf for a minute before a session makes the first set less stiff. It is light enough to lie on your back and roll the upper back over, which is the use most people actually keep up. Nothing to charge, nothing to break except the foam itself.",
+       "beat": "Thirty-three centimetres is short: it will not span both shoulder blades at once, so the upper back needs two passes, and it is too short to lie on lengthwise. It hurts before it helps, and no roller fixes a muscle that needs rest. The cheaper Fitness Scout grid roller is Rs 345 with 4.2 from 5,706 if you want to try the idea without much money. Suits anyone training most days with one stubborn tight spot; a smooth roller is kinder if you have never rolled before.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "compression",
