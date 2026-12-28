@@ -100,11 +100,12 @@
     const feature = live.slice(0, 6);
     const cards = feature.map((c) => {
       const b = picksOf(c)[0];
-      const img = (b.pick.images && b.pick.images[0]) || '';
+      const p0 = listPicks(b)[0];
+      const img = (p0.images && p0.images[0]) || '';
       return `<a class="tile" href="#/c/${esc(c.slug)}">
         <div class="tile-shot">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}</div>
         <div class="tile-body"><span class="tile-name">${esc(c.name)}</span>
-        <span class="tile-sub">${esc(b.pick.brand)} · ${picksOf(c).length} of ${c.branches.length} branches</span></div>
+        <span class="tile-sub">${esc(p0.brand)} · ${picksOf(c).length} of ${c.branches.length} branches</span></div>
       </a>`;
     }).join('');
     const tree = DATA.groups.map((g) => `<section class="treegroup">
