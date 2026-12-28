@@ -174,9 +174,48 @@
     {
      "slug": "for-fridge",
      "name": "For fridge",
-     "gate": "",
+     "gate": "A fridge stabiliser with a wide printed range, a cut-off at both ends, and a warranty long enough to cover more than one compressor start a day.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The V-Guard VG 50 is the fridge stabiliser nearly everyone buys: 1,878 rupees with 315,764 ratings behind it. The Trossia 450 at 2,552 adds the 450-litre rating and a 12-month warranty and carries 41,838 ratings of its own. Neither is published as a plain photograph of the unit, so the branch waits for one."
+     "picks": [
+      {
+       "brand": "V-Guard",
+       "name": "VG 50 Voltage Stabilizer for Refrigerator up to 300 L, 135-280 V",
+       "price": 1878,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 15764,
+       "url": "https://www.flipkart.com/v-guard-vg-50-new-model-voltage-stabilizer/p/itma48544942149c?pid=VSTEQBBEJYJX9BEM",
+       "images": [
+        "photos/p11/stabilizer-vg50.jpg"
+       ],
+       "image": "photos/p11/stabilizer-vg50.jpg",
+       "specs": [
+        {
+         "k": "For",
+         "v": "Fridge up to 300 L"
+        },
+        {
+         "k": "Working range",
+         "v": "135-280 V"
+        },
+        {
+         "k": "Cut-off",
+         "v": "Low and high voltage"
+        },
+        {
+         "k": "Warranty",
+         "v": "5 years"
+        }
+       ],
+       "proof": "135-280 V working range for a fridge up to 300 litres, low and high cut-off, 5-year V-Guard warranty, Rs 1,878 on Flipkart, 4.3 from 15,764 ratings",
+       "what": "A small stabiliser that sits behind a fridge of up to 300 litres. Its working range is the widest of the three branches here, 135 to 280 volts, because a fridge draws far less than an air conditioner and can be held through a much deeper sag.",
+       "does": "The fridge is the appliance that suffers most quietly: a compressor that starts on 150 volts heats up, trips its overload, and does it again an hour later until the winding gives out. This holds the supply inside 135 to 280 volts, so the fridge keeps running through the evening sag that takes an AC offline. Five years of warranty is the other half of the argument, twice what the AC unit gets, which matches how a fridge is used - plugged in, never switched off, for a decade.",
+       "beat": "It does not run your fridge through a power cut; that is an inverter's job and a different branch. Below 135 volts it cuts the fridge off rather than holding it, and it is rated for a fridge up to 300 litres, so a 400-litre double-door with an inverter compressor wants the bigger unit. It is also not interchangeable with the AC stabiliser: they are different products with different ranges, and buying one of each is the correct answer rather than one big unit for both.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from V-Guard's own page for the VG 50: working range 135 to 280 VAC, low and high voltage cut-off protection, 5-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 1,878 and 4.3 from 15,764 ratings, read on the rendered product page today with this product id pinned; the page also offers it at Rs 1,784 with a bank offer, so the figure here is the plain price. The listing's own spec line puts it at a fridge of 251 to 300 litres. The brand is V-Guard, an Indian electricals maker whose stabilisers and inverters are its oldest line. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's range and on 15,764 owners. The field at the same money, read on the same page today: V-Guard's own other VG 50 listings sit at Rs 1,863 to Rs 1,873 from 13,982 ratings, which is the same product sold by other sellers, and the VGSD 50 for a 300-litre fridge is Rs 2,341 from 4,956 at 4.4, which is the step up if you want the newer model. Conclusion: it wins on the widest range in the branch, a five-year warranty and a price that is a rounding error next to the fridge, and it is not good for a 400-litre fridge, for a power cut, or as a substitute for the AC unit."
+      }
+     ]
     },
     {
      "slug": "inverters",
@@ -186,7 +225,7 @@
      "empty": "Pure sine inverters run from 4,849 for the V-Guard Prime 750, which is 3.6, to 6,998 for an Okaya with no rating at all. The two that clear four stars are the Luminous Power Sine 800 at 4.2 and the V-Guard Prime 1150 at 4.3, and neither carries the owner count of a battery behind it. An inverter is also bought with its battery from the same dealer, and that servicing promise is the part this shelf cannot check."
     }
    ],
-   "blurb": "3 branches, 1 answered. Each one carries the line a product has to prove."
+   "blurb": "3 branches, 2 answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "switches-and-wiring",
