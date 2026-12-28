@@ -110,22 +110,6 @@
    "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
-   "slug": "carriers-and-travel",
-   "name": "Carriers and travel",
-   "kind": "mainstream",
-   "gate": "A carrier the animal fits in comfortably, that closes and does not tip.",
-   "branches": [
-    {
-     "slug": "soft-carriers",
-     "name": "Soft carriers",
-     "gate": "A carrier the cat or dog will actually get into, that survives an airline cabin.",
-     "emptyHead": "Carrier choice depends on the animal and the airline",
-     "empty": "A soft carrier has to match the animal (a cat carrier and a 20 kg dog carrier are different products) and, for cabin travel, the airline's own dimensions, which are not printed on these listings. The ones here are unbranded with thin counts. What would earn the place is a carrier with stated dimensions that match a named airline's cabin limit and a real record."
-    }
-   ],
-   "blurb": "4 branches, none answered yet. Each one states what gets in."
-  },
-  {
    "slug": "grooming",
    "name": "Grooming",
    "kind": "mainstream",
