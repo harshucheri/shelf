@@ -404,3 +404,5 @@ ul { margin: 0; padding-left: 18px; }
 @media (min-width: 700px) { .gtiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
 @media (min-width: 1080px) { .gtiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
 body.is-home .foot { display: none; }
+
+.branch-intro { padding: 10px 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }

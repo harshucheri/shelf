@@ -155,7 +155,7 @@
       if (!listPicks(b).length) {
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-          ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
+          ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
           ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Nothing worth a card yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
         </article>`;
       }
@@ -177,7 +177,7 @@
       }).join('');
       return `<article class="branch" id="b-${esc(b.slug)}">
         <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-        ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
+        ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
         ${cards}
         ${b.alt ? `<a class="alt" href="#/p/${esc(pickSlug(c, b))}"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
       </article>`;
@@ -231,10 +231,9 @@
           <span class="alt-why">${esc(o.what || '')}</span>
           <span class="alt-line">${o.price ? esc(inr(o.price)) + ' · ' : ''}${esc(o.store || '')}${o.rating ? ' · ' + esc(o.rating.toFixed(1)) + ' with ' + esc(count(o.ratings)) + ' ratings' : ''}</span>
         </a>`).join('')}</div>` : ''}
-      <div class="p-section"><h2>What it had to prove</h2>
-        <p class="prove-label">Had to clear</p>
-        <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
-        ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
+      <div class="p-section">
+        <p class="branch-intro">${esc(b.gate || c.gate)}</p>
+        ${p.proof ? `<p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
       <div class="p-section bar-block">
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
