@@ -263,7 +263,7 @@
         <p class="branch-intro">${esc(b.gate || c.gate)}</p>
         ${p.proof ? `<p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
-      <div class="p-section bar-block">
+      <div class="p-section proof-block">
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
         ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
       </div>
