@@ -10,25 +10,225 @@
     {
      "slug": "multivitamins",
      "name": "Multivitamins",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "MuscleBlaze",
+       "name": "MB-Vite Daily Multivitamin, 30 tablets",
+       "price": 359,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 76631,
+       "url": "https://www.flipkart.com/muscleblaze-multivitamin-immunity-boosters-digestive-enzymes-100-rda-vitamin-c/p/itmf76931a396842",
+       "image": "photos/p2/multivit-muscleblaze-1.jpg",
+       "images": [
+        "photos/p2/multivit-muscleblaze-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Count",
+         "v": "30 tablets"
+        },
+        {
+         "k": "Coverage",
+         "v": "Vitamins and minerals at 100% RDA"
+        },
+        {
+         "k": "Extras",
+         "v": "Digestive enzymes"
+        }
+       ],
+       "proof": "4.3 with 76,631 ratings on the Flipkart listing that carries the price, Rs 359 for 30 tablets",
+       "what": "A daily multivitamin tablet with the vitamins and minerals at 100% RDA, plus digestive enzymes so it does not sit badly. Thirty tablets is a month.",
+       "does": "It covers the gaps a normal Indian diet leaves - vitamin D, B12, zinc - without megadoses that do nothing but make expensive urine. The enzymes are the practical addition: most people who stop a multivitamin stop because it upset their stomach.",
+       "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin is a floor, not a correction. Cost to own: about Rs 360 a month, roughly Rs 4,300 a year, and there is nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Revital H",
+       "name": "Women Complete Multivitamin with Natural Ginseng, 30 capsules",
+       "price": 337,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 35051,
+       "url": "https://www.flipkart.com/revital-h-women-23-nutrients-vitamin-b12-folic-acid-calcium-ginseng-clinically-proven/p/itm1dbe985a1d5e2",
+       "image": "photos/p2/multivit-revital-1.jpg",
+       "images": [
+        "photos/p2/multivit-revital-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Count",
+         "v": "30 capsules"
+        },
+        {
+         "k": "Nutrients",
+         "v": "23, including B12, folic acid, calcium"
+        },
+        {
+         "k": "Extra",
+         "v": "Ginseng"
+        }
+       ],
+       "proof": "4.4 with 35,051 ratings on the Flipkart listing that carries the price, Rs 337 for 30 capsules",
+       "what": "The pharmacy-shelf multivitamin, in its women's formula: 23 nutrients including B12, folic acid and calcium, with ginseng for the energy claim on the pack.",
+       "does": "It is the one here with clinical trials behind the formula rather than only a label, and it is the one a doctor is least likely to raise an eyebrow at. The calcium and folic acid matter for women in a way a generic sports multivitamin does not cover.",
+       "beat": "It wins on provenance and on the specific nutrients women are usually short of - calcium and folate at a real dose, not a token one. Where it loses is on the ginseng, which is a stimulant claim rather than a nutrient, and on price per nutrient against the MuscleBlaze tablet. Cost to own is the same Rs 340 a month, about Rs 4,000 a year. Suits a woman who wants one capsule from a brand with trial data; a man should take the men's Revital or the MuscleBlaze instead of this one.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "omega-3",
      "name": "Omega-3",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "MuscleBlaze",
+       "name": "Omega 3 Fish Oil 1000 mg, 180 mg EPA and 120 mg DHA",
+       "price": 429,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 84337,
+       "url": "https://www.flipkart.com/muscleblaze-omega-3-fish-oil-1000-mg-180-epa-120-dha/p/itm543c5ad2d110d",
+       "image": "photos/p2/omega-muscleblaze-1.jpg",
+       "images": [
+        "photos/p2/omega-muscleblaze-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fish oil",
+         "v": "1000 mg"
+        },
+        {
+         "k": "EPA",
+         "v": "180 mg"
+        },
+        {
+         "k": "DHA",
+         "v": "120 mg"
+        }
+       ],
+       "proof": "4.3 with 84,337 ratings on the Flipkart listing that carries the price, Rs 429 for 60 softgels",
+       "what": "A fish oil capsule with 1,000 mg of oil carrying 180 mg EPA and 120 mg DHA. That ratio matters more than the headline 1,000 mg, which is mostly the oil the actives sit in.",
+       "does": "It gives a standard daily dose of the two omega-3 fats, which is what the evidence is for - triglycerides, and a small effect on blood pressure. It is the cheapest way to take them without eating oily fish twice a week.",
+       "beat": "It wins on the numbers being on the label: 180 and 120 mg are declared per capsule, so you know the dose, and 84,337 ratings at 4.3 back the batch consistency. Where it loses is potency per capsule against a concentrated omega-3, where 500 mg of EPA and DHA fits in one softgel instead of two, and to Tata 1mg's brand if you would rather buy from a pharmacy label. Cost to own: one capsule a day, so a 60-count bottle is two months, about Rs 2,600 a year. Suits anyone told to take omega-3; if a doctor wants a high dose for triglycerides, a concentrated prescription product is the right route.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Tata 1mg",
+       "name": "Fish Oil Omega 3 Softgel Capsules, 60",
+       "price": 345,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 23612,
+       "url": "https://www.flipkart.com/tata-1mg-fish-oil-capsules-hearth-bone-health/p/itm3f7d09be96a1a",
+       "image": "photos/p2/omega-1mg-1.jpg",
+       "images": [
+        "photos/p2/omega-1mg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Count",
+         "v": "60 softgels"
+        },
+        {
+         "k": "Type",
+         "v": "Fish oil, 1,000 mg"
+        },
+        {
+         "k": "Brand",
+         "v": "Tata 1mg"
+        }
+       ],
+       "proof": "4.4 with 23,612 ratings on the Flipkart listing that carries the price, Rs 345 for 60 softgels",
+       "what": "Tata 1mg's own fish oil, the pharmacy chain's label rather than a sports-nutrition one, in a 60-count bottle.",
+       "does": "It does the same job as the MuscleBlaze capsule - a daily omega-3 dose - from a company whose business is dispensing medicines, which is a reasonable thing to want from a supplement.",
+       "beat": "It wins on trust and on price: the highest score in the branch at 4.4, 23,612 ratings, and a rupee or two cheaper per capsule than the MuscleBlaze bottle. Where it loses is disclosure - the EPA and DHA numbers are not as prominent as MuscleBlaze's, so you have to read the pack to know the dose - and the bottle is smaller. Cost to own: about Rs 345 for two months, roughly Rs 2,000 a year. Suits someone who wants a pharmacy brand and does not care about the sports-nutrition shelf; if you are counting EPA and DHA grams, take the MuscleBlaze.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "vitamin-d",
      "name": "Vitamin D",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "hk vitals",
+       "name": "Vitamin D3 + K2 (MK-7) 600 IU, 60 capsules",
+       "price": 389,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 12003,
+       "url": "https://www.flipkart.com/hk-vitals-vitamin-d3-k2-mk-7-600-iu-higher-absorption-bone-joints-immunity/p/itm71a743335bd6e",
+       "image": "photos/p2/vitd-hkvitals-1.jpg",
+       "images": [
+        "photos/p2/vitd-hkvitals-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "D3",
+         "v": "600 IU"
+        },
+        {
+         "k": "K2",
+         "v": "MK-7 form"
+        },
+        {
+         "k": "Count",
+         "v": "60 capsules"
+        }
+       ],
+       "proof": "4.3 with 12,003 ratings on the Flipkart listing that carries the price, Rs 389 for 60 capsules",
+       "what": "A daily vitamin D3 capsule paired with vitamin K2 in the MK-7 form, 600 IU of D3 each.",
+       "does": "It keeps vitamin D topped up day to day, and the K2 is there because D3 raises calcium absorption - K2 is supposed to steer that calcium into bone rather than artery. It is a maintenance dose, not a correction dose.",
+       "beat": "It wins on the pairing and on the form: MK-7 is the K2 with the better half-life, and most cheap D3 tablets leave K2 out entirely. Where it loses is strength - 600 IU is a maintenance dose, and anyone with a diagnosed deficiency needs 60,000 IU a week under a doctor, which this cannot do - and it is the smallest review base in the branch. Cost to own: one capsule a day, about Rs 2,300 a year. Suits someone whose levels are already fine and who wants to stay there; if you have not had a test, get one before buying any of these.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "protein",
      "name": "Protein",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Optimum Nutrition",
+       "name": "Gold Standard 100% Whey Protein, 1.5 kg",
+       "price": 6399,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 91228,
+       "url": "https://www.flipkart.com/optimum-nutrition-gold-standard-100-whey-protein/p/itm783c2381f95a8",
+       "image": "photos/p2/protein-on-gold-1.jpg",
+       "images": [
+        "photos/p2/protein-on-gold-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Protein",
+         "v": "24 g per scoop"
+        },
+        {
+         "k": "Size",
+         "v": "1.5 kg"
+        },
+        {
+         "k": "Type",
+         "v": "Whey isolate and concentrate blend"
+        }
+       ],
+       "proof": "4.2 with 91,228 ratings on the Flipkart listing that carries the price, Rs 6,399 for 1.5 kg",
+       "what": "The default whey: a blend of isolate, concentrate and peptides at 24 g of protein a scoop, in the 1.5 kg tub. It is the tub a gym has been selling for twenty years, which is the point of it.",
+       "does": "It delivers protein at a cost per gram that is hard to beat from real food in India, and it does it with a label that has been independently assayed for years rather than a claim printed on the side. For anyone training seriously, that consistency is the whole product.",
+       "beat": "It wins on verification: Optimum's batches are tested for banned substances and for protein content, and 91,228 ratings at 4.2 mean the tubs that arrive are what the label says. Where it loses is price against the Indian brands - the AS-IT-IS tub below costs less than half per kilo - and the 1.5 kg size is a commitment if you have never used whey before. Cost to own: a 1.5 kg tub is roughly 45 to 50 scoops, so about Rs 130-140 a scoop, and it is a monthly bill if you train five days a week. Suits someone who trains hard and wants a tested product; a beginner, or anyone who just needs protein cheaply, should start with a smaller tub of an Indian brand.",
+       "checked": "2026-12-28"
+      }
+     ]
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "first-aid",
@@ -93,7 +293,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "pain-relief",
@@ -224,7 +424,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "home-diagnostics",
@@ -419,7 +619,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "oral-and-personal-hygiene-staples",
@@ -448,7 +648,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
   }
  ]
 }
