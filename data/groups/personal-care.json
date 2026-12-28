@@ -168,7 +168,8 @@
     {
      "slug": "purple-toothpaste",
      "name": "Purple toothpaste",
-     "gate": "The colour-correcting kind: purple pigment left on the teeth, sold as an instant brightener."
+     "gate": "The colour-correcting kind: purple pigment left on the teeth, sold as an instant brightener.",
+     "emptyHead": "Waiting on a clean photograph"
     },
     {
      "slug": "manual-toothbrush",
@@ -495,7 +496,41 @@
     {
      "slug": "tongue-cleaner",
      "name": "Tongue cleaner",
-     "gate": "A cleaner that reaches the back of the tongue and rinses clean."
+     "gate": "A cleaner that reaches the back of the tongue without making you gag, in a pack you can share out.",
+     "picks": [
+      {
+       "brand": "Nurpi",
+       "name": "Copper Tongue Cleaner, pack of 5",
+       "price": 238,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1013,
+       "url": "https://www.flipkart.com/nurpi-copper-tongue-cleaner/p/itm23bd84a700a37",
+       "image": "photos/p2/tongue-nurpi-1.jpg",
+       "images": [
+        "photos/p2/tongue-nurpi-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Copper"
+        },
+        {
+         "k": "Pack",
+         "v": "5 cleaners"
+        },
+        {
+         "k": "For",
+         "v": "Adults"
+        }
+       ],
+       "proof": "4.4 with 1,013 ratings on the Flipkart listing that carries the price, Rs 238 for five",
+       "what": "Five plain copper tongue scrapers, the U-shaped kind that sit flat on the tongue and are pulled forward. No handle, no plastic, nothing to come loose.",
+       "does": "The job is mechanical: you draw the edge from the back of the tongue forward two or three times and the coating that causes morning breath comes off on the metal. It takes about ten seconds and it does more for breath than mouthwash does, because mouthwash masks what this removes. Copper is the traditional choice and it rinses clean under a tap.",
+       "beat": "Where it loses is comfort and upkeep. A U-shaped scraper with no handle puts your fingers near your mouth, and anyone with a strong gag reflex will prefer a handled steel scraper. Copper also needs drying after use or it goes dull and green at the edges, which is why this is a five-pack - you use one while the others dry. At Rs 238 for five it is under Rs 50 each, so the cost of owning it is a one-off and then nothing: no refills, no heads, no batteries. Suits a household that will split a pack; if you want one good tool rather than five cheap ones, take a handled steel scraper instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "water-flosser",
@@ -537,7 +572,7 @@
      ]
     }
    ],
-   "blurb": "15 branches, eleven answered. Each one states what gets in."
+   "blurb": "15 branches, thirteen answered. Each one states what gets in."
   },
   {
    "slug": "skincare",
