@@ -278,7 +278,7 @@
       "ratings": 24861,
       "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684",
       "image": "photos/p3/ac-split-panasonic-1.jpg",
-      "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 \u00b0C ambient",
+      "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
       "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
       "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
       "beat": "It wins on how it lives rather than on a number: 4.3 from 24,861 buyers, the largest count of any five-star 1.5 ton split here, with a filter grade the Daikin at the same rating does not publish. Know that the voice and app features are the sort most people use twice, Panasonic's service reach is thinner than LG's or Voltas', and the PM0.1 filter is a consumable the listing does not price.",
@@ -486,8 +486,8 @@
       ],
       "proof": "4.4 from 4,255 ratings on the Flipkart listing that carries the Rs 13,990 price",
       "what": "A 28 litre convection microwave with a quartz heater, LG's 251 auto-cook menu tuned to Indian food, and a ghee-setting program that works in about twelve minutes. This is the oven for a kitchen that wants to bake, grill and reheat from one box rather than buy a microwave and an OTG.",
-      "does": "Convection means it moves hot air, so it actually bakes - cakes, biscuits, tandoori, roast chicken - where a solo microwave only heats water in food and a grill only browns a surface. The quartz heater reaches temperature faster than a metal element and draws less to hold it, and the stainless cavity wipes clean instead of staining. The 28 litre size takes a full tray or a whole chicken, which the 20 litre boxes cannot.",
-      "beat": "It loses to the Samsung 28 L on ratings volume - Samsung's 28 L convection shows 4.3 from 13,886, so far more people have bought it - and Samsung's curd-setting mode is better known. LG wins on the heater and on how clean the cavity stays. Cost to own is electricity on long bake cycles plus a covered glass turntable if it breaks; there is no filter and no consumable. Take this if you will actually bake; if you only reheat and grill, a solo or grill model costs half and does that job.",
+      "does": "Convection means it moves hot air, so it bakes - cakes, biscuits, tandoori, a whole chicken - where a solo microwave only heats water inside food and a grill only browns a surface. This one adds a motorised rotisserie that turns the bird in front of the element so it browns all round without you opening the door, and Diet Fry, LG's name for cooking with little or no oil on the same hot-air fan. The stainless cavity wipes clean instead of staining, and 28 litres takes a full tray, which the 20 litre boxes cannot.",
+      "beat": "The honest difference between this and Samsung's 28 L convection is thin: both bake, both grill, both hold a full tray. What separates them is the heater and the cavity - LG uses a quartz heater that reaches temperature faster, a stainless interior that stays clean, and a rotisserie Samsung's comparable model does not carry - against Samsung's curd-setting mode, which this one does not do as well. Pick this if you will roast and bake; pick Samsung if setting curd matters more. Cost to own is electricity on long bake cycles and a replacement glass turntable if it breaks; there is no filter and no consumable. If you only reheat and grill, a solo or grill model costs half and does that job.",
       "image": "photos/p7/mw-lg-convection.jpg"
      }
     },
@@ -512,7 +512,7 @@
      "gate": "",
      "pick": {
       "brand": "Bosch",
-      "name": "SMS66GW01I Free Standing Dishwasher, 13 Place Settings",
+      "name": "SMS66GW01I Free Standing Dishwasher, 14 Place Settings",
       "price": 45490,
       "store": "Flipkart",
       "rating": 4.3,
@@ -524,25 +524,33 @@
       "specs": [
        {
         "k": "Place settings",
-        "v": "13"
+        "v": "14 on Bosch's sheet (Flipkart lists 13)"
        },
        {
         "k": "Type",
         "v": "Free standing, 60 cm"
        },
        {
+        "k": "Water",
+        "v": "9.5 L on the eco cycle"
+       },
+       {
+        "k": "Power",
+        "v": "228 kWh a year at 220 washes"
+       },
+       {
         "k": "Programs",
         "v": "Kadhai and intensive cycles"
        },
        {
-        "k": "Water",
-        "v": "No pre-rinse needed"
+        "k": "Warranty",
+        "v": "10 years against rust-through"
        }
       ],
       "proof": "4.3 from 5,384 ratings on the Flipkart listing that carries the Rs 45,490 price",
       "what": "A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.",
-      "does": "The kadhai and intensive programs run hotter for longer, which is what actually lifts burnt-on masala and oil films that a European eco cycle leaves behind. No pre-rinse means you scrape and load rather than standing at the sink first, and 13 place settings is a full family day plus the cookware in one run. Bosch's build is the reason it sits first: the pump and the spray arms are the parts that fail on cheap machines, and these are the parts Bosch makes well.",
-      "beat": "Nothing else in the free standing branch comes close on evidence - the next best count is Faber's 12 place at 479 ratings, under half that count - so this is a one-option branch rather than a weak second being padded in. What it costs to own is salt and rinse aid (about a refill every few months), the power of a hot cycle, and the fact that a Bosch service visit outside a metro takes longer than a local brand's. Take it if you cook Indian food daily and want the vessels handled; if your load is mostly plates and glasses, a cheaper 12 place machine does that job.",
+      "does": "The kadhai and intensive programs run hotter for longer, which is what lifts burnt-on masala and oil film that a European eco cycle leaves behind, and no pre-rinse step means you scrape and load instead of standing at the sink first. Bosch's own sheet puts it at 14 place settings, 9.5 litres of water on the eco cycle and 228 kWh a year at 220 washes - less water than washing the same load by hand. It has a built-in water softener, so hard water does not scale the elements the way it does on machines without one, and Bosch warrants the tub against rust-through for ten years.",
+      "beat": "It loses on service and on price: Rs 45,490 is a lot for a dishwasher, and a Bosch visit outside a metro takes longer than a local brand's, so a breakdown means days of hand-washing. It also wants salt and rinse aid, a refill every few months, and the eco cycle is slower than the intensive one you will use for vessels. Take it if you cook Indian food daily and want the cookware handled, and if you are keeping the machine a decade - the tub warranty is why it can be. If your load is mostly plates and glasses, a cheaper 12 place machine does that job.",
       "image": "photos/p8/dw-bosch.jpg"
      }
     },
@@ -638,8 +646,8 @@
        ],
        "proof": "4.5 from 7,905 ratings on the Flipkart listing that carries the Rs 11,780 price",
        "what": "A 60 cm curved-glass chimney with 1200 m3/hr, touch and gesture controls and Faber's auto-clean. This is the default buy for a normal Indian kitchen: enough suction for daily cooking, a shape that suits a standard 60 cm hob, and the largest buyer base of any chimney here.",
-       "does": "Gesture control sounds like a gimmick until you are holding a hot kadhai and do not want to touch a panel with oily fingers. 1200 m3/hr handles everyday dal, sabzi and the occasional fry without smoke backing into the room. The 7,905 ratings at 4.5 is the strongest evidence in the branch - this many buyers, this long, and the score holds.",
-       "beat": "It loses to the Coral above on suction and on motor type: 1200 against 1500 m3/hr, and a conventional motor that is louder and thirstier than a BLDC. Take it if the kitchen is a normal size, the budget matters, and you would rather have the model thousands of Indian kitchens already run. Cost to own is the same shape as the Coral - power, a collector wipe, a duct if you vent out - just a little higher on power.",
+       "does": "1,200 m³/hr is the number that matters in an Indian kitchen: it is enough to pull smoke off two or three burners at once, so frying at high heat does not end with the alarm going off. The hood is filterless, which means there is no mesh to soak and scrub - the oil that would clog a baffle collects in a cup you empty - and the auto-clean cycle runs heat over the blower so what does settle burns off and drains. Touch and gesture controls mean a greasy hand never touches the panel.",
+       "beat": "It loses to the Coral BLDC above on running cost and on motor life: the Coral's brushless motor is the more efficient of the two, and it carries a longer motor warranty. What Sydney wins is price - Rs 11,780 against Rs 17,430 - and a simpler filterless body with one cup to empty. Take it if the kitchen is a normal Indian one that fries daily and you want the smoke gone for the least money; take the Coral if the hood runs for hours or the kitchen is open to the rest of the flat. Cost to own is electricity, the occasional auto-clean cycle, and nothing else - no filter to buy.",
        "image": "photos/p9/chimney-faber-sydney.jpg"
       }
      ]
@@ -663,7 +671,7 @@
        "specs": [
         {
          "k": "Burners",
-         "v": "3, brass"
+         "v": "3 brass: 2 medium, 1 small"
         },
         {
          "k": "Width",
@@ -671,11 +679,11 @@
         },
         {
          "k": "Top",
-         "v": "Toughened glass, steel body"
+         "v": "Toughened glass on a steel body"
         },
         {
          "k": "Ignition",
-         "v": "Manual"
+         "v": "Non-auto"
         },
         {
          "k": "Warranty",
@@ -684,8 +692,8 @@
        ],
        "proof": "4.3 from 25,319 ratings on the Flipkart listing that carries the Rs 3,898 price; the same model (218139) is on Croma with 2 years warranty",
        "what": "A 70 cm black toughened-glass hob with three brass burners on a steel body, from Elica - the Italian hob brand that has been making these in India for years. Ignition is manual, so a lighter lives beside it. This is the hob for a kitchen that wants a black glass top that wipes down in one pass, real brass burners rather than plated caps, and a brand whose service is reachable in most cities.",
-       "does": "Brass is the part that decides how a hob ages: plated caps flake and rust after a few years of daily cooking, and brass holds its flame pattern for a decade. The pan supports are cast iron, so a full pressure cooker sits on them without flexing or sliding, and 70 cm of width takes a big kadhai and a small pan side by side without shuffling. The glass top is the daily win - oil and turmeric come off in one wipe, where a steel top needs a scrub every night. Croma lists the same model with two years of warranty, and Elica sells spares, which matters more than the star rating once the knobs and burners are five years old.",
-       "beat": "What it loses on is the spark: at this price the ignition is manual, and the auto-ignition versions of the same glass hob carry a few hundred ratings rather than this one's twenty-five thousand, so buying the spark means buying an unproven listing. Take it if the build and the wipe-clean top matter more than lighting it with a button. Cost to own is LPG and nothing else - no filter, no electricity - with one caution glass asks for: never put a screaming-hot pan straight off the flame onto a cold part of the top, and lift heavy vessels rather than sliding them.",
+       "does": "Brass is the part that decides how a hob ages: plated caps flake and rust after a few years of daily cooking, and brass holds its flame pattern for a decade. The burners are sized for Indian vessels - two medium and one small on Elica's own sheet - so a pressure cooker and a tadka pan sit on the right flame instead of everything running on one big burner. The grids are round and eurocoated rather than bare cast iron, which is what keeps them from rusting at the corners, and 70 cm of width takes a kadhai and a pan side by side. The glass top is the daily win: oil and turmeric wipe off in one pass where a steel top needs a scrub.",
+       "beat": "What it loses on is the spark. Ignition is non-auto on this model, so a lighter lives beside it; the auto-ignition versions are different SKUs, not this one. Take it if the build and the wipe-clean top matter more than lighting it with a button, and if you would rather not pay for a spark module, which is the first thing to fail on a cheap hob. Cost to own is LPG and nothing else - no filter, no electricity - with one caution glass asks for: never put a pan straight off the flame onto a cold part of the top, and lift heavy vessels rather than sliding them.",
        "image": "photos/p9/hob-elica-703.jpg"
       }
      ]
