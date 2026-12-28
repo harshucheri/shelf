@@ -54,10 +54,10 @@
          "v": "Rs 1,849 single, Rs 2,099 single XL, Rs 2,449 queen/double, Rs 2,649 king"
         }
        ],
-       "proof": "Price, 200 thread count, the percale weave and the long staple organic cotton read on Belong's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "proof": "Price, 200 thread count, the percale weave and the long staple organic cotton read on Belong's own product page on 29 Dec 2026; the maker publishes no buyer rating. This branch was emptied earlier on 29 Dec because the marketplace listing it pointed at had changed hands; the sheet itself was never gone, and it came back the same night from the maker's own page",
        "what": "A white percale bedsheet set from Belong in 200 thread count long staple organic cotton, sold by the maker at Rs 2,449 for a queen or double, with two pillow covers.",
        "does": "Percale is the weave that sleeps cool: the yarns cross one over one instead of floating, so the cloth is matte, crisp and breathes, which is the opposite of the sheen and warmth of sateen. At 200 TC in long staple cotton it is the sheet for a hot room, and the maker prints the staple length, which is the number most Indian sheet listings leave out. White, one colour, no print.",
-       "beat": "Where it loses: percale creases and stays creased, and 200 TC is a light sheet, so it is a summer sheet rather than a winter one. There is one colour and no print, which is fine for a plain bed and dull for a child's room. At Rs 2,449 for the queen it costs more than a marketplace sheet of the same stated count, and it buys the staple length being named rather than implied. Suits someone who sleeps hot and wants a white sheet they can bleach back, not a decor piece.",
+       "beat": "Where it loses: percale creases and stays creased, and 200 TC is a light sheet, so it is a summer sheet rather than a winter one. There is one colour and no print, which is fine for a plain bed and dull for a child's room. At Rs 2,449 for the queen it costs more than a marketplace sheet of the same stated count, and it buys the staple length being named rather than implied. Suits someone who sleeps hot and wants a white sheet they can bleach back, not a decor piece. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.",
        "checked": "2026-12-29"
       }
      ]
@@ -102,7 +102,7 @@
        "proof": "Price, thread count, weave and dimensions read on haus & kinder's own product page on 29 Dec 2026; the maker publishes no buyer rating for this sheet",
        "what": "A 300 thread count cotton sateen bedsheet from haus & kinder, sold by the maker at Rs 3,199 as a set with two pillow covers, in a king flat or a double fitted size.",
        "does": "It is the one sheet on this page where all three numbers that matter are printed by the seller rather than inferred from a photograph: 100% cotton, a sateen weave, 300 thread count. Sateen floats its yarns over four and under one, which is what gives the sheen and the cool-hand feel, and 300 TC is dense enough to feel smooth without the glassy finish of a 600. The fitted size states a 30 cm pocket, so it will go over a mattress with a topper rather than riding up at the corners.",
-       "beat": "Where it loses: the maker does not name the cotton's staple length, so the one thing that separates a good 300 TC from a marketing 300 TC is the fact this page leaves out. Sateen sleeps warmer than a percale of the same count, which matters in a Delhi June, and the two sizes on offer leave out a queen flat entirely. At Rs 3,199 it costs about three times a marketplace sheet of the same stated count, and it buys a maker who prints the spec and answers the phone. Suits someone replacing a sheet they intend to keep for years, not a guest-room spare.",
+       "beat": "Where it loses: the maker does not name the cotton's staple length, so the one thing that separates a good 300 TC from a marketing 300 TC is the fact this page leaves out. Sateen sleeps warmer than a percale of the same count, which matters in a Delhi June, and the two sizes on offer leave out a queen flat entirely. At Rs 3,199 it costs about three times a marketplace sheet of the same stated count, and it buys a maker who prints the spec and answers the phone. Suits someone replacing a sheet they intend to keep for years, not a guest-room spare. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.",
        "checked": "2026-12-29"
       }
      ]
@@ -147,7 +147,7 @@
        "proof": "Price, fibre, 150 GSM, 92 TC, the sizes and the OEKO-TEX claim read on Kinavu Living's own product page on 29 Dec 2026; the maker publishes no buyer rating for this set",
        "what": "A king bedsheet set in 100% Euroflax linen from Kinavu Living, pre-washed and sold by the maker at Rs 9,499 with two pillow covers.",
        "does": "Linen is the one bedding fibre that gets better with washing rather than thinner: the fibre is long and brittle in the yarn, so it breaks in at the fold lines and softens where you sleep. At 150 GSM it is a mid-weight cloth, heavy enough to drape over the mattress edge without going limp, and light enough to sleep under in a Delhi summer. The 92 thread count is not a weakness - linen is measured in GSM because its yarn is thick, and a linen sold on a high thread count is usually a cotton blend.",
-       "beat": "Where it loses: Rs 9,499 buys one bed, so a second bedroom is another nine and a half thousand, and there is one colour on the page. Linen creases from the first night and stays creased unless you iron it, which is the trade for the feel. The set is king only, with no double or queen, and the pillow covers are 20 x 30 in, so a standard 18 x 27 pillow will sit loose inside them. Suits someone who has already decided they want linen and would rather buy it once from a maker who prints the GSM than gamble on a marketplace blend.",
+       "beat": "Where it loses: Rs 9,499 buys one bed, so a second bedroom is another nine and a half thousand, and there is one colour on the page. Linen creases from the first night and stays creased unless you iron it, which is the trade for the feel. The set is king only, with no double or queen, and the pillow covers are 20 x 30 in, so a standard 18 x 27 pillow will sit loose inside them. Suits someone who has already decided they want linen and would rather buy it once from a maker who prints the GSM than gamble on a marketplace blend. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.",
        "checked": "2026-12-29"
       }
      ]
@@ -156,8 +156,46 @@
      "slug": "bamboo-or-modal",
      "name": "Bamboo or modal",
      "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio.",
-     "empty": "Bamboo viscose and modal are soft, drape well and are the wrong choice for anyone who wants a crisp sheet - they feel like jersey. The listings on this shelf are blends with no counts. What would earn the place is a 100% bamboo or modal sheet from a brand that states the fibre content and has a real record.",
-     "emptyHead": "Bamboo and modal sheets are a niche with no record here"
+     "picks": [
+      {
+       "brand": "Hygge Life",
+       "name": "Bamboo Silk 300 TC bedsheet set, 100% organic bamboo, queen/double",
+       "price": 4999,
+       "store": "Hygge Life",
+       "url": "https://hyggelife.in/products/bamboo-silk-300tc-solid-bedsheet-snow-white",
+       "image": "photos/p6/bedsheet-hygge-bamboo-300-1.jpg",
+       "images": [
+        "photos/p6/bedsheet-hygge-bamboo-300-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fibre",
+         "v": "100% organic bamboo, printed on the maker's page"
+        },
+        {
+         "k": "Thread count",
+         "v": "300 TC"
+        },
+        {
+         "k": "Sizes",
+         "v": "Queen/double 90 x 100 in, king 108 x 108 in"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 4,999 queen/double, Rs 5,499 king"
+        },
+        {
+         "k": "Colour",
+         "v": "Snow white"
+        }
+       ],
+       "proof": "Price, the 100% organic bamboo fibre, the 300 thread count and both sizes read on Hygge Life's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A 300 thread count bamboo viscose bedsheet set from Hygge Life in snow white, sold by the maker at Rs 4,999 for a queen or double.",
+       "does": "Bamboo viscose is the softest of the sheet fibres: the yarn is smoother than cotton at the same count, so a 300 TC bamboo feels like a cotton sheet of half again the thread count, and it hangs rather than creases. It also takes dye deeply, which is why the white reads whiter than a cotton white, and it is cool to the touch in a way cotton is not.",
+       "beat": "Where it loses: bamboo viscose is the least durable of the four weaves, because the fibre is short and pills at the friction points - the foot of the bed and the pillow edge - after a year or so of washing, and it loses strength when wet, so a hot machine wash shortens its life. There is one colour here and no print, the set is a sheet with pillow covers rather than a full four-piece, and at Rs 4,999 it costs twice the percale. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "hotel-weight",
@@ -172,7 +210,7 @@
     "count": 500,
     "note": "volume category, so the count matters"
    },
-   "blurb": "Cotton, linen and blends, by the weave and the thread count that decide how they sleep."
+   "blurb": "Four weaves, one decision. Percale is the crisp, cool, cheapest one at about Rs 2,450; sateen is the smooth one and sleeps warmer at Rs 3,199; bamboo is the softest and the least durable at Rs 4,999; linen is the coolest and the only one that improves with washing, at Rs 9,499."
   },
   {
    "slug": "pillows",
