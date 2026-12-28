@@ -173,7 +173,7 @@
     {
      "slug": "cold-pressed",
      "name": "Cold-pressed",
-     "gate": "Pressed without heat or solvent, in a bottle that names the seed and the press date.",
+     "gate": "Pressed without heat or solvent, in a bottle that says so and names what was pressed.",
      "picks": [
       {
        "brand": "Indus Valley",
@@ -346,7 +346,7 @@
     {
      "slug": "dry-fruits-and-nuts-whole",
      "name": "Whole",
-     "gate": "Whole nuts with an origin and a pack date, in a pouch that keeps them from going soft.",
+     "gate": "Whole nuts with the origin printed on the pack, in a resealable pouch that keeps them from going soft.",
      "picks": [
       {
        "brand": "Happilo",
@@ -419,7 +419,7 @@
     {
      "slug": "roasted-and-salted",
      "name": "Roasted and salted",
-     "gate": "Roasted and salted to a degree you can taste, with the salt and the oil named rather than implied.",
+     "gate": "Roasted and salted rather than fried and flavoured, with the grade and the weight on the pack.",
      "picks": [
       {
        "brand": "Wonderland Foods",
@@ -459,7 +459,7 @@
     {
      "slug": "seeds",
      "name": "Seeds",
-     "gate": "Seeds that are hulled or whole as the label says, in a pack small enough to finish before they turn.",
+     "gate": "Seeds in a pack small enough to finish before they go stale, with the type and the weight printed.",
      "picks": [
       {
        "brand": "Farmley",
@@ -581,7 +581,7 @@
     {
      "slug": "spices-and-masalas-whole",
      "name": "Whole",
-     "gate": "Whole spice that still smells of itself when you open the jar, with a pack date you can read.",
+     "gate": "Whole spice, one spice and not a blend, in a jar that seals against the air.",
      "picks": [
       {
        "brand": "GRANIC FARMS",
@@ -621,7 +621,7 @@
     {
      "slug": "ground",
      "name": "Ground",
-     "gate": "Ground spice that says when it was ground, because that is the only thing deciding whether it tastes of anything.",
+     "gate": "Ground spice that says what is in it and what is not - no colour, no filler - because that is all a packet can promise.",
      "picks": [
       {
        "brand": "Tata Sampann",
@@ -724,7 +724,7 @@
     {
      "slug": "green-and-herbal",
      "name": "Green and herbal",
-     "gate": "Green or herbal tea with a harvest date, because a stale green tastes of hay.",
+     "gate": "Green or herbal tea that names what is in it and seals it in bags or a pouch, because a green left open tastes of hay.",
      "picks": [
       {
        "brand": "Organic India",

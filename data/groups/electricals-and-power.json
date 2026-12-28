@@ -392,7 +392,7 @@
     {
      "slug": "aa-and-aaa",
      "name": "AA and AAA",
-     "gate": "A cell that does not leak in the drawer and a pack size that makes the per-cell price sane.",
+     "gate": "An alkaline cell rather than a zinc-carbon one, in a pack whose cost per cell you can work out.",
      "picks": [
       {
        "brand": "Duracell",
