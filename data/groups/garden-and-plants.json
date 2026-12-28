@@ -21,7 +21,7 @@
     {
      "slug": "organic-manure",
      "name": "Organic manure",
-     "gate": "",
+     "gate": "A bag that says what it is made from and how much to use, in a size that suits a balcony rather than a field, with owners behind it.",
      "picks": [
       {
        "brand": "UGAOO",
@@ -30,7 +30,7 @@
        "store": "Flipkart",
        "rating": 4.3,
        "ratings": 10855,
-       "url": "https://www.flipkart.com/ugaoo-organic-vermicompost-plants-fertilizer/p/itmf79952af17038",
+       "url": "https://www.flipkart.com/ugaoo-organic-vermicompost-plants-fertilizer/p/itmf79952af17038?pid=SMNGT82RDGZ6GXQ9",
        "images": [
         "photos/p9/manure-ugaoo.jpg"
        ],
@@ -52,12 +52,14 @@
          "v": "Rs 70"
         }
        ],
-       "proof": "4.3 from 10,855 ratings on the Flipkart listing that carries the Rs 349 price",
-       "what": "A 5 kg bag of screened vermicompost from the brand most Indian balconies already buy from. It is the base feed you mix into potting soil or scratch into the top of a bed, not a rescue treatment: it feeds slowly and it will not burn roots the way a strong fertiliser does when you get the dose wrong.",
-       "does": "What it does better than a garden-centre sack is consistency. It is screened and dry, so there are no weed seeds, no rubbish and none of the smell of raw cow dung, which is what makes it storable in a flat. Vermicompost is already broken down by the worms, so the nutrients are available to the roots straight away rather than needing months to rot down in the pot, and it improves the soil itself - porosity, water retention and the microbial life in it - which is the part that keeps a balcony pot alive through a Delhi summer. At Rs 349 for 5 kg it is Rs 70 a kilo, well under the 1 kg packs of the same brand.",
-       "beat": "Where it loses is strength and speed. Vermicompost is an enricher, so it will not green up a plant that is already yellow or push flowering the way a proper NPK feed does, and it is no substitute for repotting into fresh soil. A 5 kg bag goes quickly across a balcony's worth of pots, so buy two if that is the plan. Cost to own is about Rs 70 a kilo, two or three bags a year for a small balcony, and it keeps dry in the bag between uses.",
+       "proof": "5 kg of screened vermicompost powder, Rs 349 or Rs 70 a kilo, 4.3 from 10,855 ratings on Flipkart",
+       "what": "A 5 kg bag of screened vermicompost, the base feed you mix into potting soil or scratch into the top of a bed. It is not a rescue treatment: it feeds slowly, and it will not burn roots the way a strong fertiliser does when you get the dose wrong.",
+       "does": "What it does better than a garden-centre sack is consistency. It is screened and dry, so there are no weed seeds, no rubbish and none of the smell of raw cow dung, which is what makes it storable in a flat. Vermicompost is already broken down by the worms, so the nutrients are available to the roots straight away rather than needing months to rot down in the pot, and it improves the soil itself - porosity, water retention and the microbial life in it - which is the part that keeps a balcony pot alive through a Delhi summer.",
+       "beat": "An enricher, not a fertiliser: it will not green a yellowing plant or push flowering the way an NPK feed does, and it will not replace repotting. Kraft's 5 kg is 242 on Flipkart at 3.6 from 5,079, so it is cheaper and visibly worse. TrustBasket matches this bag's 4.3 from 27,992 but is sold only on Amazon, so its number cannot be re-checked here. Within UGAOO's own sizes the 5 kg is the sweet spot at 70 a kilo; the 2 kg is 112 and the 20 kg falls to 55.",
        "image": "photos/p9/manure-ugaoo.jpg",
-       "ratingsNote": "on Flipkart"
+       "checked": "2026-12-28",
+       "ratingsNote": "across pack sizes on Flipkart",
+       "evidenceNote": "The rating is the Flipkart listing's, 4.3 from 10,855, pooled across the pack sizes, and the 5 kg bag is pinned by its own product id. The price ladder was read off the same listing today: 2 kg 224, 5 kg 349, 10 kg 649, 20 kg 1,096, which is 112, 70, 65 and 55 rupees a kilo. The field at this money: Kraft Seeds 5 kg is 242 on Flipkart from 5,079 at 3.6, and TrustBasket 5 kg is about 322 from 27,992 at 4.3, but TrustBasket is sold only on Amazon, so its number cannot be re-checked and it does not carry the card. No independent lab test of this bag exists that I could find. What does exist is the buyer summary on the Amazon listing for the same 5 kg bag, which reports that some buyers say the compost is not pure vermicompost and contains leaf compost, and that opinion is split on moisture and on smell; UGAOO's own guidance says a good vermicompost should be moist, which is part of why damp bags get complained about. On what is in it, the bag and the brand's pages print no NPK figure, so none is claimed here; the brand's guidance describes vermicompost as carrying NPK, sulphur, calcium, magnesium and iron plus the usual micronutrients, without numbers. The brand is UGAOO, a garden nursery and supply brand selling plants, soil and tools under its own label."
       }
      ]
     },
