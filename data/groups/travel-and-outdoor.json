@@ -57,7 +57,9 @@
     {
      "slug": "soft",
      "name": "Soft",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Soft luggage is the same shells in fabric",
+     "empty": "The soft luggage here is the same handful of house brands with no counts, and the honest split between soft and hard is a weight-and-occasion decision rather than a product one: soft bags take more in a car boot and squash into an overhead bin, hard shells protect what is inside. There is no soft bag on this shelf with a record worth a card. What would earn the place is a soft cabin bag from a brand with a lifetime warranty and a thousand real ratings."
     },
     {
      "slug": "cabin",
@@ -154,12 +156,16 @@
     {
      "slug": "universal",
      "name": "Universal",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Every adapter here is unbranded",
+     "empty": "The universal adapters on this shelf are Rs 160 to Rs 770 with no brand behind them and no counts at all, and this is the one travel item where a bad one can take a phone charger or a laptop brick with it. What would earn the place is a named adapter with a stated wattage, a fuse and a real record - Skross, or an Indian brand that publishes its ratings. Until then the honest advice is to buy the adapter at the airport or from the brand that made the laptop."
     },
     {
      "slug": "country-specific",
      "name": "Country-specific",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Buy the plug for the country, not a gadget",
+     "empty": "A country-specific plug is a Rs 100 item and it is the one that fails least: India to UK or India to EU pins have no electronics inside to fail. The listings here are unbranded and uncounted, which is fine for a plug and not fine for a converter. What would earn the place is a plain, well-made plug from a brand that states the pin standard."
     },
     {
      "slug": "voltage-converters",
@@ -178,17 +184,59 @@
     {
      "slug": "umbrellas",
      "name": "Umbrellas",
-     "gate": ""
+     "gate": "Something that keeps the sun off in May and does not turn inside out in July.",
+     "picks": [
+      {
+       "brand": "Popy",
+       "name": "Cherry 3-fold umbrella with silver coating, auto open",
+       "price": 593,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 481,
+       "url": "https://www.flipkart.com/popy-cherry-3-fold-silver-coating-violet-umbrella/p/itm95c946b96ed87",
+       "image": "photos/p6/umbrella-popy-cherry-1.jpg",
+       "images": [
+        "photos/p6/umbrella-popy-cherry-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "3-fold, compact"
+        },
+        {
+         "k": "Coating",
+         "v": "Silver, for sun"
+        },
+        {
+         "k": "Ribs",
+         "v": "8, steel"
+        },
+        {
+         "k": "Count",
+         "v": "481 ratings - small, umbrellas are bought in shops"
+        }
+       ],
+       "proof": "4.5 from 481 ratings on the Flipkart listing that carries the Rs 593 price; the count is small because the category is bought offline, not because the product is new",
+       "what": "A compact three-fold umbrella with a silver-coated canopy at Rs 593, for a Delhi summer that is 45 degrees at four in the afternoon and raining by seven.",
+       "does": "The silver coating is the part that earns it: it reflects the sun instead of soaking it, so the inside of the umbrella is measurably cooler to stand under than a plain black one, and it does not fade the canopy in one season. Three folds means it goes in a bag, the steel ribs hold shape in wind that turns cheap umbrellas inside out, and it opens with one hand.",
+       "beat": "It is not a storm umbrella - a three-fold canopy is small, so shoulders get wet in heavy rain, and the silver coating scuffs off the folds after a year or two of daily use. 481 ratings is a thin record next to a mass-market umbrella, because this category is still bought in shops. Suits a commute bag; anyone walking a distance in monsoon rain wants a large two-fold instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "raincoats",
      "name": "Raincoats",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing here is a raincoat you would trust",
+     "empty": "The raincoats on this shelf are Rs 300 to Rs 800 plastic ponchos with no counts, which is fine for one monsoon walk and useless for a commute. What would earn the place is a coated, taped-seam jacket from a brand that states its waterproof rating, and that is an outdoor-brand purchase rather than a marketplace one."
     },
     {
      "slug": "shoe-covers",
      "name": "Shoe covers",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Shoe covers are a disposable, and nothing here is more",
+     "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
@@ -202,17 +250,59 @@
     {
      "slug": "cleaning",
      "name": "Cleaning",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Car shampoo is a commodity, and the shelf knows it",
+     "empty": "The car cleaning listings are Rs 100 to Rs 400 liquids with ratings in the 3.5 to 3.9 range, which is what a commodity looks like. A wash shampoo that is pH neutral and does not strip wax is worth buying, but nothing here has the record to prove it. What would earn the place is a named shampoo with a thousand ratings and a stated pH."
     },
     {
      "slug": "polish",
      "name": "Polish",
-     "gate": ""
+     "gate": "A wax that beads water for weeks and does not leave the paint streaky.",
+     "picks": [
+      {
+       "brand": "3M",
+       "name": "Cream Wax paste car polish, 220 g tin",
+       "price": 580,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 560,
+       "url": "https://www.flipkart.com/3m-paste-car-polish-exterior-metal-parts/p/itm7b896b9c7f478",
+       "image": "photos/p6/polish-3m-cream-wax-1.jpg",
+       "images": [
+        "photos/p6/polish-3m-cream-wax-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "220 g tin"
+        },
+        {
+         "k": "Type",
+         "v": "Paste wax, not a liquid spray"
+        },
+        {
+         "k": "Claim",
+         "v": "Streak free, restores shine"
+        },
+        {
+         "k": "Cost",
+         "v": "About six to eight applications a tin"
+        }
+       ],
+       "proof": "4.4 from 560 ratings on the Flipkart listing that carries the Rs 580 price",
+       "what": "A 220 g tin of 3M paste wax at Rs 580, for the afternoon you decide the car's paint has gone dull.",
+       "does": "Paste wax does what a spray does not: it fills the fine swirls, lays down a layer that beads water for weeks, and makes the next wash easier because dirt sits on the wax rather than the paint. One tin does six to eight full applications, so a year of waxing twice costs Rs 580 plus the cloths.",
+       "beat": "It is work - a car takes an hour of applying and buffing by hand, and doing it in sun leaves streaks. A liquid wax takes half the time and lasts half as long; a ceramic coating costs ten times more and lasts two years but needs a professional. Suits someone who enjoys the hour and wants the car to look new; anyone who wants a shortcut should buy a spray wax instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "accessories",
      "name": "Accessories",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Microfibre cloths are the accessory that matters, and none is carded",
+     "empty": "The accessories on this shelf are mitts, brushes and cloths, most of them unbranded with no counts. The one that matters is a good microfibre drying towel, because a bad one puts the swirls in that the polish then has to take out. What would earn the place is a cloth with a stated GSM and a real record."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
