@@ -1,602 +1,649 @@
 {
-  "name": "Health and wellness",
-  "categories": [
+ "name": "Health and wellness",
+ "categories": [
+  {
+   "slug": "supplements",
+   "name": "Supplements",
+   "kind": "specialist",
+   "gate": "An active at a dose that does something, from a maker who will show you the test.",
+   "branches": [
     {
-      "slug": "supplements",
-      "name": "Supplements",
-      "kind": "specialist",
-      "gate": "An active at a dose that does something, from a maker who will show you the test.",
-      "branches": [
+     "slug": "multivitamins",
+     "name": "Multivitamins",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "MuscleBlaze",
+       "name": "MB-Vite Daily Multivitamin, 30 tablets",
+       "price": 359,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 76631,
+       "url": "https://www.flipkart.com/muscleblaze-multivitamin-immunity-boosters-digestive-enzymes-100-rda-vitamin-c/p/itmf76931a396842",
+       "image": "photos/p2/multivit-muscleblaze-1.jpg",
+       "images": [
+        "photos/p2/multivit-muscleblaze-1.jpg"
+       ],
+       "specs": [
         {
-          "slug": "multivitamins",
-          "name": "Multivitamins",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "MuscleBlaze",
-              "name": "MB-Vite Daily Multivitamin, 30 tablets",
-              "price": 359,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 76631,
-              "url": "https://www.flipkart.com/muscleblaze-multivitamin-immunity-boosters-digestive-enzymes-100-rda-vitamin-c/p/itmf76931a396842",
-              "image": "photos/p2/multivit-muscleblaze-1.jpg",
-              "images": [
-                "photos/p2/multivit-muscleblaze-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Count",
-                  "v": "30 tablets"
-                },
-                {
-                  "k": "Coverage",
-                  "v": "Vitamins and minerals at 100% RDA"
-                },
-                {
-                  "k": "Extras",
-                  "v": "Digestive enzymes"
-                }
-              ],
-              "proof": "4.3 with 76,631 ratings on the Flipkart listing that carries the price, Rs 359 for 30 tablets",
-              "what": "A daily multivitamin tablet with the vitamins and minerals at 100% RDA, plus digestive enzymes so it does not sit badly. Thirty tablets is a month.",
-              "does": "It covers the gaps a normal Indian diet leaves - vitamin D, B12, zinc - without megadoses that do nothing but make expensive urine. The enzymes are the practical addition: most people who stop a multivitamin stop because it upset their stomach.",
-              "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin covers the gaps, it does not correct a deficiency. Cost to own: about Rs 360 a month, roughly Rs 4,300 a year, and there is nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
-              "checked": "2026-12-28"
-            },
-            {
-              "brand": "Revital H",
-              "name": "Women Complete Multivitamin with Natural Ginseng, 30 capsules",
-              "price": 337,
-              "store": "Flipkart",
-              "rating": 4.4,
-              "ratings": 35051,
-              "url": "https://www.flipkart.com/revital-h-women-23-nutrients-vitamin-b12-folic-acid-calcium-ginseng-clinically-proven/p/itm1dbe985a1d5e2",
-              "image": "photos/p2/multivit-revital-1.jpg",
-              "images": [
-                "photos/p2/multivit-revital-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Count",
-                  "v": "30 capsules"
-                },
-                {
-                  "k": "Nutrients",
-                  "v": "23, including B12, folic acid, calcium"
-                },
-                {
-                  "k": "Extra",
-                  "v": "Ginseng"
-                }
-              ],
-              "proof": "4.4 with 35,051 ratings on the Flipkart listing that carries the price, Rs 337 for 30 capsules",
-              "what": "The pharmacy-shelf multivitamin, in its women's formula: 23 nutrients including B12, folic acid and calcium, with ginseng for the energy claim on the pack.",
-              "does": "It is the one here with clinical trials behind the formula rather than only a label, and it is the one a doctor is least likely to raise an eyebrow at. The calcium and folic acid matter for women in a way a generic sports multivitamin does not cover.",
-              "beat": "It wins on provenance and on the specific nutrients women are usually short of - calcium and folate at a real dose, not a token one. Where it loses is on the ginseng, which is a stimulant claim rather than a nutrient, and on price per nutrient against the MuscleBlaze tablet. Cost to own is the same Rs 340 a month, about Rs 4,000 a year. Suits a woman who wants one capsule from a brand with trial data; a man should take the men's Revital or the MuscleBlaze instead of this one.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "Count",
+         "v": "30 tablets"
         },
         {
-          "slug": "omega-3",
-          "name": "Omega-3",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "MuscleBlaze",
-              "name": "Omega 3 Fish Oil 1000 mg, 180 mg EPA and 120 mg DHA",
-              "price": 429,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 84337,
-              "url": "https://www.flipkart.com/muscleblaze-omega-3-fish-oil-1000-mg-180-epa-120-dha/p/itm543c5ad2d110d",
-              "image": "photos/p2/omega-muscleblaze-1.jpg",
-              "images": [
-                "photos/p2/omega-muscleblaze-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Fish oil",
-                  "v": "1000 mg"
-                },
-                {
-                  "k": "EPA",
-                  "v": "180 mg"
-                },
-                {
-                  "k": "DHA",
-                  "v": "120 mg"
-                }
-              ],
-              "proof": "4.3 with 84,337 ratings on the Flipkart listing that carries the price, Rs 429 for 60 softgels",
-              "what": "A fish oil capsule with 1,000 mg of oil carrying 180 mg EPA and 120 mg DHA. That ratio matters more than the headline 1,000 mg, which is mostly the oil the actives sit in.",
-              "does": "It gives a standard daily dose of the two omega-3 fats, which is what the evidence is for - triglycerides, and a small effect on blood pressure. It is the cheapest way to take them without eating oily fish twice a week.",
-              "beat": "It wins on the numbers being on the label: 180 and 120 mg are declared per capsule, so you know the dose, and 84,337 ratings at 4.3 back the batch consistency. Where it loses is potency per capsule against a concentrated omega-3, where 500 mg of EPA and DHA fits in one softgel instead of two, and to Tata 1mg's brand if you would rather buy from a pharmacy label. Cost to own: one capsule a day, so a 60-count bottle is two months, about Rs 2,600 a year. Suits anyone told to take omega-3; if a doctor wants a high dose for triglycerides, a concentrated prescription product is the right route.",
-              "checked": "2026-12-28"
-            },
-            {
-              "brand": "Tata 1mg",
-              "name": "Fish Oil Omega 3 Softgel Capsules, 60",
-              "price": 345,
-              "store": "Flipkart",
-              "rating": 4.4,
-              "ratings": 23612,
-              "url": "https://www.flipkart.com/tata-1mg-fish-oil-capsules-hearth-bone-health/p/itm3f7d09be96a1a",
-              "image": "photos/p2/omega-1mg-1.jpg",
-              "images": [
-                "photos/p2/omega-1mg-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Count",
-                  "v": "60 softgels"
-                },
-                {
-                  "k": "Type",
-                  "v": "Fish oil, 1,000 mg"
-                },
-                {
-                  "k": "Brand",
-                  "v": "Tata 1mg"
-                }
-              ],
-              "proof": "4.4 with 23,612 ratings on the Flipkart listing that carries the price, Rs 345 for 60 softgels",
-              "what": "Tata 1mg's own fish oil, the pharmacy chain's label rather than a sports-nutrition one, in a 60-count bottle.",
-              "does": "It does the same job as the MuscleBlaze capsule - a daily omega-3 dose - from a company whose business is dispensing medicines, which is a reasonable thing to want from a supplement.",
-              "beat": "It wins on trust and on price: the highest score in the branch at 4.4, 23,612 ratings, and a rupee or two cheaper per capsule than the MuscleBlaze bottle. Where it loses is disclosure - the EPA and DHA numbers are not as prominent as MuscleBlaze's, so you have to read the pack to know the dose - and the bottle is smaller. Cost to own: about Rs 345 for two months, roughly Rs 2,000 a year. Suits someone who wants a pharmacy brand and does not care about the sports-nutrition shelf; if you are counting EPA and DHA grams, take the MuscleBlaze.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "Coverage",
+         "v": "Vitamins and minerals at 100% RDA"
         },
         {
-          "slug": "vitamin-d",
-          "name": "Vitamin D",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "hk vitals",
-              "name": "Vitamin D3 + K2 (MK-7) 600 IU, 60 capsules",
-              "price": 389,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 12003,
-              "url": "https://www.flipkart.com/hk-vitals-vitamin-d3-k2-mk-7-600-iu-higher-absorption-bone-joints-immunity/p/itm71a743335bd6e",
-              "image": "photos/p2/vitd-hkvitals-1.jpg",
-              "images": [
-                "photos/p2/vitd-hkvitals-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "D3",
-                  "v": "600 IU"
-                },
-                {
-                  "k": "K2",
-                  "v": "MK-7 form"
-                },
-                {
-                  "k": "Count",
-                  "v": "60 capsules"
-                }
-              ],
-              "proof": "4.3 with 12,003 ratings on the Flipkart listing that carries the price, Rs 389 for 60 capsules",
-              "what": "A daily vitamin D3 capsule paired with vitamin K2 in the MK-7 form, 600 IU of D3 each.",
-              "does": "It keeps vitamin D topped up day to day, and the K2 is there because D3 raises calcium absorption - K2 is supposed to steer that calcium into bone rather than artery. It is a maintenance dose, not a correction dose.",
-              "beat": "It wins on the pairing and on the form: MK-7 is the K2 with the better half-life, and most cheap D3 tablets leave K2 out entirely. Where it loses is strength - 600 IU is a maintenance dose, and anyone with a diagnosed deficiency needs 60,000 IU a week under a doctor, which this cannot do - and it is the smallest review base in the branch. Cost to own: one capsule a day, about Rs 2,300 a year. Suits someone whose levels are already fine and who wants to stay there; if you have not had a test, get one before buying any of these.",
-              "checked": "2026-12-28"
-            }
-          ]
-        },
-        {
-          "slug": "protein",
-          "name": "Protein",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Optimum Nutrition",
-              "name": "Gold Standard 100% Whey Protein, 1.5 kg",
-              "price": 6399,
-              "store": "Flipkart",
-              "rating": 4.2,
-              "ratings": 91228,
-              "url": "https://www.flipkart.com/optimum-nutrition-gold-standard-100-whey-protein/p/itm783c2381f95a8",
-              "image": "photos/p2/protein-on-gold-1.jpg",
-              "images": [
-                "photos/p2/protein-on-gold-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Protein",
-                  "v": "24 g per scoop"
-                },
-                {
-                  "k": "Size",
-                  "v": "1.5 kg"
-                },
-                {
-                  "k": "Type",
-                  "v": "Whey isolate and concentrate blend"
-                }
-              ],
-              "proof": "4.2 with 91,228 ratings on the Flipkart listing that carries the price, Rs 6,399 for 1.5 kg",
-              "what": "The default whey: a blend of isolate, concentrate and peptides at 24 g of protein a scoop, in the 1.5 kg tub. It is the tub a gym has been selling for twenty years, which is the point of it.",
-              "does": "It delivers protein at a cost per gram that is hard to beat from real food in India, and it does it with a label that has been independently assayed for years rather than a claim printed on the side. For anyone training seriously, that consistency is the whole product.",
-              "beat": "It wins on verification: Optimum's batches are tested for banned substances and for protein content, and 91,228 ratings at 4.2 mean the tubs that arrive are what the label says. Where it loses is price against the Indian brands - the AS-IT-IS tub below costs less than half per kilo - and the 1.5 kg size is a commitment if you have never used whey before. Cost to own: a 1.5 kg tub is roughly 45 to 50 scoops, so about Rs 130-140 a scoop, and it is a monthly bill if you train five days a week. Suits someone who trains hard and wants a tested product; a beginner, or anyone who just needs protein cheaply, should start with a smaller tub of an Indian brand.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "Extras",
+         "v": "Digestive enzymes"
         }
-      ],
-      "blurb": "4 branches, four answered. Each one states what gets in."
+       ],
+       "proof": "4.3 with 76,631 ratings on the Flipkart listing that carries the price, Rs 359 for 30 tablets",
+       "what": "A daily multivitamin tablet with the vitamins and minerals at 100% RDA, plus digestive enzymes so it does not sit badly. Thirty tablets is a month.",
+       "does": "It covers the gaps a normal Indian diet leaves - vitamin D, B12, zinc - without megadoses that do nothing but make expensive urine. The enzymes are the practical addition: most people who stop a multivitamin stop because it upset their stomach.",
+       "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin covers the gaps, it does not correct a deficiency. Cost to own: about Rs 360 a month, roughly Rs 4,300 a year, and there is nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Revital H",
+       "name": "Women Complete Multivitamin with Natural Ginseng, 30 capsules",
+       "price": 337,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 35051,
+       "url": "https://www.flipkart.com/revital-h-women-23-nutrients-vitamin-b12-folic-acid-calcium-ginseng-clinically-proven/p/itm1dbe985a1d5e2",
+       "image": "photos/p2/multivit-revital-1.jpg",
+       "images": [
+        "photos/p2/multivit-revital-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Count",
+         "v": "30 capsules"
+        },
+        {
+         "k": "Nutrients",
+         "v": "23, including B12, folic acid, calcium"
+        },
+        {
+         "k": "Extra",
+         "v": "Ginseng"
+        }
+       ],
+       "proof": "4.4 with 35,051 ratings on the Flipkart listing that carries the price, Rs 337 for 30 capsules",
+       "what": "The pharmacy-shelf multivitamin, in its women's formula: 23 nutrients including B12, folic acid and calcium, with ginseng for the energy claim on the pack.",
+       "does": "It is the one here with clinical trials behind the formula rather than only a label, and it is the one a doctor is least likely to raise an eyebrow at. The calcium and folic acid matter for women in a way a generic sports multivitamin does not cover.",
+       "beat": "It wins on provenance and on the specific nutrients women are usually short of - calcium and folate at a real dose, not a token one. Where it loses is on the ginseng, which is a stimulant claim rather than a nutrient, and on price per nutrient against the MuscleBlaze tablet. Cost to own is the same Rs 340 a month, about Rs 4,000 a year. Suits a woman who wants one capsule from a brand with trial data; a man should take the men's Revital or the MuscleBlaze instead of this one.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
-      "slug": "first-aid",
-      "name": "First aid",
-      "kind": "mainstream",
-      "gate": "The things you reach for in the first five minutes, complete and in date.",
-      "branches": [
+     "slug": "omega-3",
+     "name": "Omega-3",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "MuscleBlaze",
+       "name": "Omega 3 Fish Oil 1000 mg, 180 mg EPA and 120 mg DHA",
+       "price": 429,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 84337,
+       "url": "https://www.flipkart.com/muscleblaze-omega-3-fish-oil-1000-mg-180-epa-120-dha/p/itm543c5ad2d110d",
+       "image": "photos/p2/omega-muscleblaze-1.jpg",
+       "images": [
+        "photos/p2/omega-muscleblaze-1.jpg"
+       ],
+       "specs": [
         {
-          "slug": "kits",
-          "name": "Kits",
-          "gate": "",
-          "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
-          "emptyHead": "Nothing worth a card yet"
+         "k": "Fish oil",
+         "v": "1000 mg"
         },
         {
-          "slug": "bandages",
-          "name": "Bandages",
-          "gate": "",
-          "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.",
-          "emptyHead": "Nothing worth a card yet"
+         "k": "EPA",
+         "v": "180 mg"
         },
         {
-          "slug": "antiseptics",
-          "name": "Antiseptics",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Dettol",
-              "name": "Antiseptic Liquid, 1.3 L",
-              "price": 537,
-              "store": "Flipkart",
-              "rating": 4.5,
-              "ratings": 121351,
-              "url": "https://www.flipkart.com/dettol-first-aid-personal-hygiene-surface-cleaner-liquid-detergent-handwash-phenyl-antiseptic/p/itm88c27e96a4c6a",
-              "image": "photos/p2/antiseptic-dettol-1.jpg",
-              "images": [
-                "photos/p2/antiseptic-dettol-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Size",
-                  "v": "1.3 L"
-                },
-                {
-                  "k": "Type",
-                  "v": "Chloroxylenol antiseptic"
-                },
-                {
-                  "k": "Use",
-                  "v": "Cuts, bites, surface, laundry"
-                }
-              ],
-              "proof": "4.5 with 1,21,351 ratings on the Flipkart listing that carries the price, Rs 537 for 1.3 L",
-              "what": "The brown bottle every Indian house already has: a chloroxylenol antiseptic for cleaning a cut, a bite or a surface, sold here in the 1.3 litre size.",
-              "does": "It disinfects. Diluted, it is what you put on a graze before a plaster, and it is the same liquid for the bathroom floor and the laundry, which is why one bottle covers the whole house instead of a shelf of single-purpose sprays.",
-              "beat": "It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.",
-              "checked": "2026-12-28"
-            }
-          ]
-        },
-        {
-          "slug": "instant-ice",
-          "name": "Instant ice",
-          "gate": "",
-          "emptyHead": "Waiting on a clean photograph",
-          "empty": "The Crescent 9 inch ice bag is the one worth having: 4.2 with 1,646 ratings at Rs 158 on Flipkart. It has no clean frame. The primary image floats the bag under a composited shower of ice cubes, and the rest of the gallery is a Cold Use / Hot Use how-to panel. What is wanted is one plain photograph of the bag itself, closed, on a white ground, with nothing added around it."
+         "k": "DHA",
+         "v": "120 mg"
         }
-      ],
-      "blurb": "4 branches, four answered. Each one states what gets in."
+       ],
+       "proof": "4.3 with 84,337 ratings on the Flipkart listing that carries the price, Rs 429 for 60 softgels",
+       "what": "A fish oil capsule with 1,000 mg of oil carrying 180 mg EPA and 120 mg DHA. That ratio matters more than the headline 1,000 mg, which is mostly the oil the actives sit in.",
+       "does": "It gives a standard daily dose of the two omega-3 fats, which is what the evidence is for - triglycerides, and a small effect on blood pressure. It is the cheapest way to take them without eating oily fish twice a week.",
+       "beat": "It wins on the numbers being on the label: 180 and 120 mg are declared per capsule, so you know the dose, and 84,337 ratings at 4.3 back the batch consistency. Where it loses is potency per capsule against a concentrated omega-3, where 500 mg of EPA and DHA fits in one softgel instead of two, and to Tata 1mg's brand if you would rather buy from a pharmacy label. Cost to own: one capsule a day, so a 60-count bottle is two months, about Rs 2,600 a year. Suits anyone told to take omega-3; if a doctor wants a high dose for triglycerides, a concentrated prescription product is the right route.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Tata 1mg",
+       "name": "Fish Oil Omega 3 Softgel Capsules, 60",
+       "price": 345,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 23612,
+       "url": "https://www.flipkart.com/tata-1mg-fish-oil-capsules-hearth-bone-health/p/itm3f7d09be96a1a",
+       "image": "photos/p2/omega-1mg-1.jpg",
+       "images": [
+        "photos/p2/omega-1mg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Count",
+         "v": "60 softgels"
+        },
+        {
+         "k": "Type",
+         "v": "Fish oil, 1,000 mg"
+        },
+        {
+         "k": "Brand",
+         "v": "Tata 1mg"
+        }
+       ],
+       "proof": "4.4 with 23,612 ratings on the Flipkart listing that carries the price, Rs 345 for 60 softgels",
+       "what": "Tata 1mg's own fish oil, the pharmacy chain's label rather than a sports-nutrition one, in a 60-count bottle.",
+       "does": "It does the same job as the MuscleBlaze capsule - a daily omega-3 dose - from a company whose business is dispensing medicines, which is a reasonable thing to want from a supplement.",
+       "beat": "It wins on trust and on price: the highest score in the branch at 4.4, 23,612 ratings, and a rupee or two cheaper per capsule than the MuscleBlaze bottle. Where it loses is disclosure - the EPA and DHA numbers are not as prominent as MuscleBlaze's, so you have to read the pack to know the dose - and the bottle is smaller. Cost to own: about Rs 345 for two months, roughly Rs 2,000 a year. Suits someone who wants a pharmacy brand and does not care about the sports-nutrition shelf; if you are counting EPA and DHA grams, take the MuscleBlaze.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
-      "slug": "pain-relief",
-      "name": "Pain relief",
-      "kind": "mainstream",
-      "gate": "Something that eases the pain without a claim it cannot back.",
-      "branches": [
+     "slug": "vitamin-d",
+     "name": "Vitamin D",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "hk vitals",
+       "name": "Vitamin D3 + K2 (MK-7) 600 IU, 60 capsules",
+       "price": 389,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 12003,
+       "url": "https://www.flipkart.com/hk-vitals-vitamin-d3-k2-mk-7-600-iu-higher-absorption-bone-joints-immunity/p/itm71a743335bd6e",
+       "image": "photos/p2/vitd-hkvitals-1.jpg",
+       "images": [
+        "photos/p2/vitd-hkvitals-1.jpg"
+       ],
+       "specs": [
         {
-          "slug": "topical-gels",
-          "name": "Topical gels",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Moov",
-              "name": "Fast Pain Relief Cream, pack of 2",
-              "price": 326,
-              "store": "Flipkart",
-              "rating": 4.4,
-              "ratings": 7125,
-              "url": "https://www.flipkart.com/moov-fast-pain-relief-body-joints-ortho-like-medicine-ointment-balm-men-women-spray/p/itm4cc83f87d628f",
-              "image": "photos/p2/gel-moov-1.jpg",
-              "images": [
-                "photos/p2/gel-moov-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Topical rub"
-                },
-                {
-                  "k": "Pack",
-                  "v": "2 tubes"
-                },
-                {
-                  "k": "Use",
-                  "v": "Back, joints, muscle"
-                }
-              ],
-              "proof": "4.4 with 7,125 ratings on the Flipkart listing that carries the price, Rs 326 for two tubes",
-              "what": "A warming rub for backs, joints and muscles, sold as two tubes. It is the household standard for a sore back after a day of lifting rather than a treatment for a joint.",
-              "does": "It works on the surface: the rub warms and distracts the nerve endings over the muscle, which is why a stiff back feels looser within minutes and why nothing underneath actually changes. For the ordinary Sunday-morning back that is enough.",
-              "beat": "It wins on price per tube and on having the review base to trust - 7,125 ratings at 4.4 against Volini's 1,225 for the gel. Where it loses is to a diclofenac gel if there is real inflammation: a rub masks it, an anti-inflammatory gel treats it, and neither is a substitute for getting a bad back looked at. Cost to own is trivial - a tube lasts months and nothing expires quickly - but it is a repeat purchase for anyone using it daily. Suits a stiff back or a bruise; for a joint that is hot and swollen, take the Volini instead.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "D3",
+         "v": "600 IU"
         },
         {
-          "slug": "sprays",
-          "name": "Sprays",
-          "gate": "",
-          "picks": [],
-          "head": "Nothing worth a card yet",
-          "note": "The Volini listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
+         "k": "K2",
+         "v": "MK-7 form"
         },
         {
-          "slug": "heat-and-cold-packs",
-          "name": "Heat and cold packs",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "CRETO",
-              "name": "Electric Gel Heating Pad, 1 L",
-              "price": 200,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 39715,
-              "url": "https://www.flipkart.com/creto-heating-pad-gel-full-body-pain-reliever-electric-1-l-hot-water-bag/p/itm2606185731806",
-              "image": "photos/p2/heatpad-creto-1.jpg",
-              "images": [
-                "photos/p2/heatpad-creto-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Electric gel pad"
-                },
-                {
-                  "k": "Capacity",
-                  "v": "1 L"
-                },
-                {
-                  "k": "Power",
-                  "v": "Mains, with cord"
-                }
-              ],
-              "proof": "4.3 with 39,715 ratings on the Flipkart listing that carries the price, Rs 200",
-              "what": "A gel pad that heats from the mains and holds warmth, rather than a rubber bottle filled from a kettle.",
-              "does": "It gives steady, dry heat over a broad area - a lower back, a shoulder, period cramps - and it keeps its temperature far longer than a hot water bottle that cools in twenty minutes. There is no boiling water to carry, which is the part that burns people.",
-              "beat": "It wins on safety and on staying warm: no kettle, no spill, and the gel holds heat across a whole back instead of one spot. Where it loses is that it needs a socket while it heats, so it is not the thing you take to a hotel or use on a sofa far from a plug, and the fabric cover is what wears first. Cost to own is a few units of electricity per use, nothing consumable, and the pad lasts years if the cover is kept clean. Suits a bad back or period pain at home; for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
-              "checked": "2026-12-28"
-            }
-          ]
-        },
-        {
-          "slug": "supports",
-          "name": "Supports",
-          "gate": "",
-          "emptyHead": "Waiting on a clean photograph",
-          "empty": "The Tynor Lumbo Sacral Belt is the one worth having: 4.2 with 7,961 ratings, Rs 941 for the medium and Rs 1,056 for the large, on Flipkart. It has no clean frame. The listing photographs it worn on a torso, which hides the shape of the belt and the strapping, and the Nivia knee support at 4.2 with 5,024 is shown only as a drawn illustration rather than a photograph. What is wanted is the belt laid flat on a white ground, front and back, so the panel and the straps can be seen."
+         "k": "Count",
+         "v": "60 capsules"
         }
-      ],
-      "blurb": "4 branches, four answered. Each one states what gets in."
+       ],
+       "proof": "4.3 with 12,003 ratings on the Flipkart listing that carries the price, Rs 389 for 60 capsules",
+       "what": "A daily vitamin D3 capsule paired with vitamin K2 in the MK-7 form, 600 IU of D3 each.",
+       "does": "It keeps vitamin D topped up day to day, and the K2 is there because D3 raises calcium absorption - K2 is supposed to steer that calcium into bone rather than artery. It is a maintenance dose, not a correction dose.",
+       "beat": "It wins on the pairing and on the form: MK-7 is the K2 with the better half-life, and most cheap D3 tablets leave K2 out entirely. Where it loses is strength - 600 IU is a maintenance dose, and anyone with a diagnosed deficiency needs 60,000 IU a week under a doctor, which this cannot do - and it is the smallest review base in the branch. Cost to own: one capsule a day, about Rs 2,300 a year. Suits someone whose levels are already fine and who wants to stay there; if you have not had a test, get one before buying any of these.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
-      "slug": "home-diagnostics",
-      "name": "Home diagnostics",
-      "kind": "specialist",
-      "gate": "A reading you can trust, on a device that survives daily use.",
-      "branches": [
+     "slug": "protein",
+     "name": "Protein",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Optimum Nutrition",
+       "name": "Gold Standard 100% Whey Protein, 1.5 kg",
+       "price": 6399,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 91228,
+       "url": "https://www.flipkart.com/optimum-nutrition-gold-standard-100-whey-protein/p/itm783c2381f95a8",
+       "image": "photos/p2/protein-on-gold-1.jpg",
+       "images": [
+        "photos/p2/protein-on-gold-1.jpg"
+       ],
+       "specs": [
         {
-          "slug": "bp-monitors",
-          "name": "BP monitors",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Omron",
-              "name": "HEM-7124 Upper Arm Blood Pressure Monitor",
-              "price": 1670,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 67625,
-              "url": "https://www.flipkart.com/omron-hem-7124-fully-automatic-digital-blood-pressure-intellisense-technology-bp-monitor/p/itmeh7sqdjzuuw9h",
-              "image": "photos/p2/bp-omron-7124-1.jpg",
-              "images": [
-                "photos/p2/bp-omron-7124-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Upper arm, automatic"
-                },
-                {
-                  "k": "Model",
-                  "v": "HEM-7124 (IN)"
-                },
-                {
-                  "k": "Maker RRP",
-                  "v": "Rs 2,166"
-                }
-              ],
-              "proof": "4.3 with 67,625 ratings on the Flipkart listing that carries the price, Rs 1,670; HEM-7124 confirmed on omronhealthcare-ap.com at a Rs 2,166 list price",
-              "what": "Omron's standard upper-arm monitor, model HEM-7124, sold with the cuff in the box. It measures on the upper arm, which is the site clinical practice uses, rather than at the wrist.",
-              "does": "It is the one most people should buy. IntelliSense inflates only to the pressure the reading needs instead of squeezing to a fixed high point, so it is easier to sit through, and a hypertension indicator flags a reading in the high range instead of leaving you to interpret the numbers. There is nothing to configure: one button, one reading.",
-              "beat": "It wins on the two things that decide whether a home monitor is any use - a big review base behind its accuracy, 67,625 ratings at 4.3, and the lowest price of the three here at Rs 1,670 against a Rs 2,166 maker list. Where it loses is memory: it holds the reading on screen but not a history, so if you need a month of readings to show a doctor, the Bluetooth model is the one above. Cost to own is close to nothing: four AA cells about once a year, no strips, no filters, and the cuff is the only part that wears. Suits one person taking a reading a few times a week; a household tracking two people, or anyone whose doctor wants a log, should take the 7140T1.",
-              "checked": "2026-12-28"
-            },
-            {
-              "brand": "Omron",
-              "name": "HEM-7120 Automatic Blood Pressure Monitor",
-              "price": 1898,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 50649,
-              "url": "https://www.flipkart.com/omron-hem-7120-digital-blood-pressure-monitor-intellisense-technology-bp/p/itmdp9zepnkg5mpj",
-              "image": "photos/p2/bp-omron-7120-1.jpg",
-              "images": [
-                "photos/p2/bp-omron-7120-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Upper arm, automatic"
-                },
-                {
-                  "k": "Model",
-                  "v": "HEM-7120"
-                },
-                {
-                  "k": "Maker RRP",
-                  "v": "Rs 2,334"
-                }
-              ],
-              "proof": "4.3 with 50,649 ratings on the Flipkart listing that carries the price, Rs 1,898; HEM-7120 confirmed on omronhealthcare-ap.com at a Rs 2,334 list price",
-              "what": "The next step up Omron's standard line, model HEM-7120, with the same upper-arm measurement and the same one-button operation.",
-              "does": "It adds the checks that stop a wrong reading before you believe it. A cuff wrapping guide tells you when the cuff is sitting badly, body movement detection warns that you moved, and an irregular heartbeat indicator flags an uneven rhythm. For a first-time user, or a parent who will not read an instruction book, that is worth more than any extra feature.",
-              "beat": "It wins on guidance: the cuff guide and movement detection catch the two mistakes that produce a wrong number at home. Where it loses is price against the 7124, roughly Rs 230 more for those guides and no more accuracy, and it still keeps no history. Cost to own is the same as the 7124 - batteries once a year, nothing consumable. Suits a first-time user or an older parent; if you already know how to sit and wrap a cuff, the 7124 does the same job for less.",
-              "checked": "2026-12-28"
-            },
-            {
-              "brand": "Omron",
-              "name": "HEM-7140T1 Bluetooth Blood Pressure Monitor",
-              "price": 1869,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 7158,
-              "url": "https://www.flipkart.com/omron-hem-7140t1-bluetooth-blood-pressure-monitor-cuff-wrapping-guide-bp/p/itmd1bae6ad8983f",
-              "image": "photos/p2/bp-omron-7140t1-1.jpg",
-              "images": [
-                "photos/p2/bp-omron-7140t1-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Upper arm, automatic"
-                },
-                {
-                  "k": "Model",
-                  "v": "HEM-7140T1"
-                },
-                {
-                  "k": "Link",
-                  "v": "Bluetooth to the Omron app"
-                }
-              ],
-              "proof": "4.3 with 7,158 ratings on the Flipkart listing that carries the price, Rs 1,869; HEM-7140T1 confirmed on omronhealthcare-ap.com",
-              "what": "The same upper-arm measurement with Bluetooth, model HEM-7140T1, so every reading goes into Omron's app instead of onto a scrap of paper.",
-              "does": "It keeps the history. Readings sync to the phone, which means a month of morning and evening numbers you can hand a doctor, and two people can be tracked separately. It also carries the cuff wrapping guide and the hypertension indicator.",
-              "beat": "It wins on the one thing the cheaper two cannot do: a record. Where it loses is price and simplicity - it is the most expensive of the three and it depends on an app that has to keep working, so a phone-averse user gets nothing from it. Cost to own is the same batteries plus a phone that stays paired; nothing expires. Suits anyone whose doctor asked for a log, or a household where two people both need tracking; a single occasional reading is better served by the 7124.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "Protein",
+         "v": "24 g per scoop"
         },
         {
-          "slug": "glucometers",
-          "name": "Glucometers",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Dr. Morepen",
-              "name": "Gluco One BG-03 Glucometer Kit with 50 Strips",
-              "price": 828,
-              "store": "Flipkart",
-              "rating": 4.2,
-              "ratings": 66632,
-              "url": "https://www.flipkart.com/dr-morepen-bg03-50-strips-combo-kit-glucometer/p/itm43c4f390865cf",
-              "image": "photos/p2/glucometer-morepen-bg03-1.jpg",
-              "images": [
-                "photos/p2/glucometer-morepen-bg03-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Model",
-                  "v": "BG-03"
-                },
-                {
-                  "k": "Kit",
-                  "v": "Meter, 50 strips, lancing device"
-                },
-                {
-                  "k": "Sample",
-                  "v": "0.6 microlitre"
-                }
-              ],
-              "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 828 for the kit with 50 strips",
-              "what": "A blood glucose meter sold as a starter kit: the BG-03 meter, 50 strips, a lancing device and lancets. It reads a finger-prick drop and gives a number in seconds.",
-              "does": "It is the cheap, reliable way to know what a meal did to your sugar. It needs a small drop rather than a smeared one, it codes itself so there is no matching step to get wrong, and it keeps the last readings so you can see a pattern rather than a single number.",
-              "beat": "It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 828, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.",
-              "checked": "2026-12-28"
-            }
-          ]
+         "k": "Size",
+         "v": "1.5 kg"
         },
         {
-          "slug": "thermometers",
-          "name": "Thermometers",
-          "gate": "",
-          "picks": [
-            {
-              "brand": "Dr Trust",
-              "name": "DT-025 Waterproof Flexible Tip Digital Thermometer (model 604)",
-              "price": 300,
-              "store": "Flipkart",
-              "rating": 4.2,
-              "ratings": 48707,
-              "url": "https://www.flipkart.com/trust-dt-025-waterproof-flexible-tip-digital-model-no-604-thermometer/p/itmema4t6kkzdzdm",
-              "image": "photos/p2/thermometer-drtrust-dt025-1.jpg",
-              "images": [
-                "photos/p2/thermometer-drtrust-dt025-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Model",
-                  "v": "DT-025 (604)"
-                },
-                {
-                  "k": "Tip",
-                  "v": "Flexible, waterproof"
-                },
-                {
-                  "k": "Type",
-                  "v": "Digital, under the tongue"
-                }
-              ],
-              "proof": "4.2 with 48,707 ratings on the Flipkart listing that carries the price, Rs 300",
-              "what": "A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.",
-              "does": "It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.",
-              "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
-              "checked": "2026-12-28"
-            }
-          ]
-        },
-        {
-          "slug": "pulse-oximeters",
-          "name": "Pulse oximeters",
-          "gate": "",
-          "emptyHead": "Waiting on a clean photograph",
-          "empty": "Three are worth having: Dr Trust Signature Series at 4.4 with 20,213 ratings and Rs 1,599, Dr Trust Professional Series at 4.4 with 11,253 and Rs 1,699, and BPL SmartOxy at 4.4 with 4,214 and Rs 1,449, all on Flipkart. None has a clean frame. Every Dr Trust frame carries a printed celebrity signature across the image and the BPL one shows a hand wearing the device with a badge on the thumb. What is wanted is the device alone, screen lit, on a white ground, with nothing printed on the image and no hand in the frame."
+         "k": "Type",
+         "v": "Whey isolate and concentrate blend"
         }
-      ],
-      "blurb": "4 branches, four answered. Each one states what gets in."
+       ],
+       "proof": "4.2 with 91,228 ratings on the Flipkart listing that carries the price, Rs 6,399 for 1.5 kg",
+       "what": "The default whey: a blend of isolate, concentrate and peptides at 24 g of protein a scoop, in the 1.5 kg tub. It is the tub a gym has been selling for twenty years, which is the point of it.",
+       "does": "It delivers protein at a cost per gram that is hard to beat from real food in India, and it does it with a label that has been independently assayed for years rather than a claim printed on the side. For anyone training seriously, that consistency is the whole product.",
+       "beat": "It wins on verification: Optimum's batches are tested for banned substances and for protein content, and 91,228 ratings at 4.2 mean the tubs that arrive are what the label says. Where it loses is price against the Indian brands - the AS-IT-IS tub below costs less than half per kilo - and the 1.5 kg size is a commitment if you have never used whey before. Cost to own: a 1.5 kg tub is roughly 45 to 50 scoops, so about Rs 130-140 a scoop, and it is a monthly bill if you train five days a week. Suits someone who trains hard and wants a tested product; a beginner, or anyone who just needs protein cheaply, should start with a smaller tub of an Indian brand.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     }
-  ]
+   ],
+   "blurb": "4 branches, four answered. Each one states what gets in."
+  },
+  {
+   "slug": "first-aid",
+   "name": "First aid",
+   "kind": "mainstream",
+   "gate": "The things you reach for in the first five minutes, complete and in date.",
+   "branches": [
+    {
+     "slug": "kits",
+     "name": "Kits",
+     "gate": "",
+     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
+     "emptyHead": "Nothing worth a card yet"
+    },
+    {
+     "slug": "bandages",
+     "name": "Bandages",
+     "gate": "",
+     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.",
+     "emptyHead": "Nothing worth a card yet"
+    },
+    {
+     "slug": "antiseptics",
+     "name": "Antiseptics",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Dettol",
+       "name": "Antiseptic Liquid, 1.3 L",
+       "price": 537,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 121351,
+       "url": "https://www.flipkart.com/dettol-first-aid-personal-hygiene-surface-cleaner-liquid-detergent-handwash-phenyl-antiseptic/p/itm88c27e96a4c6a",
+       "image": "photos/p2/antiseptic-dettol-1.jpg",
+       "images": [
+        "photos/p2/antiseptic-dettol-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "1.3 L"
+        },
+        {
+         "k": "Type",
+         "v": "Chloroxylenol antiseptic"
+        },
+        {
+         "k": "Use",
+         "v": "Cuts, bites, surface, laundry"
+        }
+       ],
+       "proof": "4.5 with 1,21,351 ratings on the Flipkart listing that carries the price, Rs 537 for 1.3 L",
+       "what": "The brown bottle every Indian house already has: a chloroxylenol antiseptic for cleaning a cut, a bite or a surface, sold here in the 1.3 litre size.",
+       "does": "It disinfects. Diluted, it is what you put on a graze before a plaster, and it is the same liquid for the bathroom floor and the laundry, which is why one bottle covers the whole house instead of a shelf of single-purpose sprays.",
+       "beat": "It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "instant-ice",
+     "name": "Instant ice",
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Crescent 9 inch ice bag is the one worth having: 4.2 with 1,646 ratings at Rs 158 on Flipkart. It has no clean frame. The primary image floats the bag under a composited shower of ice cubes, and the rest of the gallery is a Cold Use / Hot Use how-to panel. What is wanted is one plain photograph of the bag itself, closed, on a white ground, with nothing added around it."
+    }
+   ],
+   "blurb": "4 branches, four answered. Each one states what gets in."
+  },
+  {
+   "slug": "pain-relief",
+   "name": "Pain relief",
+   "kind": "mainstream",
+   "gate": "What is in the tube decides what it does: a counterirritant rub changes what you feel, a topical anti-inflammatory gel works on the joint. Neither replaces a doctor when pain lasts.",
+   "branches": [
+    {
+     "slug": "topical-gels",
+     "name": "Topical gels",
+     "gate": "A gel whose label states what is in it, so you can tell a rub from an anti-inflammatory before you buy.",
+     "picks": [
+      {
+       "brand": "Moov",
+       "name": "Fast Pain Relief Cream",
+       "price": 512,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 5076,
+       "url": "https://www.flipkart.com/moov-fast-pain-relief-body-joints-ortho-like-medicine-ointment-balm-men-women-cream/p/itmddf564b50f045",
+       "image": "photos/p2/gel-moov-1.jpg",
+       "images": [
+        "photos/p2/gel-moov-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Topical rub"
+        },
+        {
+         "k": "Pack",
+         "v": "2 tubes"
+        },
+        {
+         "k": "Use",
+         "v": "Back, joints, muscle"
+        }
+       ],
+       "proof": "Counterirritant rub for backs and muscles, Rs 512 the pack, 4.5 from 5,076 on the Flipkart listing that carries the price",
+       "what": "A rub for backs, joints and muscles, sold in tubes. The brand sells it as fast pain relief, and what it does is the counterirritant job: it works on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes. The listing does not print the composition, so there are no percentages here.",
+       "does": "For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.",
+       "beat": "It wins on price per tube and on having the owners: 5,076 ratings at 4.5 on the listing that carries the price, Rs 512 for the pack. The other side of this branch is Volini's gel, which carries diclofenac at 1.16% with methyl salicylate at 10% and menthol at 5% and costs about the same; that one is for a joint that is hot and swollen, because it treats the inflammation rather than the feeling. Moov is the right buy for a muscle, and the wrong buy for a joint that has been sore for a week. And the limit worth stating plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is not printed on that listing and is not asserted here. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w."
+      }
+     ]
+    },
+    {
+     "slug": "sprays",
+     "name": "Sprays",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Volini",
+       "name": "Activ Pain Relief Spray, pack of 2",
+       "price": 395,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 5082,
+       "url": "https://www.flipkart.com/volini-activ-pain-relief-spray/p/itmbcd9ad805aead",
+       "image": "photos/p2/spray-volini-1.jpg",
+       "images": [
+        "photos/p2/spray-volini-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Topical spray"
+        },
+        {
+         "k": "Pack",
+         "v": "2 x 60 g"
+        },
+        {
+         "k": "Use",
+         "v": "Sports and muscle pain"
+        }
+       ],
+       "proof": "4.4 with 5,082 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
+       "what": "A pain-relief spray in two 60 g cans. The point of a spray over a rub is reach and hygiene: you can get at a shoulder or a calf without help and without touching the skin.",
+       "does": "It delivers the same kind of relief as a rub in a form you can aim. That matters for a sports knock, a shoulder you cannot reach, or a house where two people use the same tube and one of them minds.",
+       "beat": "It wins on the one thing a gel cannot do: reach. Where it loses is dose control - a spray puts less on the skin than a measured rub, so for a large area a gel still does more per application - and it costs more per gram than the Moov tubes. Cost to own: the can is the cost, nothing else, and a 60 g can is roughly a month of daily use on one area. Suits a shoulder, a calf, or someone who will not rub cream into their own back; for a broad lower back the gel is the better buy.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "heat-and-cold-packs",
+     "name": "Heat and cold packs",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "CRETO",
+       "name": "Electric Gel Heating Pad, 1 L",
+       "price": 200,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 39715,
+       "url": "https://www.flipkart.com/creto-heating-pad-gel-full-body-pain-reliever-electric-1-l-hot-water-bag/p/itm2606185731806",
+       "image": "photos/p2/heatpad-creto-1.jpg",
+       "images": [
+        "photos/p2/heatpad-creto-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Electric gel pad"
+        },
+        {
+         "k": "Capacity",
+         "v": "1 L"
+        },
+        {
+         "k": "Power",
+         "v": "Mains, with cord"
+        }
+       ],
+       "proof": "4.3 with 39,715 ratings on the Flipkart listing that carries the price, Rs 200",
+       "what": "A gel pad that heats from the mains and holds warmth, rather than a rubber bottle filled from a kettle.",
+       "does": "It gives steady, dry heat over a broad area - a lower back, a shoulder, period cramps - and it keeps its temperature far longer than a hot water bottle that cools in twenty minutes. There is no boiling water to carry, which is the part that burns people.",
+       "beat": "It wins on safety and on staying warm: no kettle, no spill, and the gel holds heat across a whole back instead of one spot. Where it loses is that it needs a socket while it heats, so it is not the thing you take to a hotel or use on a sofa far from a plug, and the fabric cover is what wears first. Cost to own is a few units of electricity per use, nothing consumable, and the pad lasts years if the cover is kept clean. Suits a bad back or period pain at home; for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "supports",
+     "name": "Supports",
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Tynor Lumbo Sacral Belt is the one worth having: 4.2 with 7,961 ratings, Rs 941 for the medium and Rs 1,056 for the large, on Flipkart. It has no clean frame. The listing photographs it worn on a torso, which hides the shape of the belt and the strapping, and the Nivia knee support at 4.2 with 5,024 is shown only as a drawn illustration rather than a photograph. What is wanted is the belt laid flat on a white ground, front and back, so the panel and the straps can be seen."
+    }
+   ],
+   "blurb": "4 branches, four answered. Each one states what gets in."
+  },
+  {
+   "slug": "home-diagnostics",
+   "name": "Home diagnostics",
+   "kind": "specialist",
+   "gate": "A reading you can trust, on a device that survives daily use.",
+   "branches": [
+    {
+     "slug": "bp-monitors",
+     "name": "BP monitors",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Omron",
+       "name": "HEM-7124 Upper Arm Blood Pressure Monitor",
+       "price": 1670,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 67625,
+       "url": "https://www.flipkart.com/omron-hem-7124-fully-automatic-digital-blood-pressure-intellisense-technology-bp-monitor/p/itmeh7sqdjzuuw9h",
+       "image": "photos/p2/bp-omron-7124-1.jpg",
+       "images": [
+        "photos/p2/bp-omron-7124-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Upper arm, automatic"
+        },
+        {
+         "k": "Model",
+         "v": "HEM-7124 (IN)"
+        },
+        {
+         "k": "Maker RRP",
+         "v": "Rs 2,166"
+        }
+       ],
+       "proof": "4.3 with 67,625 ratings on the Flipkart listing that carries the price, Rs 1,670; HEM-7124 confirmed on omronhealthcare-ap.com at a Rs 2,166 list price",
+       "what": "Omron's standard upper-arm monitor, model HEM-7124, sold with the cuff in the box. It measures on the upper arm, which is the site clinical practice uses, rather than at the wrist.",
+       "does": "It is the one most people should buy. IntelliSense inflates only to the pressure the reading needs instead of squeezing to a fixed high point, so it is easier to sit through, and a hypertension indicator flags a reading in the high range instead of leaving you to interpret the numbers. There is nothing to configure: one button, one reading.",
+       "beat": "It wins on the two things that decide whether a home monitor is any use - a big review base behind its accuracy, 67,625 ratings at 4.3, and the lowest price of the three here at Rs 1,670 against a Rs 2,166 maker list. Where it loses is memory: it holds the reading on screen but not a history, so if you need a month of readings to show a doctor, the Bluetooth model is the one above. Cost to own is close to nothing: four AA cells about once a year, no strips, no filters, and the cuff is the only part that wears. Suits one person taking a reading a few times a week; a household tracking two people, or anyone whose doctor wants a log, should take the 7140T1.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Omron",
+       "name": "HEM-7120 Automatic Blood Pressure Monitor",
+       "price": 1898,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 50649,
+       "url": "https://www.flipkart.com/omron-hem-7120-digital-blood-pressure-monitor-intellisense-technology-bp/p/itmdp9zepnkg5mpj",
+       "image": "photos/p2/bp-omron-7120-1.jpg",
+       "images": [
+        "photos/p2/bp-omron-7120-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Upper arm, automatic"
+        },
+        {
+         "k": "Model",
+         "v": "HEM-7120"
+        },
+        {
+         "k": "Maker RRP",
+         "v": "Rs 2,334"
+        }
+       ],
+       "proof": "4.3 with 50,649 ratings on the Flipkart listing that carries the price, Rs 1,898; HEM-7120 confirmed on omronhealthcare-ap.com at a Rs 2,334 list price",
+       "what": "The next step up Omron's standard line, model HEM-7120, with the same upper-arm measurement and the same one-button operation.",
+       "does": "It adds the checks that stop a wrong reading before you believe it. A cuff wrapping guide tells you when the cuff is sitting badly, body movement detection warns that you moved, and an irregular heartbeat indicator flags an uneven rhythm. For a first-time user, or a parent who will not read an instruction book, that is worth more than any extra feature.",
+       "beat": "It wins on guidance: the cuff guide and movement detection catch the two mistakes that produce a wrong number at home. Where it loses is price against the 7124, roughly Rs 230 more for those guides and no more accuracy, and it still keeps no history. Cost to own is the same as the 7124 - batteries once a year, nothing consumable. Suits a first-time user or an older parent; if you already know how to sit and wrap a cuff, the 7124 does the same job for less.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Omron",
+       "name": "HEM-7140T1 Bluetooth Blood Pressure Monitor",
+       "price": 1869,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 7156,
+       "url": "https://www.flipkart.com/omron-hem-7140t1-bluetooth-blood-pressure-monitor-cuff-wrapping-guide-bp/p/itmd1bae6ad8983f",
+       "image": "photos/p2/bp-omron-7140t1-1.jpg",
+       "images": [
+        "photos/p2/bp-omron-7140t1-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Upper arm, automatic"
+        },
+        {
+         "k": "Model",
+         "v": "HEM-7140T1"
+        },
+        {
+         "k": "Link",
+         "v": "Bluetooth to the Omron app"
+        }
+       ],
+       "proof": "4.3 with 7,156 ratings on the Flipkart listing that carries the price, Rs 1,869; HEM-7140T1 confirmed on omronhealthcare-ap.com",
+       "what": "The same upper-arm measurement with Bluetooth, model HEM-7140T1, so every reading goes into Omron's app instead of onto a scrap of paper.",
+       "does": "It keeps the history. Readings sync to the phone, which means a month of morning and evening numbers you can hand a doctor, and two people can be tracked separately. It also carries the cuff wrapping guide and the hypertension indicator.",
+       "beat": "It wins on the one thing the cheaper two cannot do: a record. Where it loses is price and simplicity - it is the most expensive of the three and it depends on an app that has to keep working, so a phone-averse user gets nothing from it. Cost to own is the same batteries plus a phone that stays paired; nothing expires. Suits anyone whose doctor asked for a log, or a household where two people both need tracking; a single occasional reading is better served by the 7124.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "glucometers",
+     "name": "Glucometers",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Dr. Morepen",
+       "name": "Gluco One BG-03 Glucometer Kit with 50 Strips",
+       "price": 828,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 66632,
+       "url": "https://www.flipkart.com/dr-morepen-bg03-50-strips-combo-kit-glucometer/p/itm43c4f390865cf",
+       "image": "photos/p2/glucometer-morepen-bg03-1.jpg",
+       "images": [
+        "photos/p2/glucometer-morepen-bg03-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Model",
+         "v": "BG-03"
+        },
+        {
+         "k": "Kit",
+         "v": "Meter, 50 strips, lancing device"
+        },
+        {
+         "k": "Sample",
+         "v": "0.6 microlitre"
+        }
+       ],
+       "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 828 for the kit with 50 strips",
+       "what": "A blood glucose meter sold as a starter kit: the BG-03 meter, 50 strips, a lancing device and lancets. It reads a finger-prick drop and gives a number in seconds.",
+       "does": "It is the cheap, reliable way to know what a meal did to your sugar. It needs a small drop rather than a smeared one, it codes itself so there is no matching step to get wrong, and it keeps the last readings so you can see a pattern rather than a single number.",
+       "beat": "It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 828, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "thermometers",
+     "name": "Thermometers",
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Dr Trust",
+       "name": "DT-025 Waterproof Flexible Tip Digital Thermometer (model 604)",
+       "price": 300,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 48707,
+       "url": "https://www.flipkart.com/trust-dt-025-waterproof-flexible-tip-digital-model-no-604-thermometer/p/itmema4t6kkzdzdm",
+       "image": "photos/p2/thermometer-drtrust-dt025-1.jpg",
+       "images": [
+        "photos/p2/thermometer-drtrust-dt025-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Model",
+         "v": "DT-025 (604)"
+        },
+        {
+         "k": "Tip",
+         "v": "Flexible, waterproof"
+        },
+        {
+         "k": "Type",
+         "v": "Digital, under the tongue"
+        }
+       ],
+       "proof": "4.2 with 48,707 ratings on the Flipkart listing that carries the price, Rs 300",
+       "what": "A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.",
+       "does": "It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.",
+       "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
+    },
+    {
+     "slug": "pulse-oximeters",
+     "name": "Pulse oximeters",
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Three are worth having: Dr Trust Signature Series at 4.4 with 20,213 ratings and Rs 1,599, Dr Trust Professional Series at 4.4 with 11,253 and Rs 1,699, and BPL SmartOxy at 4.4 with 4,214 and Rs 1,449, all on Flipkart. None has a clean frame. Every Dr Trust frame carries a printed celebrity signature across the image and the BPL one shows a hand wearing the device with a badge on the thumb. What is wanted is the device alone, screen lit, on a white ground, with nothing printed on the image and no hand in the frame."
+    }
+   ],
+   "blurb": "4 branches, four answered. Each one states what gets in."
+  }
+ ]
 }

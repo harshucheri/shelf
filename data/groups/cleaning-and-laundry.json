@@ -58,7 +58,8 @@
        "beat": "It loses on price by a distance: Rs 29,899 against Rs 14,568 for the AGARO below, for the same daily job. The 40 minutes is on the lowest setting and closer to seven on max, the bin needs emptying twice in a big flat, and the battery is a service part rather than something you swap mid-clean. Take it if the floors are mostly hard and you want the lightest tool with the best service behind it; take the AGARO if you want crumbs and hair gone for half the money. Cost to own is the machine plus a filter every year or two.",
        "checked": "2026-12-28",
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same V8 Absolute at 4.5 from 22 ratings, too thin to judge, so the Amazon count is the one used.",
-       "image": "photos/p4/vac-cordless-dyson-v8.jpg"
+       "image": "photos/p4/vac-cordless-dyson-v8.jpg",
+       "ratingsNote": "on Amazon"
       },
       {
        "brand": "AGARO",
@@ -99,7 +100,8 @@
        "beat": "It loses on suction, build and service: the Dyson pulls harder, the body is plastic where the Dyson is not, and the warranty is one year against two. Run time drops to about eight minutes on high, and the five-hour charge means one flat per charge rather than the whole house in one go. AGARO's own store lists it at Rs 15,490 and out of stock, so buy it where it is in stock at the price shown. Take it if the job is crumbs and hair on hard floors; take the Dyson if you want the machine to still be working in ten years. Cost to own is the machine plus a spare filter.",
        "checked": "2026-12-28",
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart's AGARO stick listings are different models at 20 and 12 ratings, so they were not used.",
-       "image": "photos/p4/vac-cordless-agaro-supreme.jpg"
+       "image": "photos/p4/vac-cordless-agaro-supreme.jpg",
+       "ratingsNote": "on Amazon"
       }
      ]
     },
@@ -146,7 +148,8 @@
       "beat": "It loses on price, weight and carpet: Rs 27,999 against a few hundred for a bucket and wiper, 4.5 kg with a full tank is a machine you carry up stairs, and the brush is built for hard floors, so rugs and carpet are the wrong job for it. It also needs its roller brush replaced and a bottle of Tineco's solution to keep working as it should. Take it if the flat is tile or marble and mopping is what you hate; take a stick vacuum instead if you have carpet. Cost to own is the machine, a roller brush every few months, and the cleaning solution.",
       "checked": "2026-12-28",
       "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
-      "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg"
+      "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
+      "ratingsNote": "on Amazon"
      }
     },
     {
@@ -204,7 +207,8 @@
       "beat": "It loses on control and on what is doing the cleaning: the cap is a fixed dose, so a lightly soiled load gets the same detergent as a school uniform, and the formula is scent-led rather than enzyme-led, which shows on stains that have already dried in. Beco Matic Front Load is the plant-based alternative and costs more per wash. Take it if you want a low-foam liquid at a low price per wash that you can rebuy in any shop - the count behind it is the widest of any front-load liquid sold here, which is why it is the safe default rather than a bold pick.",
       "checked": "2026-12-28",
       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
-      "image": "photos/p4/det-front-load.jpg"
+      "image": "photos/p4/det-front-load.jpg",
+      "ratingsNote": "on Flipkart"
      }
     },
     {
@@ -246,7 +250,8 @@
       "beat": "Godrej Genteel Matic for top load sits at the same numbers at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
       "checked": "2026-12-28",
       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
-      "image": "photos/p4/det-top-load.jpg"
+      "image": "photos/p4/det-top-load.jpg",
+      "ratingsNote": "on Flipkart"
      }
     },
     {
@@ -304,7 +309,8 @@
       "beat": "Raj Super White scores 4.3 too, but from 912 ratings. Tide scores as well, costs less per wash and is stocked in every kirana, so you can always rebuy the same bar.",
       "checked": "2026-12-28",
       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
-      "image": "photos/p4/det-bars.jpg"
+      "image": "photos/p4/det-bars.jpg",
+      "ratingsNote": "on Flipkart"
      }
     },
     {
@@ -393,7 +399,8 @@
       "beat": "It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, roughly Rs 840 a month at one load a day.",
       "checked": "2026-12-28",
       "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
-      "image": "photos/p4/det-dishwash-finish-powerball-24.jpg"
+      "image": "photos/p4/det-dishwash-finish-powerball-24.jpg",
+      "ratingsNote": "on Flipkart"
      }
     }
    ],
