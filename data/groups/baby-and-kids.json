@@ -16,16 +16,6 @@
      "slug": "lightweight",
      "name": "Lightweight",
      "gate": ""
-    },
-    {
-     "slug": "joggers",
-     "name": "Joggers",
-     "gate": ""
-    },
-    {
-     "slug": "double",
-     "name": "Double",
-     "gate": ""
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -36,11 +26,6 @@
    "kind": "mainstream",
    "gate": "A seat that installs tight, with a harness that fits the child you have.",
    "branches": [
-    {
-     "slug": "infant",
-     "name": "Infant",
-     "gate": ""
-    },
     {
      "slug": "convertible",
      "name": "Convertible",
@@ -66,11 +51,6 @@
      "gate": ""
     },
     {
-     "slug": "travel-cots",
-     "name": "Travel cots",
-     "gate": ""
-    },
-    {
      "slug": "bedside-sleepers",
      "name": "Bedside sleepers",
      "gate": ""
@@ -87,22 +67,114 @@
     {
      "slug": "taped",
      "name": "Taped",
-     "gate": ""
+     "gate": "A nappy you can open flat and fasten to the exact waist, for the weeks before the baby rolls.",
+     "picks": [
+      {
+       "brand": "Pampers",
+       "name": "Active Baby taped diapers, size S, 22 pieces",
+       "price": 399,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 13204,
+       "url": "https://www.flipkart.com/pampers-active-baby-taped-diapers-adjustable-fit-tape-s/p/itme528f6304ec4a",
+       "image": "photos/p6/diaper-pampers-taped-s-1.jpg",
+       "images": [
+        "photos/p6/diaper-pampers-taped-s-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "22 taped diapers, size S"
+        },
+        {
+         "k": "Cost per diaper",
+         "v": "Rs 18.14"
+        },
+        {
+         "k": "Fit",
+         "v": "Adjustable tabs, re-fastenable"
+        }
+       ],
+       "proof": "4.4 from 13,204 ratings on the Flipkart listing that carries the Rs 399 price for 22 taped size-S diapers",
+       "what": "Taped diapers in size S, 22 for Rs 399, for the stage when you want the nappy off and the baby cleaned in one motion.",
+       "does": "Tape lets you open the diaper fully and lay the baby on it, then fasten to the exact waist, which is easier on a newborn's cord stump and on the messiest changes. The tabs re-fasten, so a change that goes wrong halfway can be redone without wasting a diaper.",
+       "beat": "At Rs 18 a diaper this is twice the cost per change of the pant packs, and once a baby rolls and kicks, tape becomes a wrestling match - that is when everyone moves to pants. 22 pieces is a small pack, so the per-diaper price is the worst in the size. Suits the first two or three weeks, night changes on a very small baby, and anyone who has been handed taped diapers by a hospital and wants the same thing at home.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "pants",
      "name": "Pants",
-     "gate": ""
-    },
-    {
-     "slug": "newborn",
-     "name": "Newborn",
-     "gate": ""
-    },
-    {
-     "slug": "night",
-     "name": "Night",
-     "gate": ""
+     "gate": "A pull-on that holds a night and does not leave the skin red, at a cost per change you can live with.",
+     "picks": [
+      {
+       "brand": "Pampers",
+       "name": "Complete Skin Comfort pant diapers, New Born, 86 pieces",
+       "price": 779,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 115168,
+       "url": "https://www.flipkart.com/pampers-complete-skin-comfort-vitamine-aloe-vera-lotion-pant-diapers-new-born/p/itm227a4cdd82e8e",
+       "image": "photos/p6/diaper-pampers-complete-pants-1.jpg",
+       "images": [
+        "photos/p6/diaper-pampers-complete-pants-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "86 pants, New Born"
+        },
+        {
+         "k": "Cost per diaper",
+         "v": "Rs 9.06"
+        },
+        {
+         "k": "Lotion",
+         "v": "Aloe vera and vitamin E, printed on the pack"
+        },
+        {
+         "k": "Variant",
+         "v": "54-piece pack on the same listing at Rs 16 a diaper"
+        }
+       ],
+       "proof": "4.4 from 1,15,168 ratings on the Flipkart listing that carries the Rs 779 price for 86 pants",
+       "what": "An 86-pack of New Born pant diapers at Rs 779, about Rs 9 a diaper, for the first weeks when you change ten a day and want a pull-on that a half-asleep adult can manage.",
+       "does": "Pants beat tape at 3 am: you pull them up rather than line up two tabs on a wriggling baby. The absorbent core holds a night feed without the sheet going, and the aloe lotion on the sheet reduces the redness that comes from constant wiping. At Rs 9 a diaper a newborn costs roughly Rs 90 a day, which is the number that matters more than the pack price.",
+       "beat": "New Born size is outgrown in weeks - most babies leave it by 4-5 kg - so a large pack can outlast the size, and the 54-piece pack on the same listing costs Rs 16 a diaper if you only want to try them. Premium Care below is softer and dearer; the difference shows on a rash-prone baby, not on every baby. Suits the first month, and anyone who wants the cheapest diaper that is still a good one.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Pampers",
+       "name": "Premium Care pant diapers, New Born, 70 pieces",
+       "price": 792,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 26714,
+       "url": "https://www.flipkart.com/pampers-premium-care-pant-diapers-new-born/p/itme82d2d6cd5807",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "70 pants, New Born"
+        },
+        {
+         "k": "Cost per diaper",
+         "v": "Rs 11.31"
+        },
+        {
+         "k": "Difference",
+         "v": "Softer top sheet and a wetness indicator than the Complete range"
+        }
+       ],
+       "proof": "4.4 from 26,714 ratings on the Flipkart listing that carries the Rs 792 price for 70 pants",
+       "what": "The softer Pampers line in pants, 70 for Rs 792, about Rs 11.31 a diaper, for a baby whose skin reacts to the cheaper sheet.",
+       "does": "The top sheet is the difference: it is softer against newborn skin and the fit is closer around the legs, which is where leaks start. On a baby who has already gone red with another brand, that is worth the extra Rs 2 a diaper. On a baby with no rash, it is money spent on a problem that has not happened.",
+       "beat": "It costs a quarter more per diaper than the Complete pack above for the same absorbency, and the difference is comfort rather than performance, so most families will not notice it. 70 pieces is also a shorter runway than 86 in the size that gets outgrown fastest. Suits a rash-prone newborn or a second baby after the first one reacted.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -116,21 +188,85 @@
     {
      "slug": "bottles",
      "name": "Bottles",
-     "gate": ""
-    },
-    {
-     "slug": "sterilisers",
-     "name": "Sterilisers",
-     "gate": ""
+     "gate": "A bottle that feeds a newborn slowly, cleans properly and does not cost more than it needs to.",
+     "picks": [
+      {
+       "brand": "LuvLap",
+       "name": "Natural Flow wide-neck glass feeding bottle, 150 ml",
+       "price": 265,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 5780,
+       "url": "https://www.flipkart.com/luvlap-natural-flow-wide-neck-glass-feeding-bottle-suitable-newborns-pack-1-150-ml/p/itm0649e5723aaad",
+       "image": "photos/p6/bottle-luvlap-glass-150-1.jpg",
+       "images": [
+        "photos/p6/bottle-luvlap-glass-150-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "150 ml"
+        },
+        {
+         "k": "Material",
+         "v": "Borosilicate glass with a silicone teat"
+        },
+        {
+         "k": "Neck",
+         "v": "Wide, easier to fill and clean"
+        },
+        {
+         "k": "Replacement cost",
+         "v": "Teats every 2-3 months, about Rs 100"
+        }
+       ],
+       "proof": "4.4 from 5,780 ratings on the Flipkart listing that carries the Rs 265 price",
+       "what": "A 150 ml glass bottle with a wide neck and a slow-flow silicone teat at Rs 265, for a newborn being bottle-fed or combination-fed.",
+       "does": "Glass is the material that does not hold smell, does not stain and can be boiled without leaching anything, which is why it is the bottle hospitals and cautious parents reach for. The wide neck takes a brush and a scoop of formula without a funnel, and the natural-flow teat is slow enough that a newborn does not gulp air.",
+       "beat": "Glass is heavy and it breaks, so it is not the bottle for a bag or a toddler, and 150 ml is outgrown by about four months. The teat is the consumable - replace it every two to three months, roughly Rs 100 each time - and the bottle itself lasts years if it is not dropped. Suits a newborn at home, combination feeding, and anyone who wants one bottle they can boil rather than replace.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Philips Avent",
+       "name": "Natural 2.0 feeding bottle, 125 ml, with slow-flow teat",
+       "price": 470,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1754,
+       "url": "https://www.flipkart.com/philips-avent-natural-2-0-125-ml/p/itme8020cdd82abe",
+       "image": "photos/p6/bottle-avent-natural-125-1.jpg",
+       "images": [
+        "photos/p6/bottle-avent-natural-125-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "125 ml"
+        },
+        {
+         "k": "Material",
+         "v": "BPA-free plastic, silicone Natural teat"
+        },
+        {
+         "k": "Teat",
+         "v": "Wide, breast-shaped, slow flow"
+        },
+        {
+         "k": "Replacement cost",
+         "v": "Teats about Rs 250 a pair, every 2-3 months"
+        }
+       ],
+       "proof": "4.4 from 1,754 ratings on the Flipkart listing that carries the Rs 470 price",
+       "what": "A 125 ml BPA-free bottle with Avent's wide breast-shaped teat at Rs 470, for a breastfed baby who has to take a bottle without refusing the breast.",
+       "does": "The teat is the reason this costs twice the glass bottle: it is wide and shaped like a breast, and the milk comes only when the baby sucks, so a breastfed baby does not learn a fast-flow habit and then reject the breast. It is light, does not break, and the wide neck is easy to clean.",
+       "beat": "Plastic scratches and clouds with boiling, so it has a shorter life than glass, and the teats are the expensive part - about Rs 250 for a pair, replaced every two to three months, which over a year costs more than the bottle. 125 ml is a newborn size. Suits combination feeding where the breast is still the main feed, and anyone who needs a bottle that survives a drop.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": ""
-    },
-    {
-     "slug": "sippy-cups",
-     "name": "Sippy cups",
      "gate": ""
     }
    ],
@@ -145,21 +281,6 @@
     {
      "slug": "study-tables",
      "name": "Study tables",
-     "gate": ""
-    },
-    {
-     "slug": "chairs",
-     "name": "Chairs",
-     "gate": ""
-    },
-    {
-     "slug": "bunk-beds",
-     "name": "Bunk beds",
-     "gate": ""
-    },
-    {
-     "slug": "storage",
-     "name": "Storage",
      "gate": ""
     }
    ],
