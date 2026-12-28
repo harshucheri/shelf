@@ -1292,7 +1292,49 @@
     {
      "slug": "razors-and-blades",
      "name": "Razors and blades",
-     "gate": ""
+     "gate": "A razor that shaves close and edges a beard line without a second tool, on cartridges you can afford to keep buying.",
+     "picks": [
+      {
+       "brand": "Gillette",
+       "name": "Fusion 5 manual razor with one cartridge and a stand, five blades plus a back trimmer",
+       "price": 399,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 7286,
+       "url": "https://www.flipkart.com/gillette-fusion-5-shaving-razor-men-back-blade-beard-shaping-men/p/itm4b9ea36930883",
+       "image": "photos/p2/razor-gillette-fusion5-1.jpg",
+       "images": [
+        "photos/p2/razor-gillette-fusion5-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "In the box",
+         "v": "Handle, one cartridge, stand"
+        },
+        {
+         "k": "Blades",
+         "v": "5 plus a single back blade for edging"
+        },
+        {
+         "k": "Cartridge cost",
+         "v": "About Rs 171 each in a 10-pack at Rs 1,709"
+        },
+        {
+         "k": "Buyers' own scores",
+         "v": "Blade 4.8, performance 4.8, ergonomics 4.8, cleaning 4.3"
+        },
+        {
+         "k": "Replaceable",
+         "v": "Cartridges, handle lasts years"
+        }
+       ],
+       "proof": "4.4 from 7,286 ratings on the Flipkart listing that carries the Rs 399 price; the 10-cartridge pack is Rs 1,709 on the same listing family",
+       "what": "A five-blade manual razor with a single blade on the back for edging a beard or a sideburn, sold with one cartridge and a stand for Rs 399.",
+       "does": "The back blade is the part that earns this over a cheaper razor: it edges a beard line and gets under the nose without a second tool, which is what a man who keeps a beard actually needs. Five blades with a lubricating strip give a close shave on the neck with fewer passes, and the metal handle has enough weight that you are not pressing to make it cut.",
+       "beat": "The handle is cheap and the cartridges are not: a ten-pack is Rs 1,709, about Rs 171 a cartridge, and at two to three weeks a cartridge that is roughly Rs 250 to 350 a month for as long as you shave. A Mach3 costs less per cartridge and shaves nearly as well; a double-edge safety razor costs almost nothing per blade and takes a month to learn. It is also the wrong tool for anyone who shaves once a week, because five blades and a strip clog on long stubble. Suits a daily or every-other-day shave with a beard to edge, where the back blade saves a second tool.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "trimmers",
