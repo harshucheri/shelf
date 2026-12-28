@@ -205,7 +205,7 @@
             <h4 class="pick-card-name">${esc(p.name)}</h4>
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
             ${p.checked ? `<span class="checked-stamp">checked ${esc(shortDate(p.checked))}</span>` : ''}
-            <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span></div>
+            <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings${p.ratingsNote ? ' ' + esc(p.ratingsNote) : ''}</span></div>
             <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
             ${(p.beat || p.why) ? `<p class="pick-card-why2">${esc(p.beat || p.why)}</p>` : ''}
           </div>
@@ -256,7 +256,7 @@
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(p.name)}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
-        <div class="p-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span><em>${esc(b.name)}</em></div>
+        <div class="p-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings${p.ratingsNote ? ' ' + esc(p.ratingsNote) : ''}</span><em>${esc(b.name)}</em></div>
       </div>
       ${specs ? `<div class="specs">${specs}</div>` : ''}
       <div class="tri">

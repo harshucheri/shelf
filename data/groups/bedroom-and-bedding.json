@@ -61,7 +61,7 @@
     {
      "slug": "memory-foam",
      "name": "Memory foam",
-     "gate": "Memory foam dense enough to hold its shape, at a loft that keeps your neck level.",
+     "gate": "A foam that holds the neck where the spine wants it, and a cover you can wash.",
      "pick": {
       "images": [
        "photos/p2/pillow-foam-1.jpg"
@@ -93,28 +93,82 @@
       "does": "It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.",
       "beat": "The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.",
       "checked": "2026-12-28",
-      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Flipkart's listing for the same SoftTouch pillow shows 4.3 from 3,220 ratings, but that total is shared across two size listings on the same page, so it is not this variant's own count either; the maker's figure is labelled rather than swapped for a number that would look more independent than it is.",
+      "ratingsNote": "on SleepyCat's own store"
      }
+    },
+    {
+     "slug": "fibre-and-everyday",
+     "name": "Fibre and everyday",
+     "gate": "Washable, cheap enough to replace, and the right height for a soft sleeper.",
+     "picks": [
+      {
+       "brand": "Wakefit",
+       "name": "Polyester Fibre Sleeping Pillow, pack of 2",
+       "price": 846,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 49998,
+       "url": "https://www.flipkart.com/wakefit-polyester-fibre-sleeping-pillow-pack-2-solid/p/itm36f9f70033fbd",
+       "images": [
+        "photos/p6/pillow-wakefit.jpg"
+       ],
+       "image": "photos/p6/pillow-wakefit.jpg",
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "Polyester fibre"
+        },
+        {
+         "k": "Size",
+         "v": "68.58 x 40.64 cm"
+        },
+        {
+         "k": "Colour",
+         "v": "White and grey"
+        },
+        {
+         "k": "Pack",
+         "v": "2 pillows"
+        }
+       ],
+       "proof": "Rating, count and price read from the Flipkart listing on 28 Dec 2026; polyester fibre fill, the 68.58 x 40.64 cm size and the two-pillow pack confirmed on that listing",
+       "what": "A pair of polyester fibre pillows at 68.58 x 40.64 cm, the standard Indian bed size, in white and grey. It is the pillow for a guest room, a rented flat, or a household that would rather replace pillows every couple of years than wash covers.",
+       "does": "Fibre does one thing better than foam: you can put the whole pillow in a machine, and it comes back. It is also soft in the way most Indian beds are set up for, and two for Rs 846 means you can change them when they flatten instead of sleeping on a slab. For a side sleeper who wants a high, soft pillow rather than a contoured one, this is the shape that works.",
+       "beat": "It loses on support and on life. Fibre compacts within months, so the pillow you bought in winter is a flat one by the next, and it gives no neck support at all compared with the foam above. It also traps heat. The honest way to read the count on this listing is that it is the listing's figure across the pack sizes, not this pack's own, so the card does not lean on it: what earns the card is the price, the washability and the size. Cost to own is two of these every two years, which is still less than one foam pillow.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The same rating total appears on the pack-of-2 and pack-of-4 pages of this listing, so it is the listing's figure across pack sizes and not this pack's own; the card says so on the rating line and argues from the pillow, not the number.",
+       "ratingsNote": "across pack sizes"
+      }
+     ]
     },
     {
      "slug": "latex",
      "name": "Latex",
-     "gate": "Natural latex with the spring that keeps it cool and stops it flattening."
+     "gate": "Natural latex that springs back instead of packing down.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A latex pillow is the right answer for someone who sleeps hot and wants a pillow that keeps its height for a decade. The Indian shelf does not have one worth putting a name to: the latex pillows on the big listings sit at 3.7 from a few hundred ratings, and the branded ones are sold in ones and twos with no owner base at all. It goes here when one has real owners behind it."
     },
     {
      "slug": "down-and-feather",
      "name": "Down and feather",
-     "gate": "A down-to-feather ratio that gives support as well as softness, with a fill power worth paying for."
+     "gate": "Down or feather, with a fill power and a cover that keeps it in.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Down and feather is a cool-climate pillow: it is lovely in a Delhi winter and miserable in June, and it needs a fill power and a fabric tightness to be worth buying. Nothing on the Indian listings publishes either. It goes here when one does."
     },
     {
      "slug": "cervical-contour",
      "name": "Cervical contour",
-     "gate": "A contoured shape whose height fits your neck, in foam that has not collapsed by morning."
+     "gate": "A contour that holds the neck in line, not a pillow that claims to.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A cervical pillow is a medical-shaped object and it either fits your neck or it does not, so it is the one pillow where a few hundred owners is genuinely not enough to say. The shelf here is unbranded foam at 4.0 to 4.2 with a few hundred ratings each. It goes here when a maker publishes the contour height and has the owners to back it."
     },
     {
      "slug": "adjustable-fill",
      "name": "Adjustable fill",
-     "gate": "Filling you can add or take out, so the height ends up yours."
+     "gate": "A fill you can take out or add until the loft is right for your neck.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Adjustable fill is the answer for two people who want different lofts from the same pillow, and nothing on the Indian shelf does it properly: the listings that use the phrase are selling microfibre pillows you can squeeze, not a pillow with a fill you can remove. It goes here when one arrives with a real zip and a published fill weight."
     }
    ],
    "floor": {
@@ -199,7 +253,8 @@
       "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
       "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor.",
       "checked": "2026-12-28",
-      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
+      "ratingsNote": "on SleepyCat's own store"
      },
      "more": [
       {
@@ -243,7 +298,8 @@
       "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
       "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch.",
       "checked": "2026-12-28",
-      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
+      "ratingsNote": "on SleepyCat's own store"
      }
     },
     {
@@ -287,6 +343,58 @@
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
+  },
+  {
+   "slug": "curtains",
+   "name": "Curtains",
+   "kind": "mainstream",
+   "gate": "Fabric that actually blocks light, and a panel that covers the window rather than part of it.",
+   "branches": [
+    {
+     "slug": "blackout",
+     "name": "Blackout",
+     "gate": "Light blocked at the fabric, not by a lining that peels after a wash.",
+     "picks": [
+      {
+       "brand": "COMFY HOME",
+       "name": "Silk Blackout Window Curtain, 5 ft, pack of 2",
+       "price": 695,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 3685,
+       "url": "https://www.flipkart.com/comfy-home-152-4-cm-5-ft-window-silk-blackout-curtain-pack-2/p/itm47f79e7d7207d",
+       "images": [
+        "photos/p6/curtain-blackout-comfyhome.jpg"
+       ],
+       "image": "photos/p6/curtain-blackout-comfyhome.jpg",
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "Polyester satin weave, coated back"
+        },
+        {
+         "k": "Drop",
+         "v": "5 ft window, 152.4 cm"
+        },
+        {
+         "k": "Header",
+         "v": "Eyelet"
+        },
+        {
+         "k": "Pack",
+         "v": "2 panels"
+        }
+       ],
+       "proof": "Rating, count and price read from the Flipkart listing on 28 Dec 2026, which carries the 152.4 cm window size, the eyelet header and the two-panel pack; the listing's fabric claim is 'silk', which at this price is polyester and is stated as such on the card",
+       "what": "Two eyelet blackout panels for a 5 ft window, sold as 'silk blackout' at Rs 695 the pair. Flipkart publishes no composition for this listing, so the card does not pretend to know one: what the price, the satin weave in the listing's own photographs and the coated reverse point to is polyester with a blackout coating, and at Rs 695 for two panels it is not silk.",
+       "does": "It does the one thing a bedroom curtain has to do: it keeps the 5 am Delhi summer light out, and the coated back is what does it, not the colour. Eyelets mean it slides on a rod in a minute with no stitching, and two panels at 152 cm cover a standard window with a bit of gather rather than stretched flat. For a rented flat or a guest room, this is the cheapest honest way to get a dark bedroom.",
+       "beat": "It loses on the fabric and on the drape. Polyester with a satin weave looks shiny in daylight and hangs stiffly, so it reads cheap in a room you care about, and the coating is what fails first: wash it and the blackout layer starts to crack. Buy it where the job is darkness and the room is not the one you show people; spend more if the curtain is part of the room.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Flipkart publishes no fabric composition for this listing. The read is from the price, the satin weave in the listing's photographs and the coated reverse, and the card states it as a read rather than as a published spec."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
