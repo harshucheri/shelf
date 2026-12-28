@@ -15,15 +15,107 @@
     {
      "slug": "plain",
      "name": "Plain",
-     "gate": ""
+     "gate": "A board with a master switch that cuts every socket at once, shutters inside each socket, and enough cord to reach the wall from where the desk actually sits.",
+     "picks": [
+      {
+       "brand": "GM",
+       "name": "E-Book 4+1 Spike Guard, 10 A, 2 m",
+       "price": 626,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1678,
+       "url": "https://www.flipkart.com/x/p/itmf24x7ywzhtdq8?pid=ESOF2458M5TBZABY",
+       "images": [
+        "photos/p10/extension-gm-3060.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sockets",
+         "v": "4 universal"
+        },
+        {
+         "k": "Rating",
+         "v": "10 A"
+        },
+        {
+         "k": "Switch",
+         "v": "1 master"
+        },
+        {
+         "k": "Cord",
+         "v": "2 m"
+        },
+        {
+         "k": "Shutters",
+         "v": "On every socket"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "4 universal sockets and one master switch on a 10 A board, shutters in each socket, 2 m cord, Rs 626 on Flipkart, 4.4 from 1,678 ratings",
+       "what": "Four sockets under one master switch: the 4+1 is four sockets plus the switch, not a fifth socket. No USB, no surge rating.",
+       "does": "The shutters are the part that matters in a house with children: each socket has a shutter that only opens when a plug's pins go in, so a finger or a hairpin finds nothing live. One master switch means the whole desk goes dark with one press instead of five plugs pulled out one at a time, and 2 m of cord reaches from a wall socket behind a sofa to the front of it. GM is a switchgear company first, making MCBs and modular switches, and the socket geometry on this board is that trade rather than a plastics job.",
+       "beat": "10 A is the whole board's ceiling, about 2,300 W, not a limit per socket, so a 2,000 W heater leaves almost nothing for the rest. And the Spike Guard name is a name: GM prints no surge energy rating and there is no fuse, so it distributes power and does not protect it. Not the board for a desktop PC or a TV.",
+       "image": "photos/p10/extension-gm-3060.jpg",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from GM's own page for the 3060: four universal sockets, one master switch, an LED indicator, a safety shutter in each socket, 1-year warranty, MRP 650. The listing title itself prints the rating that matters, 10 A, and that title is what pins the model: the card's link carries the product id for the GM 3060 E-Book 4+1 specifically, and the price and owner record are that listing's, Rs 626 and 4.4 from 1,678 ratings, both read today. The brand is GM Modular, an Indian switchgear and wiring brand whose main business is MCBs, distribution boards and modular switches. On independent evidence: no lab test of this strip exists that I could find, so the case rests on the maker's trade and on 1,678 owners rather than on a test, which is the honest state of a board at this price. Note what the name does not mean: 'Spike Guard' is GM's product name, and no surge energy figure is printed for this model. The field at this money is cheaper and visibly worse rated: Hillgrove's 4-socket board and Skeisy's 7+7 both sell on Flipkart for less than half this price with lower owner scores, which is the whole reason this one carries the plain branch. Portronics' Power Plate 5 is the close competitor at a lower price with three USB ports added, which is why it holds the with-USB branch instead of this one. Conclusion: it wins on sockets that grip, a master switch and a printed 10 A rating from a company that makes switchgear, and it is not good for a surge-sensitive device or for carrying a heater alongside anything else."
+      }
+     ]
     },
     {
      "slug": "with-usb",
      "name": "With USB",
-     "gate": ""
+     "gate": "The same board with USB ports so phones and earbuds charge without a charger in the wall, plus a printed wattage figure that says what it will carry.",
+     "picks": [
+      {
+       "brand": "Portronics",
+       "name": "Power Plate 5, 3 sockets and 3 USB, 1.5 m",
+       "price": 499,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 4128,
+       "url": "https://www.flipkart.com/x/p/itm6ee1966a978c5?pid=SURGANJZ63XKCETS",
+       "images": [
+        "photos/p10/extension-pp5.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sockets",
+         "v": "3 universal"
+        },
+        {
+         "k": "USB",
+         "v": "3, 2.1 A shared"
+        },
+        {
+         "k": "Max load",
+         "v": "1,500 W"
+        },
+        {
+         "k": "Cord",
+         "v": "1.5 m"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "3 universal sockets and 3 USB ports, 1,500 W printed, 1.5 m cord, Rs 499 on Flipkart, 4.4 from 4,128 ratings",
+       "what": "A round desk board with three universal sockets and three USB-A ports, a phone rest moulded into the top, and a 1,500 W ceiling printed by the maker.",
+       "does": "It replaces three chargers with one plug. The USB ports are the point: a phone, earbuds and a watch charge off the board itself, and the sockets are still free for the laptop and the monitor, which is the arrangement a desk actually needs. The moulded rest holds the phone at an angle while it charges instead of leaving it face down on the table, and the round body takes less room at the back of a desk than a long strip.",
+       "beat": "1,500 W is a real ceiling, and it is the number to read before buying: a 2,000 W room heater, an iron or a kettle will exceed it on its own, and the board is not for those. The USB ports share 2.1 A and do not fast-charge a modern phone, so a phone on this charges slower than on its own charger. There is no surge rating published for it either. If you want more sockets and more headroom, Portronics' own Power Plate 9 is the step up: eight sockets, 2,500 W.",
+       "image": "photos/p10/extension-pp5.jpg",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from Portronics' own page for the Power Plate 5: three universal sockets and three USB ports, 1,500 W maximum, 1.5 m cord, a phone holder, 12-month warranty. The price and the owner record are the Flipkart listing's, Rs 499 and 4.4 from 4,128 ratings, pinned by this variant's product id. The brand is Portronics, an Indian accessories brand selling chargers, hubs, speakers and boards under its own label. On independent evidence: no lab test exists that I could find, and neither Portronics page for the Plate 5 or the Plate 9 publishes a surge energy rating, so neither is sold here as a protector. The field at this money: the Power Plate 9 is the step up, eight sockets and 2,500 W against this board's three and 1,500 W, and Honeywell's 4-socket surge protector is roughly four times the money for a 13,500 A rating and 20 W USB-C PD, with a much thinner owner record behind it. Neither rival's price or count is quoted here because neither was re-read on its listing today; the Portronics and Honeywell figures in this note are the makers' spec sheets, not listing reads. Conclusion: it wins on getting three USB ports and three sockets on one plug with a printed load figure, and it is not good for a heater, a kettle or fast-charging a phone."
+      }
+     ]
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, 2 answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "stabilisers-and-inverters",
