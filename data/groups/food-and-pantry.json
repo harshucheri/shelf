@@ -252,41 +252,9 @@
      "slug": "extra-virgin-olive",
      "name": "Extra-virgin olive",
      "gate": "First-press olive oil, unrefined, bought to use raw rather than to fry in.",
-     "picks": [
-      {
-       "brand": "Jivo",
-       "name": "Extra Virgin Olive Oil, imported from Spain, 1000 ml",
-       "price": 930,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 1309,
-       "url": "https://www.flipkart.com/jivo-extra-virgin-olive-oil/p/itm15554e50d2115",
-       "image": "photos/p2/olive-jivo-evoo-1.jpg",
-       "images": [
-        "photos/p2/olive-jivo-evoo-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Grade",
-         "v": "Extra virgin, first press"
-        },
-        {
-         "k": "Origin",
-         "v": "Imported from Spain"
-        },
-        {
-         "k": "Pack",
-         "v": "1000 ml PET bottle"
-        }
-       ],
-       "proof": "4.3 with 1,309 ratings on the Flipkart listing that carries the price, Rs 930 for 1 litre",
-       "what": "Unrefined first-press olive oil, bottled in Spain and sold here in a one-litre PET bottle. Extra virgin means no heat or solvent in extraction, so the oil keeps the fruit's polyphenols and its peppery back-of-the-throat finish.",
-       "does": "It is the oil for things you do not cook hard: a dressing, a spoon over a salad or hummus, a chutney ground cold, a finish on pasta. The pepperiness is a fair guide to freshness, because the compounds behind it fade as the oil ages and as light gets at it. Jivo's own page puts the pack sizes and the Spanish origin plainly, and the bottle carries the grade on the front label rather than in small print.",
-       "beat": "Where it loses is packaging and shelf life. A clear PET bottle in an Indian kitchen is the worst home for olive oil, since light and heat are what turn it flat, and one litre is a lot to get through if you only dress salads - the 500 ml is the better buy for a small kitchen, and the oil should live in a cupboard, not beside the stove. It is also not a frying oil: it costs too much per litre to heat, and the flavour you paid for is gone by the time the pan smokes. Against a cheaper extra virgin the difference is real but small; against refined olive oil it is worth paying for if you use it raw. Cost to own: Rs 930 a litre, and a household that dresses two or three salads a week gets through about two litres a year, so roughly Rs 1,900. Suits a kitchen that uses oil as a finish; for daily Indian cooking the fat to buy is a refined or cold-pressed groundnut oil.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a readable count",
+     "empty": "The 1,000 ml Jivo carton is the obvious buy on price, but its 1,309 rating count has not been read off the listing itself yet, only off a search card. It goes back up when the listing confirms it."
     },
     {
      "slug": "a2-ghee",
@@ -580,41 +548,9 @@
      "slug": "whole",
      "name": "Whole",
      "gate": "",
-     "picks": [
-      {
-       "brand": "GRANIC FARMS",
-       "name": "Whole Cumin (Jeera), 500 g jar",
-       "price": 239,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 1214,
-       "url": "https://www.flipkart.com/granic-farms-whole-cumin-jeera-seed-sabut-jeera-spice-whole/p/itma7b06849b643e",
-       "image": "photos/p2/cumin-granic-1.jpg",
-       "images": [
-        "photos/p2/cumin-granic-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Whole cumin seed"
-        },
-        {
-         "k": "Size",
-         "v": "500 g"
-        },
-        {
-         "k": "Pack",
-         "v": "Jar"
-        }
-       ],
-       "proof": "4.4 with 1,214 ratings on the Flipkart listing that carries the price, Rs 239 for 500 g",
-       "what": "Whole cumin seed in a 500 g jar, the jeera that goes into a tadka and into raita.",
-       "does": "Whole seed keeps its oil until you crush or heat it, which is why it tastes of more than the powder. The jar matters: cumin goes dusty and tasteless in a paper packet within months.",
-       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its review count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a readable count",
+     "empty": "The 500 g Granic Farms jar reads 4.4 from 1,214, but that count has not been confirmed on the listing page, and a count read off a search card can belong to a neighbouring pack. It goes back up when the listing confirms it."
     },
     {
      "slug": "ground",
