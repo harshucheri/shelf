@@ -288,7 +288,41 @@
     {
      "slug": "kids-toothbrush",
      "name": "Kids toothbrush",
-     "gate": "A small head and soft bristles sized for a child, in a pack that survives being chewed."
+     "gate": "A head small enough for a child's mouth and bristles soft enough that they do not scrub the gum line.",
+     "picks": [
+      {
+       "brand": "Colgate",
+       "name": "Gentle Kids Fluffy Paw toothbrush, 5+ years, set of 2",
+       "price": 225,
+       "store": "Amazon",
+       "rating": 4.3,
+       "ratings": 6067,
+       "url": "https://www.amazon.in/Colgate-years-Fluffy-Toothbrush-Ultra/dp/B0FV8H2Z26",
+       "image": "photos/p2/brush-colgate-fluffypaw-1.jpg",
+       "images": [
+        "photos/p2/brush-colgate-fluffypaw-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Age",
+         "v": "5 years and up"
+        },
+        {
+         "k": "Bristles",
+         "v": "Ultra soft"
+        },
+        {
+         "k": "Pack",
+         "v": "2 brushes"
+        }
+       ],
+       "proof": "4.3 with 6,067 ratings on the Amazon listing that carries the price, Rs 225 for two",
+       "what": "Two manual brushes in a blister pack, aimed at five-year-olds and up: a small head, ultra-soft bristles and a fat rubbery handle a child can grip with a fist. The paw print on the handle is the only decoration.",
+       "does": "The head is the point. A five-year-old has a mouth roughly two-thirds the size of an adult's, and an adult brush misses the back molars and makes them gag. This one fits, and the soft bristles matter because children brush hard and fast rather than gently.",
+       "beat": "Where it loses is longevity and grip. Soft bristles splay within about three months of a child chewing on them, so the two-pack is really a six-month supply, and the handle is fat enough that a seven- or eight-year-old will find it babyish and start asking for an adult brush. There is also nothing here for a child who refuses to brush: no timer, no light, no character they care about. Cost to own: Rs 225 for two brushes, so about Rs 450 a year at four brushes. Suits a five- or six-year-old brushing on their own; under five, take a smaller head, and past eight, move to an adult soft brush.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "sensitive-teeth",
@@ -608,7 +642,7 @@
      ]
     }
    ],
-   "blurb": "15 branches, thirteen answered. Each one states what gets in."
+   "blurb": "15 branches, fourteen answered. Each one states what gets in."
   },
   {
    "slug": "skincare",
