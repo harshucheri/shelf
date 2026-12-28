@@ -223,6 +223,58 @@
        "evidenceNote": "What is in it, from V-Guard's own page for the Prime 1150: 1000 VA / 800 W, digital sine-wave output, dual mode operation - UPS mode for computer loads and normal mode for domestic appliances - compatible with a 12 V lead-acid battery from 80 to 230 Ah, protection against short circuit, surges, discharge and over temperature, 10 to 12 hours to recharge depending on the battery. The unit's own front panel carries a MiLi badge for lithium-ion packs. The price, the rating and the count are the Flipkart listing's, Rs 6,899 and 4.3 from 6,018 ratings, read on the rendered product page today with this product id pinned; the page also shows Rs 6,416 with a bank offer, so the figure here is the plain price. The brand is V-Guard, an Indian electricals maker whose inverter line is one of its oldest. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's specification and on 6,018 owners rather than on a measured score. The field at this money, read on the same search page today: V-Guard's own Smart Pro 1200 is Rs 7,799 from 1,857 at 4.3, the Smart Pro 1200s Solar is Rs 8,999 from 2,979, and Exide's Star12V900 is Rs 5,000 from 1,120 at 4.3, while V-Guard's Prime 750 at Rs 4,849 has only 8 ratings, which is why the cheap end of this branch is not the card. Conclusion: it wins on a printed 800 W, a pure sine output and 6,018 owners at a price that is mid-market rather than the cheapest, and it is not good without a battery, for an air conditioner, or as a substitute for a stabiliser."
       }
      ]
+    },
+    {
+     "slug": "small-ups",
+     "name": "Small UPS",
+     "gate": "A box that keeps the router, or the desk, alive through the two-second dip that reboots everything.",
+     "picks": [
+      {
+       "brand": "Resonate",
+       "name": "RouterUPS Gen2 CRU12V2A power backup for a 12 V router, 3 x 2600 mAh lithium",
+       "price": 4491,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 13425,
+       "url": "https://www.flipkart.com/resonate-routerups-gen2-cru12v2a-power-backup-router/p/itmf2f106e065c70",
+       "image": "photos/p11/ups-resonate-router.jpg",
+       "images": [
+        "photos/p11/ups-resonate-router.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Keeps alive",
+         "v": "A 12 V router and its ONT, nothing else"
+        },
+        {
+         "k": "Battery",
+         "v": "3 x 2600 mAh lithium, sealed in the case"
+        },
+        {
+         "k": "Backup",
+         "v": "Up to 6 hours at router load"
+        },
+        {
+         "k": "Output",
+         "v": "12 V, up to 2 A"
+        },
+        {
+         "k": "Switching",
+         "v": "Always-on DC: the router never sees the dip"
+        },
+        {
+         "k": "Check first",
+         "v": "Your router must be 12 V and 2 A or less; Jio and Airtel AirFiber are not supported"
+        }
+       ],
+       "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price",
+       "what": "A small box that sits between the router's power adapter and the router. It keeps a 12 V router and its ONT running when the mains goes, and it is on the DC side, so the router never sees the switch at all.",
+       "does": "This is the answer to the failure that actually happens in Delhi, which is not a four-hour outage but the two-second dip that reboots the router and drops the call, the download and the video. Because it feeds 12 V continuously and tops itself up from the mains, there is no transfer time and nothing to notice: the lights flicker, the router does not. It holds up to six hours at a router's draw, which is what makes it different from a desk UPS that gives a desktop five minutes. Installation is plug and play, about thirty seconds.",
+       "beat": "It powers the router, not the desk: there is no AC socket on it, so a laptop, a monitor or a lamp still dies with the mains, and if the broadband line itself is powered from the building's own supply the internet goes regardless. Check the router before buying, because this works on 12 V at 2 A or less and the listing says Jio and Airtel AirFiber are not supported. The battery is sealed inside the case and the listing offers no replacement cell, so the whole box is the wear item at Rs 4,491, which is more than a 600 VA desk UPS costs. Suits a flat whose problem is the dip and whose work is on a laptop with its own battery, where keeping the router alive is worth more than keeping the desk alive.",
+       "checked": "2026-12-29"
+      }
+     ],
+     "note": "The two halves of this job are different products and only one of them can be carded today. The router half is the Resonate above: hours of runtime at a router's draw, no transfer time, because it works on 12 V DC. The desk half needs an AC UPS, and the standard answer, APC's BX600C-IN at Rs 4,299, sits at 4.1 from 32,990 ratings, under the door this shelf uses. A 600 VA line-interactive box gives a desktop five to ten minutes, which is enough to save and shut down and not enough to keep working, and its battery is a sealed lead-acid pack that costs about half the box again every two to three years. That card is owed and not written: the honest state of the branch is that the dip is solved and the desk is not."
     }
    ],
    "blurb": "3 branches, 3 answered. Each one carries the line a product has to prove."
