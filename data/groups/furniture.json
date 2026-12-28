@@ -220,8 +220,50 @@
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Featherlite Amaze MB is rated 4.4 from 1,655 ratings on the Flipkart listing that carries the Rs 11,011 price. The Vurv mid-back that sells in more volume is 4.3 from 4,701 at Rs 5,590, but its frames carry printed marketing text across the chair, and the branch's volume seller, the Astride Ergofit, is 4.1 from 18,948 and under the line. The frame wanted is a white-ground studio shot of the Amaze with its adjustable arms and mesh back visible, at least 1,000 px."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/chair-featherlite-amaze-1.jpg",
+        "photos/p5/chair-featherlite-amaze-2.jpg",
+        "photos/p5/chair-featherlite-amaze-3.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seat height",
+         "v": "470-570 mm"
+        },
+        {
+         "k": "Seat",
+         "v": "505 mm wide, 485 mm deep"
+        },
+        {
+         "k": "Mesh",
+         "v": "AN70, medium back"
+        },
+        {
+         "k": "Mechanism",
+         "v": "Self-calibrating Multilock"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years on mechanisms"
+        }
+       ],
+       "brand": "Featherlite",
+       "name": "Amaze MB mesh office chair, medium back",
+       "price": 11011,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1655,
+       "url": "https://www.flipkart.com/featherlite-amaze-mb-mesh-fabric-office-executive-chair/p/itmf256c045e9474",
+       "image": "photos/p5/chair-featherlite-amaze-1.jpg",
+       "proof": "AN70 mesh, self-calibrating Multilock mechanism, lumbar that adjusts independently of the back, adjustable arms, seat 505 mm wide and 485 mm deep at 470-570 mm height, three-year warranty on the mechanisms, seven-day returns. Compared at Flipkart (4.4 from 1,655 ratings, Rs 11,011) and on Featherlite's own store (Rs 10,869, 113 reviews).",
+       "what": "A medium-back mesh chair with a self-calibrating Multilock mechanism, a lumbar pad that moves independently of the back, adjustable arms and a fabric seat, from the largest office-chair maker in the country.",
+       "does": "The lumbar pad is the reason this chair keeps coming up: it slides up and down on its own track rather than being moulded into the back, so it lands in the curve of your lower back instead of digging in or floating in space. The mechanism calibrates its recline resistance to your weight with no lever to fiddle with, and the AN70 mesh stays taut enough that you sit against support rather than sinking into slack fabric. Longevity is what separates it from the Rs 5,000 chairs: an owner eight years in, ten hours a day, reports it still going, and a 2020 owner rates it above a costlier Featherlite on thigh and lumbar support.",
+       "beat": "Where it loses: several owners find the headrest-version mesh slightly loose out of the box, and a few need a thin lumbar cushion because of a gap at the very bottom of the back - at 5 ft 8 the seat depth is right, at 6 ft 2 check it. Featherlite's own quality control is not perfect: one buyer was sent what looked like a returned unit, and the Astro model's lumbar has been reported arriving tilted. Cost to own is low - no consumable, three years of cover on the mechanisms, and mesh does not flatten like foam - but you are tied to Featherlite for parts after that. It suits someone who sits eight hours a day and wants one chair for a decade; if you want a chair that reclines flat and looks like a racing seat, the gaming branch above is the other answer.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "executive",
@@ -273,7 +315,7 @@
      "empty": "Nothing here has earned a place yet as a bar stool. The one that comes closest is a dual-step ladder stool at 4.3 from 1,805 ratings (Rs 746), which is a kitchen step, not a bar stool; the stools behind it are 4.0 from 1,980."
     }
    ],
-   "blurb": "4 branches, one answered. The gaming branch carries a real pick; the mesh chair waits on a clean photograph."
+   "blurb": "4 branches, two answered. The mesh chair and the gaming chair both carry a pick; the executive and stool branches state what the market has."
   },
   {
    "slug": "coffee-and-side-tables",
