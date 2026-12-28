@@ -82,7 +82,9 @@
     {
      "slug": "bolsters",
      "name": "Bolsters",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "The bolster beds that sell are unbranded and 3.6 to 4.2: the Royals Rore 4XL is 4.2 at 998 rupees, and everything above it in the results is 3.6 to 4.1 at 652 to 1,474. A bolster is chewed, washed and replaced inside a year, and none of these prints a fabric weight or a wash instruction a card could stand on."
     },
     {
      "slug": "mats",
@@ -92,12 +94,16 @@
     {
      "slug": "elevated",
      "name": "Elevated",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "What comes back for an elevated cot is a sofa-shaped bed rather than a cot off the floor: TakshaDecors Large at 4.2 for 730 rupees, Paitsco at 4.3 for 682, and the rest between 3.5 and 4.1. A raised cot earns its place on the frame and the mesh, and no listing here shows either."
     },
     {
      "slug": "crates",
      "name": "Crates",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The 36-inch crates are consistent: PetJoy's single door at 4.4 for 2,449 rupees, Pawwfect's double door at 4.3 for 2,369, and PetJoy's double door at 4.2 for 2,485. Each is photographed as a folded cage on a white sweep with the tray beside it, which is the flat-pack rather than the crate standing, so the branch waits for a clean shot."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -111,7 +117,9 @@
     {
      "slug": "soft-carriers",
      "name": "Soft carriers",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Four clear the shelf: the YYWOP space capsule backpack at 4.8 for 865 rupees, the Buraq expandable backpack at 4.5 for 1,599, HUNIESH's carrier at 4.4 for 998 and Petfun's backpack at 4.4 for 896. A carrier is bought on its ventilation and its base, and every listing here photographs the bag with a cat model inside it, so the branch waits for a clean shot of the bag."
     },
     {
      "slug": "hard-crates",
@@ -121,7 +129,9 @@
     {
      "slug": "car-seats",
      "name": "Car seats",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "The car hammocks that sell are 4.2 and 4.1: the Ashok Enterprises cover at 924 rupees and ISHMORA's at 920, with the rest of the shelf carrying no rating at all. A seat cover earns a card on its anchor points and whether it survives a chewer, and neither is visible in a photo of a dog sitting on a blanket."
     },
     {
      "slug": "travel-bowls",
@@ -140,22 +150,30 @@
     {
      "slug": "brushes",
      "name": "Brushes",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The slicker brushes are all 4.2 to 4.4 and 133 to 360 rupees: TrendKart at 4.4 for 133, TANVELSALES at 4.4 for 180 and FRIEDERICH's deshedding tool at 4.4 for 360. They are photographed as a comb on a white sweep, which is close to usable, but none of them shows the pin length, which is what decides whether it works on a double coat."
     },
     {
      "slug": "clippers",
      "name": "Clippers",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Two earn the branch: the VGR V-202 at 4.3 for 1,812 rupees and LetsShave's EZ-WIZZY Pro at 4.2 for 2,889. Everything cheaper is a 328 to 486 rupee paw trimmer at 4.2 with no service behind it. Both of the real clippers are photographed as a kit laid out in a case, so the branch waits for a clean shot of the unit."
     },
     {
      "slug": "shampoo",
      "name": "Shampoo",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The shelf that holds up is Himalaya's Erina-EP at 4.4 for 275 rupees, Fur Ball Story's tick-free at 4.3 for 166 and Pil Neem Plus at 4.3 for 203. A pet shampoo is bought on its active and its dilution, and the labels that print either are photographed at an angle that cannot be read, so the branch waits."
     },
     {
      "slug": "nail-tools",
      "name": "Nail tools",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Every nail clipper here sits at 4.2 or under and costs 132 to 223 rupees, from sellers with no brand behind them: ARZAQ at 4.2 for 132, PETOSKA at 4.2 for 142, Dogs and Tiddles at 4.2 for 150. A clipper is a two-rupee spring in a plastic body and nothing in the shelf distinguishes one from another."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -176,17 +194,23 @@
     {
      "slug": "litter-boxes",
      "name": "Litter boxes",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The litter trays worth having are Pet Guard's: 4.4 at 1,224 rupees for the covered tray and 4.3 at 1,404 for the larger one, with the stainless boxes at 2,577 and above carrying no rating. A tray is bought on its depth and its lid, and the listings photograph it empty on a white sweep, so the branch waits for a shot that shows the inside."
     },
     {
      "slug": "pads",
      "name": "Pads",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Training pads are MyGuard above four stars and little else: 4.3 for 522 rupees and 4.2 for 199, while FurrChild's 60x60 pads are 3.3 and 3.6 at 272 and 552. A pad is bought by the gram of absorbency and the count in the pack, and the listings change both without changing the price, so nothing here pins a number a card could stand on."
     },
     {
      "slug": "waste-bags",
      "name": "Waste bags",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Pickup bags are 139 to 243 rupees and 3.5 to 4.1: CLVMART at 4.1 for 178, BonesUP at 3.5 for 139, and the rest with no count at all. It is a bag that goes in a bin, and there is nothing to choose between them beyond the roll count, which the listings print in three different ways."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
