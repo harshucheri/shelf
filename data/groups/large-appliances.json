@@ -302,17 +302,75 @@
     {
      "slug": "solo",
      "name": "Solo",
-     "gate": ""
+     "gate": "",
+     "more": [
+      {
+       "name": "LG 20 L Solo (MS2043BP)",
+       "why": "4.3 from 14,096 ratings at Rs 7,690: clears the numbers, no clean maker frame yet"
+      },
+      {
+       "name": "Samsung 23 L Solo (MS23A3513AK)",
+       "why": "4.4 from 3,333 ratings at Rs 8,250: clears the numbers, Samsung's frames are black-ground renders"
+      }
+     ],
+     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "empty": "Two solo microwaves clear the floor - LG's 20 L at 4.3 from 14,096 ratings and Samsung's 23 L at 4.4 from 3,333 - and both are worth a card. Neither publishes a frame that can go on a white card: Samsung's gallery for this model is a black-ground render, and LG's product page for MS2043BP could not be reached for a studio shot. The frame wanted is the maker's white-ground front-on shot of the unit at 1000 px or more."
     },
     {
      "slug": "grill",
      "name": "Grill",
-     "gate": ""
+     "gate": "",
+     "more": [
+      {
+       "name": "Samsung 23 L Grill (MG23A3515AK)",
+       "why": "4.3 from 2,754 ratings at Rs 9,350: clears the numbers, frame is a black-ground render"
+      },
+      {
+       "name": "LG 21 L Tandoor Grill",
+       "why": "4.4 from 4,255 ratings at Rs 12,990: clears the numbers, no clean frame found"
+      }
+     ],
+     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "empty": "The grill branch has two models that clear the floor - Samsung's 23 L at 4.3 from 2,754 ratings and LG's 21 L tandoor at 4.4 from 4,255 - but neither has a usable photograph. Samsung renders its microwaves on a black ground, which cannot go on a white card without painting the background out. The frame wanted is a white-ground front-on studio shot of either unit at 1000 px or more."
     },
     {
      "slug": "convection",
      "name": "Convection",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "LG",
+      "name": "28 L Convection Microwave Oven, MC2886BRUM",
+      "price": 13990,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 4255,
+      "url": "https://www.flipkart.com/lg-28-l-251-health-plus-menu-ghee-12-mins-quartz-heater-convection-microwave-oven/p/itmew8zysndynd86",
+      "images": [
+       "photos/p7/mw-lg-convection.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "28 L"
+       },
+       {
+        "k": "Type",
+        "v": "Convection"
+       },
+       {
+        "k": "Heater",
+        "v": "Quartz"
+       },
+       {
+        "k": "Cavity",
+        "v": "Stainless steel"
+       }
+      ],
+      "proof": "4.4 from 4,255 ratings on the Flipkart listing that carries the Rs 13,990 price",
+      "what": "A 28 litre convection microwave with a quartz heater, LG's 251 auto-cook menu tuned to Indian food, and a ghee-setting program that works in about twelve minutes. This is the oven for a kitchen that wants to bake, grill and reheat from one box rather than buy a microwave and an OTG.",
+      "does": "Convection means it moves hot air, so it actually bakes - cakes, biscuits, tandoori, roast chicken - where a solo microwave only heats water in food and a grill only browns a surface. The quartz heater reaches temperature faster than a metal element and draws less to hold it, and the stainless cavity wipes clean instead of staining. The 28 litre size takes a full tray or a whole chicken, which the 20 litre boxes cannot.",
+      "beat": "It loses to the Samsung 28 L on ratings volume - Samsung's 28 L convection shows 4.3 from 13,886, so far more people have bought it - and Samsung's curd-setting mode is better known. LG wins on the heater and on how clean the cavity stays. Cost to own is electricity on long bake cycles plus a covered glass turntable if it breaks; there is no filter and no consumable. Take this if you will actually bake; if you only reheat and grill, a solo or grill model costs half and does that job."
+     }
     },
     {
      "slug": "built-in-ovens",
