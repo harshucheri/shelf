@@ -147,7 +147,8 @@
     {
      "slug": "infused",
      "name": "Infused",
-     "gate": ""
+     "gate": "",
+     "empty": "Infused honey is sold in small jars with small review counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. Nothing clears the floor, so the branch stays empty."
     }
    ],
    "floor": {
@@ -155,7 +156,7 @@
     "count": 300,
     "note": "ingested, so both numbers are held high"
    },
-   "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "oils-and-ghee",
@@ -205,7 +206,41 @@
     {
      "slug": "refined",
      "name": "Refined",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Saffola",
+       "name": "Active Rice Bran and Soyabean Blended Oil, 4 x 1 L",
+       "price": 712,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 105973,
+       "url": "https://www.flipkart.com/saffola-active-rice-bran-soyabean-multi-source-edible-oil-less-absorption-blended/p/itm6d71afcd0f285",
+       "image": "photos/p2/oil-saffola-active-1.jpg",
+       "images": [
+        "photos/p2/oil-saffola-active-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Blended refined oil"
+        },
+        {
+         "k": "Base",
+         "v": "Rice bran and soyabean"
+        },
+        {
+         "k": "Pack",
+         "v": "4 x 1 L"
+        }
+       ],
+       "proof": "4.4 with 1,05,973 ratings on the Flipkart listing that carries the price, Rs 712 for 4 litres",
+       "what": "A refined blend of rice bran and soyabean oil in four one-litre pouches. Rice bran carries oryzanol and a good fatty acid profile; blending it with soyabean brings the cost down.",
+       "does": "It is a neutral, high-smoke-point oil for everyday Indian cooking - frying, tadka, baking - at about Rs 178 a litre. The blend is the point: rice bran alone is expensive, and soyabean alone is thin.",
+       "beat": "It wins on price and on the review base: 1,05,973 ratings at 4.4, and cheaper per litre than any cold-pressed oil here. Where it loses is on processing - refining strips the minor compounds a cold-pressed oil keeps - and it is a blend, so you cannot say what the ratio is from the pack. Cost to own: four litres lasts a family about a month, roughly Rs 8,500 a year, and there is nothing else to buy. Suits everyday frying and baking; for a finishing oil or a cold-pressed cooking fat, take the coconut oil in this category.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "extra-virgin-olive",
@@ -218,7 +253,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, two answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "dry-fruits-and-nuts",
@@ -378,10 +413,76 @@
     {
      "slug": "trail-mixes",
      "name": "Trail mixes",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Farmley",
+       "name": "Trail Mix, dried fruit and seed combo, 3 x 200 g",
+       "price": 698,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1072,
+       "url": "https://www.flipkart.com/farmley-trail-mix-dry-fruits-200g-dried-berry-seed-total-600g-combo/p/itm865eea04f67cd",
+       "image": "photos/p2/trailmix-farmley-1.jpg",
+       "images": [
+        "photos/p2/trailmix-farmley-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Contents",
+         "v": "Trail mix, berry mix, seed mix"
+        },
+        {
+         "k": "Size",
+         "v": "3 x 200 g"
+        },
+        {
+         "k": "Type",
+         "v": "Unsalted mix"
+        }
+       ],
+       "proof": "4.3 with 1,072 ratings on the Flipkart listing that carries the price, Rs 698 for three 200 g pouches",
+       "what": "Three 200 g pouches - a nut and dried fruit trail mix, a berry mix and a seed mix - sold as one box. It is the desk-drawer version of a trail mix rather than a single blend.",
+       "does": "It gives you the three things people actually snack on separately, in portioned pouches, without the salt and oil of a roasted mix. The seed pouch is the useful one: pumpkin and sunflower seeds are the cheapest protein and magnesium in the nut aisle.",
+       "beat": "It wins on being unsalted and portioned, and on having the only trail mix in the branch with a real review base over a thousand at 4.3. Where it loses is price per gram against buying one nut in bulk, and the berry mix is the weakest of the three - dried fruit is mostly sugar. Cost to own: Rs 698 for 600 g, roughly Rs 116 per 100 g, and a box lasts a month at a pouch a week. Suits a desk or a gym bag; a household that eats nuts daily should buy a kilo of almonds instead.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Farmley",
+       "name": "Delightful Berry Mix, 180 g",
+       "price": 305,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 11349,
+       "url": "https://www.flipkart.com/farmley-berry-mix/p/itmf29d172b604bd",
+       "image": "photos/p2/berry-farmley-1.jpg",
+       "images": [
+        "photos/p2/berry-farmley-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Contents",
+         "v": "Dried berries and fruit"
+        },
+        {
+         "k": "Size",
+         "v": "180 g"
+        },
+        {
+         "k": "Type",
+         "v": "No added sugar claim"
+        }
+       ],
+       "proof": "4.2 with 11,349 ratings on the Flipkart listing that carries the price, Rs 305 for 180 g",
+       "what": "A pouch of dried berries and fruit - cranberry, blueberry, mango and the like - sold as a snack mix rather than a trail mix with nuts.",
+       "does": "It is the sweet half of a trail mix on its own, and it is the one thing here that a child will eat without being asked. Dried fruit also carries fibre and potassium that a biscuit does not.",
+       "beat": "It wins on the review base - 11,349 ratings at 4.2, far more than the mixed pouch - and on being fruit rather than a nut mix, which suits someone who does not like nuts. Where it loses is sugar: dried fruit is concentrated sugar even with no sugar added, and at Rs 169 per 100 g it is the most expensive thing per gram in this category. Cost to own: Rs 305 a pouch, and a household goes through one a week or two. Suits a lunchbox or a sweet craving; for protein, the trail mix above or plain almonds do the job better.",
+       "checked": "2026-12-28"
+      }
+     ]
     }
    ],
-   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "spices-and-masalas",
@@ -535,7 +636,8 @@
     {
      "slug": "beans",
      "name": "Beans",
-     "gate": ""
+     "gate": "",
+     "empty": "Coffee beans are the one thing in this category that Flipkart sells in small numbers. Lavazza's Gusto Crema beans are 4.3 with 713 ratings for a kilo, Coffee Day's are 4.3 with 366, and the high-count listings that look like beans turn out to be instant coffee on the page. Nothing clears the floor, so the branch stays empty rather than sending you to a stale kilo of beans."
     },
     {
      "slug": "ground-coffee",
@@ -616,7 +718,7 @@
      ]
     }
    ],
-   "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
   }
  ]
 }
