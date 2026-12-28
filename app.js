@@ -30,7 +30,7 @@
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
-  const QUALITY_LINE = 'Chosen on the product first: what it is made of, how it performs and how long it lasts. The rating and its count are read as a check, not a gate, and a thin count is said to be thin.';
+  const QUALITY_LINE = `Clears the floor first: above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced. Among those, the best product wins on what it is made of, how it performs and how long it lasts.`;
   const barLine = () => QUALITY_LINE;
 
   function setFoot() {
@@ -247,8 +247,8 @@
   function barPage() {
     renderRail(null); renderChips(null);
     const b = DATA.bar;
-    const floorCard = `<div class="bar-card"><span class="label">The test, every category</span><div class="bar-figure">the best one<small>judged on what it is made of, how it performs and how long it lasts</small></div><p>Every branch gets the best product in it that I can find and check, whether that is a Rs 300 jar or a Rs 40,000 machine. Price never decides. A cheaper product is not picked for being cheaper and an expensive one is not picked for being expensive.</p></div>`;
-    const checkCard = `<div class="bar-card"><span class="label">The numbers, as a check</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>with ${count(b.floor.count)}+ ratings, on the listing that carries the price</small></div><p>Ratings are the sanity check, not the gate. A product with a genuinely poor record does not go in, and a count borrowed from another size, colour or pack never counts. Where the buyers are few, the row says the evidence is thin rather than hiding it, and where the evidence is a published test rather than buyers, the row says that instead.</p></div>`;
+    const floorCard = `<div class="bar-card"><span class="label">The reviews filter, first</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>with ${count(b.floor.count)}+ ratings on the listing that carries the price</small></div><p>This gate is absolute and it comes first. A product under it does not go in however good it looks on paper, and a count borrowed from another size, colour or pack never counts. A product at exactly 4.2, or at 980 ratings, is out.</p></div>`;
+    const checkCard = `<div class="bar-card"><span class="label">Then quality</span><div class="bar-figure">the best of those<small>materials, performance, how long it lasts, what it costs to run</small></div><p>Among the products that clear the filter, the pick is the best one, whether that is a Rs 300 jar or a Rs 40,000 machine. Price never decides, and nothing wins on reviews alone. Where the evidence rests on a published test rather than buyers, the row says so.</p></div>`;
     view.innerHTML = `<div class="page fade narrow">
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
       <div class="bar-cards">${floorCard}${checkCard}</div>

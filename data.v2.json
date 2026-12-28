@@ -1,7 +1,7 @@
 {
  "built": "28 Dec 2026",
  "bar": {
-  "intro": "The pick is the best product in the category, judged on what it is made of, how it performs and how long it lasts. That holds everywhere: skincare, appliances, kitchen, anything. Price does not decide, and neither does popularity. Ratings are a sanity check, not a gate.",
+  "intro": "The reviews filter comes first and is absolute: a product under the floor does not go in, however good it looks on paper. Among the products that clear it, the pick is the best one on materials, performance, how long it lasts and what it costs to run. Nothing skips the filter and nothing wins on reviews alone.",
   "floor": {
    "rating": 4.2,
    "count": 1000,
