@@ -885,15 +885,87 @@
      "slug": "mattress-toppers-latex",
      "name": "Latex",
      "gate": "Natural latex in a topper, with the maker naming the latex and the cover.",
-     "empty": "Latex toppers sell in small numbers here and the best of them sits under four stars on a few hundred ratings. A topper is the one place where a badly made layer shows up inside a month, so the branch waits for a maker who names the latex and has owners behind it.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Natural latex mattress topper, GOLS-certified organic latex, queen",
+       "price": 10624,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/latex-mattress-topper",
+       "image": "photos/p6/topper-sleepycat-latex-1.jpg",
+       "images": [
+        "photos/p6/topper-sleepycat-latex-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Latex",
+         "v": "100% GOLS-certified organic latex, named on the maker's page"
+        },
+        {
+         "k": "Cover",
+         "v": "Removable and washable"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single 72 x 36 in, single 78 x 36 in, double 72 x 48 in, queen 72 x 60 in"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 7,224 single to Rs 10,624 queen"
+        }
+       ],
+       "proof": "Price, the GOLS-certified organic latex and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page",
+       "what": "A natural latex mattress topper from SleepyCat in GOLS-certified organic latex with a removable washable cover, Rs 10,624 for a queen.",
+       "does": "A topper is the cheap answer to a mattress that is too firm, and latex is the right material for it: it gives back pressure instead of swallowing it, so it softens the surface without the sinking feeling a memory foam layer gives. The GOLS certification is the useful part of the claim, because it is a third-party organic standard rather than a word the maker chose for itself, and the cover zips off, which is what keeps a topper from becoming a dust trap.",
+       "beat": "Where it loses: at Rs 10,624 for a queen it costs a third of a new mattress, so it only makes sense on a mattress that is firm rather than worn out. Latex is heavy, and the page does not state the topper's thickness or its density, which are the two numbers that would let you compare it with another. Suits a good mattress that is too hard, not an old one that has gone soft.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "fibre-and-quilted",
      "name": "Fibre and quilted",
      "gate": "A washable fibre or quilted topper for warmth and a softer surface, from a maker who states the filling.",
-     "empty": "Everything I found in this branch is poly fibre at four stars or under, and none of them says what the filling weighs, so there is nothing to argue from. A topper is a comfort layer you sleep on every night, so this one stays empty until a maker publishes the filling.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Microfiber mattress topper, virgin microfiber fill, queen",
+       "price": 5899,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/microfiber-mattress-topper",
+       "image": "photos/p6/topper-sleepycat-microfiber-1.jpg",
+       "images": [
+        "photos/p6/topper-sleepycat-microfiber-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Filling",
+         "v": "Virgin microfiber, stated on the maker's page"
+        },
+        {
+         "k": "Cover",
+         "v": "Removable zipper cover"
+        },
+        {
+         "k": "Fit",
+         "v": "Elastic straps, fits mattresses up to 10 in thick"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single 72 x 36 in to queen 72 x 60 in"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 4,449 single to Rs 5,899 queen"
+        }
+       ],
+       "proof": "Price, the virgin microfiber filling, the removable cover and the 10 inch fit read on SleepyCat's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page",
+       "what": "A microfiber-filled mattress topper from SleepyCat with a removable zipper cover and elastic straps, Rs 5,899 for a queen.",
+       "does": "This is the warmth-and-softness topper rather than the support one: a fibre fill adds a plush layer over a hard mattress, which is what you want in winter or in a guest room where the bed is only slept in occasionally. The straps and the stated 10 inch fit mean it stays on a deep mattress, and the zipper cover means the part that touches you can be washed, which a sewn-shut fibre topper cannot.",
+       "beat": "Where it loses: fibre compacts. A microfiber topper will feel thinner at the hip and shoulder after a year of nightly use, and no amount of shaking brings it fully back, which is why it costs half the latex one. It also sleeps warmer than latex. Suits a guest bed, a hard sofa bed, or a cold room, not a nightly sleeper who wants the mattress to last.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
