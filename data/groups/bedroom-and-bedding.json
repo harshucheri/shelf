@@ -549,8 +549,45 @@
      "slug": "blankets",
      "name": "Blankets",
      "gate": "A fibre and weight that warm you without weight, in a size that covers the bed.",
-     "empty": "The king blankets sold here are poly cotton AC blankets at 4.0 to 4.2 on a few dozen ratings. A blanket is a fibre and a weight, and at this price the fibre is the cheap one; this opens when a maker states the GSM and what the pile is.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/blanket-bsb-sherpa.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Face",
+         "v": "240 GSM soft fleece"
+        },
+        {
+         "k": "Reverse",
+         "v": "260 GSM plush sherpa"
+        },
+        {
+         "k": "Fibre",
+         "v": "Polyester"
+        },
+        {
+         "k": "Size",
+         "v": "Double bed"
+        }
+       ],
+       "brand": "BSB HOME",
+       "name": "Sherpa Blanket for Heavy Winter",
+       "price": 1604,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 1689,
+       "url": "https://www.flipkart.com/bsb-home-floral-double-sherpa-blanket-heavy-winter/p/itm940c183de5a92",
+       "image": "photos/p6/blanket-bsb-sherpa.jpg",
+       "proof": "240 GSM fleece face over 260 GSM sherpa pile, polyester, double bed, bound edges",
+       "what": "A double-bed sherpa blanket: a 240 GSM soft fleece face over a 260 GSM plush sherpa pile, bound at the edges, in a dark blue print.",
+       "does": "Sherpa is the warm one. The pile traps air, so it holds heat without the weight of a quilt, which is what an Indian winter actually calls for: a heavy comforter is too much by two in the morning and a cotton blanket is not enough at four. The two faces do different jobs, fleece against the sheet and pile against the room.",
+       "beat": "At 1,604 for a double it costs a fraction of a quilt and it will not need a dry cleaner. What it is not is a cotton blanket: polyester pile holds heat and does not breathe like cotton, and it will pill where cotton does not. BSB sells it as a heavy-winter blanket and that is the winter it is for, not a Delhi January in a room with no heater.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is Flipkart's, 4.2 from 1,689, and the two GSM figures are BSB's own on the same listing. The photograph is BSB's product frame from that listing, trimmed to the blanket and placed on a white 4:5 canvas."
+      }
+     ]
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
