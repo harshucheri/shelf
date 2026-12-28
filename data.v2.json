@@ -659,7 +659,43 @@
       {
        "slug": "window",
        "name": "Window",
-       "gate": ""
+       "gate": "",
+       "pick": {
+        "images": [
+         "photos/p2/ac-voltas-window-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "1.5 ton"
+         },
+         {
+          "k": "Star rating",
+          "v": "5 star"
+         },
+         {
+          "k": "Type",
+          "v": "Inverter window"
+         },
+         {
+          "k": "Condenser",
+          "v": "Copper"
+         }
+        ],
+        "brand": "Voltas",
+        "name": "185INV ELITE 1.5 Ton 5 Star Inverter Window AC",
+        "price": 35490,
+        "store": "Flipkart",
+        "rating": 4.3,
+        "ratings": 9192,
+        "url": "https://www.flipkart.com/voltas-2026-model-1-5-ton-5-star-window-inverter-ac/p/itm239cf489f60e7",
+        "image": "photos/p2/ac-voltas-window-1.jpg",
+        "proof": "1.5 ton 5 star inverter window unit, model 4011566 (185INV ELITE), copper condenser, anti-dust filter, sold in white",
+        "what": "A 1.5 ton window AC with an inverter compressor, a copper condenser and an anti-dust filter.",
+        "does": "It cools a bedroom while drawing far less than a fixed-speed window unit and holds the temperature instead of switching hard on and off, which is the difference you feel at night and see in the bill.",
+        "beat": "What it has that the cheap window units do not is an inverter compressor paired with a copper condenser, and it is the only window machine here that clears the bar with this many buyers behind it. Know that a window unit is louder than a split of the same rating and it takes the window, so the room has to suit it.",
+        "checked": "2026-12-28"
+       }
       },
       {
        "slug": "cassette",
@@ -674,7 +710,7 @@
        "empty": "Nothing clears the gate. What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each."
       }
      ],
-     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "4 branches, one answered. The split branch is next."
     },
     {
      "slug": "microwaves-and-ovens",
