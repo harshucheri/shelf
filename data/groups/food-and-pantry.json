@@ -64,7 +64,41 @@
     {
      "slug": "raw-and-unprocessed",
      "name": "Raw and unprocessed",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "DADEV",
+       "name": "NMR Tested Raw Forest Honey, 250 g glass jar",
+       "price": 258,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 2630,
+       "url": "https://www.flipkart.com/dadev-honey-nmr-tested-pure-unprocessed-organic-raw-forest-glass-jar/p/itmab7f4987dfe46",
+       "image": "photos/p2/honey-dadev-1.jpg",
+       "images": [
+        "photos/p2/honey-dadev-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Raw, unprocessed"
+        },
+        {
+         "k": "Size",
+         "v": "250 g"
+        },
+        {
+         "k": "Test",
+         "v": "NMR tested"
+        }
+       ],
+       "proof": "4.4 with 2,630 ratings on the Flipkart listing that carries the price, Rs 258 for 250 g",
+       "what": "Raw forest honey in a glass jar, unheated and only filtered, with an NMR test named on the label. NMR - nuclear magnetic resonance - is the test that catches honey cut with sugar syrup.",
+       "does": "It is honey as it comes from the comb: raw, unheated, with pollen and enzymes intact, and it will crystallise in winter the way real honey does. The NMR line on the label is the part that matters in India, where the cheap jars are routinely cut with rice or corn syrup and most tests cannot see it.",
+       "beat": "It wins on being provable. An NMR result is the one check that reliably detects adulteration, and this jar carries it at 4.4 with 2,630 ratings for Rs 258. Where it loses is price per gram - about Rs 103 per 100 g against Rs 25 for the Saffola jar - and raw honey varies from jar to jar in taste and texture, which some people read as inconsistency. Cost to own: a spoon a day is roughly Rs 1,000 a year. Suits anyone who eats honey for what it is; for sweetening tea, the blended jar does the same job for a quarter of the money.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "single-origin-floral",
@@ -74,7 +108,41 @@
     {
      "slug": "everyday-blended",
      "name": "Everyday blended",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Saffola",
+       "name": "Honey Active, 1 kg",
+       "price": 249,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 177526,
+       "url": "https://www.flipkart.com/saffola-honey-active-made-forest-honey-pure-no-sugar-adulteration/p/itmbed887427a1bd",
+       "image": "photos/p2/honey-saffola-1.jpg",
+       "images": [
+        "photos/p2/honey-saffola-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Blended honey"
+        },
+        {
+         "k": "Size",
+         "v": "1 kg"
+        },
+        {
+         "k": "Claim",
+         "v": "No sugar adulteration"
+        }
+       ],
+       "proof": "4.2 with 1,77,526 ratings on the Flipkart listing that carries the price, Rs 249 for 1 kg",
+       "what": "An everyday blended honey made with forest honey, in a 1 kg jar. This is the honey that goes into a bottle of water or a cup of tea, not the one you eat off a spoon.",
+       "does": "It is consistent: the same colour, the same runniness and the same mild taste in every jar, because it is blended and gently heated to stay liquid. For daily use that predictability is the whole point.",
+       "beat": "It wins on price and on volume of evidence: 1,77,526 ratings at 4.2 is the largest base in the category, the pack claims no sugar adulteration, and at Rs 25 per 100 g it is a quarter of what raw honey costs. Where it loses is character - blending and pasteurising remove the floral origin and the raw enzymes - and Dabur's 1.2 kg jar scores higher at 4.4 with 32,852 ratings for about the same money. Cost to own: a 1 kg jar lasts a family two to three months, so roughly Rs 1,000 to 1,500 a year. Suits tea, water and cooking; for a raw single-origin spoon, take the DADEV jar instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "infused",
@@ -87,7 +155,7 @@
     "count": 300,
     "note": "ingested, so both numbers are held high"
    },
-   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+   "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "oils-and-ghee",
@@ -98,7 +166,41 @@
     {
      "slug": "cold-pressed",
      "name": "Cold-pressed",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Indus Valley",
+       "name": "Bio Organic Extra Virgin Coconut Oil, cold pressed, 350 ml",
+       "price": 508,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 17401,
+       "url": "https://www.flipkart.com/indus-valley-bio-organic-extra-virgin-coconut-oil-body-hair-skin-baby-massage-hair/p/itm6107699b284a9",
+       "image": "photos/p2/coconut-indus-1.jpg",
+       "images": [
+        "photos/p2/coconut-indus-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Extra virgin, cold pressed"
+        },
+        {
+         "k": "Size",
+         "v": "350 ml"
+        },
+        {
+         "k": "Use",
+         "v": "Cooking, skin, hair"
+        }
+       ],
+       "proof": "4.3 with 17,401 ratings on the Flipkart listing that carries the price, Rs 508 for 350 ml",
+       "what": "Extra virgin coconut oil, cold pressed and unrefined, in a 350 ml jar. The same oil does the cooking, the skin and the hair.",
+       "does": "Cold pressing keeps the coconut taste and the lauric acid that heat and solvent refining take out, so it behaves like coconut oil should - solid below about 24 degrees, liquid above, and it smells of coconut rather than of nothing.",
+       "beat": "It wins on being genuinely unrefined and on the review base behind it: 17,401 ratings at 4.3, and a jar that is extra virgin rather than 'pure' refined coconut oil. Where it loses is smoke point - unrefined oil smokes lower than refined, so it is not the fat for a hot deep fry - and the price per litre is roughly double a refined coconut oil. Cost to own: about Rs 500 a jar, and a household using it daily goes through three or four a year. Suits south Indian cooking, skin and hair; for deep frying, a refined oil is the right tool.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "refined",
@@ -116,7 +218,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "dry-fruits-and-nuts",
@@ -145,7 +247,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "spices-and-masalas",
@@ -174,7 +276,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "tea-and-coffee",
@@ -208,7 +310,7 @@
      "gate": ""
     }
    ],
-   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "5 branches, none answered. Each one carries the line a product has to prove."
   }
  ]
 }
