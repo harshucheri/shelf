@@ -96,7 +96,7 @@
     "count": 500,
     "note": "volume category, so the count matters"
    },
-   "blurb": "1 of 5 branches answered. Each branch states what gets in."
+   "blurb": "Cotton, linen and blends, by the weave and the thread count that decide how they sleep."
   },
   {
    "slug": "pillows",
@@ -260,7 +260,7 @@
     "count": 300,
     "note": "single models collect fewer ratings than the category"
    },
-   "blurb": "1 of 5 branches answered. Each branch states what gets in."
+   "blurb": "Foam, fibre and latex, sorted by how you sleep rather than by brand."
   },
   {
    "slug": "cushions",
@@ -340,7 +340,7 @@
     "count": 300,
     "note": "specialist fit, so the score matters more than volume"
    },
-   "blurb": "4 branches, none answered yet. Each one states what gets in."
+   "blurb": "Back, neck and reading cushions for a bed or a chair that needs propping up."
   },
   {
    "slug": "mattresses",
@@ -608,7 +608,7 @@
     "count": 200,
     "note": "high ticket, so the score is held higher"
    },
-   "blurb": "2 of 4 branches answered. Each branch states what gets in."
+   "blurb": "Foam, latex and spring, priced per night of sleep rather than per showroom visit."
   },
   {
    "slug": "mattress-toppers",
@@ -746,7 +746,7 @@
      "empty": "Every blanket on this shelf is a mink or fleece throw at Rs 260 to Rs 1,300 rated 3.5 to 3.9, which is a category where the cheap ones shed and the warm ones are not on this shelf. What would earn the place is a wool or a cotton cellular blanket from a brand with a real count."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one states what gets in."
+   "blurb": "Covers, quilts and blankets for a winter that is three weeks long."
   },
   {
    "slug": "curtains",

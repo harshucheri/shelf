@@ -162,7 +162,7 @@
     "count": 300,
     "note": "ingested, so both numbers are held high"
    },
-   "blurb": "5 branches, five answered. Each one states what gets in."
+   "blurb": "From raw forest honey to the everyday squeeze bottle, with the grade printed where it matters."
   },
   {
    "slug": "oils-and-ghee",
@@ -335,7 +335,7 @@
      ]
     }
    ],
-   "blurb": "4 branches, four answered. Each one states what gets in."
+   "blurb": "What you cook in and what you dress with, and the smoke point that decides which."
   },
   {
    "slug": "dry-fruits-and-nuts",
@@ -570,7 +570,7 @@
      ]
     }
    ],
-   "blurb": "4 branches, four answered. Each one states what gets in."
+   "blurb": "Almonds, cashews, seeds and mixes, by the kilo and by the handful."
   },
   {
    "slug": "spices-and-masalas",
@@ -673,7 +673,7 @@
      "emptyHead": "Nothing worth a card yet"
     }
    ],
-   "blurb": "4 branches, four answered. Each one states what gets in."
+   "blurb": "Whole, ground and blended, and how much freshness you can actually check."
   },
   {
    "slug": "tea",
@@ -762,14 +762,14 @@
      ]
     }
    ],
-   "blurb": "2 branches, both answered. Each one states what gets in."
+   "blurb": "Leaf and green, for a kettle that runs all day."
   },
   {
    "name": "Coffee",
    "slug": "coffee",
    "kind": "mainstream",
    "gate": "A roast date, a place it was grown, and a taste you can describe without the word smooth.",
-   "blurb": "6 branches, four answered. Each one states what gets in.",
+   "blurb": "Bean, ground and instant, for filter, moka and the office kettle.",
    "branches": [
     {
      "slug": "whole-bean",
