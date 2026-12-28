@@ -15,12 +15,137 @@
     {
      "slug": "cordless-stick",
      "name": "Cordless stick",
-     "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor."
+     "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor.",
+     "picks": [
+      {
+       "brand": "Dyson",
+       "name": "V8 Absolute Cordless Vacuum Cleaner",
+       "price": 29899,
+       "store": "Amazon",
+       "rating": 4.4,
+       "ratings": 1987,
+       "url": "https://www.amazon.in/dp/B078T5PX4N",
+       "images": [
+        "photos/p4/vac-cordless-dyson-v8.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Cordless stick, converts to handheld"
+        },
+        {
+         "k": "Suction",
+         "v": "115 air watts"
+        },
+        {
+         "k": "Run time",
+         "v": "Up to 40 min, about 7 on max"
+        },
+        {
+         "k": "Bin",
+         "v": "0.54 L"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years, accidental damage included"
+        }
+       ],
+       "proof": "4.4 from 1,987 ratings on the Amazon listing that carries the Rs 29,899 price; 115 air watts, 0.54 L bin and 40-minute run time confirmed on dyson.in for the V8 Absolute, and the two-year warranty including accidental damage is Dyson India's own",
+       "what": "Dyson's cordless stick with the Absolute tool kit: a soft roller head for tile and marble, a direct-drive head for carpet, a crevice tool and a dusting brush, on a 0.54 litre bin. It is for a flat with hard floors and a rug or two, where the daily job is dust, crumbs and hair rather than deep carpet work.",
+       "does": "It is the machine that made cordless vacuuming normal: 115 air watts, a bin you empty with a trigger instead of a bag, and a filter you wash under the tap. The soft roller head is the part that earns the price on Indian floors, because it lifts fine dust off tile without throwing it back, and the body lifts off the wand to become a handheld for the sofa and the car. Dyson's service is the other half of what you pay for - two years including accidental damage, and a repair network that collects from your door.",
+       "beat": "It loses on price by a distance: Rs 29,899 against Rs 14,568 for the AGARO below, for the same daily job. The 40 minutes is on the lowest setting and closer to seven on max, the bin needs emptying twice in a big flat, and the battery is a service part rather than something you swap mid-clean. Take it if the floors are mostly hard and you want the lightest tool with the best service behind it; take the AGARO if you want crumbs and hair gone for half the money. Cost to own is the machine plus a filter every year or two.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same V8 Absolute at 4.5 from 22 ratings, too thin to judge, so the Amazon count is the one used.",
+       "image": "photos/p4/vac-cordless-dyson-v8.jpg"
+      },
+      {
+       "brand": "AGARO",
+       "name": "Supreme Cordless Stick Vacuum Cleaner, 400 W",
+       "price": 14568,
+       "store": "Amazon",
+       "rating": 4.2,
+       "ratings": 2469,
+       "url": "https://www.amazon.in/dp/B0BCGCPL8Z",
+       "images": [
+        "photos/p4/vac-cordless-agaro-supreme.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Cordless stick, 2-in-1 handheld"
+        },
+        {
+         "k": "Suction",
+         "v": "25 kPa"
+        },
+        {
+         "k": "Run time",
+         "v": "Up to 60 min low, 20 medium, 8 high"
+        },
+        {
+         "k": "Bin",
+         "v": "0.5 L"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "4.2 from 2,469 ratings on the Amazon listing that carries the Rs 14,568 price; 400 W brushless motor, 25 kPa, 2,000 mAh battery, 60/20/8-minute run times, 0.5 L bin, mattress brush and one-year warranty confirmed on agarolifestyle.com for the Supreme",
+       "what": "AGARO's cordless stick: a 400 W brushless motor, 25 kPa of suction, a 0.5 litre bin and a body that lifts off the wand to become a handheld. The box carries a motorised floor brush, a mattress brush, a crevice nozzle and a bristle brush, and it is the machine for a flat that wants cordless convenience without paying Dyson money.",
+       "does": "It gives you the same shape of tool for half the price: 25 kPa is enough for tile, crumbs and hair, the three speeds include a quiet one for a quick pass before guests arrive, and the mattress brush is the attachment people actually keep using, for bedding. The bin empties one-handed, the filter washes, and AGARO quotes up to 60 minutes on the lowest setting, which is a whole flat if you stay off the top speed.",
+       "beat": "It loses on suction, build and service: the Dyson pulls harder, the body is plastic where the Dyson is not, and the warranty is one year against two. Run time drops to about eight minutes on high, and the five-hour charge means one flat per charge rather than the whole house in one go. AGARO's own store lists it at Rs 15,490 and out of stock, so buy it where it is in stock at the price shown. Take it if the job is crumbs and hair on hard floors; take the Dyson if you want the machine to still be working in ten years. Cost to own is the machine plus a spare filter.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart's AGARO stick listings are different models at 20 and 12 ratings, so they were not used.",
+       "image": "photos/p4/vac-cordless-agaro-supreme.jpg"
+      }
+     ]
     },
     {
      "slug": "wet-and-dry",
      "name": "Wet and dry",
-     "gate": "Suction that survives water, with a tank you can empty without mess."
+     "gate": "Suction that survives water, with a tank you can empty without mess.",
+     "pick": {
+      "brand": "Tineco",
+      "name": "Floor ONE i5 Stretch Plus II, cordless wet and dry washer",
+      "price": 27999,
+      "store": "Amazon",
+      "rating": 4.5,
+      "ratings": 1267,
+      "url": "https://www.amazon.in/dp/B0F3GYMWG5",
+      "images": [
+       "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Type",
+        "v": "Cordless hard-floor washer, vacuums and mops"
+       },
+       {
+        "k": "Suction",
+        "v": "20 kPa"
+       },
+       {
+        "k": "Tanks",
+        "v": "0.8 L clean and dirty, separate"
+       },
+       {
+        "k": "Run time",
+        "v": "45 min quiet, 30 min eco"
+       },
+       {
+        "k": "Warranty",
+        "v": "2 years"
+       }
+      ],
+      "proof": "4.5 from 1,267 ratings on the Amazon listing that carries the Rs 27,999 price; 20 kPa suction, 0.8 L tank, 180-degree lay-flat body, self-cleaning dock and 45/30-minute run times confirmed on tinecoindia.in for the Floor ONE i5 Stretch Plus II",
+      "what": "A cordless hard-floor washer: it vacuums and mops in one pass, lays clean water down and pulls the dirty water back into a separate tank, and the wand lies flat to 180 degrees to get under a bed. It suits a flat that is mostly tile or marble, where mopping with a bucket and wiper is the chore nobody wants.",
+      "does": "It does what a mop cannot, which is take the dirty water away instead of pushing it around, so the floor is dry within a minute and there is no grey film left behind. The two tanks keep clean and dirty water apart, the roller brush washes itself on the dock after each run, and the lay-flat wand reaches under furniture without moving it. On a marble or tile floor it replaces both a vacuum and a mop in one daily pass.",
+      "beat": "It loses on price, weight and carpet: Rs 27,999 against a few hundred for a bucket and wiper, 4.5 kg with a full tank is a machine you carry up stairs, and the brush is built for hard floors, so rugs and carpet are the wrong job for it. It also needs its roller brush replaced and a bottle of Tineco's solution to keep working as it should. Take it if the flat is tile or marble and mopping is what you hate; take a stick vacuum instead if you have carpet. Cost to own is the machine, a roller brush every few months, and the cleaning solution.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
+      "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg"
+     }
     },
     {
      "slug": "manual-mops",
@@ -28,7 +153,7 @@
      "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, two answered: cordless stick with two picks, wet and dry with one. Robot and mops are still open."
   },
   {
    "slug": "detergents",
