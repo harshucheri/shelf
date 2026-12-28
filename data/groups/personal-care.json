@@ -1191,7 +1191,114 @@
     {
      "slug": "body-lotion",
      "name": "Body lotion",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Joy",
+       "name": "Honey and Almonds Deep Nourishing Body Lotion, 600 ml",
+       "price": 299,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 272274,
+       "url": "https://www.flipkart.com/joy-honey-almonds-deep-nourishing-body-lotion-all-skin-types/p/itmc358f3c2aea9f",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "600 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 50"
+        },
+        {
+         "k": "Base",
+         "v": "Glycerine, mineral oil, honey"
+        },
+        {
+         "k": "Fragrance",
+         "v": "Strong, honey-sweet"
+        }
+       ],
+       "proof": "4.3 from 2,72,274 ratings on the Flipkart listing that carries the 299 price for 600 ml",
+       "what": "A 600 ml pump bottle of everyday body lotion: glycerine and mineral oil in a honey-and-almond scented base, thin enough to spread over a whole body in under a minute and cheap enough to use without counting pumps.",
+       "does": "It does the one job a daily lotion has, which is to hold water in the skin for a few hours after a bath. The glycerine pulls water in and the mineral oil seals it, and at 50 rupees per 100 ml it is the bottle you can finish in two months rather than save for Sundays.",
+       "beat": "It wins on cost per millilitre and on the evidence: 50 rupees per 100 ml against 183 for the Bodywise and 70 for the Parachute, on the largest rating base in the branch by a factor of twenty-five. Where it loses is in the ingredient list: the almond oil and honey the label names sit far below the glycerine and the mineral oil, so the nourishment in the name is the base doing its ordinary work, and the fragrance is strong enough that a sensitive nose will notice it before the lotion does anything. Cost to own is about 1,800 rupees a year at 10 ml a day. Suits anyone who wants a body lotion they will actually use every day; a flaky shin or a winter itch wants the urea card above it.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Be Bodywise",
+       "name": "10% Urea Body Lotion, 300 ml",
+       "price": 549,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 6318,
+       "url": "https://www.flipkart.com/bodywise-10-urea-body-lotion-48-hour-dry-skin-relief-very-flaky/p/itm38483416e694e",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "300 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 183"
+        },
+        {
+         "k": "Active",
+         "v": "10% urea"
+        },
+        {
+         "k": "Claim",
+         "v": "48-hour hydration"
+        }
+       ],
+       "proof": "4.4 from 6,318 ratings on the Flipkart listing that carries the 549 price for 300 ml",
+       "what": "A 300 ml bottle built around 10% urea, which is a humectant that also softens the thickened outer layer of skin. It is the lotion for shins, elbows and forearms that go scaly in a Delhi winter rather than for a whole body every day.",
+       "does": "Urea at 10% is the one ingredient in this branch that does something a plain emollient cannot: it holds water and breaks down the hard keratin that makes flaky skin flake. The percentage is printed on the label, so the claim is checkable, and 4.4 across 6,318 ratings is the second-largest base here.",
+       "beat": "It wins on the active, not the price: 10% urea printed on the front against a honey-and-almond name on the Joy, and it is the card to take if the skin is actually rough rather than merely dry. Where it loses is cost: 183 rupees per 100 ml, nearly four times the Joy, and a 300 ml bottle is a month of daily full-body use, so it is about 6,600 rupees a year if you use it everywhere. The 48-hour claim is a lab figure, not a day in an Indian winter. Suits very dry or flaky skin, keratosis on the arms, and anyone whose heels and shins crack by January.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Parachute Advansed",
+       "name": "Cocoa Repair Body Lotion, 400 ml",
+       "price": 278,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 10701,
+       "url": "https://www.flipkart.com/parachute-advansed-cocoa-repair-body-lotion-intense-moisture-400ml/p/itm3f2b7e2639c1a",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "400 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 70"
+        },
+        {
+         "k": "Base",
+         "v": "Cocoa butter, coconut oil"
+        },
+        {
+         "k": "Feel",
+         "v": "Rich, slow to sink in"
+        }
+       ],
+       "proof": "4.4 from 10,701 ratings on the Flipkart listing that carries the 278 price for 400 ml",
+       "what": "A 400 ml bottle of the richest lotion here: cocoa butter and coconut oil in a heavy cream base, sold on repair rather than on daily moisture.",
+       "does": "It seals better than the other two, which is what you want on hands, feet and any skin that has already cracked. The cocoa butter leaves a film that survives a handwash, so one application in the morning is still there at lunch.",
+       "beat": "It wins on richness per rupee: 70 rupees per 100 ml, the middle of the three, with more occlusive butter in it than the Joy carries oil. Where it loses is everywhere a light lotion is wanted: it takes a minute to sink in, it will stain a dark shirt collar, and the cocoa butter sits below the water and glycerine on the list, so the repair in the name is mostly the seal. Cost to own is about 2,500 rupees a year at 10 ml a day. Suits cracked heels, winter hands and anyone who does not mind a film; not for a body that runs oily.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "foot-care",
