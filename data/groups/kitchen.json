@@ -218,26 +218,6 @@
      }
     },
     {
-     "slug": "induction-cooktops",
-     "name": "Induction cooktops",
-     "gate": "Power that holds at low settings, with a surface that takes a hot pan.",
-     "empty": "Nothing here earns a card. The cooktops that sell in volume - Prestige 2000 W at Rs 2,599 with 11,492 ratings, Prestige 2200 W with 15,552, Lifelong 1800 W with 21,007, V-Guard 2000 W with 7,066 - are all rated in the low 4s, and the few rated higher have almost nobody behind them (Havells 2000 W infrared at 133 ratings, Prestige 2300 W at 49). A cooktop is bought on price, and at this end of the market none of them has a record worth putting a card on. The branch stays empty rather than filled with a stand-in.",
-     "more": [
-      {
-       "name": "Prestige 2000 W induction cooktop",
-       "why": "4.2 with 11,492 ratings at Rs 2,599: a good count, the rating is a shade low"
-      },
-      {
-       "name": "Havells 2000 W infrared cooktop",
-       "why": "4.3 but only 133 ratings"
-      },
-      {
-       "name": "Prestige 2300 W induction cooktop",
-       "why": "4.5 but only 49 ratings at Rs 4,555"
-      }
-     ]
-    },
-    {
      "slug": "ovens",
      "name": "Ovens",
      "gate": "Even heat across the cavity, with a capacity that fits your trays.",
@@ -275,7 +255,7 @@
      }
     }
    ],
-   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "storage-and-bottles",
