@@ -103,7 +103,8 @@
     {
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
-     "gate": ""
+     "gate": "",
+     "empty": "Single-origin Indian honey is sold by small producers and reviewed in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-reviewed single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened."
     },
     {
      "slug": "everyday-blended",
@@ -157,7 +158,7 @@
     "count": 300,
     "note": "ingested, so both numbers are held high"
    },
-   "blurb": "5 branches, four answered. Each one states what gets in."
+   "blurb": "5 branches, five answered. Each one states what gets in."
   },
   {
    "slug": "oils-and-ghee",
@@ -634,7 +635,41 @@
     {
      "slug": "green-and-herbal",
      "name": "Green and herbal",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Organic India",
+       "name": "Tulsi Sweet Lemon Green Tea, 4 x 25 tea bags",
+       "price": 627,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 24004,
+       "url": "https://www.flipkart.com/organic-india-tulsi-sweet-lemon-25-tea-bags-pack-4-green-bags-box/p/itmfekzypqrnuzdt",
+       "image": "photos/p2/tea-organicindia-tulsi-1.jpg",
+       "images": [
+        "photos/p2/tea-organicindia-tulsi-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Green tea with tulsi"
+        },
+        {
+         "k": "Count",
+         "v": "4 boxes x 25 bags"
+        },
+        {
+         "k": "Certification",
+         "v": "Certified organic"
+        }
+       ],
+       "proof": "4.4 with 24,004 ratings on the Flipkart listing that carries the price, Rs 627 for 100 tea bags",
+       "what": "Green tea with tulsi and lemon, four boxes of 25 bags. Tulsi is the adaptogen Indian households already use; here it is blended with green tea rather than sold as a herbal infusion on its own.",
+       "does": "It gives you a green tea that tastes of something - lemon and tulsi cover the grassiness that puts people off green tea - and it still carries the catechins. The organic certification is the part that matters for a leaf you steep rather than rinse.",
+       "beat": "It wins on taste and on certification: 24,004 ratings at 4.4, certified organic, and at about Rs 6 a bag it is cheaper per cup than a Lipton box. Where it loses is caffeine - it is a green tea, not a caffeine-free herbal - and to a plain green tea if you want the leaf to taste of tea rather than of tulsi and lemon. Cost to own: Rs 627 for 100 bags, roughly Rs 6 a cup, so about Rs 2,300 a year at one a day. Suits an evening cup for someone who does not like plain green tea; for caffeine-free, take a pure tulsi infusion instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "beans",
@@ -722,7 +757,7 @@
      ]
     }
    ],
-   "blurb": "5 branches, four answered. Each one states what gets in."
+   "blurb": "5 branches, five answered. Each one states what gets in."
   }
  ]
 }
