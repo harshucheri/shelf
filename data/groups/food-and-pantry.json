@@ -540,7 +540,41 @@
     {
      "slug": "ground-coffee",
      "name": "Ground coffee",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Nescafe",
+       "name": "Classic Roast and Ground Coffee, 200 g glass jar",
+       "price": 1217,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1254,
+       "url": "https://www.flipkart.com/nescafe-classic-coffee-imported-roast-ground/p/itmeb2db85bd2d02",
+       "image": "photos/p2/coffee-nescafe-rg-1.jpg",
+       "images": [
+        "photos/p2/coffee-nescafe-rg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Roast and ground"
+        },
+        {
+         "k": "Size",
+         "v": "200 g"
+        },
+        {
+         "k": "Pack",
+         "v": "Glass jar"
+        }
+       ],
+       "proof": "4.4 with 1,254 ratings on the Flipkart listing that carries the price, Rs 1,217 for 200 g",
+       "what": "Roast and ground coffee in a glass jar - not instant. This is the one you put in a filter, a moka pot or a French press.",
+       "does": "Ground coffee brewed properly tastes of more than instant ever will: the oils survive, and you get the body that a powder cannot hold. Nescafe's imported roast is a dark, chocolatey grind that works with milk in a South Indian filter too.",
+       "beat": "It wins on being real ground coffee at a supermarket price and on the jar, which reseals and keeps the grounds from staling as fast as a bag. Where it loses is that it is pre-ground and dark-roasted - a freshly roasted bean ground at home is better, and for filter coffee the grind needs to be finer than this. Cost to own: 200 g is roughly 25 to 30 cups, so about Rs 4,000 a year at one a day. Suits someone who wants a proper cup without buying a grinder; if you already own one, buy beans instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "instant",
@@ -578,43 +612,11 @@
        "does": "It dissolves in hot milk without a lump, which is the actual job of instant coffee here, and it holds a strong roasted flavour through milk and sugar. The pouch refills a jar you already own rather than buying another glass one.",
        "beat": "It wins on taste in milk and on price: 19,489 ratings at 4.4, and about Rs 208 per 100 g against Nescafe's Classic at Rs 484. Where it loses is to a pure coffee with no chicory if you drink it black, where chicory reads as bitter, and to a freeze-dried instant for a cleaner cup. Cost to own: a 200 g pouch is roughly 100 cups, so about Rs 1,500 a year at three cups a day. Suits milk coffee in a household; for black coffee, take the roast and ground below.",
        "checked": "2026-12-28"
-      },
-      {
-       "brand": "Nescafe",
-       "name": "Classic Roast and Ground Coffee, 200 g glass jar",
-       "price": 1217,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 1254,
-       "url": "https://www.flipkart.com/nescafe-classic-coffee-imported-roast-ground/p/itmeb2db85bd2d02",
-       "image": "photos/p2/coffee-nescafe-rg-1.jpg",
-       "images": [
-        "photos/p2/coffee-nescafe-rg-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Roast and ground"
-        },
-        {
-         "k": "Size",
-         "v": "200 g"
-        },
-        {
-         "k": "Pack",
-         "v": "Glass jar"
-        }
-       ],
-       "proof": "4.4 with 1,254 ratings on the Flipkart listing that carries the price, Rs 1,217 for 200 g",
-       "what": "Roast and ground coffee in a glass jar - not instant. This is the one you put in a filter, a moka pot or a French press.",
-       "does": "Ground coffee brewed properly tastes of more than instant ever will: the oils survive, and you get the body that a powder cannot hold. Nescafe's imported roast is a dark, chocolatey grind that works with milk in a South Indian filter too.",
-       "beat": "It wins on being real ground coffee at a supermarket price and on the jar, which reseals and keeps the grounds from staling as fast as a bag. Where it loses is that it is pre-ground and dark-roasted - a freshly roasted bean ground at home is better, and for filter coffee the grind needs to be finer than this. Cost to own: 200 g is roughly 25 to 30 cups, so about Rs 4,000 a year at one a day. Suits someone who wants a proper cup without buying a grinder; if you already own one, buy beans instead.",
-       "checked": "2026-12-28"
       }
      ]
     }
    ],
-   "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
   }
  ]
 }
