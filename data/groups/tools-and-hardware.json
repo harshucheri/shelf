@@ -86,7 +86,7 @@
        "ratings": 2911,
        "url": "https://www.flipkart.com/taparia-css12-spanner-set-double-sided-combination-wrench/p/itm93636e834c332?pid=WRSGEF8VHYEY735Y",
        "image": "photos/p5/spanner-taparia-css12-1.jpg",
-       "proof": "Drop-forged chrome vanadium steel, sizes 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22 mm, a ring and an open jaw on each spanner, roll pouch. Compared at Flipkart (4.4 from 2,911 ratings, Rs 793) and against industrial tool sellers quoting Rs 543 to Rs 678 for the same CSS12 set. The rating count is for the CSS12 set on that listing, not an aggregate across variants.",
+       "proof": "Drop-forged chrome vanadium steel, sizes 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22 mm, a ring and an open jaw on each spanner, roll pouch. Compared at Flipkart (4.4 from 2,911 ratings, Rs 793) and against Toolbuy's Rs 544 including tax for the same CSS12 set, MRP Rs 678. The rating count is for the CSS12 set on that listing, not an aggregate across variants.",
        "what": "Twelve drop-forged chrome vanadium combination spanners from 6 to 22 mm, ring at one end and open jaw at the other, in a roll pouch.",
        "does": "The sizes jump the way Indian fittings actually do - 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22 - so the 14 and the 17 that a tap body and a battery terminal need are in the set instead of a run of sizes nobody touches. The ring end takes the torque the open jaw cannot, and because each spanner is the same size at both ends you are never hunting for a matching pair. Drop-forged chrome vanadium is the part that matters: it holds its size under load where a cheap spanner's jaws spread and round the nut.",
        "beat": "Where it loses: plating is the weak point. Owners of Taparia spanners report surface rust on tools kept in a bag in a humid room, so wipe them down and keep them dry - a sprayed film of oil is enough. There is no ratcheting ring and no stubby size, so a long thread takes more swings than a ratcheting set would. Nothing on it can be serviced or replaced, so after the Rs 793 it costs nothing to own and a set of this steel lasts decades. It suits a household fixing its own taps, furniture and car; someone turning spanners daily should step up to a ratcheting combination set.",
@@ -294,11 +294,21 @@
        "proof": "Freemans' own product page for the GRIPP 5m lists the click-action front lock, the rubber jacket and unbreakable ABS case, the DURA-COAT blade and a belt clip. Compared at Flipkart on the listing that carries the price: 4.3 from 12,311 ratings, Rs 100, MRP Rs 195. The rating count is for the GR519 5 m tape on that listing, not an aggregate across variants. Freemans' own FAQ states that measuring tapes, spirit levels and hand tools carry a lifetime guarantee against defects in material and workmanship, replaced free of charge - which is the reason to buy the branded tape over an unbranded one at half the price.",
        "what": "A 5 metre pocket tape with a 19 mm steel blade in a rubber-jacketed ABS case, a front thumb lock and a belt clip.",
        "does": "The blade is the part you live with, and the coating on this one keeps the markings readable after a year in a drawer where the cheap tapes have gone grey. The front lock sits under the thumb, so you lock the blade at a measurement with the same hand that holds the case instead of turning it over. The rubber jacket is doing real work: a bare plastic case that gets dropped cracks at the mouth, the blade starts catching on the split, and the tape is finished. At Rs 100 it is the one that lives in most Indian toolbags, and 12,311 owners have kept it there. The guarantee is the other half of it: Freemans replaces a tape found defective in material or workmanship free of charge, for life, which no Rs 40 unbranded tape will do.",
-       "beat": "Where it loses: five metres of 19 mm blade does not stand out far on its own, so measuring a room by yourself means walking the tape back rather than stretching it across. There is no magnetic hook, so nothing holds the end on a steel stud while you walk. The belt clip is thin spring steel and bends out after a few months in a jeans pocket. Stanley's STHT-36127 gives you a heavier case and a stronger lock for Rs 288, which is the tape to buy if it is used weekly. Nothing here is serviceable: when the blade kinks, the tape is replaced. It suits a household that measures a shelf, a wall or a piece of furniture a few times a year, and the second tape that stays in the car.",
+       "beat": "Where it loses: five metres of 19 mm blade does not stand out far on its own, so measuring a room by yourself means walking the tape back rather than stretching it across. There is no magnetic hook, so nothing holds the end on a steel stud while you walk. The belt clip is thin spring steel and bends out after a few months in a jeans pocket. Stanley's own tape is the heavier tool at Rs 309, 4.4 from 499 owners on Flipkart, and it is the one to buy if the tape gets used weekly, which is the tape to buy if it is used weekly. Nothing here is serviceable: when the blade kinks, the tape is replaced. It suits a household that measures a shelf, a wall or a piece of furniture a few times a year, and the second tape that stays in the car.",
        "checked": "2026-12-28",
        "mrp": 195
       }
-     ]
+     ],
+     "alt": {
+      "brand": "Stanley",
+      "name": "STHT36067 measuring tape",
+      "price": 309,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 499,
+      "url": "https://www.flipkart.com/stanley-stht36067-812-measurement-tape/p/itmf4gfzzqpzjbux?pid=LVLE39QKQV6AGHHB",
+      "level": "Three times the price of the Freemans and 4.4 from 499 owners - a heavier case and a stronger lock, worth it only if the tape comes out of the drawer every week rather than twice a year."
+     }
     },
     {
      "slug": "spirit-levels",
