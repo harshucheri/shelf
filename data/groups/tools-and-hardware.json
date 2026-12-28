@@ -342,11 +342,18 @@
    "gate": "Something that protects you and that you will actually wear.",
    "branches": [
     {
-     "slug": "helmets",
-     "name": "Helmets",
+     "slug": "riding-helmets",
+     "name": "Riding helmets",
      "gate": "",
-     "empty": "Safety helmets are sold in single units and the best listing carries 73 ratings at 4.2; the welding helmet behind it is 4.2 from 62.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Nothing certified on a card yet",
+     "empty": "This branch is two-wheeler helmets, and the test here is the standard rather than the count: a helmet sold for riding in India has to carry IS 4151 and a BIS registration, and a helmet that cannot show both is not a candidate however many people have rated it. The marketplace counts this branch was emptied on - 4.2 from 73, 4.2 from 62 - are the wrong instrument for a safety product, so they are not the reason it is empty. The makers to read are the ones that sell direct and print the standard: Vega, Studds and Steelbird all publish IS 4151 on their own pages. Nothing has been confirmed on a maker's page yet, which is why there is no card."
+    },
+    {
+     "slug": "site-helmets",
+     "name": "Site helmets",
+     "gate": "",
+     "emptyHead": "Nothing certified on a card yet",
+     "empty": "Industrial helmets are a different product from a riding helmet and the two are not interchangeable: this branch is IS 2925 and EN 397, protection from a falling object on a site, and it is not legal headgear on a motorcycle. The maker to read first is Karam, which sells through its own store and names its standards on its own product pages; a reseller page states EN 397 and IS 2925 for the PN561 and PN581, and that is a lead until it is confirmed on karam.in. A certified helmet from a maker's store usually carries no rating at all, so the card will lead with the standard and say the count is absent rather than treating that as a fault."
     },
     {
      "slug": "safety-gear-gloves",
