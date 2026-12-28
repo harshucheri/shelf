@@ -1308,8 +1308,10 @@
        "rating": 4.3,
        "ratings": 19679,
        "url": "https://www.flipkart.com/garnier-new-naturals-hair-color-keratin-permanent-ammonia-free-shade-3-darkest-brown/p/itm9f51accefda62?pid=HRCDFNKQRNZEGX6F",
-       "image": "",
-       "images": [],
+       "image": "photos/p6/haircolour-garnier-shade3-1.jpg",
+       "images": [
+        "photos/p6/haircolour-garnier-shade3-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
