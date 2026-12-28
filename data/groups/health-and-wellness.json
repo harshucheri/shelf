@@ -397,12 +397,12 @@
      "picks": [
       {
        "brand": "Volini",
-       "name": "Activ Pain Relief Spray, 3 x 40 g",
-       "price": 294,
+       "name": "Activ Pain Relief Spray, 2 x 60 g",
+       "price": 395,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 5082,
-       "url": "https://www.flipkart.com/volini-activ-pain-relief-spray/p/itmbcd9ad805aead",
+       "ratings": 5083,
+       "url": "https://www.flipkart.com/volini-activ-pain-relief-spray/p/itmbcd9ad805aead?pid=BPRGWMK3TFE27NQU",
        "image": "photos/p2/spray-volini-1.jpg",
        "images": [
         "photos/p2/spray-volini-1.jpg"
@@ -414,20 +414,20 @@
         },
         {
          "k": "Pack",
-         "v": "3 x 40 g"
+         "v": "2 x 60 g"
         },
         {
          "k": "Use",
          "v": "Sports and muscle pain"
         }
        ],
-       "proof": "4.4 with 5,082 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
-       "what": "A spray rather than a rub, in three 40 g cans: diclofenac diethylamine with methyl salicylate at 10% w/w, menthol at 5% w/w and virgin linseed oil at 3% w/w, which is the same set of actives as the gel in a form you can aim. The can sprays at any angle, upside down included, which is the one thing it does that a tube cannot.",
+       "proof": "4.4 with 5,083 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
+       "what": "A spray rather than a rub, in two 60 g cans: diclofenac diethylamine with methyl salicylate at 10% w/w, menthol at 5% w/w and virgin linseed oil at 3% w/w, which is the same set of actives as the gel in a form you can aim. The can sprays at any angle, upside down included, which is the one thing it does that a tube cannot.",
        "does": "For a shoulder you cannot reach, a calf, or a back you cannot twist to rub, it puts an anti-inflammatory on the spot without help and without touching the skin. The trade is dose: a spray lays down less per application than a measured rub, so a broad lower back takes more of it and the can empties faster.",
        "beat": "The cautions matter more than the convenience. It is flammable, it does not go on broken skin, and heat must not go on top of it: no hot water bottle and no heating pad over the sprayed area, because the methyl salicylate is already warming the skin and stacking heat on that is how people burn themselves. It is not for under-12s without a doctor. Its weakness: for a large area, or for anyone who can reach the spot, the gel is cheaper per gram and puts down more per application.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
-       "evidenceNote": "The composition is read off the pack label as sold in India: diclofenac diethylamine, methyl salicylate 10% w/w, menthol 5% w/w, virgin linseed oil 3% w/w. The rating is the Flipkart listing's, 5,082 at 4.4, and it has not yet been re-read on a rendered page. The heat caution is on the label and repeated by the pharmacy that sells it."
+       "evidenceNote": "The composition is read off the pack label as sold in India: diclofenac diethylamine, methyl salicylate 10% w/w, menthol 5% w/w, virgin linseed oil 3% w/w. The price, rating and count are the Flipkart listing's - Rs 395 for two 60 g cans, 4.4 from 5,083 - re-read on the rendered product page today with this pack's product id pinned; the page also shows Rs 375 with a bank offer, so the figure here is the plain price. The heat caution is on the label and repeated by the pharmacy that sells it."
       }
      ]
     },
@@ -442,7 +442,7 @@
        "price": 216,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 39715,
+       "ratings": 39735,
        "url": "https://www.flipkart.com/creto-heating-pad-gel-full-body-pain-reliever-electric-1-l-hot-water-bag/p/itm2606185731806",
        "image": "photos/p2/heatpad-creto-1.jpg",
        "images": [
@@ -462,13 +462,13 @@
          "v": "Mains, with cord"
         }
        ],
-       "proof": "4.3 with 39,715 ratings on the Flipkart listing that carries the price, Rs 200",
+       "proof": "4.3 with 39,735 ratings on the Flipkart listing that carries the price, Rs 216",
        "what": "A gel-filled electric pad sold as a hot water bag replacement: it heats from the mains, the gel holds the warmth, and one litre of it gives steady dry heat over a back or a shoulder. The listing says it cuts off automatically; that claim is the maker's and I could not verify it against a spec sheet.",
        "does": "It stays warm far longer than a bottle filled from a kettle, and there is no boiling water to carry, which is the part that burns people. The published case series on body heating devices counted 1,343 burn patients from hot water bottles, hot wheat bags and heating pads, mostly on the legs and feet, so the whole point of a pad like this is that it removes the kettle from the routine rather than the heat.",
        "beat": "Treat the cut-off as unproven: never sleep on it, never use it over an area you cannot feel, and keep the cover between it and bare skin. That is the weakness, and it is the one that matters, because a heat pad used past the point of comfort is how the burns in that case series happened. It also needs a socket while it heats, so it is not the thing for a hotel or a sofa away from a plug, and for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is the Flipkart listing's, 4.3 from 39,715. The price was 200 when the card was written and reads 216 on the same listing today, from the same read method, so treat it as awaiting the rendered-page check. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices."
+       "evidenceNote": "The rating and price are the Flipkart listing's, 4.3 from 39,735 at Rs 216, re-read on the rendered search page today. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices. On the modern shape: CRETO also sells a cordless rechargeable version of this pad at Rs 225, and it has 18 ratings, while a second cordless model has 13. The cordless idea is the better one - you are not tethered to a socket - but with eighteen owners behind it there is nothing to judge, so the corded pad with 39,735 owners carries the card and the beat says the cord is the trade."
       }
      ]
     },
