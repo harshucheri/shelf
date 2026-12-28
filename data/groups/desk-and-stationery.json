@@ -8,14 +8,14 @@
    "gate": "Light that does not tire your eyes at night, aimed where you need it.",
    "branches": [
     {
-     "slug": "study-lamps",
+     "slug": "desk-lamps-study-lamps",
      "name": "Study lamps",
      "gate": "",
      "emptyHead": "The lamps here are unbranded and uncounted",
      "empty": "Every study lamp on this shelf is a Rs 190 to Rs 460 USB lamp from a name nobody knows, rated 3.9 to 4.3 with no counts worth the word. A desk lamp is a real decision - flicker, colour temperature and a diffused beam matter for reading - and none of these state any of it. What would earn the place is a lamp with a stated CRI and a flicker-free claim from a brand with a real record, which in India means Wipro or Philips rather than a marketplace label."
     },
     {
-     "slug": "monitor-light-bars",
+     "slug": "desk-lamps-monitor-light-bars",
      "name": "Monitor light bars",
      "gate": "",
      "emptyHead": "Light bars here have no record at all",
@@ -31,7 +31,7 @@
    "gate": "Something that holds the weight, at a height that saves your neck.",
    "branches": [
     {
-     "slug": "chairs",
+     "slug": "chairs-and-stands-chairs",
      "name": "Chairs",
      "gate": "",
      "emptyHead": "Chairs are the furniture lane's card",

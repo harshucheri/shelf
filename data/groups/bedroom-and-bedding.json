@@ -67,7 +67,7 @@
    "gate": "A fill that holds its shape through the night, a loft that suits how you sleep, and a cover you can wash.",
    "branches": [
     {
-     "slug": "memory-foam",
+     "slug": "pillows-memory-foam",
      "name": "Memory foam",
      "gate": "A foam that holds the neck where the spine wants it, and a cover you can wash.",
      "picks": [
@@ -153,7 +153,7 @@
      ]
     },
     {
-     "slug": "latex",
+     "slug": "pillows-latex",
      "name": "Latex",
      "gate": "Natural latex that springs back instead of packing down.",
      "emptyHead": "Nothing worth a card yet",
@@ -275,7 +275,7 @@
    "gate": "A layer stack you can understand, foam or latex of a real density, and a feel that matches how you sleep.",
    "branches": [
     {
-     "slug": "memory-foam",
+     "slug": "mattresses-memory-foam",
      "name": "Memory foam",
      "gate": "Memory foam over a support base, dense enough not to sag, in a medium feel most people sleep well on.",
      "more": [
@@ -360,7 +360,7 @@
      ]
     },
     {
-     "slug": "latex",
+     "slug": "mattresses-latex",
      "name": "Latex",
      "gate": "Real latex over a support layer, springy and cool, firm enough to hold your back straight.",
      "picks": [
@@ -472,7 +472,7 @@
    "blurb": "A layer that changes how the mattress under you feels, when the mattress itself is still sound.",
    "branches": [
     {
-     "slug": "memory-foam",
+     "slug": "mattress-toppers-memory-foam",
      "name": "Memory foam",
      "gate": "Adaptive memory foam over a support layer, with a base that grips and a cover you can wash.",
      "picks": [
@@ -517,7 +517,7 @@
      ]
     },
     {
-     "slug": "latex",
+     "slug": "mattress-toppers-latex",
      "name": "Latex",
      "gate": "Natural latex in a topper, with the maker naming the latex and the cover.",
      "empty": "Latex toppers sell in small numbers here and the best of them sits under four stars on a few hundred ratings. A topper is the one place where a badly made layer shows up inside a month, so the branch waits for a maker who names the latex and has owners behind it.",
@@ -607,7 +607,7 @@
    "gate": "Fabric that actually blocks light, and a panel that covers the window rather than part of it.",
    "branches": [
     {
-     "slug": "blackout",
+     "slug": "curtains-blackout",
      "name": "Blackout",
      "gate": "Light blocked at the fabric, not by a lining that peels after a wash.",
      "picks": [

@@ -52,7 +52,7 @@
    "gate": "Wood or board that carries the weight without creaking, in the size the mattress needs.",
    "branches": [
     {
-     "slug": "solid-wood",
+     "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
      "gate": "",
      "empty": "Sheesham beds come from small workshops: the best carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings.",
@@ -66,7 +66,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "metal",
+     "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.",
@@ -171,7 +171,7 @@
    "gate": "A top that takes a hot dish and a chair that takes a person leaning back.",
    "branches": [
     {
-     "slug": "solid-wood",
+     "slug": "dining-tables-and-chairs-solid-wood",
      "name": "Solid wood",
      "gate": "",
      "empty": "The one solid wood dining set that comes closest is the Deuba Sheesham 4-seater at 4.4 from 1,201 ratings (Rs 13,861); it is a single set, and it is not on a card yet. Everything that sells in volume is a foldable engineered wood set at 4.2 from 8,449 (Rs 998).",
@@ -192,7 +192,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "chairs",
+     "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one listing that comes closest is a stackable plastic chair set at 4.3 from 1,371 ratings (Rs 9,390); the wooden dining chairs behind it carry 471.",
@@ -296,7 +296,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "gaming",
+     "slug": "office-chairs-gaming",
      "name": "Gaming",
      "gate": "",
      "emptyHead": "Nothing worth a card yet",
@@ -333,7 +333,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "metal",
+     "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.",

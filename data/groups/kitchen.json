@@ -317,7 +317,7 @@
    "gate": "Material that takes a microwave and a dishwasher without crazing.",
    "branches": [
     {
-     "slug": "ceramic",
+     "slug": "dinnerware-ceramic",
      "name": "Ceramic",
      "gate": ""
     },

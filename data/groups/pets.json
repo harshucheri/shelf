@@ -8,7 +8,7 @@
    "gate": "A named protein first, for the life stage, from a maker who tests their batches.",
    "branches": [
     {
-     "slug": "dry",
+     "slug": "dog-food-dry",
      "name": "Dry",
      "gate": "Complete food a healthy adult dog can eat every day, at a cost per kilo you can live with.",
      "emptyHead": "Waiting on a clean photograph",
@@ -62,7 +62,7 @@
    "gate": "Meat first, for the life stage, without filler that passes straight through.",
    "branches": [
     {
-     "slug": "dry",
+     "slug": "cat-food-dry",
      "name": "Dry",
      "gate": "Complete dry food a cat will finish, with the taurine it cannot make itself.",
      "emptyHead": "Waiting on a clean photograph",

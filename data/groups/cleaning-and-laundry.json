@@ -171,7 +171,7 @@
    "gate": "A dose that cleans a real load, in the machine you actually have.",
    "branches": [
     {
-     "slug": "front-load",
+     "slug": "detergents-front-load",
      "name": "Front-load",
      "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
      "picks": [
@@ -216,7 +216,7 @@
      ]
     },
     {
-     "slug": "top-load",
+     "slug": "detergents-top-load",
      "name": "Top-load",
      "gate": "A formula that rinses clean in a top loader, dosed per load.",
      "picks": [
@@ -281,7 +281,7 @@
      "empty": "Nothing sold here as a general hand-wash or bucket-wash liquid has enough of a buyer record to put on the page. The liquids with the deep counts are all machine liquids, and they sit in the front-load and top-load branches above. The branch stays empty rather than filled with a stand-in."
     },
     {
-     "slug": "bars",
+     "slug": "detergents-bars",
      "name": "Bars",
      "gate": "A bar that shifts collar grime without shredding the fabric.",
      "picks": [
@@ -358,7 +358,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "bars",
+     "slug": "dishwash-bars",
      "name": "Bars",
      "gate": "A bar that cuts grease on a plate without scratching the glaze.",
      "empty": "The bar is the cheapest way to wash a dish: Vim's is 4.4 from 8,900 at 60 rupees, and a bar lasts longer per rupee than a bottle of gel. It is the default pick and I have not yet found the bar that beats it on how long it lasts, so the card waits for that comparison.",
@@ -467,7 +467,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "gloves",
+     "slug": "cleaning-tools-gloves",
      "name": "Gloves",
      "gate": "",
      "empty": "Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.",

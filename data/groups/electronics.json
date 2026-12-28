@@ -79,7 +79,7 @@
      "empty": "The Redmi Note 14 Pro 5G is rated 4.3 from 7,084 ratings and the Note 14 5G 4.2 from 4,826. Waiting on a clean frame of the exact storage variant and a price read."
     },
     {
-     "slug": "refurbished",
+     "slug": "phones-refurbished",
      "name": "Refurbished",
      "gate": "",
      "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next.",
@@ -102,7 +102,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "gaming",
+     "slug": "laptops-gaming",
      "name": "Gaming",
      "gate": "",
      "emptyHead": "Waiting on a clean photograph",
@@ -116,7 +116,7 @@
      "emptyHead": "Nothing worth a card yet"
     },
     {
-     "slug": "refurbished",
+     "slug": "laptops-refurbished",
      "name": "Refurbished",
      "gate": "",
      "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",

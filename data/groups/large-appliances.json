@@ -29,7 +29,7 @@
      "empty": "The Voltas Beko 472 L INOX side-by-side is rated 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
     {
-     "slug": "convertible",
+     "slug": "refrigerators-convertible",
      "name": "Convertible",
      "gate": "",
      "emptyHead": "Waiting on a clean photograph",
@@ -45,7 +45,7 @@
    "gate": "A machine that lifts Indian stains, with a drum and motor that last past the warranty.",
    "branches": [
     {
-     "slug": "front-load",
+     "slug": "washing-machines-front-load",
      "name": "Front load",
      "gate": "",
      "picks": [
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "slug": "top-load",
+     "slug": "washing-machines-top-load",
      "name": "Top load",
      "gate": "",
      "picks": [

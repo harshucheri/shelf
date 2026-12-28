@@ -344,7 +344,7 @@
    "gate": "Nuts that are fresh, from an origin worth naming, in a pack that keeps them that way.",
    "branches": [
     {
-     "slug": "whole",
+     "slug": "dry-fruits-and-nuts-whole",
      "name": "Whole",
      "gate": "",
      "picks": [
@@ -579,7 +579,7 @@
    "gate": "Whole spice, ground recently, from a brand that names what is in the pack.",
    "branches": [
     {
-     "slug": "whole",
+     "slug": "spices-and-masalas-whole",
      "name": "Whole",
      "gate": "",
      "picks": [
@@ -986,7 +986,7 @@
      ]
     },
     {
-     "slug": "instant",
+     "slug": "coffee-instant",
      "name": "Instant coffee",
      "gate": "Freeze dried rather than spray dried, so it tastes of coffee and not of the tin.",
      "picks": [
