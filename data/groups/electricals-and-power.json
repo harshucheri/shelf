@@ -358,24 +358,67 @@
      "name": "AA and AAA",
      "gate": "",
      "emptyHead": "Nothing worth a card yet",
-     "empty": "The alkaline AA shelf is Duracell and Panasonic at 4.2 to 4.4, 110 to 480 rupees for packs of four up to twenty-four cells. Nothing in it is a decision worth a card: the same cells are in every shop, the price moves weekly, and the pack size changes the cost per cell more than the brand does."
+     "empty": "Alkaline AA and AAA are a commodity shelf: Duracell and Panasonic sit at 4.2 to 4.4 from a few hundred to a few thousand ratings, and the decision is pack size and price per cell, not which battery is better. Nothing here makes a day better, so nothing is carded; if you are buying AA regularly, the rechargeable branch is the answer and this one stays empty on purpose."
     },
     {
      "slug": "rechargeable",
      "name": "Rechargeable",
-     "gate": "",
+     "gate": "A charger and cells that pay for themselves, with the capacity and the charge time printed rather than implied, and an owner base big enough to trust.",
      "emptyHead": "Nothing worth a card yet",
-     "empty": "Rechargeables here are Envie almost alone: 3.9 to 4.2 across the range, 394 rupees for four AA cells at 1,000 mAh and 906 for the 3,200 mAh set, with the fast charger at 1,099. The capacity printed is the marketing figure rather than a tested one, and the setup costs more than a year of alkalines for a remote, so nothing earns a card yet."
+     "picks": [
+      {
+       "brand": "Envie",
+       "name": "SprintX ECR 11 MC Charger with 4 x AA 2800 mAh Ni-MH",
+       "price": 807,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 2948,
+       "url": "https://www.flipkart.com/envie-ultra-fast-charger-ecr-11-mc-aa-aaa-ni-mh-rechargeable-batteries-4xaa2800-over-charge-protection-camera-battery/p/itm3695f168336b3?pid=ACCFYHTB2F7YFFXR",
+       "images": [
+        "photos/p13/battery-envie-charger.jpg"
+       ],
+       "image": "photos/p13/battery-envie-charger.jpg",
+       "specs": [
+        {
+         "k": "Cells",
+         "v": "4 x AA, 2800 mAh"
+        },
+        {
+         "k": "Chemistry",
+         "v": "Ni-MH"
+        },
+        {
+         "k": "Charger",
+         "v": "LCD, 2 or 4 cells"
+        },
+        {
+         "k": "Charge time",
+         "v": "About 16 h at 280 mA (printed on the cell)"
+        },
+        {
+         "k": "Retention",
+         "v": "70% after two years (printed on the cell)"
+        }
+       ],
+       "proof": "Charger plus four 2800 mAh Ni-MH AA cells, LCD display, Rs 807 on Flipkart, 4.1 from 2,948 ratings",
+       "what": "A four-bay charger with four 2800 mAh AA cells in the box. The cells carry their own numbers on the wrapper: 2800 mAh, a 16-hour charge at 280 mA, and 70 per cent of the charge still there after two years on the shelf.",
+       "does": "It ends the cycle of buying alkaline cells. Four 2800 mAh cells, recharged, replace a few hundred disposable AAs over their life, which is the whole point: the remote, the wall clock, the toys and the trimmer stop being a shopping item. The charger holds two or four cells, shows each bay on an LCD, and takes AA and AAA Ni-MH or Ni-Cd, so the AAAs in the house use the same box.",
+       "beat": "It is not a fast charger, whatever the SprintX name says: the cell itself prints about sixteen hours at 280 mA, so cells go in overnight rather than in an hour, and anyone who wants a battery back in the remote tonight should keep a pack of alkalines as well. Ni-MH also self-discharges - the 70 per cent figure is over two years, not zero loss - and the charger will not touch lithium cells or non-rechargeables. At 4.1 from 2,948 ratings it is a well-used product rather than a loved one, and the weak ratings are worth reading before you buy.",
+       "checked": "2026-12-29",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from the cells' own wrapper and the listing: four AA Ni-MH cells at 2800 mAh, printed charge of about 16 hours at 280 mA and 70 per cent charge retained after two years, in an ECR 11 MC SprintX charger with an LCD, two or four bays, and AA/AAA Ni-MH and Ni-Cd support. The brand is Envie, an Indian battery brand whose rechargeable line is sold through Croma as well as the marketplaces; I could not find a maker spec sheet online that prints more than the wrapper does, so nothing beyond the wrapper and the listing is claimed here. The price, rating and count are the Flipkart listing's, Rs 807 and 4.1 from 2,948 ratings, read on the rendered product page today with this product id pinned. On independent evidence: no lab test of this bundle that I could find; the case rests on the printed capacity and on 2,948 owners, and the rating is honest about the product being competent rather than excellent. The field at this money: the same charger sells body-only at Rs 299 from 4,977 at 3.8, and with the four cells at Rs 749 from 1,959 at 3.9 on a second listing; ECR 31 Rapide is Rs 649 from 780, and Envie's Ni-Cd 1000 mAh four-pack is Rs 394 from 855 at 4.1, which is the cheap route if the devices are low-drain. Panasonic's Eneloop, the usual answer elsewhere, is not sold on Flipkart India at all. Conclusion: it wins on being the rechargeable kit with the biggest owner base at a price a household recovers quickly, and it is not good for anyone who needs a cell charged in an hour, for lithium devices, or for a house that will not keep the charger somewhere visible."
+      }
+     ]
     },
     {
      "slug": "button-cells",
      "name": "Button cells",
      "gate": "",
      "emptyHead": "Nothing worth a card yet",
-     "empty": "A CR2032 is 67 to 186 rupees and the ratings sit at 4.1 to 4.2 for Panasonic, Maxell and Duracell alike. There is nothing to choose between them beyond the date code on the blister, which no listing shows, so the branch carries no card."
+     "empty": "A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, 1 answered. Each one carries the line a product has to prove."
   }
  ]
 }
