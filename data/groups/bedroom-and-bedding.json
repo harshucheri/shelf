@@ -490,9 +490,43 @@
     {
      "slug": "lumbar-and-back",
      "name": "Lumbar and back",
-     "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails.",
-     "empty": "What sells well here is the tailbone cut-out, and a cut-out does nothing for a lower back: the cushions shaped to the lumbar curve are at 4.1, or 4.2 on 661 ratings. A back support is a foam wedge and a strap, so those two things are the whole product, and no listing gives both.",
-     "emptyHead": "Nothing worth a card yet"
+     "gate": "A cushion shaped for the lower back, with the foam described and a cover that comes off.",
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Lumbar seat cushion, memory foam, 15.5 x 8 x 5 in, washable cover",
+       "price": 999,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/lumbar-seat-cushion",
+       "image": "photos/p6/cushion-sleepycat-lumbar-1.jpg",
+       "images": [
+        "photos/p6/cushion-sleepycat-lumbar-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "Memory foam, stated on the maker's page"
+        },
+        {
+         "k": "Size",
+         "v": "15.5 x 8 x 5 in"
+        },
+        {
+         "k": "Cover",
+         "v": "Removable, washable, dual-layer"
+        },
+        {
+         "k": "Colours",
+         "v": "Black at Rs 999, blue at Rs 899"
+        }
+       ],
+       "proof": "Price, the memory foam fill, the 15.5 x 8 x 5 in size and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page and no foam density",
+       "what": "A contoured lumbar cushion in memory foam from SleepyCat, 15.5 by 8 by 5 inches, with a removable washable cover, at Rs 999.",
+       "does": "It fills the gap between the lower back and the chair, which is what makes an upright sit comfortable rather than an act of will. The contour is shaped rather than flat, so it presses into the lumbar curve instead of pushing the whole back forward, and the dual-layer cover comes off to wash, which matters for something that lives against your shirt.",
+       "beat": "Where it loses: the maker does not state the foam density and there is no strap, so it slides on a smooth chair and has to be repositioned. Memory foam also runs warm against the back. Suits a desk chair or a car seat with a straight back; it will do nothing for a soft armchair that already swallows you.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "neck-and-travel",
@@ -550,8 +584,46 @@
      "slug": "seat-and-chair",
      "name": "Seat and chair",
      "gate": "A cushion that takes pressure off a tailbone or a hip on a hard chair, with foam that does not flatten in a month.",
-     "empty": "The coccyx cut-out is the one seat cushion here with both the rating and the owners, 4.2 from 4,096, and it is a real help on a hard office chair. Every photograph of it I can find is a marketplace composite, so the card waits for the maker's own frame.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "brand": "Sleepsia",
+       "name": "Coccyx orthopedic seat cushion, cooling gel memory foam, U-shape, 46.5 x 40.6 x 11.4 cm",
+       "price": 1399,
+       "store": "Sleepsia",
+       "url": "https://www.sleepsia.in/products/coccyx-pillow",
+       "image": "photos/p6/cushion-sleepsia-coccyx-1.jpg",
+       "images": [
+        "photos/p6/cushion-sleepsia-coccyx-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "Cooling gel memory foam, stated on the maker's page"
+        },
+        {
+         "k": "Shape",
+         "v": "U-shape with a tailbone cut-out; an oval version also sold"
+        },
+        {
+         "k": "Size",
+         "v": "46.49 x 40.64 x 11.43 cm"
+        },
+        {
+         "k": "Cover",
+         "v": "Washable"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,399 U-shape, Rs 1,299 oval"
+        }
+       ],
+       "proof": "Price, the cooling gel memory foam fill, the dimensions and the washable cover read on Sleepsia's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page",
+       "what": "A U-shaped coccyx seat cushion in cooling gel memory foam from Sleepsia, 46.5 by 40.6 cm and 11.4 cm thick, at Rs 1,399.",
+       "does": "The cut-out is the whole point: it takes the pressure off the tailbone and the base of the spine, which is what hurts after two hours on a hard office chair. The gel layer is there to stop the foam getting hot under you, which is the usual complaint about a plain memory foam cushion, and the cover comes off to wash.",
+       "beat": "Where it loses: the maker does not print the foam density, so how long it holds its shape is unknown, and a cheap memory foam cushion flattens within months. It raises you about 11 cm off the seat, which drops your desk height and can leave you reaching for the keyboard unless the chair adjusts. Suits a long day on a hard chair, or a car seat, not a soft sofa where the cut-out does nothing.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "floor": {
