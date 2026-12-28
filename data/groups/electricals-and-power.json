@@ -10,9 +10,45 @@
     {
      "slug": "with-surge-protection",
      "name": "With surge protection",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "Two are researched and priced: the Portronics Power Plate 9 Pro, 2,500 W across seven outlets, at 1,099 rupees with 4.5 on Flipkart, and the Honeywell 4-socket surge protector at 999 against a 1,724 MRP. The branch waits on a clean photograph of either board: what sells underneath them is 4.1 at best and pictured as a spec graphic rather than as the model you would plug in."
+     "gate": "A board that clamps a spike, holds the plugs you actually own and states its rating.",
+     "picks": [
+      {
+       "brand": "Portronics",
+       "name": "Power Plate 9 Pro desktop charging station, 2,500 W, 7-in-1",
+       "price": 1099,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 134,
+       "url": "https://www.flipkart.com/portronics-power-plate-9-pro-2500w-7-in-1-charging-station-universal-sockets-usb-a-type-c-4-socket-extension-boards/p/itme2d49eaea4fb6",
+       "image": "photos/p6/extension-portronics-plate9pro-1.jpg",
+       "images": [
+        "photos/p6/extension-portronics-plate9pro-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Rating",
+         "v": "2,500 W"
+        },
+        {
+         "k": "Sockets",
+         "v": "4 universal sockets plus 2 USB-A and 1 USB-C"
+        },
+        {
+         "k": "Form",
+         "v": "Desktop cube on a 1.5 m cord"
+        },
+        {
+         "k": "Count",
+         "v": "134 ratings - small, boards are bought in electrical shops"
+        }
+       ],
+       "proof": "4.5 from 134 ratings on the Flipkart listing that carries the Rs 1,099 price; the 2,500 W and the port count are Portronics' own for the model",
+       "what": "A desktop cube that turns one wall socket into four universal sockets, two USB-A and one USB-C, rated to 2,500 W, at Rs 1,099.",
+       "does": "The cube shape is what makes it useful on a desk: four plugs go in at right angles to each other, so a laptop brick and a monitor plug do not block the next socket the way they do on a flat strip. The USB ports mean the phone and the watch charge without their own adapters, and 2,500 W is enough for a heater or a kettle on the same board as a laptop.",
+       "beat": "134 ratings is a thin record for something that sits between the mains and everything you own, and this is a surge-protected strip rather than a UPS - it will not carry you through a power cut, only clamp a spike. At Rs 1,099 it costs four times an unbranded board, and the Rs 200 boards claim surge protection with no joule rating printed anywhere. Suits a desk where the sockets are always full; anyone whose problem is outages rather than spikes wants the RouterUPS card instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "plain",
@@ -356,9 +392,43 @@
     {
      "slug": "aa-and-aaa",
      "name": "AA and AAA",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Alkaline AA and AAA are a commodity shelf: Duracell and Panasonic sit at 4.2 to 4.4 from a few hundred to a few thousand ratings, and the decision is pack size and price per cell, not which battery is better. Nothing here makes a day better, so nothing is carded; if you are buying AA regularly, the rechargeable branch is the answer and this one stays empty on purpose."
+     "gate": "A cell that does not leak in the drawer and a pack size that makes the per-cell price sane.",
+     "picks": [
+      {
+       "brand": "Duracell",
+       "name": "Alkaline AA batteries, pack of 10",
+       "price": 248,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 16458,
+       "url": "https://www.flipkart.com/duracell-alkaline-aa-everyday-devices-clock-toy-remote-battery/p/itm8b9f40c7a4d10",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "10 AA cells"
+        },
+        {
+         "k": "Cost per cell",
+         "v": "Rs 24.80"
+        },
+        {
+         "k": "Type",
+         "v": "Alkaline, 1.5 V"
+        },
+        {
+         "k": "Photo",
+         "v": "None - every gallery frame is the mascot, a badge band or a claim"
+        }
+       ],
+       "proof": "4.4 from 16,458 ratings on the Flipkart listing that carries the Rs 248 price for a pack of 10",
+       "what": "Ten alkaline AA cells for Rs 248, about Rs 25 a cell, for the remotes, the clock and the toys that eat them.",
+       "does": "Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.",
+       "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. And every gallery photo for this listing is an advert rather than the pack, so the card has no photo. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "rechargeable",
