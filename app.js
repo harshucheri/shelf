@@ -257,8 +257,9 @@
     const specList = (p.specs || []).slice();
     if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
     const specs = specList.map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
-    const photoNote = (p.images || []).length < 3
-      ? `<p class="photo-note">${(p.images || []).length === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
+    const nPhotos = (p.images || []).length;
+    const photoNote = (nPhotos === 1 || nPhotos === 2)
+      ? `<p class="photo-note">${nPhotos === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       ${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
