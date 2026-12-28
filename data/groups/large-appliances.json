@@ -206,7 +206,7 @@
       "proof": "4.4 from 51,027 ratings on the Flipkart listing that carries the Rs 13,590 price",
       "what": "A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. This is the machine for a rented flat, a home with no permanent inlet, or a house that loses water pressure - you fill it yourself and it needs nothing but a drain.",
       "does": "Two tubs do two jobs properly: the wash tub soaks and agitates, and the spin tub dries far harder than any top loader's spin, so clothes come out close to line-dry and dry in a fraction of the time in monsoon. Air Turbo pushes air through the spin tub, which is what keeps a heavy load from sitting damp. Because nothing is plumbed in, it works through a water cut, moves house with you, and can be repaired by any local technician.",
-      "beat": "It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station clears the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.",
+      "beat": "It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station sits at the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.",
       "checked": "2026-12-28",
       "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
      }
@@ -357,8 +357,42 @@
        "why": "4.4 from 3,333 ratings at Rs 8,250: Samsung's frames are black-ground renders"
       }
      ],
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "Two solo microwaves are worth a card - LG's 20 L at 4.3 from 14,096 ratings and Samsung's 23 L at 4.4 from 3,333 - and both are worth a card. Neither publishes a frame that can go on a white card: Samsung's gallery for this model is a black-ground render, and LG's product page for MS2043BP could not be reached for a studio shot. The frame wanted is the maker's white-ground front-on shot of the unit at 1000 px or more."
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "MS2043BP Solo Microwave Oven, 20 L, 700 W",
+       "price": 7690,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 14096,
+       "url": "https://www.flipkart.com/lg-20-l-i-wave-technology-health-plus-indian-cuisine-solo-microwave-oven/p/itmf3rygebb6pbk7",
+       "images": [
+        "photos/p8/mw-lg-ms2043bp.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "20 L"
+        },
+        {
+         "k": "Power",
+         "v": "700 W, 5 levels"
+        },
+        {
+         "k": "Menus",
+         "v": "45 auto cook"
+        },
+        {
+         "k": "Cavity",
+         "v": "Anti-bacterial coating"
+        }
+       ],
+       "proof": "4.3 from 14,096 ratings on the Flipkart listing that carries the Rs 7,690 price; 45 auto-cook menus, 700 W output and the anti-bacterial cavity confirmed on lg.com/in for MS2043BP",
+       "what": "LG's 20-litre solo microwave: 700 W, five power levels, a membrane panel and 45 auto-cook menus written around Indian food, with an anti-bacterial coating on the cavity walls and a floral print on the black glass door. It is for the kitchen that reheats, defrosts, warms milk and boils Maggi, not for anyone who wants to grill or bake.",
+       "does": "Forty-five menus is far more than the eight or ten most solos carry, and they are the ones people actually press: reheat roti, sabzi, dal, khichdi, defrost paneer, boil potatoes. The anti-bacterial cavity matters more after a year than on day one, because microwave interiors go dark at the seams from splatter; the coated walls wipe clean instead of staining. Five power levels and a timer are the whole control set, which is also why it lasts: fewer buttons to fail, and LG's service reach covers most cities.",
+       "beat": "It loses on power and on jobs. 700 W is on the low side for a 20-litre box, so a full plate takes a minute or two longer than an 800 W machine, and a solo cannot crisp anything - no tikka, no grilled sandwich. Take it if the microwave's job in your house is heating; if you want browning, the grill branch does that for about Rs 1,600 more. Cost to own is electricity and nothing else: no filters, no consumables."
+      }
+     ]
     },
     {
      "slug": "grill",
@@ -374,8 +408,42 @@
        "why": "4.4 from 4,255 ratings at Rs 12,990: no clean frame found"
       }
      ],
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The grill branch has two models that are worth a card - Samsung's 23 L at 4.3 from 2,754 ratings and LG's 21 L tandoor at 4.4 from 4,255 - but neither has a usable photograph. Samsung renders its microwaves on a black ground, which cannot go on a white card without painting the background out. The frame wanted is a white-ground front-on studio shot of either unit at 1000 px or more."
+     "picks": [
+      {
+       "brand": "Samsung",
+       "name": "MG23A3515AK Grill Microwave Oven, 23 L",
+       "price": 9350,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 2754,
+       "url": "https://www.flipkart.com/samsung-23-l-ceramic-cavity-keep-warm-grill-microwave-oven/p/itm72b04f1b19524",
+       "images": [
+        "photos/p8/mw-samsung-mg23a3515.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "23 L"
+        },
+        {
+         "k": "Microwave",
+         "v": "800 W"
+        },
+        {
+         "k": "Grill",
+         "v": "1100 W sheath"
+        },
+        {
+         "k": "Cavity",
+         "v": "Ceramic enamel, 10-year warranty"
+        }
+       ],
+       "proof": "4.3 from 2,754 ratings on the Flipkart listing that carries the Rs 9,350 price; 800 W output, 1100 W grill, ceramic enamel cavity and tact-plus-dial control confirmed on samsung.com/in for MG23A3515AK/TL",
+       "what": "Samsung's 23-litre grill microwave in black, with a ceramic enamel cavity, 800 W of microwave power and an 1100 W sheath grill, run by a button panel and a dial. It is the machine for a kitchen that wants to brown as well as heat: grilled sandwiches, tikka, paneer, chicken pieces, cheese on toast.",
+       "does": "The ceramic enamel cavity is the real difference from a Rs 7,000 solo. It does not scratch or discolour the way painted steel does, Samsung warrants it for ten years, and splatter wipes off with a damp cloth instead of soaking. 800 W against the solos' 700 W takes a minute off a full plate, and the grill element browns the top of a dish instead of steaming it, which is the whole point of the branch. Browning Plus and keep-warm are the two functions that keep being used after the novelty passes.",
+       "beat": "It loses on money and on counter space: Rs 9,350 buys a solo and change, and 23 litres is a big box - measure the shelf before you commit. It is also not a convection oven, so no baking; cakes and bakes need the OTG or a convection model at a different price. Cost to own is electricity plus, eventually, a grill element, and the ceramic cavity means no re-coating later."
+      }
+     ]
     },
     {
      "slug": "convection",
