@@ -1390,7 +1390,43 @@
     {
      "slug": "shaving-gel-and-cream",
      "name": "Shaving gel and cream",
-     "gate": ""
+     "gate": "Something between the blade and the skin that stops razor burn and does not cost more than the blades.",
+     "picks": [
+      {
+       "brand": "Gillette",
+       "name": "Series shave gel for sensitive skin with aloe, 60 g tube",
+       "price": 99,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 1137,
+       "url": "https://www.flipkart.com/gillette-shaving-gel-sensitive-skin-aloe/p/itmex2q2xzzjhxej",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "60 g tube"
+        },
+        {
+         "k": "For",
+         "v": "Sensitive skin, aloe"
+        },
+        {
+         "k": "Price per 100 g",
+         "v": "Rs 165"
+        },
+        {
+         "k": "Shelf life",
+         "v": "36 months"
+        }
+       ],
+       "proof": "4.5 from 1,137 ratings on the Flipkart listing that carries the Rs 99 price",
+       "what": "A 60 g tube of shave gel with aloe, sold for skin that stings after a shave, at a price that makes it the cheap way to stop razor burn.",
+       "does": "Gel rather than foam is the point: it goes on thin, stays where you put it and lets the blade run over the jaw and neck without the cushion collapsing, which is where most razor burn comes from. Aloe does the soothing rather than the shaving, and the tube means no aerosol and no can to throw away. At Rs 99 it is the cheapest thing on the shelf that changes how a shave feels.",
+       "beat": "Sixty grams is small: at Rs 165 per 100 g it is dearer by weight than a shaving cream in a bigger tube, so a daily shaver will be buying it often, roughly a tube a month. It does not lather like a soap or a cream, which some people miss, and it will not fix a blade that is past its life - most razor burn is a blunt blade, not the gel. Suits a sensitive neck and a cheap trial of whether gel suits you at all; anyone shaving daily should price the larger tube or a cream before settling on this one.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "aftercare",
