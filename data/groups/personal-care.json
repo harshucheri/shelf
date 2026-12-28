@@ -1230,8 +1230,50 @@
     },
     {
      "slug": "styling",
-     "name": "Styling",
-     "gate": ""
+     "name": "Hair styling",
+     "gate": "A product that holds a short cut in shape through a working day and still looks like hair at six, not like product.",
+     "picks": [
+      {
+       "brand": "urbangabru",
+       "name": "Zero to Infinity clay hair wax, strong hold, matte finish, 100 g",
+       "price": 299,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 20526,
+       "url": "https://www.flipkart.com/urbangabru-zero-infinity-clay-hair-wax-strong-hold/p/itmf061619337b57",
+       "image": "photos/p2/wax-urbangabru-clay-1.jpg",
+       "images": [
+        "photos/p2/wax-urbangabru-clay-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "100 g tin"
+        },
+        {
+         "k": "Hold",
+         "v": "Strong"
+        },
+        {
+         "k": "Finish",
+         "v": "Matte, no shine"
+        },
+        {
+         "k": "Buyers' own scores",
+         "v": "Effect on hair 3.7, durability 3.7, damage tolerance 3.5"
+        },
+        {
+         "k": "Wash out",
+         "v": "Shampoo, not water alone"
+        }
+       ],
+       "proof": "4.2 from 20,526 ratings on the Flipkart listing that carries the Rs 299 price; its own attribute scores sit at 3.5 to 3.7",
+       "what": "A clay wax in a 100 g tin: strong hold, matte finish, made for short hair that has to stay where you put it.",
+       "does": "It goes on matte, so the hair still looks like hair rather than wet or greasy, and a strong hold is what keeps a quiff or a side part standing through a working day instead of collapsing by lunch. A pea-sized amount warmed between the fingers and worked through damp-ish hair, then combed, sets in a minute and can be re-shaped later with a little water. One tin lasts months at short-hair quantities.",
+       "beat": "It sets hard, which is the point and also the catch: too much and it flakes white by evening, and on a dry scalp it can feel tight by hour six. It does not wash out with water - you need shampoo - and it is the wrong product for long hair or for anyone who wants shine, which is what a pomade is for. The buyers' own attribute scores are the honest part: effect on hair 3.7, durability 3.7, damage tolerance 3.5 against a 4.2 overall, which says people like how it looks and are less sure what it does to the hair. Suits short hair, a matte look and a hold that has to survive a day.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "tools",
