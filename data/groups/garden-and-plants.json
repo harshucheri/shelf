@@ -22,8 +22,42 @@
      "slug": "organic-manure",
      "name": "Organic manure",
      "gate": "",
-     "picks": [],
-     "empty": "Vermicompost is where the deepest buyer records sit on Amazon, which this guide does not cover, and nothing on Flipkart or the makers' own stores carries enough of a record yet to recommend. The branch waits rather than pointing at a listing I cannot stand behind."
+     "picks": [
+      {
+       "brand": "UGAOO",
+       "name": "Organic Vermicompost for Plants, 5 kg",
+       "price": 349,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 10855,
+       "url": "https://www.flipkart.com/ugaoo-organic-vermicompost-plants-fertilizer/p/itmf79952af17038",
+       "images": [
+        "photos/p9/manure-ugaoo.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "5 kg"
+        },
+        {
+         "k": "Form",
+         "v": "Powder"
+        },
+        {
+         "k": "Use",
+         "v": "Soil enricher, top dressing"
+        },
+        {
+         "k": "Per kg",
+         "v": "Rs 70"
+        }
+       ],
+       "proof": "4.3 from 10,855 ratings on the Flipkart listing that carries the Rs 349 price",
+       "what": "A 5 kg bag of screened vermicompost from the brand most Indian balconies already buy from. It is the base feed you mix into potting soil or scratch into the top of a bed, not a rescue treatment: it feeds slowly and it will not burn roots the way a strong fertiliser does when you get the dose wrong.",
+       "does": "What it does better than a garden-centre sack is consistency - screened, so weed seeds and rubbish are out, and dry enough to store in a flat without the smell of raw cow dung. The buyer record is the strongest in the branch: 10,855 ratings at 4.3, on the listing that carries the price, against a few hundred for the loose compost that sells alongside it. At Rs 349 for 5 kg it is Rs 70 a kilo, well under the 1 kg packs of the same brand.",
+       "beat": "Where it loses is strength and speed. Vermicompost is an enricher, so it will not green up a plant that is already yellow or push flowering the way a proper NPK feed does, and it is not a substitute for repotting into fresh soil. A 5 kg bag also goes quickly if you are doing a balcony's worth of pots at once, so buy two if that is the plan. Cost to own is about Rs 70 a kilo, two or three bags a year for a small balcony, and it keeps dry in the bag between uses."
+      }
+     ]
     },
     {
      "slug": "micronutrients",

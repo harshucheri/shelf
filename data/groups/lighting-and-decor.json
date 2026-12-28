@@ -11,25 +11,25 @@
      "slug": "pendants",
      "name": "Pendants",
      "gate": "",
-     "empty": "Nothing clears. The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407) - not good enough to recommend - and the Adwait crystal pendant behind it is 4.2 from 2,289."
+     "empty": "The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407), and the Adwait crystal pendant behind it is 4.2 from 2,289."
     },
     {
      "slug": "chandeliers",
      "name": "Chandeliers",
      "gate": "",
-     "empty": "Nothing clears. Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769)."
+     "empty": "Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769)."
     },
     {
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
      "gate": "",
-     "empty": "Nothing clears. LED panels are 4.1 from 2,440 ratings (MVL 10 W, Rs 448) and 4.1 from 2,152 (Orient 12 W)."
+     "empty": "LED panels are 4.1 from 2,440 ratings (MVL 10 W, Rs 448) and 4.1 from 2,152 (Orient 12 W)."
     },
     {
      "slug": "track-lights",
      "name": "Track lights",
      "gate": "",
-     "empty": "Nothing clears. Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp that is scores best carries 928."
+     "empty": "Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp rated above it carries 928."
     }
    ],
    "blurb": "4 branches, none answered yet. Pendants and chandeliers sell at exactly 4.2 from thousands; panels and track lights are 4.1 or below."
@@ -44,27 +44,27 @@
      "slug": "table-lamps",
      "name": "Table lamps",
      "gate": "",
-     "empty": "Nothing clears as a table lamp. The lamps that sell are 4.1 from 12,548 (a crystal night light at Rs 183) and Crompton's Deskmate at 4.1 from 6,387; the 4.4 from 68,001 is a gooseneck study lamp, answered in that branch."
+     "empty": "Nothing here works as a table lamp. The lamps that sell are 4.1 from 12,548 (a crystal night light at Rs 183) and Crompton's Deskmate at 4.1 from 6,387; the 4.4 from 68,001 is a gooseneck study lamp, answered in that branch."
     },
     {
      "slug": "floor-lamps",
      "name": "Floor lamps",
      "gate": "",
      "empty": "The Flipkart Perfect Homes tripod floor lamp is rated 4.6 from 6,822 ratings at Rs 1,699, with two more tripods behind it at 4.3 from 3,849 (Rs 1,001) and 4.3 from 3,081 (Rs 998). Every seller carries the same tripod under a different name, so this is a lamp to buy on price and rating rather than brand. The only frame published for it is a living-room scene with a printed callout over the shade, so it cannot go on a card. The frame wanted is a white-ground studio shot of the whole lamp, shade and tripod legs visible, at least 1,000 px.",
-     "emptyHead": "Clears the numbers, no clean photograph yet"
+     "emptyHead": "Waiting on a clean photograph"
     },
     {
      "slug": "study-lamps",
      "name": "Study lamps",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Philips Breeze LED desk light is rated 4.4 from 15,151 ratings on the Flipkart listing that carries the Rs 949 price, and the rechargeable gooseneck lamps behind it are 4.4 from 68,001 at Rs 473. Neither publishes a clean frame: Philips' gallery is a white shot with dimension callouts printed on it, a lifestyle photo at a desk, and a black-ground render. The frame wanted is a white-ground studio shot of the Breeze with the arm and the head visible, at least 1,000 px."
     },
     {
      "slug": "monitor-light-bars",
      "name": "Monitor light bars",
      "gate": "",
-     "empty": "Nothing clears. What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a strong rating and a deep count appears."
+     "empty": "What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a rating and a count to point at appears."
     }
    ],
    "blurb": "4 branches, none answered yet. Two study lamps clear the numbers and wait on a clean photograph."
@@ -79,19 +79,19 @@
      "slug": "smart-bulbs",
      "name": "Smart bulbs",
      "gate": "",
-     "empty": "Nothing clears. Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings (Rs 703) and TP-Link's Tapo is 4.0 from 642 (Rs 970)."
+     "empty": "Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings (Rs 703) and TP-Link's Tapo is 4.0 from 642 (Rs 970)."
     },
     {
      "slug": "strips",
      "name": "Strips",
      "gate": "",
-     "empty": "Nothing clears. What sells as an LED strip is a rice-light string: 4.1 from 11,517 ratings (Rs 298) and 4.1 from 6,498 (Rs 187)."
+     "empty": "What sells as an LED strip is a rice-light string: 4.1 from 11,517 ratings (Rs 298) and 4.1 from 6,498 (Rs 187)."
     },
     {
      "slug": "panels",
      "name": "Panels",
      "gate": "",
-     "empty": "Nothing clears. Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6."
+     "empty": "Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6."
     }
    ],
    "blurb": "3 branches, none answered yet. Smart bulbs top out at 4.1, and what sells as a strip is a rice-light string."
@@ -106,19 +106,19 @@
      "slug": "wall-mirrors",
      "name": "Wall mirrors",
      "gate": "",
-     "empty": "Nothing clears. Wall mirrors are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969."
+     "empty": "Wall mirrors are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969."
     },
     {
      "slug": "full-length",
      "name": "Full length",
      "gate": "",
-     "empty": "Nothing clears. The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349 - 997 ratings is thin - and nothing else in the branch is close."
+     "empty": "The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349, and nothing else in the branch is close."
     },
     {
      "slug": "bathroom",
      "name": "Bathroom",
      "gate": "",
-     "empty": "Nothing clears. Bathroom mirrors are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411."
+     "empty": "Bathroom mirrors are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411."
     },
     {
      "slug": "with-storage",
@@ -127,7 +127,7 @@
      "empty": "Nothing here is worth a card. The mirror cabinets that sell are plastic wall units: 4.3 from 8,890 ratings at Rs 863, and 4.3 from 15,174 for the shelf version behind it."
     }
    ],
-   "blurb": "4 branches, none answered yet. Wall mirrors here are stickers; the closest full-length mirror has 997 ratings."
+   "blurb": "4 branches, none answered yet. Wall mirrors here are stickers, and the full-length mirror in the branch has 997 ratings."
   },
   {
    "slug": "wall-art-and-frames",
@@ -139,25 +139,25 @@
      "slug": "prints",
      "name": "Prints",
      "gate": "",
-     "empty": "Nothing clears. Printed wall frames are 4.0 from 2,552 ratings (Rs 110) and 4.2 from 646; the one at 4.6 carries 850 ratings, on a thin count."
+     "empty": "Printed wall frames are 4.0 from 2,552 ratings (Rs 110) and 4.2 from 646; the one at 4.6 carries 850 ratings."
     },
     {
      "slug": "canvas",
      "name": "Canvas",
      "gate": "",
-     "empty": "Nothing here is worth a card. The one canvas that comes closest is a religious print at 4.4 from 1,007 ratings (Rs 286); the art canvases behind it carry 155 to 170."
+     "empty": "Nothing here is worth a card. The one canvas rated above 4.2 is a religious print at 4.4 from 1,007 ratings (Rs 286); the art canvases behind it carry 155 to 170."
     },
     {
      "slug": "photo-frames",
      "name": "Photo frames",
      "gate": "",
-     "empty": "Nothing clears. Photo frames are 3.9 from 5,582 ratings and 4.0 from 4,751; the best is 4.2 from 3,642, not good enough."
+     "empty": "Photo frames are 3.9 from 5,582 ratings and 4.0 from 4,751; the best is 4.2 from 3,642."
     },
     {
      "slug": "wall-plates",
      "name": "Wall plates",
      "gate": "",
-     "empty": "Nothing clears. Decorative wall plates sell in ones and twos: the best carries 27 ratings at 4.3, and the two behind it carry 6 each."
+     "empty": "Decorative wall plates sell in ones and twos: the best carries 27 ratings at 4.3, and the two behind it carry 6 each."
     }
    ],
    "blurb": "4 branches, none answered yet."
@@ -172,25 +172,25 @@
      "slug": "hand-knotted",
      "name": "Hand-knotted",
      "gate": "",
-     "empty": "Nothing clears as a hand-knotted rug. The one listing that comes closest is a 3x3 ft jute area rug at 4.4 from 1,323 ratings (Rs 485), which is a machine-finished jute mat, not a hand-knotted carpet."
+     "empty": "Nothing here works as a hand-knotted rug. The one listing rated above 4.2 is a 3x3 ft jute area rug at 4.4 from 1,323 ratings (Rs 485), which is a machine-finished jute mat, not a hand-knotted carpet."
     },
     {
      "slug": "machine-made",
      "name": "Machine-made",
      "gate": "",
-     "empty": "Nothing clears. Machine-made carpets are 4.0 from 28,977 ratings (Rs 338 for a 5x7) and 3.8 from 25,748."
+     "empty": "Machine-made carpets are 4.0 from 28,977 ratings (Rs 338 for a 5x7) and 3.8 from 25,748."
     },
     {
      "slug": "dhurries",
      "name": "Dhurries",
      "gate": "",
-     "empty": "Nothing clears. Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750."
+     "empty": "Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750."
     },
     {
      "slug": "doormats",
      "name": "Doormats",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Ultica rubber doormat is rated 4.3 from 7,916 ratings on the Flipkart listing that carries the Rs 256 price, and it is the only thing in the branch that does. No clean white-ground frame of the whole mat was found in its gallery. The frame wanted is a white-ground overhead shot of the mat at full size, at least 1,000 px."
     }
    ],
@@ -212,19 +212,19 @@
      "slug": "sheer",
      "name": "Sheer",
      "gate": "",
-     "empty": "Nothing clears as a sheer curtain. The one listing that comes closest is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer."
+     "empty": "Nothing here works as a sheer curtain. The one listing rated above 4.2 is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer."
     },
     {
      "slug": "roller-blinds",
      "name": "Roller blinds",
      "gate": "",
-     "empty": "Nothing clears. Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1, and the next is 4.6 from 23."
+     "empty": "Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1, and the next is 4.6 from 23."
     },
     {
      "slug": "roman-blinds",
      "name": "Roman blinds",
      "gate": "",
-     "empty": "Nothing clears. Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16."
+     "empty": "Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16."
     }
    ],
    "blurb": "4 branches, none answered yet."
@@ -239,25 +239,25 @@
      "slug": "candles",
      "name": "Candles",
      "gate": "",
-     "empty": "Nothing clears. Scented candles are 4.0 from 5,395 ratings (a soy-wax set) and 4.2 from 1,915 - not good enough to recommend."
+     "empty": "Scented candles are 4.0 from 5,395 ratings (a soy-wax set) and 4.2 from 1,915."
     },
     {
      "slug": "diffusers",
      "name": "Diffusers",
      "gate": "",
-     "empty": "Nothing clears. Reed diffusers are 4.3 from 549 ratings and 3.6 from 224; nothing in the branch has a deep count."
+     "empty": "Reed diffusers are 4.3 from 549 ratings and 3.6 from 224; nothing in the branch has more than 549."
     },
     {
      "slug": "incense",
      "name": "Incense",
      "gate": "",
-     "empty": "Nothing here earns a card. Agarbatti sells as unbranded combo pouches: 4.0 from 5,578 and 4.0 from 5,522, with the one worth a card at 4.3 from 2,286."
+     "empty": "Nothing here earns a card. Agarbatti sells as unbranded combo pouches: 4.0 from 5,578 and 4.0 from 5,522, with the best of them at 4.3 from 2,286."
     },
     {
      "slug": "room-sprays",
      "name": "Room sprays",
      "gate": "",
-     "empty": "Nothing clears. Room sprays are 4.2 from 84,526 ratings (an automatic freshener, not good enough) and 4.0 from 16,005."
+     "empty": "Room sprays are 4.2 from 84,526 ratings (an automatic freshener) and 4.0 from 16,005."
     }
    ],
    "blurb": "4 branches, none answered yet."
