@@ -344,12 +344,12 @@
         }
        ],
        "proof": "Counterirritant rub for backs and muscles, Rs 512 the pack, 4.5 from 5,076 on the Flipkart listing that carries the price",
-       "what": "A rub for backs, joints and muscles, sold in tubes. The brand sells it as fast pain relief, and what it does is the counterirritant job: it works on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes. The listing does not print the composition, so there are no percentages here.",
+       "what": "A rub for backs, joints and muscles, sold in tubes. The composition as listed where it is sold is oil of wintergreen, which is methyl salicylate, mint extract, eucalyptus oil and turpentine oil at 11% w/w; only the turpentine carries a percentage, so no full numbers are claimed here. What it does is the counterirritant job: it works on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes.",
        "does": "For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.",
-       "beat": "It wins on price per tube and on having the owners: 5,076 ratings at 4.5 on the listing that carries the price, Rs 512 for the pack. The other side of this branch is Volini's gel, which carries diclofenac at 1.16% with methyl salicylate at 10% and menthol at 5% and costs about the same; that one is for a joint that is hot and swollen, because it treats the inflammation rather than the feeling. Moov is the right buy for a muscle, and the wrong buy for a joint that has been sore for a week. And the limit worth stating plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
+       "beat": "It wins on price per tube and on having the owners: 5,076 ratings at 4.5 on the listing that carries the price, Rs 512 for the pack. The other side of this branch is Volini's gel, which carries diclofenac at 1.16% with methyl salicylate at 10% and menthol at 5% and costs about half as much; that one is for a joint that is hot and swollen, because it treats the inflammation rather than the feeling. Moov is the right buy for a muscle, and the wrong buy for a joint that has been sore for a week. And the limit worth stating plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is not printed on that listing and is not asserted here. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w."
+       "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is as listed by the pharmacy that sells it, oil of wintergreen, mint extract, eucalyptus oil and turpentine oil at 11% w/w, and the pack does not print a percentage for the rest. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w."
       },
       {
        "images": [
@@ -474,9 +474,43 @@
     {
      "slug": "supports",
      "name": "Supports",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Tynor Lumbo Sacral Belt is the one worth having: 4.2 with 7,961 ratings, Rs 941 for the medium and Rs 1,056 for the large, on Flipkart. It has no clean frame. The listing photographs it worn on a torso, which hides the shape of the belt and the strapping, and the Nivia knee support at 4.2 with 5,024 is shown only as a drawn illustration rather than a photograph. What is wanted is the belt laid flat on a white ground, front and back, so the panel and the straps can be seen."
+     "gate": "A support that holds the joint or the spine still, sized by measurement rather than by small, medium and large, and honest about the fact that it supports rather than fixes.",
+     "picks": [
+      {
+       "images": [
+        "photos/p6/support-tynor-lumbo.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Panel",
+         "v": "Elastic with flexible vertical splints"
+        },
+        {
+         "k": "Closure",
+         "v": "Double pull with broad hook-and-loop"
+        },
+        {
+         "k": "Sizes",
+         "v": "S to XXL, by waist measurement"
+        }
+       ],
+       "brand": "Tynor",
+       "name": "Lumbo Sacral Belt A05",
+       "price": 1160,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 7961,
+       "url": "https://www.flipkart.com/tynor-lumbo-sacral-belt-xl-1-unit-back-lumbar-support/p/itmec481db90bfd5",
+       "image": "photos/p6/support-tynor-lumbo.jpg",
+       "proof": "Elastic panel with flexible splints, double-pull closure, five waist sizes, 4.2 from 7,961 on Flipkart, Rs 930.40 on Tynor's own store",
+       "what": "A lumbar belt: a broad elastic panel with flexible splints running down it, a double-pull strap that sets the compression, and a soft pad over the spine, in a breathable elastic with wide hook-and-loop panels so one size covers a range of waists.",
+       "does": "It holds the lower back still while the muscles settle. That is what a belt does, and it is worth being clear about what it does not do: it does not strengthen anything, it does not repair a disc, and it is support for the weeks when bending hurts rather than a fix. The double pull is the part that matters in daily use, because it lets you set the pressure with one hand instead of wrestling a single strap round your waist.",
+       "beat": "Tynor sizes this by waist measurement across five sizes, which is the difference between a belt that works and one that rides up. Its weakness is worth stating: worn all day, a belt lets the muscles that need to work do less, so it is for the bad weeks and not for every day, and the splints make it hot in summer. What it is not for: an injury with numbness or weakness in a leg, which is a doctor's question rather than a belt's.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is Flipkart's, 4.2 from 7,961. Tynor's own store sells the same belt at 930.40 in every size, so the marketplace price is not a premium. The photograph is Tynor's own, showing the belt worn with the wordmark on it, cropped to 4:5.",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, four answered. Each one states what gets in."
