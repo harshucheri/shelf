@@ -1560,8 +1560,10 @@
        "rating": 4.3,
        "ratings": 57382,
        "url": "https://www.flipkart.com/chemist-play-5-aha-underarm-roll-on-lactic-acid-deodrants-aqua-fragrance-deodorant-roll-on-men-women/p/itmb9a7eb1a40625",
-       "image": "",
-       "images": [],
+       "image": "photos/p2/deodorant-chemist-play-aha-1.jpg",
+       "images": [
+        "photos/p2/deodorant-chemist-play-aha-1.jpg"
+       ],
        "specs": [
         {
          "k": "Size",
