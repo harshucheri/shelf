@@ -200,7 +200,41 @@
     {
      "slug": "glucometers",
      "name": "Glucometers",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Dr. Morepen",
+       "name": "Gluco One BG-03 Glucometer Kit with 50 Strips",
+       "price": 828,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 66632,
+       "url": "https://www.flipkart.com/dr-morepen-bg03-50-strips-combo-kit-glucometer/p/itm43c4f390865cf",
+       "image": "photos/p2/glucometer-morepen-bg03-1.jpg",
+       "images": [
+        "photos/p2/glucometer-morepen-bg03-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Model",
+         "v": "BG-03"
+        },
+        {
+         "k": "Kit",
+         "v": "Meter, 50 strips, lancing device"
+        },
+        {
+         "k": "Sample",
+         "v": "0.6 microlitre"
+        }
+       ],
+       "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 828 for the kit with 50 strips",
+       "what": "A blood glucose meter sold as a starter kit: the BG-03 meter, 50 strips, a lancing device and lancets. It reads a finger-prick drop and gives a number in seconds.",
+       "does": "It is the cheap, reliable way to know what a meal did to your sugar. It needs a small drop rather than a smeared one, it codes itself so there is no matching step to get wrong, and it keeps the last readings so you can see a pattern rather than a single number.",
+       "beat": "It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 828, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "thermometers",
