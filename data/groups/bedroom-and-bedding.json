@@ -519,16 +519,88 @@
     {
      "slug": "pocket-spring",
      "name": "Pocket spring",
-     "gate": "Springs that share the load without a partner rolling into you.",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "A pocket spring mattress is the right answer for two people of different weights on one bed, because each spring takes its own load instead of the whole bed dipping together. The Indian shelf at this price is mostly bonnell springs described as pocket springs, and the listings that are genuinely pocketed either do not publish the coil count or do not have the owners to judge. It goes here when one publishes its coil count and has a real owner base behind it."
+     "gate": "Two people on one bed, neither rolling into the other, without a dip in a year.",
+     "picks": [
+      {
+       "brand": "Wakefit",
+       "name": "Elevate pocket spring mattress with memory foam, 8 inch, queen",
+       "price": 18502,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 5707,
+       "url": "https://www.flipkart.com/wakefit-elevate-pocket-spring-mattress-memory-foam-8-inch-queen/p/itme0ecdefdc8b99",
+       "image": "photos/p6/mattress-wakefit-elevate-1.jpg",
+       "images": [
+        "photos/p6/mattress-wakefit-elevate-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Height",
+         "v": "8 inch"
+        },
+        {
+         "k": "Support",
+         "v": "Pocket springs, individually wrapped, under a memory foam layer"
+        },
+        {
+         "k": "Size",
+         "v": "Queen, 60 x 78 inch"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years on the spring unit, per the maker"
+        }
+       ],
+       "proof": "4.4 from 5,707 ratings on the Flipkart listing that carries the Rs 18,502 price for the 8 inch queen; the 10-year warranty is Wakefit's own",
+       "what": "An eight-inch queen mattress with individually wrapped pocket springs under memory foam, at Rs 18,502, for two people of different weights on one bed.",
+       "does": "Pocket springs are the reason this costs more than foam: each spring moves on its own, so the heavier sleeper does not roll the lighter one out of the dip, and the edge holds when you sit on it to put socks on. The memory foam layer on top takes the pressure off a shoulder or a hip, and eight inches is deep enough that a 90 kg person does not feel the base through it.",
+       "beat": "It is heavy and it cannot be folded, so getting it up a staircase is a two-person job and it will not go round a tight turn. Memory foam on top sleeps warmer than a plain spring mattress, which matters in a Delhi June. At Rs 18,502 it costs about Rs 4,000 more than a good orthopaedic foam mattress, and the money buys motion isolation rather than firmness. Suits a couple, especially two people of different weights; a single sleeper with a bad back should look at the firm foam below.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "orthopaedic-firm",
      "name": "Orthopaedic firm",
-     "gate": "Firm enough to hold a heavier back, not just labelled orthopaedic.",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "An orthopaedic firm mattress earns the name only if the foam holds its density after a year, and most listings use the word for anything with a dense top layer. The cards above are the ones with published construction; this branch is for the genuinely firm end of the range, and it stays open until one publishes its density and has owners past the first year."
+     "gate": "A mattress firm enough to hold the spine straight and thin enough to keep the frame you own.",
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Original Ortho mattress, AirGen memory foam, medium firm, 5 inch, queen",
+       "price": 13999,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 12328,
+       "url": "https://www.flipkart.com/sleepycat-original-ortho-mattress-airgen-memory-foam-medium-firm-feel-comfort-5-inch-queen-high-resilience-hr/p/itmcd8dc60242f4a",
+       "image": "photos/p6/mattress-sleepycat-ortho-1.jpg",
+       "images": [
+        "photos/p6/mattress-sleepycat-ortho-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Height",
+         "v": "5 inch"
+        },
+        {
+         "k": "Feel",
+         "v": "Medium firm"
+        },
+        {
+         "k": "Construction",
+         "v": "AirGen memory foam over high-resilience foam"
+        },
+        {
+         "k": "Size",
+         "v": "Queen, 60 x 78 inch"
+        }
+       ],
+       "proof": "4.4 from 12,328 ratings on the Flipkart listing that carries the Rs 13,999 price for the 5 inch queen",
+       "what": "A five-inch medium-firm foam mattress at Rs 13,999, for a back that needs the mattress to hold its shape rather than the body to sink into it.",
+       "does": "The firmness is the point: medium firm is the setting that keeps the spine straight for most sleepers, and the high-resilience base stops the memory foam layer from bottoming out after a year. Five inches is thin enough that it sits on an existing bed frame without a new base, and the cover comes off to wash.",
+       "beat": "Five inches is the compromise: a heavy sleeper will feel the frame through it and it will not last the decade a deeper mattress does. It is foam, so it sleeps warmer and it does not isolate movement the way pocket springs do - two people on it will feel each other turn. At Rs 13,999 it is Rs 4,500 less than the pocket spring, and the saving is exactly the springs. Suits a single sleeper or a couple who both like a firm bed, and anyone replacing a mattress on a frame that is still good.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "floor": {
