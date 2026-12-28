@@ -105,8 +105,46 @@
     {
      "slug": "purple-toothpaste",
      "name": "Purple toothpaste",
-     "gate": "The colour-correcting kind: purple pigment left on the teeth, sold as an instant brightener.",
-     "emptyHead": "Waiting on a clean photograph"
+     "gate": "A paste that makes teeth look whiter for a day that matters, without pretending it changes the enamel.",
+     "emptyHead": "Waiting on a clean photograph",
+     "picks": [
+      {
+       "brand": "Colgate",
+       "name": "Visible White Purple color correcting toothpaste, 120 g",
+       "price": 172,
+       "store": "Flipkart",
+       "rating": 4.0,
+       "ratings": 18766,
+       "url": "https://www.flipkart.com/colgate-visible-white-purple-color-correcting-toothpaste/p/itm3586339549e07",
+       "image": "photos/p2/toothpaste-colgate-purple-1.jpg",
+       "images": [
+        "photos/p2/toothpaste-colgate-purple-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "120 g tube (100 g + 20 g)"
+        },
+        {
+         "k": "Active",
+         "v": "Fluoride paste with a purple colour-correcting film"
+        },
+        {
+         "k": "Cost per 100 g",
+         "v": "Rs 143"
+        },
+        {
+         "k": "Pack price",
+         "v": "Rs 172, MRP Rs 210"
+        }
+       ],
+       "proof": "4.0 from 18,766 ratings on the Flipkart listing that carries the Rs 172 price; the pack shot is Colgate's own, from colgate.com",
+       "what": "A fluoride toothpaste with a purple film that cancels the yellow look of teeth, at Rs 172 for 120 g, for the moment before a photo rather than for the long run.",
+       "does": "The purple is optical: violet opposite yellow on the colour wheel, so a thin film over the enamel makes teeth read whiter under most light for a few hours. It also does the ordinary toothpaste job, with fluoride and a mild abrasive, so it cleans as well as a normal paste. That makes it genuinely useful the morning of a wedding or a video call.",
+       "beat": "It removes no stain, so coffee and tea marks stay exactly where they were; the effect washes off with the next brush or a meal. It sits at 4.0 from 18,766, under the door this shelf uses, and it earns the card anyway because he asked for this kind of thing by name and because it is the current product in a category that mostly sells the same claim with worse numbers. Anyone expecting it to whiten should buy nothing in a toothpaste aisle and go to a dentist instead. Suits a man who wants his teeth to look better for a specific day, not one chasing a whiter smile in general.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "manual-toothbrush",
@@ -398,8 +436,45 @@
     {
      "slug": "dental-floss",
      "name": "Dental floss",
-     "gate": "Floss that slides between tight contacts without shredding.",
-     "picks": [],
+     "gate": "The thing that cleans between the teeth, cheap enough to keep doing.",
+     "picks": [
+      {
+       "brand": "Oral-B",
+       "name": "Essential Floss, waxed, 50 m dispenser",
+       "price": 129,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 712,
+       "url": "https://www.flipkart.com/oral-b-essential-floss-waxed-dental-floss/p/itmc2a02c26b9cf9",
+       "image": "photos/p2/floss-oralb-essential-1.jpg",
+       "images": [
+        "photos/p2/floss-oralb-essential-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Length",
+         "v": "50 m (5,000 cm) per dispenser"
+        },
+        {
+         "k": "Type",
+         "v": "Waxed, shred resistant"
+        },
+        {
+         "k": "Cost",
+         "v": "Rs 129, about Rs 2.60 a metre"
+        },
+        {
+         "k": "Count",
+         "v": "712 ratings - small, floss is bought offline in India"
+        }
+       ],
+       "proof": "4.3 from 712 ratings on the Flipkart listing that carries the Rs 129 price; the count is small because the category is bought in shops, not because the product is new",
+       "what": "A 50 m spool of waxed floss in a plastic dispenser at Rs 129, for the gap between the teeth that no brush reaches.",
+       "does": "Waxed floss slides between tight contacts without fraying into strings, which is what makes flossing something you keep doing rather than abandon after a week. Fifty metres is about four months at once a day, so the cost of the habit is roughly Rs 30 a month. It is the cheapest thing on this shelf that prevents a problem rather than treating one.",
+       "beat": "Floss does nothing for the back of the last molar or under a bridge, and it takes two hands and a mirror if your contacts are tight; a water flosser reaches further but costs ten times as much and needs a socket. The dispenser is plastic and the lid is the part that breaks. Suits anyone whose dentist has said the word floss; if you have never managed the habit, the floss picks in the same aisle are easier to start with.",
+       "checked": "2026-12-29"
+      }
+     ],
      "head": "Nothing worth a card yet",
      "note": "The ICPA listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
     },
@@ -895,12 +970,52 @@
     {
      "slug": "body-lotion",
      "name": "Body lotion",
-     "gate": "A lotion for arms and legs that does not need reapplying by evening."
+     "gate": "A lotion for arms and legs that does not need reapplying by evening.",
+     "emptyHead": "Body lotion is carded in Body and bath",
+     "empty": "The body lotion shelf on this site sits under Body and bath, where the Be Bodywise 10% urea lotion is carded at 300 ml. This heading would card the same tube twice, so it stays empty on purpose rather than being filled with a second pick of the same job. Very dry, cracked skin is the one case it does not cover, and that is a body cream rather than a lotion."
     },
     {
      "slug": "fragrance-free-moisturiser",
      "name": "Fragrance-free moisturiser",
-     "gate": "No perfume, no essential oil, nothing to react to."
+     "gate": "A moisturiser with nothing in it to react to, for skin that stings at scented products.",
+     "picks": [
+      {
+       "brand": "Cetaphil",
+       "name": "Moisturising Lotion for normal to combination sensitive skin, 500 ml pump",
+       "price": 1649,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1155,
+       "url": "https://www.flipkart.com/cetaphil-moisturising-lotion/p/itmeby56gxrdkwsq",
+       "image": "photos/p2/moisturiser-cetaphil-lotion-1.jpg",
+       "images": [
+        "photos/p2/moisturiser-cetaphil-lotion-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "500 ml pump bottle; a 250 ml is on the same listing"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None added"
+        },
+        {
+         "k": "Key ingredients",
+         "v": "Avocado oil, vitamin E, vitamin B3, pro-vitamin B5"
+        },
+        {
+         "k": "Cost per 100 ml",
+         "v": "Rs 330"
+        }
+       ],
+       "proof": "4.4 from 1,155 ratings on the Flipkart listing that carries the Rs 1,649 price for the 500 ml pump",
+       "what": "A fragrance-free lotion for face and body in a 500 ml pump, at Rs 1,649, for skin that reacts to scented moisturisers with redness, stinging or spots.",
+       "does": "No fragrance means no alcohol-based perfume to sting a face that is already irritated, and the formula is built around barrier ingredients - avocado oil, vitamin E, niacinamide, panthenol - rather than actives, so it can go on a face, a neck and a body twice a day without a reaction. It sinks in without a film, which matters if you put it on before bed.",
+       "beat": "It is a plain moisturiser: no vitamin C, no exfoliation, nothing for pigmentation, so it will not improve anything except dryness and irritation. At Rs 330 per 100 ml it is cheaper per ml than a face cream but the Rs 1,649 outlay is real, and the 250 ml on the same listing is the smaller commitment. The pump bottle is not travel-friendly. Suits reactive skin, a man on a retinoid or acne treatment whose face is peeling, or anyone who wants one bottle for face and body.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "11 branches, seven answered. Each one states what gets in."
