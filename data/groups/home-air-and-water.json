@@ -120,12 +120,16 @@
     {
      "slug": "car-purifiers",
      "name": "Car purifiers",
-     "gate": ""
+     "gate": "A purifier that cleans a car cabin without blocking the view or the socket, from a maker who publishes the CADR.",
+     "empty": "Car purifiers have almost no owners on either marketplace: the best is 4.0 from 18 ratings, and the Qubo is 3.8 from 27. A car cabin is about three cubic metres and a purifier in it is a small HEPA fan, so the honest answer is that the category has not been bought enough for anyone to know which one works.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
-     "gate": ""
+     "gate": "",
+     "empty": "What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, one answered with two picks. Smoke, car and replacement filters are still open."
@@ -240,12 +244,16 @@
     {
      "slug": "alkaline",
      "name": "Alkaline",
-     "gate": ""
+     "gate": "An alkaline stage whose maker states what it adds and what it costs to replace.",
+     "empty": "No alkaline purifier on either marketplace has a rating base worth reading, and none of the makers publishes what the alkaline stage adds to the water or what it does to the RO membrane's life. It stays empty until one does.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "cartridges",
      "name": "Cartridges",
-     "gate": ""
+     "gate": "",
+     "empty": "RO membranes sell at 3.9 from 2,600 ratings, and the rest of the shelf sits between 3.2 and 3.8. A membrane is the one part where a bad one fails silently, so this waits for a maker that publishes the GPD and the salt rejection rate on the same page.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "5 branches, one answered with two picks. UV and UF, gravity and cartridges are still open."
@@ -259,12 +267,16 @@
     {
      "slug": "humidifiers",
      "name": "Humidifiers",
-     "gate": ""
+     "gate": "A humidifier that holds a set humidity instead of running until the tank empties, with a plate you can clean.",
+     "empty": "Room humidifiers sit at 3.9 from 1,900 and 4.1 from 2,000 on Amazon, and the cheap ones at 3.9 from 4,100. Not one of them pairs a real ultrasonic plate with a hygrometer that cuts it off, which is the thing that stops a Delhi bedroom going from dry to damp overnight.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "dehumidifiers",
      "name": "Dehumidifiers",
-     "gate": ""
+     "gate": "A compressor dehumidifier that pulls enough water to matter, with a refrigerant and a pull rate stated.",
+     "empty": "The only compressor dehumidifiers with owners behind them are the HINISO pair at 4.6 from 607, at 15,990 and up. That is the best in the market and just short of the owners I want, so the card is one spec sheet away: a dehumidifier that cannot pull ten litres a day is a fan with a tank, and I want the pull rate and the refrigerant named before it goes up.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
@@ -278,17 +290,61 @@
     {
      "slug": "ceiling",
      "name": "Ceiling",
-     "gate": ""
+     "gate": "A fan that moves the air a room needs, on a motor that does not cost a unit an hour, with a control you can live with.",
+     "picks": [
+      {
+       "images": [
+        "photos/p6/fan-atomberg-efficio-alpha.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Motor",
+         "v": "BLDC, 35 W"
+        },
+        {
+         "k": "Sweep",
+         "v": "1200 mm, 3 blades"
+        },
+        {
+         "k": "Air delivery",
+         "v": "230 CMM"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 + 1 years"
+        }
+       ],
+       "brand": "Atomberg",
+       "name": "Efficio Alpha 1200 mm BLDC Ceiling Fan",
+       "price": 2849,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 20364,
+       "url": "https://www.flipkart.com/atomberg-efficio-alpha-india-s-no-1-bldc-fan-high-air-flow-led-speed-indicator-2-year-warranty-motor-remote-1200-mm-ceiling-fan/p/itmaafaebd7653c9",
+       "image": "photos/p6/fan-atomberg-efficio-alpha.jpg",
+       "proof": "BLDC motor at 35 W, 230 CMM air delivery, under 57 dB, remote with LED speed indicator, 1+1 year warranty",
+       "what": "A 1200 mm three-blade ceiling fan on a BLDC motor: about 35 W at full speed where an ordinary induction fan of the same sweep draws 70 to 80 W, a remote instead of a wall regulator, and a row of LEDs on the hub that shows the speed.",
+       "does": "230 CMM of air delivery, which is ordinary-fan territory for a 1200 mm, so the saving is not bought with a weaker breeze. Atomberg rates it under 57 dB, and the speed holds when the voltage drops, which in a Delhi May is most evenings.",
+       "beat": "Atomberg gives 1+1 years on this model. The saving is real but smaller than the sticker suggests: 40 W less over eight hours a night is about 117 units a year, roughly 900 rupees at Delhi tariffs, so against an ordinary fan at about half the price it pays back over two summers rather than one. What it is not good for: the remote is the only control, so a lost remote is a nuisance rather than a five-minute fix, and a BLDC fan starts and stops differently from an induction one, which some people never stop noticing. It is also a ceiling fan, so the fitting has to be done properly by someone who knows what a hook and a downrod are.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Air delivery, noise and warranty are Atomberg's own figures for the model; the wattage is on the listing that carries the price. The rating is Flipkart's, 4.3 from 20,364, and the maker's own store sells the same fan at the same 2,849, so there is no marketplace premium. The photograph is Atomberg's product render, trimmed and placed on a white 4:5 canvas.",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "table-and-pedestal",
      "name": "Table and pedestal",
-     "gate": ""
+     "gate": "A fan that moves air at head height without rattling, on a stand that does not walk across the floor.",
+     "empty": "Pedestal fans sit at 4.0 from 19,300 and 3.9 from 9,800: nobody loves a pedestal fan, and the ones that sell are the cheapest. A pedestal fan is a motor on a stand, and the pick would be the one that does not rattle at speed three, which none of the listings lets you judge.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "air-coolers",
      "name": "Air coolers",
-     "gate": ""
+     "gate": "",
+     "empty": "Air coolers sit at 4.0 from 9,300 and 4.0 from 2,600. A cooler's life is the pump and the honeycomb pad, and the listings that sell best describe neither, so there is nothing to argue from but the tank size.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -385,7 +441,9 @@
     {
      "slug": "instant",
      "name": "Instant",
-     "gate": ""
+     "gate": "A small tank that heats in minutes for a kitchen or a basin, with the inner container and the warranty stated.",
+     "empty": "Havells' Instanio 3 L is the one with owners, 4.2 from 14,600 at 3,549, but the same name is sold in several wattages and builds: the first listing I opened for it turned out to be an 11-rating variant at 4,550. The card waits until the exact variant is pinned, which is the variant trap doing its job rather than a gap in the market.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "2 branches, one answered with two picks. Instant heaters are still open."
