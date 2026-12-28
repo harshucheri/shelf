@@ -390,7 +390,41 @@
     {
      "slug": "freestanding",
      "name": "Freestanding",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "Bosch",
+      "name": "SMS66GW01I Free Standing Dishwasher, 13 Place Settings",
+      "price": 45490,
+      "store": "Flipkart",
+      "rating": 4.3,
+      "ratings": 5384,
+      "url": "https://www.flipkart.com/bosch-sms66gw01i-free-standing-13-place-settings-intensive-kadhai-cleaning-no-pre-rinse-required-dishwasher/p/itmfdzsgahybprgb",
+      "images": [
+       "photos/p8/dw-bosch.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Place settings",
+        "v": "13"
+       },
+       {
+        "k": "Type",
+        "v": "Free standing, 60 cm"
+       },
+       {
+        "k": "Programs",
+        "v": "Kadhai and intensive cycles"
+       },
+       {
+        "k": "Water",
+        "v": "No pre-rinse needed"
+       }
+      ],
+      "proof": "4.3 from 5,384 ratings on the Flipkart listing that carries the Rs 45,490 price",
+      "what": "A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.",
+      "does": "The kadhai and intensive programs run hotter for longer, which is what actually lifts burnt-on masala and oil films that a European eco cycle leaves behind. No pre-rinse means you scrape and load rather than standing at the sink first, and 13 place settings is a full family day plus the cookware in one run. Bosch's build is the reason it sits first: the pump and the spray arms are the parts that fail on cheap machines, and these are the parts Bosch makes well.",
+      "beat": "Nothing else in the free standing branch comes close on evidence - the next best count is Faber's 12 place at 479 ratings, under half the floor - so this is a one-option branch rather than a weak second being padded in. What it costs to own is salt and rinse aid (about a refill every few months), the power of a hot cycle, and the fact that a Bosch service visit outside a metro takes longer than a local brand's. Take it if you cook Indian food daily and want the vessels handled; if your load is mostly plates and glasses, a cheaper 12 place machine does that job."
+     }
     },
     {
      "slug": "built-in",
