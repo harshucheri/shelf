@@ -194,8 +194,8 @@
      "slug": "pillows-latex",
      "name": "Latex",
      "gate": "Natural latex that springs back instead of packing down.",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "A latex pillow is the right answer for someone who sleeps hot and wants a pillow that keeps its height for a decade. The Indian shelf does not have one worth putting a name to: the latex pillows on the big listings sit at 3.7 from a few hundred ratings, and the branded ones are sold in ones and twos with no owner base at all. It goes here when one has real owners behind it."
+     "emptyHead": "Latex pillows are a specialist import here",
+     "empty": "A latex pillow is springy, sleeps cooler than memory foam and holds its shape for a decade, and in India it is sold by mattress specialists at Rs 3,000 and up rather than on this shelf, where the latex listings are thin or blended. What would earn the place is a 100% latex pillow with a stated density from a named maker with a real count."
     },
     {
      "slug": "down-and-feather",
@@ -207,9 +207,45 @@
     {
      "slug": "cervical-contour",
      "name": "Cervical contour",
-     "gate": "A contour that holds the neck in line, not a pillow that claims to.",
+     "gate": "Support at the base of the skull for a neck that is stiff in the morning, not just a softer pillow.",
      "emptyHead": "Nothing worth a card yet",
-     "empty": "A cervical pillow is a medical-shaped object and it either fits your neck or it does not, so it is the one pillow where a few hundred owners is genuinely not enough to say. The shelf here is unbranded foam at 4.0 to 4.2 with a few hundred ratings each. It goes here when a maker publishes the contour height and has the owners to back it."
+     "empty": "A cervical pillow is a medical-shaped object and it either fits your neck or it does not, so it is the one pillow where a few hundred owners is genuinely not enough to say. The shelf here is unbranded foam at 4.0 to 4.2 with a few hundred ratings each. It goes here when a maker publishes the contour height and has the owners to back it.",
+     "picks": [
+      {
+       "brand": "Kartona",
+       "name": "Orthopaedic cervical contour pillow, memory foam, two heights",
+       "price": 401,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 567,
+       "url": "https://www.flipkart.com/kartona-orthopaedic-cervical-pillow-ergonomic-relieve-pain/p/itm5d7a636da7695",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Contour memory foam, two heights in one pillow"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 401"
+        },
+        {
+         "k": "Count",
+         "v": "567 ratings - thin, cervical pillows are mostly bought in shops and clinics"
+        },
+        {
+         "k": "Photo",
+         "v": "None - every gallery frame is a model or a claim board"
+        }
+       ],
+       "proof": "4.2 from 567 ratings on the Flipkart listing that carries the Rs 401 price",
+       "what": "A contoured memory foam pillow with a high side and a low side at Rs 401, for a neck that is stiff in the morning rather than a head that needs propping.",
+       "does": "The shape is the point: the roll under the neck fills the gap a flat pillow leaves, so the head is supported at the base of the skull instead of being pushed forward. Two heights in one pillow means a back sleeper uses the low side and a side sleeper the high one, which is why it works for two different people in the same house.",
+       "beat": "Memory foam sleeps hot and it takes a week or two for the neck to accept the shape, which is why so many of these end up in a cupboard after three nights. It is a pillow for a specific problem - morning stiffness - not a better pillow for everyone, and the 567 ratings are a thin record for a medical-adjacent purchase. Suits someone with a stiff neck who has already tried a flatter or a firmer ordinary pillow; anyone with no neck trouble should keep what they have.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "adjustable-fill",
@@ -580,15 +616,15 @@
      "slug": "duvet-covers",
      "name": "Duvet covers",
      "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
-     "empty": "Cotton duvet covers here are 4.2 to 4.3 on a few hundred ratings at most, and none of them names the weave. A duvet cover is a sheet with buttons on it: the weave is the whole difference between one that breathes and one that makes you sweat.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "A duvet cover is a cotton shell that has to match the duvet size and survive washing, and the listings here are unbranded at Rs 470 to Rs 660 with counts in the single digits - Amrange at 4.3 from 4 ratings is the best of them. What would earn the place is a 200 TC cotton cover from a brand with a real count, in the size of the duvet people actually own.",
+     "emptyHead": "Duvet covers here have no record"
     },
     {
      "slug": "quilts-and-comforters",
      "name": "Quilts and comforters",
      "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
-     "empty": "The comforter with owners behind it is a 220 GSM microfiber at 813 rupees from VAS Collections, 4.2 from 4,499, and it is a fair buy for an air-conditioned room. It is not on the site yet because every photograph VAS publishes of it is a small one, and a comforter is bought on how it looks. The card goes up when there is a frame of it worth showing.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "A comforter is bought by warmth for a season - AC room, mild winter, heavy winter - and the listings here are Rs 430 to Rs 1,500 unbranded, rated 3.4 to 4.2, with no stated fill weight. What would earn the place is a comforter with a stated GSM and fill from a brand with a real count.",
+     "emptyHead": "Comforters here are unbranded and rated in the low 4s"
     },
     {
      "slug": "blankets",
@@ -633,7 +669,9 @@
        "evidenceNote": "The rating is Flipkart's, 4.2 from 1,689, and the two GSM figures are BSB's own on the same listing. The photograph is BSB's product frame from that listing, trimmed to the blanket and placed on a white 4:5 canvas.",
        "ratingsNote": "on Flipkart"
       }
-     ]
+     ],
+     "emptyHead": "Blankets here are rated below the door",
+     "empty": "Every blanket on this shelf is a mink or fleece throw at Rs 260 to Rs 1,300 rated 3.5 to 3.9, which is a category where the cheap ones shed and the warm ones are not on this shelf. What would earn the place is a wool or a cotton cellular blanket from a brand with a real count."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
