@@ -643,23 +643,66 @@
      ]
     }
    ],
-   "blurb": "15 branches, fifteen answered. Each one states what gets in."
+   "blurb": "15 branches, 15 answered. Each one states what gets in."
   },
   {
    "slug": "skincare",
    "name": "Skincare",
    "kind": "mainstream",
-   "gate": "Ingredients you can read, with the active at a strength that works, and no routine you cannot keep up.",
+   "gate": "One job, named the way you would search for it.",
    "branches": [
     {
-     "slug": "face-wash",
-     "name": "Face wash",
-     "gate": ""
+     "slug": "salicylic-acid-face-wash",
+     "name": "Salicylic acid face wash",
+     "gate": "A wash that clears oil and dead cells without stripping the skin raw.",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "Salicylic Acid + LHA 2% Face Cleanser, 100 ml",
+       "price": 239,
+       "store": "Amazon",
+       "rating": 4.2,
+       "ratings": 30463,
+       "url": "https://www.amazon.in/Minimalist-Regulation-Sulfate-Free-Exfoliation-Combination/dp/B096PJMGPL",
+       "image": "photos/p2/facewash-minimalist-salicylic-1.jpg",
+       "images": [
+        "photos/p2/facewash-minimalist-salicylic-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Actives",
+         "v": "2% salicylic acid, LHA, zinc"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml"
+        },
+        {
+         "k": "For",
+         "v": "Oily and acne-prone skin"
+        },
+        {
+         "k": "Sulphates",
+         "v": "None"
+        }
+       ],
+       "proof": "4.2 with 30,463 ratings on the Amazon listing that carries the price, Rs 239 for 100 ml; the same formula is Rs 349 on Minimalist's own store",
+       "what": "A gel cleanser built around 2% salicylic acid, with LHA and zinc alongside it. Salicylic is oil-soluble, so it gets into the pore lining where a normal face wash cannot, and LHA does the same job more gently at the surface. No sulphates, so it does not foam like a shampoo.",
+       "does": "It is the wash for a face that gets oily by lunchtime and breaks out along the jaw and forehead. Used once a day it keeps the pores clear enough that a serum has less to do, and it does not leave the skin tight the way a soap-based wash does. Two weeks is usually enough to see whether it suits you; if your face stings or flakes, you are using it more often than your skin wants.",
+       "beat": "Where it loses is to a plain gentle cleanser if your skin is dry or reactive - salicylic every day is too much for a face that is not oily - and to a leave-on salicylic serum if the problem is stubborn, since a wash is on your face for thirty seconds and then rinsed away. Cost to own: Rs 239 for 100 ml, about three months at one wash a day, so roughly Rs 950 a year. Suits oily, acne-prone skin; if your skin is dry or you are on a retinoid, take a gentle cleanser instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
-     "slug": "serums-by-active",
-     "name": "Serums by active",
-     "gate": "",
+     "slug": "gentle-face-wash",
+     "name": "Gentle face wash",
+     "gate": "A wash you can use twice a day without your skin tightening afterwards."
+    },
+    {
+     "slug": "salicylic-acid-serum",
+     "name": "Salicylic acid serum",
+     "gate": "A leave-on acid that keeps pores clear between washes.",
      "picks": [
       {
        "brand": "Minimalist",
@@ -696,46 +739,58 @@
      ]
     },
     {
-     "slug": "sunscreen",
-     "name": "Sunscreen",
-     "gate": "",
-     "pick": {
-      "images": [
-       "photos/p2/sunscreen-reequil-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "SPF",
-        "v": "50"
-       },
-       {
-        "k": "PA rating",
-        "v": "PA++++"
-       },
-       {
-        "k": "Size",
-        "v": "50 g"
-       }
-      ],
-      "brand": "Re'equil",
-      "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
-      "price": 581,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 16492,
-      "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
-      "image": "photos/p2/sunscreen-reequil-1.jpg",
-      "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
-      "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
-      "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
-      "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
-      "checked": "2026-12-28"
-     }
+     "slug": "vitamin-c-serum",
+     "name": "Vitamin C serum",
+     "gate": "A stable vitamin C at a strength that brightens without stinging."
     },
     {
-     "slug": "moisturiser",
-     "name": "Moisturiser",
-     "gate": "",
+     "slug": "niacinamide-serum",
+     "name": "Niacinamide serum",
+     "gate": "Oil control and barrier repair in one bottle."
+    },
+    {
+     "slug": "sunscreen-oily-skin",
+     "name": "Sunscreen for oily skin",
+     "gate": "SPF that does not turn shiny or pill under a shirt collar.",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/sunscreen-reequil-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "SPF",
+         "v": "50"
+        },
+        {
+         "k": "PA rating",
+         "v": "PA++++"
+        },
+        {
+         "k": "Size",
+         "v": "50 g"
+        }
+       ],
+       "brand": "Re'equil",
+       "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
+       "price": 581,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 16492,
+       "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
+       "image": "photos/p2/sunscreen-reequil-1.jpg",
+       "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
+       "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
+       "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
+       "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
+       "checked": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "slug": "oil-free-moisturiser",
+     "name": "Oil-free moisturiser",
+     "gate": "Water-based hydration that sinks in before you leave the bathroom.",
      "picks": [
       {
        "brand": "Minimalist",
@@ -772,16 +827,9 @@
      ]
     },
     {
-     "slug": "acne",
-     "name": "Acne",
-     "gate": "A treatment with the active and its strength named, not a cleanser or a moisturiser that mentions acne.",
-     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
-     "emptyHead": "Nothing worth a card yet"
-    },
-    {
-     "slug": "pigmentation",
-     "name": "Pigmentation",
-     "gate": "",
+     "slug": "dark-spot-serum",
+     "name": "Dark spot serum",
+     "gate": "An active aimed at pigment left behind by old breakouts.",
      "picks": [
       {
        "brand": "Minimalist",
@@ -818,17 +866,23 @@
      ]
     },
     {
-     "slug": "fragrance-free",
-     "name": "Fragrance-free",
-     "gate": ""
+     "slug": "acne-treatment",
+     "name": "Acne treatment",
+     "gate": "Something that treats the spot, not just the skin around it.",
+     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment."
     },
     {
-     "slug": "body",
-     "name": "Body",
-     "gate": ""
+     "slug": "body-lotion",
+     "name": "Body lotion",
+     "gate": "A lotion for arms and legs that does not need reapplying by evening."
+    },
+    {
+     "slug": "fragrance-free-moisturiser",
+     "name": "Fragrance-free moisturiser",
+     "gate": "No perfume, no essential oil, nothing to react to."
     }
    ],
-   "blurb": "8 branches, five answered. Each one states what gets in."
+   "blurb": "11 branches, six answered. Each one states what gets in."
   },
   {
    "slug": "hair",
