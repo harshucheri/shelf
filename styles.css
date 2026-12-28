@@ -419,3 +419,4 @@ body.is-home .foot { display: none; }
 
 .branch-intro { padding: 10px 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
 .checked-stamp { display: block; margin-top: 4px; font: 500 10px/1 var(--sans); letter-spacing: .06em; color: var(--ink-3); }
+.cat-blurb { padding-top: 10px; max-width: 52ch; color: var(--ink-2); font-size: 14.5px; line-height: 1.45; text-wrap: pretty; }

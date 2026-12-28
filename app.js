@@ -224,6 +224,7 @@
         <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
+        ${c.blurb ? `<p class="cat-blurb">${esc(c.blurb)}</p>` : ''}
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
       </header>
       <div class="branches">${rows}</div>
