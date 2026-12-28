@@ -10,22 +10,30 @@
     {
      "slug": "dry",
      "name": "Dry",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The three worth carding are all 10 kg sacks: Pedigree's chicken and vegetable at 2,032 rupees with 454,005 ratings behind it, Drools Performance chicken at 1,284 with 48,419, and Drools All Life Stages vegetable at 2,139 with 52,621. All three are photographed as a bag on a studio sweep with the breed panels and the feeding chart on the front, which is the label rather than the product, so the branch waits for a clean sack shot."
     },
     {
      "slug": "wet",
      "name": "Wet",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "This shelf is one brand: Pawpeye, in trial boxes, weekly boxes and monthly boxes from 315 to 3,711 rupees, and none of the listings prints a rating count. A wet food is bought on its protein source and its moisture, and a box that changes its flavours every week is not something a card can pin a number to."
     },
     {
      "slug": "puppy",
      "name": "Puppy",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "What sells for puppies is adult food in a smaller bag: the volume listing is a 20 kg sack at 1,999 with 346,557 ratings, and the real puppy diets are 150 to 6,688 rupees with counts in the hundreds. A puppy needs a growth formula with the calcium and phosphorus printed, and almost nothing on this shelf prints them."
     },
     {
      "slug": "prescription",
      "name": "Prescription",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Searching for a renal or prescription diet returns ordinary adult food: Pedigree, Drools and Active, 1,284 to 2,475 rupees, none of it a therapeutic diet. A prescription diet is bought on a vet's instruction and the bag states the indication, and no listing here does, so the branch stays empty rather than carding a maintenance food as medicine."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -39,17 +47,23 @@
     {
      "slug": "dry",
      "name": "Dry",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Three clear the shelf: Me-O Seafood 1.2 kg at 4.6 for 480 rupees, Whiskas 1+ fish 1.2 kg at 4.5 for 405, and Purepet Ocean Fish 20 kg at 4.4 for 2,804. Each is sold as a bag photographed flat with the flavour banner across it, so the branch waits for a clean shot of the pack rather than the banner."
     },
     {
      "slug": "wet",
      "name": "Wet",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Wet cat food here is Pawpeye again, weekly and monthly boxes from 795 to 5,809 rupees with no rating count on any listing. The pouches are photographed as a boxed set rather than a single pouch, and a cat that will not eat a flavour makes a monthly box a bad first purchase."
     },
     {
      "slug": "kitten",
      "name": "Kitten",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The kitten shelf is consistent: Purepet Kitten Ocean Fish 1.2 kg at 4.4 for 261 rupees, Drools kitten 1.2 kg at 4.4 for 365, and Me-O Kitten Persian 1.1 kg at 4.4 for 360. All three are bag shots with the kitten photograph printed on them, so the branch waits for a clean photograph."
     },
     {
      "slug": "prescription",
@@ -155,7 +169,9 @@
     {
      "slug": "litter",
      "name": "Litter",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The clumping litters that hold up are Hipkoo bentonite at 4.4 for 485 rupees for 10 kg, Petgine lavender at 4.3 for 563, and Bravo bamboo at 4.2 for 998. Litter is bought by the kilo and by how well it clumps, and the listings photograph a closed bag, so the branch waits for a shot of the litter itself."
     },
     {
      "slug": "litter-boxes",
