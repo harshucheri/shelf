@@ -601,7 +601,7 @@
      "slug": "refrigerators",
      "name": "Refrigerators",
      "kind": "premium",
-     "gate": "The star rating, the capacity in litres and the compressor warranty are stated. A capacity claim with no star rating fails.",
+     "gate": "A fridge that holds its temperature in an Indian summer and a power cut, sized for the kitchen you have.",
      "branches": [
       {
        "slug": "single-door",
@@ -634,7 +634,7 @@
      "slug": "washing-machines",
      "name": "Washing machines",
      "kind": "premium",
-     "gate": "The capacity in kg, the spin speed and the motor warranty are stated.",
+     "gate": "A machine that lifts Indian stains, with a drum and motor that last past the warranty.",
      "branches": [
       {
        "slug": "front-load",
@@ -667,7 +667,7 @@
      "slug": "air-conditioners",
      "name": "Air conditioners",
      "kind": "premium",
-     "gate": "The tonnage, the star rating and the ISEER value are stated, with the compressor warranty.",
+     "gate": "Cooling that copes with a real summer room, in a running cost you can live with.",
      "branches": [
       {
        "slug": "split-inverter",
@@ -700,7 +700,7 @@
      "slug": "microwaves-and-ovens",
      "name": "Microwaves and ovens",
      "kind": "mainstream",
-     "gate": "The capacity in litres, the power in watts and the warranty are stated.",
+     "gate": "Even heat, controls you can use without the manual, and a cavity that fits your dishes.",
      "branches": [
       {
        "slug": "solo",
@@ -733,7 +733,7 @@
      "slug": "dishwashers",
      "name": "Dishwashers",
      "kind": "premium",
-     "gate": "The place settings, the water use per cycle and the warranty are stated.",
+     "gate": "A machine that actually dries, sized for the vessels you use.",
      "branches": [
       {
        "slug": "freestanding",
@@ -760,7 +760,7 @@
      "slug": "chimneys-and-hobs",
      "name": "Chimneys and hobs",
      "kind": "mainstream",
-     "gate": "The suction in m³/h or the burner power in kW is stated, with the warranty.",
+     "gate": "Suction that clears a kitchen, or burners with real control.",
      "branches": [
       {
        "slug": "chimneys",
@@ -798,7 +798,7 @@
      "slug": "phones",
      "name": "Phones",
      "kind": "premium",
-     "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+     "gate": "A chip that stays quick for years, a battery that lasts a day, and updates you will still get in three years.",
      "branches": [
       {
        "slug": "flagships",
@@ -831,7 +831,7 @@
      "slug": "laptops",
      "name": "Laptops",
      "kind": "premium",
-     "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+     "gate": "A processor, memory and screen that suit the work, in a body you will carry.",
      "branches": [
       {
        "slug": "thin-and-light",
@@ -864,7 +864,7 @@
      "slug": "tablets",
      "name": "Tablets",
      "kind": "mainstream",
-     "gate": "The chipset, the screen size and the promised update years are stated.",
+     "gate": "A screen worth reading on, with the apps you need and updates that keep coming.",
      "branches": [
       {
        "slug": "ipad",
@@ -891,7 +891,7 @@
      "slug": "tvs",
      "name": "TVs",
      "kind": "premium",
-     "gate": "The panel type, the refresh rate and the HDR formats supported are stated.",
+     "gate": "A panel that looks right in a lit room, with the formats the shows you watch are made in.",
      "branches": [
       {
        "slug": "oled",
@@ -924,7 +924,7 @@
      "slug": "cameras",
      "name": "Cameras",
      "kind": "premium",
-     "gate": "The sensor size, the mount and the video resolution are stated.",
+     "gate": "A sensor and lens mount that give you room to grow, in a body you will actually carry.",
      "branches": [
       {
        "slug": "mirrorless",
@@ -957,7 +957,7 @@
      "slug": "wearables",
      "name": "Wearables",
      "kind": "mainstream",
-     "gate": "The sensor set, the battery hours and the water rating are stated.",
+     "gate": "Sensors that read accurately, a battery that lasts the week, and a case that survives a shower.",
      "branches": [
       {
        "slug": "smartwatches",
@@ -984,7 +984,7 @@
      "slug": "audio",
      "name": "Audio",
      "kind": "mainstream",
-     "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+     "gate": "Sound you can hear the detail in, a battery that lasts a flight, and noise cancelling that works.",
      "branches": [
       {
        "slug": "earbuds",
@@ -1017,7 +1017,7 @@
      "slug": "chargers-and-cables",
      "name": "Chargers and cables",
      "kind": "mainstream",
-     "gate": "The wattage per port and the charging protocols supported are stated.",
+     "gate": "Power that goes in at the rate your device can take, without cooking either end.",
      "branches": [
       {
        "slug": "gan-chargers",
@@ -1050,7 +1050,7 @@
      "slug": "storage",
      "name": "Storage",
      "kind": "mainstream",
-     "gate": "The read and write speeds in MB/s and the warranty years are stated.",
+     "gate": "Speed you will feel on big files, and a warranty long enough to trust the data to.",
      "branches": [
       {
        "slug": "portable-ssd",
@@ -1936,7 +1936,7 @@
      "slug": "supplements",
      "name": "Supplements",
      "kind": "specialist",
-     "gate": "The active and its dose per serving are stated, with the certification mark.",
+     "gate": "An active at a dose that does something, from a maker who will show you the test.",
      "branches": [
       {
        "slug": "multivitamins",
@@ -1969,7 +1969,7 @@
      "slug": "first-aid",
      "name": "First aid",
      "kind": "mainstream",
-     "gate": "The contents list and the standard met are stated.",
+     "gate": "The things you reach for in the first five minutes, complete and in date.",
      "branches": [
       {
        "slug": "kits",
@@ -2002,7 +2002,7 @@
      "slug": "pain-relief",
      "name": "Pain relief",
      "kind": "mainstream",
-     "gate": "The active and its percentage, or the material, are stated.",
+     "gate": "Something that eases the pain without a claim it cannot back.",
      "branches": [
       {
        "slug": "topical-gels",
@@ -2035,7 +2035,7 @@
      "slug": "home-diagnostics",
      "name": "Home diagnostics",
      "kind": "specialist",
-     "gate": "The accuracy claim with its standard and the warranty are stated.",
+     "gate": "A reading you can trust, on a device that survives daily use.",
      "branches": [
       {
        "slug": "bp-monitors",
