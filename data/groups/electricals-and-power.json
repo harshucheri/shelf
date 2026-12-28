@@ -128,9 +128,48 @@
     {
      "slug": "for-ac",
      "name": "For AC",
-     "gate": "",
+     "gate": "A stabiliser that holds a 1.5 ton split through a Delhi summer, with a printed working range, a cut-off that protects the compressor, and a warranty longer than the season.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The one to card is the V-Guard VG 400, which covers a 1.5-ton split from 170 to 270 volts at 2,162 rupees, with 211,763 ratings behind it. The Aulten 4 KVA at 4,199 has 71,678 and a wider 130 to 280 volt window and would be the second. Both are photographed as a display panel on a marketing board rather than as the box that goes on the wall, which is the only thing holding the branch."
+     "picks": [
+      {
+       "brand": "V-Guard",
+       "name": "VG 400 Voltage Stabilizer for 1.5 Ton AC, 170-270 V",
+       "price": 2162,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 11763,
+       "url": "https://www.flipkart.com/v-guard-vg-400-air-conditioner-up-1-5-ton-170-vac-270-voltage-stabilizer/p/itmd0febefc31792?pid=VSTGF5YGNYYYHNQV",
+       "images": [
+        "photos/p11/stabilizer-vg400.jpg"
+       ],
+       "image": "photos/p11/stabilizer-vg400.jpg",
+       "specs": [
+        {
+         "k": "For",
+         "v": "AC up to 1.5 ton"
+        },
+        {
+         "k": "Working range",
+         "v": "170-270 V"
+        },
+        {
+         "k": "Cut-off",
+         "v": "Low and high voltage"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years"
+        }
+       ],
+       "proof": "170-270 V working range for an AC up to 1.5 ton, low and high voltage cut-off, 3-year warranty, Rs 2,162 on Flipkart, 4.2 from 11,763 ratings",
+       "what": "A wall-mounted stabiliser for one split air conditioner up to 1.5 ton. It holds the AC's supply inside a 170 to 270 volt window and cuts the supply when the mains goes outside it, so the compressor never runs on the voltage that kills it.",
+       "does": "The job is narrow and it does it: Delhi mains swing from about 180 volts at night to 250 in the afternoon, and the compressor is the part that dies of it. The cut-off is the safety layer, not the boost - when the line falls below 170 or climbs past 270 the unit drops the load instead of straining to correct it, which is what protects the winding. Three years of warranty is the other half of the case, because a stabiliser is a part you buy once per AC and then forget.",
+       "beat": "It corrects a window, not the grid. Below 170 volts it cuts the AC off rather than running it, so in a deep brownout the room still gets hot - no stabiliser this size will hold a compressor at 140 volts, and the ones that claim to are the ones that fail. It is also single-purpose: one AC up to 1.5 ton, not a 2-ton unit and not a fridge, which needs its own unit. And check the listing before you buy, because V-Guard's name sits on a dozen VG 400 listings at different prices: the cheapest, at Rs 1,976, carries 70,790 ratings but read as not deliverable to my pin, which is why the card carries the deliverable one at Rs 2,162.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from V-Guard's own page for the VG 400: one air conditioner up to 1.5 ton or 18,000 BTU, working range 170 to 270 VAC, low and high voltage cut-off protection, 3-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 2,162 and 4.2 from 11,763 ratings, read on the rendered page today with this product id pinned; the page also carries a Rs 2,053 special price, so the figure here is the plain one rather than the offer. The brand is V-Guard, an Indian electricals maker from Kochi whose business is stabilisers, inverters, pumps and wiring, and whose service network is the reason people in smaller towns buy it. On independent evidence: I found no lab test of this model, and the case rests on the maker's specification and on 11,763 owners rather than on a measured score. The field at the same money, read on the same search page today: V-Guard's own bestseller listing of the same VG 400 is Rs 1,976 with 70,790 ratings but was marked not deliverable, the grey version is Rs 2,217, and an 18,000 BTU version is Rs 2,371 from just 15 ratings, which is not enough owners to carry a card. Conclusion: it wins on a printed range, a real cut-off and a three-year warranty at a price that is small next to the AC it protects, and it is not good for a brownout below 170 volts, for a 2-ton unit, or for a fridge."
+      }
+     ]
     },
     {
      "slug": "for-fridge",
@@ -147,7 +186,7 @@
      "empty": "Pure sine inverters run from 4,849 for the V-Guard Prime 750, which is 3.6, to 6,998 for an Okaya with no rating at all. The two that clear four stars are the Luminous Power Sine 800 at 4.2 and the V-Guard Prime 1150 at 4.3, and neither carries the owner count of a battery behind it. An inverter is also bought with its battery from the same dealer, and that servicing promise is the part this shelf cannot check."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, 1 answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "switches-and-wiring",
