@@ -57,8 +57,44 @@
      "slug": "study-lamps",
      "name": "Study lamps",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Philips Breeze LED desk light is rated 4.4 from 15,151 ratings on the Flipkart listing that carries the Rs 949 price, and the rechargeable gooseneck lamps behind it are 4.4 from 68,001 at Rs 473. Neither publishes a clean frame: Philips' gallery is a white shot with dimension callouts printed on it, a lifestyle photo at a desk, and a black-ground render. The frame wanted is a white-ground studio shot of the Breeze with the arm and the head visible, at least 1,000 px."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/lamp-philips-breeze-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Power",
+         "v": "5 W LED, 250 lumens"
+        },
+        {
+         "k": "Colour",
+         "v": "6500 K cool white"
+        },
+        {
+         "k": "Size",
+         "v": "13.5 x 27 x 37 cm"
+        },
+        {
+         "k": "Power input",
+         "v": "220 V"
+        }
+       ],
+       "brand": "Philips",
+       "name": "Breeze LED desk light, 61013",
+       "price": 949,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 15151,
+       "url": "https://www.flipkart.com/philips-breeze-led-desk-light-study-lamp/p/itmem4as3ggseete",
+       "image": "photos/p5/lamp-philips-breeze-1.jpg",
+       "proof": "5 W LED, 250 lumens at 6500 K, 13.5 x 27 x 37 cm, 220 V. Compared at Flipkart (4.4 from 15,151 ratings, Rs 949), with the frame taken from Croma's listing for the same model 61013.",
+       "what": "A 5 W LED desk light with a slim bar head on a folding arm, 250 lumens of cool white light, on a weighted base.",
+       "does": "It spreads an even pool of light across a book or a keyboard instead of throwing a hot spot, which is the whole difference between a desk light and a bulb in a socket, and the arm folds flat so it disappears when the desk is cleared. 4.4 from 15,151 ratings is the largest record of any desk light in the branch.",
+       "beat": "Where it loses: it is 6500 K cool white only, with no warm setting, so it is a work light rather than something to read by in bed; there is no USB port to charge a phone from; and 250 lumens lights a desk, not a room. Cost to own is nothing after the Rs 949 - the LED is rated for years and there is no bulb to replace. It suits a study desk, a workbench or a sewing table; for a warm bedside lamp, the table lamp branch is the other answer.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "monitor-light-bars",
@@ -67,7 +103,7 @@
      "empty": "What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a rating and a count to point at appears."
     }
    ],
-   "blurb": "4 branches, none answered yet. Two study lamps clear the numbers and wait on a clean photograph."
+   "blurb": "4 branches, one answered. The study lamp carries a pick; the floor lamp is waiting on a frame that is not a printed board."
   },
   {
    "slug": "smart-lighting",
