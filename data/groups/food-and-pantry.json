@@ -973,46 +973,6 @@
           "gate": "Freeze dried rather than spray dried, so it tastes of coffee and not of the tin.",
           "picks": [
             {
-              "brand": "Sleepy Owl",
-              "name": "Original Arabica instant coffee, freeze dried, 100 g",
-              "price": 549,
-              "store": "Amazon",
-              "rating": 4.2,
-              "ratings": 1618,
-              "url": "https://www.amazon.in/dp/B09NFN7CYK",
-              "image": "photos/p9/coffee-sleepyowl-instant.jpg",
-              "images": [
-                "photos/p9/coffee-sleepyowl-instant.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Freeze-dried instant"
-                },
-                {
-                  "k": "Bean",
-                  "v": "100% Arabica"
-                },
-                {
-                  "k": "Pack",
-                  "v": "100 g jar"
-                },
-                {
-                  "k": "Cups",
-                  "v": "About 50"
-                },
-                {
-                  "k": "Price",
-                  "v": "Rs 549"
-                }
-              ],
-              "proof": "4.2 from 1,618 ratings on the Amazon listing that carries the Rs 549 price",
-              "what": "Freeze-dried Arabica instant, not spray-dried robusta. It dissolves in hot or cold water and makes about fifty cups a jar.",
-              "does": "Freeze drying keeps more of the coffee's aromatics than the spray drying that makes Bru and Nescafe taste burnt, so this is the instant that actually tastes of coffee rather than of the process. It is the one to keep at a desk or in a bag where a grinder and a filter are not going to happen.",
-              "beat": "It is still instant: thinner body than any brewed cup and no crema. At Rs 549 for 100 g it costs about Rs 11 a cup, roughly three times Bru and a third of a specialty bag. Suits an office desk, a hostel room, or a household where one person wants decent coffee and nobody wants to grind beans at six in the morning.",
-              "checked": "2026-12-28"
-            },
-            {
               "brand": "Country Bean",
               "name": "Hazelnut instant coffee, freeze-dried Arabica, 50 g",
               "price": 284,
@@ -1052,7 +1012,8 @@
               "beat": "Flavoured coffee is a different drink from coffee, and nobody who likes a single origin will like this. The hazelnut is sweet-smelling and the coffee underneath is mild. Suits someone who wants a flavoured cup at home cheaply, not someone chasing a better bean.",
               "checked": "2026-12-28"
             }
-          ]
+          ],
+          "note": "Sleepy Owl's Original instant (4.2 from 1,618, Rs 549) is held: every published frame of that jar carries a marketing overlay."
         },
         {
           "slug": "cold-brew",
