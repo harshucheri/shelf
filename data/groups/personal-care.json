@@ -153,36 +153,44 @@
      "gate": "A paste a child will actually use, at a strength that suits the age on the carton.",
      "picks": [
       {
-       "brand": "Chicco",
-       "name": "Strawberry Flavour 1-6Y Toothpaste, fluoride-free (50 g)",
-       "price": 140,
+       "brand": "Colgate",
+       "name": "For Kids 2-5 Years anticavity toothpaste, Bubble Fruit, 500 ppm fluoride, 50 ml (65 g)",
+       "price": 251,
        "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 11187,
-       "url": "https://www.flipkart.com/chicco-strawberry-flavour-1-6y-fluoride-preservative-free-toothpaste/p/itmb2395f75d54bc",
-       "image": "photos/p2/toothpaste-chicco-kids-1.jpg",
+       "rating": 4.3,
+       "ratings": 292,
+       "url": "https://www.flipkart.com/colgate-kids-2-5-years-bubble-fruit-flavor-toothpaste/p/itm727e6419ba8c2",
+       "image": "photos/p2/toothpaste-colgate-kids25-1.jpg",
        "images": [
-        "photos/p2/toothpaste-chicco-kids-1.jpg"
+        "photos/p2/toothpaste-colgate-kids25-1.jpg"
        ],
        "specs": [
         {
+         "k": "Age",
+         "v": "2 to 5 years, printed on the tube"
+        },
+        {
          "k": "Fluoride",
-         "v": "No"
+         "v": "500 ppm, printed on the pack"
         },
         {
          "k": "Size",
-         "v": "50 g"
+         "v": "50 ml (65 g)"
         },
         {
-         "k": "Age",
-         "v": "12 months to 6 years"
+         "k": "Flavour",
+         "v": "Bubble fruit"
+        },
+        {
+         "k": "Ratings",
+         "v": "4.3 from 292 - the internet's sample, not the product's"
         }
        ],
-       "proof": "4.4 with 11,187 ratings on the Flipkart listing that carries the price, Rs 140 for 50 g, and the listing's own spec sheet says fluoride: no",
-       "what": "A fluoride-free, preservative-free children's toothpaste for 12 months to 6 years, 50 g.",
-       "does": "It is the paste for a child who spits rather than rinses, or for a house that has decided against fluoride: no fluoride, a low-abrasion formula, and a strawberry flavour a small child will accept.",
-       "beat": "The listing's spec sheet confirms fluoride: no and the pack is marked low-abrasive, so it cleans without scratching young enamel; 11,187 ratings at 4.4 is the strongest base of any fluoride-free paste here. Know that no fluoride means no cavity protection from the paste itself, which is exactly why some parents will not want it.",
-       "checked": "2026-12-28"
+       "proof": "4.3 from 292 ratings on the Flipkart listing that carries the Rs 251 price; the 500 ppm fluoride figure is printed on the pack",
+       "what": "A 500 ppm fluoride toothpaste for a child of two to five, in a bubble fruit flavour, with the age band printed on the tube so it cannot be confused with the adult paste in the same bathroom.",
+       "does": "It is the paste the guidance actually asks for at this age: fluoride at child strength rather than none, which is the difference between a paste that protects new teeth and one that only tastes nice. 500 ppm is the right dose for a child who cannot spit reliably, because a small swallow at that strength is harmless, and the flavour is mild enough that a two-year-old does not fight the brush.",
+       "beat": "The count is small on purpose: 4.3 comes from 292 ratings, because parents buy this in a shop rather than online, so 292 is the internet's sample and not the product's. It does nothing for a child over five, who wants 1,000 ppm and a different flavour, and it will not help a child who already has decay - that is a dentist. A pea-sized amount is the dose, and a child who swallows the whole tube still needs a call to the doctor. Suits a household with a two to five year old who is learning to brush and cannot yet spit.",
+       "checked": "2026-12-29"
       }
      ]
     },
