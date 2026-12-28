@@ -19,7 +19,12 @@
 
   const allCats = () => DATA.groups.flatMap((g) => g.categories.map((c) => ({ ...c, group: g.name })));
   const catBySlug = (s) => allCats().find((c) => c.slug === s);
-  const listPicks = (b) => (b.picks && b.picks.length ? b.picks : (b.pick ? [b.pick] : []));
+  const samePick = (a, b) => a && b && a.name === b.name && (a.url || '') === (b.url || '');
+  const listPicks = (b) => {
+    const arr = Array.isArray(b.picks) ? b.picks.slice() : [];
+    if (b.pick && !arr.some((p) => samePick(p, b.pick))) arr.push(b.pick);
+    return arr;
+  };
   const picksOf = (c) => c.branches.filter((b) => listPicks(b).length);
   const isLive = (c) => picksOf(c).length > 0;
   const branchCount = () => DATA.groups.reduce((n, g) => n + g.categories.reduce((m, c) => m + c.branches.length, 0), 0);
