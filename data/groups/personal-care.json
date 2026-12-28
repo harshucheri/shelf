@@ -947,44 +947,9 @@
      "slug": "fragrance-free-moisturiser",
      "name": "Fragrance-free moisturiser",
      "gate": "A moisturiser with nothing in it to react to, for skin that stings at scented products.",
-     "picks": [
-      {
-       "brand": "Cetaphil",
-       "name": "Moisturising Lotion for normal to combination sensitive skin, 500 ml pump",
-       "price": 1649,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 1155,
-       "url": "https://www.flipkart.com/cetaphil-moisturising-lotion/p/itmeby56gxrdkwsq?pid=MSCEMGSWKZYHBCU2",
-       "image": "photos/p2/moisturiser-cetaphil-lotion-1.jpg",
-       "images": [
-        "photos/p2/moisturiser-cetaphil-lotion-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "500 ml pump bottle; a 250 ml is on the same listing"
-        },
-        {
-         "k": "Fragrance",
-         "v": "None added"
-        },
-        {
-         "k": "Key ingredients",
-         "v": "Avocado oil, vitamin E, vitamin B3, pro-vitamin B5"
-        },
-        {
-         "k": "Cost per 100 ml",
-         "v": "Rs 330"
-        }
-       ],
-       "proof": "4.4 from 1,155 ratings on the Flipkart listing that carries the Rs 1,649 price for the 500 ml pump",
-       "what": "A fragrance-free lotion for face and body in a 500 ml pump, at Rs 1,649, for skin that reacts to scented moisturisers with redness, stinging or spots.",
-       "does": "No fragrance means no alcohol-based perfume to sting a face that is already irritated, and the formula is built around barrier ingredients - avocado oil, vitamin E, niacinamide, panthenol - rather than actives, so it can go on a face, a neck and a body twice a day without a reaction. It sinks in without a film, which matters if you put it on before bed.",
-       "beat": "It is a plain moisturiser: no vitamin C, no exfoliation, nothing for pigmentation, so it will not improve anything except dryness and irritation. At Rs 330 per 100 ml it is cheaper per ml than a face cream but the Rs 1,649 outlay is real, and the 250 ml on the same listing is the smaller commitment. The pump bottle is not travel-friendly. Suits reactive skin, a man on a retinoid or acne treatment whose face is peeling, or anyone who wants one bottle for face and body.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Out of stock, and pointing at the wrong size",
+     "empty": "Cetaphil's Moisturising Lotion was the card here, and at Delhi on 29 Dec 2026 the whole listing is out of stock on both sizes - Notify Me, no add to cart. It was also wrong as written: the card's Rs 1,649 at 4.4 from 1,155 ratings is the 500 ml, while the link carried the 250 ml pid, which sells at Rs 683. Whoever restores this branch should card the size they can actually buy, with that size's own pid, price and count."
     }
    ],
    "blurb": "Washes, serums and sunscreens for a face that is oily, dry or both at once."
@@ -1474,11 +1439,11 @@
      "picks": [
       {
        "brand": "Philips",
-       "name": "All-in-One 3000 Series 7-in-1 trimmer, MG3911/15, waterproof, 60 min runtime",
-       "price": 1749,
+       "name": "Multigroomer MG3724/30, 7-in-1 trimmer",
+       "price": 1699,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 82510,
+       "ratings": 82532,
        "url": "https://www.flipkart.com/philips-mg3911-15-fully-waterproof-trimmer-60-min-runtime-5-length-settings/p/itm9317a8223f098?pid=TMRGRZNGHPWZECWV",
        "image": "photos/p2/trimmer-philips-mg3911-1.jpg",
        "images": [
@@ -1510,7 +1475,7 @@
          "v": "5 years with registration"
         }
        ],
-       "proof": "4.2 from 82,510 ratings on the Flipkart listing that carries the Rs 1,749 price; its battery-backup and precision sub-ratings are 3.9",
+       "proof": "4.2 from 82,532 ratings on the Flipkart listing at this pid, which sells the MG3724/30 Multigroomer at Rs 1,699. The card named the All-in-One 3000, MG3911/15, until 29 Dec 2026; the listing never sold that model",
        "what": "One cordless body with seven heads: a beard trimmer, a body groomer, a nose and ear trimmer, a detailer and combs. Fully waterproof, sixty minutes of runtime, and a five-year warranty if you register it.",
        "does": "It is the one-tool answer for a man who keeps a beard and does not want three devices in the bathroom. The body groomer head is the part that earns its place, because body hair is where a beard trimmer alone leaves you; the waterproof body means the whole thing goes under the tap afterwards instead of being picked at with a brush. Sixty minutes is about two months of beard trims on one charge.",
        "beat": "Charging is the weak point and the buyers say so: about sixteen hours on the plug, so it is a charge-overnight tool and a flat battery is a day, not an hour. The sub-ratings are the honest read: battery backup 3.9 and precision 3.9 against 4.2 overall, which means it trims a beard well and does not cut a sharp fade line the way a barber's clipper does. It is not a shaver - it will not take you to bare skin - and the heads are small, so a full body groom takes a while. Suits one tool for beard, body and nose on a budget, not someone chasing a fade.",
@@ -1744,7 +1709,7 @@
        "name": "1% Salicylic Acid Exfoliating Body Wash, 250 ml",
        "price": 349,
        "store": "Flipkart",
-       "rating": 4.2,
+       "rating": 4.3,
        "ratings": 46601,
        "url": "https://www.flipkart.com/bodywise-1-salicylic-acid-exfoliating-body-wash/p/itm44e791eaca057?pid=BWSGBFXM9UX4QDYN",
        "image": "photos/p9/bodywash-bodywise-salicylic.jpg",
@@ -1769,7 +1734,7 @@
          "v": "Chamomile extract and pentavitin; 95.33% reduction in acne bacteria, from the brand's own material and not independently verified"
         }
        ],
-       "proof": "4.2 from 46,601 ratings read on the Flipkart listing itself, Rs 349 for the 250 ml pump. The 1% salicylic acid is on the label; the bacteria-reduction figure is the brand's own claim and is stated here as a claim.",
+       "proof": "4.3 from 46,601 ratings read on the Flipkart listing itself, Rs 349 for the 250 ml pump. The 1% salicylic acid is on the label; the bacteria-reduction figure is the brand's own claim and is stated here as a claim.",
        "what": "A salicylic acid body wash: a sulphate-free cleansing gel with 1% salicylic acid, sold in a 250 ml pump, meant for the back, shoulders and chest where a face cleanser does not reach. The maker adds chamomile extract and pentavitin for soothing and moisture.",
        "does": "It is the one body wash in this branch whose label states an active at a percentage you can read, and 1% salicylic is a sensible strength for a wash rather than a treatment. As a daily shower gel for someone with bumpy upper arms, a congested back or oily shoulders it does the job a plain gel does, plus a mild keratolytic effect, and the 46,601 ratings at 4.2 say people keep buying it.",
        "beat": "What it cannot do is what the marketing implies. Salicylic acid needs contact time to unclog a pore, and a wash is on your skin for thirty seconds before it goes down the drain, so treat the body-acne claim as a mild help and not a treatment - a leave-on spray or a benzoyl peroxide wash is the thing for actual back acne. The 95.33% bacteria figure is the brand's own, from its own testing, and no independent source repeats it. Suits someone who wants a better everyday gel, not someone treating acne.",
