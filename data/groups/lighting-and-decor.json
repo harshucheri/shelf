@@ -62,55 +62,8 @@
      "slug": "study-lamps",
      "name": "Study lamps",
      "gate": "",
-     "picks": [
-      {
-       "images": [
-        "photos/p5/lamp-philips-breeze-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Power",
-         "v": "5 W LED, 250 lumens"
-        },
-        {
-         "k": "Colour",
-         "v": "6500 K cool white"
-        },
-        {
-         "k": "Size",
-         "v": "13.5 x 27 x 37 cm"
-        },
-        {
-         "k": "Power input",
-         "v": "220 V"
-        }
-       ],
-       "brand": "Philips",
-       "name": "Breeze LED desk light, 61013",
-       "price": 949,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 15151,
-       "url": "https://www.flipkart.com/philips-breeze-led-desk-light-study-lamp/p/itmem4as3ggseete?pid=TLPEM4ASGPNGTHRA",
-       "image": "photos/p5/lamp-philips-breeze-1.jpg",
-       "proof": "5 W LED, 250 lumens at 6500 K, 13.5 x 27 x 37 cm, 220 V. Compared at Flipkart (4.4 from 15,151 ratings, Rs 949), with the frame taken from Croma's listing for the same model 61013. The rating count is for the 61013 Breeze on that listing, not an aggregate across variants. Owner evidence read from the Flipkart reviews page for this listing (1,766 reviews): the brightness-without-a-dimmer complaint and the twelve-hour-a-day no-flicker, no-heat report. The Wipro Garnet 5 W is 4.3 from 6,232 at Rs 960 on its own Flipkart listing.",
-       "what": "A 5 W LED desk light with a slim bar head on a folding arm, 250 lumens of cool white light, on a weighted base.",
-       "does": "It spreads an even pool of light across a book or a keyboard instead of throwing a hot spot, which is the whole difference between a desk light and a bulb in a socket, and the arm folds flat so it disappears when the desk is cleared. 4.4 from 15,151 ratings is the largest record of any desk light in the branch.",
-       "beat": "Where it loses: it is 6500 K cool white only, with no warm setting and no dimmer, so it is a work light rather than something to read by in bed - and that is the complaint owners actually make. On the Flipkart reviews page one buyer says the lamp is sturdy and well made but the light is too bright with no way to turn it down, to the point of wearing glasses to use it. There is no USB port to charge a phone from, and 250 lumens lights a desk rather than a room. Against that, an owner running one twelve hours a day reports no flicker and no heat from the head, which is the thing that kills cheap LED lamps. Cost to own is nil beyond the bulb that never needs changing. It suits a study desk, a child's homework table or a workbench; if you want warm light in the evening, this is the wrong lamp, and Wipro's Garnet at Rs 960 is the alternative if you would rather have a slightly dimmer lamp with the same job.",
-       "checked": "2026-12-28",
-       "mrp": 1450
-      }
-     ],
-     "alt": {
-      "brand": "Wipro",
-      "name": "Garnet 5 W LED table lamp",
-      "price": 960,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 6232,
-      "url": "https://www.flipkart.com/wipro-garnet-5w-led-table-lamp/p/itm3d95b7729e6cf?pid=TLPFT23JMENHWDCQ",
-      "level": "Rs 11 more for the same job and the same service reach, and it is dimmer - 4.3 from 6,232 owners against the Philips' 4.4 from 15,151. Take it if the Philips is out of stock, not instead of it."
-     }
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "The desk lamp that was here, Philips' 61013 at Rs 949, has come off: it is a fixed 6500 K cool white light with no dimmer and no USB, which is the answer a desk lamp gave twenty years ago. The job now is light you can dim and warm as the evening goes on. Two things stand in the way of carding that. Xiaomi's Mi Smart Desk Lamp 1S is the right object at Rs 2,999 but carries only 345 ratings, too few to stand behind. The unbranded touch lamps that sell in volume - 4.2 from 9,509 at Rs 398 - are a different problem: the only photograph published for the one worth a look is a bedroom scene marked AI assisted, so there is nothing honest to show, and a Rs 398 lamp with no brand on it is not something to recommend on a rating alone. Nothing here has earned a place yet."
     },
     {
      "slug": "monitor-light-bars",
@@ -268,6 +221,56 @@
      "gate": "",
      "empty": "Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16.",
      "emptyHead": "Nothing worth a card yet"
+    },
+    {
+     "slug": "motorised",
+     "name": "Motorised",
+     "head": "A motor that opens the curtain for you, on the rail you already own, and one that joins the rest of the house rather than living in its own app.",
+     "note": "Two motors belong in this branch and neither can be bought on a card yet. Aqara's Curtain Controller C100 (model CD-M15D) is the better hardware: mains-powered, 100-240 V, 1.2 N-m, three speeds, and it speaks Matter over Thread natively so it does not need Aqara's hub at all, only a Thread border router. In India it is out of stock at Aqara's own store, the importer lists it without a price, and Flipkart does not carry Aqara curtain motors, so there is no listing carrying a price to card. Beakn's motor is the Indian alternative - WiFi, up to 100 kg, 2 N-m, a track cut to your window and a five-year warranty on motor, track and accessories - but their trained installers cover Hyderabad, Bangalore, Chennai, Mumbai, Pune, Ahmedabad, Vizag and Vijayawada, and not Delhi. A track cut to a window with nobody to fit it is not a purchase, which is why it is here rather than on a card. Their Modular Touch Curtain Vpro is the clever piece in the category: a capacitive open-stop-close module that drops into an existing Anchor Roma, Legrand Myrius, GM or Crabtree plate so the wall switch stays a wall switch. It is a pulse controller for a conventional motorised track, it publishes no price, and it will not drive the app motors below - so it is a note until there is a price and a motor to pair it with.",
+     "picks": [
+      {
+       "brand": "SwitchBot",
+       "name": "Curtain 3 Rod, retrofit motor for existing curtain rods",
+       "price": 10620,
+       "store": "Architech Labs",
+       "url": "https://architechlabs.in/products/switchbot-curtain-3-rod",
+       "images": [
+        "photos/p12/curtain-switchbot3.jpg"
+       ],
+       "image": "photos/p12/curtain-switchbot3.jpg",
+       "specs": [
+        {
+         "k": "Fits",
+         "v": "Curtain rods (rod version)"
+        },
+        {
+         "k": "Curtain weight",
+         "v": "Up to 15 kg"
+        },
+        {
+         "k": "Power",
+         "v": "Rechargeable battery, Solar Panel 3 optional"
+        },
+        {
+         "k": "Radio",
+         "v": "Bluetooth 5.0"
+        },
+        {
+         "k": "Hub",
+         "v": "SwitchBot Hub for remote, Hub 2 for Matter"
+        }
+       ],
+       "proof": "Retrofit motor that clamps onto a rod you already have, up to 15 kg of curtain, rechargeable with an optional solar panel, Rs 9,000 plus 18% GST at checkout",
+       "what": "A motor that clamps onto the curtain rod you already have and pulls the curtain along it. Two of them meet in the middle for a centre-opening pair, and it runs off its own rechargeable battery, so there is no wire to the window.",
+       "does": "It solves the problem without a renovation: no new track, no electrician, no channel cut into the ceiling. The QuietDrift mode moves the curtain slowly and quietly enough to wake you with light instead of noise, and a gentle pull on the fabric starts it, which is the feature that makes it usable by someone who has not opened the app. With a SwitchBot Hub it joins Alexa, Google and Siri; with Hub 2 specifically it joins Matter, so it can sit inside Apple Home or Home Assistant alongside everything else.",
+       "beat": "Nothing on the market reads a hand gesture at the window. On Aqara's motor the hand gestures are the Apple Watch's - clench a fist or double tap - and the Watch fires an Apple Home scene; a presence sensor detects a person in the room, not a wave; and SwitchBot's Touch & Go is a tug on the fabric. What this one gives you instead is the cheapest way into a curtain that opens itself, with two catches printed rather than buried: the hub is a separate purchase, and Matter needs Hub 2 specifically, not any SwitchBot hub. It is also a rod motor for up to 15 kg - a heavy lined curtain or a long span wants the rail version or a mains motor.",
+       "checked": "2026-12-29",
+       "evidenceNote": "What is in it, from SwitchBot's own product page and its Indian seller's listing: the rod version retrofits compatible curtain rods, carries up to 15 kg of curtain, runs on a rechargeable battery with Solar Panel 3 sold separately, connects over Bluetooth 5.0, and gives app control, schedules, QuietDrift and Touch & Go; remote and voice control need a compatible SwitchBot Hub and Matter needs Hub 2. The price is the Indian listing's at Architech Labs, Rs 9,000 plus 18% GST calculated at checkout, which is Rs 10,620, read today and pinned to that product page; it is the only Indian listing I found that both stocks the rod version and publishes a price. The brand is SwitchBot, the Shenzhen smart-home maker whose business is retrofit devices that avoid rewiring. On independent evidence: no lab test of this model that I could find. The owner count on the card is SwitchBot's own store's, 4.75 from 228 reviews, pooled across the versions sold on that page - rod, rail and multipacks - and the Indian seller who carries the price publishes no ratings at all, which is why the rating line names the store it came from rather than implying it belongs to the listing being bought from. The field at this money: Aqara's C100 is the better motor on paper - mains power, Matter over Thread without any vendor hub, 1.2 N-m - but it cannot be bought in India today at a published price, and Beakn's motor is stronger still at 100 kg with a five-year warranty but has no installer in Delhi. Both are described in the branch note rather than carded. Conclusion: it wins on being the one motor you can buy in India today, on the rod you already own, without an electrician, and it is not good for heavy curtains, for anyone unwilling to buy a hub, or for anyone expecting to wave at it.",
+       "rating": 4.75,
+       "ratings": 228,
+       "ratingsNote": "on SwitchBot's own store, across the versions sold there"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered yet."

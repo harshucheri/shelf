@@ -299,41 +299,8 @@
      "slug": "gaming",
      "name": "Gaming",
      "gate": "",
-     "picks": [
-      {
-       "images": [
-        "photos/p2/chair-monster-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Armrests",
-         "v": "4-way adjustable"
-        },
-        {
-         "k": "Base",
-         "v": "Metal"
-        },
-        {
-         "k": "Gas lift",
-         "v": "Class 4"
-        }
-       ],
-       "brand": "Green Soul",
-       "name": "Monster Ultimate (T) Gaming Chair",
-       "price": 19990,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 1622,
-       "url": "https://www.flipkart.com/green-soul-monster-ult-t-multi-functional-ergonomic-chair-gaming-wfh-supreme-comfort-fabric-gaming-chair/p/itm9a57b7e47bce5?pid=OSCFS67RUBQHCUKS",
-       "image": "photos/p2/chair-monster-1.jpg",
-       "proof": "Metal base, Class 4 gas lift, 4-way armrests, 180-degree recline, PU leather with spandex panels, three-year warranty. Compared at Flipkart (4.5 from 1,622 ratings, Rs 19,990) and against long-term owner reports on r/ErgonomicIndia and r/OfficeChairs. The rating count is for the Monster Ultimate (T) on that listing, not an aggregate across variants. Three long-term accounts, not one: a five-year owner comparing it against a Featherlite Liberate (r/ErgonomicIndia, May 2026), a four-year owner whose lift failed and whose seat flattened at about three and a half years, and a two-year owner in r/IndianGaming (September 2023) who says it is decent but he would not recommend it because of the strength of the hydraulic mechanism.",
-       "what": "A gaming chair on a metal frame with PU leather and breathable spandex panels, armrests that move four ways, a back that reclines to 180 degrees, a Class 4 gas lift and a three-year warranty.",
-       "does": "The case for it is the foam, not the styling. A five-year owner of this exact chair reports the seat kept its shape and thickness, while his friend's Rs 20,000 Featherlite Liberate had gone hard as a board and its frame had bent under normal use. The four-way arms also do real work: your elbows land where they actually sit rather than only going up and down. Against the Rs 10,000 gaming chairs, you are paying for the metal base and the Class 4 lift, which is the part that fails first on the cheap ones.",
-       "beat": "Where it loses: the gas lift is the wear item, and two independent owners now say so - the four-year one whose lift failed outright, and a two-year owner who would not recommend the chair for that reason alone. The same five-year owner has his slowly sinking over long sessions; a four-year owner had the lift fail outright, the seat cushion flatten at about three and a half years, and a steel support rod break. Green Soul's after-sales is the counterweight - owners report replacement lifts, backrests and neck pillows at sensible prices - but returns cover only damage reported at delivery, so open it and sit in it the day it lands. PU leather also runs hot in an Indian summer. It suits one chair for work and games; if you sit eight hours a day, the mesh branch beside this one breathes better.",
-       "checked": "2026-12-28",
-       "mrp": 35533
-      }
-     ]
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place."
     },
     {
      "slug": "stools",
