@@ -48,42 +48,86 @@
      "slug": "front-load",
      "name": "Front load",
      "gate": "",
-     "pick": {
-      "brand": "Bosch",
-      "name": "Series 2 Front Load Washing Machine, 7 kg, WAJ24266IN",
-      "price": 29390,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 10413,
-      "url": "https://www.flipkart.com/bosch-7-kg-steam-fully-automatic-front-load-washing-machine-in-built-heater-silver/p/itm956123c917c10",
-      "images": [
-       "photos/p6/wm-bosch-front.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "7 kg"
-       },
-       {
-        "k": "Spin",
-        "v": "1200 rpm"
-       },
-       {
-        "k": "Type",
-        "v": "Front load, steam"
-       },
-       {
-        "k": "Warranty",
-        "v": "2 years on the machine"
-       }
-      ],
-      "proof": "4.3 from 10,413 ratings on the Flipkart listing that carries the Rs 29,390 price",
-      "what": "A 7 kg front loader with an in-built heater and a steam cycle, in silver. This is the machine for a household that wants clothes washed gently and rinsed properly without pouring a bucket of water at every load, and that can give it a permanent inlet connection and a level floor.",
-      "does": "The drum tumbles rather than agitates, so the same wash uses a fraction of the water a top loader needs and puts far less strain on the weave; a shirt washed here lasts longer than the same shirt washed in a top loader. The in-built heater is the part that matters most day to day: it holds a genuinely hot wash, which is what lifts oil and sweat out of cottons and what sanitises towels. Bosch's build is the reason it sits first here - a brushless motor, a quiet spin, and a door and drum assembly that stays true over years rather than months.",
-      "beat": "It wins on the machine itself and loses on features and on reach. IFB's 7 kg clears the same numbers at 4.4 from 26,203 ratings, costs about the same, and adds Wi-Fi and a steam refresh; IFB also has the deeper service network in smaller Indian towns. Take the Bosch if you want the better-built machine and the quieter wash and you live somewhere service can reach; take the IFB if you want the connected extras or you are outside a metro. What it costs to own is water and detergent, both well below a top loader, plus the electricity the heater draws on hot cycles - and front loaders need a periodic drum clean, which is a cycle, not a service call.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Model code taken from Bosch's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
-     }
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "AI Direct Drive Front Load, 9 kg, FHP1209Z5M",
+       "price": 42990,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 22826,
+       "url": "https://www.flipkart.com/lg-9-kg-5-star-ai-direct-drive-6-motion-inverter-steam-wi-fi-enabled-fully-automatic-front-load-washing-machine-in-built-heater-black/p/itmca7b136b2e120",
+       "images": [
+        "photos/p9/wm-lg-fhp1209z5m.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "9 kg"
+        },
+        {
+         "k": "Motor",
+         "v": "Direct drive, AI DD"
+        },
+        {
+         "k": "Wash",
+         "v": "6 Motion, steam cycles"
+        },
+        {
+         "k": "Smart",
+         "v": "ThinQ Wi-Fi, Smart Diagnosis"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years on the motor"
+        },
+        {
+         "k": "Size",
+         "v": "600 x 850 x 475 mm"
+        }
+       ],
+       "proof": "4.4 from 22,826 ratings on the Flipkart listing that carries the Rs 42,990 price",
+       "what": "LG's 9 kg front-loader with AI Direct Drive, steam, ThinQ Wi-Fi and an in-built heater, in middle black with a black glass door and a flat touch panel. This is the machine for a household that would rather the wash be worked out for it than dialled in by hand - and that wants the thing in the utility corner to look like it was made this decade, which it does.",
+       "does": "The direct-drive motor has no belt between it and the drum, and the AI part reads how the load moves to choose the drum motion from six, so cottons, a school shirt and a bedsheet can go in together without you splitting the wash or guessing a programme. Steam is the cycle that earns its place week to week: it refreshes bedding and towels and cuts allergens without a boil wash cooking the fabric, and because the heater is in the machine, the water temperature is its job rather than your geyser's. The drum is 9 kg and the body is 600 mm wide, so a king-size quilt cover and a full family load go in one cycle, and LG's own spec puts the machine at 600 x 850 x 475 mm - check the depth against your utility gap before ordering.",
+       "beat": "What it costs is Rs 13,600 more than the Bosch below, and it is the one here that asks you to trust software with the programme choice - a fair thing to be sceptical about, because when the sensing gets a mixed load wrong you get a longer cycle rather than a better wash. Two things to know from owners rather than from the brochure. The direct-drive drum has no belt to wear out, which is why these machines stay quiet for years, but a direct-drive failure out of warranty is a dearer repair than a belt change - LG's ten-year cover is on the motor, which is the part that would hurt. And every front-loader grows mould in the door gasket if it is shut wet: leave the door ajar after a wash, wipe the folds now and then, keep the detergent drawer open to dry and do not overdose the detergent, and it does not become a problem. Take it if the budget reaches and you want the wash handled, the drum gentle on delicates and the machine looking current; take the Bosch if you want a simpler machine at two-thirds the money."
+      },
+      {
+       "brand": "Bosch",
+       "name": "Series 2 Front Load Washing Machine, 7 kg, WAJ24266IN",
+       "price": 29390,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 10413,
+       "url": "https://www.flipkart.com/bosch-7-kg-steam-fully-automatic-front-load-washing-machine-in-built-heater-silver/p/itm956123c917c10",
+       "images": [
+        "photos/p6/wm-bosch-front.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "7 kg"
+        },
+        {
+         "k": "Spin",
+         "v": "1200 rpm"
+        },
+        {
+         "k": "Type",
+         "v": "Front load, steam"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years on the machine"
+        }
+       ],
+       "proof": "4.3 from 10,413 ratings on the Flipkart listing that carries the Rs 29,390 price",
+       "what": "A 7 kg front loader with an in-built heater and a steam cycle, in silver. This is the machine for a household that wants clothes washed gently and rinsed properly without pouring a bucket of water at every load, and that can give it a permanent inlet connection and a level floor.",
+       "does": "The drum tumbles rather than agitates, so the same wash uses a fraction of the water a top loader needs and puts far less strain on the weave; a shirt washed here lasts longer than the same shirt washed in a top loader. The in-built heater is the part that matters most day to day: it holds a genuinely hot wash, which is what lifts oil and sweat out of cottons and what sanitises towels. Bosch's build is the reason it sits first here - a brushless motor, a quiet spin, and a door and drum assembly that stays true over years rather than months.",
+       "beat": "It is the value pick and it loses to the LG above on capacity, on features and on how it looks: 7 kg against 9, no steam refresh worth the name, no app, and a silver box with a knob where the LG has a black glass front and a touch panel. What it wins on is simplicity and money - Rs 29,390 against Rs 42,990, a Bosch drum and door assembly that stays true for years, and no software deciding your cycle. Take it if the loads are simple and the budget is the point.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Model code taken from Bosch's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "top-load",
