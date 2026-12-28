@@ -10,14 +10,14 @@
     {
      "slug": "desk-lamps-study-lamps",
      "name": "Study lamps",
-     "gate": "",
+     "gate": "A lamp with a stated colour temperature and no flicker, aimed at the page rather than at the room.",
      "emptyHead": "The lamps here are unbranded and uncounted",
      "empty": "Every study lamp on this shelf is a Rs 190 to Rs 460 USB lamp from a name nobody knows, rated 3.9 to 4.3 with no counts worth the word. A desk lamp is a real decision - flicker, colour temperature and a diffused beam matter for reading - and none of these state any of it. What would earn the place is a lamp with a stated CRI and a flicker-free claim from a brand with a real record, which in India means Wipro or Philips rather than a marketplace label."
     },
     {
      "slug": "desk-lamps-monitor-light-bars",
      "name": "Monitor light bars",
-     "gate": "",
+     "gate": "A bar that lights the desk and not the screen, in a colour temperature you can set.",
      "emptyHead": "Light bars here have no record at all",
      "empty": "The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record."
     }
@@ -33,7 +33,7 @@
     {
      "slug": "chairs-and-stands-chairs",
      "name": "Chairs",
-     "gate": "",
+     "gate": "A chair whose seat height, depth and back all adjust, because a fixed chair fits nobody for long.",
      "emptyHead": "Chairs are the furniture lane's card",
      "empty": "A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture."
     },
@@ -75,7 +75,7 @@
        "proof": "4.3 from 13,894 ratings on the Flipkart listing that carries the Rs 448 price",
        "what": "A folding aluminium laptop stand at Rs 448 that lifts the screen to eye level, so the laptop stops being a thing you bend your neck to look at.",
        "does": "Raising the screen by 15 cm takes the neck out of the posture, and that is the whole job: eight hours a day at a laptop on a desk is eight hours of looking down. It folds flat, weighs about 700 g, so it goes in a bag and works from a cafe table as well as a desk. Aluminium does not flex under a heavy laptop the way the plastic stands at Rs 250 do.",
-       "beat": "It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; it is the cheapest ergonomic fix on this shelf.",
+       "beat": "It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; at Rs 448 it costs a tenth of a chair.",
        "checked": "2026-12-29"
       },
       {
@@ -119,7 +119,7 @@
     {
      "slug": "monitor-arms",
      "name": "Monitor arms",
-     "gate": "",
+     "gate": "An arm rated for the weight of your monitor, that holds the height you set without sagging.",
      "emptyHead": "An arm has to hold the weight it claims",
      "empty": "A monitor arm is a clamp, a gas spring and a VESA plate, and the listing has to state the weight range and the VESA pattern or it will droop with a 27-inch panel. The arms here state neither, and the counts are in the tens. What would earn the place is an arm with a stated weight range, a VESA pattern and a real record."
     }
@@ -135,7 +135,7 @@
     {
      "slug": "label-printers",
      "name": "Label printers",
-     "gate": "",
+     "gate": "A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.",
      "emptyHead": "Label printers are a real decision with no data here",
      "empty": "Thermal against inkjet is a real question - thermal needs no ink but only prints on thermal labels, and a Brother or Casio label maker is the thing most homes actually want. The listings here are generic thermal printers with no counts. What would earn the place is a named label maker with a real record and a stated label cost."
     }

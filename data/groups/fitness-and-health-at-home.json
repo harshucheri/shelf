@@ -190,7 +190,7 @@
     {
      "slug": "blocks",
      "name": "Blocks",
-     "gate": "",
+     "gate": "A block that holds your weight on one hand without flexing, in a pair you can stack.",
      "emptyHead": "Nothing here has both a price and a record",
      "empty": "Yoga blocks are a Rs 300 accessory bought in shops, and the online listings split into two useless groups: unbranded sets with no ratings at all, and branded sets with counts in the low hundreds - Y MOX at 4.3 from 13, HOMEGALLEY at 4.2 from 293. A card here would be a guess dressed as a pick. What would earn the place is a two-block EVA set from a brand with a thousand real ratings at under Rs 400; it does not exist on this shelf yet."
     },
@@ -227,7 +227,7 @@
        ],
        "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price; the pack shot is Boldfit's own, from boldfit.com",
        "what": "A nine-foot cotton strap with a metal loop at Rs 146, for reaching the parts of a stretch your hands cannot.",
-       "does": "It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. It is the cheapest thing on this shelf that makes stretching possible rather than uncomfortable.",
+       "does": "It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. At Rs 146 it costs less than a mat and does the job a mat cannot do.",
        "beat": "It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.",
        "checked": "2026-12-29"
       }
@@ -344,7 +344,7 @@
     {
      "slug": "compression",
      "name": "Compression",
-     "gate": "",
+     "gate": "Compression that states the pressure it applies in millimetres of mercury, worn for a reason rather than a feeling.",
      "emptyHead": "Compression is a pharmacy purchase, not a shelf pick",
      "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg."
     }

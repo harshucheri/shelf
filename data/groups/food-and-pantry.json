@@ -10,7 +10,7 @@
     {
      "slug": "manuka-umf-or-mgo",
      "name": "Manuka (UMF or MGO)",
-     "gate": "",
+     "gate": "A jar that prints its UMF or MGO number on the front, because that grade is the only thing you are paying for.",
      "alt": {
       "brand": "Comvita",
       "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
@@ -66,7 +66,7 @@
     {
      "slug": "raw-and-unprocessed",
      "name": "Raw and unprocessed",
-     "gate": "",
+     "gate": "Honey that was never heated past the hive, in a jar that names the forest or the flower it came from.",
      "picks": [
       {
        "brand": "DADEV",
@@ -106,13 +106,13 @@
     {
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
-     "gate": "",
+     "gate": "One flower, one season, in a jar that names both, so you can taste the difference between litchi and mustard.",
      "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened."
     },
     {
      "slug": "everyday-blended",
      "name": "Everyday blended",
-     "gate": "",
+     "gate": "A blend that is honest about what is in it, at a price you can stir into tea twice a day.",
      "picks": [
       {
        "brand": "Saffola",
@@ -152,7 +152,7 @@
     {
      "slug": "infused",
      "name": "Infused",
-     "gate": "",
+     "gate": "Honey with something steeped in it that you can taste, not a flavour name printed on a label.",
      "empty": "Infused honey is sold in small jars with small rating counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -173,7 +173,7 @@
     {
      "slug": "cold-pressed",
      "name": "Cold-pressed",
-     "gate": "",
+     "gate": "Pressed without heat or solvent, in a bottle that names the seed and the press date.",
      "picks": [
       {
        "brand": "Indus Valley",
@@ -213,7 +213,7 @@
     {
      "slug": "refined",
      "name": "Refined",
-     "gate": "",
+     "gate": "A neutral oil for frying that says what it was refined from and how hot it can go.",
      "picks": [
       {
        "brand": "Saffola",
@@ -346,7 +346,7 @@
     {
      "slug": "dry-fruits-and-nuts-whole",
      "name": "Whole",
-     "gate": "",
+     "gate": "Whole nuts with an origin and a pack date, in a pouch that keeps them from going soft.",
      "picks": [
       {
        "brand": "Happilo",
@@ -377,7 +377,7 @@
        "proof": "4.3 with 2,10,683 ratings on the Flipkart listing that carries the price, Rs 1,092 for 1 kg",
        "what": "A one-kilo resealable pouch of raw Californian almonds. Nothing is done to them: no roasting, no salt, no oil.",
        "does": "It is the cheapest reliable way to keep almonds in the house, and the resealable pouch is what keeps them from going soft - almonds are mostly fat, and fat goes rancid once air gets in. A kilo at this price is about Rs 109 per 100 g.",
-       "beat": "It wins on turnover and price: 2,10,683 ratings at 4.3, the largest base of any nut on the site, which matters for a product where freshness is the whole quality question - a fast-moving pouch is a fresher pouch. Where it loses is to Farmley if you care about the sourcing story, and to a local dry-fruit shop where you can smell the batch before buying. Cost to own: a kilo is roughly two months at a handful a day, about Rs 6,500 a year, and there is nothing else to buy. Suits a household that eats almonds daily; if you buy slowly, take a 500 g pack so the last handful is still crisp.",
+       "beat": "It wins on turnover and price: 2,10,683 ratings at 4.3, the largest base of any nut here, which matters for a product where freshness is the whole quality question - a fast-moving pouch is a fresher pouch. Where it loses is to Farmley if you care about the sourcing story, and to a local dry-fruit shop where you can smell the batch before buying. Cost to own: a kilo is roughly two months at a handful a day, about Rs 6,500 a year, and there is nothing else to buy. Suits a household that eats almonds daily; if you buy slowly, take a 500 g pack so the last handful is still crisp.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       },
@@ -419,7 +419,7 @@
     {
      "slug": "roasted-and-salted",
      "name": "Roasted and salted",
-     "gate": "",
+     "gate": "Roasted and salted to a degree you can taste, with the salt and the oil named rather than implied.",
      "picks": [
       {
        "brand": "Wonderland Foods",
@@ -459,7 +459,7 @@
     {
      "slug": "seeds",
      "name": "Seeds",
-     "gate": "",
+     "gate": "Seeds that are hulled or whole as the label says, in a pack small enough to finish before they turn.",
      "picks": [
       {
        "brand": "Farmley",
@@ -499,7 +499,7 @@
     {
      "slug": "trail-mixes",
      "name": "Trail mixes",
-     "gate": "",
+     "gate": "A mix where the fruit is not just sugar and the nuts are still crisp, in a portion you can carry.",
      "picks": [
       {
        "brand": "Farmley",
@@ -581,7 +581,7 @@
     {
      "slug": "spices-and-masalas-whole",
      "name": "Whole",
-     "gate": "",
+     "gate": "Whole spice that still smells of itself when you open the jar, with a pack date you can read.",
      "picks": [
       {
        "brand": "GRANIC FARMS",
@@ -612,7 +612,7 @@
        "proof": "4.4 with 1,214 ratings on the Flipkart listing that carries the price, Rs 239 for 500 g",
        "what": "Whole cumin seed in a 500 g jar, the jeera that goes into a tadka and into raita.",
        "does": "Whole seed keeps its oil until you crush or heat it, which is why it tastes of more than the powder. The jar matters: cumin goes dusty and tasteless in a paper packet within months.",
-       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its rating count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
+       "beat": "It wins on being whole and on the jar, and it is the only whole cumin here, at 4.4 with a count over a thousand. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its rating count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -621,7 +621,7 @@
     {
      "slug": "ground",
      "name": "Ground",
-     "gate": "",
+     "gate": "Ground spice that says when it was ground, because that is the only thing deciding whether it tastes of anything.",
      "picks": [
       {
        "brand": "Tata Sampann",
@@ -661,14 +661,14 @@
     {
      "slug": "blends",
      "name": "Blends",
-     "gate": "",
+     "gate": "A masala whose ingredient list is printed in order, so you know what you are mostly buying.",
      "empty": "The blends on Flipkart are sold in small packs and rated in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin rating counts. A blend is also the wrong thing to buy on a thin rating base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "organic",
      "name": "Organic",
-     "gate": "",
+     "gate": "Organic spice that carries the certification number, not just the word on the front of the pack.",
      "empty": "The organic spices here all have thin rating counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has rated in numbers.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -684,7 +684,7 @@
     {
      "slug": "leaf-tea",
      "name": "Leaf tea",
-     "gate": "",
+     "gate": "Leaf tea with a garden or a region named, in a pack that keeps it away from air.",
      "picks": [
       {
        "brand": "Tata Tea",
@@ -715,7 +715,7 @@
        "proof": "4.5 with 1,48,514 ratings on the Flipkart listing that carries the price, Rs 719 for 1 kg",
        "what": "A one-kilo vacuum pack of Tata Tea Gold, the Assam CTC blend most Indian kitchens boil with milk and sugar. The pack carries the leaf grade and the vacuum seal that keeps it from going flat.",
        "does": "It makes a strong, malty cup that stands up to milk and to boiling, which is the test for an everyday chai tea. The vacuum pack is the part that matters more than the brand: tea loses its aroma to air faster than almost anything else in the kitchen.",
-       "beat": "It wins on the score and on the rating base - 4.5 with 1,48,514 ratings is the highest-scoring tea on the site with a real count, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: a kilo is roughly two months in a tea-drinking household, about Rs 4,300 a year. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
+       "beat": "It wins on the score and on the rating base - 4.5 with 1,48,514 ratings is the highest-scoring tea here, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: a kilo is roughly two months in a tea-drinking household, about Rs 4,300 a year. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -724,7 +724,7 @@
     {
      "slug": "green-and-herbal",
      "name": "Green and herbal",
-     "gate": "",
+     "gate": "Green or herbal tea with a harvest date, because a stale green tastes of hay.",
      "picks": [
       {
        "brand": "Organic India",
