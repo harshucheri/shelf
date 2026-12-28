@@ -46,26 +46,22 @@
       {
        "slug": "cotton-sateen",
        "name": "Cotton sateen",
-       "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot."
       },
       {
        "slug": "linen",
        "name": "Linen",
-       "gate": "Real flax linen, washed soft, in a weight heavy enough to drape.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Real flax linen, washed soft, in a weight heavy enough to drape."
       },
       {
        "slug": "bamboo-or-modal",
        "name": "Bamboo or modal",
-       "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio."
       },
       {
        "slug": "hotel-weight",
        "name": "Hotel weight",
-       "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress."
       }
      ],
      "floor": {
@@ -120,26 +116,22 @@
       {
        "slug": "latex",
        "name": "Latex",
-       "gate": "Natural latex with the spring that keeps it cool and stops it flattening.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Natural latex with the spring that keeps it cool and stops it flattening."
       },
       {
        "slug": "down-and-feather",
        "name": "Down and feather",
-       "gate": "A down-to-feather ratio that gives support as well as softness, with a fill power worth paying for.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A down-to-feather ratio that gives support as well as softness, with a fill power worth paying for."
       },
       {
        "slug": "cervical-contour",
        "name": "Cervical contour",
-       "gate": "A contoured shape whose height fits your neck, in foam that has not collapsed by morning.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A contoured shape whose height fits your neck, in foam that has not collapsed by morning."
       },
       {
        "slug": "adjustable-fill",
        "name": "Adjustable fill",
-       "gate": "Filling you can add or take out, so the height ends up yours.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Filling you can add or take out, so the height ends up yours."
       }
      ],
      "floor": {
@@ -158,26 +150,22 @@
       {
        "slug": "lumbar-and-back",
        "name": "Lumbar and back",
-       "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails."
       },
       {
        "slug": "neck-and-travel",
        "name": "Neck and travel",
-       "gate": "The shape is given with dimensions, and the cover is removable and washable.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "The shape is given with dimensions, and the cover is removable and washable."
       },
       {
        "slug": "reading-wedge",
        "name": "Reading wedge",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "seat-and-chair",
        "name": "Seat and chair",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "floor": {
@@ -274,14 +262,12 @@
       {
        "slug": "pocket-spring",
        "name": "Pocket spring",
-       "gate": "Individually pocketed springs in a count that carries your weight, wrapped in foam you cannot feel.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Individually pocketed springs in a count that carries your weight, wrapped in foam you cannot feel."
       },
       {
        "slug": "orthopaedic-firm",
        "name": "Orthopaedic firm",
-       "gate": "Support firm enough to keep your spine straight, in foam dense enough to stay firm.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Support firm enough to keep your spine straight, in foam dense enough to stay firm."
       }
      ],
      "floor": {
@@ -300,20 +286,17 @@
       {
        "slug": "duvet-covers",
        "name": "Duvet covers",
-       "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "100% cotton in a weave that breathes, cut to the mattress size."
       },
       {
        "slug": "quilts-and-comforters",
        "name": "Quilts and comforters",
-       "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy."
       },
       {
        "slug": "blankets",
        "name": "Blankets",
-       "gate": "A fibre and weight that warm you without weight, in a size that covers the bed.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A fibre and weight that warm you without weight, in a size that covers the bed."
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -332,32 +315,27 @@
       {
        "slug": "three-seater-fabric",
        "name": "Three-seater fabric",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "leather",
        "name": "Leather",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sofa-cum-bed",
        "name": "Sofa cum bed",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "recliner",
        "name": "Recliner",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "modular",
        "name": "Modular",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -371,32 +349,27 @@
       {
        "slug": "solid-wood",
        "name": "Solid wood",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "engineered-wood",
        "name": "Engineered wood",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "metal",
        "name": "Metal",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "storage-beds",
        "name": "Storage beds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "upholstered",
        "name": "Upholstered",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -410,26 +383,22 @@
       {
        "slug": "sliding",
        "name": "Sliding",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hinged",
        "name": "Hinged",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "walk-in",
        "name": "Walk-in",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "steel-almirah",
        "name": "Steel almirah",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -443,26 +412,22 @@
       {
        "slug": "solid-wood",
        "name": "Solid wood",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "glass-top",
        "name": "Glass top",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "extendable",
        "name": "Extendable",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "chairs",
        "name": "Chairs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -476,20 +441,17 @@
       {
        "slug": "writing-desks",
        "name": "Writing desks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "computer-desks",
        "name": "Computer desks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "height-adjustable",
        "name": "Height-adjustable",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -503,20 +465,17 @@
       {
        "slug": "ergonomic-mesh",
        "name": "Ergonomic mesh",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "executive",
        "name": "Executive",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gaming",
        "name": "Gaming",
        "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
        "pick": {
         "images": [
          "photos/p2/chair-monster-1.jpg"
@@ -552,8 +511,7 @@
       {
        "slug": "stools",
        "name": "Stools",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
@@ -567,26 +525,22 @@
       {
        "slug": "wood",
        "name": "Wood",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "marble-and-stone",
        "name": "Marble and stone",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "metal",
        "name": "Metal",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "nest-of-tables",
        "name": "Nest of tables",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -600,26 +554,22 @@
       {
        "slug": "bookcases",
        "name": "Bookcases",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "tv-units",
        "name": "TV units",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "shoe-racks",
        "name": "Shoe racks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "chest-of-drawers",
        "name": "Chest of drawers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -638,26 +588,22 @@
       {
        "slug": "single-door",
        "name": "Single door",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "double-door",
        "name": "Double door",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "side-by-side",
        "name": "Side-by-side",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "convertible",
        "name": "Convertible",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -671,26 +617,22 @@
       {
        "slug": "front-load",
        "name": "Front load",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "top-load",
        "name": "Top load",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "semi-automatic",
        "name": "Semi-automatic",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "washer-dryer",
        "name": "Washer dryer",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -704,26 +646,22 @@
       {
        "slug": "split-inverter",
        "name": "Split inverter",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "window",
        "name": "Window",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "cassette",
        "name": "Cassette",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "portable",
        "name": "Portable",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -737,26 +675,22 @@
       {
        "slug": "solo",
        "name": "Solo",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "grill",
        "name": "Grill",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "convection",
        "name": "Convection",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "built-in-ovens",
        "name": "Built-in ovens",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -770,20 +704,17 @@
       {
        "slug": "freestanding",
        "name": "Freestanding",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "built-in",
        "name": "Built-in",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "tabletop",
        "name": "Tabletop",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -797,26 +728,22 @@
       {
        "slug": "chimneys",
        "name": "Chimneys",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gas-hobs",
        "name": "Gas hobs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "induction-hobs",
        "name": "Induction hobs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hobs-and-chimney-sets",
        "name": "Hobs and chimney sets",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -835,26 +762,22 @@
       {
        "slug": "flagships",
        "name": "Flagships",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "mid-range",
        "name": "Mid-range",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "budget",
        "name": "Budget",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "refurbished",
        "name": "Refurbished",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -868,26 +791,22 @@
       {
        "slug": "thin-and-light",
        "name": "Thin and light",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gaming",
        "name": "Gaming",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "business",
        "name": "Business",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "refurbished",
        "name": "Refurbished",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -901,20 +820,17 @@
       {
        "slug": "ipad",
        "name": "iPad",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "android",
        "name": "Android",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "with-keyboard",
        "name": "With keyboard",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -928,26 +844,22 @@
       {
        "slug": "oled",
        "name": "OLED",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "qled",
        "name": "QLED",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "led",
        "name": "LED",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "projectors",
        "name": "Projectors",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -961,26 +873,22 @@
       {
        "slug": "mirrorless",
        "name": "Mirrorless",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "dslr",
        "name": "DSLR",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "action",
        "name": "Action",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "lenses",
        "name": "Lenses",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -994,20 +902,17 @@
       {
        "slug": "smartwatches",
        "name": "Smartwatches",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "fitness-bands",
        "name": "Fitness bands",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "rings",
        "name": "Rings",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1021,26 +926,22 @@
       {
        "slug": "earbuds",
        "name": "Earbuds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "headphones",
        "name": "Headphones",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "speakers",
        "name": "Speakers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "soundbars",
        "name": "Soundbars",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1054,26 +955,22 @@
       {
        "slug": "gan-chargers",
        "name": "GaN chargers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "fast-charge-cables",
        "name": "Fast-charge cables",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wireless",
        "name": "Wireless",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "power-banks",
        "name": "Power banks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1087,26 +984,22 @@
       {
        "slug": "portable-ssd",
        "name": "Portable SSD",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hard-drives",
        "name": "Hard drives",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "memory-cards",
        "name": "Memory cards",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "nas",
        "name": "NAS",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1125,26 +1018,22 @@
       {
        "slug": "pendants",
        "name": "Pendants",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "chandeliers",
        "name": "Chandeliers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "ceiling-panels",
        "name": "Ceiling panels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "track-lights",
        "name": "Track lights",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1158,26 +1047,22 @@
       {
        "slug": "table-lamps",
        "name": "Table lamps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "floor-lamps",
        "name": "Floor lamps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "study-lamps",
        "name": "Study lamps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "monitor-light-bars",
        "name": "Monitor light bars",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1191,20 +1076,17 @@
       {
        "slug": "smart-bulbs",
        "name": "Smart bulbs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "strips",
        "name": "Strips",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "panels",
        "name": "Panels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1218,26 +1100,22 @@
       {
        "slug": "wall-mirrors",
        "name": "Wall mirrors",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "full-length",
        "name": "Full length",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bathroom",
        "name": "Bathroom",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "with-storage",
        "name": "With storage",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1251,26 +1129,22 @@
       {
        "slug": "prints",
        "name": "Prints",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "canvas",
        "name": "Canvas",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "photo-frames",
        "name": "Photo frames",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wall-plates",
        "name": "Wall plates",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1284,26 +1158,22 @@
       {
        "slug": "hand-knotted",
        "name": "Hand-knotted",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "machine-made",
        "name": "Machine-made",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "dhurries",
        "name": "Dhurries",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "doormats",
        "name": "Doormats",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1317,26 +1187,22 @@
       {
        "slug": "blackout",
        "name": "Blackout",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sheer",
        "name": "Sheer",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "roller-blinds",
        "name": "Roller blinds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "roman-blinds",
        "name": "Roman blinds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1350,26 +1216,22 @@
       {
        "slug": "candles",
        "name": "Candles",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "diffusers",
        "name": "Diffusers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "incense",
        "name": "Incense",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "room-sprays",
        "name": "Room sprays",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1388,26 +1250,22 @@
       {
        "slug": "cordless-drills",
        "name": "Cordless drills",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "impact-drivers",
        "name": "Impact drivers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hammer-drills",
        "name": "Hammer drills",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "rotary-hammers",
        "name": "Rotary hammers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1421,26 +1279,22 @@
       {
        "slug": "screwdriver-sets",
        "name": "Screwdriver sets",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "spanners",
        "name": "Spanners",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pliers",
        "name": "Pliers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hammers",
        "name": "Hammers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1454,20 +1308,17 @@
       {
        "slug": "step-ladders",
        "name": "Step ladders",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "extension-ladders",
        "name": "Extension ladders",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "platform-ladders",
        "name": "Platform ladders",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1481,26 +1332,22 @@
       {
        "slug": "screws",
        "name": "Screws",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "anchors",
        "name": "Anchors",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hinges",
        "name": "Hinges",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "channels",
        "name": "Channels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1514,20 +1361,17 @@
       {
        "slug": "laser-measures",
        "name": "Laser measures",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "tape-measures",
        "name": "Tape measures",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "spirit-levels",
        "name": "Spirit levels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1541,26 +1385,22 @@
       {
        "slug": "helmets",
        "name": "Helmets",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gloves",
        "name": "Gloves",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "goggles",
        "name": "Goggles",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "masks",
        "name": "Masks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1579,26 +1419,22 @@
       {
        "slug": "travel-systems",
        "name": "Travel systems",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "lightweight",
        "name": "Lightweight",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "joggers",
        "name": "Joggers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "double",
        "name": "Double",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1612,20 +1448,17 @@
       {
        "slug": "infant",
        "name": "Infant",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "convertible",
        "name": "Convertible",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "booster",
        "name": "Booster",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1639,20 +1472,17 @@
       {
        "slug": "wooden-cribs",
        "name": "Wooden cribs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "travel-cots",
        "name": "Travel cots",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bedside-sleepers",
        "name": "Bedside sleepers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1666,26 +1496,22 @@
       {
        "slug": "taped",
        "name": "Taped",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pants",
        "name": "Pants",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "newborn",
        "name": "Newborn",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "night",
        "name": "Night",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1699,26 +1525,22 @@
       {
        "slug": "bottles",
        "name": "Bottles",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sterilisers",
        "name": "Sterilisers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "breast-pumps",
        "name": "Breast pumps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sippy-cups",
        "name": "Sippy cups",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1732,26 +1554,22 @@
       {
        "slug": "study-tables",
        "name": "Study tables",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "chairs",
        "name": "Chairs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bunk-beds",
        "name": "Bunk beds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "storage",
        "name": "Storage",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1770,26 +1588,22 @@
       {
        "slug": "dry",
        "name": "Dry",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wet",
        "name": "Wet",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "puppy",
        "name": "Puppy",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "prescription",
        "name": "Prescription",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1803,26 +1617,22 @@
       {
        "slug": "dry",
        "name": "Dry",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wet",
        "name": "Wet",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "kitten",
        "name": "Kitten",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "prescription",
        "name": "Prescription",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1836,26 +1646,22 @@
       {
        "slug": "bolsters",
        "name": "Bolsters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "mats",
        "name": "Mats",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "elevated",
        "name": "Elevated",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "crates",
        "name": "Crates",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1869,26 +1675,22 @@
       {
        "slug": "soft-carriers",
        "name": "Soft carriers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hard-crates",
        "name": "Hard crates",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "car-seats",
        "name": "Car seats",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "travel-bowls",
        "name": "Travel bowls",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1902,26 +1704,22 @@
       {
        "slug": "brushes",
        "name": "Brushes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "clippers",
        "name": "Clippers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "shampoo",
        "name": "Shampoo",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "nail-tools",
        "name": "Nail tools",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1935,26 +1733,22 @@
       {
        "slug": "litter",
        "name": "Litter",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "litter-boxes",
        "name": "Litter boxes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pads",
        "name": "Pads",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "waste-bags",
        "name": "Waste bags",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -1973,26 +1767,22 @@
       {
        "slug": "multivitamins",
        "name": "Multivitamins",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "omega-3",
        "name": "Omega-3",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "vitamin-d",
        "name": "Vitamin D",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "protein",
        "name": "Protein",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2006,26 +1796,22 @@
       {
        "slug": "kits",
        "name": "Kits",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bandages",
        "name": "Bandages",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "antiseptics",
        "name": "Antiseptics",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "instant-ice",
        "name": "Instant ice",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2039,26 +1825,22 @@
       {
        "slug": "topical-gels",
        "name": "Topical gels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sprays",
        "name": "Sprays",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "heat-and-cold-packs",
        "name": "Heat and cold packs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "supports",
        "name": "Supports",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2072,26 +1854,22 @@
       {
        "slug": "bp-monitors",
        "name": "BP monitors",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "glucometers",
        "name": "Glucometers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "thermometers",
        "name": "Thermometers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pulse-oximeters",
        "name": "Pulse oximeters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2105,26 +1883,22 @@
       {
        "slug": "toothpaste",
        "name": "Toothpaste",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "toothbrushes",
        "name": "Toothbrushes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "mouthwash",
        "name": "Mouthwash",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "floss",
        "name": "Floss",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2143,50 +1917,42 @@
       {
        "slug": "whitening",
        "name": "Whitening",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sensitivity",
        "name": "Sensitivity",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gum-care",
        "name": "Gum care",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "enamel-repair",
        "name": "Enamel repair",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "kids",
        "name": "Kids",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "fluoride-free",
        "name": "Fluoride-free",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "electric-brushes",
        "name": "Electric brushes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "water-flossers",
        "name": "Water flossers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "8 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2200,14 +1966,12 @@
       {
        "slug": "face-wash",
        "name": "Face wash",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "serums-by-active",
        "name": "Serums by active",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sunscreen",
@@ -2248,32 +2012,27 @@
       {
        "slug": "moisturiser",
        "name": "Moisturiser",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "acne",
        "name": "Acne",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pigmentation",
        "name": "Pigmentation",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "fragrance-free",
        "name": "Fragrance-free",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "body",
        "name": "Body",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "8 branches, one answered. Each one carries the line a product has to prove."
@@ -2287,44 +2046,37 @@
       {
        "slug": "shampoo",
        "name": "Shampoo",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "conditioner",
        "name": "Conditioner",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "hair-oil",
        "name": "Hair oil",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "leave-in-serum",
        "name": "Leave-in serum",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "colour",
        "name": "Colour",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "styling",
        "name": "Styling",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "tools",
        "name": "Tools",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "7 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2338,32 +2090,27 @@
       {
        "slug": "razors-and-blades",
        "name": "Razors and blades",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "trimmers",
        "name": "Trimmers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "shaving-gel-and-cream",
        "name": "Shaving gel and cream",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "aftercare",
        "name": "Aftercare",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "deodorant",
        "name": "Deodorant",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2377,26 +2124,22 @@
       {
        "slug": "body-wash",
        "name": "Body wash",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "body-lotion",
        "name": "Body lotion",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "foot-care",
        "name": "Foot care",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "intimate-wash",
        "name": "Intimate wash",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2467,26 +2210,22 @@
       {
        "slug": "raw-and-unprocessed",
        "name": "Raw and unprocessed",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "single-origin-floral",
        "name": "Single-origin floral",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "everyday-blended",
        "name": "Everyday blended",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "infused",
        "name": "Infused",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "floor": {
@@ -2505,26 +2244,22 @@
       {
        "slug": "cold-pressed",
        "name": "Cold-pressed",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "refined",
        "name": "Refined",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "extra-virgin-olive",
        "name": "Extra-virgin olive",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "a2-ghee",
        "name": "A2 ghee",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2538,26 +2273,22 @@
       {
        "slug": "whole",
        "name": "Whole",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "roasted-and-salted",
        "name": "Roasted and salted",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "seeds",
        "name": "Seeds",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "trail-mixes",
        "name": "Trail mixes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2571,26 +2302,22 @@
       {
        "slug": "whole",
        "name": "Whole",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "ground",
        "name": "Ground",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "blends",
        "name": "Blends",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "organic",
        "name": "Organic",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2604,32 +2331,27 @@
       {
        "slug": "leaf-tea",
        "name": "Leaf tea",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "green-and-herbal",
        "name": "Green and herbal",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "beans",
        "name": "Beans",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "ground-coffee",
        "name": "Ground coffee",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "instant",
        "name": "Instant",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2684,20 +2406,17 @@
       {
        "slug": "smoke-and-delhi-winter",
        "name": "Smoke and Delhi winter",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "car-purifiers",
        "name": "Car purifiers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "replacement-filters",
        "name": "Replacement filters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
@@ -2711,32 +2430,27 @@
       {
        "slug": "ro",
        "name": "RO",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a purifier that clears 4.2 with 1,000 buyers, has a clean photograph of itself, and has cartridges you can afford to replace. The Aquaguard Enrich Aura comes closest - 4.3 from 1,370 buyers at Rs 17,400 - but an owner reports the taste adjuster it is sold on was not on the unit and that service refused a return after installation, and Aquaguard's service score on MouthShut is 21 per cent from 790 votes. On a machine you have to service, that is the deciding fact."
+       "gate": ""
       },
       {
        "slug": "uv-and-uf",
        "name": "UV and UF",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gravity-non-electric",
        "name": "Gravity, non-electric",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "alkaline",
        "name": "Alkaline",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "cartridges",
        "name": "Cartridges",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2750,14 +2464,12 @@
       {
        "slug": "humidifiers",
        "name": "Humidifiers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "dehumidifiers",
        "name": "Dehumidifiers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2771,20 +2483,17 @@
       {
        "slug": "ceiling",
        "name": "Ceiling",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "table-and-pedestal",
        "name": "Table and pedestal",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "air-coolers",
        "name": "Air coolers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2798,14 +2507,12 @@
       {
        "slug": "storage",
        "name": "Storage",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "instant",
        "name": "Instant",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
@@ -2860,14 +2567,12 @@
       {
        "slug": "cast-iron",
        "name": "Cast iron",
-       "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat."
       },
       {
        "slug": "non-stick-pfas-free",
        "name": "Non-stick, PFAS-free",
-       "gate": "A non-stick surface that says what it is made of and is free of PFAS.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A non-stick surface that says what it is made of and is free of PFAS."
       },
       {
        "slug": "pressure-cookers",
@@ -2908,8 +2613,7 @@
       {
        "slug": "bakeware",
        "name": "Bakeware",
-       "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface."
       }
      ],
      "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
@@ -2960,7 +2664,6 @@
        "slug": "air-fryers",
        "name": "Air fryers",
        "gate": "A basket big enough for a family portion, with heat that circulates evenly.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
        "pick": {
         "images": [
          "photos/p2/airfryer-1.jpg"
@@ -2997,7 +2700,6 @@
        "slug": "kettles",
        "name": "Kettles",
        "gate": "A steel body, a concealed element and a cut-off that works.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
        "pick": {
         "images": [
          "photos/p2/kettle-1.jpg",
@@ -3105,20 +2807,17 @@
       {
        "slug": "plastic-bottles",
        "name": "Plastic bottles",
-       "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped.",
-       "empty": "Empty for now. This branch takes a plastic bottle that clears 4.2 with 1,000 buyers, has a clean photograph of itself, and does something the next bottle does not. Milton's Pacific fridge set clears the numbers (4.4 from 2,824 at Rs 351), is leakproof, BPA-free PET and stacks in the fridge door, but every frame of it that is not a printed graphic is a pasted fridge scene, so it stays out until someone shoots the bottle alone."
+       "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped."
       },
       {
        "slug": "glass-containers",
        "name": "Glass containers",
-       "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal."
       },
       {
        "slug": "lunch-boxes",
        "name": "Lunch boxes",
-       "gate": "A box that keeps courses apart and does not leak in a bag.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A box that keeps courses apart and does not leak in a bag."
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3132,20 +2831,17 @@
       {
        "slug": "ceramic",
        "name": "Ceramic",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "melamine",
        "name": "Melamine",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "steel",
        "name": "Steel",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3164,26 +2860,22 @@
       {
        "slug": "robot",
        "name": "Robot",
-       "gate": "Suction and run time that suit an Indian flat, with a filter you can clean.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Suction and run time that suit an Indian flat, with a filter you can clean."
       },
       {
        "slug": "cordless-stick",
        "name": "Cordless stick",
-       "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor."
       },
       {
        "slug": "wet-and-dry",
        "name": "Wet and dry",
-       "gate": "Suction that survives water, with a tank you can empty without mess.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Suction that survives water, with a tank you can empty without mess."
       },
       {
        "slug": "manual-mops",
        "name": "Manual mops",
-       "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy."
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3197,32 +2889,27 @@
       {
        "slug": "front-load",
        "name": "Front-load",
-       "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "Low-foam for a front loader, with a dose that matches a full drum."
       },
       {
        "slug": "top-load",
        "name": "Top-load",
-       "gate": "A formula that rinses clean in a top loader, dosed per load.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A formula that rinses clean in a top loader, dosed per load."
       },
       {
        "slug": "liquid",
        "name": "Liquid",
-       "gate": "A liquid that dissolves in cold water, with a cap that measures.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A liquid that dissolves in cold water, with a cap that measures."
       },
       {
        "slug": "bars",
        "name": "Bars",
-       "gate": "A bar that shifts collar grime without shredding the fabric.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A bar that shifts collar grime without shredding the fabric."
       },
       {
        "slug": "fabric-care",
        "name": "Fabric care",
-       "gate": "A conditioner or starch that softens without coating the weave.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A conditioner or starch that softens without coating the weave."
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3236,20 +2923,17 @@
       {
        "slug": "gel-and-liquid",
        "name": "Gel and liquid",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bars",
        "name": "Bars",
-       "gate": "A bar that shifts collar grime without shredding the fabric.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": "A bar that shifts collar grime without shredding the fabric."
       },
       {
        "slug": "machine-tablets",
        "name": "Machine tablets",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3263,20 +2947,17 @@
       {
        "slug": "pedal-bins",
        "name": "Pedal bins",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sensor-bins",
        "name": "Sensor bins",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "garbage-bags",
        "name": "Garbage bags",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3290,26 +2971,22 @@
       {
        "slug": "brushes",
        "name": "Brushes",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wipers",
        "name": "Wipers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "gloves",
        "name": "Gloves",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "brooms",
        "name": "Brooms",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3328,32 +3005,27 @@
       {
        "slug": "straight",
        "name": "Straight",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "complex-npk",
        "name": "Complex NPK",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "organic-manure",
        "name": "Organic manure",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "micronutrients",
        "name": "Micronutrients",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "growth-promoters",
        "name": "Growth promoters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3367,26 +3039,22 @@
       {
        "slug": "potting-mix",
        "name": "Potting mix",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "cocopeat",
        "name": "Cocopeat",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "compost",
        "name": "Compost",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "perlite-and-vermiculite",
        "name": "Perlite and vermiculite",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3400,20 +3068,17 @@
       {
        "slug": "vegetables",
        "name": "Vegetables",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "flowers",
        "name": "Flowers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "herbs",
        "name": "Herbs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3427,26 +3092,22 @@
       {
        "slug": "plastic",
        "name": "Plastic",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "ceramic",
        "name": "Ceramic",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "grow-bags",
        "name": "Grow bags",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "self-watering",
        "name": "Self-watering",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3460,20 +3121,17 @@
       {
        "slug": "insecticide",
        "name": "Insecticide",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sticky-traps",
        "name": "Sticky traps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "neem-based",
        "name": "Neem-based",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3487,26 +3145,22 @@
       {
        "slug": "pruners",
        "name": "Pruners",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "trowels",
        "name": "Trowels",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "watering-cans",
        "name": "Watering cans",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "sprayers",
        "name": "Sprayers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3525,20 +3179,17 @@
       {
        "slug": "with-surge-protection",
        "name": "With surge protection",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "plain",
        "name": "Plain",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "with-usb",
        "name": "With USB",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3552,20 +3203,17 @@
       {
        "slug": "for-ac",
        "name": "For AC",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "for-fridge",
        "name": "For fridge",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "inverters",
        "name": "Inverters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3579,20 +3227,17 @@
       {
        "slug": "modular-switches",
        "name": "Modular switches",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "wire",
        "name": "Wire",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "mcbs",
        "name": "MCBs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3606,20 +3251,17 @@
       {
        "slug": "aa-and-aaa",
        "name": "AA and AAA",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "rechargeable",
        "name": "Rechargeable",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "button-cells",
        "name": "Button cells",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3638,26 +3280,22 @@
       {
        "slug": "dumbbells",
        "name": "Dumbbells",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "resistance-bands",
        "name": "Resistance bands",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "benches",
        "name": "Benches",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "bars-and-plates",
        "name": "Bars and plates",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3671,20 +3309,17 @@
       {
        "slug": "mats",
        "name": "Mats",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "blocks",
        "name": "Blocks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "straps",
        "name": "Straps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3698,20 +3333,17 @@
       {
        "slug": "massage-guns",
        "name": "Massage guns",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "foam-rollers",
        "name": "Foam rollers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "compression",
        "name": "Compression",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3730,26 +3362,22 @@
       {
        "slug": "notebooks",
        "name": "Notebooks",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "pens",
        "name": "Pens",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "highlighters",
        "name": "Highlighters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "planners",
        "name": "Planners",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3763,14 +3391,12 @@
       {
        "slug": "study-lamps",
        "name": "Study lamps",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "monitor-light-bars",
        "name": "Monitor light bars",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3784,20 +3410,17 @@
       {
        "slug": "chairs",
        "name": "Chairs",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "laptop-stands",
        "name": "Laptop stands",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "monitor-arms",
        "name": "Monitor arms",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3811,20 +3434,17 @@
       {
        "slug": "folders",
        "name": "Folders",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "organisers",
        "name": "Organisers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "label-printers",
        "name": "Label printers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3843,20 +3463,17 @@
       {
        "slug": "hardshell",
        "name": "Hardshell",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "soft",
        "name": "Soft",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "cabin",
        "name": "Cabin",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3870,20 +3487,17 @@
       {
        "slug": "universal",
        "name": "Universal",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "country-specific",
        "name": "Country-specific",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "voltage-converters",
        "name": "Voltage converters",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3897,20 +3511,17 @@
       {
        "slug": "umbrellas",
        "name": "Umbrellas",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "raincoats",
        "name": "Raincoats",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "shoe-covers",
        "name": "Shoe covers",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -3924,20 +3535,17 @@
       {
        "slug": "cleaning",
        "name": "Cleaning",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "polish",
        "name": "Polish",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       },
       {
        "slug": "accessories",
        "name": "Accessories",
-       "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "gate": ""
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."

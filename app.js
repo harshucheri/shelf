@@ -60,7 +60,7 @@
     if (!cat) { chips.innerHTML = ''; chips.hidden = true; return; }
     const g = DATA.groups.find((x) => x.categories.some((c) => c.slug === cat.slug));
     chips.hidden = false;
-    chips.innerHTML = `<div class="chips-in">${g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('')}</div>`;
+    chips.innerHTML = `<div class="chips-in"><a class="chip chip-back" href="#/" aria-label="All categories">← Shelf</a>${g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('')}</div>`;
     const on = chips.querySelector('.chip.on');
     if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
   }
@@ -136,7 +136,7 @@
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
           ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
-          <div class="empty-card"><h4>Nothing clears the bar yet</h4><p>${esc(b.empty || 'No listing has cleared the bar for this branch yet.')}</p></div>
+          ${b.empty ? `<div class="empty-card"><h4>Nothing clears the bar yet</h4><p>${esc(b.empty)}</p></div>` : ''}
         </article>`;
       }
       const cards = listPicks(b).map((p, k) => {
@@ -151,6 +151,7 @@
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
             <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span></div>
             <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
+            ${(p.beat || p.why) ? `<p class="pick-card-why2">${esc(p.beat || p.why)}</p>` : ''}
           </div>
         </a>`;
       }).join('');
@@ -261,11 +262,62 @@
     return notFound();
   }
 
+  /* ---------- search ---------- */
+  let INDEX = null;
+  function searchIndex() {
+    if (INDEX) return INDEX;
+    INDEX = [];
+    DATA.groups.forEach((g) => g.categories.forEach((c) => {
+      INDEX.push({ t: c.name, s: g.name, h: '#/c/' + c.slug, k: 'Category', w: 1 });
+      c.branches.forEach((b) => {
+        const pl = listPicks(b);
+        if (pl.length) pl.forEach((p, i) => INDEX.push({ t: p.brand + ' ' + p.name, s: c.name + ' · ' + b.name, h: '#/p/' + pickSlug(c, b, i), k: 'Pick', w: 0 }));
+        else INDEX.push({ t: b.name, s: c.name, h: '#/c/' + c.slug, k: 'Branch', w: 2 });
+      });
+    }));
+    return INDEX;
+  }
+  function wireSearch() {
+    const q = document.getElementById('q');
+    const box = document.getElementById('qres');
+    if (!q || !box) return;
+    const norm = (x) => (x || '').toLowerCase();
+    function run() {
+      const term = norm(q.value).trim();
+      if (term.length < 2) { box.hidden = true; box.innerHTML = ''; q.setAttribute('aria-expanded', 'false'); return; }
+      const words = term.split(/\s+/);
+      const hits = searchIndex().filter((r) => {
+        const hay = norm(r.t) + ' ' + norm(r.s);
+        return words.every((w) => hay.includes(w));
+      }).sort((a, b) => a.w - b.w).slice(0, 8);
+      if (!hits.length) {
+        box.innerHTML = '<p class="qnone">Nothing on the shelf matches that yet.</p>';
+      } else {
+        box.innerHTML = hits.map((r) => `<a class="qhit" href="${esc(r.h)}"><span class="qhit-t">${esc(r.t)}</span><span class="qhit-s">${esc(r.s)}</span><span class="qhit-k">${esc(r.k)}</span></a>`).join('');
+      }
+      box.hidden = false;
+      q.setAttribute('aria-expanded', 'true');
+    }
+    q.addEventListener('input', run);
+    q.addEventListener('focus', run);
+    q.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') { q.value = ''; run(); q.blur(); }
+      if (e.key === 'Enter') { const a = box.querySelector('a.qhit'); if (a) { location.hash = a.getAttribute('href'); q.blur(); box.hidden = true; } }
+    });
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.searchwrap')) { box.hidden = true; q.setAttribute('aria-expanded', 'false'); }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
+    });
+    window.addEventListener('hashchange', () => { box.hidden = true; });
+  }
+
   function boot() {
     fetch('./data.v2.json', { cache: 'no-cache' })
       .then((r) => r.json())
       .then((d) => {
-        DATA = d; setFoot(); route();
+        DATA = d; setFoot(); route(); wireSearch();
         window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
       })
       .catch((e) => { view.innerHTML = '<div class="page"><p>The shelf could not load its data.</p></div>'; console.error(e); });
