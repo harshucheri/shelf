@@ -11,44 +11,9 @@
      "slug": "with-surge-protection",
      "name": "With surge protection",
      "gate": "A board that clamps a spike, holds the plugs you actually own and states its rating.",
-     "picks": [
-      {
-       "brand": "Portronics",
-       "name": "Power Plate 9 Pro desktop charging station, 2,500 W, 7-in-1",
-       "price": 1099,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 62,
-       "url": "https://www.flipkart.com/portronics-power-plate-9-pro-2500w-7-in-1-charging-station-universal-sockets-usb-a-type-c-4-socket-extension-boards/p/itme2d49eaea4fb6?pid=SURH6GT6HT5KXZVH",
-       "image": "photos/p6/extension-portronics-plate9pro-1.jpg",
-       "images": [
-        "photos/p6/extension-portronics-plate9pro-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Rating",
-         "v": "2,500 W"
-        },
-        {
-         "k": "Sockets",
-         "v": "4 universal sockets plus 2 USB-A and 1 USB-C"
-        },
-        {
-         "k": "Form",
-         "v": "Desktop cube on a 1.5 m cord"
-        },
-        {
-         "k": "Count",
-         "v": "134 ratings - small, boards are bought in electrical shops"
-        }
-       ],
-       "proof": "4.4 from 62 ratings on the Flipkart listing that carries the Rs 1,099 price; the 2,500 W and the port count are Portronics' own for the model. The 4.5 that sat here was the seller TrustInUs's score, not the product's.",
-       "what": "A desktop cube that turns one wall socket into four universal sockets, two USB-A and one USB-C, rated to 2,500 W, at Rs 1,099.",
-       "does": "The cube shape is what makes it useful on a desk: four plugs go in at right angles to each other, so a laptop brick and a monitor plug do not block the next socket the way they do on a flat strip. The USB ports mean the phone and the watch charge without their own adapters, and 2,500 W is enough for a heater or a kettle on the same board as a laptop.",
-       "beat": "62 ratings is a thin record for something that sits between the mains and everything you own, and this is a surge-protected strip rather than a UPS - it will not carry you through a power cut, only clamp a spike. At Rs 1,099 it costs four times an unbranded board, and the Rs 200 boards claim surge protection with no joule rating printed anywhere. Suits a desk where the sockets are always full; anyone whose problem is outages rather than spikes wants the RouterUPS card instead.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a joule rating",
+     "empty": "Every board sold as surge protection on Flipkart is a board whose buyers number in the dozens or the low hundreds, and this is the one aisle where a thin record cannot tell you whether the thing works. Portronics' Power Plate 9 Pro, the 2,500 W seven-in-one cube at Rs 1,099, is 4.4 from 62 ratings; the boards at Rs 200 that also claim surge protection print neither a joule rating nor a clamping voltage, so there is nothing to compare them on at all. What would fill the branch: a board that prints its joule rating and its clamping voltage, from a maker whose buyers number in the thousands. The failure here is a dead laptop rather than a disappointing kettle, so a small record is not a small problem."
     },
     {
      "slug": "plain",
