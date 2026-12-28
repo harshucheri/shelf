@@ -55,45 +55,8 @@
      "slug": "spanners",
      "name": "Spanners",
      "gate": "",
-     "picks": [
-      {
-       "images": [
-        "photos/p5/spanner-taparia-css12-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Pieces",
-         "v": "12"
-        },
-        {
-         "k": "Sizes",
-         "v": "6 to 22 mm"
-        },
-        {
-         "k": "Type",
-         "v": "Combination (ring and open end)"
-        },
-        {
-         "k": "Material",
-         "v": "Chrome vanadium steel"
-        }
-       ],
-       "brand": "Taparia",
-       "name": "CSS12 Combination Spanner Set, 6-22 mm",
-       "price": 845,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 2911,
-       "url": "https://www.flipkart.com/taparia-css12-spanner-set-double-sided-combination-wrench/p/itm93636e834c332?pid=WRSGEF8VHYEY735Y",
-       "image": "photos/p5/spanner-taparia-css12-1.jpg",
-       "proof": "Drop-forged chrome vanadium steel, sizes 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22 mm, a ring and an open jaw on each spanner, roll pouch. Compared at Flipkart (4.4 from 2,911 ratings, Rs 845 on 28 December) and against Toolbuy's Rs 544 including tax for the same CSS12 set, MRP Rs 678. The rating count is for the CSS12 set on that listing, not an aggregate across variants.",
-       "what": "Twelve drop-forged chrome vanadium combination spanners from 6 to 22 mm, ring at one end and open jaw at the other, in a roll pouch.",
-       "does": "The sizes jump the way Indian fittings actually do - 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22 - so the 14 and the 17 that a tap body and a battery terminal need are in the set instead of a run of sizes nobody touches. The ring end takes the torque the open jaw cannot, and because each spanner is the same size at both ends you are never hunting for a matching pair. Drop-forged chrome vanadium is the part that matters: it holds its size under load where a cheap spanner's jaws spread and round the nut.",
-       "beat": "Where it loses: plating is the weak point. Owners of Taparia spanners report surface rust on tools kept in a bag in a humid room, so wipe them down and keep them dry - a sprayed film of oil is enough. There is no ratcheting ring and no stubby size, so a long thread takes more swings than a ratcheting set would. Nothing on it can be serviced or replaced, so after the Rs 793 it costs nothing to own and a set of this steel lasts decades. It suits a household fixing its own taps, furniture and car; someone turning spanners daily should step up to a ratcheting combination set.",
-       "checked": "2026-12-28",
-       "mrp": 920
-      }
-     ]
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A spanner set has come off this shelf, and it was the Taparia CSS12 that used to be here: 4.4 from 2,911 owners at Rs 845, drop-forged chrome vanadium, the right sizes for Indian fittings. None of that is in question. What is in question is whether it earns a card. A set that does not age is not the same as a set that makes a day better, and when you need one you need it that afternoon from the hardware shop on the corner, not delivered from a marketplace. The trade price is the only thing worth knowing and it is worth knowing here: Toolbuy sells the same CSS12 set at Rs 544 including tax against an MRP of Rs 678, which is a third less than the marketplace price. Buy it there if you need it. Nothing here has earned a place."
     },
     {
      "slug": "pliers",
