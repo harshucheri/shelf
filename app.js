@@ -242,27 +242,15 @@
   }
 
   /* ---------- product ---------- */
-  function product(id) {
-    const [cs, bs, pi] = id.split('--');
-    const c = catBySlug(cs);
-    if (!c) return notFound();
-    const b = c.branches.find((x) => x.slug === bs);
-    const pl = b ? listPicks(b) : [];
-    if (!pl.length) return notFound();
-    const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
-    renderRail(c); renderChips(c);
-    const p = pl[idx];
+  function pickHead(p, b) {
     const r = rateParts(p);
-    const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
     const specList = (p.specs || []).slice();
     if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
     const specs = specList.map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const nPhotos = (p.images || []).length;
     const photoNote = (nPhotos === 1 || nPhotos === 2)
       ? `<p class="photo-note">${nPhotos === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
-    view.innerHTML = `<div class="page fade product-page">
-      <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
-      ${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
+    return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
       ${photoNote}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
@@ -275,7 +263,61 @@
         <p class="tri-row"><span class="tri-n">01</span><span class="tri-t">${esc(p.what || '')}</span></p>
         <p class="tri-row"><span class="tri-n">02</span><span class="tri-t">${esc(p.does || '')}</span></p>
         <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
+      </div>`;
+  }
+
+  function pickProof(p) {
+    return `<div class="p-section">
+        ${p.proof ? `<p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
+      <div class="p-section proof-block">
+        ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
+        ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
+      </div>`;
+  }
+
+  function branchExtras(c, b) {
+    return `${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
+        <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span>
+          <span class="alt-why">${esc(b.alt.level)}</span>
+          <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
+        </a></div>` : ''}
+      ${b.more && b.more.length ? `<details class="more"><summary>Also considered · ${b.more.length}</summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}`;
+  }
+
+  /* A branch with no index in its route reads as one page: the branch line once,
+     then every pick in order, the recommendation first. A route with an index
+     still renders that one pick on its own, so links already shared keep working. */
+  function branchAll(c, b, pl) {
+    const blocks = pl.map((p) => `${pickHead(p, b)}
+      ${pickProof(p)}
+      <div class="p-section"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>`).join('');
+    view.innerHTML = `<div class="page fade product-page">
+      <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
+      <p class="branch-intro">${esc(b.gate || c.gate)}</p>
+      ${blocks}
+      ${branchExtras(c, b)}
+    </div>`;
+    wireGallery(view);
+  }
+
+  function product(id) {
+    const [cs, bs, pi] = id.split('--');
+    const c = catBySlug(cs);
+    if (!c) return notFound();
+    const b = c.branches.find((x) => x.slug === bs);
+    const pl = b ? listPicks(b) : [];
+    if (!pl.length) return notFound();
+    renderRail(c); renderChips(c);
+    if (pi === undefined) return branchAll(c, b, pl);
+    const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
+    const p = pl[idx];
+    const r = rateParts(p);
+    const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
+    view.innerHTML = `<div class="page fade product-page">
+      <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
+      ${pickHead(p, b)}
       ${others.length ? `<div class="p-section alt-block"><h2>${others.length === 1 ? 'The other pick for this branch' : 'The other picks for this branch'}</h2>
         ${others.map(({ q: o, k }) => `<a class="alt big" href="#/p/${esc(pickSlug(c, b, k))}">
           <span class="alt-name">${esc(o.brand)} ${esc(o.name)}</span>
@@ -290,13 +332,7 @@
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
         ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
       </div>
-      ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
-        <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
-          <span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span>
-          <span class="alt-why">${esc(b.alt.level)}</span>
-          <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
-        </a></div>` : ''}
-      ${b.more && b.more.length ? `<details class="more"><summary>Also considered · ${b.more.length}</summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}
+      ${branchExtras(c, b)}
       <div class="buybar"><div class="buybar-price">${p.price ? esc(inr(p.price)) : ''}<span>${esc(p.store)}${p.checked ? ' · checked ' + esc(shortDate(p.checked)) : ''}</span></div>
         <a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>
     </div>`;
