@@ -487,40 +487,9 @@
      "slug": "mouthwash",
      "name": "Mouthwash",
      "gate": "An antiseptic rinse that does something beyond mint, without staining teeth.",
-     "picks": [
-      {
-       "brand": "Listerine",
-       "name": "Cool Mint Mouthwash, pack of 3 x 250 ml",
-       "price": 429,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 61559,
-       "url": "https://www.flipkart.com/listerine-cool-mint-mouthwash-pack-3-250ml-each-coolmint/p/itm533552b53a65d?pid=MWHEU34P2GXWGEYY",
-       "image": "photos/p2/mouthwash-listerine-1.jpg",
-       "images": [
-        "photos/p2/mouthwash-listerine-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Volume",
-         "v": "3 x 250 ml"
-        },
-        {
-         "k": "Type",
-         "v": "Antiseptic mouthwash"
-        },
-        {
-         "k": "Alcohol",
-         "v": "Contains alcohol"
-        }
-       ],
-       "proof": "4.5 with 61,559 ratings on the Flipkart listing that carries the price, Rs 429 for three 250 ml bottles",
-       "what": "The original antiseptic mouthwash in three 250 ml bottles. It is a rinse for gums and breath, not a replacement for flossing.",
-       "does": "It kills the bacteria that cause gum inflammation and morning breath, and it reaches between teeth where a brush does not. Used twice a day for thirty seconds it does what the label says.",
-       "beat": "It wins on evidence and on the rating base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
-       "checked": "2026-12-28"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a four-figure record",
+     "empty": "The mouthwash aisle on Flipkart is one brand deep and its record is small. Listerine Coolmint, three 250 ml bottles at Rs 429, is 4.2 from 164 ratings; that is the biggest base we could find for a mouthwash sold at a price worth comparing. What would fill the branch: a mouthwash that prints its alcohol content and its fluoride or essential-oil actives, from a listing with a four-figure buyer record."
     },
     {
      "slug": "tongue-cleaner",
@@ -878,11 +847,11 @@
        "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
        "price": 581,
        "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 16492,
+       "rating": 4.2,
+       "ratings": 6174,
        "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001?pid=SNRGPN774ZFGMZ25",
        "image": "photos/p2/sunscreen-reequil-1.jpg",
-       "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
+       "proof": "4.2 from 6,174 ratings on the Flipkart listing that carries the price; the SPF 50 PA++++ rating and the matte finish are Re'equil's own. The 4.4 from 16,492 that stood here was not this listing's record.",
        "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
        "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
        "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
@@ -1390,48 +1359,9 @@
      "slug": "styling",
      "name": "Hair styling",
      "gate": "A product that holds a short cut in shape through a working day and still looks like hair at six, not like product.",
-     "picks": [
-      {
-       "brand": "urbangabru",
-       "name": "Zero to Infinity clay hair wax, strong hold, matte finish, 100 g",
-       "price": 299,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 20526,
-       "url": "https://www.flipkart.com/urbangabru-zero-infinity-clay-hair-wax-strong-hold/p/itmf061619337b57?pid=HSYGVYFZYGAT42ZA",
-       "image": "photos/p2/wax-urbangabru-clay-1.jpg",
-       "images": [
-        "photos/p2/wax-urbangabru-clay-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "100 g tin"
-        },
-        {
-         "k": "Hold",
-         "v": "Strong"
-        },
-        {
-         "k": "Finish",
-         "v": "Matte, no shine"
-        },
-        {
-         "k": "Buyers' own scores",
-         "v": "Effect on hair 3.7, durability 3.7, damage tolerance 3.5"
-        },
-        {
-         "k": "Wash out",
-         "v": "Shampoo, not water alone"
-        }
-       ],
-       "proof": "4.2 from 20,526 ratings on the Flipkart listing that carries the Rs 299 price; its own attribute scores sit at 3.5 to 3.7",
-       "what": "A clay wax in a 100 g tin: strong hold, matte finish, made for short hair that has to stay where you put it.",
-       "does": "It goes on matte, so the hair still looks like hair rather than wet or greasy, and a strong hold is what keeps a quiff or a side part standing through a working day instead of collapsing by lunch. A pea-sized amount warmed between the fingers and worked through damp-ish hair, then combed, sets in a minute and can be re-shaped later with a little water. One tin lasts months at short-hair quantities.",
-       "beat": "It sets hard, which is the point and also the catch: too much and it flakes white by evening, and on a dry scalp it can feel tight by hour six. It does not wash out with water - you need shampoo - and it is the wrong product for long hair or for anyone who wants shine, which is what a pomade is for. The buyers' own attribute scores are the honest part: effect on hair 3.7, durability 3.7, damage tolerance 3.5 against a 4.2 overall, which says people like how it looks and are less sure what it does to the hair. Suits short hair, a matte look and a hold that has to survive a day.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a hold claim with a base behind it",
+     "empty": "Every styling product with a large buyer base is sold on adjectives rather than numbers. urbangabru's Zero to Hair Wax at Rs 299 is 3.9 from 686 ratings, which is both a weak score and a thin record, and its listing is the only one we checked. What would fill the branch: a clay or wax that prints its hold level and finish, from a maker whose buyers number in the thousands."
     },
     {
      "slug": "tools",

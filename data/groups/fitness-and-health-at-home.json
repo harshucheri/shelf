@@ -148,44 +148,9 @@
      "slug": "mats",
      "name": "Mats",
      "gate": "Enough grip and cushion to do floor work on a hard floor, without spending like a studio.",
-     "picks": [
-      {
-       "brand": "ArrowMax",
-       "name": "Exercise and yoga mat, 6 mm, anti-slip, with carry strap",
-       "price": 498,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 728,
-       "url": "https://www.flipkart.com/arrowmax-exercise-yoga-mat-anti-slip-men-women-kids-gym-home-mats-maroon-6-mm/p/itmb9b32e30bdd6b?pid=SMTH7GERHJHVSPY6",
-       "image": "photos/p6/mat-arrowmax-6mm-1.jpg",
-       "images": [
-        "photos/p6/mat-arrowmax-6mm-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Thickness",
-         "v": "6 mm"
-        },
-        {
-         "k": "Material",
-         "v": "EVA foam, textured anti-slip surface"
-        },
-        {
-         "k": "Comes with",
-         "v": "Carry strap"
-        },
-        {
-         "k": "Count",
-         "v": "728 ratings - thin online, mats are mostly bought in shops"
-        }
-       ],
-       "proof": "4.4 from 728 ratings on the Flipkart listing that carries the Rs 498 price",
-       "what": "A 6 mm EVA mat with a textured surface and a carry strap at Rs 498, for floor work at home - stretching, yoga, core, the warm-up before weights.",
-       "does": "Six millimetres is the useful middle: thick enough that knees and elbows do not complain on a tiled floor, thin enough that you do not wobble in a standing balance pose. The texture is what stops hands sliding in a plank when they get sweaty, which is the difference between a mat you use and one you fold away. The strap means it goes to a park or a terrace without a bag.",
-       "beat": "It is EVA foam, so it compresses under the same knee spot over months and it is not a mat for a heavy daily practice - a TPE or rubber mat at twice the price lasts years longer. 728 ratings is a thin record, because mats in India are largely bought in shops rather than online; the volume seller here is Lifelong's 6 mm at Rs 329 with 4.1 from 6,206, cheaper and rated lower. It costs nothing to own after the purchase. Suits someone starting floor work at home who wants grip and a bit of cushion without spending on a mat they may stop using.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a mat that outlives its listing",
+     "empty": "The mats with real buyers change hands faster than the cards do: ArrowMax's mat, Rs 498 at 4.4 from 728 ratings, now resolves to a WErFIT mat on Flipkart, so the listing under the card no longer sells the product the card describes, and 728 is under the base anyway. What would fill the branch: a mat that prints its thickness and its material, sold under a listing stable enough to hold a four-figure record."
     },
     {
      "slug": "blocks",
