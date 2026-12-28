@@ -91,7 +91,7 @@
      "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
      "gate": "",
-     "empty": "Sheesham beds come from small workshops: the best carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings.",
+     "empty": "Sheesham beds come from small workshops: the best on Flipkart carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings. The maker who sells solid wood direct is Wakefit, and it publishes no owner count on either of its sheesham beds - the Rico with storage at Rs 30,649 and the Venara without at Rs 25,154 are on wakefit.co with price and stock and nothing else, so there is no sample to put a card behind. That is the finding rather than a gap: on this branch the maker has the product and the listing has the owners, and neither has both.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
@@ -253,8 +253,52 @@
      "slug": "computer-desks",
      "name": "Computer desks",
      "gate": "",
-     "empty": "Nothing here has earned a place yet. The volume sellers are foldable engineered wood tables at 4.2 from 13,379 (Rs 998) and 4.2 from 7,794 (Rs 1,642); the one listing that comes closest is a bare engineered wood office table at 4.4 from 5,405 (Rs 2,803).",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/desk-wakefit-shea-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Worktop",
+         "v": "120 x 60 cm, 18 mm engineered wood"
+        },
+        {
+         "k": "Height",
+         "v": "75 cm"
+        },
+        {
+         "k": "Frame",
+         "v": "Powder-coated steel, anti-wobble bracing"
+        },
+        {
+         "k": "Weight",
+         "v": "19.5 kg"
+        },
+        {
+         "k": "Assembly",
+         "v": "Knock-down, on delivery"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "Shea Engineered Wood Study Table",
+       "price": 5849,
+       "store": "Wakefit",
+       "rating": 4.3,
+       "ratings": 2603,
+       "url": "https://www.wakefit.co/study-tables/shea-study-table/WSTSHEAPG",
+       "image": "photos/p6/desk-wakefit-shea-1.jpg",
+       "proof": "Maker's own page, read 29 December 2026: Rs 5,849 in stock, rated 4.3 from 2,603 reviews. Flipkart carries the same table twice - the multipurpose listing (pid OSTGHUCBZGZYKKGH) at Rs 5,869 and 4.5 from 193, the study-table listing (pid OSTGXDEVGHA39ZPT) at Rs 5,909 and 4.5 from 29 - and the maker's page carries the whole line's reviews, which is why the larger count is used. Dimensions, board thickness, warranty and frame come from the study-table listing's own spec block: width 120 cm, height 75 cm, depth 60 cm, 18 mm engineered wood at 680-750 kg/m3, powder-coated metal frame, cable port, knock-down. Frame is the maker's room render, cropped 4:5, no printed text.",
+       "what": "A 120 x 60 cm desk at 75 cm - the height a normal chair expects - in 18 mm engineered wood on a powder-coated steel frame, sold by Wakefit direct at Rs 5,849.",
+       "does": "This is the first desk in this group that is furniture rather than a folding laptop table, and the two numbers that make it one are the 18 mm board and the 75 cm height. Most desks at this money are 15 mm particle board on thin legs, which is why they bow under a monitor in a year and why the height comes out at 72 or 73 cm, low enough that you sit hunched. Wakefit's own store carries 2,603 reviews at 4.3, which is a real sample rather than the twenty-nine on its Flipkart study-table listing. It also has a cable port through the top, edge banding on the board, and enough weight in the steel frame that it does not walk across the floor when you push back from it.",
+       "beat": "Where it loses: the top is particle board under a laminate, so a wet glass left overnight swells an edge and the swelling never goes back - the one-year warranty will not cover it, and one year is short for furniture you keep for a decade. It arrives knock-down, so any wobble it has is the wobble you assembled into it, and there are no drawers at all, only the open shelf underneath, which means papers live in a box on top of the desk. At 60 cm deep a 27-inch monitor sits closer than you would like; if that is the plan, the 75 cm deep desks are worth the extra. Cost to own is nothing beyond a dry cloth. It suits a rented flat or a corner of a bedroom that has to work as an office; the step up is a height-adjustable desk if standing part of the day matters.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "height-adjustable",
