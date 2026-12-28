@@ -350,6 +350,44 @@
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is not printed on that listing and is not asserted here. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w."
+      },
+      {
+       "images": [
+        "photos/p6/gel-volini-75g.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Diclofenac sodium",
+         "v": "1.16% w/w"
+        },
+        {
+         "k": "Methyl salicylate",
+         "v": "10% w/w"
+        },
+        {
+         "k": "Menthol",
+         "v": "5% w/w"
+        },
+        {
+         "k": "Linseed oil",
+         "v": "3% w/w"
+        }
+       ],
+       "brand": "Volini",
+       "name": "Pain Relief Gel, 75 g",
+       "price": 258,
+       "store": "Amazon",
+       "rating": 4.5,
+       "ratings": 115,
+       "url": "https://www.amazon.in/dp/B00A6YYQSM",
+       "image": "photos/p6/gel-volini-75g.jpg",
+       "proof": "Diclofenac sodium 1.16% w/w with methyl salicylate 10%, menthol 5% and linseed oil 3%, on the label as sold in India",
+       "what": "A topical anti-inflammatory gel: diclofenac sodium at 1.16% w/w with methyl salicylate at 10%, menthol at 5% and linseed oil at 3%, which is what the label says on the pack sold here. The diclofenac is the part that goes after inflammation; the menthol and the methyl salicylate are the cooling and then warming you feel in the first minutes.",
+       "does": "For a joint that is hot and swollen, or a shoulder that has been sore for days, this is the one in the branch with something working underneath the pain rather than on top of it. It is not a massage rub and should not be used like one: a thin layer on the joint, not a handful worked into a muscle.",
+       "beat": "The cautions are the reason to buy it deliberately rather than by habit: not if you are allergic to aspirin or any NSAID, not on broken or infected skin, not under a dressing or with a heat pad on top, and not alongside oral ibuprofen or diclofenac without a doctor saying so. The count is small, 115 ratings at 4.5, and it is carded on the label and on what topical diclofenac does, not on popularity. What it is not for: a stiff neck from sleeping badly, or a bruise, where Moov's rub is cheaper and enough.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The composition is read off the pack label as sold in India, not from a marketplace title. The rating is Amazon's, 115 at 4.5, and it is stated plainly on the card because it is thin: this one earns its place on the label, not on the count. The photograph is the maker's pack shot.",
+       "ratingsNote": "on Amazon"
       }
      ]
     },
