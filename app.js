@@ -55,7 +55,7 @@
         <div class="rail-cats">${cats}</div>
       </div>`;
     }).join('');
-    rail.innerHTML = `<a class="rail-home" href="#/">Shelf</a>${groups}<a class="rail-cat rail-extra" href="#/bar">How the bar works</a>`;
+    rail.innerHTML = `<a class="rail-home" href="#/">Shelf</a>${groups}`;
     rail.querySelectorAll('.rail-group-name').forEach((btn) => btn.addEventListener('click', () => btn.parentElement.classList.toggle('open')));
     const on = rail.querySelector('.rail-cat.on');
     if (on) on.scrollIntoView({ block: 'center' });
@@ -265,7 +265,7 @@
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
     if (!h) return home();
-    if (h === 'bar') return barPage();
+    if (h === 'bar') return home();
     let m = h.match(/^c\/([a-z0-9-]+)/);
     if (m) return category(m[1]);
     m = h.match(/^p\/([a-z0-9-]+)/);
