@@ -308,8 +308,46 @@
      "slug": "pillows-latex",
      "name": "Latex",
      "gate": "Natural latex that springs back instead of packing down.",
-     "emptyHead": "Latex pillows are a specialist import here",
-     "empty": "A latex pillow is springy, sleeps cooler than memory foam and holds its shape for a decade, and in India it is sold by mattress specialists at Rs 3,000 and up rather than on this shelf, where the latex listings are thin or blended. What would earn the place is a 100% latex pillow with a stated density from a named maker with a real count."
+     "picks": [
+      {
+       "brand": "Organic Sleep",
+       "name": "100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton cover",
+       "price": 2449,
+       "store": "Organic Sleep",
+       "url": "https://organicsleep.in/products/natural-latex-standard-pincore-pillow",
+       "image": "photos/p6/pillow-organicsleep-latex-1.jpg",
+       "images": [
+        "photos/p6/pillow-organicsleep-latex-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "100% natural latex, pincore moulded, printed on the maker's page"
+        },
+        {
+         "k": "Size",
+         "v": "27 x 15 x 5 in"
+        },
+        {
+         "k": "Feel",
+         "v": "Medium soft"
+        },
+        {
+         "k": "Cover",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 2,449 for one, Rs 4,749 for a pair"
+        }
+       ],
+       "proof": "Price, the 100% natural latex fill, the 27 x 15 x 5 in size and the cotton cover read on Organic Sleep's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A moulded natural latex pillow from Organic Sleep, 27 by 15 by 5 inches, medium soft, with a cotton cover, at Rs 2,449.",
+       "does": "Latex is the fill that does not sag: it is moulded as one piece with pinholes through it, so it springs back to the same height every night instead of packing down at the head like fibre or softening like memory foam. The pincore holes are channels rather than decoration - they let the heat out, which is the reason a latex pillow sleeps cooler than a foam one. At 5 inches it is a medium loft, which suits a back sleeper and a side sleeper who does not want their head propped high.",
+       "beat": "Where it loses: it is heavy and it is firm for anyone used to a soft pillow, and the pincore surface is not something you can fluff into shape - a latex pillow is what it is from the first night. At Rs 2,449 for one it costs about five times a fibre pillow, and the maker does not state the latex density, which is the number that separates a good moulding from a cheap one. What no spec sheet settles, and the maker's page cannot tell you either: how the loft holds after a year of nights and whether the cover survives the tenth wash.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "down-and-feather",
