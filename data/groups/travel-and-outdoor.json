@@ -159,16 +159,9 @@
      "gate": "One adapter that covers the countries you are going to, rated for the watts you will plug into it.",
      "emptyHead": "Every adapter here is unbranded",
      "empty": "The universal adapters on this shelf are Rs 160 to Rs 770 with no brand behind them and no counts at all, and this is the one travel item where a bad one can take a phone charger or a laptop brick with it. What would earn the place is a named adapter with a stated wattage, a fuse and a real record - Skross, or an Indian brand that publishes its ratings. Until then the honest advice is to buy the adapter at the airport or from the brand that made the laptop. A country-specific plug is a Rs 100 item and it is the one that fails least: India to UK or India to EU pins have no electronics inside to fail. The listings here are unbranded and uncounted, which is fine for a plug and not fine for a converter. What would earn the place is a plain, well-made plug from a brand that states the pin standard."
-    },
-    {
-     "slug": "voltage-converters",
-     "name": "Voltage converters",
-     "gate": "Step 110 V down to Indian mains without melting what is plugged into it.",
-     "emptyHead": "A converter is a fire risk if it is cheap",
-     "empty": "India runs at 230 V, so a converter is only needed for a 110 V appliance from the US, and a cheap one that claims 2,000 W without a transformer inside is how hair dryers melt in hotel rooms. Nothing on this shelf states its wattage honestly or carries a count. What would earn the place is a converter with a stated continuous rating and a named maker."
     }
    ],
-   "blurb": "Plugs and converters for the countries you are going to."
+   "blurb": "Plugs for the countries you are going to."
   },
   {
    "slug": "rain-gear",

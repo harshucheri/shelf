@@ -8,13 +8,6 @@
    "gate": "A frame that folds with one hand, wheels that take an Indian pavement, and a seat a child sits in.",
    "branches": [
     {
-     "slug": "travel-systems",
-     "name": "Travel systems",
-     "gate": "A stroller and a car seat that click together, both certified.",
-     "emptyHead": "The car seat half is the problem",
-     "empty": "A travel system is a stroller plus a car seat that clips onto it, and the reason this branch is empty is the car seat half. The seats bundled into these systems are the same uncertified shells that fail the convertible branch - the ones with single-digit counts and a certification claim in the title - so a system would be recommending a child seat on the strength of the stroller it comes with. What would earn the place is a system whose infant seat states R129 or ECE R44/04 on the seat and has a real record, with the stroller rated separately."
-    },
-    {
      "slug": "lightweight",
      "name": "Lightweight",
      "gate": "A stroller that lies flat for a newborn, folds small enough for a boot and survives a footpath.",
@@ -95,16 +88,9 @@
      "gate": "A cot that meets a safety standard and holds a mattress without gaps.",
      "emptyHead": "No cot here states a safety standard",
      "empty": "The cribs on this shelf are the same house brands as the car seats, with counts in the single digits or none at all: baybee's 3-in-1 at Rs 8,861 has no count, and the rest of the page is baby bedding and pillows rather than cots. A cot is also a piece of furniture that has to meet a safety standard - bar spacing, a firm base, no drop side - and none of these listings state one. What would earn the place is a wooden cot with a stated standard, a mattress that fits without gaps, and a thousand real ratings."
-    },
-    {
-     "slug": "bedside-sleepers",
-     "name": "Bedside sleepers",
-     "gate": "A sleeper that fixes to the bed so the baby is reachable without being in the bed.",
-     "emptyHead": "The listings are soft beds and pillows, not sleepers",
-     "empty": "A bedside sleeper is the answer to a different question than a cot: it attaches to the parents' bed with one side down, so the baby is within arm's reach without being in the bed. Nothing on this shelf is that product - the listings under this search are soft beds, pillows and head-shaping cushions, some rated 4.8 from a handful of ratings, none of them a sleeper that fixes to a bed frame. What would earn the place is a bedside sleeper with a stated attachment method, a firm flat base and a real record; until then a cot beside the bed is the honest answer."
     }
    ],
-   "blurb": "Cots and bedside sleepers for the first year, with the gaps that matter."
+   "blurb": "Cots for the first year, with the gaps that matter."
   },
   {
    "slug": "diapers",

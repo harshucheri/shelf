@@ -1081,14 +1081,6 @@
      ]
     },
     {
-     "slug": "filter-coffee",
-     "name": "Filter coffee",
-     "gate": "Coffee ground for a South Indian filter, with no chicory and enough body to stand up to milk.",
-     "picks": [],
-     "emptyHead": "The filter grind is a choice on the same cards, not a separate buy",
-     "empty": "Blue Tokai's Attikan Estate and Devan's Monsooned Malabar are both sold as whole beans or ground to order, so each is one listing and one card - they sit under Whole bean coffee with the grind choice written into the card. A second card on the same listing would drift apart from the first the moment the roaster changed a price. What would earn a card here is a filter coffee sold only as a ground blend, with a real buyer record."
-    },
-    {
      "slug": "decaf",
      "name": "Decaf",
      "gate": "Caffeine actually removed, and a taste left worth drinking.",
