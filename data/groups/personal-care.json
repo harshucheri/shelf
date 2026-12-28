@@ -58,7 +58,7 @@
        "price": 1799,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 1102,
+       "ratings": 5585,
        "url": "https://www.flipkart.com/agaro-cosmic-plus-sonic-electric-toothbrush/p/itm7491e68a7f9c1?pid=ETBHTBF9CQ3ZAFGH",
        "image": "photos/p2/brush-agaro-cosmic-1.jpg",
        "images": [
@@ -318,7 +318,7 @@
       {
        "brand": "Colgate",
        "name": "Total Advance Health Toothpaste (pack of 4 x 120 g)",
-       "price": 751,
+       "price": 684,
        "store": "Flipkart",
        "rating": 4.4,
        "ratings": 33581,
@@ -339,12 +339,16 @@
         {
          "k": "Claims on pack",
          "v": "Germs, gum problems, plaque, tartar, stains"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 684 for the four-tube pack; the listing flickers between about Rs 684 and Rs 404 depending on which offer is live"
         }
        ],
-       "proof": "4.4 with 33,581 ratings on the Flipkart listing that carries the price, Rs 751 for four 120 g tubes",
+       "proof": "4.4 with 33,581 ratings on the Flipkart listing that carries the price, Rs 751 for four 120 g tubes The price on the card is Rs 684; three reads of the same page at the same pincode returned Rs 404, Rs 684 and Rs 684 with different MRPs behind each, so treat the number as the usual price rather than a snapshot of a live offer.",
        "what": "Colgate's antibacterial fluoride paste in a four-tube 480 g pack.",
        "does": "It is the one paste that goes after the whole mouth: the pack lists germs, gum problems, plaque, tartar, stains, sensitivity and bad breath, and the seller answers that it contains fluoride.",
-       "beat": "Gum care is the branch where a paste has to do more than clean, and Total is the one with the volume behind the claim: 33,581 ratings at 4.4, and 120 g tubes that fit a shelf. Know that it is a strong mint paste and four tubes is close to a year of brushing for one person.",
+       "beat": "Where it loses: it is a strong mint paste and that is all the flavour there is, so anyone who finds mint harsh, or who reacts to sodium lauryl sulphate, should take a sensitive or an SLS-free paste instead. The gum claim is stannous-fluoride territory and Total's own line has moved between formulations, so buy it for a plain effective fluoride paste and not for a gum cure. Cost to own is about Rs 170 a tube, roughly Rs 500 a year for one person brushing twice a day.",
        "checked": "2026-12-28"
       }
      ]
@@ -383,7 +387,7 @@
        "proof": "4.5 with 1,30,241 ratings on the Flipkart listing that carries the price, Rs 507 for two 200 g tubes",
        "what": "An anticavity fluoride paste with a calcium boost and arginine, sold as two 200 g tubes.",
        "does": "It works on the enamel side rather than the sensitivity side: the pack claims two times stronger teeth, with arginine and calcium named in the formula.",
-       "beat": "Arginine is the same active Colgate builds its sensitivity range on, paired here with a calcium boost, and it carries the largest review base in the category, 1,30,241 ratings at 4.5. Know that it is a plain strong-mint paste with no whitening claim, and the two 200 g tubes are a long commitment.",
+       "beat": "Where it loses: arginine is a real sensitivity active but it does not rebuild enamel that has already gone - nothing you can buy does - so a card that promises repair would be selling you a dentist's job in a tube. It has no whitening action at all, and the two 200 g tubes are about a year of toothpaste for one person, which is a long commitment to a paste you have not tried. Anyone with sensitive teeth should be on a stannous-fluoride or potassium-nitrate paste instead; this is the everyday cavity paste.",
        "checked": "2026-12-28"
       }
      ]

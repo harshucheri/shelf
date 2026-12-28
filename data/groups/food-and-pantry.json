@@ -778,11 +778,9 @@
      "picks": [
       {
        "brand": "Blue Tokai",
-       "name": "Attikan Estate, medium-dark roast, washed, whole beans, 250 g",
+       "name": "Attikan Estate, medium-dark roast, washed, 250 g - whole beans or ground to order",
        "price": 700,
        "store": "Blue Tokai",
-       "rating": 4.6,
-       "ratings": 47,
        "url": "https://bluetokaicoffee.com/products/attikan-estate",
        "image": "photos/p9/coffee-bluetokai-attikan.jpg",
        "images": [
@@ -803,26 +801,24 @@
         },
         {
          "k": "Format",
-         "v": "Whole beans, 250 g / 500 g / 1 kg"
+         "v": "Whole beans or ground - South Indian filter, pour-over, AeroPress, French press, moka pot, 250 g / 500 g / 1 kg"
         },
         {
          "k": "Price",
          "v": "Rs 700 for 250 g, Rs 1,300 for 500 g"
         }
        ],
-       "proof": "4.6 from 47 ratings on the Amazon listing for the 500 g whole-bean pack, Rs 1,300; roast, process and estate read on Blue Tokai's own product page",
-       "what": "A single-estate washed Arabica from the Biligiri hills in Karnataka, roasted medium-dark. Blue Tokai roasts to order and prints the roast date on the bag. Beans only in this format, so you need a grinder, or pick the ground version of the same estate.",
+       "proof": "Roast, process, estate, grind options and price read on Blue Tokai's own product page; the roaster publishes no buyer record, so this card rests on their spec and on the estate rather than on a rating count",
+       "what": "A single-estate washed Arabica from the Biligiri hills in Karnataka, roasted medium-dark and ground to whichever brewer you own, at Rs 700 for 250 g.",
        "does": "This is the safest first bag of good coffee in India. Medium-dark washes out the sourness that puts people off light roasts, so it drinks well as a milk coffee and still tastes of something black: cocoa, a bit of dried fruit, a long finish. It is forgiving of a bad grind and a bad ratio, which matters more than any tasting note when you are learning.",
-       "beat": "It is not a flavour bomb. If you want the fruit and the acidity, the Subko lot below is the one. At Rs 700 for 250 g it costs about Rs 28 a cup at 9 g a cup, against Rs 8 for a supermarket jar, and that is the real trade: you are paying for a roasted-this-week single estate instead of a blend that has sat in a warehouse. Buy it if you drink black coffee or a morning milk coffee and want one bag that always works.",
+       "beat": "Where it loses: it is a single estate at Rs 28 a cup, so a supermarket filter powder at Rs 6 a cup will feel like better value on a Monday morning, and there is no chicory here - the body a traditional 80:20 blend gives is missing by design. Blue Tokai publishes no buyer record for this lot, so this card rests on the roaster's own spec rather than on other people's ratings. Suits someone who already owns a filter or a pour-over and wants to taste what one estate does.",
        "checked": "2026-12-28"
       },
       {
        "brand": "Devan's",
-       "name": "Monsooned Malabar Arabica AA, medium roast, 250 g",
+       "name": "Monsooned Malabar Arabica AA, medium roast, 250 g - whole beans or ground",
        "price": 550,
        "store": "Devan's",
-       "rating": null,
-       "ratings": null,
        "url": "https://www.devans.in/products/monsoon-malabar-coffee",
        "image": "photos/p9/coffee-devans-malabar.jpg",
        "images": [
@@ -843,17 +839,17 @@
         },
         {
          "k": "Format",
-         "v": "Whole beans or any grind, 250 g / 500 g"
+         "v": "Whole beans or any of ten grinds including South Indian filter, 250 g / 500 g"
         },
         {
          "k": "Price",
          "v": "Rs 550 for 250 g, Rs 1,100 for 500 g"
         }
        ],
-       "proof": "Price, roast and grind options read on Devan's own product page; no public rating count exists for this lot, so the card rests on the roaster's spec and on what monsooning does to a bean",
+       "proof": "Price, roast and grind options read on Devan's own product page; the roaster publishes no buyer record for this lot, so the card rests on their spec and on what monsooning does to a bean",
        "what": "Monsooned Malabar is the one Indian coffee with no twin anywhere else. Green beans are exposed to monsoon wind and moisture for weeks before roasting; they swell, lose their acidity and turn pale gold. Devan's has been doing it in Bangalore since 1978 and sells this as Arabica AA, medium roasted, whole bean or ground to any of ten brew methods.",
        "does": "It tastes like almost nothing else: wood, a little spice, damp cellar, dark chocolate, and almost no acidity. That low acid is why it suits people whose stomach objects to coffee, and why it makes a heavy, syrupy cup that stands up to milk and to South Indian filter. If you have only ever had Nescafe and Bru, this is the widest gap in flavour you can buy for the money.",
-       "beat": "It is not fresh-fruit coffee and nobody would call it bright. Monsooning is a deliberately aged, mellowed taste, and specialty drinkers sometimes find it flat. At Rs 550 for 250 g it is the cheapest way into a genuinely different cup here. Suits a milk drinker, a filter-coffee drinker, or anyone who finds normal coffee too acidic.",
+       "beat": "Where it loses: it is not fresh-fruit coffee and nobody would call it bright - monsooning is a deliberately aged, mellowed taste and specialty drinkers sometimes find it flat. No chicory means less body than the 80:20 blend a South Indian filter drinker expects. At Rs 550 for 250 g it is about Rs 22 a cup, and the roaster publishes no buyer record, so this rests on their spec. Suits someone who drinks filter coffee every morning and wants a lower-acid cup.",
        "checked": "2026-12-28"
       },
       {
@@ -894,10 +890,10 @@
          "v": "Rs 895 for 250 g"
         }
        ],
-       "proof": "Roast level, process, altitude, varietal and cupper's notes read on Subko's own lot page; single-lot coffee, so no stable public rating count",
+       "proof": "Roast level, process, altitude, varietal and cupper's notes read on Subko's own lot page; single-lot coffee, so no stable public rating count. Subko publishes no buyer record for a single lot, so this card rests on their lot notes rather than on other people's ratings.",
        "what": "A single lot from the Araku valley belt in Andhra Pradesh, grown by tribal smallholders and pulped by hand, roasted medium by Subko in Mumbai. Lot-numbered, so the exact coffee changes as lots sell out; what stays constant is the style: clean, sweet, lightly fruity.",
        "does": "The cupper's notes are honey and walnuts with a heavy body, and that is what you get: sweet, nutty, low on the sourness people fear from specialty coffee, and thick enough to hold up in milk without disappearing. Subko is the roaster most responsible for the current Indian specialty wave and this lot is their everyday drinker rather than their showpiece.",
-       "beat": "At Rs 895 for 250 g it is the most expensive per cup here, about Rs 36 a cup, and the lot you taste in March will not be the lot in July. Suits someone who wants the best cup rather than the cheapest, and who is happy to grind for a pour-over or an espresso machine.",
+       "beat": "At Rs 895 for 250 g it is the most expensive per cup here, about Rs 36 a cup, and the lot you taste in March will not be the lot in July. Suits someone who wants the best cup rather than the cheapest, and who is happy to grind for a pour-over or an espresso machine. Subko publishes no buyer record for a single lot, so this card rests on their lot notes rather than on other people's ratings.",
        "checked": "2026-12-28"
       }
      ]
@@ -977,10 +973,10 @@
          "v": "Rs 665 for 250 g, Rs 1,260 for 500 g"
         }
        ],
-       "proof": "Price, roast and grind options read on Third Wave's own product page; no public rating count on this listing, so the card rests on the roaster's spec",
+       "proof": "Price, roast and grind options read on Third Wave's own product page; no public rating count on this listing, so the card rests on the roaster's spec. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
        "what": "A Chikmagalur single origin from the café chain that made specialty coffee normal in Indian cities, roasted medium to medium-light and sold whole bean or ground coarse, medium or fine.",
        "does": "Brighter and more citric than the Attikan, with the sweetness that Chikmagalur beans are known for. It is the pick if you already know you like a lighter roast, or if you drink your coffee black and want to taste the fruit instead of the roast.",
-       "beat": "Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand.",
+       "beat": "Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
        "checked": "2026-12-28"
       }
      ]
@@ -1116,89 +1112,10 @@
     {
      "slug": "filter-coffee",
      "name": "Filter coffee",
-     "gate": "Ground for a South Indian filter, and honest about chicory.",
-     "picks": [
-      {
-       "brand": "Blue Tokai",
-       "name": "Attikan Estate, South Indian filter grind, 250 g",
-       "price": 700,
-       "store": "Blue Tokai",
-       "rating": null,
-       "ratings": null,
-       "url": "https://bluetokaicoffee.com/products/attikan-estate",
-       "image": "photos/p9/coffee-bluetokai-attikan.jpg",
-       "images": [
-        "photos/p9/coffee-bluetokai-attikan.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Roast",
-         "v": "Medium-dark"
-        },
-        {
-         "k": "Grind",
-         "v": "South Indian filter"
-        },
-        {
-         "k": "Region",
-         "v": "Biligiri Ranges, Karnataka"
-        },
-        {
-         "k": "Chicory",
-         "v": "None, 100% coffee"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 700 for 250 g"
-        }
-       ],
-       "proof": "Roast, grind options and estate read on Blue Tokai's own product page; sold direct by the roaster, which publishes no rating count",
-       "what": "The same washed Biligiri estate as the whole-bean pick, ground fine for a South Indian drip filter. No chicory, which is unusual for a filter coffee in India and is the point of buying it here: you taste the coffee, not the filler.",
-       "does": "A filter decoction made from this is strong, low on sourness and sweet at the back, so it takes milk and sugar without going flat. Ordering it pre-ground for the filter means the grind is right for the first time, which is the part most people get wrong when they grind at home.",
-       "beat": "It costs about Rs 28 a cup against Rs 6 for a supermarket filter powder, and it has no chicory, so it will not have the body a 80:20 blend gives. Suits someone who already owns a filter and wants to know what a single estate tastes like through it; if you want the traditional heavy cup, take the Devan's below.",
-       "checked": "2026-12-28"
-      },
-      {
-       "brand": "Devan's",
-       "name": "Monsooned Malabar Arabica AA, South Indian filter grind, 250 g",
-       "price": 550,
-       "store": "Devan's",
-       "rating": null,
-       "ratings": null,
-       "url": "https://www.devans.in/products/monsoon-malabar-coffee",
-       "image": "photos/p9/coffee-devans-malabar.jpg",
-       "images": [
-        "photos/p9/coffee-devans-malabar.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Roast",
-         "v": "Medium"
-        },
-        {
-         "k": "Grind",
-         "v": "South Indian filter"
-        },
-        {
-         "k": "Process",
-         "v": "Monsooned"
-        },
-        {
-         "k": "Chicory",
-         "v": "None"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 550 for 250 g"
-        }
-       ],
-       "proof": "Roast, grind options and price read on Devan's own product page; sold direct, no public rating count",
-       "what": "Monsooned Malabar ground for the South Indian filter. Devan's has been roasting in Bangalore since 1978 and grinds to order for ten brew methods; this is the filter setting.",
-       "does": "Monsooning strips the acidity and leaves wood, spice and dark chocolate, which is exactly the profile a filter decoction wants: the cup comes out thick, low-acid and sweet enough that you can cut the sugar. This is the closest thing here to the filter coffee a Bangalore hotel serves, made from a single Indian coffee rather than a chicory blend.",
-       "beat": "No chicory means less body than a 80:20 blend, and at Rs 550 for 250 g it costs about Rs 22 a cup. Suits someone who drinks filter coffee every morning and wants a lower-acid cup; for the full traditional taste, add a chicory blend instead.",
-       "checked": "2026-12-28"
-      }
-     ]
+     "gate": "Coffee ground for a South Indian filter, with no chicory and enough body to stand up to milk.",
+     "picks": [],
+     "emptyHead": "The filter grind is a choice on the same cards, not a separate buy",
+     "empty": "Blue Tokai's Attikan Estate and Devan's Monsooned Malabar are both sold as whole beans or ground to order, so each is one listing and one card - they sit under Whole bean coffee with the grind choice written into the card. A second card on the same listing would drift apart from the first the moment the roaster changed a price. What would earn a card here is a filter coffee sold only as a ground blend, with a real buyer record."
     },
     {
      "slug": "decaf",
