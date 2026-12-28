@@ -220,12 +220,55 @@
     {
      "slug": "inverters",
      "name": "Inverters",
-     "gate": "",
+     "gate": "An inverter with a printed VA and watt rating, a pure sine output, and enough owners behind it to trust the box rather than the brochure.",
      "emptyHead": "Nothing worth a card yet",
-     "empty": "Pure sine inverters run from 4,849 for the V-Guard Prime 750, which is 3.6, to 6,998 for an Okaya with no rating at all. The two that clear four stars are the Luminous Power Sine 800 at 4.2 and the V-Guard Prime 1150 at 4.3, and neither carries the owner count of a battery behind it. An inverter is also bought with its battery from the same dealer, and that servicing promise is the part this shelf cannot check."
+     "picks": [
+      {
+       "brand": "V-Guard",
+       "name": "Prime 1150 MiLi Pure Sine Wave Inverter, 1000 VA / 800 W",
+       "price": 6899,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 6018,
+       "url": "https://www.flipkart.com/v-guard-prime-1150-mili-1000va-800w-3-year-warranty-pure-sine-wave-inverter/p/itm1e36445dcbd28?pid=INVHM44H2ZJD3AF2",
+       "images": [
+        "photos/p11/inverter-prime1150.jpg"
+       ],
+       "image": "photos/p11/inverter-prime1150.jpg",
+       "specs": [
+        {
+         "k": "Output",
+         "v": "1000 VA / 800 W"
+        },
+        {
+         "k": "Waveform",
+         "v": "Pure sine"
+        },
+        {
+         "k": "Battery",
+         "v": "12 V, 80-230 Ah (not included)"
+        },
+        {
+         "k": "Modes",
+         "v": "UPS and normal"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years"
+        }
+       ],
+       "proof": "1000 VA / 800 W pure sine output, dual UPS and normal modes, 12 V battery from 80 to 230 Ah, 3-year warranty, Rs 6,899 on Flipkart, 4.3 from 6,018 ratings",
+       "what": "The inverter box on the wall that takes over when the mains goes. 1000 VA, 800 watts of real output, pure sine wave, and it runs off one 12 volt battery of 80 to 230 Ah - which is not in the box and is the other half of what you are buying.",
+       "does": "Pure sine is the part that matters: a fan, a fridge compressor or a router on a modified-sine output hums, runs hot or refuses to start, and the cheap inverters in this market are mostly modified sine. This one gives the same waveform as the grid, so anything with a motor or an electronics board runs on it as it would on mains. The dual mode is the practical touch - UPS mode holds a tight voltage window for a desktop, normal mode widens it for a fridge or a fan, and the maker prints a battery water reminder for the lead-acid case.",
+       "beat": "It is half a system. Without a battery it does nothing, and the battery is a separate purchase that can cost as much as the box itself, so budget the pair rather than the inverter. It will not run an air conditioner or a geyser: 800 watts is a fan, lights, a router, a TV and a fridge, and a 1.5 ton AC needs a system three times this size. And it is an inverter, not a stabiliser: it does not correct a low mains voltage, it waits for the mains to fail.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from V-Guard's own page for the Prime 1150: 1000 VA / 800 W, digital sine-wave output, dual mode operation - UPS mode for computer loads and normal mode for domestic appliances - compatible with a 12 V lead-acid battery from 80 to 230 Ah, protection against short circuit, surges, discharge and over temperature, 10 to 12 hours to recharge depending on the battery. The unit's own front panel carries a MiLi badge for lithium-ion packs. The price, the rating and the count are the Flipkart listing's, Rs 6,899 and 4.3 from 6,018 ratings, read on the rendered product page today with this product id pinned; the page also shows Rs 6,416 with a bank offer, so the figure here is the plain price. The brand is V-Guard, an Indian electricals maker whose inverter line is one of its oldest. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's specification and on 6,018 owners rather than on a measured score. The field at this money, read on the same search page today: V-Guard's own Smart Pro 1200 is Rs 7,799 from 1,857 at 4.3, the Smart Pro 1200s Solar is Rs 8,999 from 2,979, and Exide's Star12V900 is Rs 5,000 from 1,120 at 4.3, while V-Guard's Prime 750 at Rs 4,849 has only 8 ratings, which is why the cheap end of this branch is not the card. Conclusion: it wins on a printed 800 W, a pure sine output and 6,018 owners at a price that is mid-market rather than the cheapest, and it is not good without a battery, for an air conditioner, or as a substitute for a stabiliser."
+      }
+     ]
     }
    ],
-   "blurb": "3 branches, 2 answered. Each one carries the line a product has to prove."
+   "blurb": "3 branches, 3 answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "switches-and-wiring",
