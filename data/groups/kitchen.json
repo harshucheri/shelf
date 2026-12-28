@@ -52,7 +52,42 @@
      "slug": "cast-iron",
      "name": "Cast iron",
      "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat.",
-     "empty": "The pan is chosen: The Indus Valley's pre-seasoned cast iron deep kadai, 25 cm and 3.2 litres, at Rs 1,399 on Flipkart, 4.1 from 3,355 buyers. It is waiting on a clean photograph. The listing's own gallery is styled scenes with a pasted badge in the corner and an AI-assisted watermark, and the maker's studio shot is the same pan on a wood surface, which keys to white with a shadow left clinging to the right of the body. A frame of the bare pan on white would fill this branch."
+     "picks": [
+      {
+       "images": [
+        "photos/p2/kadai-indus-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Diameter",
+         "v": "25 cm"
+        },
+        {
+         "k": "Capacity",
+         "v": "3.2 litres"
+        },
+        {
+         "k": "Weight",
+         "v": "3.3 kg"
+        }
+       ],
+       "brand": "The Indus Valley",
+       "name": "Pre-Seasoned Cast Iron Deep Kadai 25 cm, 3.2 L",
+       "price": 1399,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 3355,
+       "url": "https://www.flipkart.com/indus-valley-pre-seasoned-cast-iron-deep-kadai-curved-handle-9-8-inch-kadhai-25-cm-diameter-3-2-l-capacity/p/itm731b7fba8be30?pid=PTPG2HVWCFZN7C43",
+       "image": "photos/p2/kadai-indus-1.jpg",
+       "proof": "100% pure cast iron, pre-seasoned with vegetable oil, no chemical coating, 25 cm across, 3.2 litres, 3.3 kg, induction friendly, model KC-FE-KA-009",
+       "what": "A 3.2-litre cast iron kadhai, 25 cm across, pre-seasoned with vegetable oil and carrying no chemical coating.",
+       "does": "It is the pan for a family sabzi, a dal, a chicken curry or a batch of pakoras, on gas, induction, in an OTG or over a fire, and it will still be the same pan in twenty years.",
+       "beat": "Cast iron is the one pan here with nothing to wear out: no coating to flake, no non-stick layer to scratch, and the maker seasons it before it ships, so it goes on the heat the day it arrives. It holds heat after it comes off the ring and puts iron into the food, which is worth something in a kitchen where most cooking happens in a coated pan. Its buyers give it 4.1 from 3,355, and the complaints are the material's own terms rather than this pan failing: rust if it is left wet, a surface that stays coarse until it has been cooked on enough, and vegetables that darken in a sour or watery dish. What it is not good for: anyone who wants to wash a pan in the sink and leave it to dry, a quick low-fat saute, or a wrist that minds 3.3 kg with a full kadhai in it.",
+       "checked": "2026-12-29",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The specification is the maker's own for this model: 100% pure cast iron, pre-seasoned with vegetable oil, no chemical coating, 25 cm across, 3.2 litres, 3.3 kg, induction friendly, model KC-FE-KA-009, and Flipkart's page adds a 24.4 cm inner diameter. The brand is The Indus Valley, a Chennai cookware maker whose catalogue is cast iron and iron cookware, and the seller on Flipkart is its own store, TheIndusValley, nine years on the marketplace. The price is Flipkart's Rs 1,399 against an MRP of 2,339, read on the listing that carries this product id, with 4.1 from 3,355 ratings. The breakdown behind that average is quality 3.9, design and finish 3.9, induction compatibility 3.8, size 4.1, value 3.8, coating durability 4.1, ease of cleaning 4 and non-stick 3.9, and the complaints that repeat are rust, a surface that is coarse inside, and vegetables turning dark, which is bare iron behaving as bare iron does when it is not dried and seasoned. No lab test of this kadhai exists that I could find, so the card rests on the maker's specification and on the buyers. The field at this money: The Indus Valley's own super-smooth kadai, Rock Tawa's pre-seasoned kadhai and a shelf of unbranded cast iron sell within a few hundred rupees of it, and the maker's super-smooth one is its 2.5 litre at 2.4 kg, a smaller, lighter pan rather than a better one. The photograph is a kadhai of curry shot on white: the maker's own frame of this deep kadhai, taken from its gallery on the sister listing for the 25.4 cm version, because this listing's own gallery is styled scenes with a pasted badge and an AI-assisted watermark. The corner badge in that frame sat on the background and was filled out with white behind the pan; nothing on the pan itself was touched."
+      }
+     ]
     },
     {
      "slug": "non-stick-pfas-free",
