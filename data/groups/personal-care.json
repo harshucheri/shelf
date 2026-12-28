@@ -2012,7 +2012,7 @@
     {
      "slug": "intimate-wash",
      "name": "Intimate wash",
-     "gate": "A wash for that skin that does not sting, and says on the pack what its pH is set to.",
+     "gate": "A wash for that skin that does not sting, and is pH balanced rather than a scented shower gel with a new label.",
      "picks": [
       {
        "brand": "i-feel",
@@ -2037,7 +2037,7 @@
         },
         {
          "k": "pH",
-         "v": "Balanced, printed on the pack"
+         "v": "Balanced, printed on the pack - the listing gives no number"
         },
         {
          "k": "Free from",

@@ -64,7 +64,7 @@
     {
      "slug": "cabin",
      "name": "Cabin",
-     "gate": "A bag whose size is stated as cabin legal on an Indian carrier, and that survives a year of it.",
+     "gate": "A bag small enough to go in the cabin of an Indian carrier, with a shell and wheels that survive being gate-checked.",
      "picks": [
       {
        "brand": "American Tourister",
@@ -81,7 +81,7 @@
        "specs": [
         {
          "k": "Size",
-         "v": "55 cm, cabin legal for Indian carriers"
+         "v": "55 cm, 21 inch - the size Indian carriers take as cabin"
         },
         {
          "k": "Shell",
@@ -121,7 +121,7 @@
        "specs": [
         {
          "k": "Size",
-         "v": "55 cm, cabin legal"
+         "v": "55 cm, 21 inch - the size Indian carriers take as cabin"
         },
         {
          "k": "Shell",
