@@ -24,12 +24,12 @@
      "slug": "bedsheets",
      "name": "Bedsheets",
      "kind": "mainstream",
-     "gate": "The fibre composition and the thread count are stated, with the weave and the fitted depth in inches. A \"cotton feel\" blend with no fibre ratio fails.",
+     "gate": "Real cotton or linen you can wash hot, with a thread count and weave that suit daily use and a fitted depth that covers the mattress.",
      "branches": [
       {
        "slug": "cotton-percale",
        "name": "Cotton percale",
-       "gate": "100% cotton with the thread count and the weave stated, and the fitted depth in inches. A \"cotton feel\" polyester fails.",
+       "gate": "100% cotton in a plain or twill weave, 180 thread count or more, with a fitted skirt that covers a 10-inch mattress.",
        "more": [
         {
          "name": "Bombay Dyeing 180 TC cotton king",
@@ -45,13 +45,13 @@
       {
        "slug": "cotton-sateen",
        "name": "Cotton sateen",
-       "gate": "100% cotton with a stated thread count and a sateen weave. A blend with no fibre ratio fails.",
+       "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "linen",
        "name": "Linen",
-       "gate": "100% flax with its origin stated, and the weight. \"Linen-look\" cotton fails.",
+       "gate": "Real flax linen, washed soft, in a weight heavy enough to drape.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
@@ -63,7 +63,7 @@
       {
        "slug": "hotel-weight",
        "name": "Hotel weight",
-       "gate": "A stated 300 thread count or more in 100% cotton, with the GSM and the fitted depth.",
+       "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -78,12 +78,12 @@
      "slug": "pillows",
      "name": "Pillows",
      "kind": "mainstream",
-     "gate": "The fill material and its density or weight are stated, plus the loft in inches. A pillow that only says \"memory foam\" with no density or height fails.",
+     "gate": "A fill that holds its shape through the night, a loft that suits how you sleep, and a cover you can wash.",
      "branches": [
       {
        "slug": "memory-foam",
        "name": "Memory foam",
-       "gate": "The foam density in kg/m³ and the loft in inches are both stated.",
+       "gate": "Memory foam dense enough to hold its shape, at a loft that keeps your neck level.",
        "pick": {
         "images": [
          "photos/p2/pillow-foam-1.jpg"
@@ -119,19 +119,19 @@
       {
        "slug": "latex",
        "name": "Latex",
-       "gate": "Natural latex with its percentage, or a GOLS certificate, is stated.",
+       "gate": "Natural latex with the spring that keeps it cool and stops it flattening.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "down-and-feather",
        "name": "Down and feather",
-       "gate": "The fill power and the down-to-feather ratio are stated.",
+       "gate": "A down-to-feather ratio that gives support as well as softness, with a fill power worth paying for.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "cervical-contour",
        "name": "Cervical contour",
-       "gate": "The contour height range in inches is stated, with the foam density.",
+       "gate": "A contoured shape whose height fits your neck, in foam that has not collapsed by morning.",
        "empty": "SleepyCat's contour pillow is 4.58 with 418 ratings, under the 1,000 floor. Empty until something clears it."
       },
       {
@@ -190,12 +190,12 @@
      "slug": "mattresses",
      "name": "Mattresses",
      "kind": "premium",
-     "gate": "The layer stack is stated with each layer's density or ILD, plus the trial period and the warranty in years. A mattress sold on a firmness word alone fails.",
+     "gate": "A layer stack you can understand, foam or latex of a real density, and a feel that matches how you sleep.",
      "branches": [
       {
        "slug": "memory-foam",
        "name": "Memory foam",
-       "gate": "The foam density in kg/m³ and the loft in inches are both stated.",
+       "gate": "Memory foam dense enough to hold its shape, at a loft that keeps your neck level.",
        "pick": {
         "images": [
          "photos/p2/mattress-foam-1.jpg"
@@ -237,7 +237,7 @@
       {
        "slug": "latex",
        "name": "Latex",
-       "gate": "Natural latex with its percentage, or a GOLS certificate, is stated.",
+       "gate": "Natural latex with the spring that keeps it cool and stops it flattening.",
        "pick": {
         "images": [
          "photos/p2/mattress-latex-1.jpg"
@@ -273,13 +273,13 @@
       {
        "slug": "pocket-spring",
        "name": "Pocket spring",
-       "gate": "The spring count and gauge are stated, with the foam layers around them.",
+       "gate": "Individually pocketed springs in a count that carries your weight, wrapped in foam you cannot feel.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "orthopaedic-firm",
        "name": "Orthopaedic firm",
-       "gate": "The firmness is given on a stated scale with the foam density, not just the word orthopaedic.",
+       "gate": "Firm support on a stated scale, with foam dense enough to stay firm for years.",
        "empty": "SleepyCat's Latex Ortho is 4.77 with 296 ratings, under the 1,000 floor. Empty until something clears it."
       }
      ],
@@ -294,24 +294,24 @@
      "slug": "duvet-covers-and-quilts",
      "name": "Duvet covers and quilts",
      "kind": "mainstream",
-     "gate": "The fibre composition and the fill weight in GSM are stated, with the size in cm.",
+     "gate": "A fill that suits the season, in a cover that breathes, at a weight you can live with.",
      "branches": [
       {
        "slug": "duvet-covers",
        "name": "Duvet covers",
-       "gate": "100% cotton with a stated GSM, and the size in cm.",
+       "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "quilts-and-comforters",
        "name": "Quilts and comforters",
-       "gate": "The fill fibre and its GSM are stated, plus the tog or season rating.",
+       "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "blankets",
        "name": "Blankets",
-       "gate": "The fibre and the weight in GSM are stated.",
+       "gate": "A fibre and weight that warm you without weight, in a size that covers the bed.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2727,36 +2727,36 @@
      "slug": "cookware",
      "name": "Cookware",
      "kind": "mainstream",
-     "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+     "gate": "A base that spreads heat evenly, a build that lasts, and a cooking surface you are comfortable with.",
      "branches": [
       {
        "slug": "stainless-steel",
        "name": "Stainless steel",
-       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "gate": "Triply or heavy-gauge steel that spreads heat evenly and does not warp.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "cast-iron",
        "name": "Cast iron",
-       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "non-stick-pfas-free",
        "name": "Non-stick, PFAS-free",
-       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "gate": "A non-stick surface that says what it is made of and is free of PFAS.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "pressure-cookers",
        "name": "Pressure cookers",
-       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "gate": "A body thick enough to hold pressure safely, with a certified valve and a real warranty.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "bakeware",
        "name": "Bakeware",
-       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2766,36 +2766,36 @@
      "slug": "small-appliances",
      "name": "Small appliances",
      "kind": "mainstream",
-     "gate": "The motor or heating wattage and the warranty in years are stated.",
+     "gate": "Enough power for the job, a warranty worth having, and parts you can actually buy.",
      "branches": [
       {
        "slug": "mixer-grinders",
        "name": "Mixer grinders",
-       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "gate": "A motor with real wattage for Indian grinding, and a warranty on the motor.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "air-fryers",
        "name": "Air fryers",
-       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "gate": "A basket big enough for a family portion, with heat that circulates evenly.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "kettles",
        "name": "Kettles",
-       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "gate": "A steel body, a concealed element and a cut-off that works.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "induction-cooktops",
        "name": "Induction cooktops",
-       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "gate": "Power that holds at low settings, with a surface that takes a hot pan.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "ovens",
        "name": "Ovens",
-       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "gate": "Even heat across the cavity, with a capacity that fits your trays.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2805,24 +2805,24 @@
      "slug": "storage-and-bottles",
      "name": "Storage and bottles",
      "kind": "mainstream",
-     "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+     "gate": "A material that is safe for food and drink, a lid that does not leak, and a size you will actually carry.",
      "branches": [
       {
        "slug": "steel-bottles",
        "name": "Steel bottles",
-       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "gate": "Stainless steel, food grade, double-walled so it insulates, with a lid that seals. The grade is named where the brand publishes it.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "glass-containers",
        "name": "Glass containers",
-       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "lunch-boxes",
        "name": "Lunch boxes",
-       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "gate": "A box that keeps courses apart and does not leak in a bag.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2864,30 +2864,30 @@
      "slug": "vacuum-and-mops",
      "name": "Vacuum and mops",
      "kind": "mainstream",
-     "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+     "gate": "Suction or a wringing action that actually lifts dirt, with parts you can replace.",
      "branches": [
       {
        "slug": "robot",
        "name": "Robot",
-       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "gate": "Suction and run time that suit an Indian flat, with a filter you can clean.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "cordless-stick",
        "name": "Cordless stick",
-       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "wet-and-dry",
        "name": "Wet and dry",
-       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "gate": "Suction that survives water, with a tank you can empty without mess.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "manual-mops",
        "name": "Manual mops",
-       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2897,36 +2897,36 @@
      "slug": "detergents",
      "name": "Detergents",
      "kind": "mainstream",
-     "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+     "gate": "A dose that cleans a real load, in the machine you actually have.",
      "branches": [
       {
        "slug": "front-load",
        "name": "Front-load",
-       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "top-load",
        "name": "Top-load",
-       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "gate": "A formula that rinses clean in a top loader, dosed per load.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "liquid",
        "name": "Liquid",
-       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "gate": "A liquid that dissolves in cold water, with a cap that measures.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "bars",
        "name": "Bars",
-       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "gate": "A bar that shifts collar grime without shredding the fabric.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
        "slug": "fabric-care",
        "name": "Fabric care",
-       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "gate": "A conditioner or starch that softens without coating the weave.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -2947,7 +2947,7 @@
       {
        "slug": "bars",
        "name": "Bars",
-       "gate": "The dose and the number of washes the pack yields are stated.",
+       "gate": "A bar that shifts collar grime without shredding the fabric.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       },
       {
