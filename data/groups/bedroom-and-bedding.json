@@ -234,7 +234,7 @@
         }
        ],
        "brand": "FOVERA",
-       "name": "Bed Wedge Pillow",
+       "name": "Bed Wedge Pillow, 18 x 17.5 x 11 inch",
        "price": 1649,
        "store": "Amazon",
        "rating": 4.2,
@@ -340,12 +340,12 @@
         }
        ],
        "brand": "Wakefit",
-       "name": "ShapeSense Ortho Classic Mattress",
+       "name": "ShapeSense Ortho Classic Mattress, 5 inch king",
        "price": 12969,
        "store": "Flipkart",
        "rating": 4.4,
        "ratings": 162872,
-       "url": "https://www.flipkart.com/wakefit-shapesense-orthopedic-classic-memory-foam-5-inch-king-high-resilience-hr-mattress/p/itm45f85a4eb4fbd",
+       "url": "https://www.flipkart.com/wakefit-shapesense-orthopedic-classic-memory-foam-5-inch-king-high-resilience-hr-mattress/p/itm45f85a4eb4fbd?pid=BEMFGWE3EAKYZY8T",
        "image": "photos/p6/mattress-shapesense-ortho.jpg",
        "proof": "Memory foam over a grooved seven-zone layer on firm base foam, medium firm, 100-night trial, 10-year warranty",
        "what": "A 5-inch king memory-foam mattress: a layer of Wakefit's memory foam over a grooved seven-zone pressure layer, on a firm support-foam base, in a removable knitted cover.",
@@ -376,24 +376,29 @@
          "v": "Firm"
         },
         {
+         "k": "Size",
+         "v": "6 inch, queen 75 x 60 inch"
+        },
+        {
          "k": "Warranty",
          "v": "10 years"
         }
        ],
        "brand": "SleepyCat",
-       "name": "Hybrid Latex Mattress",
-       "store": "SleepyCat",
-       "rating": 4.77,
-       "ratings": 3074,
-       "url": "https://sleepycat.in/products/latex-mattress",
+       "name": "Hybrid Latex Mattress, 6 inch queen",
+       "price": 17499,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 6176,
+       "url": "https://www.flipkart.com/sleepycat-hybrid-latex-mattress-back-pain-relief-comfort-6-inch-double-foam/p/itm5548ff33fd328?pid=BEMGD6NGMN3YXX7K",
        "image": "photos/p2/mattress-latex-1.jpg",
-       "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
-       "what": "A firm 6-inch mattress with a perforated natural latex layer over memory foam and a five-zone support base.",
-       "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
-       "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch.",
+       "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, 10-year warranty, 100-night trial",
+       "what": "A firm 6-inch queen mattress, 75 by 60 inches, with a perforated natural latex layer over memory foam and a five-zone support base.",
+       "does": "The latex pushes back, so you turn over and get up easily instead of wallowing, and it sleeps cooler than foam alone. The perforations run through the latex so air moves rather than sitting under you, and you get 100 nights to send it back.",
+       "beat": "Queen at 17,499; a double is 14,599 and a king 20,399 on the same listing, so a cheaper figure you see for this mattress is a smaller bed. It won on support you can feel, latex on top for push-back and foam under it so you never get the deep sink. Know that it is firm rather than a soft hotel bed, and that heavy sleepers should take the 8-inch.",
        "checked": "2026-12-28",
-       "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here. The maker's page sells this mattress in Single, Double, Queen and King and the listing does not pin a size, so no price is shown here: a number for a size nobody can identify is worse than none. SleepyCat's store would not load for me today, so I could not pin a size and read it.",
-       "ratingsNote": "on SleepyCat's own store"
+       "evidenceNote": "The price is the six-inch queen, pinned by product id so the page opens on that size. The rating and count are the Flipkart listing's for the whole family of sizes, not the queen's own, and the card says so on the rating line. The ladder was read off the same listing the same day: double 14,599, queen 17,499, king 20,399, with no six-inch single carrying a price. SleepyCat's own store sells this mattress in Single, Double, Queen and King but would not load for me and names no size in its URL, which is why the card sits on the marketplace listing. The photograph is the maker's in-context shot, cropped to 4:5; the SleepyCat label on the mattress is photographed in the scene, not added.",
+       "ratingsNote": "across sizes on Flipkart"
       },
       {
        "images": [
@@ -418,12 +423,12 @@
         }
        ],
        "brand": "Wakefit",
-       "name": "EcoLatex Classic Mattress",
+       "name": "EcoLatex Classic Mattress, 6 inch queen",
        "price": 18433,
        "store": "Flipkart",
        "rating": 4.3,
        "ratings": 8171,
-       "url": "https://www.flipkart.com/wakefit-ecolatex-classic-6-inch-single-latex-foam-mattress/p/itm1d237dc72a786",
+       "url": "https://www.flipkart.com/wakefit-ecolatex-classic-6-inch-single-latex-foam-mattress/p/itm1d237dc72a786?pid=BEMGF44TFKM4GDHR",
        "image": "photos/p6/mattress-ecolatex.jpg",
        "proof": "High-density natural latex over a support base, medium firm, 100-night trial, 10-year manufacturer warranty",
        "what": "A 6-inch queen latex mattress: a high-density natural latex layer over a support base, in a knitted cover.",
@@ -487,16 +492,16 @@
          "v": "1 year, conditional"
         },
         {
-         "k": "Sizes",
-         "v": "Queen 78 x 60, King 78 x 72 inch"
+         "k": "Size",
+         "v": "Queen 78 x 60 inch, 2 inch deep"
         }
        ],
        "brand": "Duroflex",
-       "name": "Memory Foam Topper",
+       "name": "Memory Foam Topper, 2 inch queen",
        "price": 6749,
        "store": "Amazon",
        "rating": 4.2,
-       "ratings": 1021,
+       "ratings": 1023,
        "url": "https://www.amazon.in/Duroflex-Mattress-Premium-Adaptive-Anti-Skid/dp/B0HLKTWPJC",
        "image": "photos/p6/topper-duroflex-memoryfoam.jpg",
        "proof": "2-inch adaptive memory foam in a knitted cover, anti-skid base and corner straps, 1-year conditional warranty",
@@ -573,12 +578,12 @@
         }
        ],
        "brand": "BSB HOME",
-       "name": "Sherpa Blanket for Heavy Winter",
+       "name": "Sherpa Blanket for Heavy Winter, double bed",
        "price": 1499,
        "store": "Flipkart",
        "rating": 4.2,
        "ratings": 1689,
-       "url": "https://www.flipkart.com/bsb-home-floral-double-sherpa-blanket-heavy-winter/p/itm940c183de5a92",
+       "url": "https://www.flipkart.com/bsb-home-floral-double-sherpa-blanket-heavy-winter/p/itm940c183de5a92?pid=BLAGHNZHUDMZ3ZHX",
        "image": "photos/p6/blanket-bsb-sherpa.jpg",
        "proof": "240 GSM fleece face over 260 GSM sherpa pile, polyester, double bed, bound edges",
        "what": "A double-bed sherpa blanket: a 240 GSM soft fleece face over a 260 GSM plush sherpa pile, bound at the edges, in a dark blue print.",
