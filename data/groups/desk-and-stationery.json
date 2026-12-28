@@ -6,28 +6,7 @@
    "name": "Notebooks and pens",
    "kind": "mainstream",
    "gate": "Paper that takes ink without bleeding, in a size you carry.",
-   "branches": [
-    {
-     "slug": "notebooks",
-     "name": "Notebooks",
-     "gate": ""
-    },
-    {
-     "slug": "pens",
-     "name": "Pens",
-     "gate": ""
-    },
-    {
-     "slug": "highlighters",
-     "name": "Highlighters",
-     "gate": ""
-    },
-    {
-     "slug": "planners",
-     "name": "Planners",
-     "gate": ""
-    }
-   ],
+   "branches": [],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
@@ -39,12 +18,16 @@
     {
      "slug": "study-lamps",
      "name": "Study lamps",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "The lamps here are unbranded and uncounted",
+     "empty": "Every study lamp on this shelf is a Rs 190 to Rs 460 USB lamp from a name nobody knows, rated 3.9 to 4.3 with no counts worth the word. A desk lamp is a real decision - flicker, colour temperature and a diffused beam matter for reading - and none of these state any of it. What would earn the place is a lamp with a stated CRI and a flicker-free claim from a brand with a real record, which in India means Wipro or Philips rather than a marketplace label."
     },
     {
      "slug": "monitor-light-bars",
      "name": "Monitor light bars",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Light bars here have no record at all",
+     "empty": "The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record."
     }
    ],
    "blurb": "2 branches, none answered yet. Each one states what gets in."
@@ -58,17 +41,95 @@
     {
      "slug": "chairs",
      "name": "Chairs",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Chairs are the furniture lane's card",
+     "empty": "A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture."
     },
     {
      "slug": "laptop-stands",
      "name": "Laptop stands",
-     "gate": ""
+     "gate": "Something that gets the screen to eye level without a new desk.",
+     "picks": [
+      {
+       "brand": "Portronics",
+       "name": "My Buddy K aluminium laptop stand, POR-421, adjustable height",
+       "price": 448,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 13894,
+       "url": "https://www.flipkart.com/portronics-por-421-my-buddy-k-aluminium-laptop-stand-adjustable-height-compatible-26-35-cm-laptops/p/itm720712e65384c",
+       "image": "photos/p6/stand-portronics-buddy-k-1.jpg",
+       "images": [
+        "photos/p6/stand-portronics-buddy-k-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Aluminium"
+        },
+        {
+         "k": "Fits",
+         "v": "Laptops 26-35 cm wide"
+        },
+        {
+         "k": "Height",
+         "v": "Adjustable, folds flat"
+        },
+        {
+         "k": "Weight",
+         "v": "About 700 g, so it travels"
+        }
+       ],
+       "proof": "4.3 from 13,894 ratings on the Flipkart listing that carries the Rs 448 price",
+       "what": "A folding aluminium laptop stand at Rs 448 that lifts the screen to eye level, so the laptop stops being a thing you bend your neck to look at.",
+       "does": "Raising the screen by 15 cm takes the neck out of the posture, and that is the whole job: eight hours a day at a laptop on a desk is eight hours of looking down. It folds flat, weighs about 700 g, so it goes in a bag and works from a cafe table as well as a desk. Aluminium does not flex under a heavy laptop the way the plastic stands at Rs 250 do.",
+       "beat": "It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; it is the cheapest ergonomic fix on this shelf.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Portronics",
+       "name": "My Buddy K9 Lite rotating metal laptop stand, POR-3260",
+       "price": 772,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 630,
+       "url": "https://www.flipkart.com/portronics-my-buddy-k9-lite-height-adjustable-360-rotating-metal-laptop-stand-por-3260-carbon-steel-rotatable-compatible-universal-laptops/p/itm62f09f435f4a2",
+       "image": "photos/p6/stand-portronics-k9-lite-1.jpg",
+       "images": [
+        "photos/p6/stand-portronics-k9-lite-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Carbon steel with a rotating base"
+        },
+        {
+         "k": "Rotation",
+         "v": "360 degrees on a turntable"
+        },
+        {
+         "k": "Height",
+         "v": "Adjustable"
+        },
+        {
+         "k": "Count",
+         "v": "630 ratings - smaller record than the K"
+        }
+       ],
+       "proof": "4.3 from 630 ratings on the Flipkart listing that carries the Rs 772 price",
+       "what": "The same lift as the My Buddy K, on a 360-degree turntable, at Rs 772, for a desk where two people look at the screen or you swing it to a second chair.",
+       "does": "The turntable is the difference: you can turn the laptop to show someone without lifting it, and swing it out of the way when you switch to paper. The steel base is heavier than the aluminium frame, so it stays put when you type on the laptop's own keyboard, and the height range is taller than the K's.",
+       "beat": "It costs Rs 324 more for a feature most people use a few times a week, and 630 ratings is a much thinner record than the K's 13,894. Steel is heavier, so it stays on the desk rather than going in a bag. Suits a shared desk or someone who shows their screen often; a solo worker with a fixed desk should take the cheaper K.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "monitor-arms",
      "name": "Monitor arms",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "An arm has to hold the weight it claims",
+     "empty": "A monitor arm is a clamp, a gas spring and a VESA plate, and the listing has to state the weight range and the VESA pattern or it will droop with a 27-inch panel. The arms here state neither, and the counts are in the tens. What would earn the place is an arm with a stated weight range, a VESA pattern and a real record."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
@@ -80,19 +141,11 @@
    "gate": "Something that holds the paper you keep, that you will open again.",
    "branches": [
     {
-     "slug": "folders",
-     "name": "Folders",
-     "gate": ""
-    },
-    {
-     "slug": "organisers",
-     "name": "Organisers",
-     "gate": ""
-    },
-    {
      "slug": "label-printers",
      "name": "Label printers",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Label printers are a real decision with no data here",
+     "empty": "Thermal against inkjet is a real question - thermal needs no ink but only prints on thermal labels, and a Brother or Casio label maker is the thing most homes actually want. The listings here are generic thermal printers with no counts. What would earn the place is a named label maker with a real record and a stated label cost."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
