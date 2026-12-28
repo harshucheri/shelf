@@ -1844,7 +1844,7 @@
     {
      "slug": "body-wash",
      "name": "Body wash",
-     "gate": "",
+     "gate": "A wash for the body that cleans without stripping, in a size that survives daily showers.",
      "picks": [
       {
        "brand": "Be Bodywise",
@@ -1888,7 +1888,7 @@
     {
      "slug": "body-lotion",
      "name": "Body lotion",
-     "gate": "",
+     "gate": "A moisturiser that keeps shins and arms from flaking through a Delhi winter, cheap enough to use by the litre.",
      "picks": [
       {
        "brand": "Be Bodywise",
@@ -1968,7 +1968,7 @@
     {
      "slug": "foot-care",
      "name": "Foot care",
-     "gate": "",
+     "gate": "Something that softens a cracked heel rather than perfuming it.",
      "picks": [
       {
        "brand": "Chemist at Play",
@@ -2012,7 +2012,7 @@
     {
      "slug": "intimate-wash",
      "name": "Intimate wash",
-     "gate": "",
+     "gate": "A wash for that skin that does not sting, with the pH stated rather than implied.",
      "picks": [
       {
        "brand": "i-feel",
