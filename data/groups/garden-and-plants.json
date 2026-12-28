@@ -5,7 +5,7 @@
    "slug": "fertilizers",
    "name": "Fertilizers",
    "kind": "mainstream",
-   "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+   "gate": "A synthesised feed must print its NPK ratio and the card must carry that ratio with the net weight; no ratio means no card. An organic amendment must print what it is made from and how much to use, and may not claim a nutrient figure the bag does not print. Net weight in the title on both branches.",
    "branches": [
     {
      "slug": "straight",
