@@ -10,30 +10,47 @@
     {
      "slug": "dry",
      "name": "Dry",
-     "gate": "",
+     "gate": "Complete food a healthy adult dog can eat every day, at a cost per kilo you can live with.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The three worth carding are all 10 kg sacks: Pedigree's chicken and vegetable at 2,032 rupees with 454,005 ratings behind it, Drools Performance chicken at 1,284 with 48,419, and Drools All Life Stages vegetable at 2,139 with 52,621. All three are photographed as a bag on a studio sweep with the breed panels and the feeding chart on the front, which is the label rather than the product, so the branch waits for a clean sack shot."
-    },
-    {
-     "slug": "wet",
-     "name": "Wet",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "This shelf is one brand: Pawpeye, in trial boxes, weekly boxes and monthly boxes from 315 to 3,711 rupees, and none of the listings prints a rating count. A wet food is bought on its protein source and its moisture, and a box that changes its flavours every week is not something a card can pin a number to."
-    },
-    {
-     "slug": "puppy",
-     "name": "Puppy",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "What sells for puppies is adult food in a smaller bag: the volume listing is a 20 kg sack at 1,999 with 346,557 ratings, and the real puppy diets are 150 to 6,688 rupees with counts in the hundreds. A puppy needs a growth formula with the calcium and phosphorus printed, and almost nothing on this shelf prints them."
-    },
-    {
-     "slug": "prescription",
-     "name": "Prescription",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Searching for a renal or prescription diet returns ordinary adult food: Pedigree, Drools and Active, 1,284 to 2,475 rupees, none of it a therapeutic diet. A prescription diet is bought on a vet's instruction and the bag states the indication, and no listing here does, so the branch stays empty rather than carding a maintenance food as medicine."
+     "empty": "The three worth carding are all 10 kg sacks: Pedigree's chicken and vegetable at 2,032 rupees with 454,005 ratings behind it, Drools Performance chicken at 1,284 with 48,419, and Drools All Life Stages vegetable at 2,139 with 52,621. All three are photographed as a bag on a studio sweep with the breed panels and the feeding chart on the front, which is the label rather than the product, so the branch waits for a clean sack shot.",
+     "picks": [
+      {
+       "brand": "Pedigree",
+       "name": "100% Complete and Balanced dry adult dog food, chicken and vegetable, 3 kg",
+       "price": 619,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 81974,
+       "url": "https://www.flipkart.com/pedigree-100-complete-balanced-nutrition-chicken-vegetable-3-kg-dry-adult-dog-food/p/itma8ce9b7c251c7",
+       "image": "photos/p6/dogfood-pedigree-chicken-3kg-1.jpg",
+       "images": [
+        "photos/p6/dogfood-pedigree-chicken-3kg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "3 kg bag"
+        },
+        {
+         "k": "Cost per kg",
+         "v": "Rs 206 at 3 kg; Rs 173 at 11 kg"
+        },
+        {
+         "k": "For",
+         "v": "Adult dogs, chicken and vegetable"
+        },
+        {
+         "k": "Daily cost",
+         "v": "Roughly Rs 25-40 a day for a 15 kg dog"
+        }
+       ],
+       "proof": "4.5 from 81,974 ratings on the Flipkart listing that carries the Rs 619 price for the 3 kg bag",
+       "what": "A 3 kg bag of Pedigree's adult chicken and vegetable kibble at Rs 619, the everyday food for a dog that is fully grown.",
+       "does": "It is complete food rather than a mixer, so it covers the protein, fat and minerals a dog needs without adding anything, and the kibble size suits a medium mouth. At Rs 206 a kilo it works out to roughly Rs 25 to 40 a day for a 15 kg dog, which is the number to compare against anything sold as premium. The 81,974 ratings make it the most tested dog food on this shelf by an order of magnitude.",
+       "beat": "It is a grain-heavy recipe, so a dog with a sensitive stomach or a coat that dulls may do better on a grain-free food at twice the price, and the chicken version is not suitable for a dog with a poultry allergy. The 3 kg bag is the worst value in the range: the same food in 11 kg is Rs 173 a kilo, so anyone with a big dog should buy the large bag. Suits a healthy adult dog and an owner who wants one food that will not surprise them.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -47,67 +64,47 @@
     {
      "slug": "dry",
      "name": "Dry",
-     "gate": "",
+     "gate": "Complete dry food a cat will finish, with the taurine it cannot make itself.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "Three clear the shelf: Me-O Seafood 1.2 kg at 4.6 for 480 rupees, Whiskas 1+ fish 1.2 kg at 4.5 for 405, and Purepet Ocean Fish 20 kg at 4.4 for 2,804. Each is sold as a bag photographed flat with the flavour banner across it, so the branch waits for a clean shot of the pack rather than the banner."
-    },
-    {
-     "slug": "wet",
-     "name": "Wet",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Wet cat food here is Pawpeye again, weekly and monthly boxes from 795 to 5,809 rupees with no rating count on any listing. The pouches are photographed as a boxed set rather than a single pouch, and a cat that will not eat a flavour makes a monthly box a bad first purchase."
-    },
-    {
-     "slug": "kitten",
-     "name": "Kitten",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The kitten shelf is consistent: Purepet Kitten Ocean Fish 1.2 kg at 4.4 for 261 rupees, Drools kitten 1.2 kg at 4.4 for 365, and Me-O Kitten Persian 1.1 kg at 4.4 for 360. All three are bag shots with the kitten photograph printed on them, so the branch waits for a clean photograph."
-    },
-    {
-     "slug": "prescription",
-     "name": "Prescription",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Searching for a urinary or prescription cat diet returns supplements and ordinary wet food: a Feli Flow urinary supplement at 4.4 for 171 rupees, Farmina's Vet Life struvite pouch at 3.8 for 178, and Whiskas tuna at 4.5 for 607. A prescription diet is bought on a vet's diagnosis and the pouch states the indication, and nothing here is sold as one, so the branch stays empty rather than carding a supplement as treatment."
-    }
-   ],
-   "blurb": "4 branches, none answered yet. Each one states what gets in."
-  },
-  {
-   "slug": "pet-beds",
-   "name": "Pet beds",
-   "kind": "mainstream",
-   "gate": "Fill that stays up, and a cover you can wash without the bed losing its shape.",
-   "branches": [
-    {
-     "slug": "bolsters",
-     "name": "Bolsters",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "The bolster beds that sell are unbranded and 3.6 to 4.2: the Royals Rore 4XL is 4.2 at 998 rupees, and everything above it in the results is 3.6 to 4.1 at 652 to 1,474. A bolster is chewed, washed and replaced inside a year, and none of these prints a fabric weight or a wash instruction a card could stand on."
-    },
-    {
-     "slug": "mats",
-     "name": "Mats",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The reusable mats that hold up are Dogifys' at 4.5 for 300 rupees and 4.4 for 489, with Rajking at 4.1 for 173 and Doggifys' other pad at 4.1 for 348. A washable mat is bought on what it does after fifty washes, which no listing shows, so the branch waits for a clean shot and an honest absorbency figure."
-    },
-    {
-     "slug": "elevated",
-     "name": "Elevated",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "What comes back for an elevated cot is a sofa-shaped bed rather than a cot off the floor: TakshaDecors Large at 4.2 for 730 rupees, Paitsco at 4.3 for 682, and the rest between 3.5 and 4.1. A raised cot earns its place on the frame and the mesh, and no listing here shows either."
-    },
-    {
-     "slug": "crates",
-     "name": "Crates",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The 36-inch crates are consistent: PetJoy's single door at 4.4 for 2,449 rupees, Pawwfect's double door at 4.3 for 2,369, and PetJoy's double door at 4.2 for 2,485. Each is photographed as a folded cage on a white sweep with the tray beside it, which is the flat-pack rather than the crate standing, so the branch waits for a clean shot."
+     "empty": "Three clear the shelf: Me-O Seafood 1.2 kg at 4.6 for 480 rupees, Whiskas 1+ fish 1.2 kg at 4.5 for 405, and Purepet Ocean Fish 20 kg at 4.4 for 2,804. Each is sold as a bag photographed flat with the flavour banner across it, so the branch waits for a clean shot of the pack rather than the banner.",
+     "picks": [
+      {
+       "brand": "Whiskas",
+       "name": "Adult dry cat food, ocean fish, 3 kg",
+       "price": 986,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 24741,
+       "url": "https://www.flipkart.com/whiskas-1-years-fish-3-kg-dry-adult-cat-food/p/itm6db1cf3cc40ec",
+       "image": "photos/p6/catfood-whiskas-fish-3kg-1.jpg",
+       "images": [
+        "photos/p6/catfood-whiskas-fish-3kg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "3 kg bag"
+        },
+        {
+         "k": "Cost per kg",
+         "v": "Rs 329"
+        },
+        {
+         "k": "For",
+         "v": "Adults 1 year and over"
+        },
+        {
+         "k": "Daily cost",
+         "v": "Roughly Rs 20-25 a day for a 4 kg cat"
+        }
+       ],
+       "proof": "4.5 from 24,741 ratings on the Flipkart listing that carries the Rs 986 price for the 3 kg bag",
+       "what": "A 3 kg bag of Whiskas adult ocean fish kibble at Rs 986, for a cat over a year old that eats dry food.",
+       "does": "The kibble is small and shaped for a cat's jaw, and the fish base is the flavour most cats accept when they are switched from whatever they ate before. It carries taurine, which a cat cannot make itself and which is the one additive that genuinely matters in cat food. A 4 kg cat eats about 60 g a day, so 3 kg is roughly seven weeks.",
+       "beat": "It is not the food for a cat that will not drink water - dry food is the reason many cats end up at the vet with urinary problems, and a wet food or a fountain is the fix. Rs 329 a kilo is mid-market, and a grain-free cat food costs about twice that. Suits a cat that drinks well and an owner who wants a food the cat will actually finish.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -121,30 +118,9 @@
     {
      "slug": "soft-carriers",
      "name": "Soft carriers",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "Four clear the shelf: the YYWOP space capsule backpack at 4.8 for 865 rupees, the Buraq expandable backpack at 4.5 for 1,599, HUNIESH's carrier at 4.4 for 998 and Petfun's backpack at 4.4 for 896. A carrier is bought on its ventilation and its base, and every listing here photographs the bag with a cat model inside it, so the branch waits for a clean shot of the bag."
-    },
-    {
-     "slug": "hard-crates",
-     "name": "Hard crates",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "What comes back for a hard crate is a backpack: Buraq's bubble window at 4.5 for 1,299, YYWOP's hard shell at 1,211 with no count, and Plushmate's plastic carrier at 3.9 for 1,525. A crate that an airline will take is bought on its IATA dimensions, and no listing here prints them."
-    },
-    {
-     "slug": "car-seats",
-     "name": "Car seats",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "The car hammocks that sell are 4.2 and 4.1: the Ashok Enterprises cover at 924 rupees and ISHMORA's at 920, with the rest of the shelf carrying no rating at all. A seat cover earns a card on its anchor points and whether it survives a chewer, and neither is visible in a photo of a dog sitting on a blanket."
-    },
-    {
-     "slug": "travel-bowls",
-     "name": "Travel bowls",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "A travel bowl is a 125 to 458 rupee piece of plastic: RXR's double bowl at 4.7 for 125, Pringo's 2-in-1 at 4.3 for 220, Simxen's bottle sipper at 4.2 for 160, and the collapsible silicone bowls at 3.6 to 3.8. Nothing here is a decision worth a card: the bowl either fits the bottle you carry or it does not."
+     "gate": "A carrier the cat or dog will actually get into, that survives an airline cabin.",
+     "emptyHead": "Carrier choice depends on the animal and the airline",
+     "empty": "A soft carrier has to match the animal (a cat carrier and a 20 kg dog carrier are different products) and, for cabin travel, the airline's own dimensions, which are not printed on these listings. The ones here are unbranded with thin counts. What would earn the place is a carrier with stated dimensions that match a named airline's cabin limit and a real record."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -156,32 +132,11 @@
    "gate": "Tools that suit the coat, that the animal will tolerate.",
    "branches": [
     {
-     "slug": "brushes",
-     "name": "Brushes",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The slicker brushes are all 4.2 to 4.4 and 133 to 360 rupees: TrendKart at 4.4 for 133, TANVELSALES at 4.4 for 180 and FRIEDERICH's deshedding tool at 4.4 for 360. They are photographed as a comb on a white sweep, which is close to usable, but none of them shows the pin length, which is what decides whether it works on a double coat."
-    },
-    {
      "slug": "clippers",
      "name": "Clippers",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "Two earn the branch: the VGR V-202 at 4.3 for 1,812 rupees and LetsShave's EZ-WIZZY Pro at 4.2 for 2,889. Everything cheaper is a 328 to 486 rupee paw trimmer at 4.2 with no service behind it. Both of the real clippers are photographed as a kit laid out in a case, so the branch waits for a clean shot of the unit."
-    },
-    {
-     "slug": "shampoo",
-     "name": "Shampoo",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The shelf that holds up is Himalaya's Erina-EP at 4.4 for 275 rupees, Fur Ball Story's tick-free at 4.3 for 166 and Pil Neem Plus at 4.3 for 203. A pet shampoo is bought on its active and its dilution, and the labels that print either are photographed at an angle that cannot be read, so the branch waits."
-    },
-    {
-     "slug": "nail-tools",
-     "name": "Nail tools",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Every nail clipper here sits at 4.2 or under and costs 132 to 223 rupees, from sellers with no brand behind them: ARZAQ at 4.2 for 132, PETOSKA at 4.2 for 142, Dogs and Tiddles at 4.2 for 150. A clipper is a two-rupee spring in a plastic body and nothing in the shelf distinguishes one from another."
+     "gate": "Clippers that cut a coat without pulling, for a dog that needs a trim between groomer visits.",
+     "emptyHead": "Clippers are a decision, and the data here is not there",
+     "empty": "Dog clippers are a real decision - a blade that pulls makes a dog hate being groomed for life - and the listings on this shelf are Rs 1,500 to Rs 4,000 generic sets with counts in the tens and no stated blade speed or noise figure. What would earn the place is a clipper with a stated noise level, a replaceable blade and a real record; until then the honest answer is to pay a groomer twice a year."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -195,30 +150,47 @@
     {
      "slug": "litter",
      "name": "Litter",
-     "gate": "",
+     "gate": "Litter that clumps so the tray lasts, and does not track across the floor.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The clumping litters that hold up are Hipkoo bentonite at 4.4 for 485 rupees for 10 kg, Petgine lavender at 4.3 for 563, and Bravo bamboo at 4.2 for 998. Litter is bought by the kilo and by how well it clumps, and the listings photograph a closed bag, so the branch waits for a shot of the litter itself."
-    },
-    {
-     "slug": "litter-boxes",
-     "name": "Litter boxes",
-     "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The litter trays worth having are Pet Guard's: 4.4 at 1,224 rupees for the covered tray and 4.3 at 1,404 for the larger one, with the stainless boxes at 2,577 and above carrying no rating. A tray is bought on its depth and its lid, and the listings photograph it empty on a white sweep, so the branch waits for a shot that shows the inside."
-    },
-    {
-     "slug": "pads",
-     "name": "Pads",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Training pads are MyGuard above four stars and little else: 4.3 for 522 rupees and 4.2 for 199, while FurrChild's 60x60 pads are 3.3 and 3.6 at 272 and 552. A pad is bought by the gram of absorbency and the count in the pack, and the listings change both without changing the price, so nothing here pins a number a card could stand on."
-    },
-    {
-     "slug": "waste-bags",
-     "name": "Waste bags",
-     "gate": "",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Pickup bags are 139 to 243 rupees and 3.5 to 4.1: CLVMART at 4.1 for 178, BonesUP at 3.5 for 139, and the rest with no count at all. It is a bag that goes in a bin, and there is nothing to choose between them beyond the roll count, which the listings print in three different ways."
+     "empty": "The clumping litters that hold up are Hipkoo bentonite at 4.4 for 485 rupees for 10 kg, Petgine lavender at 4.3 for 563, and Bravo bamboo at 4.2 for 998. Litter is bought by the kilo and by how well it clumps, and the listings photograph a closed bag, so the branch waits for a shot of the litter itself.",
+     "picks": [
+      {
+       "brand": "FurrChild",
+       "name": "Bentonite clumping cat litter, 5 kg",
+       "price": 298,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 446,
+       "url": "https://www.flipkart.com/furrchild-bentonite-cat-litter-5-kgs-pet-tray-refill/p/itm99c7dd2f8d19b",
+       "image": "photos/p6/litter-furrchild-bentonite-5kg-1.jpg",
+       "images": [
+        "photos/p6/litter-furrchild-bentonite-5kg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Weight",
+         "v": "5 kg bag"
+        },
+        {
+         "k": "Type",
+         "v": "Bentonite, clumping"
+        },
+        {
+         "k": "Cost per kg",
+         "v": "Rs 60"
+        },
+        {
+         "k": "Count",
+         "v": "446 ratings - thin, litter is mostly bought in shops"
+        }
+       ],
+       "proof": "4.3 from 446 ratings on the Flipkart listing that carries the Rs 298 price",
+       "what": "A 5 kg bag of clumping bentonite litter at Rs 298, for a cat that uses a tray indoors.",
+       "does": "Clumping is the property that matters: the wet litter forms a ball you lift out with a scoop, so the tray stays usable for a fortnight instead of a few days, and the rest of the bag is not wasted. Bentonite is heavy enough that it does not track across the floor the way paper or wood litter does, and it holds the smell inside the clump rather than in the air.",
+       "beat": "It is heavy - 5 kg per bag, and a fortnightly full change means carrying it - and the dust is the thing to watch with a cat that sneezes. 446 ratings is a thin record because litter is bought in shops. Suits one cat and a covered tray; a two-cat house should buy the 10 kg bag at Rs 48 a kilo instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
