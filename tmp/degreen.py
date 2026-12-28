@@ -42,5 +42,12 @@ if bbox:
     m = int(min(w,h)*0.04)
     box = (max(0,bbox[0]-m), max(0,bbox[1]-m), min(w,bbox[2]+m), min(h,bbox[3]+m))
     out = out.crop(box)
-out.save(dst, quality=92)
-print('bg',bg,'bbox',bbox,'out',out.size)
+# place on a 4:5 white canvas (matches the card crop)
+CW, CH = 1200, 1500
+canvas = Image.new('RGB', (CW, CH), (255,255,255))
+ow, oh = out.size
+scale = min((CW*0.9)/ow, (CH*0.9)/oh)
+out2 = out.resize((max(1,int(ow*scale)), max(1,int(oh*scale))), Image.LANCZOS)
+canvas.paste(out2, ((CW-out2.size[0])//2, (CH-out2.size[1])//2))
+canvas.save(dst, quality=92)
+print('bg',bg,'bbox',bbox,'out',canvas.size)
