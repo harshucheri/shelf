@@ -27,22 +27,30 @@
     {
      "slug": "cotton-sateen",
      "name": "Cotton sateen",
-     "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot."
+     "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
+     "empty": "The sateen sheets on the marketplaces sit between 3.7 and 4.0 on a few hundred ratings each, and not one of them says which of the two things called sateen you are buying: a weave, or a polyester sheen with a satin finish. A sateen weave is worth paying for and nothing here proves it.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "linen",
      "name": "Linen",
-     "gate": "Real flax linen, washed soft, in a weight heavy enough to drape."
+     "gate": "Real flax linen, washed soft, in a weight heavy enough to drape.",
+     "empty": "Everything sold as linen is a cotton blend: the best of them is a 200 thread count cotton blend at 4.2 on about 350 ratings. Real flax linen costs several times that, and the listings do not state the weight of the cloth, which is the one number that decides whether a linen sheet lasts.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "bamboo-or-modal",
      "name": "Bamboo or modal",
-     "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio."
+     "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio.",
+     "empty": "No bamboo or modal bedsheet came up at all in the searches I ran. That is the state of the fibre here: it is used to justify a higher price on a blend, not sold as a sheet in its own right with the blend stated.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "hotel-weight",
      "name": "Hotel weight",
-     "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress."
+     "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
+     "empty": "The one king cotton sheet clearing the bar is a 300 thread count printed sheet at 734 with 2,487 ratings. It is a Jaipuri print, not the plain dense white a hotel uses, and the listing does not name the weave. This opens when a plain 300 thread count sheet clears and says how it is woven.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "floor": {
@@ -187,22 +195,30 @@
     {
      "slug": "lumbar-and-back",
      "name": "Lumbar and back",
-     "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails."
+     "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails.",
+     "empty": "The cushions that clear the bar are tailbone cut-outs, which do not support a lower back. The ones shaped for the lumbar curve are at 4.1, or 4.2 on 661 ratings. A back support is a foam wedge and a strap, so those two things are the whole product, and no listing publishes both.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "neck-and-travel",
      "name": "Neck and travel",
-     "gate": "The shape is given with dimensions, and the cover is removable and washable."
+     "gate": "The shape is given with dimensions, and the cover is removable and washable.",
+     "empty": "The best travel pillow I found is 4.3 on 335 ratings, and the ones with thousands of ratings sit at 4.0 or under. A travel pillow is bought once and used a few times a year, which is why the category is full of cheap U shapes that hold a head sideways.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "reading-wedge",
      "name": "Reading wedge",
-     "gate": ""
+     "gate": "A wedge that holds its angle on a bed, with foam dense enough not to bottom out and a cover that comes off.",
+     "empty": "The wedges that clear four stars are rated by 177 people, and the ones with 1,872 ratings sit at 4.1. A wedge is a block of foam in a cover, so the density and the cover are the entire product, and the listings give neither.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "seat-and-chair",
      "name": "Seat and chair",
-     "gate": ""
+     "gate": "A cushion that takes pressure off a tailbone or a hip on a hard chair, with foam that does not flatten in a month.",
+     "empty": "A coccyx cut-out is the one seat cushion that clears the bar, at 4.2 from 4,096, and it is a real help on a hard office chair. Every photograph of it I can find is a marketplace composite, so the card waits for the maker's own frame.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "floor": {
@@ -481,17 +497,23 @@
     {
      "slug": "duvet-covers",
      "name": "Duvet covers",
-     "gate": "100% cotton in a weave that breathes, cut to the mattress size."
+     "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
+     "empty": "Cotton duvet covers here are 4.2 to 4.3 on a few hundred ratings at most, and none of them names the weave. A duvet cover is a sheet with buttons on it: the weave is the whole difference between one that breathes and one that makes you sweat.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "quilts-and-comforters",
      "name": "Quilts and comforters",
-     "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy."
+     "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
+     "empty": "The comforters that clear four stars are poly cotton, at 78 and 772 ratings, and the one with the most ratings is the heavy-winter version at 4.0. An Indian winter comforter is a fill-weight question and none of these listings gives the fill in grams.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "blankets",
      "name": "Blankets",
-     "gate": "A fibre and weight that warm you without weight, in a size that covers the bed."
+     "gate": "A fibre and weight that warm you without weight, in a size that covers the bed.",
+     "empty": "The king blankets sold here are poly cotton AC blankets at 4.0 to 4.2 on a few dozen ratings. A blanket is a fibre and a weight, and at this price the fibre is the cheap one; this opens when a maker states the GSM and what the pile is.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
