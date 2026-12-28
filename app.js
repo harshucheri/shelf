@@ -30,8 +30,7 @@
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
-  const QUALITY_LINE = `Clears the floor first: above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced. Among those, the best product wins on what it is made of, how it performs and how long it lasts.`;
-  const barLine = () => QUALITY_LINE;
+  const barLine = () => `Clears the floor first: above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced. Among those, the best product wins on what it is made of, how it performs and how long it lasts.`;
 
   function setFoot() {
     const live = allCats().filter(isLive);
@@ -228,7 +227,7 @@
         ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
       <div class="p-section bar-block">
-        <p class="floor-note">Bar for this category: ${QUALITY_LINE}</p>
+        <p class="floor-note">Bar for this category: ${barLine()}</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
