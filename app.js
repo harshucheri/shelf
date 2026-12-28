@@ -225,7 +225,7 @@
         <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
         ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
         ${cards}
-        ${b.alt ? `<a class="alt" href="#/p/${esc(pickSlug(c, b))}"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
+        ${b.alt ? `<a class="alt" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
       </article>`;
     }).join('');
 
