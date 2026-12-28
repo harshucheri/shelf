@@ -222,44 +222,84 @@
      "slug": "memory-foam",
      "name": "Memory foam",
      "gate": "Memory foam over a support base, dense enough not to sag, in a medium feel most people sleep well on.",
-     "pick": {
-      "images": [
-       "photos/p2/mattress-foam-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Build",
-        "v": "AirGen memory foam"
-       },
-       {
-        "k": "Base",
-        "v": "High-density foam"
-       },
-       {
-        "k": "Warranty",
-        "v": "10 years"
-       }
-      ],
-      "brand": "SleepyCat",
-      "name": "Original Mattress",
-      "price": 6549,
-      "store": "SleepyCat",
-      "rating": 4.85,
-      "ratings": 8436,
-      "url": "https://sleepycat.in/products/original-mattress",
-      "image": "photos/p2/mattress-foam-1.jpg",
-      "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
-      "what": "A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.",
-      "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
-      "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor.",
-      "checked": "2026-12-28",
-      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
-      "ratingsNote": "on SleepyCat's own store"
-     },
      "more": [
       {
        "name": "SleepyCat Ultima memory foam",
        "why": "4.9 with 2,578 ratings, but Rs 13,299: the cooler 7-zone foam costs Rs 6,750 more"
+      }
+     ],
+     "picks": [
+      {
+       "images": [
+        "photos/p2/mattress-foam-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Build",
+         "v": "AirGen memory foam"
+        },
+        {
+         "k": "Base",
+         "v": "High-density foam"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        }
+       ],
+       "brand": "SleepyCat",
+       "name": "Original Mattress",
+       "price": 6549,
+       "store": "SleepyCat",
+       "rating": 4.85,
+       "ratings": 8436,
+       "url": "https://sleepycat.in/products/original-mattress",
+       "image": "photos/p2/mattress-foam-1.jpg",
+       "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
+       "what": "A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.",
+       "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
+       "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
+       "ratingsNote": "on SleepyCat's own store"
+      },
+      {
+       "images": [
+        "photos/p6/mattress-shapesense-ortho.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Build",
+         "v": "Memory foam over a 7-zone layer"
+        },
+        {
+         "k": "Base",
+         "v": "Firm support foam"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Size",
+         "v": "5 inch, king 72 x 72 inch"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "ShapeSense Ortho Classic Mattress",
+       "price": 12969,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 162872,
+       "url": "https://www.flipkart.com/wakefit-shapesense-orthopedic-classic-memory-foam-5-inch-king-high-resilience-hr-mattress/p/itm45f85a4eb4fbd",
+       "image": "photos/p6/mattress-shapesense-ortho.jpg",
+       "proof": "Memory foam over a grooved seven-zone layer on firm base foam, medium firm, 100-night trial, 10-year warranty",
+       "what": "A 5-inch king memory-foam mattress: a layer of Wakefit's memory foam over a grooved seven-zone pressure layer, on a firm support-foam base, in a removable knitted cover.",
+       "does": "The memory foam takes the shape of your hips and shoulders while the zoned layer under it pushes back harder where you are heavy and softer at the neck and legs, which is the whole argument for an orthopaedic mattress. The grooves run the length of that layer so air moves through the foam instead of the mattress holding heat, and the cover unzips for washing, which most mattresses at this price skip.",
+       "beat": "Ten years on the warranty and a 100-night trial, both Wakefit's own terms rather than a retailer's. The honest limit of a 5-inch build is that it is a mattress for one adult or a light couple; Wakefit itself points heavier sleepers to the 8-inch. It is made in India and finished plainly, which is what you want under a sheet.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating count is the Flipkart listing's across all of its sizes, not the king alone, and the card says so on the rating line. Wakefit sells the same mattress on its own site with the same 10-year warranty and the 100-night trial. The photograph is the maker's in-context shot, cropped to 4:5, not a white-ground render.",
+       "ratingsNote": "across sizes"
       }
      ]
     },
@@ -267,40 +307,80 @@
      "slug": "latex",
      "name": "Latex",
      "gate": "Real latex over a support layer, springy and cool, firm enough to hold your back straight.",
-     "pick": {
-      "images": [
-       "photos/p2/mattress-latex-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Build",
-        "v": "Pinhole latex over memory foam"
-       },
-       {
-        "k": "Feel",
-        "v": "Firm"
-       },
-       {
-        "k": "Warranty",
-        "v": "10 years"
-       }
-      ],
-      "brand": "SleepyCat",
-      "name": "Hybrid Latex Mattress",
-      "price": 10099,
-      "store": "SleepyCat",
-      "rating": 4.77,
-      "ratings": 3074,
-      "url": "https://sleepycat.in/products/latex-mattress",
-      "image": "photos/p2/mattress-latex-1.jpg",
-      "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
-      "what": "A firm 6-inch mattress with a perforated natural latex layer over memory foam and a five-zone support base.",
-      "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
-      "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch.",
-      "checked": "2026-12-28",
-      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
-      "ratingsNote": "on SleepyCat's own store"
-     }
+     "picks": [
+      {
+       "images": [
+        "photos/p2/mattress-latex-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Build",
+         "v": "Pinhole latex over memory foam"
+        },
+        {
+         "k": "Feel",
+         "v": "Firm"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        }
+       ],
+       "brand": "SleepyCat",
+       "name": "Hybrid Latex Mattress",
+       "price": 10099,
+       "store": "SleepyCat",
+       "rating": 4.77,
+       "ratings": 3074,
+       "url": "https://sleepycat.in/products/latex-mattress",
+       "image": "photos/p2/mattress-latex-1.jpg",
+       "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
+       "what": "A firm 6-inch mattress with a perforated natural latex layer over memory foam and a five-zone support base.",
+       "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
+       "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
+       "ratingsNote": "on SleepyCat's own store"
+      },
+      {
+       "images": [
+        "photos/p6/mattress-ecolatex.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Build",
+         "v": "Natural latex"
+        },
+        {
+         "k": "Base",
+         "v": "High-density support foam"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Size",
+         "v": "6 inch, queen 84 x 60 inch"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "EcoLatex Classic Mattress",
+       "price": 18433,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 8171,
+       "url": "https://www.flipkart.com/wakefit-ecolatex-classic-6-inch-single-latex-foam-mattress/p/itm1d237dc72a786",
+       "image": "photos/p6/mattress-ecolatex.jpg",
+       "proof": "High-density natural latex over a support base, medium firm, 100-night trial, 10-year manufacturer warranty",
+       "what": "A 6-inch queen latex mattress: a high-density natural latex layer over a support base, in a knitted cover.",
+       "does": "Latex pushes back instead of letting you sink into it the way memory foam does, so you sleep on it rather than in it, and it does not hold your body heat. The trade is a firmer feel under a hip or a shoulder than foam gives, and that is the point of it in a hot room.",
+       "beat": "Ten-year manufacturer warranty and the 100-night trial, both Wakefit's own. Latex costs more to make than foam, which is why this sits above the foam cards; Wakefit prices its thicker EcoLatex sizes around 17,846 on its own site, so the marketplace price is not a premium over the maker.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating count is the Flipkart listing's across all of its sizes, not the queen alone, and the card says so on the rating line. The maker's own store score on the same mattress is higher, and it is not used here. The photograph is the maker's in-context shot, cropped to 4:5, not a white-ground render.",
+       "ratingsNote": "across sizes"
+      }
+     ]
     },
     {
      "slug": "pocket-spring",
