@@ -305,12 +305,16 @@
     {
      "slug": "pocket-spring",
      "name": "Pocket spring",
-     "gate": "Individually pocketed springs in a count that carries your weight, wrapped in foam you cannot feel."
+     "gate": "Springs that share the load without a partner rolling into you.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A pocket spring mattress is the right answer for two people of different weights on one bed, because each spring takes its own load instead of the whole bed dipping together. The Indian shelf at this price is mostly bonnell springs described as pocket springs, and the listings that are genuinely pocketed either do not publish the coil count or do not have the owners to judge. It goes here when one publishes its coil count and has a real owner base behind it."
     },
     {
      "slug": "orthopaedic-firm",
      "name": "Orthopaedic firm",
-     "gate": "Support firm enough to keep your spine straight, in foam dense enough to stay firm."
+     "gate": "Firm enough to hold a heavier back, not just labelled orthopaedic.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "An orthopaedic firm mattress earns the name only if the foam holds its density after a year, and most listings use the word for anything with a dense top layer. The cards above are the ones with published construction; this branch is for the genuinely firm end of the range, and it stays open until one publishes its density and has owners past the first year."
     }
    ],
    "floor": {
