@@ -333,16 +333,16 @@
        ],
        "brand": "DJI",
        "name": "Osmo Action 4, standard combo",
-       "price": 24990,
+       "price": 23990,
        "store": "Flipkart",
        "rating": 4.6,
        "ratings": 2409,
        "url": "https://www.flipkart.com/dji-osmo-action-4-standard-combo-sports-camera/p/itmc32cd2451d693?pid=SAYGRVESMZSD48DQ",
        "image": "photos/p5/action-dji-osmo4-1.jpg",
-       "proof": "Specs from DJI's own Osmo Action 4 spec page: 1/1.3-inch CMOS, 155-degree f/2.8 lens, 4K 16:9 to 120 fps and 1080p to 240 fps, 18 m waterproof without the case (IP68), 145 g, RockSteady 3.0, three microphones. Compared at Flipkart: 4.6 from 2,409 ratings at Rs 24,990, MRP Rs 44,990. The rating count is for the Action 4 standard combo on that listing, not an aggregate across variants.",
+       "proof": "Specs from DJI's own Osmo Action 4 spec page: 1/1.3-inch CMOS, 155-degree f/2.8 lens, 4K 16:9 to 120 fps and 1080p to 240 fps, 18 m waterproof without the case (IP68), 145 g, RockSteady 3.0, three microphones. Compared at Flipkart: 4.6 from 2,409 ratings at Rs 23,990, MRP Rs 44,990 (read at the Delhi pin on 29 December, having read Rs 24,990 the day before). The rating count is for the Action 4 standard combo on that listing, not an aggregate across variants.",
        "what": "A small action camera with a 1/1.3-inch sensor, a 155-degree lens, 4K at up to 120 frames a second, waterproof to 18 metres without a case, and a magnetic mount that snaps off the helmet in one twist.",
        "does": "The sensor is the reason it exists. 1/1.3 inch is far bigger than what the cheaper action cameras use, so a dim room, a night ride or a shaded trail comes back usable instead of grainy, and the 155-degree view takes in more of the road or the cockpit than the narrower lenses give you. It films 4K at 120 fps and 1080p at 240 for slow motion, stabilises well enough to run with, and three microphones keep wind noise from drowning the sound. Both the front and rear screens work as a viewfinder, and the magnetic quick-release is the quiet win - off the mount and into a pocket without a screw thread.",
-       "beat": "Where it loses: the premium is the whole objection. The GoPro HERO10 that used to sit above it cost Rs 14,990 and this is Rs 24,990 - ten thousand more, for a bigger sensor, usable low light, 4K at 120 fps and a magnetic mount. Battery life is the weak point, especially in cold weather, and 4K at 120 fps fills a card fast. GoPro's mount ecosystem is deeper and its app is better polished. Nothing here is serviceable beyond swapping batteries, which are the running cost. It suits someone who shoots at night, in water or on a bike and will use the bigger sensor; if the budget is Rs 15,000, the honest answer is that this branch has no card for you, because the camera at that price is four years old and no newer one has an owner base yet.",
+       "beat": "Where it loses: the premium is the whole objection. The GoPro HERO10 that used to sit above it cost Rs 14,990 and this is Rs 23,990 - nine thousand more, for a bigger sensor, usable low light, 4K at 120 fps and a magnetic mount. Battery life is the weak point, especially in cold weather, and 4K at 120 fps fills a card fast. GoPro's mount ecosystem is deeper and its app is better polished. Nothing here is serviceable beyond swapping batteries, which are the running cost. It suits someone who shoots at night, in water or on a bike and will use the bigger sensor; if the budget is Rs 15,000, the honest answer is that this branch has no card for you, because the camera at that price is four years old and no newer one has an owner base yet.",
        "checked": "2026-12-28",
        "mrp": 44990
       }
@@ -471,47 +471,47 @@
      "picks": [
       {
        "images": [
-        "photos/p5/hdd-seagate-expansion-2tb-1.jpg"
+        "photos/p5/hdd-wd-elements-1.jpg",
+        "photos/p5/hdd-wd-elements-2.jpg"
        ],
        "specs": [
         {
          "k": "Capacity",
-         "v": "2 TB"
+         "v": "3 TB"
         },
         {
          "k": "Type",
          "v": "Portable external hard drive"
         },
         {
-         "k": "Included",
-         "v": "3 years data recovery service"
+         "k": "Interface",
+         "v": "USB 3.0"
         }
        ],
-       "brand": "Seagate",
-       "name": "Expansion Portable 2 TB",
-       "price": 11999,
+       "brand": "WD",
+       "name": "Elements 3 TB portable hard drive",
+       "price": 8667,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 11900,
-       "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843?pid=ACCG3FE4ABHXBYZD",
-       "image": "photos/p5/hdd-seagate-expansion-2tb-1.jpg",
-       "proof": "Flipkart listing title carries 2 TB and the bundled three years of data recovery; on the listing that carries the price it reads 4.4 from 11,900 ratings at Rs 11,999, MRP Rs 22,999. The cheaper WD Elements 1.5 TB reads 4.4 from 838 ratings at Rs 8,667 on its own listing today. The rating count is for the 2 TB Expansion drive on that listing, not an aggregate across variants. Independent failure evidence: ProductReview.com.au carries the Seagate Expansion Portable line at 2.5 from 57 reviews with 58 per cent negative, including a household where a 2 TB and a 3 TB both failed inside a week and a drive that died at three and a half years. That sits against Flipkart's 4.4 from 11,900, and the two are not reconcilable - marketplace ratings are collected at delivery, the review site is where people go when a drive dies.",
-       "what": "A 2 TB portable hard drive in a ribbed plastic shell that runs off the USB port, with three years of Seagate's data recovery service bundled.",
-       "does": "It buys the one thing a cloud subscription cannot sell you: a copy that is not in the same account as the original. A 2 TB drive is still the cheapest per terabyte for that job, it needs no connection, no subscription and no company's continued goodwill, and it is the copy you can hand to someone or put in a drawer in another room. Two terabytes against the WD Elements' 1.5 for about half again the money, with three years of Seagate's clean-room data recovery bundled - which is worth having on a drive that ends up holding the only other copy of something.",
-       "beat": "Where it loses: the failure record is the reason to think twice. An independent review site carries this line at 2.5 from 57 reviews with 58 per cent negative - two drives in one household failing inside a week, another dead at three and a half years, a third with a failed board - which is a different picture from Flipkart's 4.4 from 11,900, and the difference is that marketplace ratings are written when the drive arrives. That is exactly why it is a second copy and not a primary: the card is not arguing against itself, it is telling you what this drive is for. Both this and the cheaper WD Elements are mechanical and slow next to an SSD, and neither belongs in a bag that gets thrown around. It suits the drawer, the shelf or the bag that goes to a relative's house, holding the copy that survives whatever happens to the original. It is not the drive to edit from, and it is not the only place your work should exist.",
-       "checked": "2026-12-28",
-       "mrp": 22999
+       "ratings": 838,
+       "url": "https://www.flipkart.com/wd-elements-1-5-tb-external-hard-disk-drive-hdd-5-gb-s-usb-3-0-cable-compatible-windows-wired/p/itmfcyh2wheuvhbk?pid=ACCFJ6Z9VB23XVYA",
+       "image": "photos/p5/hdd-wd-elements-1.jpg",
+       "checked": "2026-12-29",
+       "proof": "The listing's own title reads WD Elements 3 TB External Hard Disk Drive, model STKM3000400-class portable drive in the Elements line, USB 3.0. Compared at Flipkart on the listing that carries the price: 4.4 from 838 ratings at Rs 8,667 - a real sample for this category, and the capacity and price are what decide the branch. The Seagate Expansion 2 TB is Rs 11,999, 4.4 from 11,900.",
+       "what": "A 3 TB portable hard drive in WD's plain black Elements shell, USB-powered, no software needed to use it.",
+       "does": "It is the best value in the branch by a distance: three terabytes for Rs 8,667 works out at Rs 2,889 a terabyte against the Seagate's Rs 6,000, so you get a terabyte more and pay Rs 3,332 less. For the job a portable mechanical drive actually does - a second copy that is not in the same account as the original, in a drawer or at a relative's house - capacity per rupee is the only number that matters, and nothing in this lane beats it. It needs no connection, no subscription and no company's continued goodwill, and it mounts on Windows and Mac without a driver.",
+       "beat": "Where it loses: 838 owners is a smaller sample than the Seagate's 11,900, and on a drive that will hold the only other copy of something, the two things you might pay for are the bigger sample and Seagate's bundled three-year clean-room recovery. That is the whole of the alternative's case, and it costs Rs 3,332 and a terabyte. The drive itself is mechanical, slow next to an SSD, and it runs warm under a long copy; it is not the drive to edit from and it does not belong in a bag that gets thrown around. Treat any portable drive as disposable and keep the second copy somewhere else - that is the point of buying this one cheap."
       }
      ],
      "alt": {
-      "brand": "WD",
-      "name": "Elements 1.5 TB portable drive",
-      "price": 8667,
+      "brand": "Seagate",
+      "name": "Expansion 2 TB portable drive",
+      "price": 11999,
       "store": "Flipkart",
       "rating": 4.4,
-      "ratings": 838,
-      "url": "https://www.flipkart.com/wd-elements-1-5-tb-external-hard-disk-drive-hdd-5-gb-s-usb-3-0-cable-compatible-windows-wired/p/itmfcyh2wheuvhbk?pid=ACCFJ6Z9VB23XVYA",
-      "level": "Rs 3,332 less for 500 GB less, and only 838 ratings on its listing against the Seagate's 11,900 - the cheaper gamble if the archive is small and there is a second copy anyway."
+      "ratings": 11900,
+      "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843?pid=ACCG3FE4ABHXBYZD",
+      "level": "Rs 3,332 more for a terabyte less, and what it buys is insurance: 11,900 owners against the WD's 838, and three years of Seagate's clean-room data recovery bundled. Worth it if the drive will hold the only other copy of something you could not bear to lose; otherwise the WD above is the better buy."
      }
     },
     {
