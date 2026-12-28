@@ -1311,8 +1311,96 @@
     },
     {
      "slug": "colour",
-     "name": "Colour",
-     "gate": ""
+     "name": "Hair colour",
+     "gate": "A colour you can apply yourself at home, that covers grey or holds a shade without wrecking the hair you have.",
+     "picks": [
+      {
+       "brand": "Bigen",
+       "name": "B-102 Brown Black men's beard colour, 40 g colour plus 40 g developer",
+       "price": 459,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 22171,
+       "url": "https://www.flipkart.com/bigen-b-102-brown-black/p/itm2cb5a7d6cd7be",
+       "image": "photos/p2/colour-bigen-b102-1.jpg",
+       "images": [
+        "photos/p2/colour-bigen-b102-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "40 g colour tube plus 40 g developer tube"
+        },
+        {
+         "k": "Form",
+         "v": "Non-drip cream, mix the two tubes"
+        },
+        {
+         "k": "Ammonia",
+         "v": "No"
+        },
+        {
+         "k": "Shade",
+         "v": "B-102 Brown Black"
+        },
+        {
+         "k": "Tool",
+         "v": "Comb applicator in the pack"
+        },
+        {
+         "k": "Listing note",
+         "v": "Flipkart sells it as the 40 g variant, pack of 1, MRP Rs 499 - the same MRP the 80 g box carries on Nykaa"
+        }
+       ],
+       "proof": "4.1 from 22,171 ratings on the Flipkart listing that carries the Rs 459 price",
+       "what": "A no-ammonia cream colour in two tubes with a comb applicator, sold for beard and hair grey coverage rather than for changing your shade.",
+       "does": "The cream is thick enough not to run, which is what makes it usable on a beard you are doing yourself in front of a mirror, and the comb gets it down to the skin between short hairs. Brown Black reads as natural rather than flat black, so a first grey patch does not announce itself. No ammonia means the smell is mild enough to sit through at home. Two 40 g tubes mix one-to-one, which is several beard applications to a pack.",
+       "beat": "The pack is small for the money: reviewers on the listing say the quantity is less and call it over-priced for what arrives, so a full beard needs a second pack on the shelf. At Rs 459 a pack it is the dearer way to cover grey than a Garnier box, and it is slower to apply because you work it in with the comb rather than brushing a cream on. If you want to shift your shade rather than cover grey, this is the wrong product. Suits someone touching up a beard or sideburns every few weeks and willing to pay for no drip, no ammonia and a shade that does not look dyed.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Garnier",
+       "name": "Color Naturals Ultra 6.62 Cranberry Red cream hair colour, 55 ml + 50 g",
+       "price": 266,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 60043,
+       "url": "https://www.flipkart.com/garnier-color-naturals-ultra-shade-6-62-cranberry-red-55ml-50g-red/p/itm33a791ff31cc6",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "Developer 50 ml + colourant 50 g + conditioner 5 ml"
+        },
+        {
+         "k": "Form",
+         "v": "Cream, mix equal parts"
+        },
+        {
+         "k": "Ammonia",
+         "v": "Yes, this one is not ammonia-free"
+        },
+        {
+         "k": "Time",
+         "v": "30 minutes"
+        },
+        {
+         "k": "Shade",
+         "v": "6.62 Cranberry Red"
+        },
+        {
+         "k": "Price per 100 ml",
+         "v": "Rs 484"
+        }
+       ],
+       "proof": "4.2 from 60,043 ratings on the Flipkart listing that carries the Rs 266 price",
+       "what": "A two-part permanent cream colour, one application to a box, in a red shade from the widest-selling colour range in the country.",
+       "does": "Mixes one-to-one, goes on with a brush in about ten minutes and sits for thirty, and the pack includes a conditioner sachet that does most of the work of leaving the hair feel normal afterwards. The red is deep rather than bright, and on Indian hair without bleaching it lands close to a warm auburn. Cheap enough that a mistake is not expensive to grow out.",
+       "beat": "Red is the fastest-fading family of shades, so expect visible dulling in three to four weeks and a root line you will want to touch up every four to five, which is about Rs 3,000 a year to keep it looking deliberate. This shade has ammonia in it, so it is the harsher of the two cards here on scalp and on hair that is already dry, and one box covers short hair only. Suits someone who wants an actual shade change and will keep up the touch-ups, not someone covering a few grey hairs.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "styling",
