@@ -2847,7 +2847,39 @@
        "slug": "kettles",
        "name": "Kettles",
        "gate": "A steel body, a concealed element and a cut-off that works.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
+       "pick": {
+        "images": [
+         "photos/p2/kettle-1.jpg",
+         "photos/p2/kettle-2.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Inner body",
+          "v": "304 stainless steel"
+         },
+         {
+          "k": "Capacity",
+          "v": "1.2 litres"
+         },
+         {
+          "k": "Power",
+          "v": "1250 W"
+         }
+        ],
+        "brand": "Havells",
+        "name": "Aqua Plus 1.2 L Electric Kettle",
+        "price": 1832,
+        "store": "Flipkart",
+        "rating": 4.5,
+        "ratings": 2142,
+        "url": "https://www.flipkart.com/havells-aqua-plus-1500w-electric-kettle/p/itm57a612dde7db1",
+        "image": "photos/p2/kettle-1.jpg",
+        "proof": "SS304 inner body, double wall, 1.2 L, 1250 W, auto shut-off, boil-dry protection, 2-year warranty",
+        "what": "A 1.2-litre electric kettle with a stainless steel interior and a double wall that stays cool on the outside.",
+        "does": "It boils two or three cups in a couple of minutes with no plastic touching the water, and it switches itself off when it is done.",
+        "beat": "It beat the cheaper kettles on what touches your water: a 304 stainless interior behind a cool outer wall, boil-dry protection and a two-year warranty. Know that the cord is short at about 40 to 45 cm, and 1.2 litres is two or three cups, so chai for four means two boils."
+       }
       },
       {
        "slug": "induction-cooktops",
@@ -2862,7 +2894,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
+     "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "storage-and-bottles",
