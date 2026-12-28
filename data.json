@@ -1,11 +1,11 @@
 {
  "built": "28 Dec 2026",
  "bar": {
-  "intro": "Two tests, and which one leads depends on what you are buying. Everyday things have to clear the same two numbers: above 4.2, and at least 1,000 ratings, on the listing that carries the price. Expensive things are chosen on the machine first, with the numbers read as a check rather than a gate.",
+  "intro": "The pick is the best product in the category, judged on what it is made of, how it performs and how long it lasts. That holds everywhere: skincare, appliances, kitchen, anything. Price does not decide, and neither does popularity. Ratings are a sanity check, not a gate.",
   "floor": {
    "rating": 4.2,
    "count": 1000,
-   "note": "everyday products, in every everyday category, on the listing that carries the price"
+   "note": "the listing that carries the price supplies both numbers"
   },
   "disqualify": [
    "A rating count borrowed from a different size, colour or pack. The count has to belong to the listing you are sent to.",

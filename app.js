@@ -30,10 +30,8 @@
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
-  const QUALITY_LINE = 'Chosen on the machine first: what it does, what it costs to run, and whether it can be serviced here. The rating and its count are read as a check, not a gate.';
-  const barLine = (c) => (c && c.kind === 'premium')
-    ? QUALITY_LINE
-    : `Every pick here sits above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced`;
+  const QUALITY_LINE = 'Chosen on the product first: what it is made of, how it performs and how long it lasts. The rating and its count are read as a check, not a gate, and a thin count is said to be thin.';
+  const barLine = () => QUALITY_LINE;
 
   function setFoot() {
     const live = allCats().filter(isLive);
@@ -229,7 +227,7 @@
         ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
       <div class="p-section bar-block">
-        <p class="floor-note">Bar for this category: ${c.kind === 'premium' ? QUALITY_LINE : `above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.`}</p>
+        <p class="floor-note">Bar for this category: ${QUALITY_LINE}</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
@@ -249,11 +247,11 @@
   function barPage() {
     renderRail(null); renderChips(null);
     const b = DATA.bar;
-    const floorCard = `<div class="bar-card"><span class="label">The floor, everyday products</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at exactly 4.2, or at 980 ratings, does not go in, and no branch is filled by rounding up.</p></div>`;
-    const qualityCard = `<div class="bar-card"><span class="label">Where quality decides</span><div class="bar-figure">the machine first<small>mattresses, large appliances, phones, laptops, TVs, cameras, purifiers</small></div><p>In the expensive categories the pick is decided on what the machine does: filtration grade, capacity for the room, running and filter cost, noise, build and whether it can be serviced here. A thin rating count is said to be thin rather than used to exclude a better machine. A genuinely bad rating record still keeps a product out.</p></div>`;
+    const floorCard = `<div class="bar-card"><span class="label">The test, every category</span><div class="bar-figure">the best one<small>judged on what it is made of, how it performs and how long it lasts</small></div><p>Every branch gets the best product in it that I can find and check, whether that is a Rs 300 jar or a Rs 40,000 machine. Price never decides. A cheaper product is not picked for being cheaper and an expensive one is not picked for being expensive.</p></div>`;
+    const checkCard = `<div class="bar-card"><span class="label">The numbers, as a check</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>with ${count(b.floor.count)}+ ratings, on the listing that carries the price</small></div><p>Ratings are the sanity check, not the gate. A product with a genuinely poor record does not go in, and a count borrowed from another size, colour or pack never counts. Where the buyers are few, the row says the evidence is thin rather than hiding it, and where the evidence is a published test rather than buyers, the row says that instead.</p></div>`;
     view.innerHTML = `<div class="page fade narrow">
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
-      <div class="bar-cards">${floorCard}${qualityCard}</div>
+      <div class="bar-cards">${floorCard}${checkCard}</div>
       ${b.popular ? `<div class="p-section"><h2>The pick, after the numbers</h2><p>${esc(b.popular)}</p></div>` : ''}
       <div class="p-section"><h2>What disqualifies a listing</h2><ul class="bar-list">${b.disqualify.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
       ${b.photos ? `<div class="p-section"><h2>The photographs</h2><p>${esc(b.photos)}</p></div>` : ''}
