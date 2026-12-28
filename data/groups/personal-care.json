@@ -305,7 +305,7 @@
        "proof": "4.4 with 15,480 ratings on the Flipkart listing that carries the price, Rs 418 for two 100 g tubes",
        "what": "A fluoride toothpaste for sensitive teeth, sold as a two-tube pack of 100 g each.",
        "does": "It is the paste you keep using rather than the one you reach for when it hurts: the pack claims daily sensitivity protection alongside strong teeth and healthy gums, so it covers the everyday job instead of only the flare-up.",
-       "beat": "It has the deepest review base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.",
+       "beat": "It has the deepest rating base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.",
        "checked": "2026-12-28"
       }
      ]
@@ -517,7 +517,7 @@
        "proof": "4.5 with 61,559 ratings on the Flipkart listing that carries the price, Rs 429 for three 250 ml bottles",
        "what": "The original antiseptic mouthwash in three 250 ml bottles. It is a rinse for gums and breath, not a replacement for flossing.",
        "does": "It kills the bacteria that cause gum inflammation and morning breath, and it reaches between teeth where a brush does not. Used twice a day for thirty seconds it does what the label says.",
-       "beat": "It wins on evidence and on the review base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
+       "beat": "It wins on evidence and on the rating base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
        "checked": "2026-12-28"
       }
      ]
@@ -595,7 +595,7 @@
        "proof": "4.2 with 1,002 ratings on the Flipkart listing that carries the price, Rs 1,779; SKU 33440 and the 200 ml tank confirmed on the maker's page at agarolifestyle.com",
        "what": "A cordless water flosser with a 200 ml tank, four cleaning modes and a rechargeable body, SKU 33440.",
        "does": "It reaches the gaps floss misses and does a full session on one fill, and the IPX7 body can go in the shower.",
-       "beat": "It is the only water flosser on Flipkart with a four-figure review count, 4.2 with 1,002 ratings at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
+       "beat": "It is the only water flosser on Flipkart with a four-figure rating count, 4.2 with 1,002 ratings at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
        "checked": "2026-12-28"
       }
      ]
@@ -972,7 +972,7 @@
      "slug": "acne-treatment",
      "name": "Acne treatment",
      "gate": "Something that treats the spot, not just the skin around it.",
-     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
+     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with rating counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the ratings to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
      "emptyHead": "Acne treatment is a pharmacy product, not a shelf pick"
     },
     {
@@ -1842,7 +1842,8 @@
        "what": "A salicylic acid body wash: a sulphate-free cleansing gel with 1% salicylic acid, sold in a 250 ml pump, meant for the back, shoulders and chest where a face cleanser does not reach. The maker adds chamomile extract and pentavitin for soothing and moisture.",
        "does": "It is the one body wash in this branch whose label states an active at a percentage you can read, and 1% salicylic is a sensible strength for a wash rather than a treatment. As a daily shower gel for someone with bumpy upper arms, a congested back or oily shoulders it does the job a plain gel does, plus a mild keratolytic effect, and the 46,601 ratings at 4.2 say people keep buying it.",
        "beat": "What it cannot do is what the marketing implies. Salicylic acid needs contact time to unclog a pore, and a wash is on your skin for thirty seconds before it goes down the drain, so treat the body-acne claim as a mild help and not a treatment - a leave-on spray or a benzoyl peroxide wash is the thing for actual back acne. The 95.33% bacteria figure is the brand's own, from its own testing, and no independent source repeats it. Suits someone who wants a better everyday gel, not someone treating acne.",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "checked": "2026-12-29"
       }
      ]
     },

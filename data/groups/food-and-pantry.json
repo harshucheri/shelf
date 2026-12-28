@@ -107,7 +107,7 @@
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
      "gate": "",
-     "empty": "Single-origin Indian honey is sold by small producers and reviewed in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-reviewed single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened."
+     "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened."
     },
     {
      "slug": "everyday-blended",
@@ -153,7 +153,7 @@
      "slug": "infused",
      "name": "Infused",
      "gate": "",
-     "empty": "Infused honey is sold in small jars with small review counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
+     "empty": "Infused honey is sold in small jars with small rating counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
      "emptyHead": "Nothing worth a card yet"
     }
    ],
@@ -204,7 +204,7 @@
        "proof": "4.3 with 17,401 ratings on the Flipkart listing that carries the price, Rs 508 for 350 ml",
        "what": "Extra virgin coconut oil, cold pressed and unrefined, in a 350 ml jar. The same oil does the cooking, the skin and the hair.",
        "does": "Cold pressing keeps the coconut taste and the lauric acid that heat and solvent refining take out, so it behaves like coconut oil should - solid below about 24 degrees, liquid above, and it smells of coconut rather than of nothing.",
-       "beat": "It wins on being genuinely unrefined and on the review base behind it: 17,401 ratings at 4.3, and a jar that is extra virgin rather than 'pure' refined coconut oil. Where it loses is smoke point - unrefined oil smokes lower than refined, so it is not the fat for a hot deep fry - and the price per litre is roughly double a refined coconut oil. Cost to own: about Rs 500 a jar, and a household using it daily goes through three or four a year. Suits south Indian cooking, skin and hair; for deep frying, a refined oil is the right tool.",
+       "beat": "It wins on being genuinely unrefined and on the rating base behind it: 17,401 ratings at 4.3, and a jar that is extra virgin rather than 'pure' refined coconut oil. Where it loses is smoke point - unrefined oil smokes lower than refined, so it is not the fat for a hot deep fry - and the price per litre is roughly double a refined coconut oil. Cost to own: about Rs 500 a jar, and a household using it daily goes through three or four a year. Suits south Indian cooking, skin and hair; for deep frying, a refined oil is the right tool.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -244,7 +244,7 @@
        "proof": "4.4 with 1,05,973 ratings on the Flipkart listing that carries the price, Rs 712 for 4 litres",
        "what": "A refined blend of rice bran and soyabean oil in four one-litre pouches. Rice bran carries oryzanol and a good fatty acid profile; blending it with soyabean brings the cost down.",
        "does": "It is a neutral, high-smoke-point oil for everyday Indian cooking - frying, tadka, baking - at about Rs 178 a litre. The blend is the point: rice bran alone is expensive, and soyabean alone is thin.",
-       "beat": "It wins on price and on the review base: 1,05,973 ratings at 4.4, and cheaper per litre than any cold-pressed oil here. Where it loses is on processing - refining strips the minor compounds a cold-pressed oil keeps - and it is a blend, so you cannot say what the ratio is from the pack. Cost to own: four litres lasts a family about a month, roughly Rs 8,500 a year, and there is nothing else to buy. Suits everyday frying and baking; for a finishing oil or a cold-pressed cooking fat, take the coconut oil in this category.",
+       "beat": "It wins on price and on the rating base: 1,05,973 ratings at 4.4, and cheaper per litre than any cold-pressed oil here. Where it loses is on processing - refining strips the minor compounds a cold-pressed oil keeps - and it is a blend, so you cannot say what the ratio is from the pack. Cost to own: four litres lasts a family about a month, roughly Rs 8,500 a year, and there is nothing else to buy. Suits everyday frying and baking; for a finishing oil or a cold-pressed cooking fat, take the coconut oil in this category.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -410,7 +410,7 @@
        "proof": "4.2 with 1,06,307 ratings on the Flipkart listing that carries the price, Rs 1,199 for 1 kg",
        "what": "Raw Californian almonds in a one-kilo pouch, from a brand that sells nuts and nothing else.",
        "does": "The same nut as the Happilo pouch: raw, whole, unsalted. It is here because the two are close enough that the choice comes down to the pack date on the bag you are sent, not to the brand.",
-       "beat": "It wins on being a specialist - Farmley's whole business is nuts and dried fruit, and the pack states its sourcing - and at Rs 1,199 it is close enough in price to the leader that freshness decides. Where it loses is exactly that: Rs 107 more per kilo and a smaller review base, so if you are buying blind the volume of the Happilo pouch is the safer bet. Cost to own is the same, roughly Rs 6,500 a year at a handful a day. Suits someone who buys from a brand they can ask about; otherwise take the Happilo.",
+       "beat": "It wins on being a specialist - Farmley's whole business is nuts and dried fruit, and the pack states its sourcing - and at Rs 1,199 it is close enough in price to the leader that freshness decides. Where it loses is exactly that: Rs 107 more per kilo and a smaller rating base, so if you are buying blind the volume of the Happilo pouch is the safer bet. Cost to own is the same, roughly Rs 6,500 a year at a handful a day. Suits someone who buys from a brand they can ask about; otherwise take the Happilo.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -530,7 +530,7 @@
        "proof": "4.3 with 1,072 ratings on the Flipkart listing that carries the price, Rs 698 for three 200 g pouches",
        "what": "Three 200 g pouches - a nut and dried fruit trail mix, a berry mix and a seed mix - sold as one box. It is the desk-drawer version of a trail mix rather than a single blend.",
        "does": "It gives you the three things people actually snack on separately, in portioned pouches, without the salt and oil of a roasted mix. The seed pouch is the useful one: pumpkin and sunflower seeds are the cheapest protein and magnesium in the nut aisle.",
-       "beat": "It wins on being unsalted and portioned, and on having the only trail mix in the branch with a real review base over a thousand at 4.3. Where it loses is price per gram against buying one nut in bulk, and the berry mix is the weakest of the three - dried fruit is mostly sugar. Cost to own: Rs 698 for 600 g, roughly Rs 116 per 100 g, and a box lasts a month at a pouch a week. Suits a desk or a gym bag; a household that eats nuts daily should buy a kilo of almonds instead.",
+       "beat": "It wins on being unsalted and portioned, and on having the only trail mix in the branch with a real rating base over a thousand at 4.3. Where it loses is price per gram against buying one nut in bulk, and the berry mix is the weakest of the three - dried fruit is mostly sugar. Cost to own: Rs 698 for 600 g, roughly Rs 116 per 100 g, and a box lasts a month at a pouch a week. Suits a desk or a gym bag; a household that eats nuts daily should buy a kilo of almonds instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       },
@@ -563,7 +563,7 @@
        "proof": "4.2 with 11,349 ratings on the Flipkart listing that carries the price, Rs 305 for 180 g",
        "what": "A pouch of dried berries and fruit - cranberry, blueberry, mango and the like - sold as a snack mix rather than a trail mix with nuts.",
        "does": "It is the sweet half of a trail mix on its own, and it is the one thing here that a child will eat without being asked. Dried fruit also carries fibre and potassium that a biscuit does not.",
-       "beat": "It wins on the review base - 11,349 ratings at 4.2, far more than the mixed pouch - and on being fruit rather than a nut mix, which suits someone who does not like nuts. Where it loses is sugar: dried fruit is concentrated sugar even with no sugar added, and at Rs 169 per 100 g it is the most expensive thing per gram in this category. Cost to own: Rs 305 a pouch, and a household goes through one a week or two. Suits a lunchbox or a sweet craving; for protein, the trail mix above or plain almonds do the job better.",
+       "beat": "It wins on the rating base - 11,349 ratings at 4.2, far more than the mixed pouch - and on being fruit rather than a nut mix, which suits someone who does not like nuts. Where it loses is sugar: dried fruit is concentrated sugar even with no sugar added, and at Rs 169 per 100 g it is the most expensive thing per gram in this category. Cost to own: Rs 305 a pouch, and a household goes through one a week or two. Suits a lunchbox or a sweet craving; for protein, the trail mix above or plain almonds do the job better.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -612,7 +612,7 @@
        "proof": "4.4 with 1,214 ratings on the Flipkart listing that carries the price, Rs 239 for 500 g",
        "what": "Whole cumin seed in a 500 g jar, the jeera that goes into a tadka and into raita.",
        "does": "Whole seed keeps its oil until you crush or heat it, which is why it tastes of more than the powder. The jar matters: cumin goes dusty and tasteless in a paper packet within months.",
-       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its review count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
+       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its rating count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -652,7 +652,7 @@
        "proof": "4.4 with 1,012 ratings on the Flipkart listing that carries the price, Rs 80 for 200 g",
        "what": "Ground coriander in a 200 g pouch, from Tata's spice line, with no added colour on the label.",
        "does": "It is the base note of most Indian gravies, and a fresh ground coriander smells citrusy rather than dusty. Buying it in a small pack is the point: ground spice loses its oils within a few months of opening.",
-       "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and its review count is modest. Cost to own: Rs 80 for 200 g, replaced every three to four months, so about Rs 300 a year. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
+       "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and its rating count is modest. Cost to own: Rs 80 for 200 g, replaced every three to four months, so about Rs 300 a year. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -662,14 +662,14 @@
      "slug": "blends",
      "name": "Blends",
      "gate": "",
-     "empty": "The blends on Flipkart are sold in small packs and reviewed in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin review counts. A blend is also the wrong thing to buy on a thin review base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
+     "empty": "The blends on Flipkart are sold in small packs and rated in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin rating counts. A blend is also the wrong thing to buy on a thin rating base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "organic",
      "name": "Organic",
      "gate": "",
-     "empty": "The organic spices here all have thin review counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has reviewed in numbers.",
+     "empty": "The organic spices here all have thin rating counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has rated in numbers.",
      "emptyHead": "Nothing worth a card yet"
     }
    ],
@@ -715,7 +715,7 @@
        "proof": "4.5 with 1,48,514 ratings on the Flipkart listing that carries the price, Rs 719 for 1 kg",
        "what": "A one-kilo vacuum pack of Tata Tea Gold, the Assam CTC blend most Indian kitchens boil with milk and sugar. The pack carries the leaf grade and the vacuum seal that keeps it from going flat.",
        "does": "It makes a strong, malty cup that stands up to milk and to boiling, which is the test for an everyday chai tea. The vacuum pack is the part that matters more than the brand: tea loses its aroma to air faster than almost anything else in the kitchen.",
-       "beat": "It wins on the score and on the review base - 4.5 with 1,48,514 ratings is the highest-scoring tea on the site with a real count, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: a kilo is roughly two months in a tea-drinking household, about Rs 4,300 a year. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
+       "beat": "It wins on the score and on the rating base - 4.5 with 1,48,514 ratings is the highest-scoring tea on the site with a real count, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: a kilo is roughly two months in a tea-drinking household, about Rs 4,300 a year. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
       }
@@ -988,15 +988,15 @@
      "picks": [
       {
        "brand": "Toffee Coffee Roasters",
-       "name": "Brazil Speciality instant coffee, 100 g jar",
-       "price": 308,
+       "name": "Colombia and Brazil Speciality instant coffee, pack of 2 x 100 g",
+       "price": 820,
        "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 1451,
+       "rating": 4.2,
+       "ratings": 177,
        "url": "https://www.flipkart.com/toffee-coffee-roasters-brazil-speciality-instant-100-arabica-ready-seconds/p/itma33973fcd0bae?pid=CFEHYXVP7ECFXTKE",
-       "image": "photos/p9/coffee-toffee-brazil.jpg",
+       "image": "photos/p9/coffee-toffee-brazil-colombia.jpg",
        "images": [
-        "photos/p9/coffee-toffee-brazil.jpg"
+        "photos/p9/coffee-toffee-brazil-colombia.jpg"
        ],
        "specs": [
         {
@@ -1005,22 +1005,24 @@
         },
         {
          "k": "Origin",
-         "v": "Brazil, single origin"
+         "v": "Colombia and Brazil, one jar of each"
         },
         {
          "k": "Pack",
-         "v": "100 g glass jar"
+         "v": "2 x 100 g jars, 200 g in all"
         },
         {
          "k": "Price",
-         "v": "Rs 308, about Rs 6 a cup at 2 g"
+         "v": "Rs 820, about Rs 410 per 100 g, about Rs 8 a cup at 2 g"
         }
        ],
-       "proof": "4.3 from 1,451 ratings read on the Flipkart listing itself, Rs 308 against a Rs 400 MRP, for the 100 g jar",
-       "what": "A 100 g jar of freeze-dried instant made from Brazilian arabica by Toffee Coffee Roasters, a Bangalore roaster that sells single-estate beans alongside it. Spoon, stir, done - no grinder, no filter, no machine.",
-       "does": "It is the cheapest cup in this branch by a distance: Rs 308 for 100 g against Rs 591 for the Rage jar and Rs 619 for Sleepy Owl, and it comes from a roaster rather than a flavour house, so the coffee underneath the convenience is a real lot rather than a blend bulked out with robusta. The Brazil profile is chocolate and nuts, which is the safe end of coffee and the right one for milk.",
-       "beat": "What it gives up is everything that makes a bean worth buying: no crema, no aroma off a grind, and none of the fruit or acidity a freshly roasted single estate has. It is a good instant, not a substitute for the whole-bean cards above. Buy it if you want a proper roaster's coffee at a desk with a kettle.",
-       "ratingsNote": "on Flipkart"
+       "proof": "4.2 from 177 ratings read on the Flipkart listing itself, Rs 820 against a Rs 1,050 MRP, for the two-jar pack of 2 x 100 g, about Rs 410 per 100 g",
+       "what": "A two-jar pack of freeze-dried instant coffee from Toffee Coffee Roasters, a Bangalore roaster: one 100 g jar of Colombian arabica and one of Brazilian. Spoon, stir, done - no grinder, no filter, no machine. The two jars let you taste the difference the origin makes, and the Brazilian is the one for milk.",
+       "does": "It is the cheapest instant in this branch per 100 g: Rs 410 against Rs 591 for the Rage jar and Rs 619 for Sleepy Owl, and it comes from a roaster rather than a flavour house, so the coffee underneath the convenience is a real lot rather than a blend bulked out with robusta. The Brazil jar is chocolate and nuts, the safe end of coffee and the right one for milk; the Colombia jar is the brighter of the two and better black.",
+       "beat": "What it gives up is everything that makes a bean worth buying: no crema, no aroma off a grind, and none of the fruit or acidity a freshly roasted single estate has. It is a good instant, not a substitute for the whole-bean cards above. Know what it is not: sold one jar at a time. This pid only sells the pair, so the entry price is Rs 820 for 200 g rather than Rs 410 for the one jar you might have wanted, and at two grams a cup that is a hundred cups before you are through. Buy it if you want a proper roaster's coffee at a desk with a kettle and you will drink both jars.",
+       "ratingsNote": "on Flipkart",
+       "checked": "2026-12-29",
+       "evidenceNote": "What is in it, from the Flipkart listing and the roaster's own page: the listing is titled Colombia & Brazil Speciality Coffee, Buy 1 Get 1, 100% arabica, pack of 2, and it sells two sizes, 2 x 100 g at Rs 820 (Rs 410 per 100 g, against an MRP of Rs 1,050) and 2 x 50 g at Rs 688; the roaster's own product page lists the same thing as Brazil & Colombia Speciality Instant Coffee, Pack of 2. Both jars are freeze-dried instant, one Colombian and one Brazilian. The brand is Toffee Coffee Roasters, a Bangalore roaster that sells single-estate beans alongside its instant. On independent evidence: no lab test or published tasting of this instant that I could find, so the card rests on the listing's buyer record, 4.2 from 177 ratings, and on the roaster's own description of the lots. The card changed on 29 December 2026 because the listing did: it used to sell a single 100 g Brazil jar at Rs 308 and now sells only the pair, so the card describes the pair at the pair's price and says plainly that one jar is not on offer. The photograph is the roaster's own pack shot of both jars. Conclusion: it is the cheapest instant here per 100 g and it earns its place on that, and it is not good for anyone who wants one jar, a light pack to carry, or coffee with the aroma of a fresh grind."
       },
       {
        "brand": "Rage Coffee",
@@ -1056,7 +1058,8 @@
        "what": "Freeze-dried arabica instant with orange flavouring, in a glass jar, from a Delhi brand that sells flavoured instant as its main line. The label states 100 g and the jar is the one shown.",
        "does": "What it does that the Toffee jar cannot: the orange is a real flavour rather than a hint, and over ice with cold milk it stays bright instead of turning artificial. That is the whole case for it, and it is a good one if iced coffee is what you actually drink.",
        "beat": "The gap is the problem. At Rs 591 for 100 g it is about Rs 12 a cup against Rs 6 for the Toffee jar - double the money for the same weight - and the difference buys flavouring, not better coffee; the bean underneath is a plain arabica. It is a one-note jar too: the orange dominates, so it does not work black and it is not the one to buy if you want to taste the coffee. Worth it only when the orange is the thing you are buying.",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "checked": "2026-12-29"
       }
      ],
      "note": "Sleepy Owl's Original instant (4.2 from 1,618, Rs 549) is the card that belongs here; every published frame of that jar carries a marketing overlay.",

@@ -57,7 +57,7 @@
        "proof": "4.3 from 12,682 ratings on the Flipkart listing that carries the Rs 1,149 price; the 186 TC and 100% cotton are the listing's own stated specs",
        "what": "A 186 thread count cotton double bedsheet with two pillow covers at Rs 1,149, the everyday sheet rather than the hotel one.",
        "does": "The number on the label that matters is not thread count on its own, it is thread count with the fibre: 186 TC in 100% cotton is a plain percale weave, which is what makes a sheet feel crisp and breathe in a Delhi summer rather than lie clammy. Higher counts in cheap cotton are usually finer yarns woven tighter, which feels smoother for a month and then pills where the feet rub. This one is priced so that a second set is not a decision.",
-       "beat": "It is a printed sheet, so the pattern is the point and it will look dated before it wears out, and a flat sheet needs tucking where a fitted one does not. At Rs 1,149 it is three times the unbranded Rs 400 sheets that dominate this shelf, and those carry ratings of 3.6 to 4.1 from a handful of reviews, which is not a record. Suits someone who wants a sheet that survives ten washes and does not want to think about thread counts again.",
+       "beat": "It is a printed sheet, so the pattern is the point and it will look dated before it wears out, and a flat sheet needs tucking where a fitted one does not. At Rs 1,149 it is three times the unbranded Rs 400 sheets that dominate this shelf, and those carry ratings of 3.6 to 4.1 from a handful of ratings, which is not a record. Suits someone who wants a sheet that survives ten washes and does not want to think about thread counts again.",
        "checked": "2026-12-29"
       }
      ]
@@ -67,7 +67,7 @@
      "name": "Cotton sateen",
      "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
      "empty": "Sateen is a weave, not a thread count: the yarns float over four and under one, which is what gives the sheen and the slippery feel. The sateen listings on this shelf are unbranded sellers at 3.9 or below, or branded-looking ones with counts in the low teens - Cotton Bolls at 4.3 from 12 ratings, LivSpacey at 3.9. What would earn the place is a sateen sheet that states both the weave and the fibre from a brand with a real count, because a sateen in polyester is the thing that makes people think they hate sateen.",
-     "emptyHead": "Sateen here is unbranded or unreviewed"
+     "emptyHead": "Sateen here is unbranded or unrated"
     },
     {
      "slug": "linen",
@@ -258,7 +258,7 @@
    "floor": {
     "rating": 4.4,
     "count": 300,
-    "note": "single models collect fewer reviews than the category"
+    "note": "single models collect fewer ratings than the category"
    },
    "blurb": "1 of 5 branches answered. Each branch states what gets in."
   },
