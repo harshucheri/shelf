@@ -221,11 +221,11 @@
      "slug": "induction-cooktops",
      "name": "Induction cooktops",
      "gate": "Power that holds at low settings, with a surface that takes a hot pan.",
-     "empty": "Every cooktop that sells in volume sits at the bar or under it: Prestige 2000 W at 4.2 with 11,492 ratings and Rs 2,599, Prestige 2200 W at 4.2 with 15,552, Lifelong 1800 W at 4.1 with 21,007, V-Guard 2000 W at 4.0 with 7,066. The only ones above 4.2 have almost nobody behind them (Havells 2000 W infrared at 4.3 with 133, Prestige 2300 W at 4.5 with 49). This category is bought on price, so nothing here has both a good record and a crowd.",
+     "empty": "Every cooktop that sells in volume is rated 4.2 or lower: Prestige 2000 W at 4.2 with 11,492 ratings and Rs 2,599, Prestige 2200 W at 4.2 with 15,552, Lifelong 1800 W at 4.1 with 21,007, V-Guard 2000 W at 4.0 with 7,066. The only ones above 4.2 have almost nobody behind them (Havells 2000 W infrared at 4.3 with 133, Prestige 2300 W at 4.5 with 49). This category is bought on price, so nothing here has both a good record and a crowd.",
      "more": [
       {
        "name": "Prestige 2000 W induction cooktop",
-       "why": "4.2 with 11,492 ratings at Rs 2,599: at the bar, and the bar is above 4.2"
+       "why": "4.2 with 11,492 ratings at Rs 2,599: a good count, the rating is a shade low"
       },
       {
        "name": "Havells 2000 W infrared cooktop",
@@ -287,7 +287,7 @@
      "slug": "steel-bottles",
      "name": "Steel bottles",
      "gate": "Stainless steel, food grade, double-walled so it insulates, with a lid that seals. The grade is named where the brand publishes it.",
-     "empty": "The Milton Aura 1000 clears the rating bar: 4.3 from 6,640 buyers at Rs 988, in stock. No clean photograph of it exists: Milton, Flipkart and Nykaa publish it beside its printed retail box, pasted into a desk scene under a printed banner, or as marketing graphics with callouts. A frame of the bottle alone would fill this branch."
+     "empty": "The Milton Aura 1000 is rated 4.3 from 6,640 buyers at Rs 988, in stock. No clean photograph of it exists: Milton, Flipkart and Nykaa publish it beside its printed retail box, pasted into a desk scene under a printed banner, or as marketing graphics with callouts. A frame of the bottle alone would fill this branch."
     },
     {
      "slug": "plastic-bottles",

@@ -240,13 +240,13 @@
      "slug": "kits",
      "name": "Kits",
      "gate": "",
-     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, under the line, and the better-scored ones are far under the count: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. Nothing here clears both, so the branch stays empty rather than recommending a box whose contents nobody can check."
+     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, too low to recommend, and the better-scored ones have far thinner counts: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. Nothing here is worth a card, so the branch stays empty rather than recommending a box whose contents nobody can check."
     },
     {
      "slug": "bandages",
      "name": "Bandages",
      "gate": "",
-     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, under the line, and the better-scored rolls are under the count floor: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. Nothing clears both, and the branch stays empty."
+     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, too low to recommend, and the better-scored rolls are on a small count: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. Nothing here is worth a card, and the branch stays empty."
     },
     {
      "slug": "antiseptics",
@@ -612,7 +612,7 @@
        "proof": "4.2 with 48,707 ratings on the Flipkart listing that carries the price, Rs 300",
        "what": "A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.",
        "does": "It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.",
-       "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946, under the line. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
+       "beat": "It is the only thermometer in the branch with both a real review base and a score this high - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946, too low to recommend. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
        "checked": "2026-12-28"
       }
      ]
