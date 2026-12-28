@@ -81,8 +81,48 @@
      "slug": "ipad",
      "name": "iPad",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The iPad 9th generation is rated 4.6 from 56,728 ratings on Flipkart at Rs 32,199, and the 10th generation 4.6 from 18,498. The 9th gen is the one worth a card; it is waiting on a clean frame and a price read on the day."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/tablet-ipad-9-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Screen",
+         "v": "10.2-inch Retina, 2160x1620"
+        },
+        {
+         "k": "Chip",
+         "v": "A13 Bionic"
+        },
+        {
+         "k": "Storage",
+         "v": "64 GB"
+        },
+        {
+         "k": "Port",
+         "v": "Lightning"
+        },
+        {
+         "k": "Pencil",
+         "v": "Apple Pencil (1st gen)"
+        }
+       ],
+       "brand": "Apple",
+       "name": "iPad (9th generation), 64 GB, Wi-Fi",
+       "price": 32199,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 56728,
+       "url": "https://www.flipkart.com/apple-ipad-9th-gen-64-gb-rom-10-2-inch-wi-fi-only-a13-bionic-chip-space-grey/p/itmd7d2c4840fa04",
+       "image": "photos/p5/tablet-ipad-9-1.jpg",
+       "proof": "10.2-inch Retina at 2160x1620, A13 Bionic, 64 GB, Lightning port, 3.5 mm headphone jack, works with the first-generation Apple Pencil. Compared at Flipkart (4.6 from 56,728 ratings, Rs 32,199).",
+       "what": "A 10.2-inch tablet with Apple's A13 chip, a Lightning port, a headphone jack and support for the first-generation Apple Pencil.",
+       "does": "It is the cheapest way into an iPad that still gets years of updates, and the things that make an iPad useful are all here: the app library, a screen that stays readable in daylight, battery that lasts a week of evenings, and resale value that holds. For reading, notes, video and schoolwork it does the same job as a tablet costing twice as much, and 4.6 from 56,728 ratings is the largest record in the tablet branch.",
+       "beat": "Where it loses: the design is from 2021 - Lightning instead of USB-C, so you carry a second cable; the screen is not laminated, so there is a visible gap under the glass and the Pencil taps louder than it should; and the A13 will not run the newer on-device Apple Intelligence features. 64 GB fills fast if you keep video offline, so budget for iCloud or buy the 256 GB. Cost to own is low: no consumable, and an iPad of this generation typically holds most of its value for three years. It suits reading, notes, streaming and a first tablet for a child; if you want to draw seriously or use it as a laptop, the Air or a USB-C model is the step up.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "android",
@@ -98,7 +138,7 @@
      "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own."
     }
    ],
-   "blurb": "3 branches, none answered yet. iPad and Android both have a model worth a card."
+   "blurb": "3 branches, one answered. The iPad branch carries a pick; Android has a model waiting on its frame."
   },
   {
    "slug": "tvs",
