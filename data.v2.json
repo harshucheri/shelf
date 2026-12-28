@@ -2813,7 +2813,37 @@
        "slug": "pressure-cookers",
        "name": "Pressure cookers",
        "gate": "A body thick enough to hold pressure safely, with a certified valve and a real warranty.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/cooker-hawkins-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "3 litres"
+         },
+         {
+          "k": "Base",
+          "v": "3.25 mm aluminium"
+         },
+         {
+          "k": "Guarantee",
+          "v": "5 years"
+         }
+        ],
+        "brand": "Hawkins",
+        "name": "Classic Tall CL3T 3 L",
+        "price": 1401,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 4376,
+        "url": "https://www.flipkart.com/hawkins-classic-tall-cl3t-3-l-inner-lid-pressure-cooker/p/itmdf06df2cd1f34",
+        "image": "photos/p2/cooker-hawkins-1.jpg",
+        "proof": "3.25 mm base, pure virgin aluminium, mirror polished, inner lid with a safety lid that will not open under pressure, improved pressure regulator, 5-year guarantee",
+        "what": "A 3-litre aluminium pressure cooker with an inner lid, a 3.25 mm base and a five-year guarantee.",
+        "does": "It takes a dal or rice for three or four people from cold to done in a few minutes on a low flame, and the inner lid lifts off as one piece instead of unscrewing.",
+        "beat": "What the cheaper cookers do not give you is metal: 3.25 mm of virgin aluminium that spreads the heat instead of scorching one spot, mirror polished inside and out, with Hawkins' five-year guarantee behind it. Know that it is aluminium, so it is not dishwasher safe and it will not go on an induction ring."
+       }
       },
       {
        "slug": "bakeware",
@@ -2822,7 +2852,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
+     "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "small-appliances",
