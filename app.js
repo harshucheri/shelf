@@ -23,6 +23,11 @@
   const picksOf = (c) => c.branches.filter((b) => listPicks(b).length);
   const isLive = (c) => picksOf(c).length > 0;
   const branchCount = () => DATA.groups.reduce((n, g) => n + g.categories.reduce((m, c) => m + c.branches.length, 0), 0);
+  const prettyDate = (iso) => {
+    const d = new Date(iso + 'T00:00:00');
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
 
@@ -218,6 +223,7 @@
         <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
         ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
         <p class="floor-note">Bar for this category: above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
+        ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
         <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
