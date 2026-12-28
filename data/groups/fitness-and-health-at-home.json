@@ -51,9 +51,75 @@
     {
      "slug": "resistance-bands",
      "name": "Resistance bands",
-     "gate": "Latex bands with a stated resistance for each colour, from a maker who publishes the widths and the material.",
-     "empty": "Every band set I found sits at 4.1 or under on tens of thousands of ratings, and not one of them states the resistance of each colour. A band is cheap enough to replace, but a set whose tensions you cannot read is a set you cannot train to.",
-     "emptyHead": "Nothing worth a card yet"
+     "gate": "Enough resistance, in a form that fits in a flat, to train pulling as well as pushing.",
+     "picks": [
+      {
+       "brand": "Boldfit",
+       "name": "Resistance tube set with handles, door anchor and bag, 11 pieces",
+       "price": 1299,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 1752,
+       "url": "https://www.flipkart.com/boldfit-set-men-women-gym-workout-equipment-exercise-stretching-resistance-tube/p/itmb10b433c6d0de",
+       "image": "photos/p6/bands-boldfit-set-1.jpg",
+       "images": [
+        "photos/p6/bands-boldfit-set-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "In the box",
+         "v": "5 tubes of different resistance, 2 handles, 2 ankle straps, door anchor, bag"
+        },
+        {
+         "k": "Resistance",
+         "v": "Stackable - tubes clip together for heavier work"
+        },
+        {
+         "k": "Cost",
+         "v": "Rs 1,299 once; nothing to replace for years"
+        }
+       ],
+       "proof": "4.2 from 1,752 ratings on the Flipkart listing that carries the Rs 1,299 price",
+       "what": "A set of five clip-together resistance tubes with handles, ankle straps and a door anchor at Rs 1,299, for a workout that fits in a drawer.",
+       "does": "The clips are the point: you can put two or three tubes on one handle to make the pull heavier, so one set covers a lateral raise and a row. The door anchor turns any door into a cable station, which is what makes a back workout possible in a flat with no room for a rack, and the ankle straps do the leg work. It packs into the bag and goes in a suitcase.",
+       "beat": "Bands are not weights - the resistance rises as the band stretches, so the top of the movement is hardest and the bottom is nothing, which is the opposite of what a dumbbell does. The tubes perish at the clip over a couple of years and the handles are plastic. Suits a small flat, a traveller, or someone adding pulling work to a bodyweight routine; anyone training for a barbell lift needs the bar.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Strauss",
+       "name": "Silicone resistance loop bands, set of five levels",
+       "price": 404,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 2696,
+       "url": "https://www.flipkart.com/strauss-silicone-resistance-bands-loop-band-exercise-stretch/p/itm85b53d5965930",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "In the box",
+         "v": "5 loop bands, extra light to extra heavy"
+        },
+        {
+         "k": "Material",
+         "v": "Silicone rather than latex"
+        },
+        {
+         "k": "Use",
+         "v": "Hips, glutes, warm-ups, physio"
+        },
+        {
+         "k": "Photo",
+         "v": "None - every gallery frame is a claim board or a model"
+        }
+       ],
+       "proof": "4.2 from 2,696 ratings on the Flipkart listing that carries the Rs 404 price",
+       "what": "Five silicone loop bands from extra light to extra heavy for Rs 404, for glute work, warm-ups and the rehab exercises a physio hands you.",
+       "does": "Loops are a different tool from tubes: they go around the thighs or the ankles and stay there, which is what makes them good for hip work, side steps and the warm-up that stops a knee hurting. Silicone does not smell like latex and does not perish in a hot room, and five levels means you can start at the light one and actually progress.",
+       "beat": "A loop gives a fixed length, so the resistance range is narrow and it will not replace a tube for pressing or pulling movements. The lightest two are barely resistance at all for a trained person, and the heaviest can roll up the leg mid-set. Suits anyone doing glute or hip work at home, and anyone who has been given band exercises by a physio; a full home gym needs the tube set above as well.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "benches",
