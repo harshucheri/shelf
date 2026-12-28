@@ -109,48 +109,50 @@
      "slug": "wet-and-dry",
      "name": "Wet and dry",
      "gate": "Suction that survives water, with a tank you can empty without mess.",
-     "pick": {
-      "brand": "Tineco",
-      "name": "Floor ONE i5 Stretch Plus II, cordless wet and dry washer",
-      "price": 27999,
-      "store": "Amazon",
-      "rating": 4.5,
-      "ratings": 1267,
-      "url": "https://www.amazon.in/dp/B0F3GYMWG5",
-      "images": [
-       "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Type",
-        "v": "Cordless hard-floor washer, vacuums and mops"
-       },
-       {
-        "k": "Suction",
-        "v": "20 kPa"
-       },
-       {
-        "k": "Tanks",
-        "v": "0.8 L clean and dirty, separate"
-       },
-       {
-        "k": "Run time",
-        "v": "45 min quiet, 30 min eco"
-       },
-       {
-        "k": "Warranty",
-        "v": "2 years"
-       }
-      ],
-      "proof": "4.5 from 1,267 ratings on the Amazon listing that carries the Rs 27,999 price; 20 kPa suction, 0.8 L tank, 180-degree lay-flat body, self-cleaning dock and 45/30-minute run times confirmed on tinecoindia.in for the Floor ONE i5 Stretch Plus II",
-      "what": "A cordless hard-floor washer: it vacuums and mops in one pass, lays clean water down and pulls the dirty water back into a separate tank, and the wand lies flat to 180 degrees to get under a bed. It suits a flat that is mostly tile or marble, where mopping with a bucket and wiper is the chore nobody wants.",
-      "does": "It does what a mop cannot, which is take the dirty water away instead of pushing it around, so the floor is dry within a minute and there is no grey film left behind. The two tanks keep clean and dirty water apart, the roller brush washes itself on the dock after each run, and the lay-flat wand reaches under furniture without moving it. On a marble or tile floor it replaces both a vacuum and a mop in one daily pass.",
-      "beat": "It loses on price, weight and carpet: Rs 27,999 against a few hundred for a bucket and wiper, 4.5 kg with a full tank is a machine you carry up stairs, and the brush is built for hard floors, so rugs and carpet are the wrong job for it. It also needs its roller brush replaced and a bottle of Tineco's solution to keep working as it should. Take it if the flat is tile or marble and mopping is what you hate; take a stick vacuum instead if you have carpet. Cost to own is the machine, a roller brush every few months, and the cleaning solution.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
-      "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
-      "ratingsNote": "on Amazon"
-     }
+     "picks": [
+      {
+       "brand": "Tineco",
+       "name": "Floor ONE i5 Stretch Plus II, cordless wet and dry washer",
+       "price": 27999,
+       "store": "Amazon",
+       "rating": 4.5,
+       "ratings": 1267,
+       "url": "https://www.amazon.in/dp/B0F3GYMWG5",
+       "images": [
+        "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Cordless hard-floor washer, vacuums and mops"
+        },
+        {
+         "k": "Suction",
+         "v": "20 kPa"
+        },
+        {
+         "k": "Tanks",
+         "v": "0.8 L clean and dirty, separate"
+        },
+        {
+         "k": "Run time",
+         "v": "45 min quiet, 30 min eco"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        }
+       ],
+       "proof": "4.5 from 1,267 ratings on the Amazon listing that carries the Rs 27,999 price; 20 kPa suction, 0.8 L tank, 180-degree lay-flat body, self-cleaning dock and 45/30-minute run times confirmed on tinecoindia.in for the Floor ONE i5 Stretch Plus II",
+       "what": "A cordless hard-floor washer: it vacuums and mops in one pass, lays clean water down and pulls the dirty water back into a separate tank, and the wand lies flat to 180 degrees to get under a bed. It suits a flat that is mostly tile or marble, where mopping with a bucket and wiper is the chore nobody wants.",
+       "does": "It does what a mop cannot, which is take the dirty water away instead of pushing it around, so the floor is dry within a minute and there is no grey film left behind. The two tanks keep clean and dirty water apart, the roller brush washes itself on the dock after each run, and the lay-flat wand reaches under furniture without moving it. On a marble or tile floor it replaces both a vacuum and a mop in one daily pass.",
+       "beat": "It loses on price, weight and carpet: Rs 27,999 against a few hundred for a bucket and wiper, 4.5 kg with a full tank is a machine you carry up stairs, and the brush is built for hard floors, so rugs and carpet are the wrong job for it. It also needs its roller brush replaced and a bottle of Tineco's solution to keep working as it should. Take it if the flat is tile or marble and mopping is what you hate; take a stick vacuum instead if you have carpet. Cost to own is the machine, a roller brush every few months, and the cleaning solution.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
+       "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
+       "ratingsNote": "on Amazon"
+      }
+     ]
     },
     {
      "slug": "manual-mops",
@@ -172,87 +174,91 @@
      "slug": "front-load",
      "name": "Front-load",
      "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
-     "pick": {
-      "brand": "Surf excel",
-      "name": "Matic Front Load Liquid Detergent, 1 L",
-      "price": 250,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 30878,
-      "url": "https://www.flipkart.com/surf-excel-matic-front-load-fresh-liquid-detergent/p/itmfcxre7fjb6hff?pid=LDTEUHDNZRFJEGDH",
-      "images": [
-       "photos/p4/det-front-load.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Form",
-        "v": "Liquid"
-       },
-       {
-        "k": "For",
-        "v": "Front-load machines"
-       },
-       {
-        "k": "Pack",
-        "v": "1 litre"
-       },
-       {
-        "k": "Dose",
-        "v": "Cap measure"
-       }
-      ],
-      "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price",
-      "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
-      "does": "The job a front-load liquid has to do first is stay low-foam. A front loader washes in a fraction of the water a top loader uses, so a high-foam detergent leaves suds in the drum and in the weave, the rinse cannot carry them out, and clothes come back stiff and grey after a few months of that. Matic is built for the machine: the cap dose is small, the lather collapses early in the cycle, and the rinse clears it. It also dissolves in a cold wash, which is where most front-load cycles run in an Indian flat.",
-      "beat": "It loses on control and on what is doing the cleaning: the cap is a fixed dose, so a lightly soiled load gets the same detergent as a school uniform, and the formula is scent-led rather than enzyme-led, which shows on stains that have already dried in. Beco Matic Front Load is the plant-based alternative and costs more per wash. Take it if you want a low-foam liquid at a low price per wash that you can rebuy in any shop - the count behind it is the widest of any front-load liquid sold here, which is why it is the safe default rather than a bold pick.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
-      "image": "photos/p4/det-front-load.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "Surf excel",
+       "name": "Matic Front Load Liquid Detergent, 1 L",
+       "price": 250,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 30878,
+       "url": "https://www.flipkart.com/surf-excel-matic-front-load-fresh-liquid-detergent/p/itmfcxre7fjb6hff?pid=LDTEUHDNZRFJEGDH",
+       "images": [
+        "photos/p4/det-front-load.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Form",
+         "v": "Liquid"
+        },
+        {
+         "k": "For",
+         "v": "Front-load machines"
+        },
+        {
+         "k": "Pack",
+         "v": "1 litre"
+        },
+        {
+         "k": "Dose",
+         "v": "Cap measure"
+        }
+       ],
+       "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price",
+       "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
+       "does": "The job a front-load liquid has to do first is stay low-foam. A front loader washes in a fraction of the water a top loader uses, so a high-foam detergent leaves suds in the drum and in the weave, the rinse cannot carry them out, and clothes come back stiff and grey after a few months of that. Matic is built for the machine: the cap dose is small, the lather collapses early in the cycle, and the rinse clears it. It also dissolves in a cold wash, which is where most front-load cycles run in an Indian flat.",
+       "beat": "It loses on control and on what is doing the cleaning: the cap is a fixed dose, so a lightly soiled load gets the same detergent as a school uniform, and the formula is scent-led rather than enzyme-led, which shows on stains that have already dried in. Beco Matic Front Load is the plant-based alternative and costs more per wash. Take it if you want a low-foam liquid at a low price per wash that you can rebuy in any shop - the count behind it is the widest of any front-load liquid sold here, which is why it is the safe default rather than a bold pick.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
+       "image": "photos/p4/det-front-load.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "top-load",
      "name": "Top-load",
      "gate": "A formula that rinses clean in a top loader, dosed per load.",
-     "pick": {
-      "brand": "Surf excel",
-      "name": "Matic Top Load Liquid Detergent, 5 kg",
-      "price": 710,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 36454,
-      "url": "https://www.flipkart.com/surf-excel-matic-top-load-fresh-liquid-detergent/p/itmfhu5vdnnbzmsh?pid=LDGH8G23DZYKHNW9",
-      "images": [
-       "photos/p4/det-top-load.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Form",
-        "v": "Liquid"
-       },
-       {
-        "k": "For",
-        "v": "Top-load machines"
-       },
-       {
-        "k": "Pack",
-        "v": "5 kg pouch"
-       },
-       {
-        "k": "Dose",
-        "v": "Cap measure"
-       }
-      ],
-      "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price",
-      "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
-      "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
-      "beat": "Godrej Genteel Matic for top load sits at the same numbers at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
-      "image": "photos/p4/det-top-load.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "Surf excel",
+       "name": "Matic Top Load Liquid Detergent, 5 kg",
+       "price": 710,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 36454,
+       "url": "https://www.flipkart.com/surf-excel-matic-top-load-fresh-liquid-detergent/p/itmfhu5vdnnbzmsh?pid=LDGH8G23DZYKHNW9",
+       "images": [
+        "photos/p4/det-top-load.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Form",
+         "v": "Liquid"
+        },
+        {
+         "k": "For",
+         "v": "Top-load machines"
+        },
+        {
+         "k": "Pack",
+         "v": "5 kg pouch"
+        },
+        {
+         "k": "Dose",
+         "v": "Cap measure"
+        }
+       ],
+       "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price",
+       "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
+       "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
+       "beat": "Godrej Genteel Matic for top load sits at the same numbers at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
+       "image": "photos/p4/det-top-load.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "liquid",
@@ -278,40 +284,42 @@
      "slug": "bars",
      "name": "Bars",
      "gate": "A bar that shifts collar grime without shredding the fabric.",
-     "pick": {
-      "brand": "Tide",
-      "name": "White Detergent Bar, value pack of 5 x 200 g",
-      "price": 114,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 1192,
-      "url": "https://www.flipkart.com/tide-white-detergent-bar-soap-value-pack-200-gms-x-5-buy-4-get-1/p/itmf69a98b3103fb?pid=WBRFTHQNVNHKQD46",
-      "images": [
-       "photos/p4/det-bars.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Form",
-        "v": "Bar"
-       },
-       {
-        "k": "Pack",
-        "v": "5 x 200 g"
-       },
-       {
-        "k": "For",
-        "v": "Hand wash and pre-treat"
-       }
-      ],
-      "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
-      "what": "Five 200 gram bars of Tide White, wrapped.",
-      "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
-      "beat": "Raj Super White scores 4.3 too, but from 912 ratings. Tide scores as well, costs less per wash and is stocked in every kirana, so you can always rebuy the same bar.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
-      "image": "photos/p4/det-bars.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "Tide",
+       "name": "White Detergent Bar, value pack of 5 x 200 g",
+       "price": 114,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1192,
+       "url": "https://www.flipkart.com/tide-white-detergent-bar-soap-value-pack-200-gms-x-5-buy-4-get-1/p/itmf69a98b3103fb?pid=WBRFTHQNVNHKQD46",
+       "images": [
+        "photos/p4/det-bars.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Form",
+         "v": "Bar"
+        },
+        {
+         "k": "Pack",
+         "v": "5 x 200 g"
+        },
+        {
+         "k": "For",
+         "v": "Hand wash and pre-treat"
+        }
+       ],
+       "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
+       "what": "Five 200 gram bars of Tide White, wrapped.",
+       "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
+       "beat": "Raj Super White scores 4.3 too, but from 912 ratings. Tide scores as well, costs less per wash and is stocked in every kirana, so you can always rebuy the same bar.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
+       "image": "photos/p4/det-bars.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "fabric-care",
@@ -360,48 +368,50 @@
      "slug": "machine-tablets",
      "name": "Machine tablets",
      "gate": "A tablet that gets a full load clean without pre-rinsing, in the water you have.",
-     "pick": {
-      "brand": "Finish",
-      "name": "All in 1 Max Powerball Dishwasher Tablets, 24 tabs",
-      "price": 615,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 1421,
-      "url": "https://www.flipkart.com/finish-dishwasher-all-1-max-powerball-dishwashing-detergent/p/itm24f5d488a31b4?pid=DWDFNY4KF7YHUG9R",
-      "images": [
-       "photos/p4/det-dishwash-finish-powerball-24.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Form",
-        "v": "Tablets"
-       },
-       {
-        "k": "Pack",
-        "v": "24 tablets"
-       },
-       {
-        "k": "Type",
-        "v": "All in 1 - detergent, rinse aid and salt action"
-       },
-       {
-        "k": "Pre-rinse",
-        "v": "Not needed"
-       },
-       {
-        "k": "Cost per load",
-        "v": "About Rs 28"
-       }
-      ],
-      "proof": "4.4 from 1,420 ratings on the Flipkart listing that carries the Rs 674 price; the same 24-tablet pack is sold by Amazon and BigBasket, and Finish is Reckitt's dishwashing brand",
-      "what": "A 24-tablet pouch of Finish All in 1 Max Powerball: a wrapped tablet with a red gel centre, dropped in whole without unwrapping. It suits a normal Indian kitchen running a dishwasher on hard water - one tablet a load, no separate salt or rinse aid to buy.",
-      "does": "The All in 1 part is the point: detergent, rinse aid and salt action in one tablet, so a machine without a full salt setup still rinses clear instead of leaving the white film that hard water leaves on glass. The gel centre is aimed at that film, the tablet dissolves in the main wash rather than needing a pre-rinse cycle, and the pack's own print says no pre-rinsing, which is the habit that saves the most water in a daily load.",
-      "beat": "It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, roughly Rs 840 a month at one load a day.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
-      "image": "photos/p4/det-dishwash-finish-powerball-24.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "Finish",
+       "name": "All in 1 Max Powerball Dishwasher Tablets, 24 tabs",
+       "price": 615,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1421,
+       "url": "https://www.flipkart.com/finish-dishwasher-all-1-max-powerball-dishwashing-detergent/p/itm24f5d488a31b4?pid=DWDFNY4KF7YHUG9R",
+       "images": [
+        "photos/p4/det-dishwash-finish-powerball-24.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Form",
+         "v": "Tablets"
+        },
+        {
+         "k": "Pack",
+         "v": "24 tablets"
+        },
+        {
+         "k": "Type",
+         "v": "All in 1 - detergent, rinse aid and salt action"
+        },
+        {
+         "k": "Pre-rinse",
+         "v": "Not needed"
+        },
+        {
+         "k": "Cost per load",
+         "v": "About Rs 28"
+        }
+       ],
+       "proof": "4.4 from 1,420 ratings on the Flipkart listing that carries the Rs 674 price; the same 24-tablet pack is sold by Amazon and BigBasket, and Finish is Reckitt's dishwashing brand",
+       "what": "A 24-tablet pouch of Finish All in 1 Max Powerball: a wrapped tablet with a red gel centre, dropped in whole without unwrapping. It suits a normal Indian kitchen running a dishwasher on hard water - one tablet a load, no separate salt or rinse aid to buy.",
+       "does": "The All in 1 part is the point: detergent, rinse aid and salt action in one tablet, so a machine without a full salt setup still rinses clear instead of leaving the white film that hard water leaves on glass. The gel centre is aimed at that film, the tablet dissolves in the main wash rather than needing a pre-rinse cycle, and the pack's own print says no pre-rinsing, which is the habit that saves the most water in a daily load.",
+       "beat": "It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, roughly Rs 840 a month at one load a day.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
+       "image": "photos/p4/det-dishwash-finish-powerball-24.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     }
    ],
    "blurb": "3 branches, one answered with one pick. Gel and bars are still open."

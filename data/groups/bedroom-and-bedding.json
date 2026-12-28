@@ -70,40 +70,42 @@
      "slug": "memory-foam",
      "name": "Memory foam",
      "gate": "A foam that holds the neck where the spine wants it, and a cover you can wash.",
-     "pick": {
-      "images": [
-       "photos/p2/pillow-foam-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Fill",
-        "v": "Memory foam"
-       },
-       {
-        "k": "Feel",
-        "v": "Medium-firm"
-       },
-       {
-        "k": "Warranty",
-        "v": "1 year"
-       }
-      ],
-      "brand": "SleepyCat",
-      "name": "SoftTouch Memory Foam Pillow",
-      "price": 999,
-      "store": "SleepyCat",
-      "rating": 4.75,
-      "ratings": 1827,
-      "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
-      "image": "photos/p2/pillow-foam-1.jpg",
-      "proof": "Memory foam, medium feel, perforated for airflow, bamboo fabric cover",
-      "what": "One medium-firm memory foam pillow, 4 to 5 inches high, with a zip-off bamboo fabric cover.",
-      "does": "It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.",
-      "beat": "The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.",
-      "checked": "2026-12-28",
-      "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Flipkart's listing for the same SoftTouch pillow shows 4.3 from 3,220 ratings, but that total is shared across two size listings on the same page, so it is not this variant's own count either; the maker's figure is labelled rather than swapped for a number that would look more independent than it is.",
-      "ratingsNote": "on SleepyCat's own store"
-     }
+     "picks": [
+      {
+       "images": [
+        "photos/p2/pillow-foam-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "Memory foam"
+        },
+        {
+         "k": "Feel",
+         "v": "Medium-firm"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "brand": "SleepyCat",
+       "name": "SoftTouch Memory Foam Pillow",
+       "price": 999,
+       "store": "SleepyCat",
+       "rating": 4.75,
+       "ratings": 1827,
+       "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
+       "image": "photos/p2/pillow-foam-1.jpg",
+       "proof": "Memory foam, medium feel, perforated for airflow, bamboo fabric cover",
+       "what": "One medium-firm memory foam pillow, 4 to 5 inches high, with a zip-off bamboo fabric cover.",
+       "does": "It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.",
+       "beat": "The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Flipkart's listing for the same SoftTouch pillow shows 4.3 from 3,220 ratings, but that total is shared across two size listings on the same page, so it is not this variant's own count either; the maker's figure is labelled rather than swapped for a number that would look more independent than it is.",
+       "ratingsNote": "on SleepyCat's own store"
+      }
+     ]
     },
     {
      "slug": "fibre-and-everyday",

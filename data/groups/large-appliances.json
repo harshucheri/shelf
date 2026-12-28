@@ -139,87 +139,91 @@
      "slug": "top-load",
      "name": "Top load",
      "gate": "",
-     "pick": {
-      "brand": "LG",
-      "name": "7.5 kg 5 Star Top Load Washing Machine, T75VBMB1Z",
-      "price": 21990,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 98473,
-      "url": "https://www.flipkart.com/lg-7-kg-5-star-smart-inverter-technology-turbodrum-diagnosis-soft-closing-door-fully-automatic-top-load-washing-machine-black/p/itma69f01a7f0c0a?pid=WMNH83HJX58HU3CD",
-      "images": [
-       "photos/p6/wm-lg-top.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "7.5 kg"
-       },
-       {
-        "k": "Type",
-        "v": "Top load, fully automatic"
-       },
-       {
-        "k": "Motor",
-        "v": "Smart inverter"
-       },
-       {
-        "k": "Star rating",
-        "v": "5 star"
-       }
-      ],
-      "proof": "4.4 from 98,473 ratings on the Flipkart listing that carries the Rs 21,990 price",
-      "what": "A 7.5 kg fully automatic top loader with LG's inverter motor and TurboDrum, in middle black. This is the machine for a household that wants to drop clothes in from the top, needs no plumbing work to install it, and washes a full family load in one go.",
-      "does": "The inverter motor is the part that decides how long the machine lasts and how loud it is, and it is the reason this one sits first: it has no brushes to wear out and it spins up smoothly instead of thumping. TurboDrum moves the water in a stronger current than a plain pulsator, which is what actually shifts mud and grime out of cotton rather than just wetting it. The 7.5 kg drum takes a family's daily load plus a bedsheet, and a top loader lets you add a forgotten sock mid-cycle, which a front loader does not.",
-      "beat": "It loses to a front loader on water and on gentleness - a top loader uses several times the water per wash and works the fabric harder, so it is the wrong choice for delicate clothing. Among top loaders, Whirlpool and Samsung machines that clear the same numbers cost about the same; LG wins on the motor and on how far its service reaches. The 98,473 is the count on this TurboDrum listing rather than a per-model figure, and it is the largest in the category. Cost to own is water and power - the inverter motor keeps the power modest, but you will use noticeably more water than a front loader every single wash.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Model code taken from LG's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
-      "image": "photos/p6/wm-lg-top.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "7.5 kg 5 Star Top Load Washing Machine, T75VBMB1Z",
+       "price": 21990,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 98473,
+       "url": "https://www.flipkart.com/lg-7-kg-5-star-smart-inverter-technology-turbodrum-diagnosis-soft-closing-door-fully-automatic-top-load-washing-machine-black/p/itma69f01a7f0c0a?pid=WMNH83HJX58HU3CD",
+       "images": [
+        "photos/p6/wm-lg-top.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "7.5 kg"
+        },
+        {
+         "k": "Type",
+         "v": "Top load, fully automatic"
+        },
+        {
+         "k": "Motor",
+         "v": "Smart inverter"
+        },
+        {
+         "k": "Star rating",
+         "v": "5 star"
+        }
+       ],
+       "proof": "4.4 from 98,473 ratings on the Flipkart listing that carries the Rs 21,990 price",
+       "what": "A 7.5 kg fully automatic top loader with LG's inverter motor and TurboDrum, in middle black. This is the machine for a household that wants to drop clothes in from the top, needs no plumbing work to install it, and washes a full family load in one go.",
+       "does": "The inverter motor is the part that decides how long the machine lasts and how loud it is, and it is the reason this one sits first: it has no brushes to wear out and it spins up smoothly instead of thumping. TurboDrum moves the water in a stronger current than a plain pulsator, which is what actually shifts mud and grime out of cotton rather than just wetting it. The 7.5 kg drum takes a family's daily load plus a bedsheet, and a top loader lets you add a forgotten sock mid-cycle, which a front loader does not.",
+       "beat": "It loses to a front loader on water and on gentleness - a top loader uses several times the water per wash and works the fabric harder, so it is the wrong choice for delicate clothing. Among top loaders, Whirlpool and Samsung machines that clear the same numbers cost about the same; LG wins on the motor and on how far its service reaches. The 98,473 is the count on this TurboDrum listing rather than a per-model figure, and it is the largest in the category. Cost to own is water and power - the inverter motor keeps the power modest, but you will use noticeably more water than a front loader every single wash.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Model code taken from LG's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
+       "image": "photos/p6/wm-lg-top.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "semi-automatic",
      "name": "Semi-automatic",
      "gate": "",
-     "pick": {
-      "brand": "Samsung",
-      "name": "7.5 kg 5 Star Semi Automatic Washing Machine, WT75B3200GD/TL",
-      "price": 13590,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 51027,
-      "url": "https://www.flipkart.com/samsung-7-5-kg-5-star-air-turbo-drying-semi-automatic-top-load-washing-machine-grey-red/p/itm23dd5eeaad69d?pid=WMNGZVGSHK5MWTWZ",
-      "images": [
-       "photos/p6/wm-samsung-semi.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "7.5 kg"
-       },
-       {
-        "k": "Type",
-        "v": "Semi automatic, top load"
-       },
-       {
-        "k": "Drying",
-        "v": "Air Turbo"
-       },
-       {
-        "k": "Star rating",
-        "v": "5 star"
-       }
-      ],
-      "proof": "4.4 from 51,027 ratings on the Flipkart listing that carries the Rs 13,590 price",
-      "what": "A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. This is the machine for a rented flat, a home with no permanent inlet, or a house that loses water pressure - you fill it yourself and it needs nothing but a drain.",
-      "does": "Two tubs do two jobs properly: the wash tub soaks and agitates, and the spin tub dries far harder than any top loader's spin, so clothes come out close to line-dry and dry in a fraction of the time in monsoon. Air Turbo pushes air through the spin tub, which is what keeps a heavy load from sitting damp. Because nothing is plumbed in, it works through a water cut, moves house with you, and can be repaired by any local technician.",
-      "beat": "It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station sits at the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
-      "image": "photos/p6/wm-samsung-semi.jpg",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "brand": "Samsung",
+       "name": "7.5 kg 5 Star Semi Automatic Washing Machine, WT75B3200GD/TL",
+       "price": 13590,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 51027,
+       "url": "https://www.flipkart.com/samsung-7-5-kg-5-star-air-turbo-drying-semi-automatic-top-load-washing-machine-grey-red/p/itm23dd5eeaad69d?pid=WMNGZVGSHK5MWTWZ",
+       "images": [
+        "photos/p6/wm-samsung-semi.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "7.5 kg"
+        },
+        {
+         "k": "Type",
+         "v": "Semi automatic, top load"
+        },
+        {
+         "k": "Drying",
+         "v": "Air Turbo"
+        },
+        {
+         "k": "Star rating",
+         "v": "5 star"
+        }
+       ],
+       "proof": "4.4 from 51,027 ratings on the Flipkart listing that carries the Rs 13,590 price",
+       "what": "A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. This is the machine for a rented flat, a home with no permanent inlet, or a house that loses water pressure - you fill it yourself and it needs nothing but a drain.",
+       "does": "Two tubs do two jobs properly: the wash tub soaks and agitates, and the spin tub dries far harder than any top loader's spin, so clothes come out close to line-dry and dry in a fraction of the time in monsoon. Air Turbo pushes air through the spin tub, which is what keeps a heavy load from sitting damp. Because nothing is plumbed in, it works through a water cut, moves house with you, and can be repaired by any local technician.",
+       "beat": "It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station sits at the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
+       "image": "photos/p6/wm-samsung-semi.jpg",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "washer-dryer",
@@ -254,91 +258,95 @@
      "slug": "split-inverter",
      "name": "Split inverter",
      "gate": "",
-     "pick": {
-      "images": [
-       "photos/p3/ac-split-panasonic-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "1.5 ton"
-       },
-       {
-        "k": "Star rating",
-        "v": "5 star"
-       },
-       {
-        "k": "Filtration",
-        "v": "PM0.1 filter"
-       },
-       {
-        "k": "Condenser",
-        "v": "Copper"
-       }
-      ],
-      "brand": "Panasonic",
-      "name": "EU 8-in-1 Convertible 1.5 Ton 5 Star Inverter Split AC",
-      "price": 49990,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 24861,
-      "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684?pid=ACNHJZN5F8GKZ59X",
-      "image": "photos/p3/ac-split-panasonic-1.jpg",
-      "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
-      "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
-      "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
-      "beat": "The case for it is running cost and filtration together: a five-week tested review of the 1.5 ton five-star Panasonic convertible measured the highest ISEER in its group at about 5.80 and the lowest running cost of the six units at a settled 24 degrees, and it carries a PM 0.1 filter and nanoe-X, which is the part that matters in Delhi from October to February. What it is not: quick to service. The same review scored after-sales at 5.4 out of 10, with slow installation and repair in some cities, and found cooling slower than the LG at 45 degrees. It also costs more than the Carrier for similar cooling.",
-      "checked": "2026-12-28",
-      "ratingsNote": "on Flipkart",
-      "evidenceNote": "The rating is Flipkart's, 4.3 from 24,861. The tested figures are from The Consumer Review's five-week test of the Panasonic CS/CU-NU18BKY5WX, which scored it 7.4 out of 10: that review is evidence for that model, and the Flipkart listing on this card prints no model code, so this card does not claim the listing is the same machine. The filtration and condenser are as the listing describes them."
-     }
+     "picks": [
+      {
+       "images": [
+        "photos/p3/ac-split-panasonic-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1.5 ton"
+        },
+        {
+         "k": "Star rating",
+         "v": "5 star"
+        },
+        {
+         "k": "Filtration",
+         "v": "PM0.1 filter"
+        },
+        {
+         "k": "Condenser",
+         "v": "Copper"
+        }
+       ],
+       "brand": "Panasonic",
+       "name": "EU 8-in-1 Convertible 1.5 Ton 5 Star Inverter Split AC",
+       "price": 49990,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 24861,
+       "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684?pid=ACNHJZN5F8GKZ59X",
+       "image": "photos/p3/ac-split-panasonic-1.jpg",
+       "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
+       "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
+       "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
+       "beat": "The case for it is running cost and filtration together: a five-week tested review of the 1.5 ton five-star Panasonic convertible measured the highest ISEER in its group at about 5.80 and the lowest running cost of the six units at a settled 24 degrees, and it carries a PM 0.1 filter and nanoe-X, which is the part that matters in Delhi from October to February. What it is not: quick to service. The same review scored after-sales at 5.4 out of 10, with slow installation and repair in some cities, and found cooling slower than the LG at 45 degrees. It also costs more than the Carrier for similar cooling.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is Flipkart's, 4.3 from 24,861. The tested figures are from The Consumer Review's five-week test of the Panasonic CS/CU-NU18BKY5WX, which scored it 7.4 out of 10: that review is evidence for that model, and the Flipkart listing on this card prints no model code, so this card does not claim the listing is the same machine. The filtration and condenser are as the listing describes them."
+      }
+     ]
     },
     {
      "slug": "window",
      "name": "Window",
      "gate": "",
-     "pick": {
-      "images": [
-       "photos/p2/ac-carrier-window-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "1.5 ton"
-       },
-       {
-        "k": "Star rating",
-        "v": "5 star"
-       },
-       {
-        "k": "Type",
-        "v": "Inverter window"
-       },
-       {
-        "k": "ISEER",
-        "v": "3.8"
-       },
-       {
-        "k": "Refrigerant",
-        "v": "R32"
-       }
-      ],
-      "brand": "Carrier",
-      "name": "ESTRELLA GXi 1.5 Ton 5 Star Inverter Window AC",
-      "price": 34538,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 1619,
-      "url": "https://www.flipkart.com/carrier-2026-model-1-5-ton-5-star-window-inverter-ac/p/itme2fdae1355c77?pid=ACNHHPZ2QYHUBZFV",
-      "image": "photos/p2/ac-carrier-window-1.jpg",
-      "proof": "1.5 ton 5 star inverter window AC, model CIW19EC5R36F0, ISEER 3.8, R32, dust filter, LCD remote, 52 degree ambient working, sold in white",
-      "what": "A 1.5 ton window AC with an inverter compressor, a 5-star 2026 BEE label at ISEER 3.8, R32 refrigerant and a dust filter.",
-      "does": "It cools a bedroom from a window opening and holds the temperature by slowing the compressor instead of switching it off and on, which is the part you hear at night and see in the bill.",
-      "beat": "A window unit is the right answer when the room has a window and nowhere to hang a split, and this is the cheapest 5-star inverter one I could stand behind: ISEER 3.8 on Carrier's own spec sheet, R32 refrigerant, and a stated working range to 52 degrees, which matters in a Delhi summer when the wall behind the unit is in direct sun. It also lists a blue anti-corrosion coating on the coil, which is the thing that rusts first on a window machine. What it is not: quiet. Carrier's own spec gives 56 dB on high and 54 on low, which is loud for a bedroom, and the only filter is a dust filter, with no carbon or electrostatic stage, so it does nothing for smell or smoke. It takes the window, and no independent test of this exact model exists that I could find.",
-      "evidenceNote": "The rating is Flipkart's, 4.3 from 1,619, on the listing that names the model CIW19EC5R36F0. Amazon sells the same model at about 33,299 but has only 10 ratings there, so Flipkart is the count worth reading. ISEER, noise, the filter list, R32 and the 52 degree figure are all from Carrier Midea India's own specification page, not from the marketplace. There is no independent test of this model that I could find, and I have not borrowed a score from a different Carrier window model to fill the gap.",
-      "checked": "2026-12-28",
-      "ratingsNote": "on Flipkart"
-     }
+     "picks": [
+      {
+       "images": [
+        "photos/p2/ac-carrier-window-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1.5 ton"
+        },
+        {
+         "k": "Star rating",
+         "v": "5 star"
+        },
+        {
+         "k": "Type",
+         "v": "Inverter window"
+        },
+        {
+         "k": "ISEER",
+         "v": "3.8"
+        },
+        {
+         "k": "Refrigerant",
+         "v": "R32"
+        }
+       ],
+       "brand": "Carrier",
+       "name": "ESTRELLA GXi 1.5 Ton 5 Star Inverter Window AC",
+       "price": 34538,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1619,
+       "url": "https://www.flipkart.com/carrier-2026-model-1-5-ton-5-star-window-inverter-ac/p/itme2fdae1355c77?pid=ACNHHPZ2QYHUBZFV",
+       "image": "photos/p2/ac-carrier-window-1.jpg",
+       "proof": "1.5 ton 5 star inverter window AC, model CIW19EC5R36F0, ISEER 3.8, R32, dust filter, LCD remote, 52 degree ambient working, sold in white",
+       "what": "A 1.5 ton window AC with an inverter compressor, a 5-star 2026 BEE label at ISEER 3.8, R32 refrigerant and a dust filter.",
+       "does": "It cools a bedroom from a window opening and holds the temperature by slowing the compressor instead of switching it off and on, which is the part you hear at night and see in the bill.",
+       "beat": "A window unit is the right answer when the room has a window and nowhere to hang a split, and this is the cheapest 5-star inverter one I could stand behind: ISEER 3.8 on Carrier's own spec sheet, R32 refrigerant, and a stated working range to 52 degrees, which matters in a Delhi summer when the wall behind the unit is in direct sun. It also lists a blue anti-corrosion coating on the coil, which is the thing that rusts first on a window machine. What it is not: quiet. Carrier's own spec gives 56 dB on high and 54 on low, which is loud for a bedroom, and the only filter is a dust filter, with no carbon or electrostatic stage, so it does nothing for smell or smoke. It takes the window, and no independent test of this exact model exists that I could find.",
+       "evidenceNote": "The rating is Flipkart's, 4.3 from 1,619, on the listing that names the model CIW19EC5R36F0. Amazon sells the same model at about 33,299 but has only 10 ratings there, so Flipkart is the count worth reading. ISEER, noise, the filter list, R32 and the 52 degree figure are all from Carrier Midea India's own specification page, not from the marketplace. There is no independent test of this model that I could find, and I have not borrowed a score from a different Carrier window model to fill the gap.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "cassette",
@@ -471,44 +479,46 @@
      "slug": "convection",
      "name": "Convection",
      "gate": "",
-     "pick": {
-      "brand": "LG",
-      "name": "28 L Convection Microwave Oven, MC2886BRUM",
-      "price": 13990,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 4255,
-      "url": "https://www.flipkart.com/lg-28-l-251-health-plus-menu-ghee-12-mins-quartz-heater-convection-microwave-oven/p/itmew8zysndynd86?pid=MRCEW8ZYMU2AMKZX",
-      "images": [
-       "photos/p7/mw-lg-convection.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Capacity",
-        "v": "28 L"
-       },
-       {
-        "k": "Type",
-        "v": "Convection"
-       },
-       {
-        "k": "Heater",
-        "v": "Quartz"
-       },
-       {
-        "k": "Cavity",
-        "v": "Stainless steel"
-       }
-      ],
-      "proof": "4.4 from 4,255 ratings on the Flipkart listing that carries the Rs 13,990 price",
-      "what": "A 28 litre convection microwave with a quartz heater, LG's 251 auto-cook menu tuned to Indian food, and a ghee-setting program that works in about twelve minutes. This is the oven for a kitchen that wants to bake, grill and reheat from one box rather than buy a microwave and an OTG.",
-      "does": "Convection means it moves hot air, so it bakes - cakes, biscuits, tandoori, a whole chicken - where a solo microwave only heats water inside food and a grill only browns a surface. This one adds a motorised rotisserie that turns the bird in front of the element so it browns all round without you opening the door, and Diet Fry, LG's name for cooking with little or no oil on the same hot-air fan. The stainless cavity wipes clean instead of staining, and 28 litres takes a full tray, which the 20 litre boxes cannot.",
-      "beat": "A convection microwave is two appliances in one box: a microwave for the everyday reheat and a fan-driven oven for baking and grilling, which is why it costs more than a solo and less than an oven plus a microwave. This one adds a rotisserie, so a whole chicken turns under the element. An independent index scores it 84 out of 100, fifth of the fifteen ovens it lists and third of the three rotisserie convection models, which is a fair placing rather than a triumph. Its weakness is the warranty and the price of the extra: one year, where a solo from the same brand gets the same single year, and the rotisserie model costs about 2,500 more than LG's own 28 L convection without one for the same score, so the rotisserie has to be something you will actually use.",
-      "image": "photos/p7/mw-lg-convection.jpg",
-      "ratingsNote": "on Flipkart",
-      "evidenceNote": "The rating is Flipkart's, 4.4 from 4,255. The 84/100 score, the placing and the comparison with the non-rotisserie 28 L are from bestappliance's microwave index, read today; the capacity and the rotisserie are LG's own for the model.",
-      "checked": "2026-12-28"
-     }
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "28 L Convection Microwave Oven, MC2886BRUM",
+       "price": 13990,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 4255,
+       "url": "https://www.flipkart.com/lg-28-l-251-health-plus-menu-ghee-12-mins-quartz-heater-convection-microwave-oven/p/itmew8zysndynd86?pid=MRCEW8ZYMU2AMKZX",
+       "images": [
+        "photos/p7/mw-lg-convection.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "28 L"
+        },
+        {
+         "k": "Type",
+         "v": "Convection"
+        },
+        {
+         "k": "Heater",
+         "v": "Quartz"
+        },
+        {
+         "k": "Cavity",
+         "v": "Stainless steel"
+        }
+       ],
+       "proof": "4.4 from 4,255 ratings on the Flipkart listing that carries the Rs 13,990 price",
+       "what": "A 28 litre convection microwave with a quartz heater, LG's 251 auto-cook menu tuned to Indian food, and a ghee-setting program that works in about twelve minutes. This is the oven for a kitchen that wants to bake, grill and reheat from one box rather than buy a microwave and an OTG.",
+       "does": "Convection means it moves hot air, so it bakes - cakes, biscuits, tandoori, a whole chicken - where a solo microwave only heats water inside food and a grill only browns a surface. This one adds a motorised rotisserie that turns the bird in front of the element so it browns all round without you opening the door, and Diet Fry, LG's name for cooking with little or no oil on the same hot-air fan. The stainless cavity wipes clean instead of staining, and 28 litres takes a full tray, which the 20 litre boxes cannot.",
+       "beat": "A convection microwave is two appliances in one box: a microwave for the everyday reheat and a fan-driven oven for baking and grilling, which is why it costs more than a solo and less than an oven plus a microwave. This one adds a rotisserie, so a whole chicken turns under the element. An independent index scores it 84 out of 100, fifth of the fifteen ovens it lists and third of the three rotisserie convection models, which is a fair placing rather than a triumph. Its weakness is the warranty and the price of the extra: one year, where a solo from the same brand gets the same single year, and the rotisserie model costs about 2,500 more than LG's own 28 L convection without one for the same score, so the rotisserie has to be something you will actually use.",
+       "image": "photos/p7/mw-lg-convection.jpg",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is Flipkart's, 4.4 from 4,255. The 84/100 score, the placing and the comparison with the non-rotisserie 28 L are from bestappliance's microwave index, read today; the capacity and the rotisserie are LG's own for the model.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "built-in-ovens",
@@ -529,52 +539,54 @@
      "slug": "freestanding",
      "name": "Freestanding",
      "gate": "",
-     "pick": {
-      "brand": "Bosch",
-      "name": "SMS66GW01I Free Standing Dishwasher, 14 Place Settings",
-      "price": 45490,
-      "store": "Flipkart",
-      "rating": 4.3,
-      "ratings": 5384,
-      "url": "https://www.flipkart.com/bosch-sms66gw01i-free-standing-13-place-settings-intensive-kadhai-cleaning-no-pre-rinse-required-dishwasher/p/itmfdzsgahybprgb?pid=DSWFDZSG7MCTU3GY",
-      "images": [
-       "photos/p8/dw-bosch.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Place settings",
-        "v": "14 on Bosch's sheet (Flipkart lists 13)"
-       },
-       {
-        "k": "Type",
-        "v": "Free standing, 60 cm"
-       },
-       {
-        "k": "Water",
-        "v": "9.5 L on the eco cycle"
-       },
-       {
-        "k": "Power",
-        "v": "228 kWh a year at 220 washes"
-       },
-       {
-        "k": "Programs",
-        "v": "Kadhai and intensive cycles"
-       },
-       {
-        "k": "Warranty",
-        "v": "10 years against rust-through"
-       }
-      ],
-      "proof": "4.3 from 5,384 ratings on the Flipkart listing that carries the Rs 45,490 price",
-      "what": "A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.",
-      "does": "The kadhai and intensive programs run hotter for longer, which is what lifts burnt-on masala and oil film that a European eco cycle leaves behind, and no pre-rinse step means you scrape and load instead of standing at the sink first. Bosch's own sheet puts it at 14 place settings, 9.5 litres of water on the eco cycle and 228 kWh a year at 220 washes - less water than washing the same load by hand. It has a built-in water softener, so hard water does not scale the elements the way it does on machines without one, and Bosch warrants the tub against rust-through for ten years.",
-      "beat": "Fourteen place settings is the size that makes a dishwasher worth having: a day of dishes for four people fits in one load, so it runs once, at night, on the cheap tariff. Bosch's own build is the reason it is here rather than the price: the spray arms and the filter are serviceable, and the salt and rinse-aid dosing is adjustable, which is what a hard-water city needs. What it is not: free. Detergent, salt and rinse aid come to 200 to 400 rupees a month for a family, and the machine only pays that back against running a tap. Service is the other cost: Bosch is better than most, but parts for a rare breakdown can take a week outside the big cities, and owners of older machines describe the service as good at first and less attentive later.",
-      "image": "photos/p8/dw-bosch.jpg",
-      "ratingsNote": "on Flipkart",
-      "evidenceNote": "The rating is Flipkart's, 4.3 from 5,384. The running-cost figure and the service note are from a long-form owner review of the same 13-place Bosch (masalamonk, SMS66GW01I vs SMS66GI01I), and the machine's own spec is Bosch's.",
-      "checked": "2026-12-28"
-     }
+     "picks": [
+      {
+       "brand": "Bosch",
+       "name": "SMS66GW01I Free Standing Dishwasher, 14 Place Settings",
+       "price": 45490,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 5384,
+       "url": "https://www.flipkart.com/bosch-sms66gw01i-free-standing-13-place-settings-intensive-kadhai-cleaning-no-pre-rinse-required-dishwasher/p/itmfdzsgahybprgb?pid=DSWFDZSG7MCTU3GY",
+       "images": [
+        "photos/p8/dw-bosch.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Place settings",
+         "v": "14 on Bosch's sheet (Flipkart lists 13)"
+        },
+        {
+         "k": "Type",
+         "v": "Free standing, 60 cm"
+        },
+        {
+         "k": "Water",
+         "v": "9.5 L on the eco cycle"
+        },
+        {
+         "k": "Power",
+         "v": "228 kWh a year at 220 washes"
+        },
+        {
+         "k": "Programs",
+         "v": "Kadhai and intensive cycles"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years against rust-through"
+        }
+       ],
+       "proof": "4.3 from 5,384 ratings on the Flipkart listing that carries the Rs 45,490 price",
+       "what": "A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.",
+       "does": "The kadhai and intensive programs run hotter for longer, which is what lifts burnt-on masala and oil film that a European eco cycle leaves behind, and no pre-rinse step means you scrape and load instead of standing at the sink first. Bosch's own sheet puts it at 14 place settings, 9.5 litres of water on the eco cycle and 228 kWh a year at 220 washes - less water than washing the same load by hand. It has a built-in water softener, so hard water does not scale the elements the way it does on machines without one, and Bosch warrants the tub against rust-through for ten years.",
+       "beat": "Fourteen place settings is the size that makes a dishwasher worth having: a day of dishes for four people fits in one load, so it runs once, at night, on the cheap tariff. Bosch's own build is the reason it is here rather than the price: the spray arms and the filter are serviceable, and the salt and rinse-aid dosing is adjustable, which is what a hard-water city needs. What it is not: free. Detergent, salt and rinse aid come to 200 to 400 rupees a month for a family, and the machine only pays that back against running a tap. Service is the other cost: Bosch is better than most, but parts for a rare breakdown can take a week outside the big cities, and owners of older machines describe the service as good at first and less attentive later.",
+       "image": "photos/p8/dw-bosch.jpg",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is Flipkart's, 4.3 from 5,384. The running-cost figure and the service note are from a long-form owner review of the same 13-place Bosch (masalamonk, SMS66GW01I vs SMS66GI01I), and the machine's own spec is Bosch's.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "built-in",

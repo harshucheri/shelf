@@ -11,39 +11,6 @@
      "slug": "manuka-umf-or-mgo",
      "name": "Manuka (UMF or MGO)",
      "gate": "",
-     "pick": {
-      "images": [
-       "photos/p2/honey-manuka-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Grade",
-        "v": "UMF 10+"
-       },
-       {
-        "k": "MGO",
-        "v": "263+"
-       },
-       {
-        "k": "Size",
-        "v": "250 g"
-       }
-      ],
-      "brand": "Manuka Health",
-      "name": "Raw Manuka Honey, UMF 10+, MGO 263+",
-      "price": 2689.5,
-      "store": "iHerb",
-      "rating": 4.8,
-      "ratings": 8038,
-      "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
-      "image": "photos/p2/honey-manuka-1.jpg",
-      "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
-      "what": "Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
-      "does": "That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.",
-      "beat": "What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a certified grade rather than a marketing word, with 8,038 buyers at 4.8 behind it. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jars sold for throat claims, and 250 g is a small jar.",
-      "checked": "2026-12-28",
-      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
-     },
      "alt": {
       "brand": "Comvita",
       "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
@@ -59,7 +26,42 @@
        "photos/p2/honey-comvita-2.jpg",
        "photos/p2/honey-comvita-3.jpg"
       ]
-     }
+     },
+     "picks": [
+      {
+       "images": [
+        "photos/p2/honey-manuka-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Grade",
+         "v": "UMF 10+"
+        },
+        {
+         "k": "MGO",
+         "v": "263+"
+        },
+        {
+         "k": "Size",
+         "v": "250 g"
+        }
+       ],
+       "brand": "Manuka Health",
+       "name": "Raw Manuka Honey, UMF 10+, MGO 263+",
+       "price": 2689.5,
+       "store": "iHerb",
+       "rating": 4.8,
+       "ratings": 8038,
+       "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
+       "image": "photos/p2/honey-manuka-1.jpg",
+       "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
+       "what": "Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
+       "does": "That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.",
+       "beat": "What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a certified grade rather than a marketing word, with 8,038 buyers at 4.8 behind it. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jars sold for throat claims, and 250 g is a small jar.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+      }
+     ]
     },
     {
      "slug": "raw-and-unprocessed",
