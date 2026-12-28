@@ -697,7 +697,45 @@
     {
      "slug": "gentle-face-wash",
      "name": "Gentle face wash",
-     "gate": "A wash you can use twice a day without your skin tightening afterwards."
+     "gate": "A wash you can use twice a day without your skin tightening afterwards.",
+     "picks": [
+      {
+       "brand": "CeraVe",
+       "name": "Hydrating Cleanser, 236 ml, for normal to dry skin",
+       "price": 679,
+       "store": "Amazon",
+       "rating": 4.4,
+       "ratings": 36573,
+       "url": "https://www.amazon.in/dp/B07C5R51Q9",
+       "image": "photos/p2/facewash-cerave-hydrating-1.jpg",
+       "images": [
+        "photos/p2/facewash-cerave-hydrating-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Non-foaming cream cleanser"
+        },
+        {
+         "k": "Size",
+         "v": "236 ml pump"
+        },
+        {
+         "k": "Actives",
+         "v": "Ceramides, hyaluronic acid"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        }
+       ],
+       "proof": "4.4 with 36,573 ratings on the Amazon listing that carries the price, Rs 679 for 236 ml",
+       "what": "A cream cleanser that does not foam, sold in a 236 ml pump. Three ceramides and hyaluronic acid are the ingredients that matter, and there is no fragrance in it at all, which is unusual at this price in India.",
+       "does": "It cleans a dry or treated face without the tight, squeaky feeling a foaming wash leaves, and because it does not strip the barrier, the moisturiser that follows has less work to do. It also takes off sunscreen and light makeup if you massage it in for a few seconds before rinsing, though a heavy sunscreen needs a separate step.",
+       "beat": "Where it loses is oily skin and heavy makeup. A non-foaming cream on a face that produces oil all day can feel like it never quite rinsed off, and anyone who wears long-wear base will want a proper first cleanse before this. It also costs more per millilitre than a pharmacy cleanser: Rs 679 for 236 ml against Rs 200-odd for a 100 ml tube of Cetaphil. Cost to own: about two and a half months at twice a day, so roughly Rs 3,000 a year, which is the real price of a fragrance-free cream cleanser. Suits dry, sensitive or retinoid-treated skin; oily skin should take the salicylic wash above instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "salicylic-acid-serum",
@@ -882,7 +920,7 @@
      "gate": "No perfume, no essential oil, nothing to react to."
     }
    ],
-   "blurb": "11 branches, six answered. Each one states what gets in."
+   "blurb": "11 branches, seven answered. Each one states what gets in."
   },
   {
    "slug": "hair",
