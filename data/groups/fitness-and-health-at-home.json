@@ -63,7 +63,57 @@
     {
      "slug": "massage-guns",
      "name": "Massage guns",
-     "gate": ""
+     "gate": "Enough stroke to reach a muscle under your own weight, from a maker who will service it.",
+     "picks": [
+      {
+       "brand": "AGARO",
+       "name": "Galaxy Gun Massager, 25 W, 4 heads",
+       "price": 2109,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 3872,
+       "url": "https://www.flipkart.com/agaro-galaxy-gun-massager-4-heads-6-speed-rechargeable-handheld-massager/p/itm000156164fd03",
+       "images": [
+        "photos/p5/agaro-galaxy-gun.jpg"
+       ],
+       "image": "photos/p5/agaro-galaxy-gun.jpg",
+       "specs": [
+        {
+         "k": "Motor",
+         "v": "25 W, up to 3,500 strokes a minute"
+        },
+        {
+         "k": "Speeds",
+         "v": "6"
+        },
+        {
+         "k": "Heads",
+         "v": "4: round, flat, bullet, fork"
+        },
+        {
+         "k": "Battery",
+         "v": "4,000 mAh, about 3 hours of use from a 5-hour charge"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rating, count and price read from the Flipkart listing on 28 Dec 2026; 25 W motor, 3,500 strokes a minute, 4,000 mAh battery, four heads and the one-year warranty confirmed on agarolifestyle.com for the Galaxy gun massager",
+       "what": "A cordless percussion massager: a 25 W motor driving a piston at up to 3,500 strokes a minute, six speeds, four heads and a 4,000 mAh battery that AGARO rates at about three hours of use from a five-hour charge. It is for the shoulder and lower back that stiffen through a desk day, and for legs the morning after a run.",
+       "does": "The point of the tool is that the head keeps its rhythm into a muscle for as long as you hold it there, so the pressure stays even instead of fading the way a hand does after a minute. The four heads change what it can reach: the round one for a broad back, the flat one along the spine, the bullet into the knot beside the shoulder blade, and the fork either side of the spine. Six speeds let you start light on the neck and press harder into the glutes. AGARO does not publish the stroke depth, so judge it by the muscle it reaches rather than by the number on the box.",
+       "beat": "It loses on force. Rs 2,109 buys a real brand's gun with a one-year warranty and AGARO's service behind it, not the best gun made: a 25 W motor slows when you lean your weight into it, and the deeper, quieter machines that hold their stroke under load cost three to five times as much. Cost to own is the gun and nothing much else, because the battery is the part that ages and it is covered for the first year.",
+       "checked": "2026-12-28",
+       "evidenceNote": "Flipkart lists the same gun at 4.3 from 3,872 ratings at Rs 2,109; AGARO's own page carries the spec sheet but no stroke depth or stall force, so neither is claimed here."
+      }
+     ]
+    },
+    {
+     "slug": "massage-chairs",
+     "name": "Massage chairs",
+     "gate": "A chair that can be serviced where you live, because 60 kg of chair cannot be carried to a service centre.",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any review base is a Rs 54,999 zero-gravity unit with 82 reviews, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here."
     },
     {
      "slug": "foam-rollers",
@@ -76,7 +126,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one states what gets in."
+   "blurb": "4 branches, one answered with one pick. Chairs, rollers and compression are still open."
   }
  ]
 }

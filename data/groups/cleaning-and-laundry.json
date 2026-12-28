@@ -10,7 +10,9 @@
     {
      "slug": "robot",
      "name": "Robot",
-     "gate": "Suction and run time that suit an Indian flat, with a filter you can clean."
+     "gate": "Suction and run time that suit an Indian flat, with a filter you can clean.",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Two are researched and ready: the ECOVACS DEEBOT N30 at Rs 23,999 and the DREAME D10 Plus Gen 2 at Rs 22,999, each with the rating, count and price read from the listing that carries it and the spec sheet read on the maker's own site. Every maker and retailer photograph of both has a phone with an app screen pasted into the frame, and the phone sits inside the width of the machine, so no crop removes it. The cards wait for a clean studio frame rather than run a composite."
     },
     {
      "slug": "cordless-stick",
@@ -352,7 +354,7 @@
       "price": 674,
       "store": "Flipkart",
       "rating": 4.4,
-      "ratings": 1420,
+      "ratings": 1421,
       "url": "https://www.flipkart.com/finish-dishwasher-all-1-max-powerball-dishwashing-detergent/p/itm24f5d488a31b4",
       "images": [
        "photos/p4/det-dishwash-finish-powerball-24.jpg"
