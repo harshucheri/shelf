@@ -2649,7 +2649,37 @@
        "slug": "room-purifiers-by-cadr-band",
        "name": "Room purifiers by CADR band",
        "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/purifier-mi-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Particle CADR",
+          "v": "360 m³/h"
+         },
+         {
+          "k": "Filter",
+          "v": "3-stage composite"
+         },
+         {
+          "k": "Coverage",
+          "v": "up to 43 m²"
+         }
+        ],
+        "brand": "Xiaomi",
+        "name": "Mi Smart Air Purifier 4 Lite",
+        "price": 10999,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 3014,
+        "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832",
+        "image": "photos/p2/purifier-mi-1.jpg",
+        "proof": "360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
+        "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
+        "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
+        "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m³/h is a bedroom machine, not a whole-floor one."
+       }
       },
       {
        "slug": "smoke-and-delhi-winter",
@@ -2670,7 +2700,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "water-purifiers",
