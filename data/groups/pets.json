@@ -171,46 +171,9 @@
      "slug": "litter",
      "name": "Litter",
      "gate": "Litter that clumps so the tray lasts, and does not track across the floor.",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The clumping litters that hold up are Hipkoo bentonite at 4.4 for 485 rupees for 10 kg, Petgine lavender at 4.3 for 563, and Bravo bamboo at 4.2 for 998. Litter is bought by the kilo and by how well it clumps, and the listings photograph a closed bag, so the branch waits for a shot of the litter itself.",
-     "picks": [
-      {
-       "brand": "FurrChild",
-       "name": "Bentonite clumping cat litter, 5 kg",
-       "price": 298,
-       "store": "Flipkart",
-       "rating": 3.7,
-       "ratings": 200,
-       "url": "https://www.flipkart.com/furrchild-bentonite-cat-litter-5-kgs-pet-tray-refill/p/itm99c7dd2f8d19b?pid=PLYHNTDFHFAGNJQJ",
-       "image": "photos/p6/litter-furrchild-bentonite-5kg-1.jpg",
-       "images": [
-        "photos/p6/litter-furrchild-bentonite-5kg-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Weight",
-         "v": "5 kg bag"
-        },
-        {
-         "k": "Type",
-         "v": "Bentonite, clumping"
-        },
-        {
-         "k": "Cost per kg",
-         "v": "Rs 60"
-        },
-        {
-         "k": "Count",
-         "v": "446 ratings - thin, litter is mostly bought in shops"
-        }
-       ],
-       "proof": "3.7 from 200 ratings on the Flipkart listing that carries the Rs 298 price. The 4.3 from 446 that sat here was not this product's record.",
-       "what": "A 5 kg bag of clumping bentonite litter at Rs 298, for a cat that uses a tray indoors.",
-       "does": "Clumping is the property that matters: the wet litter forms a ball you lift out with a scoop, so the tray stays usable for a fortnight instead of a few days, and the rest of the bag is not wasted. Bentonite is heavy enough that it does not track across the floor the way paper or wood litter does, and it holds the smell inside the clump rather than in the air.",
-       "beat": "It is heavy - 5 kg per bag, and a fortnightly full change means carrying it - and the dust is the thing to watch with a cat that sneezes. The record is thin and it is not a good one: 3.7 from 200 ratings, which is the lowest score on the shelf, and it stays on the card because it is the only bentonite litter with any buyers behind it at all. Suits one cat and a covered tray; a two-cat house should buy the 10 kg bag at Rs 48 a kilo instead.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "emptyHead": "Waiting on a listing that still sells the product",
+     "empty": "The clumping litters with real buyers are sold under listings that keep changing hands: the FurrChild listing this branch used to point at now sells a Jimmy Superb litter, and the two current options we found carry thin records - PETOSKA's lavender two-pack at Rs 499 is 4.3 from 790 ratings, Hipkoo's unscented 10 kg at Rs 485 is 4.4 from 79. What would fill the branch: a bentonite litter that prints its grain size and whether it is scented, from a listing stable enough to hold a four-figure record.",
+     "picks": []
     }
    ],
    "blurb": "Litter that clumps, and the tray that goes under it."
