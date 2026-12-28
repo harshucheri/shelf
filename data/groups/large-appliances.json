@@ -87,11 +87,13 @@
         }
        ],
        "proof": "4.4 from 22,826 ratings on the Flipkart listing that carries the Rs 42,990 price",
-       "what": "LG's 9 kg front-loader with AI Direct Drive, steam, ThinQ Wi-Fi and an in-built heater, in middle black with a black glass door and a flat touch panel. This is the machine for a household that would rather the wash be worked out for it than dialled in by hand - and that wants the thing in the utility corner to look like it was made this decade, which it does.",
-       "does": "The direct-drive motor has no belt between it and the drum, and the AI part reads how the load moves to choose the drum motion from six, so cottons, a school shirt and a bedsheet can go in together without you splitting the wash or guessing a programme. Steam is the cycle that earns its place week to week: it refreshes bedding and towels and cuts allergens without a boil wash cooking the fabric, and because the heater is in the machine, the water temperature is its job rather than your geyser's. The drum is 9 kg and the body is 600 mm wide, so a king-size quilt cover and a full family load go in one cycle, and LG's own spec puts the machine at 600 x 850 x 475 mm - check the depth against your utility gap before ordering.",
-       "beat": "What it costs is Rs 13,600 more than the Bosch below, and it is the one here that asks you to trust software with the programme choice - a fair thing to be sceptical about, because when the sensing gets a mixed load wrong you get a longer cycle rather than a better wash. Two things to know from owners rather than from the brochure. The direct-drive drum has no belt to wear out, which is why these machines stay quiet for years, but a direct-drive failure out of warranty is a dearer repair than a belt change - LG's ten-year cover is on the motor, which is the part that would hurt. And every front-loader grows mould in the door gasket if it is shut wet: leave the door ajar after a wash, wipe the folds now and then, keep the detergent drawer open to dry and do not overdose the detergent, and it does not become a problem. Take it if the budget reaches and you want the wash handled, the drum gentle on delicates and the machine looking current; take the Bosch if you want a simpler machine at two-thirds the money.",
+       "what": "A 9 kg front loader with LG's direct-drive motor: the drum is driven from the back of the drum itself, with no belt and no pulley between the motor and the load, which is the whole mechanical argument for it.",
+       "does": "Nine kilos is a week of clothes for four people in one load, and the direct drive is what makes the drum balance a heavy load without the thump a belt-driven machine gives when a duvet lands on one side. The steam cycle is the part that earns its keep in an Indian winter: it is the allergy and dust-mite cycle, not a gimmick.",
+       "beat": "The merit case is mechanical, not popular: no belt to stretch or snap, no pulley bearing to wear, and LG warrants the motor for ten years, which is the part that normally fails. What it is not: ten years is the motor only, not the machine, and the AI sensing that adjusts the wash works in three cycles out of the list. A front loader also means longer cycles and a door gasket that needs drying, and at 42,990 it costs more than the Bosch at 29,390 for two kilos less, so the extra buys capacity and the motor rather than a better wash.",
        "image": "photos/p9/wm-lg-fhp1209z5m.jpg",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The motor type, the 6 Motion cycles and the ten-year motor warranty are LG's own for this model on lg.com; the card says plainly that the ten years covers the motor and not the machine. The rating is Flipkart's, 4.4 from 22,826.",
+       "checked": "2026-12-28"
       },
       {
        "brand": "Bosch",
@@ -559,9 +561,11 @@
       "proof": "4.3 from 5,384 ratings on the Flipkart listing that carries the Rs 45,490 price",
       "what": "A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.",
       "does": "The kadhai and intensive programs run hotter for longer, which is what lifts burnt-on masala and oil film that a European eco cycle leaves behind, and no pre-rinse step means you scrape and load instead of standing at the sink first. Bosch's own sheet puts it at 14 place settings, 9.5 litres of water on the eco cycle and 228 kWh a year at 220 washes - less water than washing the same load by hand. It has a built-in water softener, so hard water does not scale the elements the way it does on machines without one, and Bosch warrants the tub against rust-through for ten years.",
-      "beat": "It loses on service and on price: Rs 45,490 is a lot for a dishwasher, and a Bosch visit outside a metro takes longer than a local brand's, so a breakdown means days of hand-washing. It also wants salt and rinse aid, a refill every few months, and the eco cycle is slower than the intensive one you will use for vessels. Take it if you cook Indian food daily and want the cookware handled, and if you are keeping the machine a decade - the tub warranty is why it can be. If your load is mostly plates and glasses, a cheaper 12 place machine does that job.",
+      "beat": "Fourteen place settings is the size that makes a dishwasher worth having: a day of dishes for four people fits in one load, so it runs once, at night, on the cheap tariff. Bosch's own build is the reason it is here rather than the price: the spray arms and the filter are serviceable, and the salt and rinse-aid dosing is adjustable, which is what a hard-water city needs. What it is not: free. Detergent, salt and rinse aid come to 200 to 400 rupees a month for a family, and the machine only pays that back against running a tap. Service is the other cost: Bosch is better than most, but parts for a rare breakdown can take a week outside the big cities, and owners of older machines describe the service as good at first and less attentive later.",
       "image": "photos/p8/dw-bosch.jpg",
-      "ratingsNote": "on Flipkart"
+      "ratingsNote": "on Flipkart",
+      "evidenceNote": "The rating is Flipkart's, 4.3 from 5,384. The running-cost figure and the service note are from a long-form owner review of the same 13-place Bosch (masalamonk, SMS66GW01I vs SMS66GI01I), and the machine's own spec is Bosch's.",
+      "checked": "2026-12-28"
      }
     },
     {
@@ -622,9 +626,11 @@
        "proof": "4.5 from 2,022 ratings on the Flipkart listing that carries the Rs 17,430 price",
        "what": "A 60 cm wall-mounted chimney with 1500 m3/hr of suction, a BLDC motor and Faber's filterless auto-clean cycle. This is the one for a kitchen that actually fries and tempering that smokes - the suction rating is the number that decides whether the smell leaves the room or settles on the cabinets.",
        "does": "1500 m3/hr is the top of the domestic range, and it is the difference between a chimney that clears a tadka and one that merely looks like it is trying. The BLDC motor is the part that matters day to day: it draws noticeably less power than a conventional motor at the same suction and runs quieter, so you can leave it on through a long cooking session without the noise driving you out of the kitchen. Filterless auto-clean means the oil runs into a collector instead of clogging a mesh filter you have to degrease by hand.",
-       "beat": "It costs Rs 5,650 more than the Sydney below and has a quarter of its buyer base, so it is not the value pick - it is the one to take if your kitchen is small, your cooking is oily and noise bothers you. What it costs to own is electricity (lower than a conventional motor), an occasional collector wipe, and a duct run if you vent outside; there is no filter to buy.",
+       "beat": "The case for it is the motor: a BLDC unit at 1,500 m3/hr that pulls hard on the first three speeds and is quiet enough to talk over on them, with auto-clean so the oil does not become a job. An independent score of 86 out of 100 puts it fifth of the 28 chimneys that reviewer lists and second of the nine T-shape wall-mounted ones, which is a real placing rather than a badge. What it is not is the value: the Elica 60 cm 1,500 m3/hr BLDC filterless costs about 1,431 less and scores two points higher on the same scale, so at 17,430 this is the one to buy if you want Faber's service network and the black T-shape look, not if you want the most suction per rupee.",
        "image": "photos/p9/chimney-faber-coral.jpg",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is Flipkart's, 4.5 from 2,023. The 86/100 score and the Elica comparison are from bestappliance's chimney index, read today, and the suction figure is Faber's own for the model.",
+       "checked": "2026-12-28"
       },
       {
        "brand": "Faber",
