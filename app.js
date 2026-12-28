@@ -13,6 +13,15 @@
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
   const star = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.6l2.9 6.1 6.7.9-4.9 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.4 9.6l6.7-.9z"/></svg>';
+  // Rating line: names where the count comes from, and says so when there is no public count.
+  function rateParts(p) {
+    if (!p.ratings) return { on: false, text: 'no public rating count' };
+    const bits = [];
+    if (p.ratingsNote) bits.push(p.ratingsNote);
+    const namesStore = p.ratingsNote && /\bon\b/.test(p.ratingsNote);
+    if (p.store && !namesStore) bits.push('on ' + p.store);
+    return { on: !!p.rating, text: count(p.ratings) + ' ratings' + (bits.length ? ' ' + bits.join(' ') : '') };
+  }
   const check = '<svg class="gate-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
   const arrow = '<svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>';
   const chev = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
@@ -195,6 +204,7 @@
         </article>`;
       }
       const cards = listPicks(b).map((p, k) => {
+        const r = rateParts(p);
         const img = (p.images && p.images[0]) || '';
         return `<a class="pick-card" href="#/p/${esc(pickSlug(c, b, k))}">
           <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">` : ''}
@@ -205,7 +215,7 @@
             <h4 class="pick-card-name">${esc(p.name)}</h4>
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
             ${p.checked ? `<span class="checked-stamp">checked ${esc(shortDate(p.checked))}</span>` : ''}
-            <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings${p.ratingsNote ? ' ' + esc(p.ratingsNote) : ''}</span></div>
+            <div class="pick-card-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span></div>
             <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
             ${(p.beat || p.why) ? `<p class="pick-card-why2">${esc(p.beat || p.why)}</p>` : ''}
           </div>
@@ -242,6 +252,7 @@
     const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
     renderRail(c); renderChips(c);
     const p = pl[idx];
+    const r = rateParts(p);
     const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
     const specList = (p.specs || []).slice();
     if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
@@ -256,7 +267,7 @@
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(p.name)}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
-        <div class="p-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings${p.ratingsNote ? ' ' + esc(p.ratingsNote) : ''}</span><em>${esc(b.name)}</em></div>
+        <div class="p-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span><em>${esc(b.name)}</em></div>
       </div>
       ${specs ? `<div class="specs">${specs}</div>` : ''}
       <div class="tri">
