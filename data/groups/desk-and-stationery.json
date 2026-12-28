@@ -2,14 +2,6 @@
  "name": "Desk and stationery",
  "categories": [
   {
-   "slug": "notebooks-and-pens",
-   "name": "Notebooks and pens",
-   "kind": "mainstream",
-   "gate": "Paper that takes ink without bleeding, in a size you carry.",
-   "branches": [],
-   "blurb": "4 branches, none answered yet. Each one states what gets in."
-  },
-  {
    "slug": "desk-lamps",
    "name": "Desk lamps",
    "kind": "mainstream",
