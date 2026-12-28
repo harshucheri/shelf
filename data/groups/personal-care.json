@@ -392,7 +392,8 @@
      "slug": "fluoride-free",
      "name": "Fluoride-free toothpaste",
      "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
-     "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page."
+     "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page.",
+     "emptyHead": "Nothing fluoride-free earns a card here"
     },
     {
      "slug": "everyday-toothpaste",
@@ -965,7 +966,8 @@
      "slug": "acne-treatment",
      "name": "Acne treatment",
      "gate": "Something that treats the spot, not just the skin around it.",
-     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment."
+     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
+     "emptyHead": "Acne treatment is a pharmacy product, not a shelf pick"
     },
     {
      "slug": "body-lotion",
