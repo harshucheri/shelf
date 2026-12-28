@@ -14,44 +14,87 @@
      "picks": [
       {
        "images": [
+        "photos/p5/phone-galaxy-s24-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Screen",
+         "v": "6.2 in Dynamic AMOLED 2X, FHD+, 120 Hz"
+        },
+        {
+         "k": "Chip",
+         "v": "Snapdragon 8 Gen 3, 8 GB RAM"
+        },
+        {
+         "k": "Storage",
+         "v": "128 GB"
+        },
+        {
+         "k": "Cameras",
+         "v": "50 MP + 12 MP rear, 12 MP front"
+        },
+        {
+         "k": "Battery",
+         "v": "4,000 mAh, 25 W wired"
+        }
+       ],
+       "brand": "Samsung",
+       "name": "Galaxy S24 5G, 128 GB",
+       "price": 49999,
+       "mrp": 74999,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 57424,
+       "url": "https://www.flipkart.com/samsung-galaxy-s24-5g-snapdragon-cobalt-violet-128-gb/p/itm994d8dcac3256",
+       "image": "photos/p5/phone-galaxy-s24-1.jpg",
+       "checked": "2026-12-28",
+       "ratingsNote": "4.6 from 57,424 is Flipkart's count on the listing that carries the Rs 49,999 price, for the Cobalt Violet 128 GB unit.",
+       "proof": "Specs read from the Flipkart listing's own spec sheet: model SM-S921EZVIINS, Snapdragon 8 Gen 3 with Adreno 750, 6.2-inch Dynamic AMOLED 2X at 2340 x 1080, 120 Hz, 8 GB RAM, 128 GB, 50 MP + 12 MP rear, 12 MP front, 4,000 mAh, Android 15. Samsung's Indian S24 shipped on Exynos 2400 and a Snapdragon version followed in late 2025 (SamMobile, September 2025), which is the one this listing sells. The frame is Samsung's own gallery render of the Cobalt Violet body (SM-S921BZVCINS), front and back on white, with no badge or campaign text on it. Resale checked against Cashify's buy price today: Rs 33,740 for an 8 GB / 128 GB S24. Price Rs 49,999 against an MRP of Rs 74,999, so it is a discounted unit, not the standing price.",
+       "what": "Samsung's small flagship from 2024, in the Snapdragon form that reached India in late 2025: a 6.2-inch 120 Hz AMOLED, the Snapdragon 8 Gen 3, 8 GB of RAM and a 50 MP main camera, at Rs 49,999.",
+       "does": "It is the better phone for the money, and the margin is not small. Against the iPhone 15 at Rs 69,999 it costs twenty thousand less and gives a 120 Hz screen where the iPhone 15 is still 60 Hz - the difference you feel every time you scroll - plus a flagship Snapdragon, a telephoto-free but genuinely good 50 MP main camera, and Samsung's seven-year update commitment, which runs to 2031 and is longer than Apple's usual five to six years from launch. On net cost it wins twice: it starts Rs 20,000 cheaper and still comes out ahead after resale, because Cashify buys a used S24 128 GB at Rs 33,740 today, so the S24 costs about Rs 16,300 across its life against roughly Rs 26,200 for the iPhone.",
+       "beat": "Where it loses: resale is genuinely weaker - the same Cashify check pays Rs 43,800 for a used iPhone 15 128 GB, ten thousand more - and the iPhone holds that advantage for anyone who upgrades every two or three years. Video is not close: the iPhone's stabilisation and dynamic range beat this camera in anything moving. The 4,000 mAh battery is a day and no more, charging is 25 W against the 45 W and 80 W phones at this price, and the S25 has replaced it, so this is last year's model being cleared. It is not the phone for heavy gaming either - the small body heat-soaks. It suits someone who wants a compact flagship, keeps a phone four years or more, and would rather spend the difference on something else."
+      },
+      {
+       "images": [
         "photos/p5/phone-iphone15-1.jpg"
        ],
        "specs": [
         {
          "k": "Screen",
-         "v": "6.1-inch OLED, 60 Hz"
-        },
-        {
-         "k": "Camera",
-         "v": "48 MP main, 12 MP ultrawide"
+         "v": "6.1 in OLED, 60 Hz"
         },
         {
          "k": "Chip",
          "v": "A16 Bionic"
         },
         {
-         "k": "Port",
-         "v": "USB-C"
-        },
-        {
          "k": "Storage",
          "v": "128 GB"
+        },
+        {
+         "k": "Cameras",
+         "v": "48 MP main + 12 MP ultrawide"
+        },
+        {
+         "k": "Port",
+         "v": "USB-C"
         }
        ],
        "brand": "Apple",
        "name": "iPhone 15, 128 GB",
        "price": 69999,
+       "mrp": 74900,
        "store": "Flipkart",
        "rating": 4.6,
        "ratings": 250765,
        "url": "https://www.flipkart.com/apple-iphone-15-black-128-gb/p/itm3234701b0863a",
        "image": "photos/p5/phone-iphone15-1.jpg",
-       "proof": "6.1-inch OLED, 48 MP main camera with a 2x sensor crop, 12 MP ultrawide, A16 Bionic, USB-C, 128 GB. Compared at Flipkart (4.6 from 250,765 ratings, Rs 69,999), with the frame from Croma's listing of the same 128 GB Black model. The rating count is for the 128 GB Black iPhone 15 on that listing, not an aggregate across variants.",
-       "what": "A 6.1-inch phone with the Dynamic Island, a 48 MP main camera, USB-C and Apple's A16 chip.",
-       "does": "The 48 MP sensor bins down to a 24 MP photo by default and gives a 2x crop that holds up as a real focal length, so two lenses cover three useful views. USB-C means the same cable as a laptop and an iPad, and the A16 will take iOS updates for five or six years, which is the honest reason to pay iPhone money: the phone is still current when a cheaper Android has stopped getting security patches. 4.6 from 250,765 ratings is the largest record of any phone in this branch.",
-       "beat": "Where it loses: the screen is 60 Hz in a market where a Rs 20,000 Android runs 120 Hz, so scrolling looks coarser than the price suggests; charging is slow at around 20 W with no charger in the box; and the 128 GB base fills fast if you shoot 4K video. Cost to own is the battery service around year three - the one predictable expense - against the best resale value in the business. It suits someone who wants one phone for five years; if the high-refresh screen matters, the Pro is the step up.",
        "checked": "2026-12-28",
-       "mrp": 74900
+       "ratingsNote": "4.6 from 250,765 is Flipkart's count on the listing that carries the Rs 69,999 price, for the 128 GB Black unit.",
+       "proof": "6.1-inch OLED, A16 Bionic, 48 MP main camera with a 2x sensor crop, 12 MP ultrawide, USB-C, 128 GB. Compared at Flipkart (4.6 from 250,765 ratings, Rs 69,999, MRP Rs 74,900), with the frame from Croma's listing of the same 128 GB Black model. Resale checked against Cashify's buy price today: Rs 43,800 for a 128 GB iPhone 15, against Rs 33,740 for the Galaxy S24.",
+       "what": "Apple's 2023 phone with the A16 chip, a 48 MP main camera, USB-C and a 6.1-inch OLED that still runs at 60 Hz.",
+       "does": "What it wins on is not the camera count or the benchmark. It is what the phone is worth in three years, and how long it keeps getting updates without the maker losing interest. Cashify pays Rs 43,800 for a used 128 GB iPhone 15 today against Rs 33,740 for the Galaxy S24 - ten thousand more for a phone of the same age - which is the difference between a phone you sell and a phone you write off. Apple supports its phones for five to six years from launch, iOS updates arrive on the day they are announced rather than months later, service is in every city, and video from this camera beats anything Android makes at twice the price. Those are the reasons to pay Rs 69,999 rather than Rs 49,999.",
+       "beat": "Where it loses: the screen is 60 Hz in 2026, and next to the Galaxy S24's 120 Hz it looks like a phone from two generations back every time you scroll. It costs Rs 20,000 more than that S24 and has the shorter update promise of the two - Samsung now commits to seven years, Apple to roughly five or six. There is no charger in the box, charging is 20 W, the 128 GB fills quickly if you shoot video, and the A16 is no longer the fastest chip you can buy at this money. It suits someone inside Apple's ecosystem, or someone who upgrades every two or three years and would rather lose less at the end than pay less at the start."
       }
      ]
     },
