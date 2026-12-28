@@ -5,7 +5,7 @@
    "slug": "dental",
    "name": "Dental",
    "kind": "mainstream",
-   "gate": "One named thing someone would actually search for and buy, with the job it does in the name.",
+   "gate": "A paste or a brush that does the job its label claims, at a price that makes twice a day affordable.",
    "branches": [
     {
      "slug": "electric-toothbrush",
@@ -607,7 +607,7 @@
    "slug": "skincare",
    "name": "Skincare",
    "kind": "mainstream",
-   "gate": "One job, named the way you would search for it.",
+   "gate": "An active named at a percentage you can read, in a formula built for the skin type it is sold for.",
    "branches": [
     {
      "slug": "salicylic-acid-face-wash",
@@ -1839,7 +1839,7 @@
    "slug": "body-and-bath",
    "name": "Body and bath",
    "kind": "mainstream",
-   "gate": "A formula that suits daily washing, in a size that lasts.",
+   "gate": "What goes on the skin in the shower and after it, in sizes that last a month.",
    "branches": [
     {
      "slug": "body-wash",
