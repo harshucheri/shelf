@@ -224,7 +224,7 @@
         <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
-        ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*\d+\s+of\s+\d+\s+branches?\s+answered\.?\s*/i, '').trim(); return `<p class="cat-blurb">${esc(rest ? head + ' ' + rest : head)}</p>`; })()}
+        ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return `<p class="cat-blurb">${esc(rest ? head + ' ' + rest : head)}</p>`; })()}
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
       </header>
       <div class="branches">${rows}</div>
