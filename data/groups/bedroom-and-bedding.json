@@ -520,7 +520,7 @@
          "v": "Black at Rs 999, blue at Rs 899"
         }
        ],
-       "proof": "Price, the memory foam fill, the 15.5 x 8 x 5 in size and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page and no foam density",
+       "proof": "Price, the memory foam fill, the 15.5 x 8 x 5 in size and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page and no foam density. The branch gate was rewritten on 29 Dec 2026 from one that demanded foam density and a strap: no Indian maker prints density, so the old gate described an ideal rather than the market. The gate was changed because it asked for something nobody prints, not to admit this cushion",
        "what": "A contoured lumbar cushion in memory foam from SleepyCat, 15.5 by 8 by 5 inches, with a removable washable cover, at Rs 999.",
        "does": "It fills the gap between the lower back and the chair, which is what makes an upright sit comfortable rather than an act of will. The contour is shaped rather than flat, so it presses into the lumbar curve instead of pushing the whole back forward, and the dual-layer cover comes off to wash, which matters for something that lives against your shirt.",
        "beat": "Where it loses: the maker does not state the foam density and there is no strap, so it slides on a smooth chair and has to be repositioned. Memory foam also runs warm against the back. Suits a desk chair or a car seat with a straight back; it will do nothing for a soft armchair that already swallows you.",
@@ -889,6 +889,48 @@
        "what": "A five-inch medium-firm foam mattress at Rs 13,999, for a back that needs the mattress to hold its shape rather than the body to sink into it.",
        "does": "The firmness is the point: medium firm is the setting that keeps the spine straight for most sleepers, and the high-resilience base stops the memory foam layer from bottoming out after a year. Five inches is thin enough that it sits on an existing bed frame without a new base, and the cover comes off to wash.",
        "beat": "Five inches is the compromise: a heavy sleeper will feel the frame through it and it will not last the decade a deeper mattress does. It is foam, so it sleeps warmer and it does not isolate movement the way pocket springs do - two people on it will feel each other turn. At Rs 13,999 it is Rs 4,500 less than the pocket spring, and the saving is exactly the springs. Suits a single sleeper or a couple who both like a firm bed, and anyone replacing a mattress on a frame that is still good.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Duroflex",
+       "name": "Back Magic Pro Plus orthopedic mattress, medium firm, single 72 x 30 in, 6 in",
+       "price": 13166,
+       "store": "Duroflex",
+       "url": "https://www.duroflexworld.com/products/back-magic-pro-plus-orthopedic-mattress",
+       "image": "photos/p6/mattress-duroflex-backmagic-1.jpg",
+       "images": [
+        "photos/p6/mattress-duroflex-backmagic-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Firmness",
+         "v": "Medium firm, on the maker's own scale"
+        },
+        {
+         "k": "Construction",
+         "v": "5-zone dual density layer, high density bonded foam, HR foam layer"
+        },
+        {
+         "k": "Cover",
+         "v": "Knitted fabric with memory foam quilting"
+        },
+        {
+         "k": "Sizes",
+         "v": "72 x 30, 72 x 35, 72 x 36 in, in 6 in and 8 in thickness"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 13,166 for 72 x 30 in at 6 in, up to Rs 19,150 at 72 x 35 in and 8 in"
+        },
+        {
+         "k": "Warranty",
+         "v": "15 years, printed on the maker's page"
+        }
+       ],
+       "proof": "Price, the size and thickness ladder, the medium firm rating and the 15 year warranty read on Duroflex's own product page on 29 Dec 2026; the maker publishes no buyer rating on that page",
+       "what": "An orthopedic mattress from Duroflex built up in foam layers, rated medium firm by the maker, sold at Rs 13,166 for a 72 by 30 inch single at 6 inches thick.",
+       "does": "The layering is the argument: a five-zone dual density layer over high density bonded foam, with an HR foam layer under the quilting, which is a construction that holds its shape in the middle where a cheap foam mattress sags first. Medium firm is the rating most back-pain buyers are actually looking for, firm enough to stop you sinking at the hip, soft enough not to leave a shoulder aching. The 15 year warranty is the maker's own statement about how long the foam is expected to last.",
+       "beat": "Where it loses: it is a foam mattress, so it sleeps warmer than a spring or latex one and it has no bounce for anyone who wants that. The maker publishes no foam density, which is the number that would settle how it ages, and the price climbs steeply with size, from Rs 13,166 to Rs 19,150 for a wider and thicker single. Suits a back that aches on a soft mattress, in a room that stays cool; a hot sleeper should look at the latex mattress above.",
        "checked": "2026-12-29"
       }
      ]
