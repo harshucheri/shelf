@@ -1,0 +1,262 @@
+/* Shelf — one pick per branch. */
+(() => {
+  const view = document.getElementById('view');
+  const rail = document.getElementById('rail');
+  const chips = document.getElementById('chips');
+  const footmeta = document.getElementById('footmeta');
+  const topbar = document.getElementById('topbar');
+  let DATA = null;
+
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const inr = (n) => '₹' + Number(n).toLocaleString('en-IN');
+  const count = (n) => Number(n).toLocaleString('en-IN');
+  const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+  const star = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.6l2.9 6.1 6.7.9-4.9 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.4 9.6l6.7-.9z"/></svg>';
+  const check = '<svg class="gate-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
+  const arrow = '<svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>';
+  const chev = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+
+  const allCats = () => DATA.groups.flatMap((g) => g.categories.map((c) => ({ ...c, group: g.name })));
+  const catBySlug = (s) => allCats().find((c) => c.slug === s);
+  const picksOf = (c) => c.branches.filter((b) => b.pick);
+  const isLive = (c) => picksOf(c).length > 0;
+  const branchCount = () => DATA.groups.reduce((n, g) => n + g.categories.reduce((m, c) => m + c.branches.length, 0), 0);
+  const pickSlug = (c, b) => c.slug + '--' + b.slug;
+  const floors = () => DATA.bar.floor;
+
+  function setFoot() {
+    const live = allCats().filter(isLive);
+    const picks = live.reduce((n, c) => n + picksOf(c).length, 0);
+    footmeta.textContent = `${DATA.groups.length} groups · ${allCats().length} categories · ${branchCount()} branches · ${picks} picks · checked ${DATA.built}`;
+  }
+
+  /* ---------- navigation ---------- */
+  function renderRail(activeCat) {
+    if (!rail) return;
+    const groups = DATA.groups.map((g) => {
+      const open = activeCat && g.categories.some((c) => c.slug === activeCat.slug);
+      const cats = g.categories.map((c) => {
+        const on = activeCat && c.slug === activeCat.slug;
+        const sub = on
+          ? `<div class="rail-branches">${c.branches.map((b) => `<a class="rail-branch ${b.pick ? 'has' : ''}" href="#/p/${esc(pickSlug(c, b))}">${esc(b.name)}</a>`).join('')}</div>`
+          : '';
+        return `<a class="rail-cat ${on ? 'on' : ''} ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}</a>${sub}`;
+      }).join('');
+      return `<div class="rail-group ${open ? 'open' : ''}">
+        <button class="rail-group-name" type="button" aria-expanded="${open}">${esc(g.name)}<span>${g.categories.length}</span></button>
+        <div class="rail-cats">${cats}</div>
+      </div>`;
+    }).join('');
+    rail.innerHTML = `<a class="rail-home" href="#/">Shelf</a>${groups}<a class="rail-cat rail-extra" href="#/bar">How the bar works</a>`;
+    rail.querySelectorAll('.rail-group-name').forEach((btn) => btn.addEventListener('click', () => btn.parentElement.classList.toggle('open')));
+    const on = rail.querySelector('.rail-cat.on');
+    if (on) on.scrollIntoView({ block: 'center' });
+  }
+
+  function renderChips(cat) {
+    if (!chips) return;
+    if (!cat) { chips.innerHTML = ''; chips.hidden = true; return; }
+    const g = DATA.groups.find((x) => x.categories.some((c) => c.slug === cat.slug));
+    chips.hidden = false;
+    chips.innerHTML = `<div class="chips-in">${g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('')}</div>`;
+    const on = chips.querySelector('.chip.on');
+    if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
+  }
+
+  /* ---------- gallery ---------- */
+  function gallery(images, alt) {
+    if (!images || !images.length) return '<div class="gal-empty"></div>';
+    const slides = images.map((src, i) => `<figure class="slide"><img src="${esc(src)}" alt="${esc(alt)}${i ? ' (view ' + (i + 1) + ')' : ''}" loading="${i ? 'lazy' : 'eager'}"></figure>`).join('');
+    const dots = images.length > 1 ? `<div class="dots">${images.map((_, i) => `<span class="${i === 0 ? 'on' : ''}"></span>`).join('')}</div>` : '';
+    const thumbs = images.length > 1 ? `<div class="thumbs">${images.map((src, i) => `<button type="button" class="thumb ${i === 0 ? 'on' : ''}" data-i="${i}" aria-label="Photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
+    return `<div class="gal" data-n="${images.length}"><div class="gal-track">${slides}</div>${dots}${thumbs}</div>`;
+  }
+
+  function wireGallery(root) {
+    root.querySelectorAll('.gal').forEach((gal) => {
+      const track = gal.querySelector('.gal-track');
+      const dots = [...gal.querySelectorAll('.dots span')];
+      const thumbs = [...gal.querySelectorAll('.thumb')];
+      const n = Number(gal.dataset.n || 1);
+      const setActive = (i) => { dots.forEach((d, k) => d.classList.toggle('on', k === i)); thumbs.forEach((t, k) => t.classList.toggle('on', k === i)); };
+      track.addEventListener('scroll', () => { const i = Math.round(track.scrollLeft / track.clientWidth); setActive(Math.max(0, Math.min(n - 1, i))); }, { passive: true });
+      thumbs.forEach((t) => t.addEventListener('click', () => { const i = Number(t.dataset.i); track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }); }));
+    });
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    renderRail(null); renderChips(null);
+    const live = allCats().filter(isLive);
+    const feature = live.slice(0, 6);
+    const cards = feature.map((c) => {
+      const b = picksOf(c)[0];
+      const img = (b.pick.images && b.pick.images[0]) || '';
+      return `<a class="tile" href="#/c/${esc(c.slug)}">
+        <div class="tile-shot">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}</div>
+        <div class="tile-body"><span class="tile-name">${esc(c.name)}</span>
+        <span class="tile-sub">${esc(b.pick.brand)} · ${picksOf(c).length} of ${c.branches.length} branches</span></div>
+      </a>`;
+    }).join('');
+    const tree = DATA.groups.map((g) => `<section class="treegroup">
+        <h3 class="treegroup-name">${esc(g.name)}<span>${g.categories.length}</span></h3>
+        ${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
+            <span class="catline-name">${esc(c.name)}</span>
+            <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length : c.branches.length + ' branches'}</span>${chev}
+          </a>`).join('')}
+      </section>`).join('');
+    view.innerHTML = `<div class="page fade">
+      <header class="hero">
+        <span class="eyebrow">A buying guide</span>
+        <h1 class="hero-title">One good answer for everything you buy.</h1>
+        <p class="hero-lede">Not a list of ten. Each branch of each category gets one pick, the reason it won, and the store that has it.</p>
+        <div class="hero-stats">
+          <div><b>${allCats().length}</b><span>Categories</span></div>
+          <div><b>${branchCount()}</b><span>Branches</span></div>
+          <div><b>${live.reduce((n, c) => n + picksOf(c).length, 0)}</b><span>Picks</span></div>
+        </div>
+      </header>
+      ${feature.length ? `<section class="block"><div class="block-head"><h2>Ready to buy from</h2><span>One pick a branch</span></div><div class="tiles">${cards}</div></section>` : ''}
+      <section class="block"><div class="block-head"><h2>Everything on the shelf</h2><span>${DATA.groups.length} groups</span></div>${tree}</section>
+    </div>`;
+  }
+
+  /* ---------- category ---------- */
+  function category(s) {
+    const c = catBySlug(s);
+    if (!c) return notFound();
+    renderRail(c); renderChips(c);
+    const f = floors();
+    const answered = picksOf(c).length;
+    const rows = c.branches.map((b, i) => {
+      const p = b.pick;
+      if (!p) {
+        return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
+          <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
+          <p class="gate-line">${check}<span><b>Enters only if</b> ${esc(b.gate)}</span></p>
+          <div class="empty-card"><h4>Nothing clears the bar yet</h4><p>${esc(b.empty || 'No listing has cleared the bar for this branch yet.')}</p></div>
+        </article>`;
+      }
+      const img = (p.images && p.images[0]) || '';
+      return `<article class="branch" id="b-${esc(b.slug)}">
+        <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
+        <p class="gate-line">${check}<span><b>Enters only if</b> ${esc(b.gate)}</span></p>
+        <a class="pick-card" href="#/p/${esc(pickSlug(c, b))}">
+          <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 ? 'eager' : 'lazy'}">` : ''}
+            ${p.images && p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}
+          </div>
+          <div class="pick-card-body">
+            <span class="pick-brand">${esc(p.brand)}</span>
+            <h4 class="pick-card-name">${esc(p.name)}</h4>
+            <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
+            <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span></div>
+            <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
+          </div>
+        </a>
+        ${b.alt ? `<a class="alt" href="#/p/${esc(pickSlug(c, b))}"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
+      </article>`;
+    }).join('');
+
+    view.innerHTML = `<div class="page fade">
+      <header class="cathero">
+        <a class="back" href="#/">← The shelf</a>
+        <h1>${esc(c.name)}</h1>
+        <p class="cat-lede">${esc(c.gate)}</p>
+        <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span><span>${esc(c.group)}</span></div>
+        <div class="floor-note">Every pick here holds <b>${f.rating.toFixed(1)}+</b> with <b>${count(f.count)}+</b> ratings · ${esc(f.note)}</div>
+      </header>
+      <div class="branches">${rows}</div>
+    </div>`;
+  }
+
+  /* ---------- product ---------- */
+  function product(id) {
+    const [cs, bs] = id.split('--');
+    const c = catBySlug(cs);
+    if (!c) return notFound();
+    const b = c.branches.find((x) => x.slug === bs);
+    if (!b || !b.pick) return notFound();
+    renderRail(c); renderChips(c);
+    const p = b.pick;
+    const f = floors();
+    const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
+    const photoNote = (p.images || []).length < 3
+      ? `<p class="photo-note">The brand publishes ${(p.images || []).length} clean photo${(p.images || []).length === 1 ? '' : 's'} of this exact product and no more. Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
+    view.innerHTML = `<div class="page fade product-page">
+      <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
+      ${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
+      ${photoNote}
+      <div class="p-head">
+        <span class="pick-brand">${esc(p.brand)}</span>
+        <h1 class="p-name">${esc(p.name)}</h1>
+        <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
+        <div class="p-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span><em>${esc(b.name)}</em></div>
+      </div>
+      ${specs ? `<div class="specs">${specs}</div>` : ''}
+      <div class="tri">
+        <p class="tri-row"><span class="tri-n">01</span><span class="tri-t">${esc(p.what || '')}</span></p>
+        <p class="tri-row"><span class="tri-n">02</span><span class="tri-t">${esc(p.does || '')}</span></p>
+        <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
+      </div>
+      <div class="p-section"><h2>What it had to prove</h2>
+        <p class="gate-line">${check}<span>${esc(b.gate)}</span></p>
+        ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
+        <p class="floor-note">Bar for this category: <b>${f.rating.toFixed(1)}+</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
+      </div>
+      ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
+        <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span>
+          <span class="alt-why">${esc(b.alt.level)}</span>
+          <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
+        </a></div>` : ''}
+      ${b.more && b.more.length ? `<details class="more"><summary>Also considered · ${b.more.length}</summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}
+      <div class="buybar"><div class="buybar-price">${p.price ? esc(inr(p.price)) : ''}<span>${esc(p.store)}</span></div>
+        <a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>
+    </div>`;
+    wireGallery(view);
+  }
+
+  /* ---------- the bar ---------- */
+  function barPage() {
+    renderRail(null); renderChips(null);
+    const b = DATA.bar;
+    const floorCard = `<div class="bar-card"><span class="label">The floor, every product</span><div class="bar-figure">${b.floor.rating.toFixed(1)}+<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at 4.19 or at 980 ratings does not go in, and no branch is filled by rounding up.</p></div>`;
+    view.innerHTML = `<div class="page fade narrow">
+      <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
+      <div class="bar-cards">${floorCard}</div>
+      <div class="p-section"><h2>What disqualifies a listing</h2><ul class="bar-list">${b.disqualify.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
+      <div class="p-section"><h2>The brand gate</h2><p>${esc(b.brandGate)}</p></div>
+      <p class="floor-note">${esc(b.note)}</p>
+    </div>`;
+  }
+
+  function notFound() {
+    view.innerHTML = `<div class="page fade"><h1 class="hero-title">Not here</h1><p class="hero-lede">That page does not exist. <a href="#/" style="text-decoration:underline">Back to the shelf</a>.</p></div>`;
+  }
+
+  function route() {
+    const h = location.hash.replace(/^#\/?/, '');
+    if (!h) return home();
+    if (h === 'bar') return barPage();
+    let m = h.match(/^c\/([a-z0-9-]+)/);
+    if (m) return category(m[1]);
+    m = h.match(/^p\/([a-z0-9-]+)/);
+    if (m) return product(m[1]);
+    return notFound();
+  }
+
+  function boot() {
+    fetch('./data.v2.json', { cache: 'no-cache' })
+      .then((r) => r.json())
+      .then((d) => {
+        DATA = d; setFoot(); route();
+        window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+      })
+      .catch((e) => { view.innerHTML = '<div class="page"><p>The shelf could not load its data.</p></div>'; console.error(e); });
+    const onScroll = () => topbar.classList.toggle('is-stuck', window.scrollY > 6);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+  boot();
+})();

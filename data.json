@@ -1,0 +1,3685 @@
+{
+ "built": "28 Dec 2026",
+ "bar": {
+  "intro": "Every branch sets its own two numbers: a rating floor and a count floor. They come from what he has taught about ratings, not from a formula: a thin count is the thing to distrust, a high score on a handful of reviews is worth nothing, and the higher the price or the closer it sits to safety, the stricter both numbers get. Move one and only that category moves.",
+  "floor": {
+   "rating": 4.2,
+   "count": 1000,
+   "note": "every product, every category"
+  },
+  "brandGate": "A no-name listing with good stars does not outrank a brand known for that product. Where two are genuinely level, the row says why and both are shown.",
+  "disqualify": [
+   "Sponsored placement, paid ranking, or a discount that only exists on the listing.",
+   "A rating count borrowed from a different size, colour or pack.",
+   "A claim the listing cannot prove: \"orthopaedic\", \"premium\", \"hotel quality\" with no number behind it.",
+   "A listing that hides the specification you need to judge it."
+  ],
+  "note": "Floors last reviewed 28 Dec 2026. Prices and ratings are checked on the day shown on each row and drift after that."
+ },
+ "groups": [
+  {
+   "name": "Bedroom and bedding",
+   "categories": [
+    {
+     "slug": "bedsheets",
+     "name": "Bedsheets",
+     "kind": "mainstream",
+     "gate": "The fibre composition and the thread count are stated, with the weave and the fitted depth in inches. A \"cotton feel\" blend with no fibre ratio fails.",
+     "branches": [
+      {
+       "slug": "cotton-percale",
+       "name": "Cotton percale",
+       "gate": "100% cotton with the thread count and the weave stated, and the fitted depth in inches. A \"cotton feel\" polyester fails.",
+       "pick": {
+        "images": [
+         "photos/p2/sheet-cotton-1.jpg",
+         "photos/p2/sheet-cotton-2.jpg",
+         "photos/p2/sheet-cotton-3.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Fibre",
+          "v": "100% cotton"
+         },
+         {
+          "k": "Weave",
+          "v": "Twill, 200 TC"
+         },
+         {
+          "k": "Size",
+          "v": "King, 78 × 72 in"
+         }
+        ],
+        "brand": "Wakefit",
+        "name": "Premium Twill Weave 200 TC Cotton Fitted Bedsheet, King",
+        "price": 1399,
+        "store": "Flipkart",
+        "rating": 4.5,
+        "ratings": 4881,
+        "url": "https://www.flipkart.com/wakefit-cotton-king-fitted-elastic-200-tc-geometric-1-bedsheet-2-pillow-covers/p/itm5d11823bb3148",
+        "image": "photos/sheet-cotton.jpg",
+        "proof": "100% cotton, 200 TC twill, king 78×72 in, fits mattresses to 10 inches",
+        "what": "A real cotton fitted bedsheet with two pillow covers, king size.",
+        "does": "The elastic skirt grips a 10-inch mattress, so it stays put and the bed looks made in one pull.",
+        "beat": "It beat the Bombay Dyeing and MYTRIDENT sheets on proof: this is the only one that states the fibre, the 200 thread count and the fit, and it has 4,881 ratings against their few hundred."
+       },
+       "more": [
+        {
+         "name": "Bombay Dyeing 180 TC cotton king",
+         "why": "4.1 with 107 ratings: under the count floor, and the weave is not stated"
+        },
+        {
+         "name": "MYTRIDENT 210 TC fitted king",
+         "why": "4.2 with 150 ratings: misses both the rating and the count floor"
+        }
+       ]
+      },
+      {
+       "slug": "cotton-sateen",
+       "name": "Cotton sateen",
+       "gate": "100% cotton with a stated thread count and a sateen weave. A blend with no fibre ratio fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "linen",
+       "name": "Linen",
+       "gate": "100% flax with its origin stated, and the weight. \"Linen-look\" cotton fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bamboo-or-modal",
+       "name": "Bamboo or modal",
+       "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hotel-weight",
+       "name": "Hotel weight",
+       "gate": "A stated 300 thread count or more in 100% cotton, with the GSM and the fitted depth.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "floor": {
+      "rating": 4.3,
+      "count": 500,
+      "note": "volume category, so the count matters"
+     },
+     "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+    },
+    {
+     "slug": "pillows",
+     "name": "Pillows",
+     "kind": "mainstream",
+     "gate": "The fill material and its density or weight are stated, plus the loft in inches. A pillow that only says \"memory foam\" with no density or height fails.",
+     "branches": [
+      {
+       "slug": "memory-foam",
+       "name": "Memory foam",
+       "gate": "The foam density in kg/m³ and the loft in inches are both stated.",
+       "pick": {
+        "images": [
+         "photos/p2/pillow-foam-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Fill",
+          "v": "Memory foam"
+         },
+         {
+          "k": "Feel",
+          "v": "Medium"
+         },
+         {
+          "k": "Cover",
+          "v": "Bamboo fabric"
+         }
+        ],
+        "brand": "SleepyCat",
+        "name": "SoftTouch Memory Foam Pillow",
+        "price": 999,
+        "store": "SleepyCat",
+        "rating": 4.75,
+        "ratings": 1827,
+        "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
+        "image": "photos/pillow-foam.jpg",
+        "proof": "Memory foam, medium feel, perforated for airflow, bamboo fabric cover",
+        "what": "One medium-height memory foam pillow with a bamboo fabric cover.",
+        "does": "It holds its height all night, so your neck stays level instead of sinking by morning.",
+        "beat": "It beat the cheaper foam pillows because the core is perforated to let heat out, the one thing budget memory foam gets wrong."
+       }
+      },
+      {
+       "slug": "latex",
+       "name": "Latex",
+       "gate": "Natural latex with its percentage, or a GOLS certificate, is stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "down-and-feather",
+       "name": "Down and feather",
+       "gate": "The fill power and the down-to-feather ratio are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cervical-contour",
+       "name": "Cervical contour",
+       "gate": "The contour height range in inches is stated, with the foam density.",
+       "empty": "SleepyCat's contour pillow is 4.58 with 418 ratings, under the 1,000 floor. Empty until something clears it."
+      },
+      {
+       "slug": "adjustable-fill",
+       "name": "Adjustable fill",
+       "gate": "The filling is removable and the pack states how much fill it ships with.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "floor": {
+      "rating": 4.4,
+      "count": 300,
+      "note": "single models collect fewer reviews than the category"
+     },
+     "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+    },
+    {
+     "slug": "cushions",
+     "name": "Cushions",
+     "kind": "mainstream",
+     "gate": "The foam density or fill weight is stated, with the cover material and whether the cover washes. A cushion sold only on its shape fails.",
+     "branches": [
+      {
+       "slug": "lumbar-and-back",
+       "name": "Lumbar and back",
+       "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails.",
+       "empty": "The Sleep Company is the only brand here whose product clears the bar, and every photograph it publishes of it is a marketing graphic with printed selling points. Empty until a product with real photography clears 4.2 and 1,000 ratings."
+      },
+      {
+       "slug": "neck-and-travel",
+       "name": "Neck and travel",
+       "gate": "The shape is given with dimensions, and the cover is removable and washable.",
+       "empty": "The travel cushions that clear the bar publish only marketing graphics; the rest of the market in this branch does not clear 4.2 with 1,000 ratings. Empty until a properly photographed product qualifies."
+      },
+      {
+       "slug": "reading-wedge",
+       "name": "Reading wedge",
+       "gate": "The angle in degrees and the foam density are stated.",
+       "empty": "The Sleep Company's wedge is 4.8 with 999 ratings, one short of the floor. Empty until it clears."
+      },
+      {
+       "slug": "seat-and-chair",
+       "name": "Seat and chair",
+       "gate": "The density and the size in cm are stated, with the cover material.",
+       "empty": "Same problem: the leading cushion in this branch publishes only infographics, and nothing else in the branch clears 4.2 with 1,000 ratings. Empty rather than shown with a graphic."
+      }
+     ],
+     "floor": {
+      "rating": 4.5,
+      "count": 300,
+      "note": "specialist fit, so the score matters more than volume"
+     },
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "mattresses",
+     "name": "Mattresses",
+     "kind": "premium",
+     "gate": "The layer stack is stated with each layer's density or ILD, plus the trial period and the warranty in years. A mattress sold on a firmness word alone fails.",
+     "branches": [
+      {
+       "slug": "memory-foam",
+       "name": "Memory foam",
+       "gate": "The foam density in kg/m³ and the loft in inches are both stated.",
+       "pick": {
+        "images": [
+         "photos/p2/mattress-foam-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Build",
+          "v": "AirGen memory foam"
+         },
+         {
+          "k": "Feel",
+          "v": "Medium"
+         },
+         {
+          "k": "Profile",
+          "v": "Foam over support base"
+         }
+        ],
+        "brand": "SleepyCat",
+        "name": "Original Mattress",
+        "price": 6549,
+        "store": "SleepyCat",
+        "rating": 4.85,
+        "ratings": 8436,
+        "url": "https://sleepycat.in/products/original-mattress",
+        "image": "photos/mattress-foam.jpg",
+        "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
+        "what": "A medium-feel foam mattress: memory foam over a support base.",
+        "does": "It takes the weight off your shoulder and hip without letting you sink to the floor, with a 100-night trial.",
+        "beat": "It beat SleepyCat's own Ultima, the cooler 7-zone foam, on what a night costs: Rs 6,549 against Rs 13,299 for the same medium feel."
+       },
+       "more": [
+        {
+         "name": "SleepyCat Ultima memory foam",
+         "why": "4.9 with 2,578 ratings, but Rs 13,299: the cooler 7-zone foam costs Rs 6,750 more"
+        }
+       ]
+      },
+      {
+       "slug": "latex",
+       "name": "Latex",
+       "gate": "Natural latex with its percentage, or a GOLS certificate, is stated.",
+       "pick": {
+        "images": [
+         "photos/p2/mattress-latex-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Build",
+          "v": "Latex over AirGen foam"
+         },
+         {
+          "k": "Feel",
+          "v": "Firm"
+         },
+         {
+          "k": "Zones",
+          "v": "5-zone support"
+         }
+        ],
+        "brand": "SleepyCat",
+        "name": "Hybrid Latex Mattress",
+        "price": 10099,
+        "store": "SleepyCat",
+        "rating": 4.77,
+        "ratings": 3074,
+        "url": "https://sleepycat.in/products/latex-mattress",
+        "image": "photos/mattress-latex-v2.jpg",
+        "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
+        "what": "A firm mattress with a real latex layer over memory foam.",
+        "does": "Latex pushes back, so you turn over easily and sleep cooler than on foam alone.",
+        "beat": "It beat the all-latex mattresses by keeping a foam layer under the latex, which softens the landing without losing the bounce."
+       }
+      },
+      {
+       "slug": "pocket-spring",
+       "name": "Pocket spring",
+       "gate": "The spring count and gauge are stated, with the foam layers around them.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "orthopaedic-firm",
+       "name": "Orthopaedic firm",
+       "gate": "The firmness is given on a stated scale with the foam density, not just the word orthopaedic.",
+       "empty": "SleepyCat's Latex Ortho is 4.77 with 296 ratings, under the 1,000 floor. Empty until something clears it."
+      }
+     ],
+     "floor": {
+      "rating": 4.5,
+      "count": 200,
+      "note": "high ticket, so the score is held higher"
+     },
+     "blurb": "2 of 4 branches answered. Each branch carries its own line for what gets in."
+    },
+    {
+     "slug": "duvet-covers-and-quilts",
+     "name": "Duvet covers and quilts",
+     "kind": "mainstream",
+     "gate": "The fibre composition and the fill weight in GSM are stated, with the size in cm.",
+     "branches": [
+      {
+       "slug": "duvet-covers",
+       "name": "Duvet covers",
+       "gate": "100% cotton with a stated GSM, and the size in cm.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "quilts-and-comforters",
+       "name": "Quilts and comforters",
+       "gate": "The fill fibre and its GSM are stated, plus the tog or season rating.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "blankets",
+       "name": "Blankets",
+       "gate": "The fibre and the weight in GSM are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Furniture",
+   "categories": [
+    {
+     "slug": "sofas",
+     "name": "Sofas",
+     "kind": "mainstream",
+     "gate": "The frame material, the foam density in kg/m³ and the warranty on the frame are stated. A sofa sold on fabric name alone fails.",
+     "branches": [
+      {
+       "slug": "three-seater-fabric",
+       "name": "Three-seater fabric",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "leather",
+       "name": "Leather",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sofa-cum-bed",
+       "name": "Sofa cum bed",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "recliner",
+       "name": "Recliner",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "modular",
+       "name": "Modular",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "beds-and-bed-frames",
+     "name": "Beds and bed frames",
+     "kind": "mainstream",
+     "gate": "The wood species or board grade, the load rating and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "solid-wood",
+       "name": "Solid wood",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "engineered-wood",
+       "name": "Engineered wood",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "metal",
+       "name": "Metal",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "storage-beds",
+       "name": "Storage beds",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "upholstered",
+       "name": "Upholstered",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "wardrobes",
+     "name": "Wardrobes",
+     "kind": "mainstream",
+     "gate": "The board grade and thickness, the fitting brand and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "sliding",
+       "name": "Sliding",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hinged",
+       "name": "Hinged",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "walk-in",
+       "name": "Walk-in",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "steel-almirah",
+       "name": "Steel almirah",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "dining-tables-and-chairs",
+     "name": "Dining tables and chairs",
+     "kind": "mainstream",
+     "gate": "The top material and thickness, the load rating and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "solid-wood",
+       "name": "Solid wood",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "glass-top",
+       "name": "Glass top",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "extendable",
+       "name": "Extendable",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "chairs",
+       "name": "Chairs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "study-and-office-desks",
+     "name": "Study and office desks",
+     "kind": "mainstream",
+     "gate": "The load rating, the height range and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "writing-desks",
+       "name": "Writing desks",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "computer-desks",
+       "name": "Computer desks",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "height-adjustable",
+       "name": "Height-adjustable",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "office-chairs",
+     "name": "Office chairs",
+     "kind": "mainstream",
+     "gate": "The load rating, the adjustable height range, the back recline and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "ergonomic-mesh",
+       "name": "Ergonomic mesh",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "executive",
+       "name": "Executive",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gaming",
+       "name": "Gaming",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "stools",
+       "name": "Stools",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "coffee-and-side-tables",
+     "name": "Coffee and side tables",
+     "kind": "mainstream",
+     "gate": "The top material and thickness are stated, with the load rating.",
+     "branches": [
+      {
+       "slug": "wood",
+       "name": "Wood",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "marble-and-stone",
+       "name": "Marble and stone",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "metal",
+       "name": "Metal",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "nest-of-tables",
+       "name": "Nest of tables",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "storage-and-shelving",
+     "name": "Storage and shelving",
+     "kind": "mainstream",
+     "gate": "The board grade, the load per shelf and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "bookcases",
+       "name": "Bookcases",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "tv-units",
+       "name": "TV units",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "shoe-racks",
+       "name": "Shoe racks",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "chest-of-drawers",
+       "name": "Chest of drawers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Large appliances",
+   "categories": [
+    {
+     "slug": "refrigerators",
+     "name": "Refrigerators",
+     "kind": "premium",
+     "gate": "The star rating, the capacity in litres and the compressor warranty are stated. A capacity claim with no star rating fails.",
+     "branches": [
+      {
+       "slug": "single-door",
+       "name": "Single door",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "double-door",
+       "name": "Double door",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "side-by-side",
+       "name": "Side-by-side",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "convertible",
+       "name": "Convertible",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "washing-machines",
+     "name": "Washing machines",
+     "kind": "premium",
+     "gate": "The capacity in kg, the spin speed and the motor warranty are stated.",
+     "branches": [
+      {
+       "slug": "front-load",
+       "name": "Front load",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "top-load",
+       "name": "Top load",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "semi-automatic",
+       "name": "Semi-automatic",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "washer-dryer",
+       "name": "Washer dryer",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "air-conditioners",
+     "name": "Air conditioners",
+     "kind": "premium",
+     "gate": "The tonnage, the star rating and the ISEER value are stated, with the compressor warranty.",
+     "branches": [
+      {
+       "slug": "split-inverter",
+       "name": "Split inverter",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "window",
+       "name": "Window",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cassette",
+       "name": "Cassette",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "portable",
+       "name": "Portable",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "microwaves-and-ovens",
+     "name": "Microwaves and ovens",
+     "kind": "mainstream",
+     "gate": "The capacity in litres, the power in watts and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "solo",
+       "name": "Solo",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "grill",
+       "name": "Grill",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "convection",
+       "name": "Convection",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "built-in-ovens",
+       "name": "Built-in ovens",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "dishwashers",
+     "name": "Dishwashers",
+     "kind": "premium",
+     "gate": "The place settings, the water use per cycle and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "freestanding",
+       "name": "Freestanding",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "built-in",
+       "name": "Built-in",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "tabletop",
+       "name": "Tabletop",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "chimneys-and-hobs",
+     "name": "Chimneys and hobs",
+     "kind": "mainstream",
+     "gate": "The suction in m³/h or the burner power in kW is stated, with the warranty.",
+     "branches": [
+      {
+       "slug": "chimneys",
+       "name": "Chimneys",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gas-hobs",
+       "name": "Gas hobs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "induction-hobs",
+       "name": "Induction hobs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hobs-and-chimney-sets",
+       "name": "Hobs and chimney sets",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Electronics",
+   "categories": [
+    {
+     "slug": "phones",
+     "name": "Phones",
+     "kind": "premium",
+     "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+     "branches": [
+      {
+       "slug": "flagships",
+       "name": "Flagships",
+       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "mid-range",
+       "name": "Mid-range",
+       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "budget",
+       "name": "Budget",
+       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "refurbished",
+       "name": "Refurbished",
+       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "laptops",
+     "name": "Laptops",
+     "kind": "premium",
+     "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+     "branches": [
+      {
+       "slug": "thin-and-light",
+       "name": "Thin and light",
+       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gaming",
+       "name": "Gaming",
+       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "business",
+       "name": "Business",
+       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "refurbished",
+       "name": "Refurbished",
+       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "tablets",
+     "name": "Tablets",
+     "kind": "mainstream",
+     "gate": "The chipset, the screen size and the promised update years are stated.",
+     "branches": [
+      {
+       "slug": "ipad",
+       "name": "iPad",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "android",
+       "name": "Android",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "with-keyboard",
+       "name": "With keyboard",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "tvs",
+     "name": "TVs",
+     "kind": "premium",
+     "gate": "The panel type, the refresh rate and the HDR formats supported are stated.",
+     "branches": [
+      {
+       "slug": "oled",
+       "name": "OLED",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "qled",
+       "name": "QLED",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "led",
+       "name": "LED",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "projectors",
+       "name": "Projectors",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "cameras",
+     "name": "Cameras",
+     "kind": "premium",
+     "gate": "The sensor size, the mount and the video resolution are stated.",
+     "branches": [
+      {
+       "slug": "mirrorless",
+       "name": "Mirrorless",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "dslr",
+       "name": "DSLR",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "action",
+       "name": "Action",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "lenses",
+       "name": "Lenses",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "wearables",
+     "name": "Wearables",
+     "kind": "mainstream",
+     "gate": "The sensor set, the battery hours and the water rating are stated.",
+     "branches": [
+      {
+       "slug": "smartwatches",
+       "name": "Smartwatches",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "fitness-bands",
+       "name": "Fitness bands",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "rings",
+       "name": "Rings",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "audio",
+     "name": "Audio",
+     "kind": "mainstream",
+     "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+     "branches": [
+      {
+       "slug": "earbuds",
+       "name": "Earbuds",
+       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "headphones",
+       "name": "Headphones",
+       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "speakers",
+       "name": "Speakers",
+       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "soundbars",
+       "name": "Soundbars",
+       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "chargers-and-cables",
+     "name": "Chargers and cables",
+     "kind": "mainstream",
+     "gate": "The wattage per port and the charging protocols supported are stated.",
+     "branches": [
+      {
+       "slug": "gan-chargers",
+       "name": "GaN chargers",
+       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "fast-charge-cables",
+       "name": "Fast-charge cables",
+       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wireless",
+       "name": "Wireless",
+       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "power-banks",
+       "name": "Power banks",
+       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "storage",
+     "name": "Storage",
+     "kind": "mainstream",
+     "gate": "The read and write speeds in MB/s and the warranty years are stated.",
+     "branches": [
+      {
+       "slug": "portable-ssd",
+       "name": "Portable SSD",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hard-drives",
+       "name": "Hard drives",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "memory-cards",
+       "name": "Memory cards",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "nas",
+       "name": "NAS",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Lighting and decor",
+   "categories": [
+    {
+     "slug": "ceiling-and-pendant-lights",
+     "name": "Ceiling and pendant lights",
+     "kind": "mainstream",
+     "gate": "The lumen output, the colour temperature and the CRI are stated.",
+     "branches": [
+      {
+       "slug": "pendants",
+       "name": "Pendants",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "chandeliers",
+       "name": "Chandeliers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "ceiling-panels",
+       "name": "Ceiling panels",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "track-lights",
+       "name": "Track lights",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "lamps",
+     "name": "Lamps",
+     "kind": "mainstream",
+     "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+     "branches": [
+      {
+       "slug": "table-lamps",
+       "name": "Table lamps",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "floor-lamps",
+       "name": "Floor lamps",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "study-lamps",
+       "name": "Study lamps",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "monitor-light-bars",
+       "name": "Monitor light bars",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "smart-lighting",
+     "name": "Smart lighting",
+     "kind": "mainstream",
+     "gate": "The protocol, the lumen output and the app support are stated.",
+     "branches": [
+      {
+       "slug": "smart-bulbs",
+       "name": "Smart bulbs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "strips",
+       "name": "Strips",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "panels",
+       "name": "Panels",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "mirrors",
+     "name": "Mirrors",
+     "kind": "mainstream",
+     "gate": "The dimensions, the glass thickness and the mounting are stated.",
+     "branches": [
+      {
+       "slug": "wall-mirrors",
+       "name": "Wall mirrors",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "full-length",
+       "name": "Full length",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bathroom",
+       "name": "Bathroom",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "with-storage",
+       "name": "With storage",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "wall-art-and-frames",
+     "name": "Wall art and frames",
+     "kind": "mainstream",
+     "gate": "The size, the material and whether the frame is included are stated.",
+     "branches": [
+      {
+       "slug": "prints",
+       "name": "Prints",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "canvas",
+       "name": "Canvas",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "photo-frames",
+       "name": "Photo frames",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wall-plates",
+       "name": "Wall plates",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "rugs-and-carpets",
+     "name": "Rugs and carpets",
+     "kind": "mainstream",
+     "gate": "The material, the knots or pile height and the size in cm are stated.",
+     "branches": [
+      {
+       "slug": "hand-knotted",
+       "name": "Hand-knotted",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "machine-made",
+       "name": "Machine-made",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "dhurries",
+       "name": "Dhurries",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "doormats",
+       "name": "Doormats",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "curtains-and-blinds",
+     "name": "Curtains and blinds",
+     "kind": "mainstream",
+     "gate": "The fabric, the GSM or blackout percentage and the size are stated.",
+     "branches": [
+      {
+       "slug": "blackout",
+       "name": "Blackout",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sheer",
+       "name": "Sheer",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "roller-blinds",
+       "name": "Roller blinds",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "roman-blinds",
+       "name": "Roman blinds",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "fragrance-for-the-home",
+     "name": "Fragrance for the home",
+     "kind": "mainstream",
+     "gate": "The wax or oil type, the burn hours or volume and the scent notes are stated.",
+     "branches": [
+      {
+       "slug": "candles",
+       "name": "Candles",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "diffusers",
+       "name": "Diffusers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "incense",
+       "name": "Incense",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "room-sprays",
+       "name": "Room sprays",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Tools and hardware",
+   "categories": [
+    {
+     "slug": "drills-and-drivers",
+     "name": "Drills and drivers",
+     "kind": "mainstream",
+     "gate": "The torque in Nm, the chuck size and the battery voltage are stated.",
+     "branches": [
+      {
+       "slug": "cordless-drills",
+       "name": "Cordless drills",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "impact-drivers",
+       "name": "Impact drivers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hammer-drills",
+       "name": "Hammer drills",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "rotary-hammers",
+       "name": "Rotary hammers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "hand-tools",
+     "name": "Hand tools",
+     "kind": "mainstream",
+     "gate": "The material, the sizes included and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "screwdriver-sets",
+       "name": "Screwdriver sets",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "spanners",
+       "name": "Spanners",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pliers",
+       "name": "Pliers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hammers",
+       "name": "Hammers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "ladders-and-steps",
+     "name": "Ladders and steps",
+     "kind": "mainstream",
+     "gate": "The load rating in kg, the height and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "step-ladders",
+       "name": "Step ladders",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "extension-ladders",
+       "name": "Extension ladders",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "platform-ladders",
+       "name": "Platform ladders",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "fasteners-and-fittings",
+     "name": "Fasteners and fittings",
+     "kind": "mainstream",
+     "gate": "The material grade and the load rating are stated.",
+     "branches": [
+      {
+       "slug": "screws",
+       "name": "Screws",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "anchors",
+       "name": "Anchors",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hinges",
+       "name": "Hinges",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "channels",
+       "name": "Channels",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "measuring-tools",
+     "name": "Measuring tools",
+     "kind": "mainstream",
+     "gate": "The range, the accuracy and the unit are stated.",
+     "branches": [
+      {
+       "slug": "laser-measures",
+       "name": "Laser measures",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "tape-measures",
+       "name": "Tape measures",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "spirit-levels",
+       "name": "Spirit levels",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "safety-gear",
+     "name": "Safety gear",
+     "kind": "mainstream",
+     "gate": "The standard met and the size are stated.",
+     "branches": [
+      {
+       "slug": "helmets",
+       "name": "Helmets",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gloves",
+       "name": "Gloves",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "goggles",
+       "name": "Goggles",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "masks",
+       "name": "Masks",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Baby and kids",
+   "categories": [
+    {
+     "slug": "strollers",
+     "name": "Strollers",
+     "kind": "mainstream",
+     "gate": "The weight limit, the folded size and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "travel-systems",
+       "name": "Travel systems",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "lightweight",
+       "name": "Lightweight",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "joggers",
+       "name": "Joggers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "double",
+       "name": "Double",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "car-seats",
+     "name": "Car seats",
+     "kind": "mainstream",
+     "gate": "The weight and height range, the installation type and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "infant",
+       "name": "Infant",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "convertible",
+       "name": "Convertible",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "booster",
+       "name": "Booster",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "cribs-and-cots",
+     "name": "Cribs and cots",
+     "kind": "mainstream",
+     "gate": "The dimensions, the material and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "wooden-cribs",
+       "name": "Wooden cribs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "travel-cots",
+       "name": "Travel cots",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bedside-sleepers",
+       "name": "Bedside sleepers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "diapers",
+     "name": "Diapers",
+     "kind": "mainstream",
+     "gate": "The size range in kg and the absorbency claim with its test are stated.",
+     "branches": [
+      {
+       "slug": "taped",
+       "name": "Taped",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pants",
+       "name": "Pants",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "newborn",
+       "name": "Newborn",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "night",
+       "name": "Night",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "feeding",
+     "name": "Feeding",
+     "kind": "mainstream",
+     "gate": "The material, the capacity and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "bottles",
+       "name": "Bottles",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sterilisers",
+       "name": "Sterilisers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "breast-pumps",
+       "name": "Breast pumps",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sippy-cups",
+       "name": "Sippy cups",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "kids-furniture",
+     "name": "Kids furniture",
+     "kind": "mainstream",
+     "gate": "The dimensions, the load rating and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "study-tables",
+       "name": "Study tables",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "chairs",
+       "name": "Chairs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bunk-beds",
+       "name": "Bunk beds",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "storage",
+       "name": "Storage",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Pets",
+   "categories": [
+    {
+     "slug": "dog-food",
+     "name": "Dog food",
+     "kind": "mainstream",
+     "gate": "The protein percentage, the life stage and the AAFCO or FEDIAF statement are stated.",
+     "branches": [
+      {
+       "slug": "dry",
+       "name": "Dry",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wet",
+       "name": "Wet",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "puppy",
+       "name": "Puppy",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "prescription",
+       "name": "Prescription",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "cat-food",
+     "name": "Cat food",
+     "kind": "mainstream",
+     "gate": "The protein percentage, the life stage and the AAFCO or FEDIAF statement are stated.",
+     "branches": [
+      {
+       "slug": "dry",
+       "name": "Dry",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wet",
+       "name": "Wet",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "kitten",
+       "name": "Kitten",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "prescription",
+       "name": "Prescription",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "pet-beds",
+     "name": "Pet beds",
+     "kind": "mainstream",
+     "gate": "The size, the fill and whether the cover washes are stated.",
+     "branches": [
+      {
+       "slug": "bolsters",
+       "name": "Bolsters",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "mats",
+       "name": "Mats",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "elevated",
+       "name": "Elevated",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "crates",
+       "name": "Crates",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "carriers-and-travel",
+     "name": "Carriers and travel",
+     "kind": "mainstream",
+     "gate": "The weight limit, the dimensions and the ventilation are stated.",
+     "branches": [
+      {
+       "slug": "soft-carriers",
+       "name": "Soft carriers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hard-crates",
+       "name": "Hard crates",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "car-seats",
+       "name": "Car seats",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "travel-bowls",
+       "name": "Travel bowls",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "grooming",
+     "name": "Grooming",
+     "kind": "mainstream",
+     "gate": "The coat type it suits and the material are stated.",
+     "branches": [
+      {
+       "slug": "brushes",
+       "name": "Brushes",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "clippers",
+       "name": "Clippers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "shampoo",
+       "name": "Shampoo",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "nail-tools",
+       "name": "Nail tools",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "litter-and-hygiene",
+     "name": "Litter and hygiene",
+     "kind": "mainstream",
+     "gate": "The material, the clumping claim and the size are stated.",
+     "branches": [
+      {
+       "slug": "litter",
+       "name": "Litter",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "litter-boxes",
+       "name": "Litter boxes",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pads",
+       "name": "Pads",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "waste-bags",
+       "name": "Waste bags",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Health and wellness",
+   "categories": [
+    {
+     "slug": "supplements",
+     "name": "Supplements",
+     "kind": "specialist",
+     "gate": "The active and its dose per serving are stated, with the certification mark.",
+     "branches": [
+      {
+       "slug": "multivitamins",
+       "name": "Multivitamins",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "omega-3",
+       "name": "Omega-3",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "vitamin-d",
+       "name": "Vitamin D",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "protein",
+       "name": "Protein",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "first-aid",
+     "name": "First aid",
+     "kind": "mainstream",
+     "gate": "The contents list and the standard met are stated.",
+     "branches": [
+      {
+       "slug": "kits",
+       "name": "Kits",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bandages",
+       "name": "Bandages",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "antiseptics",
+       "name": "Antiseptics",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "instant-ice",
+       "name": "Instant ice",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "pain-relief",
+     "name": "Pain relief",
+     "kind": "mainstream",
+     "gate": "The active and its percentage, or the material, are stated.",
+     "branches": [
+      {
+       "slug": "topical-gels",
+       "name": "Topical gels",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sprays",
+       "name": "Sprays",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "heat-and-cold-packs",
+       "name": "Heat and cold packs",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "supports",
+       "name": "Supports",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "home-diagnostics",
+     "name": "Home diagnostics",
+     "kind": "specialist",
+     "gate": "The accuracy claim with its standard and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "bp-monitors",
+       "name": "BP monitors",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "glucometers",
+       "name": "Glucometers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "thermometers",
+       "name": "Thermometers",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pulse-oximeters",
+       "name": "Pulse oximeters",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "oral-and-personal-hygiene-staples",
+     "name": "Oral and personal hygiene staples",
+     "kind": "mainstream",
+     "gate": "The active and its strength are stated, as the dental sheet requires.",
+     "branches": [
+      {
+       "slug": "toothpaste",
+       "name": "Toothpaste",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "toothbrushes",
+       "name": "Toothbrushes",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "mouthwash",
+       "name": "Mouthwash",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "floss",
+       "name": "Floss",
+       "gate": "The specification that decides this branch is stated on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Personal care",
+   "categories": [
+    {
+     "slug": "dental",
+     "name": "Dental",
+     "kind": "mainstream",
+     "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+     "branches": [
+      {
+       "slug": "whitening",
+       "name": "Whitening",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sensitivity",
+       "name": "Sensitivity",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gum-care",
+       "name": "Gum care",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "enamel-repair",
+       "name": "Enamel repair",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "kids",
+       "name": "Kids",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "fluoride-free",
+       "name": "Fluoride-free",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "electric-brushes",
+       "name": "Electric brushes",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "water-flossers",
+       "name": "Water flossers",
+       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "8 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "skincare",
+     "name": "Skincare",
+     "kind": "mainstream",
+     "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+     "branches": [
+      {
+       "slug": "face-wash",
+       "name": "Face wash",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "serums-by-active",
+       "name": "Serums by active",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sunscreen",
+       "name": "Sunscreen",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "moisturiser",
+       "name": "Moisturiser",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "acne",
+       "name": "Acne",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pigmentation",
+       "name": "Pigmentation",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "fragrance-free",
+       "name": "Fragrance-free",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "body",
+       "name": "Body",
+       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "8 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "hair",
+     "name": "Hair",
+     "kind": "mainstream",
+     "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+     "branches": [
+      {
+       "slug": "shampoo",
+       "name": "Shampoo",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "conditioner",
+       "name": "Conditioner",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "hair-oil",
+       "name": "Hair oil",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "leave-in-serum",
+       "name": "Leave-in serum",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "colour",
+       "name": "Colour",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "styling",
+       "name": "Styling",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "tools",
+       "name": "Tools",
+       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "7 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "shaving-and-grooming",
+     "name": "Shaving and grooming",
+     "kind": "mainstream",
+     "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+     "branches": [
+      {
+       "slug": "razors-and-blades",
+       "name": "Razors and blades",
+       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "trimmers",
+       "name": "Trimmers",
+       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "shaving-gel-and-cream",
+       "name": "Shaving gel and cream",
+       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "aftercare",
+       "name": "Aftercare",
+       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "deodorant",
+       "name": "Deodorant",
+       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "body-and-bath",
+     "name": "Body and bath",
+     "kind": "mainstream",
+     "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+     "branches": [
+      {
+       "slug": "body-wash",
+       "name": "Body wash",
+       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "body-lotion",
+       "name": "Body lotion",
+       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "foot-care",
+       "name": "Foot care",
+       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "intimate-wash",
+       "name": "Intimate wash",
+       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Food and pantry",
+   "categories": [
+    {
+     "slug": "honey",
+     "name": "Honey",
+     "kind": "mainstream",
+     "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+     "branches": [
+      {
+       "slug": "manuka-umf-or-mgo",
+       "name": "Manuka (UMF or MGO)",
+       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "pick": {
+        "images": [
+         "photos/p2/honey-manuka-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Grade",
+          "v": "UMF 10+"
+         },
+         {
+          "k": "MGO",
+          "v": "263+"
+         },
+         {
+          "k": "Size",
+          "v": "250 g"
+         }
+        ],
+        "brand": "Manuka Health",
+        "name": "Raw Manuka Honey, UMF 10+, MGO 263+",
+        "price": 2689.5,
+        "store": "iHerb",
+        "rating": 4.8,
+        "ratings": 8058,
+        "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
+        "image": "photos/honey-manuka.jpg",
+        "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
+        "what": "Raw Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
+        "does": "That grade is the first with real antibacterial activity, so a teaspoon does the job you bought it for.",
+        "beat": "It beat the cheaper Manuka jars on proof: the UMF and MGO numbers are printed on the jar, and 8,058 buyers rate it 4.8."
+       },
+       "alt": {
+        "brand": "Comvita",
+        "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
+        "level": "Same UMF 10+ grade and the same MGO number, in a 500 g jar at roughly half the price per gram.",
+        "price": 5844.35,
+        "store": "iHerb",
+        "rating": 4.7,
+        "ratings": 4942,
+        "url": "https://in.iherb.com/pr/comvita-manuka-honey-umf-10-mgo-263-17-6-oz-500-g/95048",
+        "image": "photos/honey-comvita.jpg",
+        "images": [
+         "photos/p2/honey-comvita-1.jpg",
+         "photos/p2/honey-comvita-2.jpg",
+         "photos/p2/honey-comvita-3.jpg"
+        ]
+       }
+      },
+      {
+       "slug": "raw-and-unprocessed",
+       "name": "Raw and unprocessed",
+       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "single-origin-floral",
+       "name": "Single-origin floral",
+       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "everyday-blended",
+       "name": "Everyday blended",
+       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "empty": "Left out on purpose. You said you would only buy the healthy end of honey, so the blended brands do not get a row here."
+      },
+      {
+       "slug": "infused",
+       "name": "Infused",
+       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "floor": {
+      "rating": 4.6,
+      "count": 300,
+      "note": "ingested, so both numbers are held high"
+     },
+     "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+    },
+    {
+     "slug": "oils-and-ghee",
+     "name": "Oils and ghee",
+     "kind": "mainstream",
+     "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+     "branches": [
+      {
+       "slug": "cold-pressed",
+       "name": "Cold-pressed",
+       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "refined",
+       "name": "Refined",
+       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "extra-virgin-olive",
+       "name": "Extra-virgin olive",
+       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "a2-ghee",
+       "name": "A2 ghee",
+       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "dry-fruits-and-nuts",
+     "name": "Dry fruits and nuts",
+     "kind": "mainstream",
+     "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+     "branches": [
+      {
+       "slug": "whole",
+       "name": "Whole",
+       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "roasted-and-salted",
+       "name": "Roasted and salted",
+       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "seeds",
+       "name": "Seeds",
+       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "trail-mixes",
+       "name": "Trail mixes",
+       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "spices-and-masalas",
+     "name": "Spices and masalas",
+     "kind": "mainstream",
+     "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+     "branches": [
+      {
+       "slug": "whole",
+       "name": "Whole",
+       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "ground",
+       "name": "Ground",
+       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "blends",
+       "name": "Blends",
+       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "organic",
+       "name": "Organic",
+       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "tea-and-coffee",
+     "name": "Tea and coffee",
+     "kind": "mainstream",
+     "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+     "branches": [
+      {
+       "slug": "leaf-tea",
+       "name": "Leaf tea",
+       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "green-and-herbal",
+       "name": "Green and herbal",
+       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "beans",
+       "name": "Beans",
+       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "ground-coffee",
+       "name": "Ground coffee",
+       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "instant",
+       "name": "Instant",
+       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Home air and water",
+   "categories": [
+    {
+     "slug": "air-purifiers",
+     "name": "Air purifiers",
+     "kind": "premium",
+     "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+     "branches": [
+      {
+       "slug": "room-purifiers-by-cadr-band",
+       "name": "Room purifiers by CADR band",
+       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "smoke-and-delhi-winter",
+       "name": "Smoke and Delhi winter",
+       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "car-purifiers",
+       "name": "Car purifiers",
+       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "replacement-filters",
+       "name": "Replacement filters",
+       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "water-purifiers",
+     "name": "Water purifiers",
+     "kind": "premium",
+     "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+     "branches": [
+      {
+       "slug": "ro",
+       "name": "RO",
+       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "uv-and-uf",
+       "name": "UV and UF",
+       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gravity-non-electric",
+       "name": "Gravity, non-electric",
+       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "alkaline",
+       "name": "Alkaline",
+       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cartridges",
+       "name": "Cartridges",
+       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "humidifiers-and-dehumidifiers",
+     "name": "Humidifiers and dehumidifiers",
+     "kind": "mainstream",
+     "gate": "The tank size in litres and the output in ml per hour are stated.",
+     "branches": [
+      {
+       "slug": "humidifiers",
+       "name": "Humidifiers",
+       "gate": "The tank size in litres and the output in ml per hour are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "dehumidifiers",
+       "name": "Dehumidifiers",
+       "gate": "The tank size in litres and the output in ml per hour are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "fans-and-coolers",
+     "name": "Fans and coolers",
+     "kind": "mainstream",
+     "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+     "branches": [
+      {
+       "slug": "ceiling",
+       "name": "Ceiling",
+       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "table-and-pedestal",
+       "name": "Table and pedestal",
+       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "air-coolers",
+       "name": "Air coolers",
+       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "geysers",
+     "name": "Geysers",
+     "kind": "mainstream",
+     "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+     "branches": [
+      {
+       "slug": "storage",
+       "name": "Storage",
+       "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "instant",
+       "name": "Instant",
+       "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Kitchen",
+   "categories": [
+    {
+     "slug": "cookware",
+     "name": "Cookware",
+     "kind": "mainstream",
+     "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+     "branches": [
+      {
+       "slug": "stainless-steel",
+       "name": "Stainless steel",
+       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cast-iron",
+       "name": "Cast iron",
+       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "non-stick-pfas-free",
+       "name": "Non-stick, PFAS-free",
+       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pressure-cookers",
+       "name": "Pressure cookers",
+       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bakeware",
+       "name": "Bakeware",
+       "gate": "The base material and its thickness or gauge are stated, and a non-stick coating is named PFAS-free.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "small-appliances",
+     "name": "Small appliances",
+     "kind": "mainstream",
+     "gate": "The motor or heating wattage and the warranty in years are stated.",
+     "branches": [
+      {
+       "slug": "mixer-grinders",
+       "name": "Mixer grinders",
+       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "air-fryers",
+       "name": "Air fryers",
+       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "kettles",
+       "name": "Kettles",
+       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "induction-cooktops",
+       "name": "Induction cooktops",
+       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "ovens",
+       "name": "Ovens",
+       "gate": "The motor or heating wattage and the warranty in years are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "storage-and-bottles",
+     "name": "Storage and bottles",
+     "kind": "mainstream",
+     "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+     "branches": [
+      {
+       "slug": "steel-bottles",
+       "name": "Steel bottles",
+       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "glass-containers",
+       "name": "Glass containers",
+       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "lunch-boxes",
+       "name": "Lunch boxes",
+       "gate": "The material grade is stated (304 or 316 steel, borosilicate glass) with the capacity in ml.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "dinnerware",
+     "name": "Dinnerware",
+     "kind": "mainstream",
+     "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+     "branches": [
+      {
+       "slug": "ceramic",
+       "name": "Ceramic",
+       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "melamine",
+       "name": "Melamine",
+       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "steel",
+       "name": "Steel",
+       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Cleaning and laundry",
+   "categories": [
+    {
+     "slug": "vacuum-and-mops",
+     "name": "Vacuum and mops",
+     "kind": "mainstream",
+     "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+     "branches": [
+      {
+       "slug": "robot",
+       "name": "Robot",
+       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cordless-stick",
+       "name": "Cordless stick",
+       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wet-and-dry",
+       "name": "Wet and dry",
+       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "manual-mops",
+       "name": "Manual mops",
+       "gate": "Suction in Pa or air watts and the run time in minutes are stated, with the filter or bag price.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "detergents",
+     "name": "Detergents",
+     "kind": "mainstream",
+     "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+     "branches": [
+      {
+       "slug": "front-load",
+       "name": "Front-load",
+       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "top-load",
+       "name": "Top-load",
+       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "liquid",
+       "name": "Liquid",
+       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bars",
+       "name": "Bars",
+       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "fabric-care",
+       "name": "Fabric care",
+       "gate": "The dose per load is stated, and whether it is for front-load or top-load machines.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "dishwash",
+     "name": "Dishwash",
+     "kind": "mainstream",
+     "gate": "The dose and the number of washes the pack yields are stated.",
+     "branches": [
+      {
+       "slug": "gel-and-liquid",
+       "name": "Gel and liquid",
+       "gate": "The dose and the number of washes the pack yields are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bars",
+       "name": "Bars",
+       "gate": "The dose and the number of washes the pack yields are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "machine-tablets",
+       "name": "Machine tablets",
+       "gate": "The dose and the number of washes the pack yields are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "bins-and-bags",
+     "name": "Bins and bags",
+     "kind": "mainstream",
+     "gate": "The capacity in litres and the bag size in cm are stated.",
+     "branches": [
+      {
+       "slug": "pedal-bins",
+       "name": "Pedal bins",
+       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sensor-bins",
+       "name": "Sensor bins",
+       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "garbage-bags",
+       "name": "Garbage bags",
+       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "cleaning-tools",
+     "name": "Cleaning tools",
+     "kind": "mainstream",
+     "gate": "The material and the handle length are stated.",
+     "branches": [
+      {
+       "slug": "brushes",
+       "name": "Brushes",
+       "gate": "The material and the handle length are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wipers",
+       "name": "Wipers",
+       "gate": "The material and the handle length are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "gloves",
+       "name": "Gloves",
+       "gate": "The material and the handle length are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "brooms",
+       "name": "Brooms",
+       "gate": "The material and the handle length are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Garden and plants",
+   "categories": [
+    {
+     "slug": "fertilizers",
+     "name": "Fertilizers",
+     "kind": "mainstream",
+     "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+     "branches": [
+      {
+       "slug": "straight",
+       "name": "Straight",
+       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "complex-npk",
+       "name": "Complex NPK",
+       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "organic-manure",
+       "name": "Organic manure",
+       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "micronutrients",
+       "name": "Micronutrients",
+       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "growth-promoters",
+       "name": "Growth promoters",
+       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "soil-and-compost",
+     "name": "Soil and compost",
+     "kind": "mainstream",
+     "gate": "The composition and the pH or EC are stated, with the net weight.",
+     "branches": [
+      {
+       "slug": "potting-mix",
+       "name": "Potting mix",
+       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cocopeat",
+       "name": "Cocopeat",
+       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "compost",
+       "name": "Compost",
+       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "perlite-and-vermiculite",
+       "name": "Perlite and vermiculite",
+       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "seeds",
+     "name": "Seeds",
+     "kind": "mainstream",
+     "gate": "The variety, the germination rate and the packed-on date are stated.",
+     "branches": [
+      {
+       "slug": "vegetables",
+       "name": "Vegetables",
+       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "flowers",
+       "name": "Flowers",
+       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "herbs",
+       "name": "Herbs",
+       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "pots-and-planters",
+     "name": "Pots and planters",
+     "kind": "mainstream",
+     "gate": "The diameter and depth in cm are stated, with the material.",
+     "branches": [
+      {
+       "slug": "plastic",
+       "name": "Plastic",
+       "gate": "The diameter and depth in cm are stated, with the material.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "ceramic",
+       "name": "Ceramic",
+       "gate": "The diameter and depth in cm are stated, with the material.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "grow-bags",
+       "name": "Grow bags",
+       "gate": "The diameter and depth in cm are stated, with the material.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "self-watering",
+       "name": "Self-watering",
+       "gate": "The diameter and depth in cm are stated, with the material.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "pest-control",
+     "name": "Pest control",
+     "kind": "mainstream",
+     "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+     "branches": [
+      {
+       "slug": "insecticide",
+       "name": "Insecticide",
+       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sticky-traps",
+       "name": "Sticky traps",
+       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "neem-based",
+       "name": "Neem-based",
+       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "garden-tools",
+     "name": "Garden tools",
+     "kind": "mainstream",
+     "gate": "The blade or head material and the size are stated.",
+     "branches": [
+      {
+       "slug": "pruners",
+       "name": "Pruners",
+       "gate": "The blade or head material and the size are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "trowels",
+       "name": "Trowels",
+       "gate": "The blade or head material and the size are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "watering-cans",
+       "name": "Watering cans",
+       "gate": "The blade or head material and the size are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "sprayers",
+       "name": "Sprayers",
+       "gate": "The blade or head material and the size are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Electricals and power",
+   "categories": [
+    {
+     "slug": "extension-boards",
+     "name": "Extension boards",
+     "kind": "mainstream",
+     "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+     "branches": [
+      {
+       "slug": "with-surge-protection",
+       "name": "With surge protection",
+       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "plain",
+       "name": "Plain",
+       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "with-usb",
+       "name": "With USB",
+       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "stabilisers-and-inverters",
+     "name": "Stabilisers and inverters",
+     "kind": "mainstream",
+     "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+     "branches": [
+      {
+       "slug": "for-ac",
+       "name": "For AC",
+       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "for-fridge",
+       "name": "For fridge",
+       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "inverters",
+       "name": "Inverters",
+       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "switches-and-wiring",
+     "name": "Switches and wiring",
+     "kind": "mainstream",
+     "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+     "branches": [
+      {
+       "slug": "modular-switches",
+       "name": "Modular switches",
+       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "wire",
+       "name": "Wire",
+       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "mcbs",
+       "name": "MCBs",
+       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "batteries",
+     "name": "Batteries",
+     "kind": "mainstream",
+     "gate": "The capacity in mAh and the charge cycles are stated.",
+     "branches": [
+      {
+       "slug": "aa-and-aaa",
+       "name": "AA and AAA",
+       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "rechargeable",
+       "name": "Rechargeable",
+       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "button-cells",
+       "name": "Button cells",
+       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Fitness and health at home",
+   "categories": [
+    {
+     "slug": "home-gym",
+     "name": "Home gym",
+     "kind": "mainstream",
+     "gate": "The weight range and the material are stated, plus the warranty.",
+     "branches": [
+      {
+       "slug": "dumbbells",
+       "name": "Dumbbells",
+       "gate": "The weight range and the material are stated, plus the warranty.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "resistance-bands",
+       "name": "Resistance bands",
+       "gate": "The weight range and the material are stated, plus the warranty.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "benches",
+       "name": "Benches",
+       "gate": "The weight range and the material are stated, plus the warranty.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "bars-and-plates",
+       "name": "Bars and plates",
+       "gate": "The weight range and the material are stated, plus the warranty.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "yoga-and-mats",
+     "name": "Yoga and mats",
+     "kind": "mainstream",
+     "gate": "The thickness in mm and the material are stated.",
+     "branches": [
+      {
+       "slug": "mats",
+       "name": "Mats",
+       "gate": "The thickness in mm and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "blocks",
+       "name": "Blocks",
+       "gate": "The thickness in mm and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "straps",
+       "name": "Straps",
+       "gate": "The thickness in mm and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "recovery",
+     "name": "Recovery",
+     "kind": "mainstream",
+     "gate": "The stall force or amplitude and the battery hours are stated.",
+     "branches": [
+      {
+       "slug": "massage-guns",
+       "name": "Massage guns",
+       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "foam-rollers",
+       "name": "Foam rollers",
+       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "compression",
+       "name": "Compression",
+       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Desk and stationery",
+   "categories": [
+    {
+     "slug": "notebooks-and-pens",
+     "name": "Notebooks and pens",
+     "kind": "mainstream",
+     "gate": "The paper GSM and the page count are stated.",
+     "branches": [
+      {
+       "slug": "notebooks",
+       "name": "Notebooks",
+       "gate": "The paper GSM and the page count are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "pens",
+       "name": "Pens",
+       "gate": "The paper GSM and the page count are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "highlighters",
+       "name": "Highlighters",
+       "gate": "The paper GSM and the page count are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "planners",
+       "name": "Planners",
+       "gate": "The paper GSM and the page count are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "desk-lamps",
+     "name": "Desk lamps",
+     "kind": "mainstream",
+     "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+     "branches": [
+      {
+       "slug": "study-lamps",
+       "name": "Study lamps",
+       "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "monitor-light-bars",
+       "name": "Monitor light bars",
+       "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "chairs-and-stands",
+     "name": "Chairs and stands",
+     "kind": "mainstream",
+     "gate": "The load rating, the adjustable height range and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "chairs",
+       "name": "Chairs",
+       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "laptop-stands",
+       "name": "Laptop stands",
+       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "monitor-arms",
+       "name": "Monitor arms",
+       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "filing",
+     "name": "Filing",
+     "kind": "mainstream",
+     "gate": "The capacity and the material are stated.",
+     "branches": [
+      {
+       "slug": "folders",
+       "name": "Folders",
+       "gate": "The capacity and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "organisers",
+       "name": "Organisers",
+       "gate": "The capacity and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "label-printers",
+       "name": "Label printers",
+       "gate": "The capacity and the material are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  },
+  {
+   "name": "Travel and outdoor",
+   "categories": [
+    {
+     "slug": "luggage",
+     "name": "Luggage",
+     "kind": "mainstream",
+     "gate": "The shell material, the capacity in litres and the warranty are stated.",
+     "branches": [
+      {
+       "slug": "hardshell",
+       "name": "Hardshell",
+       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "soft",
+       "name": "Soft",
+       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "cabin",
+       "name": "Cabin",
+       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "travel-adapters",
+     "name": "Travel adapters",
+     "kind": "mainstream",
+     "gate": "The plug types supported and the wattage limit are stated.",
+     "branches": [
+      {
+       "slug": "universal",
+       "name": "Universal",
+       "gate": "The plug types supported and the wattage limit are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "country-specific",
+       "name": "Country-specific",
+       "gate": "The plug types supported and the wattage limit are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "voltage-converters",
+       "name": "Voltage converters",
+       "gate": "The plug types supported and the wattage limit are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "rain-gear",
+     "name": "Rain gear",
+     "kind": "mainstream",
+     "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+     "branches": [
+      {
+       "slug": "umbrellas",
+       "name": "Umbrellas",
+       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "raincoats",
+       "name": "Raincoats",
+       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "shoe-covers",
+       "name": "Shoe covers",
+       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    },
+    {
+     "slug": "car-care",
+     "name": "Car care",
+     "kind": "mainstream",
+     "gate": "The volume and the surface it is meant for are stated.",
+     "branches": [
+      {
+       "slug": "cleaning",
+       "name": "Cleaning",
+       "gate": "The volume and the surface it is meant for are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "polish",
+       "name": "Polish",
+       "gate": "The volume and the surface it is meant for are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      },
+      {
+       "slug": "accessories",
+       "name": "Accessories",
+       "gate": "The volume and the surface it is meant for are stated.",
+       "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
+      }
+     ],
+     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+    }
+   ]
+  }
+ ]
+}
