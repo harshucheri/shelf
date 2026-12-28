@@ -280,8 +280,45 @@
      "slug": "hard-drives",
      "name": "Hard drives",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The WD Elements 1.5 TB is rated 4.4 from 99,550 ratings on Flipkart at Rs 7,899, with the 4 TB at Rs 19,000 on the same record. It is waiting on a clean frame of the exact capacity and a price read on the day."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/hdd-wd-elements-1.jpg",
+        "photos/p5/hdd-wd-elements-2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1.5 TB"
+        },
+        {
+         "k": "Interface",
+         "v": "USB 3.0"
+        },
+        {
+         "k": "Size",
+         "v": "2.5-inch, bus powered"
+        },
+        {
+         "k": "Software",
+         "v": "None needed"
+        }
+       ],
+       "brand": "WD",
+       "name": "Elements 1.5 TB portable hard drive",
+       "price": 7899,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 99550,
+       "url": "https://www.flipkart.com/wd-elements-1-5-tb-external-hard-disk-drive-hdd-5-gb-s-usb-3-0-cable-compatible-windows-wired/p/itmfcyh2wheuvhbk",
+       "image": "photos/p5/hdd-wd-elements-1.jpg",
+       "proof": "1.5 TB, USB 3.0, 2.5-inch bus-powered drive, no software to install. Compared at Flipkart (4.4 from 99,550 ratings, Rs 7,899); the 4 TB sits at Rs 19,000 on the same record. The frames are WD's own product shots of the Elements shell, which Flipkart uses across the capacities on this listing.",
+       "what": "A 1.5 TB USB 3.0 portable hard drive in a plain black shell, powered from the cable and needing no software to appear on a Windows or Mac machine.",
+       "does": "It is the drive to buy when the job is bulk storage rather than speed: plug it in, it mounts, you copy the photo library and the backups and put it in a drawer. 4.4 from 99,550 ratings is the largest record of any storage product in this group, and the same record carries across the Elements capacities, which is what a commodity drive looks like when it is done properly.",
+       "beat": "Where it loses: it is a spinning disk, so it writes at roughly a tenth of an SSD and it does not forgive being knocked while it is working - a drop on a hard floor can end it. It also has no hardware encryption, unlike WD's My Passport, so if the drive leaves the house with client data on it, pay the extra for that. Cost to own is nil beyond the purchase until the drive dies, and five years of desk life is normal. It suits backups, media libraries and moving big folders; if you edit video off the drive, buy the SSD instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "memory-cards",
@@ -296,7 +333,7 @@
      "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend."
     }
    ],
-   "blurb": "4 branches, none answered yet. The hard drive branch has one ready; a true portable SSD did not appear."
+   "blurb": "4 branches, one answered. The hard drive branch carries a pick; a true portable SSD did not appear in the listings."
   }
  ]
 }
