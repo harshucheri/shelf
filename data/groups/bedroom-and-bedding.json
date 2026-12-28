@@ -210,8 +210,45 @@
      "slug": "reading-wedge",
      "name": "Reading wedge",
      "gate": "A wedge that holds its angle on a bed, with foam dense enough not to bottom out and a cover that comes off.",
-     "empty": "The wedges that clear four stars are rated by 177 people, and the ones with 1,872 ratings sit at 4.1. A wedge is a block of foam in a cover, so the density and the cover are the entire product, and the listings give neither.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/wedge-fovera-bed.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Foam",
+         "v": "1 inch memory foam over high-resilience foam"
+        },
+        {
+         "k": "Cover",
+         "v": "250 GSM velvet, removable, machine washable"
+        },
+        {
+         "k": "Size",
+         "v": "18 x 17.5 x 11 inch"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years on the foam"
+        }
+       ],
+       "brand": "FOVERA",
+       "name": "Bed Wedge Pillow",
+       "price": 1649,
+       "store": "Amazon",
+       "rating": 4.2,
+       "ratings": 3608,
+       "url": "https://www.amazon.in/dp/B0C5FJFKGW",
+       "image": "photos/p6/wedge-fovera-bed.jpg",
+       "proof": "1-inch memory foam over high-resilience foam, 250 GSM washable velvet cover, 18 x 17.5 x 11 inch, 2-year warranty",
+       "what": "A bed wedge 18 inches wide, 17.5 deep and 11 high: a one-inch memory-foam layer over a high-resilience foam core, in a 250 GSM velvet cover that zips off for the machine.",
+       "does": "It holds your torso at an angle, which is what keeps stomach acid down at night and what props you up to read or work on a laptop without six pillows behind your back. The inch of memory foam is there so the firm core does not feel like a block, and the core is what stops the wedge folding under a shoulder.",
+       "beat": "FOVERA gives two years on the foam, which is unusual on a pillow and the number to hold them to if the wedge goes flat. The velvet cover is the part that will look tired first, and it washes. At 1,649 it costs about what a decent pillow costs and does a job a pillow cannot; check the 18-inch width against your bed, because that is one person, not two.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating is Amazon's, 4.2 from 3,608. FOVERA sells the same wedge on its own site at 1,649. The photograph is FOVERA's own product shot of the wedge in use, cropped to 4:5."
+      }
+     ]
     },
     {
      "slug": "seat-and-chair",
@@ -505,7 +542,7 @@
      "slug": "quilts-and-comforters",
      "name": "Quilts and comforters",
      "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
-     "empty": "The comforters that clear four stars are poly cotton, at 78 and 772 ratings, and the one with the most ratings is the heavy-winter version at 4.0. An Indian winter comforter is a fill-weight question and none of these listings gives the fill in grams.",
+     "empty": "The comforter that clears the bar is a 220 GSM microfiber at 813 rupees from VAS Collections, 4.2 from 4,499, and it is a fair buy for an air-conditioned room. It is not on the site yet because every photograph VAS publishes of it is a small one, and a comforter is bought on how it looks. The card goes up when there is a frame of it worth showing.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
