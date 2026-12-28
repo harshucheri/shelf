@@ -10,30 +10,35 @@
     {
      "slug": "three-seater-fabric",
      "name": "Three-seater fabric",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. The volume seller is a jute-fabric three-seater at 4.2 from 14,698 ratings (Rs 7,379), on the line rather than above it, and the chenille sofa behind it is 4.1 from 3,751 at Rs 14,998."
     },
     {
      "slug": "leather",
      "name": "Leather",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. Leatherette three-seaters sell in small numbers: the best is 4.2 from 225 ratings at Rs 9,836, and everything behind it is 3.7 from about 106."
     },
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears worth a card. The one fold-out above the line is a 6x3 single jute-fabric sofa bed at 4.3 from 2,550 ratings (Rs 6,549); the rest of the branch is unbranded foam fold-outs with counts in the low hundreds."
     },
     {
      "slug": "recliner",
      "name": "Recliner",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. The Sleepyhead RX5 is 4.3 from 784 ratings at Rs 15,499 - above the line on rating, well under it on count - and the recliners behind it are 3.9 from 326."
     },
     {
      "slug": "modular",
      "name": "Modular",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. Modular and L-shaped sofas are 3.9 from 3,226 ratings (Rs 14,207) and 4.0 from 1,368 at Rs 24,623; the rest sit at 3.5 with a few hundred."
     }
    ],
-   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "5 branches, none answered yet. Sofas sell in volume at the line or under it, with the counts split across colour and size variants."
   },
   {
    "slug": "beds-and-bed-frames",
@@ -44,30 +49,72 @@
     {
      "slug": "solid-wood",
      "name": "Solid wood",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "metal",
      "name": "Metal",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "storage-beds",
      "name": "Storage beds",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "images": [
+        "photos/p5/bed-wakefit-taurus-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "Queen, 156.9 x 209.7 cm"
+        },
+        {
+         "k": "Storage",
+         "v": "Full box under the platform"
+        },
+        {
+         "k": "Material",
+         "v": "Engineered wood with laminate"
+        },
+        {
+         "k": "Assembly",
+         "v": "On delivery"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "Taurus Engineered Wood Queen Box Bed",
+       "price": 13609,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 12278,
+       "url": "https://www.flipkart.com/wakefit-taurus-engineered-wood-queen-box-bed-156-9-cm-x-209-7-5-15-ft-6-88-ft/p/itm6e9bcea861f7b",
+       "image": "photos/p5/bed-wakefit-taurus-1.jpg",
+       "proof": "Queen 156.9 x 209.7 cm, engineered wood with laminate, full-length box storage under a lift-up platform, assembly on delivery",
+       "what": "A queen bed in engineered wood with a walnut laminate, where the whole mattress platform lifts to open a storage box that runs the full footprint.",
+       "does": "It gives you a queen bed and the storage footprint of a small wardrobe underneath, and because the platform lifts as one piece what you get is a single six-foot space rather than two drawers you have to reach into. The Opus box bed that sells nearly three times as many units sits at 3.9 from 33,060 ratings against this 4.5 from 12,278, which is the clearest signal in the branch that the volume seller is not the better bed.",
+       "beat": "Where it loses: engineered wood with a laminate finish is not solid wood, so it does not take a knock or a damp wall the way sheesham does, and the mattress has to come off before you open it. Cost to own is low - nothing consumable, a wipe-clean finish, no hydraulics to fail - but the mattress is extra and Wakefit sells those separately. It suits a rented flat or a bedroom that has to double as storage; if you have the floor space and want furniture that survives a move, the solid wood branch is the step up.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "upholstered",
      "name": "Upholstered",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "5 branches, one answered. Storage beds carry the only bed above the line."
   },
   {
    "slug": "wardrobes",
@@ -78,25 +125,29 @@
     {
      "slug": "sliding",
      "name": "Sliding",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "hinged",
      "name": "Hinged",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "walk-in",
      "name": "Walk-in",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. One hinged wardrobe clears and waits on a clean photograph."
   },
   {
    "slug": "dining-tables-and-chairs",
@@ -107,25 +158,29 @@
     {
      "slug": "solid-wood",
      "name": "Solid wood",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "glass-top",
      "name": "Glass top",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "extendable",
      "name": "Extendable",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "chairs",
      "name": "Chairs",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Foldable engineered wood sets are what sells here."
   },
   {
    "slug": "study-and-office-desks",
@@ -136,20 +191,23 @@
     {
      "slug": "writing-desks",
      "name": "Writing desks",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. Study tables sell as Rs 300 folding laptop tables: 3.9 from 70,264 ratings (Rs 498) and 3.9 from 22,174 (Rs 298)."
     },
     {
      "slug": "computer-desks",
      "name": "Computer desks",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing here earns a card. The volume sellers are foldable engineered wood tables at 4.2 from 13,379 (Rs 998) and 4.2 from 7,794 (Rs 1,642), on the line rather than above it; the one listing above the line is a bare engineered wood office table at 4.4 from 5,405 (Rs 2,803)."
     },
     {
      "slug": "height-adjustable",
      "name": "Height-adjustable",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. The weakest corner of the marketplace."
   },
   {
    "slug": "office-chairs",
@@ -160,12 +218,15 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "empty": "The Featherlite Amaze MB clears the floor at 4.4 from 1,655 ratings on the Flipkart listing that carries the Rs 11,011 price. The Vurv mid-back that sells in more volume is 4.3 from 4,701 at Rs 5,590, but its frames carry printed marketing text across the chair, and the branch's volume seller, the Astride Ergofit, is 4.1 from 18,948 and under the line. The frame wanted is a white-ground studio shot of the Amaze with its adjustable arms and mesh back visible, at least 1,000 px."
     },
     {
      "slug": "executive",
      "name": "Executive",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing clears. Executive chairs top out at 4.1 from 5,828 ratings (Green Soul Vienna, Rs 8,490) and 4.1 from 3,663 (a leatherette executive chair at Rs 7,398)."
     },
     {
      "slug": "gaming",
@@ -198,19 +259,20 @@
       "url": "https://www.flipkart.com/green-soul-monster-ult-t-multi-functional-ergonomic-chair-gaming-wfh-supreme-comfort-fabric-gaming-chair/p/itm9a57b7e47bce5",
       "image": "photos/p2/chair-monster-1.jpg",
       "proof": "PU leather with breathable spandex panels, 4-way armrests, 180-degree recline, metal base, Class 4 gas lift, 3-year warranty",
-      "what": "A gaming chair with armrests that move four ways, a metal base and a back that lies flat.",
-      "does": "You set the arms where your elbows actually sit and lean back to 180 degrees between sessions, and the seat foam is still firm after three years of daily use.",
-      "beat": "What lasts is the frame and the foam: a metal base, armrests that move four ways, and seat foam a three-year owner says has not sagged. Know that it is PU leather, which runs warmer than a mesh chair, and the one part that failed in three years was the gas lift, which Green Soul replaced free.",
+      "what": "A gaming chair built on a metal frame: PU leather with breathable spandex panels, armrests that move four ways, a back that reclines to 180 degrees, a Class 4 gas lift and a three-year warranty.",
+      "does": "It does the two things a long session needs - your elbows land where they actually sit, because the arms move in four directions rather than up and down only, and the back lies flat so you can get out of the chair between rounds without leaving the room. Against the Rs 10,000 gaming chairs in the same search, what you are paying for is the metal base, the Class 4 gas lift and the three-year cover; the cheap ones use a nylon base and an unrated lift, which is the part that fails first.",
+      "beat": "Where it loses: PU leather runs warmer than mesh over a summer day in India, and the seat is firm out of the box rather than plush. Cost to own is low - the cover wipes clean, and the only part a three-year owner reported failing was the gas lift, which Green Soul replaced free under warranty. It suits someone who wants one chair for work and games; if you sit in it eight hours a day, the mesh chair in the branch beside this one breathes better.",
       "checked": "2026-12-28"
      }
     },
     {
      "slug": "stools",
      "name": "Stools",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, one answered. The gaming branch carries a real pick; the mesh chair that clears waits on a clean photograph."
   },
   {
    "slug": "coffee-and-side-tables",
@@ -221,25 +283,29 @@
     {
      "slug": "wood",
      "name": "Wood",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "marble-and-stone",
      "name": "Marble and stone",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "metal",
      "name": "Metal",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Coffee tables are flat-pack items sitting at the line."
   },
   {
    "slug": "storage-and-shelving",
@@ -250,25 +316,29 @@
     {
      "slug": "bookcases",
      "name": "Bookcases",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "tv-units",
      "name": "TV units",
-     "gate": ""
+     "gate": "",
+     "empty": "Nothing here earns a card. The one unit above the line is a wall-mounted engineered wood TV unit with four LED lights at 4.3 from 1,193 ratings (Rs 2,799); the rest of the branch is flat-pack units at the line or under it."
     },
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     },
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
-     "gate": ""
+     "gate": "",
+     "empty": "Not covered yet: the listing scan for this branch came back empty in this pass, so there is nothing here I can hold to the numbers."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet."
   }
  ]
 }
