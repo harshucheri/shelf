@@ -176,7 +176,6 @@
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span><span>${esc(c.group)}</span></div>
-        <div class="floor-note">${barLine(c)}</div>
       </header>
       <div class="branches">${rows}</div>
     </div>`;
@@ -227,7 +226,6 @@
         ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
       <div class="p-section bar-block">
-        <p class="floor-note">Bar for this category: ${barLine()}</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
         ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
       </div>
