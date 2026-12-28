@@ -3010,12 +3010,14 @@
       {
        "slug": "complex-npk",
        "name": "Complex NPK",
-       "gate": ""
+       "gate": "",
+       "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19 at 4.2 from about 3,300 ratings and Rs 138 for 400 g: at the bar, not above it. Everything else in the branch is the same pouch from a different printer, with no test behind it and only packaging photographs."
       },
       {
        "slug": "organic-manure",
        "name": "Organic manure",
-       "gate": ""
+       "gate": "",
+       "empty": "Checked outside Flipkart as well. On Amazon the Ugaoo vermicompost clears the numbers: 4.3 from 9,300 ratings across its pack sizes, Rs 322 for 5 kg, screened and odour-free. What stops it is the photograph and the evidence. Every image of it is the retail pouch, which is a packaging shot rather than the product, and no one publishes a test of a compost brand. The branch waits for a product in this category that is not sold as a bag, or for a test worth citing."
       },
       {
        "slug": "micronutrients",
@@ -3028,7 +3030,7 @@
        "gate": ""
       }
      ],
-     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "5 branches, none answered yet. The near-misses are named, including the ones checked on Amazon rather than Flipkart."
     },
     {
      "slug": "soil-and-compost",
