@@ -57,7 +57,7 @@
     {
      "slug": "soft",
      "name": "Soft",
-     "gate": "",
+     "gate": "A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.",
      "emptyHead": "Soft luggage is the same shells in fabric",
      "empty": "The soft luggage here is the same handful of house brands with no counts, and the honest split between soft and hard is a weight-and-occasion decision rather than a product one: soft bags take more in a car boot and squash into an overhead bin, hard shells protect what is inside. There is no soft bag on this shelf with a record worth a card. What would earn the place is a soft cabin bag from a brand with a lifetime warranty and a thousand real ratings."
     },
@@ -156,7 +156,7 @@
     {
      "slug": "universal",
      "name": "Universal",
-     "gate": "",
+     "gate": "One adapter that covers the countries you are going to, rated for the watts you will plug into it.",
      "emptyHead": "Every adapter here is unbranded",
      "empty": "The universal adapters on this shelf are Rs 160 to Rs 770 with no brand behind them and no counts at all, and this is the one travel item where a bad one can take a phone charger or a laptop brick with it. What would earn the place is a named adapter with a stated wattage, a fuse and a real record - Skross, or an Indian brand that publishes its ratings. Until then the honest advice is to buy the adapter at the airport or from the brand that made the laptop. A country-specific plug is a Rs 100 item and it is the one that fails least: India to UK or India to EU pins have no electronics inside to fail. The listings here are unbranded and uncounted, which is fine for a plug and not fine for a converter. What would earn the place is a plain, well-made plug from a brand that states the pin standard."
     },
@@ -229,7 +229,7 @@
     {
      "slug": "shoe-covers",
      "name": "Shoe covers",
-     "gate": "",
+     "gate": "Covers that stay on through a puddle and grip on a wet floor, not plastic bags for one walk.",
      "emptyHead": "Shoe covers are a disposable, and nothing here is more",
      "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them."
     }
@@ -245,7 +245,7 @@
     {
      "slug": "cleaning",
      "name": "Cleaning",
-     "gate": "",
+     "gate": "Something that lifts road film without dulling the clear coat, with the dilution stated.",
      "emptyHead": "Car shampoo is a commodity, and the shelf knows it",
      "empty": "The car cleaning listings are Rs 100 to Rs 400 liquids with ratings in the 3.5 to 3.9 range, which is what a commodity looks like. A wash shampoo that is pH neutral and does not strip wax is worth buying, but nothing here has the record to prove it. What would earn the place is a named shampoo with a thousand ratings and a stated pH."
     },
@@ -295,7 +295,7 @@
     {
      "slug": "accessories",
      "name": "Accessories",
-     "gate": "",
+     "gate": "An accessory that solves a problem the car actually has, not one the listing invented.",
      "emptyHead": "Microfibre cloths are the accessory that matters, and none is carded",
      "empty": "The accessories on this shelf are mitts, brushes and cloths, most of them unbranded with no counts. The one that matters is a good microfibre drying towel, because a bad one puts the swirls in that the polish then has to take out. What would earn the place is a cloth with a stated GSM and a real record."
     }

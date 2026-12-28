@@ -323,7 +323,7 @@
     {
      "slug": "modular-switches",
      "name": "Modular switches",
-     "gate": "",
+     "gate": "A switch module rated 6 A or 16 A as printed, from a brand whose plates you can still buy in five years.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "What sells as a modular switch on Flipkart is a board with the switches already fitted, 131 to 599 rupees, and the pieces come from sellers with no rating count. The branded 6 A modules are sold in packs of ten and twenty by shops that publish no rating at all, so there is nothing here to judge on owners rather than on price."
     },
@@ -376,7 +376,7 @@
     {
      "slug": "mcbs",
      "name": "MCBs",
-     "gate": "",
+     "gate": "A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "A 16 A single-pole MCB runs 173 to 300 rupees and the counts are thin: the Dewon is 4.3 and the Polycab Polyshield C16 is 4.1, and most of the shelf prints no rating at all. An MCB is bought on its breaking capacity, and the listings that print a 10 kA figure are the unbranded ones with no owners behind them, so the branch stays empty until a branded unit carries both."
     }
@@ -483,7 +483,7 @@
     {
      "slug": "button-cells",
      "name": "Button cells",
-     "gate": "",
+     "gate": "A coin cell that names its chemistry and its date code, in a pack small enough to use before it drains.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between."
     }
