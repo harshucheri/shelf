@@ -10,25 +10,67 @@
     {
      "slug": "dumbbells",
      "name": "Dumbbells",
-     "gate": ""
+     "gate": "Rubber-coated hex heads that will not roll or mark the floor, a knurled steel handle, and a fixed weight you will still be lifting in five years.",
+     "picks": [
+      {
+       "images": [
+        "photos/p6/dumbbells-kore-hex-10kg.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Head",
+         "v": "Cast hex, rubber coated"
+        },
+        {
+         "k": "Handle",
+         "v": "Knurled chrome steel"
+        },
+        {
+         "k": "Weight",
+         "v": "10 kg each, 20 kg the pair"
+        }
+       ],
+       "brand": "Kore",
+       "name": "Rubber Coated Hex Dumbbells, 10 kg Pair",
+       "price": 2899,
+       "store": "Amazon",
+       "rating": 4.4,
+       "ratings": 8286,
+       "url": "https://www.amazon.in/dp/B094GTWBNV",
+       "image": "photos/p6/dumbbells-kore-hex-10kg.jpg",
+       "proof": "Cast hex heads in a rubber casing on a knurled chrome handle, 10 kg each, weight moulded into the head",
+       "what": "A pair of 10 kg fixed dumbbells: cast hex heads in a rubber casing, on a knurled chrome steel handle, with the weight moulded into the head so you can see which one you picked up.",
+       "does": "The hex shape stops them rolling across the floor between sets, and the rubber casing is what saves your floor and your neighbours when you put them down, which matters more in a flat than in a gym. Ten kilos a hand is a useful middle: light enough for raises and rows, heavy enough for presses for a good while.",
+       "beat": "Fixed dumbbells have no collar to work loose and nothing to adjust, which is why a pair like this outlives most of the gym you buy around it; the rubber is the part that ages, and at home it is not being dropped from overhead. Kore's own site shows 3,000 for this pair today, so Amazon is 101 cheaper. The knurling is fine enough to grip without tearing your palms.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating count is the Amazon listing's across the weights it sells under one page, not this pair alone, and the card says so on the rating line. Kore's own store shows 3,000 for the pair today.",
+       "ratingsNote": "across weights"
+      }
+     ]
     },
     {
      "slug": "resistance-bands",
      "name": "Resistance bands",
-     "gate": ""
+     "gate": "Latex bands with a stated resistance for each colour, from a maker who publishes the widths and the material.",
+     "empty": "Every band set I found sits at 4.1 or under on tens of thousands of ratings, and not one of them states the resistance of each colour. A band is cheap enough to replace, but a set whose tensions you cannot read is a set you cannot train to.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "benches",
      "name": "Benches",
-     "gate": ""
+     "gate": "A bench that holds its angle under load, with a pad that does not bottom out and a frame that does not walk.",
+     "empty": "The benches that clear four stars are either rated by a few dozen people or are folding benches whose pad thickness nobody publishes. A bench is the one thing in a home gym you load while lying on it, so it waits for a listing that states pad density and frame steel.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
-     "gate": ""
+     "gate": "A bar with a stated tensile strength and plates whose weight is what the label says.",
+     "empty": "Olympic bars and plate sets in India are sold on price and a photo, and the listings I checked do not state bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is dangerous, so this branch stays empty until a maker publishes both.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one states what gets in."
+   "blurb": "The four things a home gym is actually built from, in the order most people buy them."
   },
   {
    "slug": "yoga-and-mats",
