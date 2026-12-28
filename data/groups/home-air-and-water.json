@@ -10,7 +10,7 @@
     {
      "slug": "room-purifiers-by-cadr-band",
      "name": "Room purifiers by CADR band",
-     "gate": "",
+     "gate": "Particle CADR in m3/h with the test standard named, the filter life, and the replacement filter price.",
      "picks": [
       {
        "images": [
@@ -127,7 +127,7 @@
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
-     "gate": "",
+     "gate": "The model numbers it fits printed, the filter grade, and the price per filter.",
      "empty": "What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -251,7 +251,7 @@
     {
      "slug": "cartridges",
      "name": "Cartridges",
-     "gate": "",
+     "gate": "The purifier models it fits, the stage it is, and a change interval in litres rather than in months.",
      "empty": "RO membranes sell at 3.9 from 2,600 ratings, and the rest of the shelf sits between 3.2 and 3.8. A membrane is the one part where a bad one fails silently, so this waits for a maker that publishes the GPD and the salt rejection rate on the same page.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -342,7 +342,7 @@
     {
      "slug": "air-coolers",
      "name": "Air coolers",
-     "gate": "",
+     "gate": "Air delivery in m3/h, tank litres and the power draw in watts, with a honeycomb pad rather than straw.",
      "empty": "Air coolers sit at 4.0 from 9,300 and 4.0 from 2,600. A cooler's life is the pump and the honeycomb pad, and the listings that sell best describe neither, so there is nothing to argue from but the tank size.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -358,7 +358,7 @@
     {
      "slug": "storage",
      "name": "Storage",
-     "gate": "",
+     "gate": "Tank litres, the wattage and the standing heat loss, with the inner tank's material and its warranty in years.",
      "picks": [
       {
        "images": [

@@ -10,30 +10,30 @@
     {
      "slug": "single-door",
      "name": "Single door",
-     "gate": "",
+     "gate": "Litres and star rating printed with the annual units, in a size that fits a 600 mm gap.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Haier 190 L direct cool 4 star is rated 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price, but no clean photograph of the unit is published anywhere I can read: every Flipkart frame is a printed board, Haier's own image host refuses requests from this environment, and Croma returns nothing for the model. The frame wanted is the maker's plain white-ground front-on studio shot of the whole unit, at least 1000 px on the long edge, no board and no badge."
+     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing, and no clean one is published anywhere I can read: every Flipkart frame is a printed board, Haier's own image host refuses requests from this environment, and Croma returns nothing for the model. The frame wanted is the maker's plain white-ground front-on studio shot of the whole unit, at least 1000 px on the long edge, no board and no badge."
     },
     {
      "slug": "double-door",
      "name": "Double door",
-     "gate": "",
+     "gate": "Frost-free or direct cool named, litres and star rating printed, and a freezer that holds a week of food.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Samsung 256 L frost-free convertible is rated 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 33,490 price, but it publishes no clean photograph. Samsung's own gallery for this model is rendered on a black ground, which cannot go on a white card without painting the background out, and every Flipkart frame is a printed board. Know that the 256 L and the 236 L convertible share the same 4.4 / 47,619: so 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px, from Samsung's page or Croma's studio set."
+     "empty": "The fridge is chosen: the Samsung 256 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 33,490 price. Only the picture is missing. Samsung's own gallery for this model is rendered on a black ground, which cannot go on a white card without painting the background out, and every Flipkart frame is a printed board. Know that the 256 L and the 236 L convertible share the same 4.4 / 47,619: so 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px, from Samsung's page or Croma's studio set."
     },
     {
      "slug": "side-by-side",
      "name": "Side-by-side",
-     "gate": "",
+     "gate": "Litres, star rating and an inverter compressor named, with a width and depth that fit a real Indian kitchen.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Voltas Beko 472 L INOX side-by-side is rated 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
+     "empty": "The fridge is chosen: the Voltas Beko 472 L INOX side-by-side, 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Only the picture is missing, and it is one model code away. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
     {
      "slug": "refrigerators-convertible",
      "name": "Convertible",
-     "gate": "",
+     "gate": "The conversion modes named with the temperature range of each, and the litre figure that holds in every mode.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Samsung 236 L frost-free convertible is rated 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price, but it publishes no clean photograph. Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
+     "empty": "The fridge is chosen: the Samsung 236 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price. Only the picture is missing: Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -47,7 +47,7 @@
     {
      "slug": "washing-machines-front-load",
      "name": "Front load",
-     "gate": "",
+     "gate": "Capacity in kg and spin speed printed, with the water and energy per cycle, and a drum warranty in years.",
      "picks": [
       {
        "brand": "LG",
@@ -138,7 +138,7 @@
     {
      "slug": "washing-machines-top-load",
      "name": "Top load",
-     "gate": "",
+     "gate": "Capacity in kg, the wash system named (agitator, pulsator, impeller) and a lint filter you can reach.",
      "picks": [
       {
        "brand": "LG",
@@ -183,7 +183,7 @@
     {
      "slug": "semi-automatic",
      "name": "Semi-automatic",
-     "gate": "",
+     "gate": "Wash kg and spin kg printed separately, with the spin speed, in a body that will not rust on a wet floor.",
      "picks": [
       {
        "brand": "Samsung",
@@ -228,7 +228,7 @@
     {
      "slug": "washer-dryer",
      "name": "Washer dryer",
-     "gate": "",
+     "gate": "Wash kg and dry kg printed separately, because they are never the same number, with the dry cycle's water use.",
      "more": [
       {
        "name": "LG 11 kg washer dryer",
@@ -257,7 +257,7 @@
     {
      "slug": "split-inverter",
      "name": "Split inverter",
-     "gate": "",
+     "gate": "Tonnage, ISEER and star rating printed, with the running cost at a stated tariff.",
      "picks": [
       {
        "images": [
@@ -302,7 +302,7 @@
     {
      "slug": "window",
      "name": "Window",
-     "gate": "",
+     "gate": "Tonnage and star rating, with the cooling capacity in watts and the window opening it needs.",
      "picks": [
       {
        "images": [
@@ -351,13 +351,13 @@
     {
      "slug": "cassette",
      "name": "Cassette",
-     "gate": "",
+     "gate": "Capacity in tonnes with the ceiling cut-out dimensions and the airflow pattern printed.",
      "empty": "No cassette unit on any marketplace carries a rating and a count I can point at, so this branch is empty. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines."
     },
     {
      "slug": "portable",
      "name": "Portable",
-     "gate": "",
+     "gate": "Cooling capacity in watts or BTU with the exhaust kit included, and a drain route for the condensate.",
      "empty": "What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each."
     }
    ],
@@ -372,7 +372,7 @@
     {
      "slug": "solo",
      "name": "Solo",
-     "gate": "",
+     "gate": "Cavity litres, microwave wattage and the turntable diameter printed, with no grill or convection claimed.",
      "more": [
       {
        "name": "LG 20 L Solo (MS2043BP)",
@@ -423,7 +423,7 @@
     {
      "slug": "grill",
      "name": "Grill",
-     "gate": "",
+     "gate": "Grill wattage and microwave wattage printed separately, with the cavity litres.",
      "more": [
       {
        "name": "Samsung 23 L Grill (MG23A3515AK)",
@@ -478,7 +478,7 @@
     {
      "slug": "convection",
      "name": "Convection",
-     "gate": "",
+     "gate": "Convection temperature range and microwave wattage both printed, with the accessories listed.",
      "picks": [
       {
        "brand": "LG",
@@ -523,7 +523,7 @@
     {
      "slug": "built-in-ovens",
      "name": "Built-in ovens",
-     "gate": "",
+     "gate": "Cavity litres, the cabinet cut-out dimensions and the total wattage, plus the ventilation gap the cabinet needs.",
      "empty": "The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend."
     }
    ],
@@ -538,7 +538,7 @@
     {
      "slug": "freestanding",
      "name": "Freestanding",
-     "gate": "",
+     "gate": "Place settings and litres per cycle printed, with the drying method named.",
      "picks": [
       {
        "brand": "Bosch",
@@ -591,13 +591,13 @@
     {
      "slug": "built-in",
      "name": "Built-in",
-     "gate": "",
+     "gate": "Place settings with the cut-out width, height and depth, and the water and energy per cycle.",
      "empty": "The dishwasher to buy is the Bosch 13-place freestanding at 4.3 from 5,384, and it is in the freestanding branch. The built-in units here carry a few hundred ratings at 4.2 or lower."
     },
     {
      "slug": "tabletop",
      "name": "Tabletop",
-     "gate": "",
+     "gate": "Place settings and litres per cycle, with the footprint and whether it needs a tap connection or carries its own tank.",
      "empty": "The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings. Nothing here is worth a card yet."
     }
    ],
@@ -612,7 +612,7 @@
     {
      "slug": "chimneys",
      "name": "Chimneys",
-     "gate": "",
+     "gate": "Suction in m3/h with the pressure, the filter type, the duct diameter and the noise figure in dB.",
      "picks": [
       {
        "brand": "Faber",
@@ -694,7 +694,7 @@
     {
      "slug": "gas-hobs",
      "name": "Gas hobs",
-     "gate": "",
+     "gate": "Burner count with the kW of each, the body material, and whether it has auto-ignition with a thermocouple.",
      "picks": [
       {
        "brand": "Elica",
@@ -743,7 +743,7 @@
     {
      "slug": "induction-hobs",
      "name": "Induction hobs",
-     "gate": "",
+     "gate": "Wattage per zone and in total, the pan size range, and the electrical load it needs.",
      "picks": [
       {
        "brand": "Philips",
@@ -826,7 +826,7 @@
     {
      "slug": "hobs-and-chimney-sets",
      "name": "Hobs and chimney sets",
-     "gate": "",
+     "gate": "Both halves specified to the standard of the single cards, with the suction and the burner kW printed.",
      "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to."
     }
    ],

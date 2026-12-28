@@ -10,28 +10,28 @@
     {
      "slug": "pendants",
      "name": "Pendants",
-     "gate": "",
+     "gate": "Lumens, colour temperature and the shade's dimensions, with the bulb type it takes.",
      "empty": "The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407), and the Adwait crystal pendant behind it is 4.2 from 2,289.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "chandeliers",
      "name": "Chandeliers",
-     "gate": "",
+     "gate": "Lumens and colour temperature with the drop and diameter, and whether the LEDs can be replaced.",
      "empty": "Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769).",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
-     "gate": "",
+     "gate": "Lumens and colour temperature printed, with the cut-out size and the driver's warranty.",
      "empty": "LED panels are 4.1 from 2,440 ratings (MVL 10 W, Rs 448) and 4.1 from 2,152 (Orient 12 W).",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "track-lights",
      "name": "Track lights",
-     "gate": "",
+     "gate": "Lumens per head, the track standard, and a CRI figure, with the number of heads per metre.",
      "empty": "Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp behind them carries 928.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -47,28 +47,28 @@
     {
      "slug": "table-lamps",
      "name": "Table lamps",
-     "gate": "",
+     "gate": "Lumens, colour temperature and the bulb base, with the shade's height and a switch you can find in the dark.",
      "empty": "Nothing here has earned a place yet as a table lamp. The lamps that sell are 4.1 from 12,548 (a crystal night light at Rs 183) and Crompton's Deskmate at 4.1 from 6,387; the 4.4 from 68,001 is a gooseneck study lamp, answered in that branch.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "floor-lamps",
      "name": "Floor lamps",
-     "gate": "",
+     "gate": "Lumens and colour temperature, the height, and a base heavy enough to survive a knock.",
      "empty": "The tripod floor lamps all come from the same handful of sellers under different names, and the counts behind them have thinned: the Perfect Homes tripod reads 4.6 from 696 ratings at Rs 1,699, a Feixe at 4.5 from 64, a Crosscut at 4.6 from 49, a Trinkets at 4.3 from 4. The lamp is a fair buy at that price - a three-legged metal stand, a fabric drum shade, a warm bulb - but with a few hundred owners at most there is not enough to stand behind it, and the frames published for them are living-room scenes with a printed callout over the shade rather than the lamp alone. Nothing here has earned a place yet.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "lamps-study-lamps",
      "name": "Study lamps",
-     "gate": "",
+     "gate": "Lumens at the desk with a CRI above 90, a flicker-free driver, and an arm that holds its angle.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "The desk lamp that was here, Philips' 61013 at Rs 949, has come off: it is a fixed 6500 K cool white light with no dimmer and no USB, which is the answer a desk lamp gave twenty years ago. The job now is light you can dim and warm as the evening goes on. Two things stand in the way of carding that. Xiaomi's Mi Smart Desk Lamp 1S is the right object at Rs 2,999 but carries only 345 ratings, too few to stand behind. The unbranded touch lamps that sell in volume - 4.2 from 9,509 at Rs 398 - are a different problem: the only photograph published for the one worth a look is a bedroom scene marked AI assisted, so there is nothing honest to show, and a Rs 398 lamp with no brand on it is not something to recommend on a rating alone. Nothing here has earned a place yet."
     },
     {
      "slug": "lamps-monitor-light-bars",
      "name": "Monitor light bars",
-     "gate": "",
+     "gate": "Lumens, colour temperature range and CRI, with the monitor thickness it clamps to and how it is powered.",
      "empty": "What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a rating and a count to point at appears.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -84,21 +84,21 @@
     {
      "slug": "smart-bulbs",
      "name": "Smart bulbs",
-     "gate": "",
+     "gate": "The protocol named, lumens and colour temperature range printed, and whether it works when the internet does not.",
      "empty": "Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings at Rs 703 and TP-Link's Tapo is 4.0 from 642 at Rs 970 - both below the standard this shelf holds bulbs to, which for a device you fit once and forget is unforgiving. Checked again on 29 December: Wipro's smart bulbs show out of stock on both of their listings, and Philips' WiZ is 3.7 from 24 ratings on the E27 and 3.9 from 345 on the B22. Nothing here has earned a place yet, and a smart bulb that needs an app, an account and a working router had better be excellent before it goes on a shelf like this.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "strips",
      "name": "Strips",
-     "gate": "",
+     "gate": "Lumens per metre, the LED density and the colour range, with the driver and the adhesive included.",
      "empty": "What sells as an LED strip is a rice-light string: 4.1 from 11,517 ratings (Rs 298) and 4.1 from 6,498 (Rs 187).",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "panels",
      "name": "Panels",
-     "gate": "",
+     "gate": "Lumens and colour range with the protocol, and a local control path that survives an outage.",
      "empty": "Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -114,28 +114,28 @@
     {
      "slug": "wall-mirrors",
      "name": "Wall mirrors",
-     "gate": "",
+     "gate": "Glass thickness and the mounting hardware, with the size in centimetres rather than a guess.",
      "empty": "Wall mirrors are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "full-length",
      "name": "Full length",
-     "gate": "",
+     "gate": "Height and width in centimetres, the mounting type, and glass that does not distort at the edge.",
      "empty": "The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349, and nothing else in the branch is close.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "bathroom",
      "name": "Bathroom",
-     "gate": "",
+     "gate": "A demister or fog resistance named, an IP rating, and mounting that holds on a wet wall.",
      "empty": "Bathroom mirrors are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "with-storage",
      "name": "With storage",
-     "gate": "",
+     "gate": "The shelf depth or litres printed, the mirror's thickness, and hinges that carry the door's weight.",
      "empty": "Nothing here has earned a place yet. The mirror cabinets that sell are plastic wall units: 4.3 from 8,890 ratings at Rs 863, and 4.3 from 15,174 for the shelf version behind it.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -151,7 +151,7 @@
     {
      "slug": "wall-art-and-frames",
      "name": "Wall art and frames",
-     "gate": "",
+     "gate": "The print size in inches, the paper or canvas named, and a frame with glass or acrylic stated.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "Sizing is where most walls go wrong. A single frame wants to be about two thirds the width of the furniture under it, hung so its centre sits at eye level, roughly 145 to 155 cm off the floor. A gallery wall gets laid out on the floor first, 5 to 8 cm between frames, before anything goes on a nail. Print quality shows at size: a 3,000 px image is sharp at A3 and soft at A1, so ask for the pixel size before ordering a canvas. A mount makes a cheap print look considered, and glass over a canvas is a waste of money."
     }
@@ -167,21 +167,21 @@
     {
      "slug": "hand-knotted",
      "name": "Hand-knotted",
-     "gate": "",
+     "gate": "Knots per square inch, the wool or silk content, and the size in feet.",
      "empty": "Nothing here has earned a place yet as a hand-knotted rug. The one listing that comes closest is a 3x3 ft jute area rug at 4.4 from 1,323 ratings (Rs 485), which is a machine-finished jute mat, not a hand-knotted carpet.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "machine-made",
      "name": "Machine-made",
-     "gate": "",
+     "gate": "Pile height and material, the size in feet, and whether it is tufted or woven.",
      "empty": "Machine-made carpets are 4.0 from 28,977 ratings (Rs 338 for a 5x7) and 3.8 from 25,748.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "dhurries",
      "name": "Dhurries",
-     "gate": "",
+     "gate": "The material and weave named, the size in feet, and a care route that survives a wash.",
      "empty": "Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750.",
      "emptyHead": "Nothing worth a card yet"
     }
@@ -197,28 +197,28 @@
     {
      "slug": "curtains-and-blinds-blackout",
      "name": "Blackout",
-     "gate": "",
+     "gate": "The blackout percentage or the lining named, the fabric weight, and the size in centimetres with the header type.",
      "empty": "Nothing here has earned a place yet. The room-darkening curtain that sells in volume is 4.3 from 49,051 ratings, but it is an unbranded polyester panel and the velvet ones behind it carry 344 to 712 ratings.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "sheer",
      "name": "Sheer",
-     "gate": "",
+     "gate": "The fabric and how much light it passes, with the width and header type in a size that gathers to twice the window.",
      "empty": "Nothing here has earned a place yet as a sheer curtain. The one listing that comes closest is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "roller-blinds",
      "name": "Roller blinds",
-     "gate": "",
+     "gate": "The fabric's opacity, the width and drop in centimetres, and the mounting brackets included.",
      "empty": "Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1, and the next is 4.6 from 23.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "roman-blinds",
      "name": "Roman blinds",
-     "gate": "",
+     "gate": "The fabric weight, the fold type, and the exact width and drop with the mounting.",
      "empty": "Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16.",
      "emptyHead": "Nothing worth a card yet"
     },
@@ -269,7 +269,8 @@
        "ratings": 132,
        "ratingsNote": "on SwitchBot's own European store, across the versions sold there"
       }
-     ]
+     ],
+     "gate": "The motor's protocol and whether it runs without a hub, with the width it can carry and how it is powered."
     }
    ],
    "blurb": "4 branches, none answered yet."
@@ -283,7 +284,7 @@
     {
      "slug": "home-fragrance",
      "name": "Home fragrance",
-     "gate": "",
+     "gate": "The format with its burn or life hours and the notes named, not a mood word.",
      "emptyHead": "Nothing worth a card yet",
      "empty": "What lasts and what does not. A candle burns for the hours on its label only if the wax is soy or a soy blend and the wick is trimmed to about 5 mm before each burn; a cheap paraffin candle smells of soot once it is half down. Reed diffusers run two to three months and are the safest thing to leave out in a room. Incense and room sprays are the ones that read synthetic, because they hit hard for a minute and then vanish. Anything with an open flame goes on something that will not burn, away from a curtain, and never stays lit in a room nobody is in."
     }

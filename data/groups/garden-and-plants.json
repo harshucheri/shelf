@@ -10,13 +10,13 @@
     {
      "slug": "straight",
      "name": "Straight",
-     "gate": ""
+     "gate": "One nutrient on its own - urea, DAP, potash - with its analysis printed on the bag and a net weight a home garden can finish."
     },
     {
      "slug": "complex-npk",
      "name": "Complex NPK",
-     "gate": "",
-     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19 at 4.2 from about 3,300 ratings and Rs 138 for 400 g: rated 4.2, which is not enough to put on a card. Everything else in the branch is the same pouch from a different printer, with no test behind it and only packaging photographs."
+     "gate": "A complete NPK with the ratio printed on the pack and a dose written for pots rather than for a field.",
+     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19, 4.2 from about 3,300 ratings, Rs 138 for 400 g, which is a dated reading I cannot re-check now that Amazon is closed to me. What keeps the branch without a card is not that number: it is that everything else in it is the same pouch from a different printer, with no test behind it and only packaging photographs to go on. A brand that publishes its analysis and a dose for pots would fill this branch."
     },
     {
      "slug": "organic-manure",
@@ -66,12 +66,12 @@
     {
      "slug": "micronutrients",
      "name": "Micronutrients",
-     "gate": ""
+     "gate": "A mix that names each micronutrient and its percentage, with a dose, rather than a bottle that says only 'all micro nutrients'."
     },
     {
      "slug": "growth-promoters",
      "name": "Growth promoters",
-     "gate": ""
+     "gate": "A bottle that names its active - humic acid, seaweed extract, amino acid - with a concentration and a dose, not a plant booster with no numbers."
     }
    ],
    "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
@@ -85,22 +85,22 @@
     {
      "slug": "potting-mix",
      "name": "Potting mix",
-     "gate": ""
+     "gate": "A mix that prints what is in it and in what proportion, drains, and is not a bag of garden soil with a plant on the front."
     },
     {
      "slug": "cocopeat",
      "name": "Cocopeat",
-     "gate": ""
+     "gate": "A block or loose coir that states its washed, low-EC grade and the volume it expands to, from a brand rather than a marketplace label."
     },
     {
      "slug": "compost",
      "name": "Compost",
-     "gate": ""
+     "gate": "A compost that says what it was made from, is finished and screened rather than half rotted, and gives a dose."
     },
     {
      "slug": "perlite-and-vermiculite",
      "name": "Perlite and vermiculite",
-     "gate": ""
+     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight, and clean enough to handle indoors."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -114,17 +114,17 @@
     {
      "slug": "vegetables",
      "name": "Vegetables",
-     "gate": ""
+     "gate": "A variety named on the pack, with a germination percentage and a packed-on date, from a house that sells seed as seed."
     },
     {
      "slug": "flowers",
      "name": "Flowers",
-     "gate": ""
+     "gate": "A named variety with a germination percentage and a date on the pack, not mixed flower seed with no name on it."
     },
     {
      "slug": "herbs",
      "name": "Herbs",
-     "gate": ""
+     "gate": "A named herb variety with a germination percentage and a date on the pack, because herb seed is the first to go stale."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -138,22 +138,22 @@
     {
      "slug": "plastic",
      "name": "Plastic",
-     "gate": ""
+     "gate": "A pot that prints its diameter and volume, has real drainage holes, and is moulded in a plastic that will not go brittle in a Delhi summer."
     },
     {
      "slug": "pots-and-planters-ceramic",
      "name": "Ceramic",
-     "gate": ""
+     "gate": "Glazed ceramic with a drainage hole and a saucer, fired rather than painted, in a size that matches a real root ball."
     },
     {
      "slug": "grow-bags",
      "name": "Grow bags",
-     "gate": ""
+     "gate": "A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil."
     },
     {
      "slug": "self-watering",
      "name": "Self-watering",
-     "gate": ""
+     "gate": "A reservoir with a stated capacity, a wick or a water-level indicator, and a pot big enough for a vegetable rather than a herb."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -167,17 +167,17 @@
     {
      "slug": "insecticide",
      "name": "Insecticide",
-     "gate": ""
+     "gate": "The active ingredient, its concentration and the approved site printed on the label, with the waiting period before harvest."
     },
     {
      "slug": "sticky-traps",
      "name": "Sticky traps",
-     "gate": ""
+     "gate": "A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs."
     },
     {
      "slug": "neem-based",
      "name": "Neem-based",
-     "gate": ""
+     "gate": "The azadirachtin percentage printed with the carrier and the dose, rather than neem oil with no number on it."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -191,22 +191,22 @@
     {
      "slug": "pruners",
      "name": "Pruners",
-     "gate": ""
+     "gate": "A bypass blade of hardened steel with a replaceable spring and a lock, sized for one hand."
     },
     {
      "slug": "trowels",
      "name": "Trowels",
-     "gate": ""
+     "gate": "A one-piece or welded stainless head with a measured width, and a handle that does not part from it in wet soil."
     },
     {
      "slug": "watering-cans",
      "name": "Watering cans",
-     "gate": ""
+     "gate": "A can that states its capacity and pours from a rose fine enough not to wash out seed, balanced so it does not spill when full."
     },
     {
      "slug": "sprayers",
      "name": "Sprayers",
-     "gate": ""
+     "gate": "A pump sprayer with a stated capacity, a pressure rating and an adjustable nozzle, in parts that can be replaced."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."

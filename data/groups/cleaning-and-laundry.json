@@ -12,7 +12,7 @@
      "name": "Robot",
      "gate": "Suction and run time that suit an Indian flat, with a filter you can clean.",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "Two are researched and ready: the ECOVACS DEEBOT N30 at Rs 23,999 and the DREAME D10 Plus Gen 2 at Rs 22,999, each with the rating, count and price read from the listing that carries it and the spec sheet read on the maker's own site. Every maker and retailer photograph of both has a phone with an app screen pasted into the frame, and the phone sits inside the width of the machine, so no crop removes it. The cards wait for a clean studio frame rather than run a composite."
+     "empty": "Two are researched and ready: the ECOVACS DEEBOT N30 at Rs 23,999 and the DREAME D10 Plus Gen 2 at Rs 22,999, each with the rating, count and price read from the listing that carries it and the spec sheet read on the maker's own site. Only the pictures are missing. Every maker and retailer photograph of both has a phone with an app screen pasted into the frame, and the phone sits inside the width of the machine, so no crop removes it. The cards wait for a clean studio frame rather than run a composite."
     },
     {
      "slug": "cordless-stick",
@@ -313,7 +313,7 @@
        "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
        "what": "Five 200 gram bars of Tide White, wrapped.",
        "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
-       "beat": "Where it loses: a bar is the harshest way to wash anything - it is meant for cotton, towels and school uniforms, and it will fade a coloured shirt and stiffen a synthetic. There is one fragrance and no choice about it, it leaves a residue if the water is hard, and grating or dissolving it for a machine wash is a chore a liquid does not ask of you. It is cheap per wash and it is in every kirana, which is exactly why it stays in the house; it is the wrong bar for anything you care about.",
+       "beat": "It wins on price per wash and on being everywhere: Tide scores as well as the rival at 4.3 and costs less each time, and every kirana keeps it, so you can always rebuy the same bar. Know what a bar cannot do: it does not go in a machine, so this is for hand-washing only. It leaves residue on dark fabrics if it is not rinsed properly, which shows as a dull grey film on blacks and navies. And in hard water it goes soft and wastes away between washes, so it wants a dish that drains rather than a wet soap tray. The rival to know about is Raj Super White at 4.3 from 912 ratings, which is a thinner record than this one.",
        "checked": "2026-12-28",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
        "image": "photos/p4/det-bars.jpg",
@@ -353,7 +353,7 @@
     {
      "slug": "gel-and-liquid",
      "name": "Gel and liquid",
-     "gate": "",
+     "gate": "The dose per wash printed, a pack size that gives a per-wash cost, and a grease claim the surfactant backs.",
      "empty": "Vim's 2 L refill is the one with both the rating and the owners, 4.5 from 37,400 on Amazon. It is also the default, so the card waits until I can say what makes it better than the refills that cost less, instead of saying that it is the one everybody buys.",
      "emptyHead": "Nothing worth a card yet"
     },
@@ -425,14 +425,14 @@
     {
      "slug": "pedal-bins",
      "name": "Pedal bins",
-     "gate": "",
+     "gate": "Litres, the pedal's mechanism and the bag size it takes, in a body that will not dent.",
      "empty": "Pedal bins top out at 4.0 from 888 on Amazon and 4.6 from 39 on Flipkart. A pedal bin's whole life is the pedal, and the models with thousands of owners behind them are the ones where the pedal has failed.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "sensor-bins",
      "name": "Sensor bins",
-     "gate": "",
+     "gate": "Litres, the sensor's range and the power source, with a manual override for when the battery dies.",
      "empty": "Sensor bins sit at 4.1 from 223 and 4.1 from 20. The category is small, and a bin whose lid stops sensing is a bin you throw away rather than repair.",
      "emptyHead": "Nothing worth a card yet"
     },
@@ -455,28 +455,28 @@
     {
      "slug": "brushes",
      "name": "Brushes",
-     "gate": "",
+     "gate": "The bristle material and stiffness named, with the head shape and a handle that reaches without bending.",
      "empty": "Cleaning brushes reach 4.1 from 1,600 on Amazon and 4.1 from 873 on Flipkart. A brush is bristles and a handle, and the ones that sell are the ones with a wiper bolted on; none of them says what the bristles are.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "wipers",
      "name": "Wipers",
-     "gate": "",
-     "empty": "Scotch-Brite's bathroom wiper is the one with owners behind it, 4.2 from 19,200 at 399 rupees, and the double lip is what stops the water running back. The card waits on a photograph of it above the size standard, which the maker does not publish.",
-     "emptyHead": "Nothing worth a card yet"
+     "gate": "The blade material and the width, with a handle that locks.",
+     "empty": "The wiper is chosen: Scotch-Brite's bathroom wiper, 4.2 from 19,200 at Rs 399, and the double lip is what stops the water running back. Only the picture is missing: the card waits on a photograph of it above the size standard, which the maker does not publish.",
+     "emptyHead": "Waiting on a clean photograph"
     },
     {
      "slug": "cleaning-tools-gloves",
      "name": "Gloves",
-     "gate": "",
+     "gate": "The material with its thickness in mil and the size, and whether they are flock-lined.",
      "empty": "Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.",
      "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "brooms",
      "name": "Brooms",
-     "gate": "",
+     "gate": "The bristle material and head width, with a handle that screws on rather than pushes on.",
      "empty": "The brooms that sell are 4.0 to 4.1. Gala's no-dust broom is the default at 4.1 from 35,700 on Flipkart, and the best-rated result for a floor broom on Amazon is a mop, which tells you how little anyone is engineering this.",
      "emptyHead": "Nothing worth a card yet"
     }
