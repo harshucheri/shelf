@@ -93,9 +93,9 @@
                 }
               ],
               "proof": "4.4 with 2,630 ratings on the Flipkart listing that carries the price, Rs 258 for 250 g",
-              "what": "Raw forest honey in a glass jar, unheated and only filtered, with an NMR test named on the label. NMR - nuclear magnetic resonance - is the test that catches honey cut with sugar syrup.",
-              "does": "It is honey as it comes from the comb: raw, unheated, with pollen and enzymes intact, and it will crystallise in winter the way real honey does. The NMR line on the label is the part that matters in India, where the cheap jars are routinely cut with rice or corn syrup and most tests cannot see it.",
-              "beat": "It wins on being provable. An NMR result is the one check that reliably detects adulteration, and this jar carries it at 4.4 with 2,630 ratings for Rs 258. Where it loses is price per gram - about Rs 103 per 100 g against Rs 25 for the Saffola jar - and raw honey varies from jar to jar in taste and texture, which some people read as inconsistency. Cost to own: a spoon a day is roughly Rs 1,000 a year. Suits anyone who eats honey for what it is; for sweetening tea, the blended jar does the same job for a quarter of the money.",
+              "what": "Raw, unheated forest honey in a 250 g glass jar. Multi-floral rather than single-source: the bees work whatever is flowering in the forest, so the honey is darker and stronger than a mono-floral jar and it changes with the season.",
+              "does": "Raw means it has not been heated or fine-filtered, so pollen and enzymes stay in and the honey crystallises in winter, which is normal rather than a fault. The maker ships an NMR test report with the batch, and after the CSE investigation found 77 per cent of the honey it bought was adulterated, a test report is the whole point rather than marketing.",
+              "beat": "It costs about five times Saffola per kilo and it will not taste the same twice, because it is a forest harvest and not a formula. Crystallisation puts people off; stand the jar in warm water and it goes liquid again. Suits someone who eats honey by the spoon or in warm water rather than stirring it into tea.",
               "checked": "2026-12-28"
             }
           ]
@@ -137,10 +137,10 @@
                   "v": "No sugar adulteration"
                 }
               ],
-              "proof": "4.2 with 1,77,526 ratings on the Flipkart listing that carries the price, Rs 249 for 1 kg",
-              "what": "An everyday blended honey made with forest honey, in a 1 kg jar. This is the honey that goes into a bottle of water or a cup of tea, not the one you eat off a spoon.",
-              "does": "It is consistent: the same colour, the same runniness and the same mild taste in every jar, because it is blended and gently heated to stay liquid. For daily use that predictability is the whole point.",
-              "beat": "It wins on price and on volume of evidence: 1,77,526 ratings at 4.2 is the largest base in the category, the pack claims no sugar adulteration, and at Rs 25 per 100 g it is a quarter of what raw honey costs. Where it loses is character - blending and pasteurising remove the floral origin and the raw enzymes - and Dabur's 1.2 kg jar scores higher at 4.4 with 32,852 ratings for about the same money. Cost to own: a 1 kg jar lasts a family two to three months, so roughly Rs 1,000 to 1,500 a year. Suits tea, water and cooking; for a raw single-origin spoon, take the DADEV jar instead.",
+              "proof": "4.2 from 177,526 ratings on the Flipkart listing that carries the Rs 249 price; passed the C3, C4, TMR and NMR tests in the CSE 2020 honey investigation (cseindia.org, report 10494)",
+              "what": "A blended, processed honey in a 1 kg jar: honey from several sources, heated and filtered so every jar tastes the same. No single floral source, and not raw - it is pasteurised for shelf stability, which is what lets a kilo sit in an Indian kitchen for a year.",
+              "does": "What it has going for it is a lab record rather than a story. In the Centre for Science and Environment's 2020 investigation, which sent honey samples to a German lab for NMR profiling, Saffola passed every test - no added C3 or C4 sugars, no rice-syrup marker, no syrup signature - while Dabur, Patanjali, Zandu and Baidyanath failed NMR on the same panel. For a jar this cheap that is the fact worth knowing.",
+              "beat": "It is still a blend, and blending is what the raw pick above avoids: no floral source, heated, uniform. If you want honey as a food, take the raw forest jar; if you want a kilo for tea, baking and marinades at Rs 249, this is the cheap one that survived an independent lab test. Cost to own about Rs 25 a month at a spoon a day.",
               "checked": "2026-12-28"
             }
           ]
@@ -479,7 +479,7 @@
               "proof": "4.4 with 77,211 ratings on the Flipkart listing that carries the price, Rs 139 for 200 g",
               "what": "Raw chia seeds in a 200 g pouch. Chia is the seed that gels: soaked in water or curd it swells into a soft pudding, which is why it works as a fibre supplement people will actually swallow.",
               "does": "Two tablespoons carry around 8 g of fibre and 4 g of omega-3 plant fat, and the gel keeps you full - the useful part for anyone trying to eat less at the next meal. It needs no cooking.",
-              "beat": "It wins on score and on price per gram: 4.4 with 77,211 ratings, the best-rated seed here, at about Rs 70 per 100 g. Where it loses is to a mixed-seed blend if you want variety, and to flax if you want lignans - chia's fibre is mostly insoluble, which some stomachs handle badly at first. Cost to own: 200 g is roughly a month at two tablespoons a day, about Rs 1,700 a year. Suits anyone adding fibre to a diet; start with one tablespoon and build up, or it will bloat you.",
+              "beat": "It wins on what is in the bag and on price per gram: whole chia seed, nothing else in it, about Rs 70 per 100 g (4.4 from 77,211 ratings). Where it loses is to a mixed-seed blend if you want variety, and to flax if you want lignans - chia's fibre is mostly insoluble, which some stomachs handle badly at first. Cost to own: 200 g is roughly a month at two tablespoons a day, about Rs 1,700 a year. Suits anyone adding fibre to a diet; start with one tablespoon and build up, or it will bloat you.",
               "checked": "2026-12-28"
             }
           ]
@@ -971,49 +971,9 @@
           "slug": "instant",
           "name": "Instant coffee",
           "gate": "Freeze dried rather than spray dried, so it tastes of coffee and not of the tin.",
-          "picks": [
-            {
-              "brand": "Country Bean",
-              "name": "Hazelnut instant coffee, freeze-dried Arabica, 50 g",
-              "price": 284,
-              "store": "Amazon",
-              "rating": 4.1,
-              "ratings": 6801,
-              "url": "https://www.amazon.in/dp/B07C62CJZF",
-              "image": "photos/p9/coffee-countrybean-hazelnut.jpg",
-              "images": [
-                "photos/p9/coffee-countrybean-hazelnut.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Freeze-dried instant, flavoured"
-                },
-                {
-                  "k": "Bean",
-                  "v": "100% Arabica"
-                },
-                {
-                  "k": "Flavour",
-                  "v": "Hazelnut, no added sugar"
-                },
-                {
-                  "k": "Pack",
-                  "v": "50 g, about 40 cups"
-                },
-                {
-                  "k": "Price",
-                  "v": "Rs 284"
-                }
-              ],
-              "proof": "4.1 from 6,801 ratings on the Amazon listing that carries the Rs 284 price",
-              "what": "An Indian instant coffee brand built entirely on flavoured Arabica, freeze-dried, with no added sugar. Hazelnut is the flavour that made it; caramel, vanilla and a plain original exist alongside.",
-              "does": "If the household drinks flavoured café-style coffee, this does that job for about Rs 7 a cup without syrup or a machine, and it is the most-reviewed specialty instant sold here by a wide margin. Dissolved in hot milk it reads as a hazelnut latte.",
-              "beat": "Flavoured coffee is a different drink from coffee, and nobody who likes a single origin will like this. The hazelnut is sweet-smelling and the coffee underneath is mild. Suits someone who wants a flavoured cup at home cheaply, not someone chasing a better bean.",
-              "checked": "2026-12-28"
-            }
-          ],
-          "note": "Sleepy Owl's Original instant (4.2 from 1,618, Rs 549) is held: every published frame of that jar carries a marketing overlay."
+          "picks": [],
+          "note": "Sleepy Owl's Original instant (4.2 from 1,618, Rs 549) is the card that belongs here; every published frame of that jar carries a marketing overlay.",
+          "head": "Waiting on a clean photograph"
         },
         {
           "slug": "cold-brew",
@@ -1065,9 +1025,89 @@
         {
           "slug": "filter-coffee",
           "name": "Filter coffee",
-          "gate": "A South Indian filter blend with the chicory ratio stated, ground for the drip filter.",
-          "head": "Nothing worth a card yet",
-          "note": "Every filter powder checked so far is sold without a stated chicory ratio or a roast date, which is the whole reason to buy one."
+          "gate": "Ground for a South Indian filter, and honest about chicory.",
+          "picks": [
+            {
+              "brand": "Blue Tokai",
+              "name": "Attikan Estate, South Indian filter grind, 250 g",
+              "price": 700,
+              "store": "Blue Tokai",
+              "rating": null,
+              "ratings": null,
+              "url": "https://bluetokaicoffee.com/products/attikan-estate",
+              "image": "photos/p9/coffee-bluetokai-attikan.jpg",
+              "images": [
+                "photos/p9/coffee-bluetokai-attikan.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Roast",
+                  "v": "Medium-dark"
+                },
+                {
+                  "k": "Grind",
+                  "v": "South Indian filter"
+                },
+                {
+                  "k": "Region",
+                  "v": "Biligiri Ranges, Karnataka"
+                },
+                {
+                  "k": "Chicory",
+                  "v": "None, 100% coffee"
+                },
+                {
+                  "k": "Price",
+                  "v": "Rs 700 for 250 g"
+                }
+              ],
+              "proof": "Roast, grind options and estate read on Blue Tokai's own product page; sold direct by the roaster, which publishes no rating count",
+              "what": "The same washed Biligiri estate as the whole-bean pick, ground fine for a South Indian drip filter. No chicory, which is unusual for a filter coffee in India and is the point of buying it here: you taste the coffee, not the filler.",
+              "does": "A filter decoction made from this is strong, low on sourness and sweet at the back, so it takes milk and sugar without going flat. Ordering it pre-ground for the filter means the grind is right for the first time, which is the part most people get wrong when they grind at home.",
+              "beat": "It costs about Rs 28 a cup against Rs 6 for a supermarket filter powder, and it has no chicory, so it will not have the body a 80:20 blend gives. Suits someone who already owns a filter and wants to know what a single estate tastes like through it; if you want the traditional heavy cup, take the Devan's below.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "Devan's",
+              "name": "Monsooned Malabar Arabica AA, South Indian filter grind, 250 g",
+              "price": 550,
+              "store": "Devan's",
+              "rating": null,
+              "ratings": null,
+              "url": "https://www.devans.in/products/monsoon-malabar-coffee",
+              "image": "photos/p9/coffee-devans-malabar.jpg",
+              "images": [
+                "photos/p9/coffee-devans-malabar.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Roast",
+                  "v": "Medium"
+                },
+                {
+                  "k": "Grind",
+                  "v": "South Indian filter"
+                },
+                {
+                  "k": "Process",
+                  "v": "Monsooned"
+                },
+                {
+                  "k": "Chicory",
+                  "v": "None"
+                },
+                {
+                  "k": "Price",
+                  "v": "Rs 550 for 250 g"
+                }
+              ],
+              "proof": "Roast, grind options and price read on Devan's own product page; sold direct, no public rating count",
+              "what": "Monsooned Malabar ground for the South Indian filter. Devan's has been roasting in Bangalore since 1978 and grinds to order for ten brew methods; this is the filter setting.",
+              "does": "Monsooning strips the acidity and leaves wood, spice and dark chocolate, which is exactly the profile a filter decoction wants: the cup comes out thick, low-acid and sweet enough that you can cut the sugar. This is the closest thing here to the filter coffee a Bangalore hotel serves, made from a single Indian coffee rather than a chicory blend.",
+              "beat": "No chicory means less body than a 80:20 blend, and at Rs 550 for 250 g it costs about Rs 22 a cup. Suits someone who drinks filter coffee every morning and wants a lower-acid cup; for the full traditional taste, add a chicory blend instead.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
           "slug": "decaf",
@@ -1109,8 +1149,8 @@
                 }
               ],
               "proof": "4.4 from 155 ratings on the Amazon listing that carries the Rs 549 price",
-              "what": "Instant decaf made from Arabica, freeze dried, sold in a 100 g jar. Decaffeinated before roasting, so the caffeine is out and the coffee flavour is mostly left.",
-              "does": "Decaf is for the 9 pm cup that would otherwise cost you the night, and instant decaf is the version that does not need a grinder or a machine. This one is the best-rated decaf sold here by a clear margin.",
+              "what": "Instant decaf made from Arabica, freeze dried into granules and sold in a 100 g jar. The caffeine is removed from the green bean before roasting.",
+              "does": "Decaf is for the 9 pm cup that would otherwise cost you the night, and freeze-dried instant is the version that needs no grinder and no machine: a spoon, hot water or hot milk, done. Decaffeinating the green bean before roasting keeps more of the coffee's aroma than stripping it afterwards.",
               "beat": "Decaf always tastes a little flatter than the same coffee with caffeine; expect a soft, slightly sweet cup rather than a vivid one. At Rs 11 a cup it is the cheapest way to keep drinking coffee after dinner. Suits anyone told to cut caffeine by a doctor, or a household where one person is pregnant.",
               "checked": "2026-12-28"
             }
