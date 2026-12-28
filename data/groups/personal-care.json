@@ -1305,7 +1305,114 @@
     {
      "slug": "foot-care",
      "name": "Foot care",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Quat",
+       "name": "20% Urea Foot Roll-On with 5% Lactic and 2% Glycolic Acid, 50 ml",
+       "price": 151,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 833,
+       "url": "https://www.flipkart.com/quat-20-urea-foot-roll-on-5-lactic-2-glycolic-acid-prevents-cracked-heels/p/itm60d8ee7a50b01",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "50 ml roll-on"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 302"
+        },
+        {
+         "k": "Actives",
+         "v": "20% urea, 5% lactic acid, 2% glycolic acid"
+        },
+        {
+         "k": "Shelf life",
+         "v": "36 months"
+        }
+       ],
+       "proof": "4.4 from 833 ratings on the Flipkart listing that carries the 151 price for 50 ml",
+       "what": "A 50 ml roll-on with 20% urea and two acids in it, meant for heels that have already cracked rather than feet that are merely dry. The roll-on puts a measured film on the heel without your hands touching it.",
+       "does": "The percentages are printed and they are the ones that work: 20% urea softens the hard keratin, lactic acid holds water in it, and glycolic acid takes the dead layer off. That is the same combination a podiatrist sells in a clinic cream, at 151 rupees.",
+       "beat": "It wins on actives per rupee: no other card here carries all three at these percentages, and at 302 rupees per 100 ml it is cheaper than the 20% roll-on above it. Where it loses is evidence and comfort: 833 ratings is the smallest base in the branch, the brand is a marketplace one with no pharmacy behind it, and a 50 ml roll-on lasts about three weeks of nightly use, so a winter is three or four bottles. Suits cracked heels that need the strong formula and a buyer willing to judge it on the label rather than the count.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Chemist at Play",
+       "name": "10% Urea Foot Cream for Cracked Heels and Diabetic Foot, 50 g",
+       "price": 319,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1985,
+       "url": "https://www.flipkart.com/chemist-play-foot-cream-cracked-heels-diabetic-up-24-hours-moisturization/p/itm9719e3321a1bb",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "50 g tube"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "Rs 638"
+        },
+        {
+         "k": "Actives",
+         "v": "10% urea, AHAs, shea butter"
+        },
+        {
+         "k": "Claim",
+         "v": "24-hour hydration, diabetic-safe"
+        }
+       ],
+       "proof": "4.3 from 1,985 ratings on the Flipkart listing that carries the 319 price for 50 g",
+       "what": "A 50 g tube of the gentler formula: 10% urea with fruit AHAs, amino acids and shea butter, sold as safe for diabetic feet, which is the claim that matters if the skin is fragile rather than just thick.",
+       "does": "It does the same job at half the strength, and the shea and the amino acids make it comfortable enough to use every night on skin that would sting under a 20% roll-on. The full ingredient list is published, so the AHAs and the shea are checkable rather than claimed.",
+       "beat": "It wins on evidence and on tolerance: 1,985 ratings against 833, and a formula a diabetic foot can take. Where it loses is strength and price: 10% urea will soften a heel but not split one open, and at 638 rupees per 100 g it is the most expensive thing in the branch by a factor of two. The 24-hour hydration claim is a lab measure. Suits thin, fragile or diabetic skin, and anyone who found a 20% roll-on too sharp.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Willory",
+       "name": "20% Urea Foot Roll-On with 5% Lactic Acid and Vitamin E, 100 ml",
+       "price": 252,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 490,
+       "url": "https://www.flipkart.com/willory-20-urea-foot-roll-on-dry-cracked-heels-lactic-vitamin-e/p/itm992c5d4d5bcb4",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "100 ml roll-on"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 252"
+        },
+        {
+         "k": "Actives",
+         "v": "20% urea, 5% lactic acid, vitamin E"
+        },
+        {
+         "k": "Also sold",
+         "v": "50 ml at Rs 142"
+        }
+       ],
+       "proof": "4.5 from 490 ratings on the Flipkart listing that carries the 252 price for 100 ml",
+       "what": "A 100 ml roll-on of the strong formula, 20% urea and 5% lactic acid with vitamin E, sold in the largest bottle here so a winter is one purchase rather than four.",
+       "does": "It is the same strength as the Quat without the glycolic acid, which makes it the one to use every night rather than twice a week, and vitamin E is there to keep the film from feeling tight.",
+       "beat": "It wins on cost per millilitre and on rating: 252 rupees per 100 ml against 302 for the Quat, at 4.5 from 490 ratings. Where it loses is the thinnest evidence in the branch: 490 ratings is a few months of sales, the brand is unknown outside the marketplace, and it leaves out the glycolic acid that does the exfoliating on a hard heel. Suits someone who wants one bottle to last the winter and will trade a little exfoliation for that.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "intimate-wash",
