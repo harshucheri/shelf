@@ -131,17 +131,18 @@
     const answered = picksOf(c).length;
     const rows = c.branches.map((b, i) => {
       const p = b.pick;
+      const bg = (b.gate && b.gate !== c.gate) ? b.gate : '';
       if (!p) {
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-          <p class="gate-line">${check}<span><b>Enters only if</b> ${esc(b.gate)}</span></p>
+          ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
           <div class="empty-card"><h4>Nothing clears the bar yet</h4><p>${esc(b.empty || 'No listing has cleared the bar for this branch yet.')}</p></div>
         </article>`;
       }
       const img = (p.images && p.images[0]) || '';
       return `<article class="branch" id="b-${esc(b.slug)}">
         <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-        <p class="gate-line">${check}<span><b>Enters only if</b> ${esc(b.gate)}</span></p>
+        ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
         <a class="pick-card" href="#/p/${esc(pickSlug(c, b))}">
           <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 ? 'eager' : 'lazy'}">` : ''}
             ${p.images && p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}
@@ -200,7 +201,7 @@
         <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
       </div>
       <div class="p-section"><h2>What it had to prove</h2>
-        <p class="gate-line">${check}<span>${esc(b.gate)}</span></p>
+        <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
         ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
         <p class="floor-note">Bar for this category: above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
       </div>

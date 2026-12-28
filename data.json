@@ -169,13 +169,13 @@
       {
        "slug": "reading-wedge",
        "name": "Reading wedge",
-       "gate": "The angle in degrees and the foam density are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "seat-and-chair",
        "name": "Seat and chair",
-       "gate": "The density and the size in cm are stated, with the cover material.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -803,25 +803,25 @@
       {
        "slug": "flagships",
        "name": "Flagships",
-       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "mid-range",
        "name": "Mid-range",
-       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "budget",
        "name": "Budget",
-       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "refurbished",
        "name": "Refurbished",
-       "gate": "The chipset, the battery in mAh and the years of OS updates promised are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -836,25 +836,25 @@
       {
        "slug": "thin-and-light",
        "name": "Thin and light",
-       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "gaming",
        "name": "Gaming",
-       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "business",
        "name": "Business",
-       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "refurbished",
        "name": "Refurbished",
-       "gate": "The processor generation, the RAM and the panel's brightness in nits are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -989,25 +989,25 @@
       {
        "slug": "earbuds",
        "name": "Earbuds",
-       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "headphones",
        "name": "Headphones",
-       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "speakers",
        "name": "Speakers",
-       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "soundbars",
        "name": "Soundbars",
-       "gate": "The driver size, the codecs supported and the battery hours with ANC on are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -1022,25 +1022,25 @@
       {
        "slug": "gan-chargers",
        "name": "GaN chargers",
-       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "fast-charge-cables",
        "name": "Fast-charge cables",
-       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "wireless",
        "name": "Wireless",
-       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "power-banks",
        "name": "Power banks",
-       "gate": "The wattage per port and the charging protocols supported are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2111,49 +2111,49 @@
       {
        "slug": "whitening",
        "name": "Whitening",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "sensitivity",
        "name": "Sensitivity",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "gum-care",
        "name": "Gum care",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "enamel-repair",
        "name": "Enamel repair",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "kids",
        "name": "Kids",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "fluoride-free",
        "name": "Fluoride-free",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "electric-brushes",
        "name": "Electric brushes",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "water-flossers",
        "name": "Water flossers",
-       "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2168,49 +2168,49 @@
       {
        "slug": "face-wash",
        "name": "Face wash",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "serums-by-active",
        "name": "Serums by active",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "sunscreen",
        "name": "Sunscreen",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "moisturiser",
        "name": "Moisturiser",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "acne",
        "name": "Acne",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "pigmentation",
        "name": "Pigmentation",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "fragrance-free",
        "name": "Fragrance-free",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "body",
        "name": "Body",
-       "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2225,43 +2225,43 @@
       {
        "slug": "shampoo",
        "name": "Shampoo",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "conditioner",
        "name": "Conditioner",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "hair-oil",
        "name": "Hair oil",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "leave-in-serum",
        "name": "Leave-in serum",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "colour",
        "name": "Colour",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "styling",
        "name": "Styling",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "tools",
        "name": "Tools",
-       "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2276,31 +2276,31 @@
       {
        "slug": "razors-and-blades",
        "name": "Razors and blades",
-       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "trimmers",
        "name": "Trimmers",
-       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "shaving-gel-and-cream",
        "name": "Shaving gel and cream",
-       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "aftercare",
        "name": "Aftercare",
-       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "deodorant",
        "name": "Deodorant",
-       "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2315,25 +2315,25 @@
       {
        "slug": "body-wash",
        "name": "Body wash",
-       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "body-lotion",
        "name": "Body lotion",
-       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "foot-care",
        "name": "Foot care",
-       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "intimate-wash",
        "name": "Intimate wash",
-       "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2353,7 +2353,7 @@
       {
        "slug": "manuka-umf-or-mgo",
        "name": "Manuka (UMF or MGO)",
-       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "gate": "",
        "pick": {
         "images": [
          "photos/p2/honey-manuka-1.jpg"
@@ -2405,25 +2405,25 @@
       {
        "slug": "raw-and-unprocessed",
        "name": "Raw and unprocessed",
-       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "single-origin-floral",
        "name": "Single-origin floral",
-       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "everyday-blended",
        "name": "Everyday blended",
-       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "infused",
        "name": "Infused",
-       "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2443,25 +2443,25 @@
       {
        "slug": "cold-pressed",
        "name": "Cold-pressed",
-       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "refined",
        "name": "Refined",
-       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "extra-virgin-olive",
        "name": "Extra-virgin olive",
-       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "a2-ghee",
        "name": "A2 ghee",
-       "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2476,25 +2476,25 @@
       {
        "slug": "whole",
        "name": "Whole",
-       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "roasted-and-salted",
        "name": "Roasted and salted",
-       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "seeds",
        "name": "Seeds",
-       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "trail-mixes",
        "name": "Trail mixes",
-       "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2509,25 +2509,25 @@
       {
        "slug": "whole",
        "name": "Whole",
-       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "ground",
        "name": "Ground",
-       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "blends",
        "name": "Blends",
-       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "organic",
        "name": "Organic",
-       "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2542,31 +2542,31 @@
       {
        "slug": "leaf-tea",
        "name": "Leaf tea",
-       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "green-and-herbal",
        "name": "Green and herbal",
-       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "beans",
        "name": "Beans",
-       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "ground-coffee",
        "name": "Ground coffee",
-       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "instant",
        "name": "Instant",
-       "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2586,25 +2586,25 @@
       {
        "slug": "room-purifiers-by-cadr-band",
        "name": "Room purifiers by CADR band",
-       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "smoke-and-delhi-winter",
        "name": "Smoke and Delhi winter",
-       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "car-purifiers",
        "name": "Car purifiers",
-       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "replacement-filters",
        "name": "Replacement filters",
-       "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2619,31 +2619,31 @@
       {
        "slug": "ro",
        "name": "RO",
-       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "uv-and-uf",
        "name": "UV and UF",
-       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "gravity-non-electric",
        "name": "Gravity, non-electric",
-       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "alkaline",
        "name": "Alkaline",
-       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "cartridges",
        "name": "Cartridges",
-       "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2658,13 +2658,13 @@
       {
        "slug": "humidifiers",
        "name": "Humidifiers",
-       "gate": "The tank size in litres and the output in ml per hour are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "dehumidifiers",
        "name": "Dehumidifiers",
-       "gate": "The tank size in litres and the output in ml per hour are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2679,19 +2679,19 @@
       {
        "slug": "ceiling",
        "name": "Ceiling",
-       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "table-and-pedestal",
        "name": "Table and pedestal",
-       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "air-coolers",
        "name": "Air coolers",
-       "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2706,13 +2706,13 @@
       {
        "slug": "storage",
        "name": "Storage",
-       "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "instant",
        "name": "Instant",
-       "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2837,19 +2837,19 @@
       {
        "slug": "ceramic",
        "name": "Ceramic",
-       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "melamine",
        "name": "Melamine",
-       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "steel",
        "name": "Steel",
-       "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2941,7 +2941,7 @@
       {
        "slug": "gel-and-liquid",
        "name": "Gel and liquid",
-       "gate": "The dose and the number of washes the pack yields are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
@@ -2953,7 +2953,7 @@
       {
        "slug": "machine-tablets",
        "name": "Machine tablets",
-       "gate": "The dose and the number of washes the pack yields are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2968,19 +2968,19 @@
       {
        "slug": "pedal-bins",
        "name": "Pedal bins",
-       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "sensor-bins",
        "name": "Sensor bins",
-       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "garbage-bags",
        "name": "Garbage bags",
-       "gate": "The capacity in litres and the bag size in cm are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -2995,25 +2995,25 @@
       {
        "slug": "brushes",
        "name": "Brushes",
-       "gate": "The material and the handle length are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "wipers",
        "name": "Wipers",
-       "gate": "The material and the handle length are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "gloves",
        "name": "Gloves",
-       "gate": "The material and the handle length are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "brooms",
        "name": "Brooms",
-       "gate": "The material and the handle length are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3033,31 +3033,31 @@
       {
        "slug": "straight",
        "name": "Straight",
-       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "complex-npk",
        "name": "Complex NPK",
-       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "organic-manure",
        "name": "Organic manure",
-       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "micronutrients",
        "name": "Micronutrients",
-       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "growth-promoters",
        "name": "Growth promoters",
-       "gate": "The NPK ratio or the nutrient % is printed, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3072,25 +3072,25 @@
       {
        "slug": "potting-mix",
        "name": "Potting mix",
-       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "cocopeat",
        "name": "Cocopeat",
-       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "compost",
        "name": "Compost",
-       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "perlite-and-vermiculite",
        "name": "Perlite and vermiculite",
-       "gate": "The composition and the pH or EC are stated, with the net weight.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3105,19 +3105,19 @@
       {
        "slug": "vegetables",
        "name": "Vegetables",
-       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "flowers",
        "name": "Flowers",
-       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "herbs",
        "name": "Herbs",
-       "gate": "The variety, the germination rate and the packed-on date are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3132,25 +3132,25 @@
       {
        "slug": "plastic",
        "name": "Plastic",
-       "gate": "The diameter and depth in cm are stated, with the material.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "ceramic",
        "name": "Ceramic",
-       "gate": "The diameter and depth in cm are stated, with the material.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "grow-bags",
        "name": "Grow bags",
-       "gate": "The diameter and depth in cm are stated, with the material.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "self-watering",
        "name": "Self-watering",
-       "gate": "The diameter and depth in cm are stated, with the material.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3165,19 +3165,19 @@
       {
        "slug": "insecticide",
        "name": "Insecticide",
-       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "sticky-traps",
        "name": "Sticky traps",
-       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "neem-based",
        "name": "Neem-based",
-       "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3192,25 +3192,25 @@
       {
        "slug": "pruners",
        "name": "Pruners",
-       "gate": "The blade or head material and the size are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "trowels",
        "name": "Trowels",
-       "gate": "The blade or head material and the size are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "watering-cans",
        "name": "Watering cans",
-       "gate": "The blade or head material and the size are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "sprayers",
        "name": "Sprayers",
-       "gate": "The blade or head material and the size are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3230,19 +3230,19 @@
       {
        "slug": "with-surge-protection",
        "name": "With surge protection",
-       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "plain",
        "name": "Plain",
-       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "with-usb",
        "name": "With USB",
-       "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3257,19 +3257,19 @@
       {
        "slug": "for-ac",
        "name": "For AC",
-       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "for-fridge",
        "name": "For fridge",
-       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "inverters",
        "name": "Inverters",
-       "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3284,19 +3284,19 @@
       {
        "slug": "modular-switches",
        "name": "Modular switches",
-       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "wire",
        "name": "Wire",
-       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "mcbs",
        "name": "MCBs",
-       "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3311,19 +3311,19 @@
       {
        "slug": "aa-and-aaa",
        "name": "AA and AAA",
-       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "rechargeable",
        "name": "Rechargeable",
-       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "button-cells",
        "name": "Button cells",
-       "gate": "The capacity in mAh and the charge cycles are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3343,25 +3343,25 @@
       {
        "slug": "dumbbells",
        "name": "Dumbbells",
-       "gate": "The weight range and the material are stated, plus the warranty.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "resistance-bands",
        "name": "Resistance bands",
-       "gate": "The weight range and the material are stated, plus the warranty.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "benches",
        "name": "Benches",
-       "gate": "The weight range and the material are stated, plus the warranty.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "bars-and-plates",
        "name": "Bars and plates",
-       "gate": "The weight range and the material are stated, plus the warranty.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3376,19 +3376,19 @@
       {
        "slug": "mats",
        "name": "Mats",
-       "gate": "The thickness in mm and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "blocks",
        "name": "Blocks",
-       "gate": "The thickness in mm and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "straps",
        "name": "Straps",
-       "gate": "The thickness in mm and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3403,19 +3403,19 @@
       {
        "slug": "massage-guns",
        "name": "Massage guns",
-       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "foam-rollers",
        "name": "Foam rollers",
-       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "compression",
        "name": "Compression",
-       "gate": "The stall force or amplitude and the battery hours are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3435,25 +3435,25 @@
       {
        "slug": "notebooks",
        "name": "Notebooks",
-       "gate": "The paper GSM and the page count are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "pens",
        "name": "Pens",
-       "gate": "The paper GSM and the page count are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "highlighters",
        "name": "Highlighters",
-       "gate": "The paper GSM and the page count are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "planners",
        "name": "Planners",
-       "gate": "The paper GSM and the page count are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3468,13 +3468,13 @@
       {
        "slug": "study-lamps",
        "name": "Study lamps",
-       "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "monitor-light-bars",
        "name": "Monitor light bars",
-       "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3489,19 +3489,19 @@
       {
        "slug": "chairs",
        "name": "Chairs",
-       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "laptop-stands",
        "name": "Laptop stands",
-       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "monitor-arms",
        "name": "Monitor arms",
-       "gate": "The load rating, the adjustable height range and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3516,19 +3516,19 @@
       {
        "slug": "folders",
        "name": "Folders",
-       "gate": "The capacity and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "organisers",
        "name": "Organisers",
-       "gate": "The capacity and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "label-printers",
        "name": "Label printers",
-       "gate": "The capacity and the material are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3548,19 +3548,19 @@
       {
        "slug": "hardshell",
        "name": "Hardshell",
-       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "soft",
        "name": "Soft",
-       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "cabin",
        "name": "Cabin",
-       "gate": "The shell material, the capacity in litres and the warranty are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3575,19 +3575,19 @@
       {
        "slug": "universal",
        "name": "Universal",
-       "gate": "The plug types supported and the wattage limit are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "country-specific",
        "name": "Country-specific",
-       "gate": "The plug types supported and the wattage limit are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "voltage-converters",
        "name": "Voltage converters",
-       "gate": "The plug types supported and the wattage limit are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3602,19 +3602,19 @@
       {
        "slug": "umbrellas",
        "name": "Umbrellas",
-       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "raincoats",
        "name": "Raincoats",
-       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "shoe-covers",
        "name": "Shoe covers",
-       "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
@@ -3629,19 +3629,19 @@
       {
        "slug": "cleaning",
        "name": "Cleaning",
-       "gate": "The volume and the surface it is meant for are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "polish",
        "name": "Polish",
-       "gate": "The volume and the surface it is meant for are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       },
       {
        "slug": "accessories",
        "name": "Accessories",
-       "gate": "The volume and the surface it is meant for are stated.",
+       "gate": "",
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
