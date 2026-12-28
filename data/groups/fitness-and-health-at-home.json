@@ -54,38 +54,6 @@
      "gate": "Enough resistance, in a form that fits in a flat, to train pulling as well as pushing.",
      "picks": [
       {
-       "brand": "Boldfit",
-       "name": "Resistance tube set with handles, door anchor and bag, 11 pieces",
-       "price": 1299,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 1752,
-       "url": "https://www.flipkart.com/boldfit-set-men-women-gym-workout-equipment-exercise-stretching-resistance-tube/p/itmb10b433c6d0de?pid=RTBH2V3BQGYS4JGC",
-       "image": "photos/p6/bands-boldfit-set-1.jpg",
-       "images": [
-        "photos/p6/bands-boldfit-set-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "In the box",
-         "v": "5 tubes of different resistance, 2 handles, 2 ankle straps, door anchor, bag"
-        },
-        {
-         "k": "Resistance",
-         "v": "Stackable - tubes clip together for heavier work"
-        },
-        {
-         "k": "Cost",
-         "v": "Rs 1,299 once; nothing to replace for years"
-        }
-       ],
-       "proof": "4.2 from 1,752 ratings on the Flipkart listing that carries the Rs 1,299 price",
-       "what": "A set of five clip-together resistance tubes with handles, ankle straps and a door anchor at Rs 1,299, for a workout that fits in a drawer.",
-       "does": "The clips are the point: you can put two or three tubes on one handle to make the pull heavier, so one set covers a lateral raise and a row. The door anchor turns any door into a cable station, which is what makes a back workout possible in a flat with no room for a rack, and the ankle straps do the leg work. It packs into the bag and goes in a suitcase.",
-       "beat": "Bands are not weights - the resistance rises as the band stretches, so the top of the movement is hardest and the bottom is nothing, which is the opposite of what a dumbbell does. The tubes perish at the clip over a couple of years and the handles are plastic. Suits a small flat, a traveller, or someone adding pulling work to a bodyweight routine; anyone training for a barbell lift needs the bar.",
-       "checked": "2026-12-29"
-      },
-      {
        "brand": "Strauss",
        "name": "Silicone resistance loop bands, set of five levels",
        "price": 404,
@@ -267,44 +235,9 @@
      "slug": "foam-rollers",
      "name": "Foam rollers",
      "gate": "Something that gets into a tight muscle at home, without a massage appointment.",
-     "picks": [
-      {
-       "brand": "Dr Trust",
-       "name": "Grid foam roller, 33 cm, high-density EVA",
-       "price": 599,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 2915,
-       "url": "https://www.flipkart.com/trust-grid-foam-roller/p/itmff024e6c2d941?pid=FORGVP8SVVZY8QSV",
-       "image": "photos/p6/roller-drtrust-grid-1.jpg",
-       "images": [
-        "photos/p6/roller-drtrust-grid-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Length",
-         "v": "33 cm"
-        },
-        {
-         "k": "Surface",
-         "v": "Grid pattern, three densities along the roll"
-        },
-        {
-         "k": "Material",
-         "v": "High-density EVA foam"
-        },
-        {
-         "k": "Cost",
-         "v": "Rs 599 once; nothing to replace"
-        }
-       ],
-       "proof": "4.4 from 2,915 ratings on the Flipkart listing that carries the Rs 599 price",
-       "what": "A 33 cm hollow grid foam roller at Rs 599, for loosening a tight back, calf or thigh at home instead of paying for a massage.",
-       "does": "The grid does the work: the raised blocks dig in deeper than a smooth roller, and rolling a tight quad or calf for a minute before a session makes the first set less stiff. It is light enough to lie on your back and roll the upper back over, which is the use most people actually keep up. Nothing to charge, nothing to break except the foam itself.",
-       "beat": "Thirty-three centimetres is short: it will not span both shoulder blades at once, so the upper back needs two passes, and it is too short to lie on lengthwise. It hurts before it helps, and no roller fixes a muscle that needs rest. The cheaper Fitness Scout grid roller is Rs 345 with 4.2 from 5,706 if you want to try the idea without much money. Suits anyone training most days with one stubborn tight spot; a smooth roller is kinder if you have never rolled before.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a listing that still sells the roller",
+     "empty": "The grid foam roller this card described no longer sits on its own listing: the page now sells a Fitness Scout roller at 4.2 from 654 ratings. What would fill the branch: a roller that prints its density and its length, from a listing stable enough to hold a four-figure record."
     },
     {
      "slug": "compression",

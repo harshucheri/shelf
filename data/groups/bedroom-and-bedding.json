@@ -21,46 +21,9 @@
        "why": "4.2 with 150 ratings: short on both rating and count"
       }
      ],
-     "empty": "The Wakefit sheet this branch used to carry shows 4.5 with 814 ratings on the Flipkart listing that carries the price. Every other 100% cotton king fitted sheet priced on Flipkart sits between 3.5 and 3.9. The branch stays empty rather than filled with a stand-in.",
-     "emptyHead": "Nothing worth a card yet",
-     "picks": [
-      {
-       "brand": "haus & kinder",
-       "name": "186 TC 100% cotton double bedsheet with two pillow covers, printed",
-       "price": 1149,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 12682,
-       "url": "https://www.flipkart.com/haus-kinder-cotton-double-flat-186-tc-printed-1-bedsheet-2-pillow-covers/p/itm59558a40270c2?pid=BDSH3YZPFBFGH8FD",
-       "image": "photos/p6/bedsheet-hauskinder-186tc-1.jpg",
-       "images": [
-        "photos/p6/bedsheet-hauskinder-186tc-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "Double, flat sheet, 2 pillow covers"
-        },
-        {
-         "k": "Weave",
-         "v": "186 thread count, plain weave - percale, not sateen"
-        },
-        {
-         "k": "Fibre",
-         "v": "100% cotton"
-        },
-        {
-         "k": "Cost",
-         "v": "Rs 1,149 a set"
-        }
-       ],
-       "proof": "4.3 from 12,682 ratings on the Flipkart listing that carries the Rs 1,149 price; the 186 TC and 100% cotton are the listing's own stated specs",
-       "what": "A 186 thread count cotton double bedsheet with two pillow covers at Rs 1,149, the everyday sheet rather than the hotel one.",
-       "does": "The number on the label that matters is not thread count on its own, it is thread count with the fibre: 186 TC in 100% cotton is a plain percale weave, which is what makes a sheet feel crisp and breathe in a Delhi summer rather than lie clammy. Higher counts in cheap cotton are usually finer yarns woven tighter, which feels smoother for a month and then pills where the feet rub. This one is priced so that a second set is not a decision.",
-       "beat": "It is a printed sheet, so the pattern is the point and it will look dated before it wears out, and a flat sheet needs tucking where a fitted one does not. At Rs 1,149 it is three times the unbranded Rs 400 sheets that dominate this shelf, and those carry ratings of 3.6 to 4.1 from a handful of ratings, which is not a record. Suits someone who wants a sheet that survives ten washes and does not want to think about thread counts again.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "empty": "The percale bedsheet this card described has been replaced on its own listing: the page now sells a CLOTHOLOGY 240 TC flat sheet at 4.1 from 590 ratings, so the card's link reaches a different brand entirely. What would fill the branch: a percale sheet that prints its thread count and its weave, from a listing with a four-figure record.",
+     "emptyHead": "Waiting on a listing that still sells the sheet",
+     "picks": []
     },
     {
      "slug": "cotton-sateen",
@@ -208,44 +171,9 @@
      "slug": "cervical-contour",
      "name": "Cervical contour",
      "gate": "Support at the base of the skull for a neck that is stiff in the morning, not just a softer pillow.",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "A cervical pillow is a medical-shaped object and it either fits your neck or it does not, so it is the one pillow where a few hundred owners is genuinely not enough to say. The shelf here is unbranded foam at 4.0 to 4.2 with a few hundred ratings each. It goes here when a maker publishes the contour height and has the owners to back it.",
-     "picks": [
-      {
-       "brand": "Kartona",
-       "name": "Orthopaedic cervical contour pillow, memory foam, two heights",
-       "price": 401,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 567,
-       "url": "https://www.flipkart.com/kartona-orthopaedic-cervical-pillow-ergonomic-relieve-pain/p/itm5d7a636da7695?pid=SUPHRKWEJQCA57HK",
-       "image": "",
-       "images": [],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Contour memory foam, two heights in one pillow"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 401"
-        },
-        {
-         "k": "Count",
-         "v": "567 ratings - thin, cervical pillows are mostly bought in shops and clinics"
-        },
-        {
-         "k": "Photo",
-         "v": "None - every gallery frame is a model or a claim board"
-        }
-       ],
-       "proof": "4.2 from 567 ratings on the Flipkart listing that carries the Rs 401 price",
-       "what": "A contoured memory foam pillow with a high side and a low side at Rs 401, for a neck that is stiff in the morning rather than a head that needs propping.",
-       "does": "The shape is the point: the roll under the neck fills the gap a flat pillow leaves, so the head is supported at the base of the skull instead of being pushed forward. Two heights in one pillow means a back sleeper uses the low side and a side sleeper the high one, which is why it works for two different people in the same house.",
-       "beat": "Memory foam sleeps hot and it takes a week or two for the neck to accept the shape, which is why so many of these end up in a cupboard after three nights. It is a pillow for a specific problem - morning stiffness - not a better pillow for everyone, and the 567 ratings are a thin record for a medical-adjacent purchase. Suits someone with a stiff neck who has already tried a flatter or a firmer ordinary pillow; anyone with no neck trouble should keep what they have.",
-       "checked": "2026-12-29"
-      }
-     ]
+     "emptyHead": "Waiting on a pillow with a record",
+     "empty": "The cervical pillows with any buyers are sold by makers whose listings churn. Kartona's own line now runs at 3.6 from 56 ratings and 4.0 from 110, and the listing this card used to point at resolves to a FOVERA pillow at Rs 699. What would fill the branch: a contour pillow that prints its foam density and its height, from a listing stable enough to hold a four-figure record.",
+     "picks": []
     },
     {
      "slug": "adjustable-fill",

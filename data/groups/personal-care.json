@@ -534,40 +534,9 @@
      "slug": "water-flosser",
      "name": "Water flosser",
      "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot.",
-     "picks": [
-      {
-       "brand": "AGARO",
-       "name": "Ultra Dental Flosser, 200 ml, cordless (SKU 33440)",
-       "price": 1779,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 1002,
-       "url": "https://www.flipkart.com/agaro-33440-ultra-oral-irrigator-water-flosser/p/itma7507f4f18abf?pid=WRFHCQTVXJQ9CJAG",
-       "image": "photos/p2/flosser-agaro-33440-1.jpg",
-       "images": [
-        "photos/p2/flosser-agaro-33440-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Tank",
-         "v": "200 ml"
-        },
-        {
-         "k": "Modes",
-         "v": "4"
-        },
-        {
-         "k": "Waterproof",
-         "v": "IPX7"
-        }
-       ],
-       "proof": "4.2 with 1,002 ratings on the Flipkart listing that carries the price, Rs 1,779; SKU 33440 and the 200 ml tank confirmed on the maker's page at agarolifestyle.com",
-       "what": "A cordless water flosser with a 200 ml tank, four cleaning modes and a rechargeable body, SKU 33440.",
-       "does": "It reaches the gaps floss misses and does a full session on one fill, and the IPX7 body can go in the shower.",
-       "beat": "It is the only water flosser here, 4.2 from 1,002 ratings, at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
-       "checked": "2026-12-28"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Waiting on a listing that still sells the product",
+     "empty": "The water flosser this card described is gone from its own listing: the Flipkart page now sells a Queue portable flosser at 3.5 from 200 ratings, so the link under the card no longer reaches the AGARO irrigator at all. What would fill the branch: a flosser that prints its pressure range and its tank size, from a listing with a four-figure record behind it."
     }
    ],
    "blurb": "Brushes, pastes and floss for the two minutes morning and night, including the children's."
