@@ -1,1033 +1,1239 @@
 {
- "name": "Personal care",
- "categories": [
-  {
-   "slug": "dental",
-   "name": "Dental",
-   "kind": "mainstream",
-   "gate": "One named thing someone would actually search for and buy, with the job it does in the name.",
-   "branches": [
+  "name": "Personal care",
+  "categories": [
     {
-     "slug": "electric-toothbrush",
-     "name": "Best electric toothbrush",
-     "gate": "A rechargeable brush whose cleaning action and pressure feedback are worth the heads you will keep buying.",
-     "picks": [
-      {
-       "brand": "Philips",
-       "name": "Sonicare 2100 series, HX3661/04, rechargeable sonic toothbrush",
-       "price": 4751,
-       "store": "Amazon",
-       "rating": 4.4,
-       "ratings": 5071,
-       "url": "https://www.amazon.in/dp/B09LD8PTNJ",
-       "image": "photos/p2/brush-sonicare-2100-1.jpg",
-       "images": [
-        "photos/p2/brush-sonicare-2100-1.jpg"
-       ],
-       "specs": [
+      "slug": "dental",
+      "name": "Dental",
+      "kind": "mainstream",
+      "gate": "One named thing someone would actually search for and buy, with the job it does in the name.",
+      "branches": [
         {
-         "k": "Action",
-         "v": "Sonic, 31,000 strokes/min"
+          "slug": "electric-toothbrush",
+          "name": "Best electric toothbrush",
+          "gate": "A rechargeable brush whose cleaning action and pressure feedback are worth the heads you will keep buying.",
+          "picks": [
+            {
+              "brand": "Philips",
+              "name": "Sonicare 2100 series, HX3661/04, rechargeable sonic toothbrush",
+              "price": 4751,
+              "store": "Amazon",
+              "rating": 4.4,
+              "ratings": 5071,
+              "url": "https://www.amazon.in/dp/B09LD8PTNJ",
+              "image": "photos/p2/brush-sonicare-2100-1.jpg",
+              "images": [
+                "photos/p2/brush-sonicare-2100-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Action",
+                  "v": "Sonic, 31,000 strokes/min"
+                },
+                {
+                  "k": "Modes",
+                  "v": "2 intensities"
+                },
+                {
+                  "k": "Pressure sensor",
+                  "v": "Yes"
+                },
+                {
+                  "k": "Battery",
+                  "v": "Up to 14 days"
+                },
+                {
+                  "k": "In the box",
+                  "v": "Handle, 1 C1 head, USB charger"
+                }
+              ],
+              "proof": "4.4 with 5,071 ratings on the Amazon listing that carries the price, Rs 4,751; model HX3661/04, confirmed on Philips' own product page",
+              "what": "A sonic brush: the head vibrates side to side at high speed and pushes fluid between the teeth rather than scrubbing at them. Two intensity settings, a 2-minute timer with a quadrant pulse, a pressure sensor that stutters when you push too hard, and about two weeks per charge. One C1 head and a USB charger in the box, no wall plug and no travel case.",
+              "does": "The pressure sensor is the part that earns the money. Almost everyone who switches to an electric brush presses harder than they did with a manual one, and this is the model in the range that tells you when you are doing it. The two intensities matter for the first fortnight, when the vibration feels like too much. Brushing with it is quiet and the head is small enough to get behind the last molar without gagging.",
+              "beat": "It is the best-cleaning brush here and the most expensive to keep. Where it loses is India: the handle is easy to buy, the genuine C1 heads are not. Philips' own 4-pack is listed on Amazon but has been out of stock when I checked, and what is actually in stock on Flipkart is third-party compatible heads at Rs 328 to Rs 483 for a pack, which is not the same bristle. Cost to own: Rs 4,751 up front, then four heads a year, so roughly Rs 5,700 in year one and Rs 1,000 to Rs 1,500 a year after that if you can get genuine heads. Suits someone who will hunt the heads down and wants the most forgiving brush for gums that bleed; if you want a brush you can feed without thinking, take the AGARO below.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "AGARO",
+              "name": "Cosmic Plus Sonic Electric Toothbrush, black, with 5 heads and travel case",
+              "price": 1799,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 5585,
+              "url": "https://www.flipkart.com/agaro-cosmic-plus-sonic-electric-toothbrush/p/itm7491e68a7f9c1",
+              "image": "photos/p2/brush-agaro-cosmic-1.jpg",
+              "images": [
+                "photos/p2/brush-agaro-cosmic-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Action",
+                  "v": "Sonic, 40,000 strokes/min"
+                },
+                {
+                  "k": "Modes",
+                  "v": "5"
+                },
+                {
+                  "k": "Water resistance",
+                  "v": "IPX7"
+                },
+                {
+                  "k": "In the box",
+                  "v": "Handle, 5 heads, travel case"
+                },
+                {
+                  "k": "Warranty",
+                  "v": "1 year"
+                }
+              ],
+              "proof": "4.4 with 5,585 ratings on the Flipkart listing that carries the price, Rs 1,799; the same SKU 33438 is Rs 1,799 on AGARO's own store",
+              "what": "A sonic brush from AGARO, the Indian accessories brand, sold as a starter kit: the handle, five brush heads and a hard travel case for Rs 1,799, with five cleaning modes and a body rated IPX7 for washing under a tap. Forty thousand strokes a minute, which is the number sonic brushes quote to sound faster than the rotating ones.",
+              "does": "It gets you into a sonic brush for the price of two years of Oral-B heads, and the five heads in the box mean you are set for over a year before you buy a refill. The travel case is the practical part nobody else at this price includes, and the modes - clean, sensitive, white, polish, massage - are real, if mostly a choice you make once.",
+              "beat": "Where it loses is the things a spec sheet cannot show. There is no pressure sensor, so nothing stops you bearing down, and AGARO's warranty is one year against Oral-B's two on the iO range. The 40,000 strokes is a marketing number; independent testing of cheap sonics consistently finds them weaker than a Sonicare or an Oral-B iO, so treat this as a good first electric brush rather than a clinical one. Heads are the good news: a 4+1 refill pack is Rs 454, so a year of heads costs about Rs 360. Cost to own: Rs 1,799 in year one with heads included, then under Rs 500 a year. Suits a first electric brush or a second one for a teenager; if your dentist has told you that you brush too hard, pay for the Sonicare's pressure sensor.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "Oral-B",
+              "name": "Vitality Cross Action Rechargeable Electric Toothbrush",
+              "price": 2148,
+              "store": "Flipkart",
+              "rating": 4.2,
+              "ratings": 1465,
+              "url": "https://www.flipkart.com/oral-b-vitality-black-2-brushing-modes-min-timer-rechargeable-electric-toothbrush/p/itm63306818e515d",
+              "image": "photos/p2/brush-oralb-vitality-1.jpg",
+              "images": [
+                "photos/p2/brush-oralb-vitality-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Action",
+                  "v": "Rotating-oscillating"
+                },
+                {
+                  "k": "Modes",
+                  "v": "2"
+                },
+                {
+                  "k": "Timer",
+                  "v": "2 minutes"
+                }
+              ],
+              "proof": "4.2 with 1,465 ratings on the Flipkart listing that carries the price, Rs 2,148; the model is Oral-B's own Vitality Cross Action, confirmed on oral-b.co.in",
+              "what": "Oral-B's entry rechargeable: a rotating-oscillating brush head, two cleaning modes, a two-minute timer with a quadrant pulse and one Cross Action head in the box.",
+              "does": "It does the thing a manual brush cannot. The head turns and oscillates to break up plaque, and the timer holds you to the two minutes most people skip.",
+              "beat": "It is the only rechargeable brush in the category that is rated well on its own listing, 4.2 with 1,465 ratings at Rs 2,148, and Oral-B's rotating-oscillating head is the mechanism the clinical work sits behind, unlike the cheap sonic brushes at half the price. Know that it is the bottom of Oral-B's range: no pressure sensor, and replacement heads are the real running cost.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
-         "k": "Modes",
-         "v": "2 intensities"
+          "slug": "whitening-toothpaste",
+          "name": "Best whitening toothpaste",
+          "gate": "A paste that lifts surface stain without scrubbing enamel off.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "Visible White O2 Oxygenated Whitening Toothpaste (2 x 50 g)",
+              "price": 633,
+              "store": "Flipkart",
+              "rating": 4.2,
+              "ratings": 7612,
+              "url": "https://www.flipkart.com/colgate-visible-white-o2-teeth-whitening-toothpaste-peppermint-sparkle-50gm-x-2pcs/p/itm331424d5c4e51",
+              "image": "photos/p2/toothpaste-colgate-vwo2-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-colgate-vwo2-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Oxygenated whitening paste"
+                },
+                {
+                  "k": "Pack",
+                  "v": "2 x 50 g"
+                },
+                {
+                  "k": "Claim on pack",
+                  "v": "Starts whitening in 3 days"
+                }
+              ],
+              "proof": "4.2 with 7,612 ratings on the Flipkart listing that carries the price, Rs 633 for two 50 g tubes",
+              "what": "Colgate's oxygenated whitening toothpaste, two 50 g tubes, peppermint.",
+              "does": "It goes at stains with an oxygenated formula rather than relying on grit alone, and the pack puts the first result at three days.",
+              "beat": "O2 is Colgate's own step above the ordinary Visible White, which is why it is here rather than the purple colour-correcting tube: 7,612 ratings at 4.2 and a formula built for staining rather than for a cosmetic tint. Know that 50 g tubes are small, and a paste will not do what a dentist's whitening does.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
-         "k": "Pressure sensor",
-         "v": "Yes"
+          "slug": "purple-toothpaste",
+          "name": "Purple toothpaste",
+          "gate": "The colour-correcting kind: purple pigment left on the teeth, sold as an instant brightener.",
+          "emptyHead": "Waiting on a clean photograph"
         },
         {
-         "k": "Battery",
-         "v": "Up to 14 days"
+          "slug": "manual-toothbrush",
+          "name": "Best manual toothbrush",
+          "gate": "Soft bristles, a head small enough to reach the back molars, and a pack that makes sense to rebuy.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "Gentle Enamel Ultra Soft Toothbrush, pack of 4",
+              "price": 179,
+              "store": "Flipkart",
+              "rating": 4.5,
+              "ratings": 31226,
+              "url": "https://www.flipkart.com/colgate-gentle-enamel-ultra-soft-toothbrush/p/itm525a6348fc81e",
+              "image": "photos/p2/brush-colgate-enamel-1.jpg",
+              "images": [
+                "photos/p2/brush-colgate-enamel-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Bristles",
+                  "v": "Ultra soft"
+                },
+                {
+                  "k": "Pack",
+                  "v": "4 brushes"
+                },
+                {
+                  "k": "Type",
+                  "v": "Manual"
+                }
+              ],
+              "proof": "4.5 with 31,226 ratings on the Flipkart listing that carries the price, Rs 179 for four brushes",
+              "what": "Four manual toothbrushes with ultra-soft bristles, aimed at enamel that has already been worn by hard brushing or acid.",
+              "does": "Soft bristles are the single most under-bought thing in oral care: most people brush too hard with a medium brush and wear a groove at the gum line. This is the cheap correction, and at Rs 45 a brush it is also the one you can replace every three months without thinking about it.",
+              "beat": "It wins on the score and on price: 4.5 with 31,226 ratings, the best-rated brush in the branch, at under Rs 50 a brush. Where it loses is cleaning power against a firmer brush if you have heavy plaque and healthy gums, and against an electric brush for anyone who will not brush for two minutes by hand. Cost to own: about Rs 180 a year for the recommended four changes. Suits anyone with sensitive teeth, receding gums or a habit of brushing hard; a heavy plaque builder with healthy gums should take a medium brush instead.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
-         "k": "In the box",
-         "v": "Handle, 1 C1 head, USB charger"
+          "slug": "kids-toothpaste",
+          "name": "Kids toothpaste",
+          "gate": "A paste a child will actually use, at a strength that suits the age on the carton.",
+          "picks": [
+            {
+              "brand": "Chicco",
+              "name": "Strawberry Flavour 1-6Y Toothpaste, fluoride-free (50 g)",
+              "price": 140,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 11187,
+              "url": "https://www.flipkart.com/chicco-strawberry-flavour-1-6y-fluoride-preservative-free-toothpaste/p/itmb2395f75d54bc",
+              "image": "photos/p2/toothpaste-chicco-kids-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-chicco-kids-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Fluoride",
+                  "v": "No"
+                },
+                {
+                  "k": "Size",
+                  "v": "50 g"
+                },
+                {
+                  "k": "Age",
+                  "v": "12 months to 6 years"
+                }
+              ],
+              "proof": "4.4 with 11,187 ratings on the Flipkart listing that carries the price, Rs 140 for 50 g, and the listing's own spec sheet says fluoride: no",
+              "what": "A fluoride-free, preservative-free children's toothpaste for 12 months to 6 years, 50 g.",
+              "does": "It is the paste for a child who spits rather than rinses, or for a house that has decided against fluoride: no fluoride, a low-abrasion formula, and a strawberry flavour a small child will accept.",
+              "beat": "The listing's spec sheet confirms fluoride: no and the pack is marked low-abrasive, so it cleans without scratching young enamel; 11,187 ratings at 4.4 is the strongest base of any fluoride-free paste here. Know that no fluoride means no cavity protection from the paste itself, which is exactly why some parents will not want it.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "Colgate",
+              "name": "Kids Toothpaste 3-5 years, natural strawberry, 80 g",
+              "price": 152,
+              "store": "Flipkart",
+              "rating": 4.3,
+              "ratings": 10328,
+              "url": "https://www.flipkart.com/colgate-kids-3-5-years-natural-strawberry-flavour-toothpaste/p/itmcff375cbbc1b8",
+              "image": "photos/p2/toothpaste-colgate-kids35-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-colgate-kids35-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Age",
+                  "v": "3 to 5 years"
+                },
+                {
+                  "k": "Flavour",
+                  "v": "Natural strawberry"
+                },
+                {
+                  "k": "Pack",
+                  "v": "80 g tube"
+                },
+                {
+                  "k": "Claim on pack",
+                  "v": "0% artificial sweeteners and colours"
+                }
+              ],
+              "proof": "4.3 with 10,328 ratings on the Flipkart listing that carries the price, Rs 152 for 80 g",
+              "what": "The supermarket one: an 80 g tube of 3-5 years paste in natural strawberry, sold on a carton that says 0% artificial sweeteners and colours and shows a child on a scooter. Mild flavour, low abrasivity, sized for milk teeth.",
+              "does": "It is the paste a three-year-old will not fight about. Strawberry rather than mint matters more than parents expect, because mint burns a small mouth and a child who dislikes the taste swallows less and brushes for less time. The tube is also easy to squeeze by a child who wants to do it themselves.",
+              "beat": "Where it loses to the Chicco above is plainness. Chicco prints 'No fluoride' on the carton; this Colgate pack leads with what it does not contain rather than what it does, and the listing does not state a fluoride figure at all, so if your child cannot spit reliably, take the one that tells you. What it wins is price and reach: 80 g for Rs 152 against 50 g for Rs 140, and it is in every chemist in the country. Cost to own: a child uses about a quarter of a gram a brush, so 80 g lasts most of a year, roughly Rs 170 annually. Suits a four-year-old who already spits; under three, or a child who swallows, stay with Chicco.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "kids-toothbrush",
+          "name": "Kids toothbrush",
+          "gate": "A head small enough for a child's mouth and bristles soft enough that they do not scrub the gum line.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "Gentle Kids Fluffy Paw toothbrush, 5+ years, set of 2",
+              "price": 225,
+              "store": "Amazon",
+              "rating": 4.3,
+              "ratings": 6067,
+              "url": "https://www.amazon.in/Colgate-years-Fluffy-Toothbrush-Ultra/dp/B0FV8H2Z26",
+              "image": "photos/p2/brush-colgate-fluffypaw-1.jpg",
+              "images": [
+                "photos/p2/brush-colgate-fluffypaw-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Age",
+                  "v": "5 years and up"
+                },
+                {
+                  "k": "Bristles",
+                  "v": "Ultra soft"
+                },
+                {
+                  "k": "Pack",
+                  "v": "2 brushes"
+                }
+              ],
+              "proof": "4.3 with 6,067 ratings on the Amazon listing that carries the price, Rs 225 for two",
+              "what": "Two manual brushes in a blister pack, aimed at five-year-olds and up: a small head, ultra-soft bristles and a fat rubbery handle a child can grip with a fist. The paw print on the handle is the only decoration.",
+              "does": "The head is the point. A five-year-old has a mouth roughly two-thirds the size of an adult's, and an adult brush misses the back molars and makes them gag. This one fits, and the soft bristles matter because children brush hard and fast rather than gently.",
+              "beat": "Where it loses is longevity and grip. Soft bristles splay within about three months of a child chewing on them, so the two-pack is really a six-month supply, and the handle is fat enough that a seven- or eight-year-old will find it babyish and start asking for an adult brush. There is also nothing here for a child who refuses to brush: no timer, no light, no character they care about. Cost to own: Rs 225 for two brushes, so about Rs 450 a year at four brushes. Suits a five- or six-year-old brushing on their own; under five, take a smaller head, and past eight, move to an adult soft brush.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "sensitive-teeth",
+          "name": "Sensitive teeth",
+          "gate": "A paste that blocks the nerve at the dentine, not one that just tastes mild.",
+          "picks": [
+            {
+              "brand": "Sensodyne",
+              "name": "Repair & Protect Toothpaste (pack of 2 x 100 g)",
+              "price": 418,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 15480,
+              "url": "https://www.flipkart.com/sensodyne-toothpaste-repair-protect-tooth-paste-deep-sensitive-teeth/p/itmcafc78386fe44",
+              "image": "photos/p2/toothpaste-sensodyne-repair-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-sensodyne-repair-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Fluoride toothpaste for sensitivity"
+                },
+                {
+                  "k": "Pack",
+                  "v": "2 x 100 g"
+                },
+                {
+                  "k": "Flavour",
+                  "v": "Fresh mint"
+                }
+              ],
+              "proof": "4.4 with 15,480 ratings on the Flipkart listing that carries the price, Rs 418 for two 100 g tubes",
+              "what": "A fluoride toothpaste for sensitive teeth, sold as a two-tube pack of 100 g each.",
+              "does": "It is the paste you keep using rather than the one you reach for when it hurts: the pack claims daily sensitivity protection alongside strong teeth and healthy gums, so it covers the everyday job instead of only the flare-up.",
+              "beat": "It has the deepest review base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "gum-care",
+          "name": "Gum care",
+          "gate": "An active aimed at bleeding gums and plaque at the gumline.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "Total Advance Health Toothpaste (pack of 4 x 120 g)",
+              "price": 751,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 33581,
+              "url": "https://www.flipkart.com/colgate-total-advance-health-toothpaste/p/itmf4p9rgkxxqyxy",
+              "image": "photos/p2/toothpaste-colgate-total-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-colgate-total-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Antibacterial fluoride paste"
+                },
+                {
+                  "k": "Pack",
+                  "v": "4 x 120 g"
+                },
+                {
+                  "k": "Claims on pack",
+                  "v": "Germs, gum problems, plaque, tartar, stains"
+                }
+              ],
+              "proof": "4.4 with 33,581 ratings on the Flipkart listing that carries the price, Rs 751 for four 120 g tubes",
+              "what": "Colgate's antibacterial fluoride paste in a four-tube 480 g pack.",
+              "does": "It is the one paste that goes after the whole mouth: the pack lists germs, gum problems, plaque, tartar, stains, sensitivity and bad breath, and the seller answers that it contains fluoride.",
+              "beat": "Gum care is the branch where a paste has to do more than clean, and Total is the one with the volume behind the claim: 33,581 ratings at 4.4, and 120 g tubes that fit a shelf. Know that it is a strong mint paste and four tubes is close to a year of brushing for one person.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "enamel-repair",
+          "name": "Enamel repair",
+          "gate": "A paste that puts back the minerals acid takes out.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "Strong Teeth Calcium Boost with Arginine (pack of 2 x 200 g)",
+              "price": 507,
+              "store": "Flipkart",
+              "rating": 4.5,
+              "ratings": 130241,
+              "url": "https://www.flipkart.com/colgate-strong-teeth-calcium-boost-arginine-anticavity-toothpaste/p/itm448dcc92f21e1",
+              "image": "photos/p2/toothpaste-colgate-strong-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-colgate-strong-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Actives named",
+                  "v": "Calcium boost, arginine, fluoride"
+                },
+                {
+                  "k": "Pack",
+                  "v": "2 x 200 g"
+                },
+                {
+                  "k": "Claim on pack",
+                  "v": "2x stronger teeth"
+                }
+              ],
+              "proof": "4.5 with 1,30,241 ratings on the Flipkart listing that carries the price, Rs 507 for two 200 g tubes",
+              "what": "An anticavity fluoride paste with a calcium boost and arginine, sold as two 200 g tubes.",
+              "does": "It works on the enamel side rather than the sensitivity side: the pack claims two times stronger teeth, with arginine and calcium named in the formula.",
+              "beat": "Arginine is the same active Colgate builds its sensitivity range on, paired here with a calcium boost, and it carries the largest review base in the category, 1,30,241 ratings at 4.5. Know that it is a plain strong-mint paste with no whitening claim, and the two 200 g tubes are a long commitment.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "fluoride-free",
+          "name": "Fluoride-free toothpaste",
+          "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
+          "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page."
+        },
+        {
+          "slug": "everyday-toothpaste",
+          "name": "Everyday toothpaste",
+          "gate": "A plain fluoride paste in a pack big enough that nobody is rationing it.",
+          "picks": [
+            {
+              "brand": "Colgate",
+              "name": "MaxFresh Menthol Peppermint Ice Blue Gel Toothpaste, 600 g",
+              "price": 352,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 161979,
+              "url": "https://www.flipkart.com/colgate-maxfresh-menthol-peppermint-ice-blue-gel-toothpaste/p/itmc37f7846a2078",
+              "image": "photos/p2/toothpaste-colgate-maxfresh-1.jpg",
+              "images": [
+                "photos/p2/toothpaste-colgate-maxfresh-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Fluoride gel paste"
+                },
+                {
+                  "k": "Pack",
+                  "v": "4 x 150 g"
+                },
+                {
+                  "k": "Flavour",
+                  "v": "Menthol peppermint"
+                }
+              ],
+              "proof": "4.4 with 1,61,979 ratings on the Flipkart listing that carries the price, Rs 352 for 600 g",
+              "what": "The everyday gel paste most Indian bathrooms already have: fluoride, a strong menthol hit, sold here as four 150 g tubes.",
+              "does": "It cleans and it freshens, and the fluoride is doing the part that matters - the mint is what makes people actually brush for two minutes. As a staple that is the whole job.",
+              "beat": "It wins on cost per gram and on being the paste people finish: 1,61,979 ratings at 4.4 is the largest base of any toothpaste on the site, and 600 g for Rs 352 is under Rs 60 per 100 g. Where it loses is to a sensitivity or gum-care paste if you have either problem - this is a plain fluoride gel with no therapeutic active beyond that - and the gel format is sweeter than a paste. Cost to own: four tubes is roughly a year for one person, so about Rs 350 a year. Suits a household with no specific dental complaint; anyone with sensitivity or bleeding gums should take one of the pastes in Personal care > Dental instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "dental-floss",
+          "name": "Dental floss",
+          "gate": "Floss that slides between tight contacts without shredding.",
+          "picks": [
+            {
+              "brand": "ICPA",
+              "name": "Younifloss Dental Floss, pack of 2",
+              "price": 247,
+              "store": "Flipkart",
+              "rating": 4.3,
+              "ratings": 5307,
+              "url": "https://www.flipkart.com/icpa-younifloss/p/itmb681618e72d29",
+              "image": "photos/p2/floss-icpa-1.jpg",
+              "images": [
+                "photos/p2/floss-icpa-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Waxed floss"
+                },
+                {
+                  "k": "Pack",
+                  "v": "2 dispensers"
+                },
+                {
+                  "k": "Use",
+                  "v": "Between teeth"
+                }
+              ],
+              "proof": "4.3 with 5,307 ratings on the Flipkart listing that carries the price, Rs 247 for two dispensers",
+              "what": "Waxed dental floss on a dispenser, two packs. The unglamorous thing that actually removes what a brush leaves between teeth.",
+              "does": "It cleans the two surfaces of each tooth a brush cannot reach, which is where most cavities and gum disease start. Waxed floss slides between tight contacts without shredding.",
+              "beat": "It wins on the only measure that matters here - it is the highest-rated floss on the site with a real review base, 5,307 ratings at 4.3, and it comes as two dispensers so one can live in a bag. Where it loses is to floss picks if you have limited dexterity or a child, and to a water flosser if you have braces or a bridge, where floss cannot get under the wire. Cost to own: two dispensers is roughly six months at once a day, so about Rs 500 a year. Suits anyone with normal teeth and the patience for it; for braces or a bridge, the AGARO water flosser in Personal care > Dental does the job this cannot.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "mouthwash",
+          "name": "Mouthwash",
+          "gate": "An antiseptic rinse that does something beyond mint, without staining teeth.",
+          "picks": [
+            {
+              "brand": "Listerine",
+              "name": "Cool Mint Mouthwash, pack of 3 x 250 ml",
+              "price": 429,
+              "store": "Flipkart",
+              "rating": 4.5,
+              "ratings": 61559,
+              "url": "https://www.flipkart.com/listerine-cool-mint-mouthwash-pack-3-250ml-each-coolmint/p/itm533552b53a65d",
+              "image": "photos/p2/mouthwash-listerine-1.jpg",
+              "images": [
+                "photos/p2/mouthwash-listerine-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Volume",
+                  "v": "3 x 250 ml"
+                },
+                {
+                  "k": "Type",
+                  "v": "Antiseptic mouthwash"
+                },
+                {
+                  "k": "Alcohol",
+                  "v": "Contains alcohol"
+                }
+              ],
+              "proof": "4.5 with 61,559 ratings on the Flipkart listing that carries the price, Rs 429 for three 250 ml bottles",
+              "what": "The original antiseptic mouthwash in three 250 ml bottles. It is a rinse for gums and breath, not a replacement for flossing.",
+              "does": "It kills the bacteria that cause gum inflammation and morning breath, and it reaches between teeth where a brush does not. Used twice a day for thirty seconds it does what the label says.",
+              "beat": "It wins on evidence and on the review base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "tongue-cleaner",
+          "name": "Tongue cleaner",
+          "gate": "A cleaner that reaches the back of the tongue without making you gag, in a pack you can share out.",
+          "picks": [
+            {
+              "brand": "Nurpi",
+              "name": "Copper Tongue Cleaner, pack of 5",
+              "price": 238,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 1013,
+              "url": "https://www.flipkart.com/nurpi-copper-tongue-cleaner/p/itm23bd84a700a37",
+              "image": "photos/p2/tongue-nurpi-1.jpg",
+              "images": [
+                "photos/p2/tongue-nurpi-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Material",
+                  "v": "Copper"
+                },
+                {
+                  "k": "Pack",
+                  "v": "5 cleaners"
+                },
+                {
+                  "k": "For",
+                  "v": "Adults"
+                }
+              ],
+              "proof": "4.4 with 1,013 ratings on the Flipkart listing that carries the price, Rs 238 for five",
+              "what": "Five plain copper tongue scrapers, the U-shaped kind that sit flat on the tongue and are pulled forward. No handle, no plastic, nothing to come loose.",
+              "does": "The job is mechanical: you draw the edge from the back of the tongue forward two or three times and the coating that causes morning breath comes off on the metal. It takes about ten seconds and it does more for breath than mouthwash does, because mouthwash masks what this removes. Copper is the traditional choice and it rinses clean under a tap.",
+              "beat": "Where it loses is comfort and upkeep. A U-shaped scraper with no handle puts your fingers near your mouth, and anyone with a strong gag reflex will prefer a handled steel scraper. Copper also needs drying after use or it goes dull and green at the edges, which is why this is a five-pack - you use one while the others dry. At Rs 238 for five it is under Rs 50 each, so the cost of owning it is a one-off and then nothing: no refills, no heads, no batteries. Suits a household that will split a pack; if you want one good tool rather than five cheap ones, take a handled steel scraper instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "water-flosser",
+          "name": "Water flosser",
+          "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot.",
+          "picks": [
+            {
+              "brand": "AGARO",
+              "name": "Ultra Dental Flosser, 200 ml, cordless (SKU 33440)",
+              "price": 1779,
+              "store": "Flipkart",
+              "rating": 4.2,
+              "ratings": 1002,
+              "url": "https://www.flipkart.com/agaro-33440-ultra-oral-irrigator-water-flosser/p/itma7507f4f18abf",
+              "image": "photos/p2/flosser-agaro-33440-1.jpg",
+              "images": [
+                "photos/p2/flosser-agaro-33440-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Tank",
+                  "v": "200 ml"
+                },
+                {
+                  "k": "Modes",
+                  "v": "4"
+                },
+                {
+                  "k": "Waterproof",
+                  "v": "IPX7"
+                }
+              ],
+              "proof": "4.2 with 1,002 ratings on the Flipkart listing that carries the price, Rs 1,779; SKU 33440 and the 200 ml tank confirmed on the maker's page at agarolifestyle.com",
+              "what": "A cordless water flosser with a 200 ml tank, four cleaning modes and a rechargeable body, SKU 33440.",
+              "does": "It reaches the gaps floss misses and does a full session on one fill, and the IPX7 body can go in the shower.",
+              "beat": "It is the only water flosser on Flipkart with a four-figure review count, 4.2 with 1,002 ratings at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
+              "checked": "2026-12-28"
+            }
+          ]
         }
-       ],
-       "proof": "4.4 with 5,071 ratings on the Amazon listing that carries the price, Rs 4,751; model HX3661/04, confirmed on Philips' own product page",
-       "what": "A sonic brush: the head vibrates side to side at high speed and pushes fluid between the teeth rather than scrubbing at them. Two intensity settings, a 2-minute timer with a quadrant pulse, a pressure sensor that stutters when you push too hard, and about two weeks per charge. One C1 head and a USB charger in the box, no wall plug and no travel case.",
-       "does": "The pressure sensor is the part that earns the money. Almost everyone who switches to an electric brush presses harder than they did with a manual one, and this is the model in the range that tells you when you are doing it. The two intensities matter for the first fortnight, when the vibration feels like too much. Brushing with it is quiet and the head is small enough to get behind the last molar without gagging.",
-       "beat": "It is the best-cleaning brush here and the most expensive to keep. Where it loses is India: the handle is easy to buy, the genuine C1 heads are not. Philips' own 4-pack is listed on Amazon but has been out of stock when I checked, and what is actually in stock on Flipkart is third-party compatible heads at Rs 328 to Rs 483 for a pack, which is not the same bristle. Cost to own: Rs 4,751 up front, then four heads a year, so roughly Rs 5,700 in year one and Rs 1,000 to Rs 1,500 a year after that if you can get genuine heads. Suits someone who will hunt the heads down and wants the most forgiving brush for gums that bleed; if you want a brush you can feed without thinking, take the AGARO below.",
-       "checked": "2026-12-28"
-      },
-      {
-       "brand": "AGARO",
-       "name": "Cosmic Plus Sonic Electric Toothbrush, black, with 5 heads and travel case",
-       "price": 1799,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 5585,
-       "url": "https://www.flipkart.com/agaro-cosmic-plus-sonic-electric-toothbrush/p/itm7491e68a7f9c1",
-       "image": "photos/p2/brush-agaro-cosmic-1.jpg",
-       "images": [
-        "photos/p2/brush-agaro-cosmic-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Action",
-         "v": "Sonic, 40,000 strokes/min"
-        },
-        {
-         "k": "Modes",
-         "v": "5"
-        },
-        {
-         "k": "Water resistance",
-         "v": "IPX7"
-        },
-        {
-         "k": "In the box",
-         "v": "Handle, 5 heads, travel case"
-        },
-        {
-         "k": "Warranty",
-         "v": "1 year"
-        }
-       ],
-       "proof": "4.4 with 5,585 ratings on the Flipkart listing that carries the price, Rs 1,799; the same SKU 33438 is Rs 1,799 on AGARO's own store",
-       "what": "A sonic brush from AGARO, the Indian accessories brand, sold as a starter kit: the handle, five brush heads and a hard travel case for Rs 1,799, with five cleaning modes and a body rated IPX7 for washing under a tap. Forty thousand strokes a minute, which is the number sonic brushes quote to sound faster than the rotating ones.",
-       "does": "It gets you into a sonic brush for the price of two years of Oral-B heads, and the five heads in the box mean you are set for over a year before you buy a refill. The travel case is the practical part nobody else at this price includes, and the modes - clean, sensitive, white, polish, massage - are real, if mostly a choice you make once.",
-       "beat": "Where it loses is the things a spec sheet cannot show. There is no pressure sensor, so nothing stops you bearing down, and AGARO's warranty is one year against Oral-B's two on the iO range. The 40,000 strokes is a marketing number; independent testing of cheap sonics consistently finds them weaker than a Sonicare or an Oral-B iO, so treat this as a good first electric brush rather than a clinical one. Heads are the good news: a 4+1 refill pack is Rs 454, so a year of heads costs about Rs 360. Cost to own: Rs 1,799 in year one with heads included, then under Rs 500 a year. Suits a first electric brush or a second one for a teenager; if your dentist has told you that you brush too hard, pay for the Sonicare's pressure sensor.",
-       "checked": "2026-12-28"
-      },
-      {
-       "brand": "Oral-B",
-       "name": "Vitality Cross Action Rechargeable Electric Toothbrush",
-       "price": 2148,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 1465,
-       "url": "https://www.flipkart.com/oral-b-vitality-black-2-brushing-modes-min-timer-rechargeable-electric-toothbrush/p/itm63306818e515d",
-       "image": "photos/p2/brush-oralb-vitality-1.jpg",
-       "images": [
-        "photos/p2/brush-oralb-vitality-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Action",
-         "v": "Rotating-oscillating"
-        },
-        {
-         "k": "Modes",
-         "v": "2"
-        },
-        {
-         "k": "Timer",
-         "v": "2 minutes"
-        }
-       ],
-       "proof": "4.2 with 1,465 ratings on the Flipkart listing that carries the price, Rs 2,148; the model is Oral-B's own Vitality Cross Action, confirmed on oral-b.co.in",
-       "what": "Oral-B's entry rechargeable: a rotating-oscillating brush head, two cleaning modes, a two-minute timer with a quadrant pulse and one Cross Action head in the box.",
-       "does": "It does the thing a manual brush cannot. The head turns and oscillates to break up plaque, and the timer holds you to the two minutes most people skip.",
-       "beat": "It is the only rechargeable brush in the category that is rated well on its own listing, 4.2 with 1,465 ratings at Rs 2,148, and Oral-B's rotating-oscillating head is the mechanism the clinical work sits behind, unlike the cheap sonic brushes at half the price. Know that it is the bottom of Oral-B's range: no pressure sensor, and replacement heads are the real running cost.",
-       "checked": "2026-12-28"
-      }
-     ]
+      ],
+      "blurb": "15 branches, 15 answered. Each one states what gets in."
     },
     {
-     "slug": "whitening-toothpaste",
-     "name": "Best whitening toothpaste",
-     "gate": "A paste that lifts surface stain without scrubbing enamel off.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Visible White O2 Oxygenated Whitening Toothpaste (2 x 50 g)",
-       "price": 633,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 7612,
-       "url": "https://www.flipkart.com/colgate-visible-white-o2-teeth-whitening-toothpaste-peppermint-sparkle-50gm-x-2pcs/p/itm331424d5c4e51",
-       "image": "photos/p2/toothpaste-colgate-vwo2-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-vwo2-1.jpg"
-       ],
-       "specs": [
+      "slug": "skincare",
+      "name": "Skincare",
+      "kind": "mainstream",
+      "gate": "One job, named the way you would search for it.",
+      "branches": [
         {
-         "k": "Type",
-         "v": "Oxygenated whitening paste"
+          "slug": "salicylic-acid-face-wash",
+          "name": "Salicylic acid face wash",
+          "gate": "A wash that clears oil and dead cells without stripping the skin raw.",
+          "picks": [
+            {
+              "brand": "Minimalist",
+              "name": "Salicylic Acid + LHA 2% Face Cleanser, 100 ml",
+              "price": 239,
+              "store": "Amazon",
+              "rating": 4.2,
+              "ratings": 30463,
+              "url": "https://www.amazon.in/Minimalist-Regulation-Sulfate-Free-Exfoliation-Combination/dp/B096PJMGPL",
+              "image": "photos/p2/facewash-minimalist-salicylic-1.jpg",
+              "images": [
+                "photos/p2/facewash-minimalist-salicylic-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Actives",
+                  "v": "2% salicylic acid, LHA, zinc"
+                },
+                {
+                  "k": "Size",
+                  "v": "100 ml"
+                },
+                {
+                  "k": "For",
+                  "v": "Oily and acne-prone skin"
+                },
+                {
+                  "k": "Sulphates",
+                  "v": "None"
+                }
+              ],
+              "proof": "4.2 with 30,463 ratings on the Amazon listing that carries the price, Rs 239 for 100 ml; the same formula is Rs 349 on Minimalist's own store",
+              "what": "A gel cleanser built around 2% salicylic acid, with LHA and zinc alongside it. Salicylic is oil-soluble, so it gets into the pore lining where a normal face wash cannot, and LHA does the same job more gently at the surface. No sulphates, so it does not foam like a shampoo.",
+              "does": "It is the wash for a face that gets oily by lunchtime and breaks out along the jaw and forehead. Used once a day it keeps the pores clear enough that a serum has less to do, and it does not leave the skin tight the way a soap-based wash does. Two weeks is usually enough to see whether it suits you; if your face stings or flakes, you are using it more often than your skin wants.",
+              "beat": "Where it loses is to a plain gentle cleanser if your skin is dry or reactive - salicylic every day is too much for a face that is not oily - and to a leave-on salicylic serum if the problem is stubborn, since a wash is on your face for thirty seconds and then rinsed away. Cost to own: Rs 239 for 100 ml, about three months at one wash a day, so roughly Rs 950 a year. Suits oily, acne-prone skin; if your skin is dry or you are on a retinoid, take a gentle cleanser instead.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
-         "k": "Pack",
-         "v": "2 x 50 g"
+          "slug": "gentle-face-wash",
+          "name": "Gentle face wash",
+          "gate": "A wash you can use twice a day without your skin tightening afterwards.",
+          "picks": [
+            {
+              "brand": "CeraVe",
+              "name": "Hydrating Cleanser, 236 ml, for normal to dry skin",
+              "price": 679,
+              "store": "Amazon",
+              "rating": 4.4,
+              "ratings": 36573,
+              "url": "https://www.amazon.in/dp/B07C5R51Q9",
+              "image": "photos/p2/facewash-cerave-hydrating-1.jpg",
+              "images": [
+                "photos/p2/facewash-cerave-hydrating-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Type",
+                  "v": "Non-foaming cream cleanser"
+                },
+                {
+                  "k": "Size",
+                  "v": "236 ml pump"
+                },
+                {
+                  "k": "Actives",
+                  "v": "Ceramides, hyaluronic acid"
+                },
+                {
+                  "k": "Fragrance",
+                  "v": "None"
+                }
+              ],
+              "proof": "4.4 with 36,573 ratings on the Amazon listing that carries the price, Rs 679 for 236 ml",
+              "what": "A cream cleanser that does not foam, sold in a 236 ml pump. Three ceramides and hyaluronic acid are the ingredients that matter, and there is no fragrance in it at all, which is unusual at this price in India.",
+              "does": "It cleans a dry or treated face without the tight, squeaky feeling a foaming wash leaves, and because it does not strip the barrier, the moisturiser that follows has less work to do. It also takes off sunscreen and light makeup if you massage it in for a few seconds before rinsing, though a heavy sunscreen needs a separate step.",
+              "beat": "Where it loses is oily skin and heavy makeup. A non-foaming cream on a face that produces oil all day can feel like it never quite rinsed off, and anyone who wears long-wear base will want a proper first cleanse before this. It also costs more per millilitre than a pharmacy cleanser: Rs 679 for 236 ml against Rs 200-odd for a 100 ml tube of Cetaphil. Cost to own: about two and a half months at twice a day, so roughly Rs 3,000 a year, which is the real price of a fragrance-free cream cleanser. Suits dry, sensitive or retinoid-treated skin; oily skin should take the salicylic wash above instead.",
+              "checked": "2026-12-28"
+            }
+          ]
         },
         {
-         "k": "Claim on pack",
-         "v": "Starts whitening in 3 days"
+          "slug": "salicylic-acid-serum",
+          "name": "Salicylic acid serum",
+          "gate": "A leave-on acid that keeps pores clear between washes.",
+          "picks": [
+            {
+              "brand": "Minimalist",
+              "name": "2% Salicylic Acid Face Serum, 10 ml",
+              "price": 249,
+              "store": "Flipkart",
+              "rating": 4.2,
+              "ratings": 81973,
+              "url": "https://www.flipkart.com/minimalist-2-salicylic-acid-face-serum-men-women-acne-blackheads-open-pores-skincare/p/itm827a1c6f17d2d",
+              "image": "photos/p2/serum-minimalist-salicylic-1.jpg",
+              "images": [
+                "photos/p2/serum-minimalist-salicylic-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Active",
+                  "v": "Salicylic acid 2%"
+                },
+                {
+                  "k": "Size",
+                  "v": "10 ml"
+                },
+                {
+                  "k": "Format",
+                  "v": "Dropper serum"
+                }
+              ],
+              "proof": "4.2 with 81,973 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
+              "what": "A 2% salicylic acid serum in a 10 ml dropper bottle. Salicylic acid is oil-soluble, so it works inside the pore lining where blackheads and closed bumps actually form, rather than on the surface of the skin.",
+              "does": "It is the strength that does something. Two per cent is the concentration the dermatology literature settles on for over-the-counter use, and the label states the number rather than hiding an acid behind a blend name. It is fragrance-free and thin, so it goes under a moisturiser without pilling, and it is the one serum here aimed at texture and clogs rather than at colour.",
+              "beat": "It wins on honesty and price of entry: a named 2% active, no fragrance, and about Rs 1,300 a year at three drops a night once you count the bottle lasting roughly two months. Where it loses is coverage: it does nothing for pigmentation or old marks, and it makes skin sun-sensitive, so a sunscreen every morning is part of what it costs to own. It is not a spot treatment either - on an inflamed pimple a benzoyl peroxide gel works faster. Suits oily and combination skin with blackheads and closed bumps; dry or already-flaking skin should take the vitamin B5 moisturiser instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "vitamin-c-serum",
+          "name": "Vitamin C serum",
+          "gate": "A stable vitamin C at a strength that brightens without stinging."
+        },
+        {
+          "slug": "niacinamide-serum",
+          "name": "Niacinamide serum",
+          "gate": "Oil control and barrier repair in one bottle."
+        },
+        {
+          "slug": "sunscreen-oily-skin",
+          "name": "Sunscreen for oily skin",
+          "gate": "SPF that does not turn shiny or pill under a shirt collar.",
+          "picks": [
+            {
+              "images": [
+                "photos/p2/sunscreen-reequil-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "SPF",
+                  "v": "50"
+                },
+                {
+                  "k": "PA rating",
+                  "v": "PA++++"
+                },
+                {
+                  "k": "Size",
+                  "v": "50 g"
+                }
+              ],
+              "brand": "Re'equil",
+              "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
+              "price": 581,
+              "store": "Flipkart",
+              "rating": 4.4,
+              "ratings": 16492,
+              "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
+              "image": "photos/p2/sunscreen-reequil-1.jpg",
+              "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
+              "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
+              "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
+              "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "oil-free-moisturiser",
+          "name": "Oil-free moisturiser",
+          "gate": "Water-based hydration that sinks in before you leave the bathroom.",
+          "picks": [
+            {
+              "brand": "Minimalist",
+              "name": "Vitamin B5 10% Oil-Free Moisturiser, 50 g",
+              "price": 349,
+              "store": "Flipkart",
+              "rating": 4.3,
+              "ratings": 79339,
+              "url": "https://www.flipkart.com/minimalist-vitamin-b5-oil-free-moisturizer/p/itm4d4ace6d0965a",
+              "image": "photos/p2/moist-minimalist-b5-1.jpg",
+              "images": [
+                "photos/p2/moist-minimalist-b5-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Active",
+                  "v": "Vitamin B5 (panthenol) 10%"
+                },
+                {
+                  "k": "Size",
+                  "v": "50 g"
+                },
+                {
+                  "k": "Type",
+                  "v": "Oil-free gel cream"
+                }
+              ],
+              "proof": "4.3 with 79,339 ratings on the Flipkart listing that carries the price, Rs 349 for 50 g",
+              "what": "A fragrance-free, oil-free moisturiser built on 10% vitamin B5 with zinc and magnesium, in a 50 g tube. Panthenol holds water in the skin and calms redness; the zinc and magnesium are there for oiliness and blemish-prone skin.",
+              "does": "It hydrates without the oily film that makes combination skin break out, and it sits under sunscreen without pilling, which is the test most Indian moisturisers fail in summer. It is also the one thing here that helps the redness left behind after a spot has healed.",
+              "beat": "It wins on texture and on what is not in it: no fragrance, no oils, nothing that feeds a breakout, at roughly Rs 2,000 a year for two months a tube. Where it loses is winter and dry skin - it is not rich enough, and a ceramide cream does more for a barrier that is already damaged. Suits oily, combination and acne-prone skin in heat and humidity; dry or flaking skin should take something with ceramides instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "dark-spot-serum",
+          "name": "Dark spot serum",
+          "gate": "An active aimed at pigment left behind by old breakouts.",
+          "picks": [
+            {
+              "brand": "Minimalist",
+              "name": "Alpha Arbutin 2% Face Serum, 10 ml",
+              "price": 249,
+              "store": "Flipkart",
+              "rating": 4.2,
+              "ratings": 41696,
+              "url": "https://www.flipkart.com/minimalist-alpha-arbutin-2-face-serum-pigmentation-acne-marks-dark-spots-removal/p/itm087c695ed6fc0",
+              "image": "photos/p2/serum-minimalist-arbutin-1.jpg",
+              "images": [
+                "photos/p2/serum-minimalist-arbutin-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Active",
+                  "v": "Alpha arbutin 2%"
+                },
+                {
+                  "k": "Size",
+                  "v": "10 ml"
+                },
+                {
+                  "k": "Format",
+                  "v": "Dropper serum"
+                }
+              ],
+              "proof": "4.2 with 41,696 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
+              "what": "A 2% alpha arbutin serum with hyaluronic acid. Alpha arbutin is a tyrosinase inhibitor: it slows the enzyme that makes new pigment instead of bleaching what is already there.",
+              "does": "It is the slow, gentle route to fading melasma and old acne marks, and 2% is the top of the range that is sold without a prescription. It is fragrance-free, it layers under sunscreen without balling up, and it does not thin the skin the way an acid does, so it can be used every night for months.",
+              "beat": "It wins on evidence and on label honesty: a named 2% active with no fragrance or essential oils, at about Rs 1,500 a year at three drops nightly. Where it loses is speed and scope: alpha arbutin takes eight to twelve weeks to show, it will not touch active acne, and it is not in the same league as prescription tretinoin or hydroquinone for melasma. It also only works if a sunscreen goes on every morning - without that the pigment comes straight back. Suits melasma and post-acne marks on settled skin; if the marks are actually blocked pores, the salicylic serum is the right one.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "acne-treatment",
+          "name": "Acne treatment",
+          "gate": "Something that treats the spot, not just the skin around it.",
+          "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment."
+        },
+        {
+          "slug": "body-lotion",
+          "name": "Body lotion",
+          "gate": "A lotion for arms and legs that does not need reapplying by evening."
+        },
+        {
+          "slug": "fragrance-free-moisturiser",
+          "name": "Fragrance-free moisturiser",
+          "gate": "No perfume, no essential oil, nothing to react to."
         }
-       ],
-       "proof": "4.2 with 7,612 ratings on the Flipkart listing that carries the price, Rs 633 for two 50 g tubes",
-       "what": "Colgate's oxygenated whitening toothpaste, two 50 g tubes, peppermint.",
-       "does": "It goes at stains with an oxygenated formula rather than relying on grit alone, and the pack puts the first result at three days.",
-       "beat": "O2 is Colgate's own step above the ordinary Visible White, which is why it is here rather than the purple colour-correcting tube: 7,612 ratings at 4.2 and a formula built for staining rather than for a cosmetic tint. Know that 50 g tubes are small, and a paste will not do what a dentist's whitening does.",
-       "checked": "2026-12-28"
-      }
-     ]
+      ],
+      "blurb": "11 branches, seven answered. Each one states what gets in."
     },
     {
-     "slug": "purple-toothpaste",
-     "name": "Purple toothpaste",
-     "gate": "The colour-correcting kind: purple pigment left on the teeth, sold as an instant brightener.",
-     "emptyHead": "Waiting on a clean photograph"
+      "slug": "hair",
+      "name": "Hair",
+      "kind": "mainstream",
+      "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+      "branches": [
+        {
+          "slug": "shampoo",
+          "name": "Hair fall shampoo",
+          "gate": "A shampoo that reduces breakage on the hair you already have, without stripping the scalp.",
+          "picks": [
+            {
+              "brand": "Tresemme",
+              "name": "Hair Fall Defence+ shampoo with keratin fillers, 580 ml",
+              "price": 483,
+              "store": "Amazon",
+              "rating": 4.3,
+              "ratings": 34686,
+              "url": "https://www.amazon.in/dp/B07F2QCLP2",
+              "image": "photos/p2/shampoo-tresemme-1.jpg",
+              "images": [
+                "photos/p2/shampoo-tresemme-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Size",
+                  "v": "580 ml pump"
+                },
+                {
+                  "k": "Key",
+                  "v": "Keratin fillers, biotin"
+                },
+                {
+                  "k": "For",
+                  "v": "Hair fall from breakage"
+                },
+                {
+                  "k": "Sulphate",
+                  "v": "Yes"
+                },
+                {
+                  "k": "Price per wash",
+                  "v": "About Rs 4 at 8 ml"
+                }
+              ],
+              "proof": "4.3 from 34,686 ratings on the Amazon listing that carries the Rs 483 price",
+              "what": "The mass-market answer to hair fall: a sulphate shampoo with keratin and biotin in it, sold in a 580 ml pump that lasts a family two to three months.",
+              "does": "It is the cheapest per wash of anything here and it does the one thing a shampoo can honestly do for fall - it makes the hair that is already there break less, so fewer short strands end up in the drain. Lathers heavily, rinses clean, and the pump works one-handed in the shower.",
+              "beat": "It cannot stop fall at the root, and no shampoo can; if you are losing hair from the follicle this will not change it. Sulphates are harsh on coloured or already-dry hair. Cost to own is about Rs 4 a wash, roughly Rs 500 a year for one person. Suits a household that wants one big bottle and a low bill, not someone chasing a scalp treatment.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "Kesh King",
+              "name": "Gold Anti Hairfall shampoo, 340 ml",
+              "price": 297,
+              "store": "Amazon",
+              "rating": 4.1,
+              "ratings": 17781,
+              "url": "https://www.amazon.in/dp/B082MXPRC7",
+              "image": "photos/p2/shampoo-keshking-1.jpg",
+              "images": [
+                "photos/p2/shampoo-keshking-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Size",
+                  "v": "340 ml"
+                },
+                {
+                  "k": "Key",
+                  "v": "21 ayurvedic herbs, aloe"
+                },
+                {
+                  "k": "For",
+                  "v": "Hair fall, thin hair"
+                },
+                {
+                  "k": "Sulphate",
+                  "v": "Yes"
+                },
+                {
+                  "k": "Price per wash",
+                  "v": "About Rs 5 at 8 ml"
+                }
+              ],
+              "proof": "4.1 from 17,781 ratings on the Amazon listing that carries the Rs 297 price",
+              "what": "An ayurvedic hair-fall shampoo built on 21 herbs with aloe at the front of the label, in a 340 ml bottle. It is the biggest-selling Indian herbal shampoo after the Himalaya and Dabur lines.",
+              "does": "If your scalp is the problem rather than the hair - itching, flaking, oiliness at the crown - an aloe and herb shampoo settles it better than a keratin one, and this is the version with the largest review base. It smells herbal rather than perfumed, which some people want and some do not.",
+              "beat": "The 4.1 is lower than the Tresemme and the complaints are consistent: it dries out the ends on long hair and the lather is thin, so people use twice as much. Cost to own about Rs 5 a wash, Rs 600 a year. Suits someone with an oily or itchy scalp and short hair; if your hair is long and dry, the Tresemme above is gentler and cheaper per millilitre.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "conditioner",
+          "name": "Best conditioner",
+          "gate": "Smooths the mid-lengths and ends without weighing the root down.",
+          "picks": [
+            {
+              "brand": "L'Oreal Paris",
+              "name": "Hyaluron Moisture 72H conditioner, 175 ml",
+              "price": 217,
+              "store": "Amazon",
+              "rating": 4.3,
+              "ratings": 26495,
+              "url": "https://www.amazon.in/dp/B0B6Y3FNV7",
+              "image": "photos/p2/cond-loreal-hyaluron-1.jpg",
+              "images": [
+                "photos/p2/cond-loreal-hyaluron-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Size",
+                  "v": "175 ml"
+                },
+                {
+                  "k": "Key",
+                  "v": "Hyaluronic acid"
+                },
+                {
+                  "k": "For",
+                  "v": "Dry, frizzy, fine hair"
+                },
+                {
+                  "k": "Silicone",
+                  "v": "Yes"
+                },
+                {
+                  "k": "Price per wash",
+                  "v": "About Rs 5 at 10 ml"
+                }
+              ],
+              "proof": "4.3 from 26,495 ratings on the Amazon listing that carries the Rs 217 price",
+              "what": "A hyaluronic-acid conditioner for dry and frizzy hair, sold in a 175 ml tube. Meant to be left on for a minute and rinsed, not used as a leave-in.",
+              "does": "It is the conditioner that makes the most difference for the least money on hair that frizzes in Delhi air: a small amount through the mid-lengths and ends, a minute, rinse, and combing stops being a fight. It does not weigh fine hair down the way a keratin conditioner can.",
+              "beat": "It is silicone-based, so it coats the hair shaft and smooths it rather than repairing it; stop using it and the frizz comes back. Cost to own about Rs 5 a wash, Rs 400 to Rs 600 a year depending on hair length. Suits fine to medium hair that frizzes; coarse hair needs something heavier.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "hair-oil",
+          "name": "Hair oil",
+          "gate": "A scalp oil you will actually use often enough to matter.",
+          "picks": [
+            {
+              "brand": "Parachute Advansed",
+              "name": "Rosemary-enriched coconut hair oil, 200 ml",
+              "price": 200,
+              "store": "Amazon",
+              "rating": 4.1,
+              "ratings": 5061,
+              "url": "https://www.amazon.in/dp/B0CGM3H7SN",
+              "image": "photos/p2/oil-parachute-rosemary-1.jpg",
+              "images": [
+                "photos/p2/oil-parachute-rosemary-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Size",
+                  "v": "200 ml"
+                },
+                {
+                  "k": "Base",
+                  "v": "Coconut oil"
+                },
+                {
+                  "k": "Key",
+                  "v": "Rosemary"
+                },
+                {
+                  "k": "For",
+                  "v": "Thinning at the crown"
+                },
+                {
+                  "k": "Price per use",
+                  "v": "About Rs 3"
+                }
+              ],
+              "proof": "4.1 from 5,061 ratings on the Amazon listing that carries the Rs 200 price",
+              "what": "Coconut oil with rosemary in it, in the green bottle that has become the default rosemary oil in Indian shops. Meant for the scalp, two or three times a week, left on for an hour before washing.",
+              "does": "Rosemary is the one botanical with decent evidence behind it for scalp circulation, and coconut oil is the carrier most Indian hair is already used to. It is cheap, it smells pleasant, and massaging it in for five minutes is the part that actually helps.",
+              "beat": "It is still coconut oil, which some hair hates - if your hair is fine or your scalp acne-prone, coconut can make it worse, and the rosemary here is an additive rather than a measured dose. At Rs 3 a use it costs almost nothing to try for two months. Suits someone with thick hair and a scalp that tolerates oil; for fine hair, use it on the scalp only and wash it out the same day.",
+              "checked": "2026-12-28"
+            },
+            {
+              "brand": "Parachute Advansed",
+              "name": "Gold Keratin coconut hair oil, 300 ml",
+              "price": 231,
+              "store": "Nykaa",
+              "rating": null,
+              "ratings": null,
+              "url": "https://www.nykaa.com/parachute-advansed-gold-keratin-coconut-hair-oil/p/18521611",
+              "image": "photos/p2/oil-parachute-gold-keratin-1.jpg",
+              "images": [
+                "photos/p2/oil-parachute-gold-keratin-1.jpg"
+              ],
+              "specs": [
+                {
+                  "k": "Size",
+                  "v": "300 ml"
+                },
+                {
+                  "k": "Base",
+                  "v": "Coconut oil"
+                },
+                {
+                  "k": "Key",
+                  "v": "Keratin, almond"
+                },
+                {
+                  "k": "For",
+                  "v": "Dry, rough ends"
+                },
+                {
+                  "k": "Price per use",
+                  "v": "About Rs 2"
+                }
+              ],
+              "proof": "Rs 231 for 300 ml read on Nykaa's listing; Amazon lists the same oil at 4.4 from 1,155 ratings, no price shown there",
+              "what": "Parachute's premium line: coconut oil with keratin and almond, sold in the blue bottle. Thinner than plain coconut oil and less greasy on the hands.",
+              "does": "The keratin does nothing chemically - it is there for the label - but the blend is lighter than pure coconut and soaks in faster, which is what makes it usable on a weekday morning rather than only the night before a wash. It is the one here that does not leave hair looking wet for hours.",
+              "beat": "The 4.4 rating is a modest count and the price is Nykaa's, not Amazon's. Cost to own about Rs 2 a use, Rs 250 to Rs 300 a year. Suits someone who wants an oil they can put on in the morning before work; if you want rosemary for the scalp, take the green bottle instead.",
+              "checked": "2026-12-28"
+            }
+          ]
+        },
+        {
+          "slug": "leave-in-serum",
+          "name": "Leave-in serum",
+          "gate": ""
+        },
+        {
+          "slug": "colour",
+          "name": "Colour",
+          "gate": ""
+        },
+        {
+          "slug": "styling",
+          "name": "Styling",
+          "gate": ""
+        },
+        {
+          "slug": "tools",
+          "name": "Tools",
+          "gate": ""
+        }
+      ],
+      "blurb": "7 branches, none answered. Each one states what gets in."
     },
     {
-     "slug": "manual-toothbrush",
-     "name": "Best manual toothbrush",
-     "gate": "Soft bristles, a head small enough to reach the back molars, and a pack that makes sense to rebuy.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Gentle Enamel Ultra Soft Toothbrush, pack of 4",
-       "price": 179,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 31226,
-       "url": "https://www.flipkart.com/colgate-gentle-enamel-ultra-soft-toothbrush/p/itm525a6348fc81e",
-       "image": "photos/p2/brush-colgate-enamel-1.jpg",
-       "images": [
-        "photos/p2/brush-colgate-enamel-1.jpg"
-       ],
-       "specs": [
+      "slug": "shaving-and-grooming",
+      "name": "Shaving and grooming",
+      "kind": "mainstream",
+      "gate": "A blade or head that shaves close, with replacements you can actually buy.",
+      "branches": [
         {
-         "k": "Bristles",
-         "v": "Ultra soft"
+          "slug": "razors-and-blades",
+          "name": "Razors and blades",
+          "gate": ""
         },
         {
-         "k": "Pack",
-         "v": "4 brushes"
+          "slug": "trimmers",
+          "name": "Trimmers",
+          "gate": ""
         },
         {
-         "k": "Type",
-         "v": "Manual"
+          "slug": "shaving-gel-and-cream",
+          "name": "Shaving gel and cream",
+          "gate": ""
+        },
+        {
+          "slug": "aftercare",
+          "name": "Aftercare",
+          "gate": ""
+        },
+        {
+          "slug": "deodorant",
+          "name": "Deodorant",
+          "gate": ""
         }
-       ],
-       "proof": "4.5 with 31,226 ratings on the Flipkart listing that carries the price, Rs 179 for four brushes",
-       "what": "Four manual toothbrushes with ultra-soft bristles, aimed at enamel that has already been worn by hard brushing or acid.",
-       "does": "Soft bristles are the single most under-bought thing in oral care: most people brush too hard with a medium brush and wear a groove at the gum line. This is the cheap correction, and at Rs 45 a brush it is also the one you can replace every three months without thinking about it.",
-       "beat": "It wins on the score and on price: 4.5 with 31,226 ratings, the best-rated brush in the branch, at under Rs 50 a brush. Where it loses is cleaning power against a firmer brush if you have heavy plaque and healthy gums, and against an electric brush for anyone who will not brush for two minutes by hand. Cost to own: about Rs 180 a year for the recommended four changes. Suits anyone with sensitive teeth, receding gums or a habit of brushing hard; a heavy plaque builder with healthy gums should take a medium brush instead.",
-       "checked": "2026-12-28"
-      }
-     ]
+      ],
+      "blurb": "5 branches, none answered. Each one states what gets in."
     },
     {
-     "slug": "kids-toothpaste",
-     "name": "Kids toothpaste",
-     "gate": "A paste a child will actually use, at a strength that suits the age on the carton.",
-     "picks": [
-      {
-       "brand": "Chicco",
-       "name": "Strawberry Flavour 1-6Y Toothpaste, fluoride-free (50 g)",
-       "price": 140,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 11187,
-       "url": "https://www.flipkart.com/chicco-strawberry-flavour-1-6y-fluoride-preservative-free-toothpaste/p/itmb2395f75d54bc",
-       "image": "photos/p2/toothpaste-chicco-kids-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-chicco-kids-1.jpg"
-       ],
-       "specs": [
+      "slug": "body-and-bath",
+      "name": "Body and bath",
+      "kind": "mainstream",
+      "gate": "A formula that suits daily washing, in a size that lasts.",
+      "branches": [
         {
-         "k": "Fluoride",
-         "v": "No"
+          "slug": "body-wash",
+          "name": "Body wash",
+          "gate": ""
         },
         {
-         "k": "Size",
-         "v": "50 g"
+          "slug": "body-lotion",
+          "name": "Body lotion",
+          "gate": ""
         },
         {
-         "k": "Age",
-         "v": "12 months to 6 years"
+          "slug": "foot-care",
+          "name": "Foot care",
+          "gate": ""
+        },
+        {
+          "slug": "intimate-wash",
+          "name": "Intimate wash",
+          "gate": ""
         }
-       ],
-       "proof": "4.4 with 11,187 ratings on the Flipkart listing that carries the price, Rs 140 for 50 g, and the listing's own spec sheet says fluoride: no",
-       "what": "A fluoride-free, preservative-free children's toothpaste for 12 months to 6 years, 50 g.",
-       "does": "It is the paste for a child who spits rather than rinses, or for a house that has decided against fluoride: no fluoride, a low-abrasion formula, and a strawberry flavour a small child will accept.",
-       "beat": "The listing's spec sheet confirms fluoride: no and the pack is marked low-abrasive, so it cleans without scratching young enamel; 11,187 ratings at 4.4 is the strongest base of any fluoride-free paste here. Know that no fluoride means no cavity protection from the paste itself, which is exactly why some parents will not want it.",
-       "checked": "2026-12-28"
-      },
-      {
-       "brand": "Colgate",
-       "name": "Kids Toothpaste 3-5 years, natural strawberry, 80 g",
-       "price": 152,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 10328,
-       "url": "https://www.flipkart.com/colgate-kids-3-5-years-natural-strawberry-flavour-toothpaste/p/itmcff375cbbc1b8",
-       "image": "photos/p2/toothpaste-colgate-kids35-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-kids35-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Age",
-         "v": "3 to 5 years"
-        },
-        {
-         "k": "Flavour",
-         "v": "Natural strawberry"
-        },
-        {
-         "k": "Pack",
-         "v": "80 g tube"
-        },
-        {
-         "k": "Claim on pack",
-         "v": "0% artificial sweeteners and colours"
-        }
-       ],
-       "proof": "4.3 with 10,328 ratings on the Flipkart listing that carries the price, Rs 152 for 80 g",
-       "what": "The supermarket one: an 80 g tube of 3-5 years paste in natural strawberry, sold on a carton that says 0% artificial sweeteners and colours and shows a child on a scooter. Mild flavour, low abrasivity, sized for milk teeth.",
-       "does": "It is the paste a three-year-old will not fight about. Strawberry rather than mint matters more than parents expect, because mint burns a small mouth and a child who dislikes the taste swallows less and brushes for less time. The tube is also easy to squeeze by a child who wants to do it themselves.",
-       "beat": "Where it loses to the Chicco above is plainness. Chicco prints 'No fluoride' on the carton; this Colgate pack leads with what it does not contain rather than what it does, and the listing does not state a fluoride figure at all, so if your child cannot spit reliably, take the one that tells you. What it wins is price and reach: 80 g for Rs 152 against 50 g for Rs 140, and it is in every chemist in the country. Cost to own: a child uses about a quarter of a gram a brush, so 80 g lasts most of a year, roughly Rs 170 annually. Suits a four-year-old who already spits; under three, or a child who swallows, stay with Chicco.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "kids-toothbrush",
-     "name": "Kids toothbrush",
-     "gate": "A head small enough for a child's mouth and bristles soft enough that they do not scrub the gum line.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Gentle Kids Fluffy Paw toothbrush, 5+ years, set of 2",
-       "price": 225,
-       "store": "Amazon",
-       "rating": 4.3,
-       "ratings": 6067,
-       "url": "https://www.amazon.in/Colgate-years-Fluffy-Toothbrush-Ultra/dp/B0FV8H2Z26",
-       "image": "photos/p2/brush-colgate-fluffypaw-1.jpg",
-       "images": [
-        "photos/p2/brush-colgate-fluffypaw-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Age",
-         "v": "5 years and up"
-        },
-        {
-         "k": "Bristles",
-         "v": "Ultra soft"
-        },
-        {
-         "k": "Pack",
-         "v": "2 brushes"
-        }
-       ],
-       "proof": "4.3 with 6,067 ratings on the Amazon listing that carries the price, Rs 225 for two",
-       "what": "Two manual brushes in a blister pack, aimed at five-year-olds and up: a small head, ultra-soft bristles and a fat rubbery handle a child can grip with a fist. The paw print on the handle is the only decoration.",
-       "does": "The head is the point. A five-year-old has a mouth roughly two-thirds the size of an adult's, and an adult brush misses the back molars and makes them gag. This one fits, and the soft bristles matter because children brush hard and fast rather than gently.",
-       "beat": "Where it loses is longevity and grip. Soft bristles splay within about three months of a child chewing on them, so the two-pack is really a six-month supply, and the handle is fat enough that a seven- or eight-year-old will find it babyish and start asking for an adult brush. There is also nothing here for a child who refuses to brush: no timer, no light, no character they care about. Cost to own: Rs 225 for two brushes, so about Rs 450 a year at four brushes. Suits a five- or six-year-old brushing on their own; under five, take a smaller head, and past eight, move to an adult soft brush.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "sensitive-teeth",
-     "name": "Sensitive teeth",
-     "gate": "A paste that blocks the nerve at the dentine, not one that just tastes mild.",
-     "picks": [
-      {
-       "brand": "Sensodyne",
-       "name": "Repair & Protect Toothpaste (pack of 2 x 100 g)",
-       "price": 418,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 15480,
-       "url": "https://www.flipkart.com/sensodyne-toothpaste-repair-protect-tooth-paste-deep-sensitive-teeth/p/itmcafc78386fe44",
-       "image": "photos/p2/toothpaste-sensodyne-repair-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-sensodyne-repair-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Fluoride toothpaste for sensitivity"
-        },
-        {
-         "k": "Pack",
-         "v": "2 x 100 g"
-        },
-        {
-         "k": "Flavour",
-         "v": "Fresh mint"
-        }
-       ],
-       "proof": "4.4 with 15,480 ratings on the Flipkart listing that carries the price, Rs 418 for two 100 g tubes",
-       "what": "A fluoride toothpaste for sensitive teeth, sold as a two-tube pack of 100 g each.",
-       "does": "It is the paste you keep using rather than the one you reach for when it hurts: the pack claims daily sensitivity protection alongside strong teeth and healthy gums, so it covers the everyday job instead of only the flare-up.",
-       "beat": "It has the deepest review base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "gum-care",
-     "name": "Gum care",
-     "gate": "An active aimed at bleeding gums and plaque at the gumline.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Total Advance Health Toothpaste (pack of 4 x 120 g)",
-       "price": 751,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 33581,
-       "url": "https://www.flipkart.com/colgate-total-advance-health-toothpaste/p/itmf4p9rgkxxqyxy",
-       "image": "photos/p2/toothpaste-colgate-total-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-total-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Antibacterial fluoride paste"
-        },
-        {
-         "k": "Pack",
-         "v": "4 x 120 g"
-        },
-        {
-         "k": "Claims on pack",
-         "v": "Germs, gum problems, plaque, tartar, stains"
-        }
-       ],
-       "proof": "4.4 with 33,581 ratings on the Flipkart listing that carries the price, Rs 751 for four 120 g tubes",
-       "what": "Colgate's antibacterial fluoride paste in a four-tube 480 g pack.",
-       "does": "It is the one paste that goes after the whole mouth: the pack lists germs, gum problems, plaque, tartar, stains, sensitivity and bad breath, and the seller answers that it contains fluoride.",
-       "beat": "Gum care is the branch where a paste has to do more than clean, and Total is the one with the volume behind the claim: 33,581 ratings at 4.4, and 120 g tubes that fit a shelf. Know that it is a strong mint paste and four tubes is close to a year of brushing for one person.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "enamel-repair",
-     "name": "Enamel repair",
-     "gate": "A paste that puts back the minerals acid takes out.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Strong Teeth Calcium Boost with Arginine (pack of 2 x 200 g)",
-       "price": 507,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 130241,
-       "url": "https://www.flipkart.com/colgate-strong-teeth-calcium-boost-arginine-anticavity-toothpaste/p/itm448dcc92f21e1",
-       "image": "photos/p2/toothpaste-colgate-strong-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-strong-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Actives named",
-         "v": "Calcium boost, arginine, fluoride"
-        },
-        {
-         "k": "Pack",
-         "v": "2 x 200 g"
-        },
-        {
-         "k": "Claim on pack",
-         "v": "2x stronger teeth"
-        }
-       ],
-       "proof": "4.5 with 1,30,241 ratings on the Flipkart listing that carries the price, Rs 507 for two 200 g tubes",
-       "what": "An anticavity fluoride paste with a calcium boost and arginine, sold as two 200 g tubes.",
-       "does": "It works on the enamel side rather than the sensitivity side: the pack claims two times stronger teeth, with arginine and calcium named in the formula.",
-       "beat": "Arginine is the same active Colgate builds its sensitivity range on, paired here with a calcium boost, and it carries the largest review base in the category, 1,30,241 ratings at 4.5. Know that it is a plain strong-mint paste with no whitening claim, and the two 200 g tubes are a long commitment.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "fluoride-free",
-     "name": "Fluoride-free toothpaste",
-     "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
-     "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page."
-    },
-    {
-     "slug": "everyday-toothpaste",
-     "name": "Everyday toothpaste",
-     "gate": "A plain fluoride paste in a pack big enough that nobody is rationing it.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "MaxFresh Menthol Peppermint Ice Blue Gel Toothpaste, 600 g",
-       "price": 352,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 161979,
-       "url": "https://www.flipkart.com/colgate-maxfresh-menthol-peppermint-ice-blue-gel-toothpaste/p/itmc37f7846a2078",
-       "image": "photos/p2/toothpaste-colgate-maxfresh-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-maxfresh-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Fluoride gel paste"
-        },
-        {
-         "k": "Pack",
-         "v": "4 x 150 g"
-        },
-        {
-         "k": "Flavour",
-         "v": "Menthol peppermint"
-        }
-       ],
-       "proof": "4.4 with 1,61,979 ratings on the Flipkart listing that carries the price, Rs 352 for 600 g",
-       "what": "The everyday gel paste most Indian bathrooms already have: fluoride, a strong menthol hit, sold here as four 150 g tubes.",
-       "does": "It cleans and it freshens, and the fluoride is doing the part that matters - the mint is what makes people actually brush for two minutes. As a staple that is the whole job.",
-       "beat": "It wins on cost per gram and on being the paste people finish: 1,61,979 ratings at 4.4 is the largest base of any toothpaste on the site, and 600 g for Rs 352 is under Rs 60 per 100 g. Where it loses is to a sensitivity or gum-care paste if you have either problem - this is a plain fluoride gel with no therapeutic active beyond that - and the gel format is sweeter than a paste. Cost to own: four tubes is roughly a year for one person, so about Rs 350 a year. Suits a household with no specific dental complaint; anyone with sensitivity or bleeding gums should take one of the pastes in Personal care > Dental instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "dental-floss",
-     "name": "Dental floss",
-     "gate": "Floss that slides between tight contacts without shredding.",
-     "picks": [
-      {
-       "brand": "ICPA",
-       "name": "Younifloss Dental Floss, pack of 2",
-       "price": 247,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 5307,
-       "url": "https://www.flipkart.com/icpa-younifloss/p/itmb681618e72d29",
-       "image": "photos/p2/floss-icpa-1.jpg",
-       "images": [
-        "photos/p2/floss-icpa-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Waxed floss"
-        },
-        {
-         "k": "Pack",
-         "v": "2 dispensers"
-        },
-        {
-         "k": "Use",
-         "v": "Between teeth"
-        }
-       ],
-       "proof": "4.3 with 5,307 ratings on the Flipkart listing that carries the price, Rs 247 for two dispensers",
-       "what": "Waxed dental floss on a dispenser, two packs. The unglamorous thing that actually removes what a brush leaves between teeth.",
-       "does": "It cleans the two surfaces of each tooth a brush cannot reach, which is where most cavities and gum disease start. Waxed floss slides between tight contacts without shredding.",
-       "beat": "It wins on the only measure that matters here - it is the highest-rated floss on the site with a real review base, 5,307 ratings at 4.3, and it comes as two dispensers so one can live in a bag. Where it loses is to floss picks if you have limited dexterity or a child, and to a water flosser if you have braces or a bridge, where floss cannot get under the wire. Cost to own: two dispensers is roughly six months at once a day, so about Rs 500 a year. Suits anyone with normal teeth and the patience for it; for braces or a bridge, the AGARO water flosser in Personal care > Dental does the job this cannot.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "mouthwash",
-     "name": "Mouthwash",
-     "gate": "An antiseptic rinse that does something beyond mint, without staining teeth.",
-     "picks": [
-      {
-       "brand": "Listerine",
-       "name": "Cool Mint Mouthwash, pack of 3 x 250 ml",
-       "price": 429,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 61559,
-       "url": "https://www.flipkart.com/listerine-cool-mint-mouthwash-pack-3-250ml-each-coolmint/p/itm533552b53a65d",
-       "image": "photos/p2/mouthwash-listerine-1.jpg",
-       "images": [
-        "photos/p2/mouthwash-listerine-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Volume",
-         "v": "3 x 250 ml"
-        },
-        {
-         "k": "Type",
-         "v": "Antiseptic mouthwash"
-        },
-        {
-         "k": "Alcohol",
-         "v": "Contains alcohol"
-        }
-       ],
-       "proof": "4.5 with 61,559 ratings on the Flipkart listing that carries the price, Rs 429 for three 250 ml bottles",
-       "what": "The original antiseptic mouthwash in three 250 ml bottles. It is a rinse for gums and breath, not a replacement for flossing.",
-       "does": "It kills the bacteria that cause gum inflammation and morning breath, and it reaches between teeth where a brush does not. Used twice a day for thirty seconds it does what the label says.",
-       "beat": "It wins on evidence and on the review base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "tongue-cleaner",
-     "name": "Tongue cleaner",
-     "gate": "A cleaner that reaches the back of the tongue without making you gag, in a pack you can share out.",
-     "picks": [
-      {
-       "brand": "Nurpi",
-       "name": "Copper Tongue Cleaner, pack of 5",
-       "price": 238,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 1013,
-       "url": "https://www.flipkart.com/nurpi-copper-tongue-cleaner/p/itm23bd84a700a37",
-       "image": "photos/p2/tongue-nurpi-1.jpg",
-       "images": [
-        "photos/p2/tongue-nurpi-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Material",
-         "v": "Copper"
-        },
-        {
-         "k": "Pack",
-         "v": "5 cleaners"
-        },
-        {
-         "k": "For",
-         "v": "Adults"
-        }
-       ],
-       "proof": "4.4 with 1,013 ratings on the Flipkart listing that carries the price, Rs 238 for five",
-       "what": "Five plain copper tongue scrapers, the U-shaped kind that sit flat on the tongue and are pulled forward. No handle, no plastic, nothing to come loose.",
-       "does": "The job is mechanical: you draw the edge from the back of the tongue forward two or three times and the coating that causes morning breath comes off on the metal. It takes about ten seconds and it does more for breath than mouthwash does, because mouthwash masks what this removes. Copper is the traditional choice and it rinses clean under a tap.",
-       "beat": "Where it loses is comfort and upkeep. A U-shaped scraper with no handle puts your fingers near your mouth, and anyone with a strong gag reflex will prefer a handled steel scraper. Copper also needs drying after use or it goes dull and green at the edges, which is why this is a five-pack - you use one while the others dry. At Rs 238 for five it is under Rs 50 each, so the cost of owning it is a one-off and then nothing: no refills, no heads, no batteries. Suits a household that will split a pack; if you want one good tool rather than five cheap ones, take a handled steel scraper instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "water-flosser",
-     "name": "Water flosser",
-     "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot.",
-     "picks": [
-      {
-       "brand": "AGARO",
-       "name": "Ultra Dental Flosser, 200 ml, cordless (SKU 33440)",
-       "price": 1779,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 1002,
-       "url": "https://www.flipkart.com/agaro-33440-ultra-oral-irrigator-water-flosser/p/itma7507f4f18abf",
-       "image": "photos/p2/flosser-agaro-33440-1.jpg",
-       "images": [
-        "photos/p2/flosser-agaro-33440-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Tank",
-         "v": "200 ml"
-        },
-        {
-         "k": "Modes",
-         "v": "4"
-        },
-        {
-         "k": "Waterproof",
-         "v": "IPX7"
-        }
-       ],
-       "proof": "4.2 with 1,002 ratings on the Flipkart listing that carries the price, Rs 1,779; SKU 33440 and the 200 ml tank confirmed on the maker's page at agarolifestyle.com",
-       "what": "A cordless water flosser with a 200 ml tank, four cleaning modes and a rechargeable body, SKU 33440.",
-       "does": "It reaches the gaps floss misses and does a full session on one fill, and the IPX7 body can go in the shower.",
-       "beat": "It is the only water flosser on Flipkart with a four-figure review count, 4.2 with 1,002 ratings at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
-       "checked": "2026-12-28"
-      }
-     ]
+      ],
+      "blurb": "4 branches, none answered. Each one states what gets in."
     }
-   ],
-   "blurb": "15 branches, 15 answered. Each one states what gets in."
-  },
-  {
-   "slug": "skincare",
-   "name": "Skincare",
-   "kind": "mainstream",
-   "gate": "One job, named the way you would search for it.",
-   "branches": [
-    {
-     "slug": "salicylic-acid-face-wash",
-     "name": "Salicylic acid face wash",
-     "gate": "A wash that clears oil and dead cells without stripping the skin raw.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "Salicylic Acid + LHA 2% Face Cleanser, 100 ml",
-       "price": 239,
-       "store": "Amazon",
-       "rating": 4.2,
-       "ratings": 30463,
-       "url": "https://www.amazon.in/Minimalist-Regulation-Sulfate-Free-Exfoliation-Combination/dp/B096PJMGPL",
-       "image": "photos/p2/facewash-minimalist-salicylic-1.jpg",
-       "images": [
-        "photos/p2/facewash-minimalist-salicylic-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Actives",
-         "v": "2% salicylic acid, LHA, zinc"
-        },
-        {
-         "k": "Size",
-         "v": "100 ml"
-        },
-        {
-         "k": "For",
-         "v": "Oily and acne-prone skin"
-        },
-        {
-         "k": "Sulphates",
-         "v": "None"
-        }
-       ],
-       "proof": "4.2 with 30,463 ratings on the Amazon listing that carries the price, Rs 239 for 100 ml; the same formula is Rs 349 on Minimalist's own store",
-       "what": "A gel cleanser built around 2% salicylic acid, with LHA and zinc alongside it. Salicylic is oil-soluble, so it gets into the pore lining where a normal face wash cannot, and LHA does the same job more gently at the surface. No sulphates, so it does not foam like a shampoo.",
-       "does": "It is the wash for a face that gets oily by lunchtime and breaks out along the jaw and forehead. Used once a day it keeps the pores clear enough that a serum has less to do, and it does not leave the skin tight the way a soap-based wash does. Two weeks is usually enough to see whether it suits you; if your face stings or flakes, you are using it more often than your skin wants.",
-       "beat": "Where it loses is to a plain gentle cleanser if your skin is dry or reactive - salicylic every day is too much for a face that is not oily - and to a leave-on salicylic serum if the problem is stubborn, since a wash is on your face for thirty seconds and then rinsed away. Cost to own: Rs 239 for 100 ml, about three months at one wash a day, so roughly Rs 950 a year. Suits oily, acne-prone skin; if your skin is dry or you are on a retinoid, take a gentle cleanser instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "gentle-face-wash",
-     "name": "Gentle face wash",
-     "gate": "A wash you can use twice a day without your skin tightening afterwards.",
-     "picks": [
-      {
-       "brand": "CeraVe",
-       "name": "Hydrating Cleanser, 236 ml, for normal to dry skin",
-       "price": 679,
-       "store": "Amazon",
-       "rating": 4.4,
-       "ratings": 36573,
-       "url": "https://www.amazon.in/dp/B07C5R51Q9",
-       "image": "photos/p2/facewash-cerave-hydrating-1.jpg",
-       "images": [
-        "photos/p2/facewash-cerave-hydrating-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Non-foaming cream cleanser"
-        },
-        {
-         "k": "Size",
-         "v": "236 ml pump"
-        },
-        {
-         "k": "Actives",
-         "v": "Ceramides, hyaluronic acid"
-        },
-        {
-         "k": "Fragrance",
-         "v": "None"
-        }
-       ],
-       "proof": "4.4 with 36,573 ratings on the Amazon listing that carries the price, Rs 679 for 236 ml",
-       "what": "A cream cleanser that does not foam, sold in a 236 ml pump. Three ceramides and hyaluronic acid are the ingredients that matter, and there is no fragrance in it at all, which is unusual at this price in India.",
-       "does": "It cleans a dry or treated face without the tight, squeaky feeling a foaming wash leaves, and because it does not strip the barrier, the moisturiser that follows has less work to do. It also takes off sunscreen and light makeup if you massage it in for a few seconds before rinsing, though a heavy sunscreen needs a separate step.",
-       "beat": "Where it loses is oily skin and heavy makeup. A non-foaming cream on a face that produces oil all day can feel like it never quite rinsed off, and anyone who wears long-wear base will want a proper first cleanse before this. It also costs more per millilitre than a pharmacy cleanser: Rs 679 for 236 ml against Rs 200-odd for a 100 ml tube of Cetaphil. Cost to own: about two and a half months at twice a day, so roughly Rs 3,000 a year, which is the real price of a fragrance-free cream cleanser. Suits dry, sensitive or retinoid-treated skin; oily skin should take the salicylic wash above instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "salicylic-acid-serum",
-     "name": "Salicylic acid serum",
-     "gate": "A leave-on acid that keeps pores clear between washes.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "2% Salicylic Acid Face Serum, 10 ml",
-       "price": 249,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 81973,
-       "url": "https://www.flipkart.com/minimalist-2-salicylic-acid-face-serum-men-women-acne-blackheads-open-pores-skincare/p/itm827a1c6f17d2d",
-       "image": "photos/p2/serum-minimalist-salicylic-1.jpg",
-       "images": [
-        "photos/p2/serum-minimalist-salicylic-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Active",
-         "v": "Salicylic acid 2%"
-        },
-        {
-         "k": "Size",
-         "v": "10 ml"
-        },
-        {
-         "k": "Format",
-         "v": "Dropper serum"
-        }
-       ],
-       "proof": "4.2 with 81,973 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
-       "what": "A 2% salicylic acid serum in a 10 ml dropper bottle. Salicylic acid is oil-soluble, so it works inside the pore lining where blackheads and closed bumps actually form, rather than on the surface of the skin.",
-       "does": "It is the strength that does something. Two per cent is the concentration the dermatology literature settles on for over-the-counter use, and the label states the number rather than hiding an acid behind a blend name. It is fragrance-free and thin, so it goes under a moisturiser without pilling, and it is the one serum here aimed at texture and clogs rather than at colour.",
-       "beat": "It wins on honesty and price of entry: a named 2% active, no fragrance, and about Rs 1,300 a year at three drops a night once you count the bottle lasting roughly two months. Where it loses is coverage: it does nothing for pigmentation or old marks, and it makes skin sun-sensitive, so a sunscreen every morning is part of what it costs to own. It is not a spot treatment either - on an inflamed pimple a benzoyl peroxide gel works faster. Suits oily and combination skin with blackheads and closed bumps; dry or already-flaking skin should take the vitamin B5 moisturiser instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "vitamin-c-serum",
-     "name": "Vitamin C serum",
-     "gate": "A stable vitamin C at a strength that brightens without stinging."
-    },
-    {
-     "slug": "niacinamide-serum",
-     "name": "Niacinamide serum",
-     "gate": "Oil control and barrier repair in one bottle."
-    },
-    {
-     "slug": "sunscreen-oily-skin",
-     "name": "Sunscreen for oily skin",
-     "gate": "SPF that does not turn shiny or pill under a shirt collar.",
-     "picks": [
-      {
-       "images": [
-        "photos/p2/sunscreen-reequil-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "SPF",
-         "v": "50"
-        },
-        {
-         "k": "PA rating",
-         "v": "PA++++"
-        },
-        {
-         "k": "Size",
-         "v": "50 g"
-        }
-       ],
-       "brand": "Re'equil",
-       "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
-       "price": 581,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 16492,
-       "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
-       "image": "photos/p2/sunscreen-reequil-1.jpg",
-       "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
-       "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
-       "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
-       "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "oil-free-moisturiser",
-     "name": "Oil-free moisturiser",
-     "gate": "Water-based hydration that sinks in before you leave the bathroom.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "Vitamin B5 10% Oil-Free Moisturiser, 50 g",
-       "price": 349,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 79339,
-       "url": "https://www.flipkart.com/minimalist-vitamin-b5-oil-free-moisturizer/p/itm4d4ace6d0965a",
-       "image": "photos/p2/moist-minimalist-b5-1.jpg",
-       "images": [
-        "photos/p2/moist-minimalist-b5-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Active",
-         "v": "Vitamin B5 (panthenol) 10%"
-        },
-        {
-         "k": "Size",
-         "v": "50 g"
-        },
-        {
-         "k": "Type",
-         "v": "Oil-free gel cream"
-        }
-       ],
-       "proof": "4.3 with 79,339 ratings on the Flipkart listing that carries the price, Rs 349 for 50 g",
-       "what": "A fragrance-free, oil-free moisturiser built on 10% vitamin B5 with zinc and magnesium, in a 50 g tube. Panthenol holds water in the skin and calms redness; the zinc and magnesium are there for oiliness and blemish-prone skin.",
-       "does": "It hydrates without the oily film that makes combination skin break out, and it sits under sunscreen without pilling, which is the test most Indian moisturisers fail in summer. It is also the one thing here that helps the redness left behind after a spot has healed.",
-       "beat": "It wins on texture and on what is not in it: no fragrance, no oils, nothing that feeds a breakout, at roughly Rs 2,000 a year for two months a tube. Where it loses is winter and dry skin - it is not rich enough, and a ceramide cream does more for a barrier that is already damaged. Suits oily, combination and acne-prone skin in heat and humidity; dry or flaking skin should take something with ceramides instead.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "dark-spot-serum",
-     "name": "Dark spot serum",
-     "gate": "An active aimed at pigment left behind by old breakouts.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "Alpha Arbutin 2% Face Serum, 10 ml",
-       "price": 249,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 41696,
-       "url": "https://www.flipkart.com/minimalist-alpha-arbutin-2-face-serum-pigmentation-acne-marks-dark-spots-removal/p/itm087c695ed6fc0",
-       "image": "photos/p2/serum-minimalist-arbutin-1.jpg",
-       "images": [
-        "photos/p2/serum-minimalist-arbutin-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Active",
-         "v": "Alpha arbutin 2%"
-        },
-        {
-         "k": "Size",
-         "v": "10 ml"
-        },
-        {
-         "k": "Format",
-         "v": "Dropper serum"
-        }
-       ],
-       "proof": "4.2 with 41,696 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
-       "what": "A 2% alpha arbutin serum with hyaluronic acid. Alpha arbutin is a tyrosinase inhibitor: it slows the enzyme that makes new pigment instead of bleaching what is already there.",
-       "does": "It is the slow, gentle route to fading melasma and old acne marks, and 2% is the top of the range that is sold without a prescription. It is fragrance-free, it layers under sunscreen without balling up, and it does not thin the skin the way an acid does, so it can be used every night for months.",
-       "beat": "It wins on evidence and on label honesty: a named 2% active with no fragrance or essential oils, at about Rs 1,500 a year at three drops nightly. Where it loses is speed and scope: alpha arbutin takes eight to twelve weeks to show, it will not touch active acne, and it is not in the same league as prescription tretinoin or hydroquinone for melasma. It also only works if a sunscreen goes on every morning - without that the pigment comes straight back. Suits melasma and post-acne marks on settled skin; if the marks are actually blocked pores, the salicylic serum is the right one.",
-       "checked": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "slug": "acne-treatment",
-     "name": "Acne treatment",
-     "gate": "Something that treats the spot, not just the skin around it.",
-     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment."
-    },
-    {
-     "slug": "body-lotion",
-     "name": "Body lotion",
-     "gate": "A lotion for arms and legs that does not need reapplying by evening."
-    },
-    {
-     "slug": "fragrance-free-moisturiser",
-     "name": "Fragrance-free moisturiser",
-     "gate": "No perfume, no essential oil, nothing to react to."
-    }
-   ],
-   "blurb": "11 branches, seven answered. Each one states what gets in."
-  },
-  {
-   "slug": "hair",
-   "name": "Hair",
-   "kind": "mainstream",
-   "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
-   "branches": [
-    {
-     "slug": "shampoo",
-     "name": "Shampoo",
-     "gate": ""
-    },
-    {
-     "slug": "conditioner",
-     "name": "Conditioner",
-     "gate": ""
-    },
-    {
-     "slug": "hair-oil",
-     "name": "Hair oil",
-     "gate": ""
-    },
-    {
-     "slug": "leave-in-serum",
-     "name": "Leave-in serum",
-     "gate": ""
-    },
-    {
-     "slug": "colour",
-     "name": "Colour",
-     "gate": ""
-    },
-    {
-     "slug": "styling",
-     "name": "Styling",
-     "gate": ""
-    },
-    {
-     "slug": "tools",
-     "name": "Tools",
-     "gate": ""
-    }
-   ],
-   "blurb": "7 branches, none answered. Each one states what gets in."
-  },
-  {
-   "slug": "shaving-and-grooming",
-   "name": "Shaving and grooming",
-   "kind": "mainstream",
-   "gate": "A blade or head that shaves close, with replacements you can actually buy.",
-   "branches": [
-    {
-     "slug": "razors-and-blades",
-     "name": "Razors and blades",
-     "gate": ""
-    },
-    {
-     "slug": "trimmers",
-     "name": "Trimmers",
-     "gate": ""
-    },
-    {
-     "slug": "shaving-gel-and-cream",
-     "name": "Shaving gel and cream",
-     "gate": ""
-    },
-    {
-     "slug": "aftercare",
-     "name": "Aftercare",
-     "gate": ""
-    },
-    {
-     "slug": "deodorant",
-     "name": "Deodorant",
-     "gate": ""
-    }
-   ],
-   "blurb": "5 branches, none answered. Each one states what gets in."
-  },
-  {
-   "slug": "body-and-bath",
-   "name": "Body and bath",
-   "kind": "mainstream",
-   "gate": "A formula that suits daily washing, in a size that lasts.",
-   "branches": [
-    {
-     "slug": "body-wash",
-     "name": "Body wash",
-     "gate": ""
-    },
-    {
-     "slug": "body-lotion",
-     "name": "Body lotion",
-     "gate": ""
-    },
-    {
-     "slug": "foot-care",
-     "name": "Foot care",
-     "gate": ""
-    },
-    {
-     "slug": "intimate-wash",
-     "name": "Intimate wash",
-     "gate": ""
-    }
-   ],
-   "blurb": "4 branches, none answered. Each one states what gets in."
-  }
- ]
+  ]
 }
