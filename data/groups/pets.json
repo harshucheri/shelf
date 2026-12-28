@@ -68,7 +68,9 @@
     {
      "slug": "prescription",
      "name": "Prescription",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "Searching for a urinary or prescription cat diet returns supplements and ordinary wet food: a Feli Flow urinary supplement at 4.4 for 171 rupees, Farmina's Vet Life struvite pouch at 3.8 for 178, and Whiskas tuna at 4.5 for 607. A prescription diet is bought on a vet's diagnosis and the pouch states the indication, and nothing here is sold as one, so the branch stays empty rather than carding a supplement as treatment."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
@@ -89,7 +91,9 @@
     {
      "slug": "mats",
      "name": "Mats",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The reusable mats that hold up are Dogifys' at 4.5 for 300 rupees and 4.4 for 489, with Rajking at 4.1 for 173 and Doggifys' other pad at 4.1 for 348. A washable mat is bought on what it does after fifty washes, which no listing shows, so the branch waits for a clean shot and an honest absorbency figure."
     },
     {
      "slug": "elevated",
@@ -124,7 +128,9 @@
     {
      "slug": "hard-crates",
      "name": "Hard crates",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "What comes back for a hard crate is a backpack: Buraq's bubble window at 4.5 for 1,299, YYWOP's hard shell at 1,211 with no count, and Plushmate's plastic carrier at 3.9 for 1,525. A crate that an airline will take is bought on its IATA dimensions, and no listing here prints them."
     },
     {
      "slug": "car-seats",
@@ -136,7 +142,9 @@
     {
      "slug": "travel-bowls",
      "name": "Travel bowls",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "A travel bowl is a 125 to 458 rupee piece of plastic: RXR's double bowl at 4.7 for 125, Pringo's 2-in-1 at 4.3 for 220, Simxen's bottle sipper at 4.2 for 160, and the collapsible silicone bowls at 3.6 to 3.8. Nothing here is a decision worth a card: the bowl either fits the bottle you carry or it does not."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
