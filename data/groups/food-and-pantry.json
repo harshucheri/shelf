@@ -392,25 +392,95 @@
     {
      "slug": "whole",
      "name": "Whole",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "GRANIC FARMS",
+       "name": "Whole Cumin (Jeera), 500 g jar",
+       "price": 239,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1214,
+       "url": "https://www.flipkart.com/granic-farms-whole-cumin-jeera-seed-sabut-jeera-spice-whole/p/itma7b06849b643e",
+       "image": "photos/p2/cumin-granic-1.jpg",
+       "images": [
+        "photos/p2/cumin-granic-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Whole cumin seed"
+        },
+        {
+         "k": "Size",
+         "v": "500 g"
+        },
+        {
+         "k": "Pack",
+         "v": "Jar"
+        }
+       ],
+       "proof": "4.4 with 1,214 ratings on the Flipkart listing that carries the price, Rs 239 for 500 g",
+       "what": "Whole cumin seed in a 500 g jar, the jeera that goes into a tadka and into raita.",
+       "does": "Whole seed keeps its oil until you crush or heat it, which is why it tastes of more than the powder. The jar matters: cumin goes dusty and tasteless in a paper packet within months.",
+       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and the count is only just over the floor, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "ground",
      "name": "Ground",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Tata Sampann",
+       "name": "Coriander Powder (Dhaniya), 200 g",
+       "price": 80,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1012,
+       "url": "https://www.flipkart.com/tata-sampann-dhaniya-coriander-powder/p/itmce54269a55715",
+       "image": "photos/p2/coriander-sampann-1.jpg",
+       "images": [
+        "photos/p2/coriander-sampann-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Ground coriander"
+        },
+        {
+         "k": "Size",
+         "v": "200 g"
+        },
+        {
+         "k": "Claim",
+         "v": "No added colour"
+        }
+       ],
+       "proof": "4.4 with 1,012 ratings on the Flipkart listing that carries the price, Rs 80 for 200 g",
+       "what": "Ground coriander in a 200 g pouch, from Tata's spice line, with no added colour on the label.",
+       "does": "It is the base note of most Indian gravies, and a fresh ground coriander smells citrusy rather than dusty. Buying it in a small pack is the point: ground spice loses its oils within a few months of opening.",
+       "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and the count is barely over the floor. Cost to own: Rs 80 for 200 g, replaced every three to four months, so about Rs 300 a year. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "blends",
      "name": "Blends",
-     "gate": ""
+     "gate": "",
+     "empty": "The blends on Flipkart are sold in small packs and reviewed in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both under the count floor. Nothing clears it, and a blend is the wrong thing to buy on a thin review base anyway - the spice mix is the one place where a bad batch hides behind a brand name."
     },
     {
      "slug": "organic",
      "name": "Organic",
-     "gate": ""
+     "gate": "",
+     "empty": "The organic spices here are all under the count floor: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. Nothing clears both, so the branch stays empty rather than recommending an organic pack nobody has reviewed in numbers."
     }
    ],
-   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "tea-and-coffee",
@@ -421,7 +491,41 @@
     {
      "slug": "leaf-tea",
      "name": "Leaf tea",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Tata Tea",
+       "name": "Gold Tea, 1 kg vacuum pack",
+       "price": 719,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 148514,
+       "url": "https://www.flipkart.com/tata-tea-gold-pouch-black-vacuum-pack/p/itm3e6bb3c8e67c4",
+       "image": "photos/p2/tea-tata-gold-1.jpg",
+       "images": [
+        "photos/p2/tea-tata-gold-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Assam CTC blend"
+        },
+        {
+         "k": "Size",
+         "v": "1 kg"
+        },
+        {
+         "k": "Pack",
+         "v": "Vacuum sealed"
+        }
+       ],
+       "proof": "4.5 with 1,48,514 ratings on the Flipkart listing that carries the price, Rs 719 for 1 kg",
+       "what": "A one-kilo vacuum pack of Tata Tea Gold, the Assam CTC blend most Indian kitchens boil with milk and sugar. The pack carries the leaf grade and the vacuum seal that keeps it from going flat.",
+       "does": "It makes a strong, malty cup that stands up to milk and to boiling, which is the test for an everyday chai tea. The vacuum pack is the part that matters more than the brand: tea loses its aroma to air faster than almost anything else in the kitchen.",
+       "beat": "It wins on the score and on the review base - 4.5 with 1,48,514 ratings is the highest-scoring tea on the site with a real count, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: a kilo is roughly two months in a tea-drinking household, about Rs 4,300 a year. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "green-and-herbal",
@@ -441,10 +545,76 @@
     {
      "slug": "instant",
      "name": "Instant",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "BRU",
+       "name": "New Rich Aroma Instant Coffee, 200 g pouch",
+       "price": 416,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 19489,
+       "url": "https://www.flipkart.com/bru-new-rich-aroma-instant-coffee/p/itm993ae1d0d2dd5",
+       "image": "photos/p2/coffee-bru-1.jpg",
+       "images": [
+        "photos/p2/coffee-bru-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Instant, chicory blend"
+        },
+        {
+         "k": "Size",
+         "v": "200 g"
+        },
+        {
+         "k": "Pack",
+         "v": "Refill pouch"
+        }
+       ],
+       "proof": "4.4 with 19,489 ratings on the Flipkart listing that carries the price, Rs 416 for 200 g",
+       "what": "Instant coffee with a little chicory, in a 200 g refill pouch. The chicory is what makes it taste like the coffee most Indian households grew up with rather than like a freeze-dried powder.",
+       "does": "It dissolves in hot milk without a lump, which is the actual job of instant coffee here, and it holds a strong roasted flavour through milk and sugar. The pouch refills a jar you already own rather than buying another glass one.",
+       "beat": "It wins on taste in milk and on price: 19,489 ratings at 4.4, and about Rs 208 per 100 g against Nescafe's Classic at Rs 484. Where it loses is to a pure coffee with no chicory if you drink it black, where chicory reads as bitter, and to a freeze-dried instant for a cleaner cup. Cost to own: a 200 g pouch is roughly 100 cups, so about Rs 1,500 a year at three cups a day. Suits milk coffee in a household; for black coffee, take the roast and ground below.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Nescafe",
+       "name": "Classic Roast and Ground Coffee, 200 g glass jar",
+       "price": 1217,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1254,
+       "url": "https://www.flipkart.com/nescafe-classic-coffee-imported-roast-ground/p/itmeb2db85bd2d02",
+       "image": "photos/p2/coffee-nescafe-rg-1.jpg",
+       "images": [
+        "photos/p2/coffee-nescafe-rg-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Roast and ground"
+        },
+        {
+         "k": "Size",
+         "v": "200 g"
+        },
+        {
+         "k": "Pack",
+         "v": "Glass jar"
+        }
+       ],
+       "proof": "4.4 with 1,254 ratings on the Flipkart listing that carries the price, Rs 1,217 for 200 g",
+       "what": "Roast and ground coffee in a glass jar - not instant. This is the one you put in a filter, a moka pot or a French press.",
+       "does": "Ground coffee brewed properly tastes of more than instant ever will: the oils survive, and you get the body that a powder cannot hold. Nescafe's imported roast is a dark, chocolatey grind that works with milk in a South Indian filter too.",
+       "beat": "It wins on being real ground coffee at a supermarket price and on the jar, which reseals and keeps the grounds from staling as fast as a bag. Where it loses is that it is pre-ground and dark-roasted - a freshly roasted bean ground at home is better, and for filter coffee the grind needs to be finer than this. Cost to own: 200 g is roughly 25 to 30 cups, so about Rs 4,000 a year at one a day. Suits someone who wants a proper cup without buying a grinder; if you already own one, buy beans instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     }
    ],
-   "blurb": "5 branches, none answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
   }
  ]
 }
