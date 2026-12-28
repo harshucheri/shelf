@@ -227,7 +227,7 @@
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
       <div class="bar-cards">${floorCard}</div>
       <div class="p-section"><h2>What disqualifies a listing</h2><ul class="bar-list">${b.disqualify.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
-      <div class="p-section"><h2>The brand gate</h2><p>${esc(b.brandGate)}</p></div>
+      ${b.photos ? `<div class="p-section"><h2>The photographs</h2><p>${esc(b.photos)}</p></div>` : ''}
       <p class="floor-note">${esc(b.note)}</p>
     </div>`;
   }
