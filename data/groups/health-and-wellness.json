@@ -630,25 +630,161 @@
     {
      "slug": "toothpaste",
      "name": "Toothpaste",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Colgate",
+       "name": "MaxFresh Menthol Peppermint Ice Blue Gel Toothpaste, 600 g",
+       "price": 352,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 161979,
+       "url": "https://www.flipkart.com/colgate-maxfresh-menthol-peppermint-ice-blue-gel-toothpaste/p/itmc37f7846a2078",
+       "image": "photos/p2/toothpaste-colgate-maxfresh-1.jpg",
+       "images": [
+        "photos/p2/toothpaste-colgate-maxfresh-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Fluoride gel paste"
+        },
+        {
+         "k": "Pack",
+         "v": "4 x 150 g"
+        },
+        {
+         "k": "Flavour",
+         "v": "Menthol peppermint"
+        }
+       ],
+       "proof": "4.4 with 1,61,979 ratings on the Flipkart listing that carries the price, Rs 352 for 600 g",
+       "what": "The everyday gel paste most Indian bathrooms already have: fluoride, a strong menthol hit, sold here as four 150 g tubes.",
+       "does": "It cleans and it freshens, and the fluoride is doing the part that matters - the mint is what makes people actually brush for two minutes. As a staple that is the whole job.",
+       "beat": "It wins on cost per gram and on being the paste people finish: 1,61,979 ratings at 4.4 is the largest base of any toothpaste on the site, and 600 g for Rs 352 is under Rs 60 per 100 g. Where it loses is to a sensitivity or gum-care paste if you have either problem - this is a plain fluoride gel with no therapeutic active beyond that - and the gel format is sweeter than a paste. Cost to own: four tubes is roughly a year for one person, so about Rs 350 a year. Suits a household with no specific dental complaint; anyone with sensitivity or bleeding gums should take one of the pastes in Personal care > Dental instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "toothbrushes",
      "name": "Toothbrushes",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Colgate",
+       "name": "Gentle Enamel Ultra Soft Toothbrush, pack of 4",
+       "price": 179,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 31226,
+       "url": "https://www.flipkart.com/colgate-gentle-enamel-ultra-soft-toothbrush/p/itm525a6348fc81e",
+       "image": "photos/p2/brush-colgate-enamel-1.jpg",
+       "images": [
+        "photos/p2/brush-colgate-enamel-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Bristles",
+         "v": "Ultra soft"
+        },
+        {
+         "k": "Pack",
+         "v": "4 brushes"
+        },
+        {
+         "k": "Type",
+         "v": "Manual"
+        }
+       ],
+       "proof": "4.5 with 31,226 ratings on the Flipkart listing that carries the price, Rs 179 for four brushes",
+       "what": "Four manual toothbrushes with ultra-soft bristles, aimed at enamel that has already been worn by hard brushing or acid.",
+       "does": "Soft bristles are the single most under-bought thing in oral care: most people brush too hard with a medium brush and wear a groove at the gum line. This is the cheap correction, and at Rs 45 a brush it is also the one you can replace every three months without thinking about it.",
+       "beat": "It wins on the score and on price: 4.5 with 31,226 ratings, the best-rated brush in the branch, at under Rs 50 a brush. Where it loses is cleaning power against a firmer brush if you have heavy plaque and healthy gums, and against an electric brush for anyone who will not brush for two minutes by hand. Cost to own: about Rs 180 a year for the recommended four changes. Suits anyone with sensitive teeth, receding gums or a habit of brushing hard; a heavy plaque builder with healthy gums should take a medium brush instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "mouthwash",
      "name": "Mouthwash",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Listerine",
+       "name": "Cool Mint Mouthwash, pack of 3 x 250 ml",
+       "price": 429,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 61559,
+       "url": "https://www.flipkart.com/listerine-cool-mint-mouthwash-pack-3-250ml-each-coolmint/p/itm533552b53a65d",
+       "image": "photos/p2/mouthwash-listerine-1.jpg",
+       "images": [
+        "photos/p2/mouthwash-listerine-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Volume",
+         "v": "3 x 250 ml"
+        },
+        {
+         "k": "Type",
+         "v": "Antiseptic mouthwash"
+        },
+        {
+         "k": "Alcohol",
+         "v": "Contains alcohol"
+        }
+       ],
+       "proof": "4.5 with 61,559 ratings on the Flipkart listing that carries the price, Rs 429 for three 250 ml bottles",
+       "what": "The original antiseptic mouthwash in three 250 ml bottles. It is a rinse for gums and breath, not a replacement for flossing.",
+       "does": "It kills the bacteria that cause gum inflammation and morning breath, and it reaches between teeth where a brush does not. Used twice a day for thirty seconds it does what the label says.",
+       "beat": "It wins on evidence and on the review base: 61,559 ratings at 4.5, and the antiseptic formula is the one with the clinical history behind it. Where it loses is on alcohol - it stings, it dries the mouth with heavy use, and children should not use it - and a fluoride rinse is the better choice if cavities rather than gums are your problem. Cost to own: about Rs 430 for three bottles, which is roughly three months at twice a day, so about Rs 1,700 a year. Suits an adult with bleeding gums or persistent bad breath; anyone with a dry mouth or sensitive gums should take an alcohol-free rinse instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "floss",
      "name": "Floss",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "ICPA",
+       "name": "Younifloss Dental Floss, pack of 2",
+       "price": 247,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 5307,
+       "url": "https://www.flipkart.com/icpa-younifloss/p/itmb681618e72d29",
+       "image": "photos/p2/floss-icpa-1.jpg",
+       "images": [
+        "photos/p2/floss-icpa-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Waxed floss"
+        },
+        {
+         "k": "Pack",
+         "v": "2 dispensers"
+        },
+        {
+         "k": "Use",
+         "v": "Between teeth"
+        }
+       ],
+       "proof": "4.3 with 5,307 ratings on the Flipkart listing that carries the price, Rs 247 for two dispensers",
+       "what": "Waxed dental floss on a dispenser, two packs. The unglamorous thing that actually removes what a brush leaves between teeth.",
+       "does": "It cleans the two surfaces of each tooth a brush cannot reach, which is where most cavities and gum disease start. Waxed floss slides between tight contacts without shredding.",
+       "beat": "It wins on the only measure that matters here - it is the highest-rated floss on the site with a real review base, 5,307 ratings at 4.3, and it comes as two dispensers so one can live in a bag. Where it loses is to floss picks if you have limited dexterity or a child, and to a water flosser if you have braces or a bridge, where floss cannot get under the wire. Cost to own: two dispensers is roughly six months at once a day, so about Rs 500 a year. Suits anyone with normal teeth and the patience for it; for braces or a bridge, the AGARO water flosser in Personal care > Dental does the job this cannot.",
+       "checked": "2026-12-28"
+      }
+     ]
     }
    ],
-   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
   }
  ]
 }
