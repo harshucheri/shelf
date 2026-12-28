@@ -129,7 +129,7 @@
      "name": "Android",
      "gate": "",
      "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Galaxy Tab A9+ is rated 4.5 from 42,203 ratings, the Tab S9 FE+ 4.6 from 28,803 and the Tab S9 FE 4.6 from 5,004. The A9+ is the value answer, the S9 FE+ the better screen; both are waiting on clean frames and prices."
+     "empty": "The Galaxy Tab A9+ is rated 4.5 from 42,203 ratings on the Flipkart listing that carries the Rs 15,950 price, and that listing is the 4 GB / 64 GB Silver. The S9 FE+ is 4.6 from 28,803 and the S9 FE 4.6 from 5,004. The clean frames I can reach from Croma are the 8 GB / 128 GB in Gray, which is a different configuration and colour, so they are not used. The frame wanted is a white-ground cut-out of the 4 GB / 64 GB Silver Tab A9+."
     },
     {
      "slug": "with-keyboard",
@@ -138,7 +138,7 @@
      "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own."
     }
    ],
-   "blurb": "3 branches, one answered. The iPad branch carries a pick; Android has a model waiting on its frame."
+   "blurb": "3 branches, one answered. The iPad carries a pick; the Android tablet is waiting on a frame of the exact configuration."
   },
   {
    "slug": "tvs",
@@ -197,8 +197,44 @@
      "slug": "action",
      "name": "Action",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The GoPro Hero 10 is rated 4.3 from 2,261 ratings at Rs 14,990 and the HERO12 4.4 from 1,277 at Rs 27,990. The Hero 10 is the value answer; both are waiting on clean frames of the exact model."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/cam-gopro-hero10-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Video",
+         "v": "5.3K60, 4K120"
+        },
+        {
+         "k": "Stabilisation",
+         "v": "HyperSmooth 4.0"
+        },
+        {
+         "k": "Waterproof",
+         "v": "10 m without a case"
+        },
+        {
+         "k": "Screens",
+         "v": "Front and rear touch"
+        }
+       ],
+       "brand": "GoPro",
+       "name": "HERO10 Black",
+       "price": 14990,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 2261,
+       "url": "https://www.flipkart.com/gopro-hero-10-waterproof-front-lcd-touch-rear-screens-5-3k60-ultra-hd-video-1080p-live-streaming-webcam-stabilization-sports-action-camera/p/itm5f1f138a6cc3e",
+       "image": "photos/p5/cam-gopro-hero10-1.jpg",
+       "proof": "5.3K60 and 4K120 video, 23 MP photos, HyperSmooth 4.0, waterproof to 10 m without a housing, front and rear screens. Compared at Flipkart (4.3 from 2,261 ratings, Rs 14,990), with the frame from Croma's listing of the same HERO10 Black.",
+       "what": "A palm-sized action camera with a front screen, 5.3K video, HyperSmooth stabilisation and a body that is waterproof to ten metres without a case.",
+       "does": "It is the camera you strap to something and forget about: the stabilisation is good enough that handheld footage from a bicycle or a helmet looks like it came off a gimbal, the front screen lets you frame yourself for a talk-to-camera clip, and it survives being dropped in a pool without a housing. 4.3 from 2,261 ratings at Rs 14,990 is the value point in this branch - the HERO12 does the same job for Rs 27,990.",
+       "beat": "Where it loses: battery life is about an hour at 4K, so two spare cells are part of the cost rather than an accessory; low light is poor next to a phone, and the lens is fixed unless you buy the Max Lens Mod. Cost to own is the mounts and batteries - budget two to three thousand rupees on top of the camera. It suits riding, swimming, travel and anything where a phone would get wet or broken; if you shoot mostly in daylight and want the newer sensor and HDR, the HERO12 is the step up.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "lenses",
@@ -207,7 +243,7 @@
      "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on."
     }
    ],
-   "blurb": "4 branches, none answered yet. Mirrorless and action both have a model worth a card."
+   "blurb": "4 branches, one answered. The action camera carries a pick; mirrorless has a model waiting on its frame."
   },
   {
    "slug": "wearables",
