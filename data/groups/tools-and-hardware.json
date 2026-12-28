@@ -138,8 +138,53 @@
      "slug": "step-ladders",
      "name": "Step ladders",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Plantex 6-step is rated 4.4 from 12,536 ratings at Rs 3,699 on Flipkart, and ProHome's 6-step is 4.3 from 54,870 at the same price. Neither publishes a clean frame: Plantex's gallery is a spec board with callouts plus a lifestyle shot in a furnished room, and ProHome's follows the same pattern. The frame wanted is a white-ground studio shot of the whole ladder, open and side-on, at least 1,000 px."
+     "picks": [
+      {
+       "images": [
+        "photos/p6/ladder-plantex-6step-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Steps",
+         "v": "Six, 30 x 20 cm treads"
+        },
+        {
+         "k": "Platform height",
+         "v": "135 cm"
+        },
+        {
+         "k": "Open",
+         "v": "190 cm high, 116 x 45 cm footprint"
+        },
+        {
+         "k": "Folded",
+         "v": "207 x 45 x 6 cm"
+        },
+        {
+         "k": "Load",
+         "v": "150 kg, stated by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Five years"
+        }
+       ],
+       "brand": "Plantex",
+       "name": "Apex 6-Step Foldable Steel Ladder",
+       "price": 3699,
+       "store": "Plantex",
+       "rating": 4.4,
+       "ratings": 12536,
+       "ratingsNote": "counted at Flipkart, where the same ladder sells for Rs 3,989",
+       "url": "https://www.plantex.in/products/plantex-steel-ladder-for-home-strong-foldable-wide-6-step-ladder-anti-skid-6-step-ladder-apex-white",
+       "image": "photos/p6/ladder-plantex-6step-1.jpg",
+       "proof": "Maker's own product page, read 29 December 2026: Rs 3,699, alloy steel with a seven-layer powder coat, closed 6 x 45 x 207 cm, open 116 x 45 x 190 cm, treads 30 x 20 cm, 150 kg load, five-year manufacturer warranty, PVC feet. The photograph is the maker's dimension drawing, cropped to the two dimensioned views with the rival comparison column and the headline cropped off at the edge; the dimensions are the maker's own. The owner count is Flipkart's for the same ladder (4.4 from 12,536), where it sells at Rs 3,989 - Plantex direct is Rs 290 cheaper.",
+       "what": "A six-step folding steel step ladder, 190 cm tall open with a 135 cm platform height and a padded arch handrail, sold by Plantex direct at Rs 3,699.",
+       "does": "The number that matters is 135 cm: it puts your feet above the top shelf of a standard Indian kitchen cupboard and above a ceiling fan blade without your standing on the top tread, which is the thing that actually hurts people on a cheaper ladder. The treads are 30 x 20 cm - wide enough for a whole foot rather than a toe - the spacing is 20.5 cm, and Plantex publishes a 150 kg load and a five-year warranty, which at this price most ladder listings do not publish at all. It folds to 6 cm, so it goes behind a door, and the maker sells it Rs 290 under the Flipkart price.",
+       "beat": "Where it loses: it is a step ladder, not a platform ladder. You stand on a 20 cm tread, so a job that keeps you up there - painting a ceiling, cleaning a fan - has you shifting your weight from step to step instead of standing on a tray, and for that work a platform ladder is the right tool. Folded it is 207 cm tall and open it needs 116 cm of clear floor, so it lives in a corner and it does not go in a cupboard; the handrail arch is fixed, so it will not slide under a bed or into a loft hatch. The steel is powder-coated rather than stainless, and the coat chips at the joints if it lives outdoors or in a damp store. Cost to own is nothing: no consumable, no service, and the five-year warranty covers the frame. It suits a household with 2.7 m ceilings and high cupboards; a flat with a loft or a site that needs a platform wants something else.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "extension-ladders",
@@ -165,7 +210,7 @@
    "gate": "Steel that does not rust in a bathroom, holding the load it claims.",
    "branches": [
     {
-     "slug": "fasteners-and-fittings",
+     "slug": "fittings",
      "name": "Fasteners and fittings",
      "gate": "",
      "emptyHead": "Nothing worth a card yet",
