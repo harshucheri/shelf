@@ -2995,10 +2995,40 @@
        "slug": "ovens",
        "name": "Ovens",
        "gate": "Even heat across the cavity, with a capacity that fits your trays.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/otg-agaro-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "30 litres"
+         },
+         {
+          "k": "Power",
+          "v": "1500 W"
+         },
+         {
+          "k": "Modes",
+          "v": "6, plus rotisserie"
+         }
+        ],
+        "brand": "AGARO",
+        "name": "Marvel 30 L OTG 33393",
+        "price": 4999,
+        "store": "Flipkart",
+        "rating": 4.3,
+        "ratings": 1548,
+        "url": "https://www.flipkart.com/agaro-30-litre-motorised-rotisserie-oven-toaster-grill-otg-33393-black/p/itm42ef525cce410",
+        "image": "photos/p2/otg-agaro-1.jpg",
+        "proof": "30-litre cavity, 1500 W, six heating modes, motorised rotisserie rod, adjustable thermostat with auto shut-off and a ready bell",
+        "what": "A 30-litre oven toaster grill with six heating modes, a fan behind the element and a motorised rotisserie rod.",
+        "does": "It bakes a nine-inch cake or a tray of muffins without you standing over it, roasts a whole chicken on the turning rod, and takes a standard baking tray, which the small toaster ovens will not.",
+        "beat": "The cheap toaster ovens are 9 to 20 litres with one element and no fan, so a cake browns on top while the middle stays raw. This one has the 30-litre cavity, six modes and the fan, and the motorised rod. It is verified on the listing's buyers rather than an owner review: 1,548 ratings at 4.3, and the complaint that repeats is that the body and the glass door run very hot in use, so give it room."
+       }
       }
      ],
-     "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
+     "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "storage-and-bottles",
