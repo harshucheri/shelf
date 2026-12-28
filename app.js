@@ -220,8 +220,11 @@
           <span class="alt-line">${other.price ? esc(inr(other.price)) + ' · ' : ''}${esc(other.store || '')}${other.rating ? ' · ' + esc(other.rating.toFixed(1)) + ' with ' + esc(count(other.ratings)) + ' ratings' : ''}</span>
         </a></div>` : ''}
       <div class="p-section"><h2>What it had to prove</h2>
+        <p class="prove-label">Had to clear</p>
         <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
-        ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
+        ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
+      </div>
+      <div class="p-section bar-block">
         <p class="floor-note">Bar for this category: above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
       </div>

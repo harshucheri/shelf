@@ -184,6 +184,9 @@ ul { margin: 0; padding-left: 18px; }
 .cat-lede { padding-top: 14px; max-width: 52ch; color: var(--ink-2); font-size: 15.5px; text-wrap: pretty; }
 .cat-meta { display: flex; gap: 18px; padding-top: 16px; flex-wrap: wrap; }
 .cat-meta span { font: 500 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.prove-label { margin-top: 14px; font: 600 9.5px/1 var(--sans); letter-spacing: .15em; text-transform: uppercase; color: var(--brass); }
+.prove-label:first-of-type { margin-top: 4px; }
+.bar-block { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
 .checked-line { margin-top: 10px; font-size: 12px; color: var(--ink-3); }
 .floor-note {
   margin-top: 16px; padding: 12px 14px; border-radius: 12px;
