@@ -2834,7 +2834,37 @@
        "slug": "mixer-grinders",
        "name": "Mixer grinders",
        "gate": "A motor with real wattage for Indian grinding, and a warranty on the motor.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/mixer-bosch-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Motor",
+          "v": "1000 W, copper winding"
+         },
+         {
+          "k": "Jars",
+          "v": "4"
+         },
+         {
+          "k": "Warranty",
+          "v": "2 years, 5 on the motor"
+         }
+        ],
+        "brand": "Bosch",
+        "name": "TrueMixx Pro 1000 W MGM8842MIN",
+        "price": 5799,
+        "store": "Flipkart",
+        "rating": 4.5,
+        "ratings": 30496,
+        "url": "https://www.flipkart.com/bosch-truemixx-pro-mgm8842min-1000-w-mixer-grinder-4-jars-black-steel/p/itmc7152d12b913e",
+        "image": "photos/p2/mixer-bosch-1.jpg",
+        "proof": "1000 W copper-wound motor with overload cut-off, four jars including a 1.5 L wet jar and a juicer, lid locks on every jar, pounding blade, 2-year warranty and 5 years on the motor",
+        "what": "A 1000-watt mixer grinder with four jars, lids that lock themselves down, and a blunt pounding blade for dry spices.",
+        "does": "It grinds idli-dosa batter smooth in under a minute without warming it, and it will powder a jar of whole spices while you get on with something else, because the lids hold without a hand on them.",
+        "beat": "The cheaper grinders run smaller motors. This one is 1000 watts of copper winding with an overload cut-off, and a review that tested it with a tachometer and a decibel meter found the wet grinding better than most and the service a doorstep pickup. Know that it is loud, 95 to 100 dB in that test, and the chutney jar leaves coarse bits, so grind small quantities in the big jar."
+       }
       },
       {
        "slug": "air-fryers",
@@ -2924,7 +2954,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
+     "blurb": "5 branches, three answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "storage-and-bottles",
