@@ -96,11 +96,11 @@
          },
          {
           "k": "Feel",
-          "v": "Medium"
+          "v": "Medium-firm"
          },
          {
-          "k": "Cover",
-          "v": "Bamboo fabric"
+          "k": "Warranty",
+          "v": "1 year"
          }
         ],
         "brand": "SleepyCat",
@@ -112,9 +112,9 @@
         "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
         "image": "photos/pillow-foam.jpg",
         "proof": "Memory foam, medium feel, perforated for airflow, bamboo fabric cover",
-        "what": "One medium-height memory foam pillow with a bamboo fabric cover.",
-        "does": "It holds its height all night, so your neck stays level instead of sinking by morning.",
-        "beat": "It beat the cheaper foam pillows because the core is perforated to let heat out, the one thing budget memory foam gets wrong."
+        "what": "One medium-firm memory foam pillow, 4 to 5 inches high, with a zip-off bamboo fabric cover.",
+        "does": "It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.",
+        "beat": "It beat the cheaper foam pillows because the core is perforated so heat escapes and the cover comes off for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead."
        }
       },
       {
@@ -207,12 +207,12 @@
           "v": "AirGen memory foam"
          },
          {
-          "k": "Feel",
-          "v": "Medium"
+          "k": "Base",
+          "v": "High-density foam"
          },
          {
-          "k": "Profile",
-          "v": "Foam over support base"
+          "k": "Warranty",
+          "v": "10 years"
          }
         ],
         "brand": "SleepyCat",
@@ -224,9 +224,9 @@
         "url": "https://sleepycat.in/products/original-mattress",
         "image": "photos/mattress-foam.jpg",
         "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
-        "what": "A medium-feel foam mattress: memory foam over a support base.",
-        "does": "It takes the weight off your shoulder and hip without letting you sink to the floor, with a 100-night trial.",
-        "beat": "It beat the cheaper foam mattresses on support, not on price: the memory foam sits on a support base that holds your hips up, and you get 100 nights to send it back if your back disagrees."
+        "what": "A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.",
+        "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
+        "beat": "It beat the cheaper foam mattresses on support, and one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor."
        },
        "more": [
         {
@@ -246,15 +246,15 @@
         "specs": [
          {
           "k": "Build",
-          "v": "Latex over AirGen foam"
+          "v": "Pinhole latex over memory foam"
          },
          {
           "k": "Feel",
           "v": "Firm"
          },
          {
-          "k": "Zones",
-          "v": "5-zone support"
+          "k": "Warranty",
+          "v": "10 years"
          }
         ],
         "brand": "SleepyCat",
@@ -266,9 +266,9 @@
         "url": "https://sleepycat.in/products/latex-mattress",
         "image": "photos/mattress-latex-v2.jpg",
         "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
-        "what": "A firm mattress with a real latex layer over memory foam.",
-        "does": "Latex pushes back, so you turn over easily and sleep cooler than on foam alone.",
-        "beat": "It beat the all-latex mattresses by keeping a foam layer under the latex, which softens the landing without losing the bounce."
+        "what": "A firm 6-inch mattress with a perforated natural latex layer over memory foam and a five-zone support base.",
+        "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
+        "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch."
        }
       },
       {
@@ -2382,9 +2382,9 @@
         "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
         "image": "photos/honey-manuka.jpg",
         "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
-        "what": "Raw Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
-        "does": "That grade is the first with real antibacterial activity, so a teaspoon does the job you bought it for.",
-        "beat": "It beat the other Manuka jars on proof: the UMF and MGO numbers are printed on the jar, and 8,038 buyers rate it 4.8."
+        "what": "Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
+        "does": "That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.",
+        "beat": "It beat the other Manuka jars on proof rather than price: the grade is on the label and 8,038 buyers rate it 4.8. Know that the 250 g jar is small, so take the 500 g if you use it daily."
        },
        "alt": {
         "brand": "Comvita",
