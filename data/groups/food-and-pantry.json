@@ -229,17 +229,151 @@
     {
      "slug": "whole",
      "name": "Whole",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Happilo",
+       "name": "Essentials Californian Almonds, 1 kg",
+       "price": 1092,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 210683,
+       "url": "https://www.flipkart.com/happilo-essentials-californian-popular-almonds/p/itm8844571a9deca",
+       "image": "photos/p2/almond-happilo-1.jpg",
+       "images": [
+        "photos/p2/almond-happilo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Origin",
+         "v": "California"
+        },
+        {
+         "k": "Size",
+         "v": "1 kg"
+        },
+        {
+         "k": "Pack",
+         "v": "Resealable pouch"
+        }
+       ],
+       "proof": "4.3 with 2,10,683 ratings on the Flipkart listing that carries the price, Rs 1,092 for 1 kg",
+       "what": "A one-kilo resealable pouch of raw Californian almonds. Nothing is done to them: no roasting, no salt, no oil.",
+       "does": "It is the cheapest reliable way to keep almonds in the house, and the resealable pouch is what keeps them from going soft - almonds are mostly fat, and fat goes rancid once air gets in. A kilo at this price is about Rs 109 per 100 g.",
+       "beat": "It wins on turnover and price: 2,10,683 ratings at 4.3, the largest base of any nut on the site, which matters for a product where freshness is the whole quality question - a fast-moving pouch is a fresher pouch. Where it loses is to Farmley if you care about the sourcing story, and to a local dry-fruit shop where you can smell the batch before buying. Cost to own: a kilo is roughly two months at a handful a day, about Rs 6,500 a year, and there is nothing else to buy. Suits a household that eats almonds daily; if you buy slowly, take a 500 g pack so the last handful is still crisp.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Farmley",
+       "name": "Popular California Almonds, 1 kg",
+       "price": 1199,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 106307,
+       "url": "https://www.flipkart.com/farmley-popular-california-almonds/p/itmad17a0f8c1581",
+       "image": "photos/p2/almond-farmley-1.jpg",
+       "images": [
+        "photos/p2/almond-farmley-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Origin",
+         "v": "California"
+        },
+        {
+         "k": "Size",
+         "v": "1 kg"
+        },
+        {
+         "k": "Pack",
+         "v": "Resealable pouch"
+        }
+       ],
+       "proof": "4.2 with 1,06,307 ratings on the Flipkart listing that carries the price, Rs 1,199 for 1 kg",
+       "what": "Raw Californian almonds in a one-kilo pouch, from a brand that sells nuts and nothing else.",
+       "does": "The same nut as the Happilo pouch: raw, whole, unsalted. It is here because the two are close enough that the choice comes down to the pack date on the bag you are sent, not to the brand.",
+       "beat": "It wins on being a specialist - Farmley's whole business is nuts and dried fruit, and the pack states its sourcing - and at Rs 1,199 it is close enough in price to the leader that freshness decides. Where it loses is exactly that: Rs 107 more per kilo and a smaller review base, so if you are buying blind the volume of the Happilo pouch is the safer bet. Cost to own is the same, roughly Rs 6,500 a year at a handful a day. Suits someone who buys from a brand they can ask about; otherwise take the Happilo.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "roasted-and-salted",
      "name": "Roasted and salted",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Wonderland Foods",
+       "name": "Roasted and Salted Jumbo Pistachios, 500 g jar",
+       "price": 1409,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 46828,
+       "url": "https://www.flipkart.com/wonderland-foods-roasted-salted-jumbo-size-pistachios/p/itm31dfa26445cb4",
+       "image": "photos/p2/pista-wonderland-1.jpg",
+       "images": [
+        "photos/p2/pista-wonderland-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Roasted and salted"
+        },
+        {
+         "k": "Size",
+         "v": "500 g"
+        },
+        {
+         "k": "Grade",
+         "v": "Jumbo"
+        }
+       ],
+       "proof": "4.2 with 46,828 ratings on the Flipkart listing that carries the price, Rs 1,409 for 500 g",
+       "what": "Jumbo pistachios, roasted and salted, in a clear 500 g jar. The jumbo grade is the large shell - more nut per crack.",
+       "does": "The roasting is what you are buying: a pistachio roasted in oil and salted tastes of more than a raw one, and the jar keeps them crisp in a way a pouch does not. Jumbo grade also means fewer closed shells in the handful.",
+       "beat": "It wins on the jar and on grade - a clear jar with a lid that reseals is the right container for a nut you eat a few of at a time, and jumbo pistachios are the ones worth paying for. Where it loses is salt: roasted and salted means you cannot control it, and for anyone watching sodium the raw pistachio is the better buy. Cost to own: Rs 1,409 for 500 g is about Rs 282 per 100 g, and a jar lasts a month or two depending on the household. Suits a household that eats nuts as a snack; for cooking or for a low-salt diet, buy raw.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "seeds",
      "name": "Seeds",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Farmley",
+       "name": "Premium Chia Seeds, 200 g",
+       "price": 139,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 77211,
+       "url": "https://www.flipkart.com/farmley-premium-chia-seeds/p/itmf9c08ba8e1b0f",
+       "image": "photos/p2/chia-farmley-1.jpg",
+       "images": [
+        "photos/p2/chia-farmley-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Chia seeds"
+        },
+        {
+         "k": "Size",
+         "v": "200 g"
+        },
+        {
+         "k": "Use",
+         "v": "Soaked, in curd or water"
+        }
+       ],
+       "proof": "4.4 with 77,211 ratings on the Flipkart listing that carries the price, Rs 139 for 200 g",
+       "what": "Raw chia seeds in a 200 g pouch. Chia is the seed that gels: soaked in water or curd it swells into a soft pudding, which is why it works as a fibre supplement people will actually swallow.",
+       "does": "Two tablespoons carry around 8 g of fibre and 4 g of omega-3 plant fat, and the gel keeps you full - the useful part for anyone trying to eat less at the next meal. It needs no cooking.",
+       "beat": "It wins on score and on price per gram: 4.4 with 77,211 ratings, the best-rated seed here, at about Rs 70 per 100 g. Where it loses is to a mixed-seed blend if you want variety, and to flax if you want lignans - chia's fibre is mostly insoluble, which some stomachs handle badly at first. Cost to own: 200 g is roughly a month at two tablespoons a day, about Rs 1,700 a year. Suits anyone adding fibre to a diet; start with one tablespoon and build up, or it will bloat you.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "trail-mixes",
@@ -247,7 +381,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, three answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "spices-and-masalas",
