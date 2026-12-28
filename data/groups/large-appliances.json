@@ -11,28 +11,28 @@
      "slug": "single-door",
      "name": "Single door",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Haier 190 L direct cool 4 star is rated 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price, but no clean photograph of the unit is published anywhere I can read: every Flipkart frame is a printed board, Haier's own image host refuses requests from this environment, and Croma returns nothing for the model. The frame wanted is the maker's plain white-ground front-on studio shot of the whole unit, at least 1000 px on the long edge, no board and no badge."
     },
     {
      "slug": "double-door",
      "name": "Double door",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Samsung 256 L frost-free convertible is rated 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 33,490 price, but it publishes no clean photograph. Samsung's own gallery for this model is rendered on a black ground, which cannot go on a white card without painting the background out, and every Flipkart frame is a printed board. Know that the 256 L and the 236 L convertible share the same 4.4 / 47,619: so 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px, from Samsung's page or Croma's studio set."
     },
     {
      "slug": "side-by-side",
      "name": "Side-by-side",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Voltas Beko 472 L INOX side-by-side is rated 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
     {
      "slug": "convertible",
      "name": "Convertible",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The Samsung 236 L frost-free convertible is rated 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price, but it publishes no clean photograph. Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
     }
    ],
@@ -313,7 +313,7 @@
        "why": "4.4 from 3,333 ratings at Rs 8,250: Samsung's frames are black-ground renders"
       }
      ],
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "Two solo microwaves are worth a card - LG's 20 L at 4.3 from 14,096 ratings and Samsung's 23 L at 4.4 from 3,333 - and both are worth a card. Neither publishes a frame that can go on a white card: Samsung's gallery for this model is a black-ground render, and LG's product page for MS2043BP could not be reached for a studio shot. The frame wanted is the maker's white-ground front-on shot of the unit at 1000 px or more."
     },
     {
@@ -330,7 +330,7 @@
        "why": "4.4 from 4,255 ratings at Rs 12,990: no clean frame found"
       }
      ],
-     "emptyHead": "Clears the numbers, no clean photograph yet",
+     "emptyHead": "Waiting on a clean photograph",
      "empty": "The grill branch has two models that are worth a card - Samsung's 23 L at 4.3 from 2,754 ratings and LG's 21 L tandoor at 4.4 from 4,255 - but neither has a usable photograph. Samsung renders its microwaves on a black ground, which cannot go on a white card without painting the background out. The frame wanted is a white-ground front-on studio shot of either unit at 1000 px or more."
     },
     {

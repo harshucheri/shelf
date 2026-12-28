@@ -29,8 +29,6 @@
     return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
-  const floors = () => DATA.bar.floor;
-  const barLine = () => `Clears the floor first: above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced. Among those, the best product wins on what it is made of, how it performs and how long it lasts.`;
 
   function setFoot() {
     const live = allCats().filter(isLive);
@@ -135,7 +133,6 @@
     const c = catBySlug(s);
     if (!c) return notFound();
     renderRail(c); renderChips(c);
-    const f = floors();
     const answered = picksOf(c).length;
     const pickTotal = c.branches.reduce((n, b) => n + listPicks(b).length, 0);
     const rows = c.branches.map((b, i) => {
@@ -144,7 +141,7 @@
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
           ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
-          ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Nothing clears the bar yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
+          ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Nothing worth a card yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
         </article>`;
       }
       const cards = listPicks(b).map((p, k) => {
@@ -194,7 +191,6 @@
     renderRail(c); renderChips(c);
     const p = pl[idx];
     const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
-    const f = floors();
     const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const photoNote = (p.images || []).length < 3
       ? `<p class="photo-note">${(p.images || []).length === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
@@ -240,22 +236,6 @@
         <a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>
     </div>`;
     wireGallery(view);
-  }
-
-  /* ---------- the bar ---------- */
-  function barPage() {
-    renderRail(null); renderChips(null);
-    const b = DATA.bar;
-    const floorCard = `<div class="bar-card"><span class="label">The reviews filter, first</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>with ${count(b.floor.count)}+ ratings on the listing that carries the price</small></div><p>This gate is absolute and it comes first. A product under it does not go in however good it looks on paper, and a count borrowed from another size, colour or pack never counts. A product at exactly 4.2, or at 980 ratings, is out.</p></div>`;
-    const checkCard = `<div class="bar-card"><span class="label">Then quality</span><div class="bar-figure">the best of those<small>materials, performance, how long it lasts, what it costs to run</small></div><p>Among the products that clear the filter, the pick is the best one, whether that is a Rs 300 jar or a Rs 40,000 machine. Price never decides, and nothing wins on reviews alone. Where the evidence rests on a published test rather than buyers, the row says so.</p></div>`;
-    view.innerHTML = `<div class="page fade narrow">
-      <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
-      <div class="bar-cards">${floorCard}${checkCard}</div>
-      ${b.popular ? `<div class="p-section"><h2>The pick, after the numbers</h2><p>${esc(b.popular)}</p></div>` : ''}
-      <div class="p-section"><h2>What disqualifies a listing</h2><ul class="bar-list">${b.disqualify.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
-      ${b.photos ? `<div class="p-section"><h2>The photographs</h2><p>${esc(b.photos)}</p></div>` : ''}
-      <p class="floor-note">${esc(b.note)}</p>
-    </div>`;
   }
 
   function notFound() {
