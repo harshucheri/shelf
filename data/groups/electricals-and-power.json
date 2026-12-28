@@ -1,0 +1,101 @@
+{
+ "name": "Electricals and power",
+ "categories": [
+  {
+   "slug": "extension-boards",
+   "name": "Extension boards",
+   "kind": "mainstream",
+   "gate": "A board that takes the load you plug in, with a switch that actually cuts power.",
+   "branches": [
+    {
+     "slug": "with-surge-protection",
+     "name": "With surge protection",
+     "gate": ""
+    },
+    {
+     "slug": "plain",
+     "name": "Plain",
+     "gate": ""
+    },
+    {
+     "slug": "with-usb",
+     "name": "With USB",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "stabilisers-and-inverters",
+   "name": "Stabilisers and inverters",
+   "kind": "mainstream",
+   "gate": "Enough load for what you run, holding voltage through an Indian supply.",
+   "branches": [
+    {
+     "slug": "for-ac",
+     "name": "For AC",
+     "gate": ""
+    },
+    {
+     "slug": "for-fridge",
+     "name": "For fridge",
+     "gate": ""
+    },
+    {
+     "slug": "inverters",
+     "name": "Inverters",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "switches-and-wiring",
+   "name": "Switches and wiring",
+   "kind": "mainstream",
+   "gate": "Copper that carries the current, rated for the circuit.",
+   "branches": [
+    {
+     "slug": "modular-switches",
+     "name": "Modular switches",
+     "gate": ""
+    },
+    {
+     "slug": "wire",
+     "name": "Wire",
+     "gate": ""
+    },
+    {
+     "slug": "mcbs",
+     "name": "MCBs",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "batteries",
+   "name": "Batteries",
+   "kind": "mainstream",
+   "gate": "Capacity that holds after a year, from a brand that rates it honestly.",
+   "branches": [
+    {
+     "slug": "aa-and-aaa",
+     "name": "AA and AAA",
+     "gate": ""
+    },
+    {
+     "slug": "rechargeable",
+     "name": "Rechargeable",
+     "gate": ""
+    },
+    {
+     "slug": "button-cells",
+     "name": "Button cells",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

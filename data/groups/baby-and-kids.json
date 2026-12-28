@@ -1,0 +1,169 @@
+{
+ "name": "Baby and kids",
+ "categories": [
+  {
+   "slug": "strollers",
+   "name": "Strollers",
+   "kind": "mainstream",
+   "gate": "A frame that folds with one hand, wheels that take an Indian pavement, and a seat a child sits in.",
+   "branches": [
+    {
+     "slug": "travel-systems",
+     "name": "Travel systems",
+     "gate": ""
+    },
+    {
+     "slug": "lightweight",
+     "name": "Lightweight",
+     "gate": ""
+    },
+    {
+     "slug": "joggers",
+     "name": "Joggers",
+     "gate": ""
+    },
+    {
+     "slug": "double",
+     "name": "Double",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "car-seats",
+   "name": "Car seats",
+   "kind": "mainstream",
+   "gate": "A seat that installs tight, with a harness that fits the child you have.",
+   "branches": [
+    {
+     "slug": "infant",
+     "name": "Infant",
+     "gate": ""
+    },
+    {
+     "slug": "convertible",
+     "name": "Convertible",
+     "gate": ""
+    },
+    {
+     "slug": "booster",
+     "name": "Booster",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "cribs-and-cots",
+   "name": "Cribs and cots",
+   "kind": "mainstream",
+   "gate": "Bars spaced so a child cannot get through, in a frame that does not wobble.",
+   "branches": [
+    {
+     "slug": "wooden-cribs",
+     "name": "Wooden cribs",
+     "gate": ""
+    },
+    {
+     "slug": "travel-cots",
+     "name": "Travel cots",
+     "gate": ""
+    },
+    {
+     "slug": "bedside-sleepers",
+     "name": "Bedside sleepers",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "diapers",
+   "name": "Diapers",
+   "kind": "mainstream",
+   "gate": "Absorbency that lasts a night, in a size that fits the child.",
+   "branches": [
+    {
+     "slug": "taped",
+     "name": "Taped",
+     "gate": ""
+    },
+    {
+     "slug": "pants",
+     "name": "Pants",
+     "gate": ""
+    },
+    {
+     "slug": "newborn",
+     "name": "Newborn",
+     "gate": ""
+    },
+    {
+     "slug": "night",
+     "name": "Night",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "feeding",
+   "name": "Feeding",
+   "kind": "mainstream",
+   "gate": "Material safe for hot milk, in a shape a baby can drink from.",
+   "branches": [
+    {
+     "slug": "bottles",
+     "name": "Bottles",
+     "gate": ""
+    },
+    {
+     "slug": "sterilisers",
+     "name": "Sterilisers",
+     "gate": ""
+    },
+    {
+     "slug": "breast-pumps",
+     "name": "Breast pumps",
+     "gate": ""
+    },
+    {
+     "slug": "sippy-cups",
+     "name": "Sippy cups",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "kids-furniture",
+   "name": "Kids furniture",
+   "kind": "mainstream",
+   "gate": "Small furniture that takes a child climbing on it, with edges that do not cut.",
+   "branches": [
+    {
+     "slug": "study-tables",
+     "name": "Study tables",
+     "gate": ""
+    },
+    {
+     "slug": "chairs",
+     "name": "Chairs",
+     "gate": ""
+    },
+    {
+     "slug": "bunk-beds",
+     "name": "Bunk beds",
+     "gate": ""
+    },
+    {
+     "slug": "storage",
+     "name": "Storage",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

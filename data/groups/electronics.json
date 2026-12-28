@@ -1,0 +1,256 @@
+{
+ "name": "Electronics",
+ "categories": [
+  {
+   "slug": "phones",
+   "name": "Phones",
+   "kind": "premium",
+   "gate": "A chip that stays quick for years, a battery that lasts a day, and updates you will still get in three years.",
+   "branches": [
+    {
+     "slug": "flagships",
+     "name": "Flagships",
+     "gate": ""
+    },
+    {
+     "slug": "mid-range",
+     "name": "Mid-range",
+     "gate": ""
+    },
+    {
+     "slug": "budget",
+     "name": "Budget",
+     "gate": ""
+    },
+    {
+     "slug": "refurbished",
+     "name": "Refurbished",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "laptops",
+   "name": "Laptops",
+   "kind": "premium",
+   "gate": "A processor, memory and screen that suit the work, in a body you will carry.",
+   "branches": [
+    {
+     "slug": "thin-and-light",
+     "name": "Thin and light",
+     "gate": ""
+    },
+    {
+     "slug": "gaming",
+     "name": "Gaming",
+     "gate": ""
+    },
+    {
+     "slug": "business",
+     "name": "Business",
+     "gate": ""
+    },
+    {
+     "slug": "refurbished",
+     "name": "Refurbished",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "tablets",
+   "name": "Tablets",
+   "kind": "mainstream",
+   "gate": "A screen worth reading on, with the apps you need and updates that keep coming.",
+   "branches": [
+    {
+     "slug": "ipad",
+     "name": "iPad",
+     "gate": ""
+    },
+    {
+     "slug": "android",
+     "name": "Android",
+     "gate": ""
+    },
+    {
+     "slug": "with-keyboard",
+     "name": "With keyboard",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "tvs",
+   "name": "TVs",
+   "kind": "premium",
+   "gate": "A panel that looks right in a lit room, with the formats the shows you watch are made in.",
+   "branches": [
+    {
+     "slug": "oled",
+     "name": "OLED",
+     "gate": ""
+    },
+    {
+     "slug": "qled",
+     "name": "QLED",
+     "gate": ""
+    },
+    {
+     "slug": "led",
+     "name": "LED",
+     "gate": ""
+    },
+    {
+     "slug": "projectors",
+     "name": "Projectors",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "cameras",
+   "name": "Cameras",
+   "kind": "premium",
+   "gate": "A sensor and lens mount that give you room to grow, in a body you will actually carry.",
+   "branches": [
+    {
+     "slug": "mirrorless",
+     "name": "Mirrorless",
+     "gate": ""
+    },
+    {
+     "slug": "dslr",
+     "name": "DSLR",
+     "gate": ""
+    },
+    {
+     "slug": "action",
+     "name": "Action",
+     "gate": ""
+    },
+    {
+     "slug": "lenses",
+     "name": "Lenses",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "wearables",
+   "name": "Wearables",
+   "kind": "mainstream",
+   "gate": "Sensors that read accurately, a battery that lasts the week, and a case that survives a shower.",
+   "branches": [
+    {
+     "slug": "smartwatches",
+     "name": "Smartwatches",
+     "gate": ""
+    },
+    {
+     "slug": "fitness-bands",
+     "name": "Fitness bands",
+     "gate": ""
+    },
+    {
+     "slug": "rings",
+     "name": "Rings",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "audio",
+   "name": "Audio",
+   "kind": "mainstream",
+   "gate": "Sound you can hear the detail in, a battery that lasts a flight, and noise cancelling that works.",
+   "branches": [
+    {
+     "slug": "earbuds",
+     "name": "Earbuds",
+     "gate": ""
+    },
+    {
+     "slug": "headphones",
+     "name": "Headphones",
+     "gate": ""
+    },
+    {
+     "slug": "speakers",
+     "name": "Speakers",
+     "gate": ""
+    },
+    {
+     "slug": "soundbars",
+     "name": "Soundbars",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "chargers-and-cables",
+   "name": "Chargers and cables",
+   "kind": "mainstream",
+   "gate": "Power that goes in at the rate your device can take, without cooking either end.",
+   "branches": [
+    {
+     "slug": "gan-chargers",
+     "name": "GaN chargers",
+     "gate": ""
+    },
+    {
+     "slug": "fast-charge-cables",
+     "name": "Fast-charge cables",
+     "gate": ""
+    },
+    {
+     "slug": "wireless",
+     "name": "Wireless",
+     "gate": ""
+    },
+    {
+     "slug": "power-banks",
+     "name": "Power banks",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "storage",
+   "name": "Storage",
+   "kind": "mainstream",
+   "gate": "Speed you will feel on big files, and a warranty long enough to trust the data to.",
+   "branches": [
+    {
+     "slug": "portable-ssd",
+     "name": "Portable SSD",
+     "gate": ""
+    },
+    {
+     "slug": "hard-drives",
+     "name": "Hard drives",
+     "gate": ""
+    },
+    {
+     "slug": "memory-cards",
+     "name": "Memory cards",
+     "gate": ""
+    },
+    {
+     "slug": "nas",
+     "name": "NAS",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

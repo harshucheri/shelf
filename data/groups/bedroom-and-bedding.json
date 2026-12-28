@@ -1,0 +1,291 @@
+{
+ "name": "Bedroom and bedding",
+ "categories": [
+  {
+   "slug": "bedsheets",
+   "name": "Bedsheets",
+   "kind": "mainstream",
+   "gate": "Real cotton or linen you can wash hot, with a thread count and weave that suit daily use and a fitted depth that covers the mattress.",
+   "branches": [
+    {
+     "slug": "cotton-percale",
+     "name": "Cotton percale",
+     "gate": "100% cotton in a plain or twill weave, 180 thread count or more, with a fitted skirt that covers a 10-inch mattress.",
+     "more": [
+      {
+       "name": "Bombay Dyeing 180 TC cotton king",
+       "why": "4.1 with 107 ratings: under the count floor, and the weave is not stated"
+      },
+      {
+       "name": "MYTRIDENT 210 TC fitted king",
+       "why": "4.2 with 150 ratings: misses both the rating and the count floor"
+      }
+     ],
+     "empty": "The Wakefit sheet this branch used to carry shows 4.5 with 814 ratings on the Flipkart listing that carries the price, under the 1,000 floor. Every other 100% cotton king fitted sheet priced on Flipkart sits between 3.5 and 3.9. The branch stays empty rather than filled with a stand-in."
+    },
+    {
+     "slug": "cotton-sateen",
+     "name": "Cotton sateen",
+     "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot."
+    },
+    {
+     "slug": "linen",
+     "name": "Linen",
+     "gate": "Real flax linen, washed soft, in a weight heavy enough to drape."
+    },
+    {
+     "slug": "bamboo-or-modal",
+     "name": "Bamboo or modal",
+     "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio."
+    },
+    {
+     "slug": "hotel-weight",
+     "name": "Hotel weight",
+     "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress."
+    }
+   ],
+   "floor": {
+    "rating": 4.3,
+    "count": 500,
+    "note": "volume category, so the count matters"
+   },
+   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+  },
+  {
+   "slug": "pillows",
+   "name": "Pillows",
+   "kind": "mainstream",
+   "gate": "A fill that holds its shape through the night, a loft that suits how you sleep, and a cover you can wash.",
+   "branches": [
+    {
+     "slug": "memory-foam",
+     "name": "Memory foam",
+     "gate": "Memory foam dense enough to hold its shape, at a loft that keeps your neck level.",
+     "pick": {
+      "images": [
+       "photos/p2/pillow-foam-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Fill",
+        "v": "Memory foam"
+       },
+       {
+        "k": "Feel",
+        "v": "Medium-firm"
+       },
+       {
+        "k": "Warranty",
+        "v": "1 year"
+       }
+      ],
+      "brand": "SleepyCat",
+      "name": "SoftTouch Memory Foam Pillow",
+      "price": 999,
+      "store": "SleepyCat",
+      "rating": 4.75,
+      "ratings": 1827,
+      "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
+      "image": "photos/pillow-foam.jpg",
+      "proof": "Memory foam, medium feel, perforated for airflow, bamboo fabric cover",
+      "what": "One medium-firm memory foam pillow, 4 to 5 inches high, with a zip-off bamboo fabric cover.",
+      "does": "It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.",
+      "beat": "The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+     }
+    },
+    {
+     "slug": "latex",
+     "name": "Latex",
+     "gate": "Natural latex with the spring that keeps it cool and stops it flattening."
+    },
+    {
+     "slug": "down-and-feather",
+     "name": "Down and feather",
+     "gate": "A down-to-feather ratio that gives support as well as softness, with a fill power worth paying for."
+    },
+    {
+     "slug": "cervical-contour",
+     "name": "Cervical contour",
+     "gate": "A contoured shape whose height fits your neck, in foam that has not collapsed by morning."
+    },
+    {
+     "slug": "adjustable-fill",
+     "name": "Adjustable fill",
+     "gate": "Filling you can add or take out, so the height ends up yours."
+    }
+   ],
+   "floor": {
+    "rating": 4.4,
+    "count": 300,
+    "note": "single models collect fewer reviews than the category"
+   },
+   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+  },
+  {
+   "slug": "cushions",
+   "name": "Cushions",
+   "kind": "mainstream",
+   "gate": "Foam that keeps its shape, a cover you can wash, and a size that fits where you will put it.",
+   "branches": [
+    {
+     "slug": "lumbar-and-back",
+     "name": "Lumbar and back",
+     "gate": "The foam density and the strap or tie are described. A \"memory foam\" claim with no density fails."
+    },
+    {
+     "slug": "neck-and-travel",
+     "name": "Neck and travel",
+     "gate": "The shape is given with dimensions, and the cover is removable and washable."
+    },
+    {
+     "slug": "reading-wedge",
+     "name": "Reading wedge",
+     "gate": ""
+    },
+    {
+     "slug": "seat-and-chair",
+     "name": "Seat and chair",
+     "gate": ""
+    }
+   ],
+   "floor": {
+    "rating": 4.5,
+    "count": 300,
+    "note": "specialist fit, so the score matters more than volume"
+   },
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "mattresses",
+   "name": "Mattresses",
+   "kind": "premium",
+   "gate": "A layer stack you can understand, foam or latex of a real density, and a feel that matches how you sleep.",
+   "branches": [
+    {
+     "slug": "memory-foam",
+     "name": "Memory foam",
+     "gate": "Memory foam over a support base, dense enough not to sag, in a medium feel most people sleep well on.",
+     "pick": {
+      "images": [
+       "photos/p2/mattress-foam-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Build",
+        "v": "AirGen memory foam"
+       },
+       {
+        "k": "Base",
+        "v": "High-density foam"
+       },
+       {
+        "k": "Warranty",
+        "v": "10 years"
+       }
+      ],
+      "brand": "SleepyCat",
+      "name": "Original Mattress",
+      "price": 6549,
+      "store": "SleepyCat",
+      "rating": 4.85,
+      "ratings": 8436,
+      "url": "https://sleepycat.in/products/original-mattress",
+      "image": "photos/mattress-foam.jpg",
+      "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
+      "what": "A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.",
+      "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
+      "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+     },
+     "more": [
+      {
+       "name": "SleepyCat Ultima memory foam",
+       "why": "4.9 with 2,578 ratings, but Rs 13,299: the cooler 7-zone foam costs Rs 6,750 more"
+      }
+     ]
+    },
+    {
+     "slug": "latex",
+     "name": "Latex",
+     "gate": "Real latex over a support layer, springy and cool, firm enough to hold your back straight.",
+     "pick": {
+      "images": [
+       "photos/p2/mattress-latex-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Build",
+        "v": "Pinhole latex over memory foam"
+       },
+       {
+        "k": "Feel",
+        "v": "Firm"
+       },
+       {
+        "k": "Warranty",
+        "v": "10 years"
+       }
+      ],
+      "brand": "SleepyCat",
+      "name": "Hybrid Latex Mattress",
+      "price": 10099,
+      "store": "SleepyCat",
+      "rating": 4.77,
+      "ratings": 3074,
+      "url": "https://sleepycat.in/products/latex-mattress",
+      "image": "photos/mattress-latex-v2.jpg",
+      "proof": "Pinhole Tech latex over AirGen memory foam, firm feel, from Rs 10,099 (king Rs 12,328)",
+      "what": "A firm 6-inch mattress with a perforated natural latex layer over memory foam and a five-zone support base.",
+      "does": "The latex pushes back, so you turn over and get up easily and sleep cooler than on foam alone, and you get 100 nights to send it back.",
+      "beat": "It won on support you can feel: latex on top for push-back, foam under it so you never get the deep sink, and five zones in the base. Know that it is firm rather than a soft hotel bed, and heavy sleepers should take the 8-inch.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+     }
+    },
+    {
+     "slug": "pocket-spring",
+     "name": "Pocket spring",
+     "gate": "Individually pocketed springs in a count that carries your weight, wrapped in foam you cannot feel."
+    },
+    {
+     "slug": "orthopaedic-firm",
+     "name": "Orthopaedic firm",
+     "gate": "Support firm enough to keep your spine straight, in foam dense enough to stay firm."
+    }
+   ],
+   "floor": {
+    "rating": 4.5,
+    "count": 200,
+    "note": "high ticket, so the score is held higher"
+   },
+   "blurb": "2 of 4 branches answered. Each branch carries its own line for what gets in."
+  },
+  {
+   "slug": "duvet-covers-and-quilts",
+   "name": "Duvet covers and quilts",
+   "kind": "mainstream",
+   "gate": "A fill that suits the season, in a cover that breathes, at a weight you can live with.",
+   "branches": [
+    {
+     "slug": "duvet-covers",
+     "name": "Duvet covers",
+     "gate": "100% cotton in a weave that breathes, cut to the mattress size."
+    },
+    {
+     "slug": "quilts-and-comforters",
+     "name": "Quilts and comforters",
+     "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy."
+    },
+    {
+     "slug": "blankets",
+     "name": "Blankets",
+     "gate": "A fibre and weight that warm you without weight, in a size that covers the bed."
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

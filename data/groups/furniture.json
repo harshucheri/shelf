@@ -1,0 +1,274 @@
+{
+ "name": "Furniture",
+ "categories": [
+  {
+   "slug": "sofas",
+   "name": "Sofas",
+   "kind": "mainstream",
+   "gate": "A frame that holds, foam that does not flatten in a year, and fabric that survives a household.",
+   "branches": [
+    {
+     "slug": "three-seater-fabric",
+     "name": "Three-seater fabric",
+     "gate": ""
+    },
+    {
+     "slug": "leather",
+     "name": "Leather",
+     "gate": ""
+    },
+    {
+     "slug": "sofa-cum-bed",
+     "name": "Sofa cum bed",
+     "gate": ""
+    },
+    {
+     "slug": "recliner",
+     "name": "Recliner",
+     "gate": ""
+    },
+    {
+     "slug": "modular",
+     "name": "Modular",
+     "gate": ""
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "beds-and-bed-frames",
+   "name": "Beds and bed frames",
+   "kind": "mainstream",
+   "gate": "Wood or board that carries the weight without creaking, in the size the mattress needs.",
+   "branches": [
+    {
+     "slug": "solid-wood",
+     "name": "Solid wood",
+     "gate": ""
+    },
+    {
+     "slug": "engineered-wood",
+     "name": "Engineered wood",
+     "gate": ""
+    },
+    {
+     "slug": "metal",
+     "name": "Metal",
+     "gate": ""
+    },
+    {
+     "slug": "storage-beds",
+     "name": "Storage beds",
+     "gate": ""
+    },
+    {
+     "slug": "upholstered",
+     "name": "Upholstered",
+     "gate": ""
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "wardrobes",
+   "name": "Wardrobes",
+   "kind": "mainstream",
+   "gate": "Shelving that does not sag under clothes, doors that run true, and fittings that last.",
+   "branches": [
+    {
+     "slug": "sliding",
+     "name": "Sliding",
+     "gate": ""
+    },
+    {
+     "slug": "hinged",
+     "name": "Hinged",
+     "gate": ""
+    },
+    {
+     "slug": "walk-in",
+     "name": "Walk-in",
+     "gate": ""
+    },
+    {
+     "slug": "steel-almirah",
+     "name": "Steel almirah",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "dining-tables-and-chairs",
+   "name": "Dining tables and chairs",
+   "kind": "mainstream",
+   "gate": "A top that takes a hot dish and a chair that takes a person leaning back.",
+   "branches": [
+    {
+     "slug": "solid-wood",
+     "name": "Solid wood",
+     "gate": ""
+    },
+    {
+     "slug": "glass-top",
+     "name": "Glass top",
+     "gate": ""
+    },
+    {
+     "slug": "extendable",
+     "name": "Extendable",
+     "gate": ""
+    },
+    {
+     "slug": "chairs",
+     "name": "Chairs",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "study-and-office-desks",
+   "name": "Study and office desks",
+   "kind": "mainstream",
+   "gate": "A surface that does not wobble under a monitor, at a height that suits your chair.",
+   "branches": [
+    {
+     "slug": "writing-desks",
+     "name": "Writing desks",
+     "gate": ""
+    },
+    {
+     "slug": "computer-desks",
+     "name": "Computer desks",
+     "gate": ""
+    },
+    {
+     "slug": "height-adjustable",
+     "name": "Height-adjustable",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "office-chairs",
+   "name": "Office chairs",
+   "kind": "mainstream",
+   "gate": "A back that holds you upright for a long day, at a height that fits your desk.",
+   "branches": [
+    {
+     "slug": "ergonomic-mesh",
+     "name": "Ergonomic mesh",
+     "gate": ""
+    },
+    {
+     "slug": "executive",
+     "name": "Executive",
+     "gate": ""
+    },
+    {
+     "slug": "gaming",
+     "name": "Gaming",
+     "gate": "",
+     "pick": {
+      "images": [
+       "photos/p2/chair-monster-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Armrests",
+        "v": "4-way adjustable"
+       },
+       {
+        "k": "Base",
+        "v": "Metal"
+       },
+       {
+        "k": "Gas lift",
+        "v": "Class 4"
+       }
+      ],
+      "brand": "Green Soul",
+      "name": "Monster Ultimate (T) Gaming Chair",
+      "price": 19990,
+      "store": "Flipkart",
+      "rating": 4.5,
+      "ratings": 1622,
+      "url": "https://www.flipkart.com/green-soul-monster-ult-t-multi-functional-ergonomic-chair-gaming-wfh-supreme-comfort-fabric-gaming-chair/p/itm9a57b7e47bce5",
+      "image": "photos/p2/chair-monster-1.jpg",
+      "proof": "PU leather with breathable spandex panels, 4-way armrests, 180-degree recline, metal base, Class 4 gas lift, 3-year warranty",
+      "what": "A gaming chair with armrests that move four ways, a metal base and a back that lies flat.",
+      "does": "You set the arms where your elbows actually sit and lean back to 180 degrees between sessions, and the seat foam is still firm after three years of daily use.",
+      "beat": "What lasts is the frame and the foam: a metal base, armrests that move four ways, and seat foam a three-year owner says has not sagged. Know that it is PU leather, which runs warmer than a mesh chair, and the one part that failed in three years was the gas lift, which Green Soul replaced free.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "stools",
+     "name": "Stools",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "coffee-and-side-tables",
+   "name": "Coffee and side tables",
+   "kind": "mainstream",
+   "gate": "A top that shrugs off a wet glass, in a size that fits the room.",
+   "branches": [
+    {
+     "slug": "wood",
+     "name": "Wood",
+     "gate": ""
+    },
+    {
+     "slug": "marble-and-stone",
+     "name": "Marble and stone",
+     "gate": ""
+    },
+    {
+     "slug": "metal",
+     "name": "Metal",
+     "gate": ""
+    },
+    {
+     "slug": "nest-of-tables",
+     "name": "Nest of tables",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "storage-and-shelving",
+   "name": "Storage and shelving",
+   "kind": "mainstream",
+   "gate": "Shelves that take the books you own without bowing, fixed to the wall or standing steady.",
+   "branches": [
+    {
+     "slug": "bookcases",
+     "name": "Bookcases",
+     "gate": ""
+    },
+    {
+     "slug": "tv-units",
+     "name": "TV units",
+     "gate": ""
+    },
+    {
+     "slug": "shoe-racks",
+     "name": "Shoe racks",
+     "gate": ""
+    },
+    {
+     "slug": "chest-of-drawers",
+     "name": "Chest of drawers",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

@@ -327,8 +327,10 @@
   }
 
   function boot() {
-    fetch('./data.v2.json', { cache: 'no-cache' })
-      .then((r) => r.json())
+    const j = (u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json());
+    Promise.all([j('./data/meta.json'), j('./data/manifest.json')])
+      .then(([meta, man]) => Promise.all(man.groups.map((g) => j('./' + g.file)))
+        .then((parts) => ({ ...meta, groups: parts.map((p, i) => ({ name: man.groups[i].name, categories: p.categories })) })))
       .then((d) => {
         DATA = d; setFoot(); route(); wireSearch();
         window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });

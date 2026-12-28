@@ -1,0 +1,179 @@
+{
+ "name": "Pets",
+ "categories": [
+  {
+   "slug": "dog-food",
+   "name": "Dog food",
+   "kind": "mainstream",
+   "gate": "A named protein first, for the life stage, from a maker who tests their batches.",
+   "branches": [
+    {
+     "slug": "dry",
+     "name": "Dry",
+     "gate": ""
+    },
+    {
+     "slug": "wet",
+     "name": "Wet",
+     "gate": ""
+    },
+    {
+     "slug": "puppy",
+     "name": "Puppy",
+     "gate": ""
+    },
+    {
+     "slug": "prescription",
+     "name": "Prescription",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "cat-food",
+   "name": "Cat food",
+   "kind": "mainstream",
+   "gate": "Meat first, for the life stage, without filler that passes straight through.",
+   "branches": [
+    {
+     "slug": "dry",
+     "name": "Dry",
+     "gate": ""
+    },
+    {
+     "slug": "wet",
+     "name": "Wet",
+     "gate": ""
+    },
+    {
+     "slug": "kitten",
+     "name": "Kitten",
+     "gate": ""
+    },
+    {
+     "slug": "prescription",
+     "name": "Prescription",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "pet-beds",
+   "name": "Pet beds",
+   "kind": "mainstream",
+   "gate": "Fill that stays up, and a cover you can wash without the bed losing its shape.",
+   "branches": [
+    {
+     "slug": "bolsters",
+     "name": "Bolsters",
+     "gate": ""
+    },
+    {
+     "slug": "mats",
+     "name": "Mats",
+     "gate": ""
+    },
+    {
+     "slug": "elevated",
+     "name": "Elevated",
+     "gate": ""
+    },
+    {
+     "slug": "crates",
+     "name": "Crates",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "carriers-and-travel",
+   "name": "Carriers and travel",
+   "kind": "mainstream",
+   "gate": "A carrier the animal fits in comfortably, that closes and does not tip.",
+   "branches": [
+    {
+     "slug": "soft-carriers",
+     "name": "Soft carriers",
+     "gate": ""
+    },
+    {
+     "slug": "hard-crates",
+     "name": "Hard crates",
+     "gate": ""
+    },
+    {
+     "slug": "car-seats",
+     "name": "Car seats",
+     "gate": ""
+    },
+    {
+     "slug": "travel-bowls",
+     "name": "Travel bowls",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "grooming",
+   "name": "Grooming",
+   "kind": "mainstream",
+   "gate": "Tools that suit the coat, that the animal will tolerate.",
+   "branches": [
+    {
+     "slug": "brushes",
+     "name": "Brushes",
+     "gate": ""
+    },
+    {
+     "slug": "clippers",
+     "name": "Clippers",
+     "gate": ""
+    },
+    {
+     "slug": "shampoo",
+     "name": "Shampoo",
+     "gate": ""
+    },
+    {
+     "slug": "nail-tools",
+     "name": "Nail tools",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "litter-and-hygiene",
+   "name": "Litter and hygiene",
+   "kind": "mainstream",
+   "gate": "Litter that clumps and holds odour, in a quantity that lasts.",
+   "branches": [
+    {
+     "slug": "litter",
+     "name": "Litter",
+     "gate": ""
+    },
+    {
+     "slug": "litter-boxes",
+     "name": "Litter boxes",
+     "gate": ""
+    },
+    {
+     "slug": "pads",
+     "name": "Pads",
+     "gate": ""
+    },
+    {
+     "slug": "waste-bags",
+     "name": "Waste bags",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

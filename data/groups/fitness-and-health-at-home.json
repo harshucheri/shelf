@@ -1,0 +1,82 @@
+{
+ "name": "Fitness and health at home",
+ "categories": [
+  {
+   "slug": "home-gym",
+   "name": "Home gym",
+   "kind": "mainstream",
+   "gate": "Weight that is stable under load, in a footprint you can live with.",
+   "branches": [
+    {
+     "slug": "dumbbells",
+     "name": "Dumbbells",
+     "gate": ""
+    },
+    {
+     "slug": "resistance-bands",
+     "name": "Resistance bands",
+     "gate": ""
+    },
+    {
+     "slug": "benches",
+     "name": "Benches",
+     "gate": ""
+    },
+    {
+     "slug": "bars-and-plates",
+     "name": "Bars and plates",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "yoga-and-mats",
+   "name": "Yoga and mats",
+   "kind": "mainstream",
+   "gate": "Grip that holds a sweaty hand, thick enough for knees on a hard floor.",
+   "branches": [
+    {
+     "slug": "mats",
+     "name": "Mats",
+     "gate": ""
+    },
+    {
+     "slug": "blocks",
+     "name": "Blocks",
+     "gate": ""
+    },
+    {
+     "slug": "straps",
+     "name": "Straps",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "recovery",
+   "name": "Recovery",
+   "kind": "mainstream",
+   "gate": "Enough force to reach a muscle, at a level you will actually use.",
+   "branches": [
+    {
+     "slug": "massage-guns",
+     "name": "Massage guns",
+     "gate": ""
+    },
+    {
+     "slug": "foam-rollers",
+     "name": "Foam rollers",
+     "gate": ""
+    },
+    {
+     "slug": "compression",
+     "name": "Compression",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

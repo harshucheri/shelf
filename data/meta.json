@@ -1,0 +1,20 @@
+{
+ "built": "28 Dec 2026",
+ "bar": {
+  "intro": "The reviews filter comes first and is absolute: a product under the floor does not go in, however good it looks on paper. Among the products that clear it, the pick is the best one on materials, performance, how long it lasts and what it costs to run. Nothing skips the filter and nothing wins on reviews alone.",
+  "floor": {
+   "rating": 4.2,
+   "count": 1000,
+   "note": "the listing that carries the price supplies both numbers"
+  },
+  "disqualify": [
+   "A rating count borrowed from a different size, colour or pack. The count has to belong to the listing you are sent to.",
+   "A photograph that is not of the real product: a spec graphic, a printed badge or callout, or a marketing composite.",
+   "Copy that reads like a deal. Price never decides a pick.",
+   "A second pick that is not genuinely level with the first."
+  ],
+  "note": "Floors last reviewed 28 Dec 2026. Prices and ratings are checked on the day shown on each row and drift after that.",
+  "photos": "Every frame is a real photograph of that exact product: sharp, at least 1,000 px on the long edge, not upscaled, with nothing printed over it and no collage. A spec diagram is not a photograph. Where only one clean frame exists, the row says so rather than padding the set.",
+  "popular": "Clearing those numbers only gets a product into the room. The pick is the one that does something for you that the bestseller does not: a fill that does not flatten, a lid that opens one-handed, a grade you can check on the label. If the only thing a product offers is being cheap or being popular, it is not here."
+ }
+}

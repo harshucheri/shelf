@@ -1,0 +1,279 @@
+{
+ "name": "Cleaning and laundry",
+ "categories": [
+  {
+   "slug": "vacuum-and-mops",
+   "name": "Vacuum and mops",
+   "kind": "mainstream",
+   "gate": "Suction or a wringing action that actually lifts dirt, with parts you can replace.",
+   "branches": [
+    {
+     "slug": "robot",
+     "name": "Robot",
+     "gate": "Suction and run time that suit an Indian flat, with a filter you can clean."
+    },
+    {
+     "slug": "cordless-stick",
+     "name": "Cordless stick",
+     "gate": "Enough suction for daily crumbs and hair, with a run time that covers one floor."
+    },
+    {
+     "slug": "wet-and-dry",
+     "name": "Wet and dry",
+     "gate": "Suction that survives water, with a tank you can empty without mess."
+    },
+    {
+     "slug": "manual-mops",
+     "name": "Manual mops",
+     "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy."
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "detergents",
+   "name": "Detergents",
+   "kind": "mainstream",
+   "gate": "A dose that cleans a real load, in the machine you actually have.",
+   "branches": [
+    {
+     "slug": "front-load",
+     "name": "Front-load",
+     "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
+     "pick": {
+      "brand": "Surf excel",
+      "name": "Matic Front Load Liquid Detergent, 1 L",
+      "price": 250,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 30878,
+      "url": "https://www.flipkart.com/surf-excel-matic-front-load-fresh-liquid-detergent/p/itmfcxre7fjb6hff",
+      "images": [
+       "photos/p4/det-front-load.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Form",
+        "v": "Liquid"
+       },
+       {
+        "k": "For",
+        "v": "Front-load machines"
+       },
+       {
+        "k": "Pack",
+        "v": "1 litre"
+       },
+       {
+        "k": "Dose",
+        "v": "Cap measure"
+       }
+      ],
+      "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price",
+      "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
+      "does": "It is built low-foam, which is what a front loader needs: foam that a front loader cannot rinse out stays in the drum and in the weave.",
+      "beat": "It has the widest real-world record of any front-load liquid sold here, 30,878 ratings at 4.4, and it is the one you can rebuy in any shop. Beco Matic Front Load also clears at 4.3 from 7,621 ratings and is the pick if you want a plant-based formula, but it costs more per wash and its lavender scent splits people.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone."
+     }
+    },
+    {
+     "slug": "top-load",
+     "name": "Top-load",
+     "gate": "A formula that rinses clean in a top loader, dosed per load.",
+     "pick": {
+      "brand": "Surf excel",
+      "name": "Matic Top Load Liquid Detergent, 5 kg",
+      "price": 710,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 36454,
+      "url": "https://www.flipkart.com/surf-excel-matic-top-load-fresh-liquid-detergent/p/itmfhu5vdnnbzmsh",
+      "images": [
+       "photos/p4/det-top-load.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Form",
+        "v": "Liquid"
+       },
+       {
+        "k": "For",
+        "v": "Top-load machines"
+       },
+       {
+        "k": "Pack",
+        "v": "5 kg pouch"
+       },
+       {
+        "k": "Dose",
+        "v": "Cap measure"
+       }
+      ],
+      "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price",
+      "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
+      "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
+      "beat": "Godrej Genteel Matic for top load clears the same floor at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone."
+     }
+    },
+    {
+     "slug": "liquid",
+     "name": "Liquid",
+     "gate": "A liquid that dissolves in cold water, with a cap that measures.",
+     "more": [
+      {
+       "name": "Ciramist readymix liquid detergent concentrate",
+       "why": "4.0 from 1,163 ratings: the count clears, the rating does not"
+      },
+      {
+       "name": "Rin Ala liquid detergent",
+       "why": "4.1 from 188 ratings: the rating is close, the count is nowhere near"
+      },
+      {
+       "name": "Staypure washing liquid",
+       "why": "3.9 from 1,174 ratings: the count clears, the rating does not"
+      }
+     ],
+     "empty": "Nothing sold here as a general hand-wash or bucket-wash liquid reaches 4.2 from 1,000 ratings. The liquids that do clear the floor are all machine liquids, and they sit in the front-load and top-load branches above. The branch stays empty rather than filled with a stand-in."
+    },
+    {
+     "slug": "bars",
+     "name": "Bars",
+     "gate": "A bar that shifts collar grime without shredding the fabric.",
+     "pick": {
+      "brand": "Tide",
+      "name": "White Detergent Bar, value pack of 5 x 200 g",
+      "price": 114,
+      "store": "Flipkart",
+      "rating": 4.3,
+      "ratings": 1192,
+      "url": "https://www.flipkart.com/tide-white-detergent-bar-soap-value-pack-200-gms-x-5-buy-4-get-1/p/itmf69a98b3103fb",
+      "images": [
+       "photos/p4/det-bars.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Form",
+        "v": "Bar"
+       },
+       {
+        "k": "Pack",
+        "v": "5 x 200 g"
+       },
+       {
+        "k": "For",
+        "v": "Hand wash and pre-treat"
+       }
+      ],
+      "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
+      "what": "Five 200 gram bars of Tide White, wrapped.",
+      "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
+      "beat": "Raj Super White also clears on rating, 4.3, but from 912 ratings, under the floor. Tide is the bar that both clears the floor and is stocked in every kirana, so you can always rebuy the same bar.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar."
+     }
+    },
+    {
+     "slug": "fabric-care",
+     "name": "Fabric care",
+     "gate": "A conditioner or starch that softens without coating the weave.",
+     "more": [
+      {
+       "name": "Higard Black Hive fabric conditioner",
+       "why": "4.1 from 1,214 ratings: the count clears, the rating does not"
+      },
+      {
+       "name": "Comfort fabric conditioner, lilac fresh 2 L",
+       "why": "4.0 from 303 ratings: misses both floors"
+      },
+      {
+       "name": "Godrej Ezee liquid fabric conditioner",
+       "why": "4.1 from 74 ratings: misses both floors"
+      }
+     ],
+     "empty": "Fabric conditioner is where the marketplace counts are thinnest: Comfort's own listings top out at 4.0 from 303 ratings, Ezee at 4.1 from 74, and the only listing above 1,000 ratings is a Higard bottle at 4.1. Nothing reaches 4.2 with 1,000 ratings, so the branch stays empty."
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "dishwash",
+   "name": "Dishwash",
+   "kind": "mainstream",
+   "gate": "A dose that shifts Indian grease, in a pack that lasts a month.",
+   "branches": [
+    {
+     "slug": "gel-and-liquid",
+     "name": "Gel and liquid",
+     "gate": ""
+    },
+    {
+     "slug": "bars",
+     "name": "Bars",
+     "gate": "A bar that shifts collar grime without shredding the fabric."
+    },
+    {
+     "slug": "machine-tablets",
+     "name": "Machine tablets",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "bins-and-bags",
+   "name": "Bins and bags",
+   "kind": "mainstream",
+   "gate": "A bin that opens without fuss, and bags that fit it without splitting.",
+   "branches": [
+    {
+     "slug": "pedal-bins",
+     "name": "Pedal bins",
+     "gate": ""
+    },
+    {
+     "slug": "sensor-bins",
+     "name": "Sensor bins",
+     "gate": ""
+    },
+    {
+     "slug": "garbage-bags",
+     "name": "Garbage bags",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "cleaning-tools",
+   "name": "Cleaning tools",
+   "kind": "mainstream",
+   "gate": "Tools that reach the dirt, that you will actually use every week.",
+   "branches": [
+    {
+     "slug": "brushes",
+     "name": "Brushes",
+     "gate": ""
+    },
+    {
+     "slug": "wipers",
+     "name": "Wipers",
+     "gate": ""
+    },
+    {
+     "slug": "gloves",
+     "name": "Gloves",
+     "gate": ""
+    },
+    {
+     "slug": "brooms",
+     "name": "Brooms",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

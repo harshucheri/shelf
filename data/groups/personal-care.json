@@ -1,0 +1,242 @@
+{
+ "name": "Personal care",
+ "categories": [
+  {
+   "slug": "dental",
+   "name": "Dental",
+   "kind": "mainstream",
+   "gate": "An active at a strength that does something for teeth, named on the pack.",
+   "branches": [
+    {
+     "slug": "whitening",
+     "name": "Whitening",
+     "gate": ""
+    },
+    {
+     "slug": "sensitivity",
+     "name": "Sensitivity",
+     "gate": ""
+    },
+    {
+     "slug": "gum-care",
+     "name": "Gum care",
+     "gate": ""
+    },
+    {
+     "slug": "enamel-repair",
+     "name": "Enamel repair",
+     "gate": ""
+    },
+    {
+     "slug": "kids",
+     "name": "Kids",
+     "gate": ""
+    },
+    {
+     "slug": "fluoride-free",
+     "name": "Fluoride-free",
+     "gate": ""
+    },
+    {
+     "slug": "electric-brushes",
+     "name": "Electric brushes",
+     "gate": ""
+    },
+    {
+     "slug": "water-flossers",
+     "name": "Water flossers",
+     "gate": ""
+    }
+   ],
+   "blurb": "8 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "skincare",
+   "name": "Skincare",
+   "kind": "mainstream",
+   "gate": "Ingredients you can read, with the active at a strength that works, and no routine you cannot keep up.",
+   "branches": [
+    {
+     "slug": "face-wash",
+     "name": "Face wash",
+     "gate": ""
+    },
+    {
+     "slug": "serums-by-active",
+     "name": "Serums by active",
+     "gate": ""
+    },
+    {
+     "slug": "sunscreen",
+     "name": "Sunscreen",
+     "gate": "",
+     "pick": {
+      "images": [
+       "photos/p2/sunscreen-reequil-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "SPF",
+        "v": "50"
+       },
+       {
+        "k": "PA rating",
+        "v": "PA++++"
+       },
+       {
+        "k": "Size",
+        "v": "50 g"
+       }
+      ],
+      "brand": "Re'equil",
+      "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
+      "price": 581,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 16492,
+      "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
+      "image": "photos/p2/sunscreen-reequil-1.jpg",
+      "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
+      "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
+      "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
+      "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "moisturiser",
+     "name": "Moisturiser",
+     "gate": ""
+    },
+    {
+     "slug": "acne",
+     "name": "Acne",
+     "gate": ""
+    },
+    {
+     "slug": "pigmentation",
+     "name": "Pigmentation",
+     "gate": ""
+    },
+    {
+     "slug": "fragrance-free",
+     "name": "Fragrance-free",
+     "gate": ""
+    },
+    {
+     "slug": "body",
+     "name": "Body",
+     "gate": ""
+    }
+   ],
+   "blurb": "8 branches, one answered. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "hair",
+   "name": "Hair",
+   "kind": "mainstream",
+   "gate": "The surfactant or active is named on the ingredient list, and the pack states the volume. \"Sulphate-free\" while SLS or SLES is listed fails.",
+   "branches": [
+    {
+     "slug": "shampoo",
+     "name": "Shampoo",
+     "gate": ""
+    },
+    {
+     "slug": "conditioner",
+     "name": "Conditioner",
+     "gate": ""
+    },
+    {
+     "slug": "hair-oil",
+     "name": "Hair oil",
+     "gate": ""
+    },
+    {
+     "slug": "leave-in-serum",
+     "name": "Leave-in serum",
+     "gate": ""
+    },
+    {
+     "slug": "colour",
+     "name": "Colour",
+     "gate": ""
+    },
+    {
+     "slug": "styling",
+     "name": "Styling",
+     "gate": ""
+    },
+    {
+     "slug": "tools",
+     "name": "Tools",
+     "gate": ""
+    }
+   ],
+   "blurb": "7 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "shaving-and-grooming",
+   "name": "Shaving and grooming",
+   "kind": "mainstream",
+   "gate": "A blade or head that shaves close, with replacements you can actually buy.",
+   "branches": [
+    {
+     "slug": "razors-and-blades",
+     "name": "Razors and blades",
+     "gate": ""
+    },
+    {
+     "slug": "trimmers",
+     "name": "Trimmers",
+     "gate": ""
+    },
+    {
+     "slug": "shaving-gel-and-cream",
+     "name": "Shaving gel and cream",
+     "gate": ""
+    },
+    {
+     "slug": "aftercare",
+     "name": "Aftercare",
+     "gate": ""
+    },
+    {
+     "slug": "deodorant",
+     "name": "Deodorant",
+     "gate": ""
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "body-and-bath",
+   "name": "Body and bath",
+   "kind": "mainstream",
+   "gate": "A formula that suits daily washing, in a size that lasts.",
+   "branches": [
+    {
+     "slug": "body-wash",
+     "name": "Body wash",
+     "gate": ""
+    },
+    {
+     "slug": "body-lotion",
+     "name": "Body lotion",
+     "gate": ""
+    },
+    {
+     "slug": "foot-care",
+     "name": "Foot care",
+     "gate": ""
+    },
+    {
+     "slug": "intimate-wash",
+     "name": "Intimate wash",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

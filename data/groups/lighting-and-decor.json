@@ -1,0 +1,232 @@
+{
+ "name": "Lighting and decor",
+ "categories": [
+  {
+   "slug": "ceiling-and-pendant-lights",
+   "name": "Ceiling and pendant lights",
+   "kind": "mainstream",
+   "gate": "Light you can read and cook under, at a colour that suits the room.",
+   "branches": [
+    {
+     "slug": "pendants",
+     "name": "Pendants",
+     "gate": ""
+    },
+    {
+     "slug": "chandeliers",
+     "name": "Chandeliers",
+     "gate": ""
+    },
+    {
+     "slug": "ceiling-panels",
+     "name": "Ceiling panels",
+     "gate": ""
+    },
+    {
+     "slug": "track-lights",
+     "name": "Track lights",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "lamps",
+   "name": "Lamps",
+   "kind": "mainstream",
+   "gate": "Enough light for the corner it stands in, warm or cool as you need it.",
+   "branches": [
+    {
+     "slug": "table-lamps",
+     "name": "Table lamps",
+     "gate": ""
+    },
+    {
+     "slug": "floor-lamps",
+     "name": "Floor lamps",
+     "gate": ""
+    },
+    {
+     "slug": "study-lamps",
+     "name": "Study lamps",
+     "gate": ""
+    },
+    {
+     "slug": "monitor-light-bars",
+     "name": "Monitor light bars",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "smart-lighting",
+   "name": "Smart lighting",
+   "kind": "mainstream",
+   "gate": "Works with the system you already use, and keeps working when the internet does not.",
+   "branches": [
+    {
+     "slug": "smart-bulbs",
+     "name": "Smart bulbs",
+     "gate": ""
+    },
+    {
+     "slug": "strips",
+     "name": "Strips",
+     "gate": ""
+    },
+    {
+     "slug": "panels",
+     "name": "Panels",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "mirrors",
+   "name": "Mirrors",
+   "kind": "mainstream",
+   "gate": "Glass that does not distort, mounted so it stays where you put it.",
+   "branches": [
+    {
+     "slug": "wall-mirrors",
+     "name": "Wall mirrors",
+     "gate": ""
+    },
+    {
+     "slug": "full-length",
+     "name": "Full length",
+     "gate": ""
+    },
+    {
+     "slug": "bathroom",
+     "name": "Bathroom",
+     "gate": ""
+    },
+    {
+     "slug": "with-storage",
+     "name": "With storage",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "wall-art-and-frames",
+   "name": "Wall art and frames",
+   "kind": "mainstream",
+   "gate": "Something worth looking at, framed so it stays flat.",
+   "branches": [
+    {
+     "slug": "prints",
+     "name": "Prints",
+     "gate": ""
+    },
+    {
+     "slug": "canvas",
+     "name": "Canvas",
+     "gate": ""
+    },
+    {
+     "slug": "photo-frames",
+     "name": "Photo frames",
+     "gate": ""
+    },
+    {
+     "slug": "wall-plates",
+     "name": "Wall plates",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "rugs-and-carpets",
+   "name": "Rugs and carpets",
+   "kind": "mainstream",
+   "gate": "A pile that survives feet and a vacuum, in the size the room needs.",
+   "branches": [
+    {
+     "slug": "hand-knotted",
+     "name": "Hand-knotted",
+     "gate": ""
+    },
+    {
+     "slug": "machine-made",
+     "name": "Machine-made",
+     "gate": ""
+    },
+    {
+     "slug": "dhurries",
+     "name": "Dhurries",
+     "gate": ""
+    },
+    {
+     "slug": "doormats",
+     "name": "Doormats",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "curtains-and-blinds",
+   "name": "Curtains and blinds",
+   "kind": "mainstream",
+   "gate": "Fabric heavy enough to darken and hang straight, in the size the window needs.",
+   "branches": [
+    {
+     "slug": "blackout",
+     "name": "Blackout",
+     "gate": ""
+    },
+    {
+     "slug": "sheer",
+     "name": "Sheer",
+     "gate": ""
+    },
+    {
+     "slug": "roller-blinds",
+     "name": "Roller blinds",
+     "gate": ""
+    },
+    {
+     "slug": "roman-blinds",
+     "name": "Roman blinds",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "fragrance-for-the-home",
+   "name": "Fragrance for the home",
+   "kind": "mainstream",
+   "gate": "A scent that fills a room without being sweet, and lasts as long as it claims.",
+   "branches": [
+    {
+     "slug": "candles",
+     "name": "Candles",
+     "gate": ""
+    },
+    {
+     "slug": "diffusers",
+     "name": "Diffusers",
+     "gate": ""
+    },
+    {
+     "slug": "incense",
+     "name": "Incense",
+     "gate": ""
+    },
+    {
+     "slug": "room-sprays",
+     "name": "Room sprays",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

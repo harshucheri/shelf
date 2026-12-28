@@ -1,0 +1,335 @@
+{
+ "name": "Kitchen",
+ "categories": [
+  {
+   "slug": "cookware",
+   "name": "Cookware",
+   "kind": "mainstream",
+   "gate": "A base that spreads heat evenly, a build that lasts, and a cooking surface you are comfortable with.",
+   "branches": [
+    {
+     "slug": "stainless-steel",
+     "name": "Stainless steel",
+     "gate": "Triply or heavy-gauge steel that spreads heat evenly and does not warp.",
+     "pick": {
+      "images": [
+       "photos/p2/kadhai-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "3.8 litres"
+       },
+       {
+        "k": "Diameter",
+        "v": "26 cm"
+       },
+       {
+        "k": "Warranty",
+        "v": "5 years"
+       }
+      ],
+      "brand": "Prestige",
+      "name": "Platina Popular Kadhai 26 cm, 3.8 L",
+      "price": 1463,
+      "store": "Flipkart",
+      "rating": 4.3,
+      "ratings": 11961,
+      "url": "https://www.flipkart.com/prestige-platina-popular-kadhai-26-cm-diameter-lid-3-8-l-capacity/p/itm952487410b14e",
+      "image": "photos/p2/kadhai-1.jpg",
+      "proof": "3.8 L, 26 cm, impact-forged stainless base, gas and induction, toughened glass lid, 5-year warranty on the product",
+      "what": "A 3.8-litre stainless steel kadhai, 26 cm across, with a toughened glass lid and handles that stay cool.",
+      "does": "It is the one pan for a family-sized sabzi, a dal tadka or a batch of pakoras, on gas or on an induction ring, and it goes straight into the sink afterwards.",
+      "beat": "Most steel kadhais are pressed from a single sheet, so the base is as thin as the wall. This one has a forged, bonded bottom that holds heat across the whole base and takes induction, and Prestige gives five years on the product. Know that bare steel sticks until the pan is properly hot, so the first few cooks will teach you the pan.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "cast-iron",
+     "name": "Cast iron",
+     "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat."
+    },
+    {
+     "slug": "non-stick-pfas-free",
+     "name": "Non-stick, PFAS-free",
+     "gate": "A non-stick surface that says what it is made of and is free of PFAS."
+    },
+    {
+     "slug": "pressure-cookers",
+     "name": "Pressure cookers",
+     "gate": "A body thick enough to hold pressure safely, with a certified valve and a real warranty.",
+     "pick": {
+      "images": [
+       "photos/p2/cooker-hawkins-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "3 litres"
+       },
+       {
+        "k": "Base",
+        "v": "3.25 mm aluminium"
+       },
+       {
+        "k": "Guarantee",
+        "v": "5 years"
+       }
+      ],
+      "brand": "Hawkins",
+      "name": "Classic Tall CL3T 3 L",
+      "price": 1401,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 56010,
+      "url": "https://www.flipkart.com/hawkins-classic-tall-cl3t-3-l-inner-lid-pressure-cooker/p/itmdf06df2cd1f34",
+      "image": "photos/p2/cooker-hawkins-1.jpg",
+      "proof": "3.25 mm base, pure virgin aluminium, mirror polished, inner lid with a safety lid that will not open under pressure, improved pressure regulator, 5-year guarantee",
+      "what": "A 3-litre aluminium pressure cooker with an inner lid, a 3.25 mm base and a five-year guarantee.",
+      "does": "It takes a dal or rice for three or four people from cold to done in a few minutes on a low flame, and the inner lid lifts off as one piece instead of unscrewing.",
+      "beat": "What sets it apart is metal: 3.25 mm of virgin aluminium that spreads the heat instead of scorching one spot, mirror polished inside and out, with Hawkins' five-year guarantee behind it. Know that it is aluminium, so it is not dishwasher safe and it will not go on an induction ring.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "bakeware",
+     "name": "Bakeware",
+     "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface."
+    }
+   ],
+   "blurb": "5 branches, two answered. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "small-appliances",
+   "name": "Small appliances",
+   "kind": "mainstream",
+   "gate": "Enough power for the job, a warranty worth having, and parts you can actually buy.",
+   "branches": [
+    {
+     "slug": "mixer-grinders",
+     "name": "Mixer grinders",
+     "gate": "A motor with real wattage for Indian grinding, and a warranty on the motor.",
+     "pick": {
+      "images": [
+       "photos/p2/mixer-bosch-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Motor",
+        "v": "1000 W, copper winding"
+       },
+       {
+        "k": "Jars",
+        "v": "4"
+       },
+       {
+        "k": "Warranty",
+        "v": "2 years, 5 on the motor"
+       }
+      ],
+      "brand": "Bosch",
+      "name": "TrueMixx Pro 1000 W MGM8842MIN",
+      "price": 6109,
+      "store": "Flipkart",
+      "rating": 4.5,
+      "ratings": 30496,
+      "url": "https://www.flipkart.com/bosch-truemixx-pro-mgm8842min-1000-w-mixer-grinder-4-jars-black-steel/p/itmc7152d12b913e",
+      "image": "photos/p2/mixer-bosch-1.jpg",
+      "proof": "1000 W copper-wound motor with overload cut-off, four jars including a 1.5 L wet jar and a juicer, lid locks on every jar, pounding blade, 2-year warranty and 5 years on the motor",
+      "what": "A 1000-watt mixer grinder with four jars, lids that lock themselves down, and a blunt pounding blade for dry spices.",
+      "does": "It grinds idli-dosa batter smooth in under a minute without warming it, and it will powder a jar of whole spices while you get on with something else, because the lids hold without a hand on them.",
+      "beat": "Most grinders in Indian kitchens run 500 to 750 watts. This one is 1000 watts of copper winding with an overload cut-off, and a review that tested it with a tachometer and a decibel meter found the wet grinding better than most and the service a doorstep pickup. Know that it is loud, 95 to 100 dB in that test, and the chutney jar leaves coarse bits, so grind small quantities in the big jar.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "air-fryers",
+     "name": "Air fryers",
+     "gate": "A basket big enough for a family portion, with heat that circulates evenly.",
+     "pick": {
+      "images": [
+       "photos/p2/airfryer-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "4.2 litres"
+       },
+       {
+        "k": "Power",
+        "v": "1500 W"
+       },
+       {
+        "k": "Warranty",
+        "v": "2 years"
+       }
+      ],
+      "brand": "Philips",
+      "name": "1000 Series Airfryer NA120/00",
+      "price": 4451,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 25554,
+      "url": "https://www.flipkart.com/philips-na120-00-air-fryer-90-less-fat-1500w-4-2-liter-rapid-technology-black/p/itmaf10e1713a251",
+      "image": "photos/p2/airfryer-1.jpg",
+      "proof": "4.2 litres, 1500 W, Rapid Air, one time dial and one temperature dial, 2-year warranty",
+      "what": "A 4.2-litre air fryer with a dial for time and a dial for temperature, at 1500 watts.",
+      "does": "It turns out a batch of fries or nuggets evenly in about ten minutes without a pan of oil, and the basket and tray go straight into the sink.",
+      "beat": "A reviewer who tested it found the cooking even across the basket and the matte finish solid, and Philips gives two years on it. Know that there is no window to watch the food through, and the timer dial is marked every ten minutes, so a three-minute or fifteen-minute cook is guesswork.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "kettles",
+     "name": "Kettles",
+     "gate": "A steel body, a concealed element and a cut-off that works.",
+     "pick": {
+      "images": [
+       "photos/p2/kettle-1.jpg",
+       "photos/p2/kettle-2.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Inner body",
+        "v": "304 stainless steel"
+       },
+       {
+        "k": "Capacity",
+        "v": "1.2 litres"
+       },
+       {
+        "k": "Power",
+        "v": "1250 W"
+       }
+      ],
+      "brand": "Havells",
+      "name": "Aqua Plus 1.2 L Electric Kettle",
+      "price": 1878,
+      "store": "Flipkart",
+      "rating": 4.5,
+      "ratings": 20161,
+      "url": "https://www.flipkart.com/havells-aqua-plus-1250-w-electric-kettle/p/itm57a612dde7db1",
+      "image": "photos/p2/kettle-1.jpg",
+      "proof": "SS304 inner body, double wall, 1.2 L, 1250 W, auto shut-off, boil-dry protection, 2-year warranty",
+      "what": "A 1.2-litre electric kettle with a stainless steel interior and a double wall that stays cool on the outside.",
+      "does": "It boils two or three cups in a couple of minutes with no plastic touching the water, and it switches itself off when it is done.",
+      "beat": "What matters in a kettle is what touches your water: a 304 stainless interior behind a cool outer wall, boil-dry protection and a two-year warranty. Know that the cord is short at about 40 to 45 cm, and 1.2 litres is two or three cups, so chai for four means two boils.",
+      "checked": "2026-12-28"
+     }
+    },
+    {
+     "slug": "induction-cooktops",
+     "name": "Induction cooktops",
+     "gate": "Power that holds at low settings, with a surface that takes a hot pan.",
+     "empty": "Every cooktop that sells in volume sits at the bar or under it: Prestige 2000 W at 4.2 with 11,492 ratings and Rs 2,599, Prestige 2200 W at 4.2 with 15,552, Lifelong 1800 W at 4.1 with 21,007, V-Guard 2000 W at 4.0 with 7,066. The only ones above 4.2 have almost nobody behind them (Havells 2000 W infrared at 4.3 with 133, Prestige 2300 W at 4.5 with 49). This category is bought on price, so nothing here has both a good record and a crowd.",
+     "more": [
+      {
+       "name": "Prestige 2000 W induction cooktop",
+       "why": "4.2 with 11,492 ratings at Rs 2,599: at the bar, and the bar is above 4.2"
+      },
+      {
+       "name": "Havells 2000 W infrared cooktop",
+       "why": "4.3 but only 133 ratings"
+      },
+      {
+       "name": "Prestige 2300 W induction cooktop",
+       "why": "4.5 but only 49 ratings at Rs 4,555"
+      }
+     ]
+    },
+    {
+     "slug": "ovens",
+     "name": "Ovens",
+     "gate": "Even heat across the cavity, with a capacity that fits your trays.",
+     "pick": {
+      "images": [
+       "photos/p2/otg-agaro-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Capacity",
+        "v": "30 litres"
+       },
+       {
+        "k": "Power",
+        "v": "1500 W"
+       },
+       {
+        "k": "Modes",
+        "v": "6, plus rotisserie"
+       }
+      ],
+      "brand": "AGARO",
+      "name": "Marvel 30 L OTG 33393",
+      "price": 4999,
+      "store": "Flipkart",
+      "rating": 4.3,
+      "ratings": 1548,
+      "url": "https://www.flipkart.com/agaro-30-litre-motorised-rotisserie-oven-toaster-grill-otg-33393-black/p/itm42ef525cce410",
+      "image": "photos/p2/otg-agaro-1.jpg",
+      "proof": "30-litre cavity, 1500 W, six heating modes, motorised rotisserie rod, adjustable thermostat with auto shut-off and a ready bell",
+      "what": "A 30-litre oven toaster grill with six heating modes, a fan behind the element and a motorised rotisserie rod.",
+      "does": "It bakes a nine-inch cake or a tray of muffins without you standing over it, roasts a whole chicken on the turning rod, and takes a standard baking tray, which the small toaster ovens will not.",
+      "beat": "Most toaster ovens are 9 to 20 litres with one element and no fan, so a cake browns on top while the middle stays raw. This one has the 30-litre cavity, six modes, the fan and the motorised rod. It is verified on the listing's buyers rather than an owner review: 1,548 ratings at 4.3, and the complaint that repeats is that the body and the glass door run very hot in use, so give it room.",
+      "checked": "2026-12-28"
+     }
+    }
+   ],
+   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "storage-and-bottles",
+   "name": "Storage and bottles",
+   "kind": "mainstream",
+   "gate": "A material that is safe for food and drink, a lid that does not leak, and a size you will actually carry.",
+   "branches": [
+    {
+     "slug": "steel-bottles",
+     "name": "Steel bottles",
+     "gate": "Stainless steel, food grade, double-walled so it insulates, with a lid that seals. The grade is named where the brand publishes it.",
+     "empty": "The Milton Aura 1000 clears the rating bar: 4.3 from 6,640 buyers at Rs 988, in stock. No clean photograph of it exists: Milton, Flipkart and Nykaa publish it beside its printed retail box, pasted into a desk scene under a printed banner, or as marketing graphics with callouts. A frame of the bottle alone would fill this branch."
+    },
+    {
+     "slug": "plastic-bottles",
+     "name": "Plastic bottles",
+     "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped."
+    },
+    {
+     "slug": "glass-containers",
+     "name": "Glass containers",
+     "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal."
+    },
+    {
+     "slug": "lunch-boxes",
+     "name": "Lunch boxes",
+     "gate": "A box that keeps courses apart and does not leak in a bag."
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "dinnerware",
+   "name": "Dinnerware",
+   "kind": "mainstream",
+   "gate": "Material that takes a microwave and a dishwasher without crazing.",
+   "branches": [
+    {
+     "slug": "ceramic",
+     "name": "Ceramic",
+     "gate": ""
+    },
+    {
+     "slug": "melamine",
+     "name": "Melamine",
+     "gate": ""
+    },
+    {
+     "slug": "steel",
+     "name": "Steel",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

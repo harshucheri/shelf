@@ -1,0 +1,169 @@
+{
+ "name": "Tools and hardware",
+ "categories": [
+  {
+   "slug": "drills-and-drivers",
+   "name": "Drills and drivers",
+   "kind": "mainstream",
+   "gate": "Torque for the material you drill, and a battery that outlasts the job.",
+   "branches": [
+    {
+     "slug": "cordless-drills",
+     "name": "Cordless drills",
+     "gate": ""
+    },
+    {
+     "slug": "impact-drivers",
+     "name": "Impact drivers",
+     "gate": ""
+    },
+    {
+     "slug": "hammer-drills",
+     "name": "Hammer drills",
+     "gate": ""
+    },
+    {
+     "slug": "rotary-hammers",
+     "name": "Rotary hammers",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "hand-tools",
+   "name": "Hand tools",
+   "kind": "mainstream",
+   "gate": "Steel that does not round off, in the sizes the job needs.",
+   "branches": [
+    {
+     "slug": "screwdriver-sets",
+     "name": "Screwdriver sets",
+     "gate": ""
+    },
+    {
+     "slug": "spanners",
+     "name": "Spanners",
+     "gate": ""
+    },
+    {
+     "slug": "pliers",
+     "name": "Pliers",
+     "gate": ""
+    },
+    {
+     "slug": "hammers",
+     "name": "Hammers",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "ladders-and-steps",
+   "name": "Ladders and steps",
+   "kind": "mainstream",
+   "gate": "A frame that holds your weight steady, at the height you actually reach.",
+   "branches": [
+    {
+     "slug": "step-ladders",
+     "name": "Step ladders",
+     "gate": ""
+    },
+    {
+     "slug": "extension-ladders",
+     "name": "Extension ladders",
+     "gate": ""
+    },
+    {
+     "slug": "platform-ladders",
+     "name": "Platform ladders",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "fasteners-and-fittings",
+   "name": "Fasteners and fittings",
+   "kind": "mainstream",
+   "gate": "Steel that does not rust in a bathroom, holding the load it claims.",
+   "branches": [
+    {
+     "slug": "screws",
+     "name": "Screws",
+     "gate": ""
+    },
+    {
+     "slug": "anchors",
+     "name": "Anchors",
+     "gate": ""
+    },
+    {
+     "slug": "hinges",
+     "name": "Hinges",
+     "gate": ""
+    },
+    {
+     "slug": "channels",
+     "name": "Channels",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "measuring-tools",
+   "name": "Measuring tools",
+   "kind": "mainstream",
+   "gate": "A reading you can trust at the sizes you work in.",
+   "branches": [
+    {
+     "slug": "laser-measures",
+     "name": "Laser measures",
+     "gate": ""
+    },
+    {
+     "slug": "tape-measures",
+     "name": "Tape measures",
+     "gate": ""
+    },
+    {
+     "slug": "spirit-levels",
+     "name": "Spirit levels",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "safety-gear",
+   "name": "Safety gear",
+   "kind": "mainstream",
+   "gate": "Something that protects you and that you will actually wear.",
+   "branches": [
+    {
+     "slug": "helmets",
+     "name": "Helmets",
+     "gate": ""
+    },
+    {
+     "slug": "gloves",
+     "name": "Gloves",
+     "gate": ""
+    },
+    {
+     "slug": "goggles",
+     "name": "Goggles",
+     "gate": ""
+    },
+    {
+     "slug": "masks",
+     "name": "Masks",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

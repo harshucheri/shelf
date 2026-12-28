@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "slug": "bedroom-and-bedding",
+   "name": "Bedroom and bedding",
+   "file": "data/groups/bedroom-and-bedding.json"
+  },
+  {
+   "slug": "furniture",
+   "name": "Furniture",
+   "file": "data/groups/furniture.json"
+  },
+  {
+   "slug": "large-appliances",
+   "name": "Large appliances",
+   "file": "data/groups/large-appliances.json"
+  },
+  {
+   "slug": "electronics",
+   "name": "Electronics",
+   "file": "data/groups/electronics.json"
+  },
+  {
+   "slug": "lighting-and-decor",
+   "name": "Lighting and decor",
+   "file": "data/groups/lighting-and-decor.json"
+  },
+  {
+   "slug": "tools-and-hardware",
+   "name": "Tools and hardware",
+   "file": "data/groups/tools-and-hardware.json"
+  },
+  {
+   "slug": "baby-and-kids",
+   "name": "Baby and kids",
+   "file": "data/groups/baby-and-kids.json"
+  },
+  {
+   "slug": "pets",
+   "name": "Pets",
+   "file": "data/groups/pets.json"
+  },
+  {
+   "slug": "health-and-wellness",
+   "name": "Health and wellness",
+   "file": "data/groups/health-and-wellness.json"
+  },
+  {
+   "slug": "personal-care",
+   "name": "Personal care",
+   "file": "data/groups/personal-care.json"
+  },
+  {
+   "slug": "food-and-pantry",
+   "name": "Food and pantry",
+   "file": "data/groups/food-and-pantry.json"
+  },
+  {
+   "slug": "home-air-and-water",
+   "name": "Home air and water",
+   "file": "data/groups/home-air-and-water.json"
+  },
+  {
+   "slug": "kitchen",
+   "name": "Kitchen",
+   "file": "data/groups/kitchen.json"
+  },
+  {
+   "slug": "cleaning-and-laundry",
+   "name": "Cleaning and laundry",
+   "file": "data/groups/cleaning-and-laundry.json"
+  },
+  {
+   "slug": "garden-and-plants",
+   "name": "Garden and plants",
+   "file": "data/groups/garden-and-plants.json"
+  },
+  {
+   "slug": "electricals-and-power",
+   "name": "Electricals and power",
+   "file": "data/groups/electricals-and-power.json"
+  },
+  {
+   "slug": "fitness-and-health-at-home",
+   "name": "Fitness and health at home",
+   "file": "data/groups/fitness-and-health-at-home.json"
+  },
+  {
+   "slug": "desk-and-stationery",
+   "name": "Desk and stationery",
+   "file": "data/groups/desk-and-stationery.json"
+  },
+  {
+   "slug": "travel-and-outdoor",
+   "name": "Travel and outdoor",
+   "file": "data/groups/travel-and-outdoor.json"
+  }
+ ]
+}

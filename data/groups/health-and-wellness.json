@@ -1,0 +1,150 @@
+{
+ "name": "Health and wellness",
+ "categories": [
+  {
+   "slug": "supplements",
+   "name": "Supplements",
+   "kind": "specialist",
+   "gate": "An active at a dose that does something, from a maker who will show you the test.",
+   "branches": [
+    {
+     "slug": "multivitamins",
+     "name": "Multivitamins",
+     "gate": ""
+    },
+    {
+     "slug": "omega-3",
+     "name": "Omega-3",
+     "gate": ""
+    },
+    {
+     "slug": "vitamin-d",
+     "name": "Vitamin D",
+     "gate": ""
+    },
+    {
+     "slug": "protein",
+     "name": "Protein",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "first-aid",
+   "name": "First aid",
+   "kind": "mainstream",
+   "gate": "The things you reach for in the first five minutes, complete and in date.",
+   "branches": [
+    {
+     "slug": "kits",
+     "name": "Kits",
+     "gate": ""
+    },
+    {
+     "slug": "bandages",
+     "name": "Bandages",
+     "gate": ""
+    },
+    {
+     "slug": "antiseptics",
+     "name": "Antiseptics",
+     "gate": ""
+    },
+    {
+     "slug": "instant-ice",
+     "name": "Instant ice",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "pain-relief",
+   "name": "Pain relief",
+   "kind": "mainstream",
+   "gate": "Something that eases the pain without a claim it cannot back.",
+   "branches": [
+    {
+     "slug": "topical-gels",
+     "name": "Topical gels",
+     "gate": ""
+    },
+    {
+     "slug": "sprays",
+     "name": "Sprays",
+     "gate": ""
+    },
+    {
+     "slug": "heat-and-cold-packs",
+     "name": "Heat and cold packs",
+     "gate": ""
+    },
+    {
+     "slug": "supports",
+     "name": "Supports",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "home-diagnostics",
+   "name": "Home diagnostics",
+   "kind": "specialist",
+   "gate": "A reading you can trust, on a device that survives daily use.",
+   "branches": [
+    {
+     "slug": "bp-monitors",
+     "name": "BP monitors",
+     "gate": ""
+    },
+    {
+     "slug": "glucometers",
+     "name": "Glucometers",
+     "gate": ""
+    },
+    {
+     "slug": "thermometers",
+     "name": "Thermometers",
+     "gate": ""
+    },
+    {
+     "slug": "pulse-oximeters",
+     "name": "Pulse oximeters",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "oral-and-personal-hygiene-staples",
+   "name": "Oral and personal hygiene staples",
+   "kind": "mainstream",
+   "gate": "An active at a strength that does something, from a brand that names it.",
+   "branches": [
+    {
+     "slug": "toothpaste",
+     "name": "Toothpaste",
+     "gate": ""
+    },
+    {
+     "slug": "toothbrushes",
+     "name": "Toothbrushes",
+     "gate": ""
+    },
+    {
+     "slug": "mouthwash",
+     "name": "Mouthwash",
+     "gate": ""
+    },
+    {
+     "slug": "floss",
+     "name": "Floss",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

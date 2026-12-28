@@ -1,0 +1,200 @@
+{
+ "name": "Home air and water",
+ "categories": [
+  {
+   "slug": "air-purifiers",
+   "name": "Air purifiers",
+   "kind": "premium",
+   "gate": "Particle CADR in m\u00b3/h with its test standard, and the replacement filter price, are both on the listing.",
+   "branches": [
+    {
+     "slug": "room-purifiers-by-cadr-band",
+     "name": "Room purifiers by CADR band",
+     "gate": "",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/purifier-mi-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Particle CADR",
+         "v": "360 m\u00b3/h"
+        },
+        {
+         "k": "Filter",
+         "v": "3-stage composite"
+        },
+        {
+         "k": "Coverage",
+         "v": "up to 43 m\u00b2"
+        }
+       ],
+       "brand": "Xiaomi",
+       "name": "Mi Smart Air Purifier 4 Lite",
+       "price": 10999,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 3014,
+       "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832",
+       "image": "photos/p2/purifier-mi-1.jpg",
+       "proof": "360 m\u00b3/h particle CADR and 120 m\u00b3/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
+       "what": "An air purifier with a 360 m\u00b3/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
+       "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
+       "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m\u00b3/h is a bedroom machine, not a whole-floor one.",
+       "checked": "2026-12-28"
+      },
+      {
+       "images": [
+        "photos/p2/purifier-philips-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Particle CADR",
+         "v": "520 m\u00b3/h"
+        },
+        {
+         "k": "Room",
+         "v": "up to 62 m\u00b2"
+        },
+        {
+         "k": "Filter",
+         "v": "3-layer NanoProtect HEPA + carbon"
+        },
+        {
+         "k": "Filter cost",
+         "v": "Rs 4,995"
+        }
+       ],
+       "brand": "Philips",
+       "name": "3200i Series AC3221/63",
+       "price": 17799,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1824,
+       "url": "https://www.flipkart.com/philips-ac3221-63-covers-large-rooms-135-m2-1450-sqft-520-m3-h-cadr-dual-fan-quiet-silentwings-3-layer-hepa-nanoprotect-aerasense-pm2-5-temp-humidity-sensors-air-app-portable-room-air-purifier/p/itm77ec5c34c012e",
+       "image": "photos/p2/purifier-philips-1.jpg",
+       "proof": "520 m\u00b3/h particle CADR, rooms up to 62 m\u00b2, 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 \u00b5m), PM2.5 and gas sensors, Air+ app, filter Rs 4,995",
+       "what": "A 520 m\u00b3/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
+       "does": "It cleans a room up to 62 m\u00b2, close to twice the floor the Xiaomi covers, and it senses gas and smoke as well as dust, so a kitchen spill or a bad-air night shows up instead of hiding under the particle number.",
+       "beat": "What the cheaper boxes cannot match is 520 m\u00b3/h with a gas sensor as well as a particle one, and Philips' service network is the one rated excellent for India rather than unknown. Know that Philips will not name a HEPA class: it claims 99.97% at 0.003 microns, which is H13 territory rather than the H14 the Sharps advertise, the filter is about Rs 4,995 a change, and top speed is loud.",
+       "checked": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "slug": "smoke-and-delhi-winter",
+     "name": "Smoke and Delhi winter",
+     "gate": ""
+    },
+    {
+     "slug": "car-purifiers",
+     "name": "Car purifiers",
+     "gate": ""
+    },
+    {
+     "slug": "replacement-filters",
+     "name": "Replacement filters",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, one answered with two picks. On H14: none of the four machines that carry it clears his rating floor - Sharp FP-J80M-H is 4.4 from 34 at Rs 17,400, Shark HP300 carries no ratings at Rs 27,999, Praan HIVE at Rs 49,999 has no marketplace rating I can read, and Smart Air Ladakh Pro 1500C at Rs 78,654 is out of stock."
+  },
+  {
+   "slug": "water-purifiers",
+   "name": "Water purifiers",
+   "kind": "premium",
+   "gate": "Enough stages for Indian water, with cartridges you can afford to replace.",
+   "branches": [
+    {
+     "slug": "ro",
+     "name": "RO",
+     "gate": ""
+    },
+    {
+     "slug": "uv-and-uf",
+     "name": "UV and UF",
+     "gate": ""
+    },
+    {
+     "slug": "gravity-non-electric",
+     "name": "Gravity, non-electric",
+     "gate": ""
+    },
+    {
+     "slug": "alkaline",
+     "name": "Alkaline",
+     "gate": ""
+    },
+    {
+     "slug": "cartridges",
+     "name": "Cartridges",
+     "gate": ""
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "humidifiers-and-dehumidifiers",
+   "name": "Humidifiers and dehumidifiers",
+   "kind": "mainstream",
+   "gate": "A tank that runs a night, sized for the room it sits in.",
+   "branches": [
+    {
+     "slug": "humidifiers",
+     "name": "Humidifiers",
+     "gate": ""
+    },
+    {
+     "slug": "dehumidifiers",
+     "name": "Dehumidifiers",
+     "gate": ""
+    }
+   ],
+   "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "fans-and-coolers",
+   "name": "Fans and coolers",
+   "kind": "mainstream",
+   "gate": "Air that reaches you, at a power draw that does not show on the bill.",
+   "branches": [
+    {
+     "slug": "ceiling",
+     "name": "Ceiling",
+     "gate": ""
+    },
+    {
+     "slug": "table-and-pedestal",
+     "name": "Table and pedestal",
+     "gate": ""
+    },
+    {
+     "slug": "air-coolers",
+     "name": "Air coolers",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "geysers",
+   "name": "Geysers",
+   "kind": "mainstream",
+   "gate": "Hot water that lasts a shower, in a tank that does not rust.",
+   "branches": [
+    {
+     "slug": "storage",
+     "name": "Storage",
+     "gate": ""
+    },
+    {
+     "slug": "instant",
+     "name": "Instant",
+     "gate": ""
+    }
+   ],
+   "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "name": "Travel and outdoor",
+ "categories": [
+  {
+   "slug": "luggage",
+   "name": "Luggage",
+   "kind": "mainstream",
+   "gate": "A shell that survives an airport, wheels that roll, and a warranty worth having.",
+   "branches": [
+    {
+     "slug": "hardshell",
+     "name": "Hardshell",
+     "gate": ""
+    },
+    {
+     "slug": "soft",
+     "name": "Soft",
+     "gate": ""
+    },
+    {
+     "slug": "cabin",
+     "name": "Cabin",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "travel-adapters",
+   "name": "Travel adapters",
+   "kind": "mainstream",
+   "gate": "Plugs that fit where you are going, rated for what you plug in.",
+   "branches": [
+    {
+     "slug": "universal",
+     "name": "Universal",
+     "gate": ""
+    },
+    {
+     "slug": "country-specific",
+     "name": "Country-specific",
+     "gate": ""
+    },
+    {
+     "slug": "voltage-converters",
+     "name": "Voltage converters",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "rain-gear",
+   "name": "Rain gear",
+   "kind": "mainstream",
+   "gate": "Something that keeps you dry in real rain, that you will carry.",
+   "branches": [
+    {
+     "slug": "umbrellas",
+     "name": "Umbrellas",
+     "gate": ""
+    },
+    {
+     "slug": "raincoats",
+     "name": "Raincoats",
+     "gate": ""
+    },
+    {
+     "slug": "shoe-covers",
+     "name": "Shoe covers",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "car-care",
+   "name": "Car care",
+   "kind": "mainstream",
+   "gate": "Something that cleans without dulling the paint.",
+   "branches": [
+    {
+     "slug": "cleaning",
+     "name": "Cleaning",
+     "gate": ""
+    },
+    {
+     "slug": "polish",
+     "name": "Polish",
+     "gate": ""
+    },
+    {
+     "slug": "accessories",
+     "name": "Accessories",
+     "gate": ""
+    }
+   ],
+   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}

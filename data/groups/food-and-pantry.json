@@ -1,0 +1,214 @@
+{
+ "name": "Food and pantry",
+ "categories": [
+  {
+   "slug": "honey",
+   "name": "Honey",
+   "kind": "mainstream",
+   "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+   "branches": [
+    {
+     "slug": "manuka-umf-or-mgo",
+     "name": "Manuka (UMF or MGO)",
+     "gate": "",
+     "pick": {
+      "images": [
+       "photos/p2/honey-manuka-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Grade",
+        "v": "UMF 10+"
+       },
+       {
+        "k": "MGO",
+        "v": "263+"
+       },
+       {
+        "k": "Size",
+        "v": "250 g"
+       }
+      ],
+      "brand": "Manuka Health",
+      "name": "Raw Manuka Honey, UMF 10+, MGO 263+",
+      "price": 2689.5,
+      "store": "iHerb",
+      "rating": 4.8,
+      "ratings": 8038,
+      "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
+      "image": "photos/honey-manuka.jpg",
+      "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
+      "what": "Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
+      "does": "That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.",
+      "beat": "What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a certified grade rather than a marketing word, with 8,038 buyers at 4.8 behind it. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jars sold for throat claims, and 250 g is a small jar.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own."
+     },
+     "alt": {
+      "brand": "Comvita",
+      "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
+      "level": "Same UMF 10+ grade and the same MGO number, in a 500 g jar at roughly half the price per gram.",
+      "price": 5844.35,
+      "store": "iHerb",
+      "rating": 4.7,
+      "ratings": 4929,
+      "url": "https://in.iherb.com/pr/comvita-manuka-honey-umf-10-mgo-263-17-6-oz-500-g/95048",
+      "image": "photos/honey-comvita.jpg",
+      "images": [
+       "photos/p2/honey-comvita-1.jpg",
+       "photos/p2/honey-comvita-2.jpg",
+       "photos/p2/honey-comvita-3.jpg"
+      ]
+     }
+    },
+    {
+     "slug": "raw-and-unprocessed",
+     "name": "Raw and unprocessed",
+     "gate": ""
+    },
+    {
+     "slug": "single-origin-floral",
+     "name": "Single-origin floral",
+     "gate": ""
+    },
+    {
+     "slug": "everyday-blended",
+     "name": "Everyday blended",
+     "gate": ""
+    },
+    {
+     "slug": "infused",
+     "name": "Infused",
+     "gate": ""
+    }
+   ],
+   "floor": {
+    "rating": 4.6,
+    "count": 300,
+    "note": "ingested, so both numbers are held high"
+   },
+   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+  },
+  {
+   "slug": "oils-and-ghee",
+   "name": "Oils and ghee",
+   "kind": "mainstream",
+   "gate": "A method you can trust, in a fat figure that suits how you cook.",
+   "branches": [
+    {
+     "slug": "cold-pressed",
+     "name": "Cold-pressed",
+     "gate": ""
+    },
+    {
+     "slug": "refined",
+     "name": "Refined",
+     "gate": ""
+    },
+    {
+     "slug": "extra-virgin-olive",
+     "name": "Extra-virgin olive",
+     "gate": ""
+    },
+    {
+     "slug": "a2-ghee",
+     "name": "A2 ghee",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "dry-fruits-and-nuts",
+   "name": "Dry fruits and nuts",
+   "kind": "mainstream",
+   "gate": "Nuts that are fresh, from an origin worth naming, in a pack that keeps them that way.",
+   "branches": [
+    {
+     "slug": "whole",
+     "name": "Whole",
+     "gate": ""
+    },
+    {
+     "slug": "roasted-and-salted",
+     "name": "Roasted and salted",
+     "gate": ""
+    },
+    {
+     "slug": "seeds",
+     "name": "Seeds",
+     "gate": ""
+    },
+    {
+     "slug": "trail-mixes",
+     "name": "Trail mixes",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "spices-and-masalas",
+   "name": "Spices and masalas",
+   "kind": "mainstream",
+   "gate": "Whole spice, ground recently, from a brand that names what is in the pack.",
+   "branches": [
+    {
+     "slug": "whole",
+     "name": "Whole",
+     "gate": ""
+    },
+    {
+     "slug": "ground",
+     "name": "Ground",
+     "gate": ""
+    },
+    {
+     "slug": "blends",
+     "name": "Blends",
+     "gate": ""
+    },
+    {
+     "slug": "organic",
+     "name": "Organic",
+     "gate": ""
+    }
+   ],
+   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+  },
+  {
+   "slug": "tea-and-coffee",
+   "name": "Tea and coffee",
+   "kind": "mainstream",
+   "gate": "A garden or region worth naming, and a date that tells you how fresh it is.",
+   "branches": [
+    {
+     "slug": "leaf-tea",
+     "name": "Leaf tea",
+     "gate": ""
+    },
+    {
+     "slug": "green-and-herbal",
+     "name": "Green and herbal",
+     "gate": ""
+    },
+    {
+     "slug": "beans",
+     "name": "Beans",
+     "gate": ""
+    },
+    {
+     "slug": "ground-coffee",
+     "name": "Ground coffee",
+     "gate": ""
+    },
+    {
+     "slug": "instant",
+     "name": "Instant",
+     "gate": ""
+    }
+   ],
+   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+  }
+ ]
+}
