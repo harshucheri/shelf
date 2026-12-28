@@ -14,7 +14,8 @@
    "A second pick that is not genuinely level with the first."
   ],
   "note": "Floors last reviewed 28 Dec 2026. Prices and ratings are checked on the day shown on each row and drift after that.",
-  "photos": "Every frame is a real photograph of that exact product: sharp, at least 1,000 px on the long edge, not upscaled, with nothing printed over it and no collage. A spec diagram is not a photograph. Where only one clean frame exists, the row says so rather than padding the set."
+  "photos": "Every frame is a real photograph of that exact product: sharp, at least 1,000 px on the long edge, not upscaled, with nothing printed over it and no collage. A spec diagram is not a photograph. Where only one clean frame exists, the row says so rather than padding the set.",
+  "popular": "Clearing those numbers only gets a product into the room. The pick is the one that does something for you that the bestseller does not: a fill that does not flatten, a lid that opens one-handed, a grade you can check on the label. If the only thing a product offers is being cheap or being popular, it is not here."
  },
  "groups": [
   {
@@ -225,7 +226,7 @@
         "proof": "AirGen memory foam over support foam, medium feel, 100-night trial",
         "what": "A medium-feel foam mattress: memory foam over a support base.",
         "does": "It takes the weight off your shoulder and hip without letting you sink to the floor, with a 100-night trial.",
-        "beat": "It beat SleepyCat's own Ultima, the cooler 7-zone foam, on what a night costs: Rs 6,549 against Rs 13,299 for the same medium feel."
+        "beat": "It beat the cheaper foam mattresses on support, not on price: the memory foam sits on a support base that holds your hips up, and you get 100 nights to send it back if your back disagrees."
        },
        "more": [
         {
@@ -2383,7 +2384,7 @@
         "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand",
         "what": "Raw Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
         "does": "That grade is the first with real antibacterial activity, so a teaspoon does the job you bought it for.",
-        "beat": "It beat the cheaper Manuka jars on proof: the UMF and MGO numbers are printed on the jar, and 8,038 buyers rate it 4.8."
+        "beat": "It beat the other Manuka jars on proof: the UMF and MGO numbers are printed on the jar, and 8,038 buyers rate it 4.8."
        },
        "alt": {
         "brand": "Comvita",
@@ -2814,6 +2815,12 @@
        "empty": "The Milton Aura 1000 clears the rating bar: 4.3 from 6,640 buyers at Rs 988, in stock. No clean photograph of it exists: Milton, Flipkart and Nykaa publish it beside its printed retail box, pasted into a desk scene under a printed banner, or as marketing graphics with callouts. A frame of the bottle alone would fill this branch."
       },
       {
+       "slug": "plastic-bottles",
+       "name": "Plastic bottles",
+       "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped.",
+       "empty": "Empty for now. This branch takes a plastic bottle that clears 4.2 with 1,000 buyers, has a clean photograph of itself, and does something the next bottle does not: an insulated wall, a lid that opens one-handed, a fridge set that stacks without leaking, or a body marked with how much you have drunk. A plain screw-cap bottle is not enough however many people bought it."
+      },
+      {
        "slug": "glass-containers",
        "name": "Glass containers",
        "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
@@ -2826,7 +2833,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
     },
     {
      "slug": "dinnerware",
