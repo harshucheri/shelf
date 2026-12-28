@@ -664,12 +664,14 @@
       {
        "slug": "cassette",
        "name": "Cassette",
-       "gate": ""
+       "gate": "",
+       "empty": "No cassette unit on any marketplace carries a rating and a count I can point at, so nothing here clears the gate. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines."
       },
       {
        "slug": "portable",
        "name": "Portable",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate. What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each."
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -698,7 +700,8 @@
       {
        "slug": "built-in-ovens",
        "name": "Built-in ovens",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate in this branch. The convection ovens that do clear, like the IFB 28 L at 4.4 from 83,293, are countertop units, and the built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings."
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
@@ -717,12 +720,14 @@
       {
        "slug": "built-in",
        "name": "Built-in",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate. The only dishwasher that clears both numbers is the Bosch 13-place freestanding at 4.3 from 5,384, which is the pick in the freestanding branch; no built-in unit here carries a count above 1,000 with a rating above 4.2."
       },
       {
        "slug": "tabletop",
        "name": "Tabletop",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate. The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings."
       }
      ],
      "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -741,17 +746,20 @@
       {
        "slug": "gas-hobs",
        "name": "Gas hobs",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate. The best seller is 4.2 from 137,451 ratings at Rs 1,962, which sits on the line rather than above it, and every other glass hob here is 4.1 or lower."
       },
       {
        "slug": "induction-hobs",
        "name": "Induction hobs",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing clears the gate. The Prestige 2000 W is 4.2 from 11,492 ratings at Rs 2,599, on the line rather than above it, and the rest of the field is 4.0."
       },
       {
        "slug": "hobs-and-chimney-sets",
        "name": "Hobs and chimney sets",
-       "gate": ""
+       "gate": "",
+       "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to."
       }
      ],
      "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
