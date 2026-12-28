@@ -444,7 +444,8 @@
     {
      "slug": "fluoride-free",
      "name": "Fluoride-free toothpaste",
-     "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk."
+     "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
+     "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page."
     },
     {
      "slug": "everyday-toothpaste",
@@ -642,7 +643,7 @@
      ]
     }
    ],
-   "blurb": "15 branches, fourteen answered. Each one states what gets in."
+   "blurb": "15 branches, fifteen answered. Each one states what gets in."
   },
   {
    "slug": "skincare",
