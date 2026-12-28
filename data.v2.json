@@ -2810,7 +2810,38 @@
        "slug": "air-fryers",
        "name": "Air fryers",
        "gate": "A basket big enough for a family portion, with heat that circulates evenly.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
+       "pick": {
+        "images": [
+         "photos/p2/airfryer-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "4.2 litres"
+         },
+         {
+          "k": "Power",
+          "v": "1500 W"
+         },
+         {
+          "k": "Warranty",
+          "v": "2 years"
+         }
+        ],
+        "brand": "Philips",
+        "name": "1000 Series Airfryer NA120/00",
+        "price": 4529,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 2005,
+        "url": "https://www.flipkart.com/philips-na120-00-air-fryer-90-less-fat-1500w-4-2-liter-rapid-technology-black/p/itmaf10e1713a251",
+        "image": "photos/p2/airfryer-1.jpg",
+        "proof": "4.2 litres, 1500 W, Rapid Air, one time dial and one temperature dial, 2-year warranty",
+        "what": "A 4.2-litre air fryer with a dial for time and a dial for temperature, at 1500 watts.",
+        "does": "It turns out a batch of fries or nuggets evenly in about ten minutes without a pan of oil, and the basket and tray go straight into the sink.",
+        "beat": "It beat the cheaper fryers on evenness and build: a reviewer who tested it found the cooking even and the matte finish solid, and Philips gives two years. Know that there is no window to watch the food through, and the timer dial is marked every ten minutes, so a three-minute or fifteen-minute cook is guesswork."
+       }
       },
       {
        "slug": "kettles",
@@ -2831,7 +2862,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "storage-and-bottles",
