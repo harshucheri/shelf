@@ -16,6 +16,8 @@
   // Rating line: names where the count comes from, and says so when there is no public count.
   function rateParts(p) {
     if (!p.ratings) return { on: false, text: 'no public rating count' };
+    // A note that already opens with the rating and count replaces the prefix rather than following it.
+    if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: !!p.rating, text: p.ratingsNote };
     const bits = [];
     if (p.ratingsNote) bits.push(p.ratingsNote);
     const namesStore = p.ratingsNote && /\bon\b/.test(p.ratingsNote);
