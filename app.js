@@ -137,6 +137,7 @@
     renderRail(c); renderChips(c);
     const f = floors();
     const answered = picksOf(c).length;
+    const pickTotal = c.branches.reduce((n, b) => n + listPicks(b).length, 0);
     const rows = c.branches.map((b, i) => {
       const bg = (b.gate && b.gate !== c.gate) ? b.gate : '';
       if (!listPicks(b).length) {
@@ -175,7 +176,7 @@
         <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
-        <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span><span>${esc(c.group)}</span></div>
+        <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
       </header>
       <div class="branches">${rows}</div>
     </div>`;
@@ -192,8 +193,7 @@
     const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
     renderRail(c); renderChips(c);
     const p = pl[idx];
-    const other = pl.length > 1 ? pl[idx === 0 ? 1 : 0] : null;
-    const otherIdx = idx === 0 ? 1 : 0;
+    const others = pl.map((q, k) => ({ q, k })).filter((x) => x.k !== idx);
     const f = floors();
     const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const photoNote = (p.images || []).length < 3
@@ -214,12 +214,12 @@
         <p class="tri-row"><span class="tri-n">02</span><span class="tri-t">${esc(p.does || '')}</span></p>
         <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
       </div>
-      ${other ? `<div class="p-section alt-block"><h2>The other pick for this branch</h2>
-        <a class="alt big" href="#/p/${esc(pickSlug(c, b, otherIdx))}">
-          <span class="alt-name">${esc(other.brand)} ${esc(other.name)}</span>
-          <span class="alt-why">${esc(other.what || '')}</span>
-          <span class="alt-line">${other.price ? esc(inr(other.price)) + ' · ' : ''}${esc(other.store || '')}${other.rating ? ' · ' + esc(other.rating.toFixed(1)) + ' with ' + esc(count(other.ratings)) + ' ratings' : ''}</span>
-        </a></div>` : ''}
+      ${others.length ? `<div class="p-section alt-block"><h2>${others.length === 1 ? 'The other pick for this branch' : 'The other picks for this branch'}</h2>
+        ${others.map(({ q: o, k }) => `<a class="alt big" href="#/p/${esc(pickSlug(c, b, k))}">
+          <span class="alt-name">${esc(o.brand)} ${esc(o.name)}</span>
+          <span class="alt-why">${esc(o.what || '')}</span>
+          <span class="alt-line">${o.price ? esc(inr(o.price)) + ' · ' : ''}${esc(o.store || '')}${o.rating ? ' · ' + esc(o.rating.toFixed(1)) + ' with ' + esc(count(o.ratings)) + ' ratings' : ''}</span>
+        </a>`).join('')}</div>` : ''}
       <div class="p-section"><h2>What it had to prove</h2>
         <p class="prove-label">Had to clear</p>
         <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
