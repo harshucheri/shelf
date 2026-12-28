@@ -199,7 +199,7 @@
      "empty": "Fabric conditioner is where the marketplace counts are thinnest: Comfort's own listings top out at 4.0 from 303 ratings, Ezee at 4.1 from 74, and the only listing with a deep count is a Higard bottle at 4.1. Nothing here is worth a card yet."
     }
    ],
-   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "5 branches, three answered with one pick each. Liquid and fabric care are still open."
   },
   {
    "slug": "dishwash",
@@ -215,15 +215,56 @@
     {
      "slug": "bars",
      "name": "Bars",
-     "gate": "A bar that shifts collar grime without shredding the fabric."
+     "gate": "A bar that cuts grease on a plate without scratching the glaze."
     },
     {
      "slug": "machine-tablets",
      "name": "Machine tablets",
-     "gate": ""
+     "gate": "A tablet that gets a full load clean without pre-rinsing, in the water you have.",
+     "pick": {
+      "brand": "Finish",
+      "name": "All in 1 Max Powerball Dishwasher Tablets, 24 tabs",
+      "price": 674,
+      "store": "Flipkart",
+      "rating": 4.4,
+      "ratings": 1420,
+      "url": "https://www.flipkart.com/finish-dishwasher-all-1-max-powerball-dishwashing-detergent/p/itm24f5d488a31b4",
+      "images": [
+       "photos/p4/det-dishwash-finish-powerball-24.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Form",
+        "v": "Tablets"
+       },
+       {
+        "k": "Pack",
+        "v": "24 tablets"
+       },
+       {
+        "k": "Type",
+        "v": "All in 1 - detergent, rinse aid and salt action"
+       },
+       {
+        "k": "Pre-rinse",
+        "v": "Not needed"
+       },
+       {
+        "k": "Cost per load",
+        "v": "About Rs 28"
+       }
+      ],
+      "proof": "4.4 from 1,420 ratings on the Flipkart listing that carries the Rs 674 price; the same 24-tablet pack is sold by Amazon and BigBasket, and Finish is Reckitt's dishwashing brand",
+      "what": "A 24-tablet pouch of Finish All in 1 Max Powerball: a wrapped tablet with a red gel centre, dropped in whole without unwrapping. It suits a normal Indian kitchen running a dishwasher on hard water - one tablet a load, no separate salt or rinse aid to buy.",
+      "does": "The All in 1 part is the point: detergent, rinse aid and salt action in one tablet, so a machine without a full salt setup still rinses clear instead of leaving the white film that hard water leaves on glass. The gel centre is aimed at that film, the tablet dissolves in the main wash rather than needing a pre-rinse cycle, and the pack's own print says no pre-rinsing, which is the habit that saves the most water in a daily load.",
+      "beat": "It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, roughly Rs 840 a month at one load a day.",
+      "checked": "2026-12-28",
+      "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
+      "image": "photos/p4/det-dishwash-finish-powerball-24.jpg"
+     }
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, one answered with one pick. Gel and bars are still open."
   },
   {
    "slug": "bins-and-bags",
