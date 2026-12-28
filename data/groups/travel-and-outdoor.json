@@ -170,7 +170,9 @@
     {
      "slug": "voltage-converters",
      "name": "Voltage converters",
-     "gate": ""
+     "gate": "Step 110 V down to Indian mains without melting what is plugged into it.",
+     "emptyHead": "A converter is a fire risk if it is cheap",
+     "empty": "India runs at 230 V, so a converter is only needed for a 110 V appliance from the US, and a cheap one that claims 2,000 W without a transformer inside is how hair dryers melt in hotel rooms. Nothing on this shelf states its wattage honestly or carries a count. What would earn the place is a converter with a stated continuous rating and a named maker."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
