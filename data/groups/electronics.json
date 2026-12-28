@@ -10,25 +10,32 @@
     {
      "slug": "flagships",
      "name": "Flagships",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The iPhone 15 is rated 4.6 from 250,765 ratings on Flipkart, and the iPhone 17 4.6 from 54,247. Both are the real answers in this branch; each is waiting on a clean white-ground frame of the exact model and a price read on the day the card goes up."
     },
     {
      "slug": "mid-range",
      "name": "Mid-range",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The OnePlus Nord CE4 lite is rated 4.4 from 36,107 ratings, the Nord CE4 4.4 from 28,010, and the Nord 3 4.3 from 16,030. The CE4 lite is the one worth a card; it is waiting on a clean frame of the exact variant and a same-day price."
     },
     {
      "slug": "budget",
      "name": "Budget",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Redmi Note 14 Pro 5G is rated 4.3 from 7,084 ratings and the Note 14 5G 4.2 from 4,826. Waiting on a clean frame of the exact storage variant and a price read."
     },
     {
      "slug": "refurbished",
      "name": "Refurbished",
-     "gate": ""
+     "gate": "",
+     "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Three have a model worth a card waiting on a clean frame."
   },
   {
    "slug": "laptops",
@@ -39,25 +46,30 @@
     {
      "slug": "thin-and-light",
      "name": "Thin and light",
-     "gate": ""
+     "gate": "",
+     "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it."
     },
     {
      "slug": "gaming",
      "name": "Gaming",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price."
     },
     {
      "slug": "business",
      "name": "Business",
-     "gate": ""
+     "gate": "",
+     "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record."
     },
     {
      "slug": "refurbished",
      "name": "Refurbished",
-     "gate": ""
+     "gate": "",
+     "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. The gaming branch has one ready; the rest state what the market has."
   },
   {
    "slug": "tablets",
@@ -68,20 +80,25 @@
     {
      "slug": "ipad",
      "name": "iPad",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The iPad 9th generation is rated 4.6 from 56,728 ratings on Flipkart at Rs 32,199, and the 10th generation 4.6 from 18,498. The 9th gen is the one worth a card; it is waiting on a clean frame and a price read on the day."
     },
     {
      "slug": "android",
      "name": "Android",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Galaxy Tab A9+ is rated 4.5 from 42,203 ratings, the Tab S9 FE+ 4.6 from 28,803 and the Tab S9 FE 4.6 from 5,004. The A9+ is the value answer, the S9 FE+ the better screen; both are waiting on clean frames and prices."
     },
     {
      "slug": "with-keyboard",
      "name": "With keyboard",
-     "gate": ""
+     "gate": "",
+     "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. iPad and Android both have a model worth a card."
   },
   {
    "slug": "tvs",
@@ -92,25 +109,30 @@
     {
      "slug": "oled",
      "name": "OLED",
-     "gate": ""
+     "gate": "",
+     "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up."
     },
     {
      "slug": "qled",
      "name": "QLED",
-     "gate": ""
+     "gate": "",
+     "empty": "The QLED sets that sell are 4.2 from 21,256 (a T6D 43-inch) and 4.1 from 25,441 (a 75-inch X Pro). Neither is a panel I would spend my own money on."
     },
     {
      "slug": "led",
      "name": "LED",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "LG's Crystal 4K is rated 4.4 from 91,593 ratings and its F Series 4.3 from 91,504. The Crystal 4K is the one worth a card; it is waiting on a clean frame of the exact screen size and a same-day price."
     },
     {
      "slug": "projectors",
      "name": "Projectors",
-     "gate": ""
+     "gate": "",
+     "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. The LED branch has one ready; OLED and projectors have nothing."
   },
   {
    "slug": "cameras",
@@ -121,25 +143,31 @@
     {
      "slug": "mirrorless",
      "name": "Mirrorless",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The Canon EOS R50 is rated 4.6 from 1,411 ratings, the Sony A6600 4.6 from 1,381 and the Sony A6400 4.6 from 1,314. The R50 is the one worth a card for a first camera; it is waiting on a clean frame and a price read."
     },
     {
      "slug": "dslr",
      "name": "DSLR",
-     "gate": ""
+     "gate": "",
+     "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back."
     },
     {
      "slug": "action",
      "name": "Action",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The GoPro Hero 10 is rated 4.3 from 2,261 ratings at Rs 14,990 and the HERO12 4.4 from 1,277 at Rs 27,990. The Hero 10 is the value answer; both are waiting on clean frames of the exact model."
     },
     {
      "slug": "lenses",
      "name": "Lenses",
-     "gate": ""
+     "gate": "",
+     "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Mirrorless and action both have a model worth a card."
   },
   {
    "slug": "wearables",
@@ -150,20 +178,23 @@
     {
      "slug": "smartwatches",
      "name": "Smartwatches",
-     "gate": ""
+     "gate": "",
+     "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on."
     },
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
-     "gate": ""
+     "gate": "",
+     "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card."
     },
     {
      "slug": "rings",
      "name": "Rings",
-     "gate": ""
+     "gate": "",
+     "empty": "Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196. Nothing in the branch has earned a place."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. This is the weakest corner of electronics."
   },
   {
    "slug": "audio",
@@ -174,25 +205,30 @@
     {
      "slug": "earbuds",
      "name": "Earbuds",
-     "gate": ""
+     "gate": "",
+     "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card."
     },
     {
      "slug": "headphones",
      "name": "Headphones",
-     "gate": ""
+     "gate": "",
+     "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place."
     },
     {
      "slug": "speakers",
      "name": "Speakers",
-     "gate": ""
+     "gate": "",
+     "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card."
     },
     {
      "slug": "soundbars",
      "name": "Soundbars",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. The soundbar branch has one ready; earbuds and headphones are commodity."
   },
   {
    "slug": "chargers-and-cables",
@@ -203,25 +239,30 @@
     {
      "slug": "gan-chargers",
      "name": "GaN chargers",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "Samsung's 25 W GaN charger is rated 4.4 from 196,806 ratings, the 45 W 4.4 from 7,385 and the 60 W 4.4 from 1,277. The 45 W is the one that covers a phone and a laptop; all three are waiting on clean frames and prices."
     },
     {
      "slug": "fast-charge-cables",
      "name": "Fast-charge cables",
-     "gate": ""
+     "gate": "",
+     "empty": "The cables that sell are 4.2 from 81,101 (a boAt 65 W A-to-C) and 4.2 from 76,079. At that rating they are commodity cables, and a cable is the one thing where the record tells you least."
     },
     {
      "slug": "wireless",
      "name": "Wireless",
-     "gate": ""
+     "gate": "",
+     "empty": "Wireless chargers barely register: the listings in the branch carry 163 to 460 ratings. Nothing here has earned a place."
     },
     {
      "slug": "power-banks",
      "name": "Power banks",
-     "gate": ""
+     "gate": "",
+     "empty": "Power banks are 4.1 from 269,292 and 4.1 from 51,967 ratings. A 4.1 from a quarter of a million buyers is a product people tolerate, not one they recommend."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. The GaN branch has one ready."
   },
   {
    "slug": "storage",
@@ -232,25 +273,30 @@
     {
      "slug": "portable-ssd",
      "name": "Portable SSD",
-     "gate": ""
+     "gate": "",
+     "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back."
     },
     {
      "slug": "hard-drives",
      "name": "Hard drives",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Waiting on a clean photograph",
+     "empty": "The WD Elements 1.5 TB is rated 4.4 from 99,550 ratings on Flipkart at Rs 7,899, with the 4 TB at Rs 19,000 on the same record. It is waiting on a clean frame of the exact capacity and a price read on the day."
     },
     {
      "slug": "memory-cards",
      "name": "Memory cards",
-     "gate": ""
+     "gate": "",
+     "empty": "The one memory card with a record is an HP MX310 128 GB at 4.2 from 17,867; everything behind it is 3.4 to 3.5 from a few thousand. Nothing here has earned a place."
     },
     {
      "slug": "nas",
      "name": "NAS",
-     "gate": ""
+     "gate": "",
+     "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend."
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. The hard drive branch has one ready; a true portable SSD did not appear."
   }
  ]
 }
