@@ -289,7 +289,41 @@
     {
      "slug": "serums-by-active",
      "name": "Serums by active",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "2% Salicylic Acid Face Serum, 10 ml",
+       "price": 249,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 81973,
+       "url": "https://www.flipkart.com/minimalist-2-salicylic-acid-face-serum-men-women-acne-blackheads-open-pores-skincare/p/itm827a1c6f17d2d",
+       "image": "photos/p2/serum-minimalist-salicylic-1.jpg",
+       "images": [
+        "photos/p2/serum-minimalist-salicylic-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Active",
+         "v": "Salicylic acid 2%"
+        },
+        {
+         "k": "Size",
+         "v": "10 ml"
+        },
+        {
+         "k": "Format",
+         "v": "Dropper serum"
+        }
+       ],
+       "proof": "4.2 with 81,973 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
+       "what": "A 2% salicylic acid serum in a 10 ml dropper bottle. Salicylic acid is oil-soluble, so it works inside the pore lining where blackheads and closed bumps actually form, rather than on the surface of the skin.",
+       "does": "It is the strength that does something. Two per cent is the concentration the dermatology literature settles on for over-the-counter use, and the label states the number rather than hiding an acid behind a blend name. It is fragrance-free and thin, so it goes under a moisturiser without pilling, and it is the one serum here aimed at texture and clogs rather than at colour.",
+       "beat": "It wins on honesty and price of entry: a named 2% active, no fragrance, and about Rs 1,300 a year at three drops a night once you count the bottle lasting roughly two months. Where it loses is coverage: it does nothing for pigmentation or old marks, and it makes skin sun-sensitive, so a sunscreen every morning is part of what it costs to own. It is not a spot treatment either - on an inflamed pimple a benzoyl peroxide gel works faster. Suits oily and combination skin with blackheads and closed bumps; dry or already-flaking skin should take the vitamin B5 moisturiser instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "sunscreen",
@@ -331,7 +365,41 @@
     {
      "slug": "moisturiser",
      "name": "Moisturiser",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "Vitamin B5 10% Oil-Free Moisturiser, 50 g",
+       "price": 349,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 79339,
+       "url": "https://www.flipkart.com/minimalist-vitamin-b5-oil-free-moisturizer/p/itm4d4ace6d0965a",
+       "image": "photos/p2/moist-minimalist-b5-1.jpg",
+       "images": [
+        "photos/p2/moist-minimalist-b5-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Active",
+         "v": "Vitamin B5 (panthenol) 10%"
+        },
+        {
+         "k": "Size",
+         "v": "50 g"
+        },
+        {
+         "k": "Type",
+         "v": "Oil-free gel cream"
+        }
+       ],
+       "proof": "4.3 with 79,339 ratings on the Flipkart listing that carries the price, Rs 349 for 50 g",
+       "what": "A fragrance-free, oil-free moisturiser built on 10% vitamin B5 with zinc and magnesium, in a 50 g tube. Panthenol holds water in the skin and calms redness; the zinc and magnesium are there for oiliness and blemish-prone skin.",
+       "does": "It hydrates without the oily film that makes combination skin break out, and it sits under sunscreen without pilling, which is the test most Indian moisturisers fail in summer. It is also the one thing here that helps the redness left behind after a spot has healed.",
+       "beat": "It wins on texture and on what is not in it: no fragrance, no oils, nothing that feeds a breakout, at roughly Rs 2,000 a year for two months a tube. Where it loses is winter and dry skin - it is not rich enough, and a ceramide cream does more for a barrier that is already damaged. Suits oily, combination and acne-prone skin in heat and humidity; dry or flaking skin should take something with ceramides instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "acne",
@@ -341,7 +409,41 @@
     {
      "slug": "pigmentation",
      "name": "Pigmentation",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "Alpha Arbutin 2% Face Serum, 10 ml",
+       "price": 249,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 41696,
+       "url": "https://www.flipkart.com/minimalist-alpha-arbutin-2-face-serum-pigmentation-acne-marks-dark-spots-removal/p/itm087c695ed6fc0",
+       "image": "photos/p2/serum-minimalist-arbutin-1.jpg",
+       "images": [
+        "photos/p2/serum-minimalist-arbutin-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Active",
+         "v": "Alpha arbutin 2%"
+        },
+        {
+         "k": "Size",
+         "v": "10 ml"
+        },
+        {
+         "k": "Format",
+         "v": "Dropper serum"
+        }
+       ],
+       "proof": "4.2 with 41,696 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml",
+       "what": "A 2% alpha arbutin serum with hyaluronic acid. Alpha arbutin is a tyrosinase inhibitor: it slows the enzyme that makes new pigment instead of bleaching what is already there.",
+       "does": "It is the slow, gentle route to fading melasma and old acne marks, and 2% is the top of the range that is sold without a prescription. It is fragrance-free, it layers under sunscreen without balling up, and it does not thin the skin the way an acid does, so it can be used every night for months.",
+       "beat": "It wins on evidence and on label honesty: a named 2% active with no fragrance or essential oils, at about Rs 1,500 a year at three drops nightly. Where it loses is speed and scope: alpha arbutin takes eight to twelve weeks to show, it will not touch active acne, and it is not in the same league as prescription tretinoin or hydroquinone for melasma. It also only works if a sunscreen goes on every morning - without that the pigment comes straight back. Suits melasma and post-acne marks on settled skin; if the marks are actually blocked pores, the salicylic serum is the right one.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "fragrance-free",
@@ -354,7 +456,7 @@
      "gate": ""
     }
    ],
-   "blurb": "8 branches, one answered. Each one carries the line a product has to prove."
+   "blurb": "8 branches, four answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "hair",
