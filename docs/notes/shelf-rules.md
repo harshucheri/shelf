@@ -1,0 +1,69 @@
+# Standing rules for every shelf lane
+
+Last updated 29 Dec 2026. These rules apply to all lanes and all group files. This file is the copy that counts: if a rule here conflicts with a note on your own machine, this one wins, because this is the copy every lane can read.
+
+## 1. Where to look first: the maker
+
+For anything a maker sells direct, the maker's own page is the first place to look, not the fallback for obscure categories.
+
+- The maker's page carries the spec the listing often never prints, and it often carries the larger sample. A reseller listing only carries the reviews left on that listing.
+- Worked case: Wakefit's Solatio reads 4.3 from 706 ratings on Flipkart and 4.4 from 1,892 on wakefit.co at the same Rs 19,265. The listing understated the sample threefold.
+- Mirror case, variant splitting: Wakefit's Napper reads 4.4 from 53 on the variant's own listing, not the 4.5 from 84 a search snippet implies.
+- Take the count from the source that carries the price, use the larger where the two differ, name the source on the card, and record the smaller figure in the proof line.
+- Where the maker publishes no rating at all, say that in plain words on the proof line.
+
+## 2. Prices, and what replaces a struck-through one
+
+A struck-through price stays on a card only if you can establish the higher price was actually charged, and you say when. If you cannot, drop it.
+
+What replaces it is a fact about the product, not a judgement of value. "Good value" on a card is the same kind of claim as a fake MRP: the card telling the reader what to think.
+
+Use instead:
+
+- a price range where one exists;
+- the lowest price seen in ninety days, or launch price against current price, both checkable;
+- otherwise a dated snapshot of the price.
+
+Put the number next to the thing that makes it meaningful: the spec, the count, or the alternative at another price. Urban Ladder prints a deal price against a struck MRP on every product; that MRP is a number to test, never a number to print.
+
+## 3. Which frames can be a card photo
+
+The test is what the photograph is of, not what is printed on the thing being photographed.
+
+- A pack shot of the actual product is fine, even where printed claim bands show on the pack. A box with a model's face printed on the front is a pack shot of a box. A model holding a tube is a model shot.
+- Banned: callout boards laid over the product, lifestyle renders with printed text across them, open-and-folded composites that show the product twice, comparison graphics ("this or that", "5x longer lasting"), and any frame whose subject is a person rather than the product.
+- A pack shot of a different size or a different product in the same range fails. Check the label: if the frame says 7 kg and the card is 9 kg, it fails.
+- Exception: a maker's dimension drawing is allowed as the lead frame where the dimensions are the decision (a mattress, a topper, a bag with cabin limits), provided it is labelled as a diagram on the face and any rival comparison is cropped out.
+- Look at every frame before using one. A gallery that appears to have no clean frame is a parsing miss until proven otherwise: parse `picture source srcset` and `data-src`, not only `img src`.
+- Where a maker publishes no clean frame, the branch stays empty and its note says the product waits on a photograph. Never pad a row with a stand-in.
+
+## 4. When a branch is emptied
+
+The note under an empty branch says which of two things happened:
+
+- no product in the market is good enough, with the listings, counts and prices that failed; or
+- the listing the card pointed at stopped being that product.
+
+The second is never a reason to empty a branch. It is a reason to go to the maker. A product that changed hands on a marketplace still exists, still sells, and usually has a maker's page with the spec on it. Where a branch comes back that way, the card's proof line records that it was emptied once and why it came back.
+
+## 5. Owner counts
+
+A count is evidence, not a gate. The bar is a door, not a verdict, and a flat count is not what decides.
+
+- The number of buyers goes on the card in the reader's words: "4.3 from 7,092 ratings on the listing that carries the Rs 1,140 price".
+- A thin count on a safety device is a different thing from a thin count on a kettle. Where the failure mode is damage or money, a record built on dozens of buyers cannot vouch for the product, and the branch is better empty with a note than filled with a number that reads like authority.
+- Where the page prints a review count rather than a ratings count, say reviews. Otherwise say ratings.
+
+## 6. Slug collisions
+
+Collect every category slug across all of `data/groups/*.json` into one list.
+
+- A duplicate CATEGORY slug across two group files is the failure that matters. The app resolves a category route by looking up the first category with that slug anywhere in the catalogue, so the second becomes unreachable and its link silently renders the first group's page instead of erroring.
+- A branch slug equal to its own category slug is harmless, because product routes are built as `#/p/category--branch` and split on the double dash. The worst it produces is an unreadable URL.
+- Run against the tree on 29 December 2026: 19 group files, 104 category slugs, 365 branch routes, zero collisions of either kind.
+
+## 7. Source hygiene on marketplaces
+
+- A Flipkart page shows two ratings in one block: the product's under the title and the seller's under Sold By, one line apart. Any number read from a marketplace page has to be checked for which of the two it belongs to.
+- Read the product page, not the search grid. The grid mixes neighbouring products, parent variants and the seller's score into one card.
+- A listing's pid can be reassigned to a different product. Before a card ships, confirm the page still sells the thing the card describes, matched on brand and model.
