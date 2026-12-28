@@ -1297,7 +1297,53 @@
     {
      "slug": "trimmers",
      "name": "Trimmers",
-     "gate": ""
+     "gate": "A cordless trimmer that keeps a beard even and gets body hair without a second device, on a charge you can live with.",
+     "picks": [
+      {
+       "brand": "Philips",
+       "name": "All-in-One 3000 Series 7-in-1 trimmer, MG3911/15, waterproof, 60 min runtime",
+       "price": 1749,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 82510,
+       "url": "https://www.flipkart.com/philips-mg3911-15-fully-waterproof-trimmer-60-min-runtime-5-length-settings/p/itm9317a8223f098",
+       "image": "photos/p2/trimmer-philips-mg3911-1.jpg",
+       "images": [
+        "photos/p2/trimmer-philips-mg3911-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Tools in the box",
+         "v": "7: beard, body, nose and ear, detailer, plus combs"
+        },
+        {
+         "k": "Runtime",
+         "v": "60 minutes"
+        },
+        {
+         "k": "Charging",
+         "v": "About 16 hours, buyers say so in the reviews"
+        },
+        {
+         "k": "Water",
+         "v": "Fully waterproof, head rinses under the tap"
+        },
+        {
+         "k": "Buyers' own scores",
+         "v": "Battery backup 3.9, precision 3.9, quality 4.1"
+        },
+        {
+         "k": "Warranty",
+         "v": "5 years with registration"
+        }
+       ],
+       "proof": "4.2 from 82,510 ratings on the Flipkart listing that carries the Rs 1,749 price; its battery-backup and precision sub-ratings are 3.9",
+       "what": "One cordless body with seven heads: a beard trimmer, a body groomer, a nose and ear trimmer, a detailer and combs. Fully waterproof, sixty minutes of runtime, and a five-year warranty if you register it.",
+       "does": "It is the one-tool answer for a man who keeps a beard and does not want three devices in the bathroom. The body groomer head is the part that earns its place, because body hair is where a beard trimmer alone leaves you; the waterproof body means the whole thing goes under the tap afterwards instead of being picked at with a brush. Sixty minutes is about two months of beard trims on one charge.",
+       "beat": "Charging is the weak point and the buyers say so: about sixteen hours on the plug, so it is a charge-overnight tool and a flat battery is a day, not an hour. The sub-ratings are the honest read: battery backup 3.9 and precision 3.9 against 4.2 overall, which means it trims a beard well and does not cut a sharp fade line the way a barber's clipper does. It is not a shaver - it will not take you to bare skin - and the heads are small, so a full body groom takes a while. Suits one tool for beard, body and nose on a budget, not someone chasing a fade.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "shaving-gel-and-cream",
