@@ -398,7 +398,25 @@ ul { margin: 0; padding-left: 18px; }
 .gtiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding-top: 26px; }
 .gtile { display: flex; flex-direction: column; gap: 10px; padding: 16px 14px 14px; border: 1px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
 .gtile:hover { border-color: var(--ink-3); }
-.gtile-ico { width: 26px; height: 26px; color: var(--ink-2); }
+.gtile-disc {
+  width: 42px; height: 42px; border-radius: 13px;
+  display: grid; place-items: center;
+  background: color-mix(in srgb, var(--gc, #6B7A85) 14%, transparent);
+  color: var(--gc, #6B7A85);
+}
+.gtile-ico { width: 22px; height: 22px; color: currentColor; }
+.hero-disc {
+  width: 44px; height: 44px; border-radius: 14px; margin-top: 12px;
+  display: grid; place-items: center;
+  background: color-mix(in srgb, var(--gc, #6B7A85) 14%, transparent);
+  color: var(--gc, #6B7A85);
+}
+.hero-disc .gtile-ico { width: 24px; height: 24px; }
+.rail-group.open > .rail-group-name { color: var(--gc, var(--ink-2)); }
+.rail-group.open > .rail-group-name span { color: var(--gc, var(--ink-3)); opacity: .75; }
+@media (prefers-color-scheme: dark) {
+  .gtile-disc, .hero-disc { background: color-mix(in srgb, var(--gc, #9AA4AE) 24%, transparent); color: color-mix(in srgb, var(--gc, #9AA4AE) 72%, white); }
+}
 .gtile-name { font: 400 15.5px/1.25 var(--serif); letter-spacing: -.01em; }
 .gtile-picks { font: 500 10px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
 @media (min-width: 700px) { .gtiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }

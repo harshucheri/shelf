@@ -48,7 +48,7 @@
           : '';
         return `<a class="rail-cat ${on ? 'on' : ''} ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}</a>${sub}`;
       }).join('');
-      return `<div class="rail-group ${open ? 'open' : ''}">
+      return `<div class="rail-group ${open ? 'open' : ''}" style="--gc:${tint(g.name)}">
         <button class="rail-group-name" type="button" aria-expanded="${open}">${esc(g.name)}<span>${g.categories.length}</span></button>
         <div class="rail-cats">${cats}</div>
       </div>`;
@@ -112,6 +112,29 @@
     'desk-and-stationery': '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>',
     'travel-and-outdoor': '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3"/><path d="M4 13h16"/>',
   };
+
+  const GROUP_TINT = {
+    'kitchen': '#B4762B',
+    'food-and-pantry': '#7C8A3A',
+    'garden-and-plants': '#4E7A4A',
+    'home-air-and-water': '#3F72A6',
+    'bedroom-and-bedding': '#A9695A',
+    'personal-care': '#A65C8A',
+    'health-and-wellness': '#4F8A80',
+    'baby-and-kids': '#C08343',
+    'pets': '#8A6F4E',
+    'fitness-and-health-at-home': '#6A6BA8',
+    'desk-and-stationery': '#5B7F8C',
+    'travel-and-outdoor': '#4C7F5A',
+    'cleaning-and-laundry': '#6E8A9E',
+    'electricals-and-power': '#B08A3E',
+    'electronics': '#55688A',
+    'furniture': '#8A6A4E',
+    'lighting-and-decor': '#C29A3E',
+    'large-appliances': '#6B7A85',
+    'tools-and-hardware': '#7A6A7C',
+  };
+  const tint = (name) => GROUP_TINT[slug(name)] || '#6B7A85';
   const icon = (name) => `<svg class="gtile-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[slug(name)] || '<rect x="4" y="4" width="16" height="16" rx="3"/>'}</svg>`;
   const groupPicks = (g) => g.categories.reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
   const groupBySlug = (s) => DATA.groups.find((g) => slug(g.name) === s);
@@ -121,8 +144,8 @@
     renderRail(null); renderChips(null);
     const tiles = DATA.groups.map((g) => {
       const n = groupPicks(g);
-      return `<a class="gtile" href="#/g/${esc(slug(g.name))}">
-        ${icon(g.name)}
+      return `<a class="gtile" href="#/g/${esc(slug(g.name))}" style="--gc:${tint(g.name)}">
+        <span class="gtile-disc">${icon(g.name)}</span>
         <span class="gtile-name">${esc(g.name)}</span>
         ${n ? `<span class="gtile-picks">${n} ${n === 1 ? 'pick' : 'picks'}</span>` : ''}
       </a>`;
@@ -135,7 +158,7 @@
     if (!g) return notFound();
     renderRail(null); renderChips(null);
     view.innerHTML = `<div class="page fade">
-      <header class="hero"><h1 class="hero-title">${esc(g.name)}</h1></header>
+      <header class="hero" style="--gc:${tint(g.name)}"><span class="hero-disc">${icon(g.name)}</span><h1 class="hero-title">${esc(g.name)}</h1></header>
       <section class="treegroup">${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
         <span class="catline-name">${esc(c.name)}</span>
         <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length : c.branches.length + ' branches'}</span>${chev}
