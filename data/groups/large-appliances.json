@@ -570,7 +570,46 @@
      "slug": "gas-hobs",
      "name": "Gas hobs",
      "gate": "",
-     "empty": "The best seller is 4.2 from 137,451 ratings at Rs 1,962, and every other glass hob here is 4.1 or lower. Nothing here has earned a place yet."
+     "picks": [
+      {
+       "brand": "Elica",
+       "name": "703 CT VETRO BK, 3 Burner Glass Hob, 70 cm",
+       "price": 3898,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 25319,
+       "url": "https://www.flipkart.com/elica-703-ct-vetro-blk-glass-manual-gas-stove/p/itmf681f9fd1a091",
+       "images": [
+        "photos/p9/hob-elica-703.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Burners",
+         "v": "3, brass"
+        },
+        {
+         "k": "Width",
+         "v": "70 cm"
+        },
+        {
+         "k": "Top",
+         "v": "Toughened glass, steel body"
+        },
+        {
+         "k": "Ignition",
+         "v": "Manual"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        }
+       ],
+       "proof": "4.3 from 25,319 ratings on the Flipkart listing that carries the Rs 3,898 price; the same model (218139) is on Croma with 2 years warranty",
+       "what": "A 70 cm black toughened-glass hob with three brass burners on a steel body, from Elica - the Italian hob brand that has been making these in India for years. Ignition is manual, so a lighter lives beside it. This is the hob for a kitchen that wants a black glass top that wipes down in one pass, real brass burners rather than plated caps, and a brand whose service is reachable in most cities.",
+       "does": "Brass is the part that decides how a hob ages: plated caps flake and rust after a few years of daily cooking, and brass holds its flame pattern for a decade. The pan supports are cast iron, so a full pressure cooker sits on them without flexing or sliding, and 70 cm of width takes a big kadhai and a small pan side by side without shuffling. The glass top is the daily win - oil and turmeric come off in one wipe, where a steel top needs a scrub every night. Croma lists the same model with two years of warranty, and Elica sells spares, which matters more than the star rating once the knobs and burners are five years old.",
+       "beat": "What it loses on is the spark: at this price the ignition is manual, and the auto-ignition versions of the same glass hob carry a few hundred ratings rather than this one's twenty-five thousand, so buying the spark means buying an unproven listing. Take it if the build and the wipe-clean top matter more than lighting it with a button. Cost to own is LPG and nothing else - no filter, no electricity - with one caution glass asks for: never put a screaming-hot pan straight off the flame onto a cold part of the top, and lift heavy vessels rather than sliding them."
+      }
+     ]
     },
     {
      "slug": "induction-hobs",
