@@ -91,40 +91,55 @@
   }
 
   /* ---------- home ---------- */
+  const ICONS = {
+    'bedroom-and-bedding': '<path d="M3 17v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/><path d="M3 17h18"/><path d="M7 11V8h6v3"/><path d="M5 17v2M19 17v2"/>',
+    'furniture': '<path d="M6 12V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M4 12h16v6H4z"/><path d="M6 18v2M18 18v2"/>',
+    'large-appliances': '<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12"/><path d="M9 6v2M9 13v3"/>',
+    'electronics': '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/>',
+    'lighting-and-decor': '<path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9V15h7v-1.1A6 6 0 0 0 12 3z"/>',
+    'tools-and-hardware': '<path d="M4 20l7-7"/><path d="M11 13l4-4"/><path d="M13 5l6 6 2-2-6-6z"/>',
+    'baby-and-kids': '<path d="M4 6h2l3 8h9"/><circle cx="9" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M9 6h5a5 5 0 0 1 5 5v3"/>',
+    'pets': '<circle cx="7" cy="9" r="1.6"/><circle cx="11" cy="7" r="1.6"/><circle cx="15.5" cy="8" r="1.6"/><circle cx="18" cy="11.5" r="1.5"/><path d="M8 16c0-2.2 1.8-4 4-4s4 1.8 4 4c0 2-1.6 3.5-4 3.5S8 18 8 16z"/>',
+    'health-and-wellness': '<path d="M20.5 8.5a4.5 4.5 0 0 0-8-2.8A4.5 4.5 0 0 0 3.5 8.5c0 5 8.5 10 8.5 10s8.5-5 8.5-10z"/>',
+    'personal-care': '<path d="M9 3h6v3H9z"/><path d="M8 6h8l1 3v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9z"/><path d="M10 12h4"/>',
+    'food-and-pantry': '<path d="M8 3h8v3l1 2v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V8l1-2z"/><path d="M7 11h10"/>',
+    'home-air-and-water': '<path d="M12 3s6 6.5 6 10.5A6 6 0 0 1 6 13.5C6 9.5 12 3 12 3z"/>',
+    'kitchen': '<path d="M4 9h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 9h20"/><path d="M8 5v2M16 5v2"/>',
+    'cleaning-and-laundry': '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M8 6.5h.01M11 6.5h.01"/>',
+    'garden-and-plants': '<path d="M20 4C10 4 4 8 4 15c0 3 2 5 5 5 7 0 11-6 11-16z"/><path d="M9 19c1-5 4-8 8-10"/>',
+    'electricals-and-power': '<path d="M9 3v5M15 3v5"/><path d="M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v4"/>',
+    'fitness-and-health-at-home': '<path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/>',
+    'desk-and-stationery': '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>',
+    'travel-and-outdoor': '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3"/><path d="M4 13h16"/>',
+  };
+  const icon = (name) => `<svg class="gtile-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[slug(name)] || '<rect x="4" y="4" width="16" height="16" rx="3"/>'}</svg>`;
+  const groupPicks = (g) => g.categories.reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
+  const groupBySlug = (s) => DATA.groups.find((g) => slug(g.name) === s);
+
   function home() {
+    document.body.classList.add('is-home');
     renderRail(null); renderChips(null);
-    const live = allCats().filter(isLive);
-    const feature = live.slice(0, 6);
-    const cards = feature.map((c) => {
-      const b = picksOf(c)[0];
-      const p0 = listPicks(b)[0];
-      const img = (p0.images && p0.images[0]) || '';
-      return `<a class="tile" href="#/c/${esc(c.slug)}">
-        <div class="tile-shot">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}</div>
-        <div class="tile-body"><span class="tile-name">${esc(c.name)}</span>
-        <span class="tile-sub">${esc(p0.brand)} · ${picksOf(c).length} of ${c.branches.length} branches</span></div>
+    const tiles = DATA.groups.map((g) => {
+      const n = groupPicks(g);
+      return `<a class="gtile" href="#/g/${esc(slug(g.name))}">
+        ${icon(g.name)}
+        <span class="gtile-name">${esc(g.name)}</span>
+        ${n ? `<span class="gtile-picks">${n} ${n === 1 ? 'pick' : 'picks'}</span>` : ''}
       </a>`;
     }).join('');
-    const tree = DATA.groups.map((g) => `<section class="treegroup">
-        <h3 class="treegroup-name">${esc(g.name)}<span>${g.categories.length}</span></h3>
-        ${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
-            <span class="catline-name">${esc(c.name)}</span>
-            <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length : c.branches.length + ' branches'}</span>${chev}
-          </a>`).join('')}
-      </section>`).join('');
+    view.innerHTML = `<div class="page fade"><div class="gtiles">${tiles}</div></div>`;
+  }
+
+  function group(s) {
+    const g = groupBySlug(s);
+    if (!g) return notFound();
+    renderRail(null); renderChips(null);
     view.innerHTML = `<div class="page fade">
-      <header class="hero">
-        <span class="eyebrow">A buying guide</span>
-        <h1 class="hero-title">One good answer for everything you buy.</h1>
-        <p class="hero-lede">Not a list of ten. Each branch of each category gets the pick, the reason it won, and the store that has it, plus a second only when a second product does a different job.</p>
-        <div class="hero-stats">
-          <div><b>${allCats().length}</b><span>Categories</span></div>
-          <div><b>${branchCount()}</b><span>Branches</span></div>
-          <div><b>${allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0)}</b><span>Picks</span></div>
-        </div>
-      </header>
-      ${feature.length ? `<section class="block"><div class="block-head"><h2>Ready to buy from</h2><span>The picks</span></div><div class="tiles">${cards}</div></section>` : ''}
-      <section class="block"><div class="block-head"><h2>Everything on the shelf</h2><span>${DATA.groups.length} groups</span></div>${tree}</section>
+      <header class="hero"><h1 class="hero-title">${esc(g.name)}</h1></header>
+      <section class="treegroup">${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
+        <span class="catline-name">${esc(c.name)}</span>
+        <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length : c.branches.length + ' branches'}</span>${chev}
+      </a>`).join('')}</section>
     </div>`;
   }
 
@@ -243,11 +258,14 @@
   }
 
   function route() {
+    document.body.classList.remove('is-home');
     const h = location.hash.replace(/^#\/?/, '');
     if (!h) return home();
     if (h === 'bar') return home();
     let m = h.match(/^c\/([a-z0-9-]+)/);
     if (m) return category(m[1]);
+    m = h.match(/^g\/([a-z0-9-]+)/);
+    if (m) return group(m[1]);
     m = h.match(/^p\/([a-z0-9-]+)/);
     if (m) return product(m[1]);
     return notFound();
