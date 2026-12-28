@@ -2378,38 +2378,76 @@
        "slug": "room-purifiers-by-cadr-band",
        "name": "Room purifiers by CADR band",
        "gate": "",
-       "pick": {
-        "images": [
-         "photos/p2/purifier-mi-1.jpg"
-        ],
-        "specs": [
-         {
-          "k": "Particle CADR",
-          "v": "360 m³/h"
-         },
-         {
-          "k": "Filter",
-          "v": "3-stage composite"
-         },
-         {
-          "k": "Coverage",
-          "v": "up to 43 m²"
-         }
-        ],
-        "brand": "Xiaomi",
-        "name": "Mi Smart Air Purifier 4 Lite",
-        "price": 10999,
-        "store": "Flipkart",
-        "rating": 4.4,
-        "ratings": 3014,
-        "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832",
-        "image": "photos/p2/purifier-mi-1.jpg",
-        "proof": "360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
-        "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
-        "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
-        "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m³/h is a bedroom machine, not a whole-floor one.",
-        "checked": "2026-12-28"
-       }
+       "picks": [
+        {
+         "images": [
+          "photos/p2/purifier-mi-1.jpg"
+         ],
+         "specs": [
+          {
+           "k": "Particle CADR",
+           "v": "360 m³/h"
+          },
+          {
+           "k": "Filter",
+           "v": "3-stage composite"
+          },
+          {
+           "k": "Coverage",
+           "v": "up to 43 m²"
+          }
+         ],
+         "brand": "Xiaomi",
+         "name": "Mi Smart Air Purifier 4 Lite",
+         "price": 10999,
+         "store": "Flipkart",
+         "rating": 4.4,
+         "ratings": 3014,
+         "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832",
+         "image": "photos/p2/purifier-mi-1.jpg",
+         "proof": "360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
+         "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
+         "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
+         "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m³/h is a bedroom machine, not a whole-floor one.",
+         "checked": "2026-12-28"
+        },
+        {
+         "images": [
+          "photos/p2/purifier-philips-1.jpg"
+         ],
+         "specs": [
+          {
+           "k": "Particle CADR",
+           "v": "520 m³/h"
+          },
+          {
+           "k": "Room",
+           "v": "up to 62 m²"
+          },
+          {
+           "k": "Filter",
+           "v": "3-layer NanoProtect HEPA + carbon"
+          },
+          {
+           "k": "Filter cost",
+           "v": "Rs 4,995"
+          }
+         ],
+         "brand": "Philips",
+         "name": "3200i Series AC3221/63",
+         "price": 17799,
+         "store": "Flipkart",
+         "rating": 4.4,
+         "ratings": 1824,
+         "url": "https://www.flipkart.com/philips-ac3221-63-covers-large-rooms-135-m2-1450-sqft-520-m3-h-cadr-dual-fan-quiet-silentwings-3-layer-hepa-nanoprotect-aerasense-pm2-5-temp-humidity-sensors-air-app-portable-room-air-purifier/p/itm77ec5c34c012e",
+         "image": "photos/p2/purifier-philips-1.jpg",
+         "proof": "520 m³/h particle CADR, rooms up to 62 m², 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 µm), PM2.5 and gas sensors, Air+ app, filter Rs 4,995",
+         "what": "A 520 m³/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
+         "does": "It cleans a room up to 62 m², close to twice the floor the Xiaomi covers, and it senses gas and smoke as well as dust, so a kitchen spill or a bad-air night shows up instead of hiding under the particle number.",
+         "beat": "What the cheaper boxes cannot match is 520 m³/h with a gas sensor as well as a particle one, and Philips' service network is the one rated excellent for India rather than unknown. Know that Philips will not name a HEPA class: it claims 99.97% at 0.003 microns, which is H13 territory rather than the H14 the Sharps advertise, the filter is about Rs 4,995 a change, and top speed is loud.",
+         "checked": "2026-12-28"
+        }
+       ]
       },
       {
        "slug": "smoke-and-delhi-winter",
@@ -2427,7 +2465,7 @@
        "gate": ""
       }
      ],
-     "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
+     "blurb": "4 branches, one answered with two picks. On H14: none of the four machines that carry it clears his rating floor - Sharp FP-J80M-H is 4.4 from 34 at Rs 17,400, Shark HP300 carries no ratings at Rs 27,999, Praan HIVE at Rs 49,999 has no marketplace rating I can read, and Smart Air Ladakh Pro 1500C at Rs 78,654 is out of stock."
     },
     {
      "slug": "water-purifiers",
