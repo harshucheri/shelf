@@ -68,17 +68,119 @@
     {
      "slug": "topical-gels",
      "name": "Topical gels",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Moov",
+       "name": "Fast Pain Relief Cream, pack of 2",
+       "price": 326,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 7125,
+       "url": "https://www.flipkart.com/moov-fast-pain-relief-body-joints-ortho-like-medicine-ointment-balm-men-women-spray/p/itm4cc83f87d628f",
+       "image": "photos/p2/gel-moov-1.jpg",
+       "images": [
+        "photos/p2/gel-moov-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Topical rub"
+        },
+        {
+         "k": "Pack",
+         "v": "2 tubes"
+        },
+        {
+         "k": "Use",
+         "v": "Back, joints, muscle"
+        }
+       ],
+       "proof": "4.4 with 7,125 ratings on the Flipkart listing that carries the price, Rs 326 for two tubes",
+       "what": "A warming rub for backs, joints and muscles, sold as two tubes. It is the household standard for a sore back after a day of lifting rather than a treatment for a joint.",
+       "does": "It works on the surface: the rub warms and distracts the nerve endings over the muscle, which is why a stiff back feels looser within minutes and why nothing underneath actually changes. For the ordinary Sunday-morning back that is enough.",
+       "beat": "It wins on price per tube and on having the review base to trust - 7,125 ratings at 4.4 against Volini's 1,225 for the gel. Where it loses is to a diclofenac gel if there is real inflammation: a rub masks it, an anti-inflammatory gel treats it, and neither is a substitute for getting a bad back looked at. Cost to own is trivial - a tube lasts months and nothing expires quickly - but it is a repeat purchase for anyone using it daily. Suits a stiff back or a bruise; for a joint that is hot and swollen, take the Volini instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "sprays",
      "name": "Sprays",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Volini",
+       "name": "Activ Pain Relief Spray, pack of 2",
+       "price": 395,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 5082,
+       "url": "https://www.flipkart.com/volini-activ-pain-relief-spray/p/itmbcd9ad805aead",
+       "image": "photos/p2/spray-volini-1.jpg",
+       "images": [
+        "photos/p2/spray-volini-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Topical spray"
+        },
+        {
+         "k": "Pack",
+         "v": "2 x 60 g"
+        },
+        {
+         "k": "Use",
+         "v": "Sports and muscle pain"
+        }
+       ],
+       "proof": "4.4 with 5,082 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
+       "what": "A pain-relief spray in two 60 g cans. The point of a spray over a rub is reach and hygiene: you can get at a shoulder or a calf without help and without touching the skin.",
+       "does": "It delivers the same kind of relief as a rub in a form you can aim. That matters for a sports knock, a shoulder you cannot reach, or a house where two people use the same tube and one of them minds.",
+       "beat": "It wins on the one thing a gel cannot do: reach. Where it loses is dose control - a spray puts less on the skin than a measured rub, so for a large area a gel still does more per application - and it costs more per gram than the Moov tubes. Cost to own: the can is the cost, nothing else, and a 60 g can is roughly a month of daily use on one area. Suits a shoulder, a calf, or someone who will not rub cream into their own back; for a broad lower back the gel is the better buy.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "heat-and-cold-packs",
      "name": "Heat and cold packs",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "CRETO",
+       "name": "Electric Gel Heating Pad, 1 L",
+       "price": 200,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 39715,
+       "url": "https://www.flipkart.com/creto-heating-pad-gel-full-body-pain-reliever-electric-1-l-hot-water-bag/p/itm2606185731806",
+       "image": "photos/p2/heatpad-creto-1.jpg",
+       "images": [
+        "photos/p2/heatpad-creto-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Electric gel pad"
+        },
+        {
+         "k": "Capacity",
+         "v": "1 L"
+        },
+        {
+         "k": "Power",
+         "v": "Mains, with cord"
+        }
+       ],
+       "proof": "4.3 with 39,715 ratings on the Flipkart listing that carries the price, Rs 200",
+       "what": "A gel pad that heats from the mains and holds warmth, rather than a rubber bottle filled from a kettle.",
+       "does": "It gives steady, dry heat over a broad area - a lower back, a shoulder, period cramps - and it keeps its temperature far longer than a hot water bottle that cools in twenty minutes. There is no boiling water to carry, which is the part that burns people.",
+       "beat": "It wins on safety and on staying warm: no kettle, no spill, and the gel holds heat across a whole back instead of one spot. Where it loses is that it needs a socket while it heats, so it is not the thing you take to a hotel or use on a sofa far from a plug, and the fabric cover is what wears first. Cost to own is a few units of electricity per use, nothing consumable, and the pad lasts years if the cover is kept clean. Suits a bad back or period pain at home; for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "supports",
