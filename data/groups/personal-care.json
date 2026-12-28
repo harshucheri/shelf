@@ -1417,7 +1417,79 @@
     {
      "slug": "intimate-wash",
      "name": "Intimate wash",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "i-feel",
+       "name": "Gentle Intimate Hygiene Wash with Tea Tree, Neem and Tulsi, 100 ml",
+       "price": 175,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 3985,
+       "url": "https://www.flipkart.com/i-feel-gentle-intimate-hygiene-wash-enriched-tea-tree-oil-neem-tulsi-extracts-prevents-odour-itching-rashes-dryness-ph-balanced-formula-no-sulphate-parabens-alcohol-wash/p/itm09522ee6966b8",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "100 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 175, or Rs 94 in the 300 ml"
+        },
+        {
+         "k": "pH",
+         "v": "Balanced, printed on the pack"
+        },
+        {
+         "k": "Free from",
+         "v": "Sulphates, parabens, alcohol"
+        }
+       ],
+       "proof": "4.3 from 3,985 ratings on the Flipkart listing that carries the 175 price for 100 ml",
+       "what": "A 100 ml bottle of wash made for the vulva rather than for the body: pH balanced, without the sulphates and soap that strip the skin there, with tea tree, neem and tulsi in it for odour and itch.",
+       "does": "The job is a mild cleanser at the right pH, and that is what the label describes: no soap, no sulphate, no alcohol, and a pH stated on the pack. Used externally in the shower it does what a plain water rinse cannot on a hot Delhi day, without the stinging a body wash leaves behind.",
+       "beat": "It wins on evidence: 3,985 ratings at 4.3, the largest base in the branch, and 175 rupees for 100 ml with a 300 ml at 94 rupees per 100 ml behind it. Where it loses is on what the herbs can do: tea tree and neem are the reason for the itch and odour claim, and a wash sits on the skin for twenty seconds before it is rinsed off, so the antiseptic in the name is doing less than the mild base is. It is a cleanser, not a treatment, and a wash will not fix an infection that needs a doctor. Cost to own is about 700 rupees a year at daily use.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Pee Safe",
+       "name": "Natural Intimate Wash, pH Balanced and Alcohol Free, 200 ml",
+       "price": 280,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 790,
+       "url": "https://www.flipkart.com/pee-safe-natural-intimate-wash-women-100-alcohol-free-ph-balanced-paraben-free/p/itm18cce7dd99216",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "200 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 140, or Rs 110 in the 315 ml"
+        },
+        {
+         "k": "pH",
+         "v": "Balanced"
+        },
+        {
+         "k": "Free from",
+         "v": "Alcohol, parabens"
+        }
+       ],
+       "proof": "4.5 from 790 ratings on the Flipkart listing that carries the 280 price for 200 ml",
+       "what": "A 200 ml pump bottle of the same idea, sold on being alcohol free and paraben free with a pH balanced claim, in a size that lasts a season rather than a month.",
+       "does": "It cleans without soap and leaves the skin comfortable, which is the whole brief, and the pump is easier to use in a shower than a squeeze bottle.",
+       "beat": "It wins on rating and on size per rupee: 4.5 from 790 ratings against 4.3 from 3,985, and 140 rupees per 100 ml against 175 for the i-feel at its smallest size. Where it loses is evidence and specificity: 790 ratings is a thin base for a product used daily, the ingredient list does not name what makes it work the way the i-feel names its herbs, and the 315 ml works out cheaper still at 110 rupees per 100 ml. Suits someone who wants a plain, unfragranced bottle and will buy the big size. Cost to own is about 1,100 rupees a year.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, none answered. Each one states what gets in."
