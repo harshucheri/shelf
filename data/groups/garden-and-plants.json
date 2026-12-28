@@ -10,7 +10,9 @@
     {
      "slug": "straight",
      "name": "Straight",
-     "gate": "One nutrient on its own - urea, DAP, potash - with its analysis printed on the bag and a net weight a home garden can finish."
+     "gate": "One nutrient on its own - urea, DAP, potash - with its analysis printed on the bag and a net weight a home garden can finish.",
+     "empty": "A straight feed is a farm input. Urea, DAP and potash are sold in 45 and 50 kg sacks through agri dealers, and the marketplace listings that come up under those words are vermicompost and manure with the word fertiliser in the title. A card here needs a consumer pack that prints its own analysis and a weight a balcony can finish. Until one appears, the branch stays empty rather than quoting a farm sack nobody will buy for a few pots.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "complex-npk",
@@ -66,15 +68,19 @@
     {
      "slug": "micronutrients",
      "name": "Micronutrients",
-     "gate": "A mix that names each micronutrient and its percentage, with a dose, rather than a bottle that says only 'all micro nutrients'."
+     "gate": "A mix that names each micronutrient and its percentage, with a dose, rather than a bottle that says only 'all micro nutrients'.",
+     "empty": "Chelated micronutrient mixes are sold on Flipkart - Bio Research Center and Casa De Amor both have one - and what a card needs from them is the percentage of each micronutrient and the chelating agent, not the word chelated by itself. The listings I can see put the product name and the weight in front and leave the analysis to a label photograph. A card goes up when one of them prints the numbers in text that can be read and quoted.",
+     "emptyHead": "Waiting on the numbers"
     },
     {
      "slug": "growth-promoters",
      "name": "Growth promoters",
-     "gate": "A bottle that names its active - humic acid, seaweed extract, amino acid - with a concentration and a dose, not a plant booster with no numbers."
+     "gate": "A bottle that names its active - humic acid, seaweed extract, amino acid - with a concentration and a dose, not a plant booster with no numbers.",
+     "empty": "Humic acid dominates this branch: FarmCraft sells a humic and fulvic blend and prints 98%, Bio Research Center sells humic acid as a liquid and a powder, and seaweed extract is the other bottle on the shelf. A card needs the active named with its concentration and a dose for a pot, and the listings that print a percentage stop there. This branch waits for a maker who prints both.",
+     "emptyHead": "Waiting on the numbers"
     }
    ],
-   "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
+   "blurb": "Feeds for pots and beds, by what is printed on the bag, because a plant cannot read a marketing word."
   },
   {
    "slug": "soil-and-compost",
@@ -85,25 +91,33 @@
     {
      "slug": "potting-mix",
      "name": "Potting mix",
-     "gate": "A mix that prints what is in it and in what proportion, drains, and is not a bag of garden soil with a plant on the front."
+     "gate": "A mix that prints what is in it and in what proportion, drains, and is not a bag of garden soil with a plant on the front.",
+     "empty": "The bags sold as potting mix on Flipkart go by weight with the recipe left out: coir powder sold as potting mix, a 5 in 1 blend that does not name the five, and compost-heavy mixes that do not say how much compost. A card here needs a maker who prints what is in the bag and in what proportion, the way a seed packet prints its variety. UGAOO and Vida de Jardin are the names that come up first and neither prints a ratio on the listing.",
+     "emptyHead": "Waiting on the recipe"
     },
     {
      "slug": "cocopeat",
      "name": "Cocopeat",
-     "gate": "A block or loose coir that states its washed, low-EC grade and the volume it expands to, from a brand rather than a marketplace label."
+     "gate": "A block or loose coir that states its washed, low-EC grade and the volume it expands to, from a brand rather than a marketplace label.",
+     "empty": "Cocopeat is sold as a 5 kg block, a brick or loose powder, and the listings print the weight and the pack but not the two numbers that matter: whether it is washed and what its EC is, and the litres it expands to. A card needs both. UGAOO, Evvue and Grow This all sell a 5 kg block and none of the listings I can see carries an EC figure.",
+     "emptyHead": "Waiting on the numbers"
     },
     {
      "slug": "compost",
      "name": "Compost",
-     "gate": "A compost that says what it was made from, is finished and screened rather than half rotted, and gives a dose."
+     "gate": "A compost that says what it was made from, is finished and screened rather than half rotted, and gives a dose.",
+     "empty": "This branch is a brand name rather than a specification: UGAOO's cow dung manure and vermicompost take most of the shelf, with VERMIQORA and a dozen small sellers behind them, and the bags say what they are made from but not what is in them or how much to use. The vermicompost card in the organic manure branch already covers the best of what this shelf holds, so this branch stays empty until a compost appears that is a different product rather than the same product in a different bag.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "perlite-and-vermiculite",
      "name": "Perlite and vermiculite",
-     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight, and clean enough to handle indoors."
+     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight, and clean enough to handle indoors.",
+     "empty": "Perlite is sold by small weight - 850 g, 1 kg - which is the wrong unit for something measured by the handful into a mix, and the grade and grain size are what a card needs. UGAOO, RGDECOR and KSC all sell a bag of it and none of the listings I can see prints a grade. A card goes up when one names the grain size and the volume the bag fills.",
+     "emptyHead": "Waiting on the grade"
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "What you fill a pot with, by what is in the bag and how it drains, because that decides whether a plant survives a Delhi summer."
   },
   {
    "slug": "seeds",
@@ -114,20 +128,26 @@
     {
      "slug": "vegetables",
      "name": "Vegetables",
-     "gate": "A variety named on the pack, with a germination percentage and a packed-on date, from a house that sells seed as seed."
+     "gate": "A variety named on the pack, with a germination percentage and a packed-on date, from a house that sells seed as seed.",
+     "empty": "The vegetable seed shelf is dominated by combos: 45 varieties, 20 varieties, 3,500 seeds, sold as a box of surprises with no variety named and no date on the pack. A card needs a named variety with a germination percentage and a packed-on date. Qualtivate sells single named varieties, which is the shape that could pass; the listing still has to print the germination figure.",
+     "emptyHead": "Waiting on a named variety"
     },
     {
      "slug": "flowers",
      "name": "Flowers",
-     "gate": "A named variety with a germination percentage and a date on the pack, not mixed flower seed with no name on it."
+     "gate": "A named variety with a germination percentage and a date on the pack, not mixed flower seed with no name on it.",
+     "empty": "The same shape as the vegetables and worse: moss rose double mix, climbing rose mix, 20-variety combo packs. A named variety with a germination percentage and a date is what a card needs, and mixed seed cannot supply it. This branch waits for a seed house that sells a flower the way it sells a named vegetable.",
+     "emptyHead": "Waiting on a named variety"
     },
     {
      "slug": "herbs",
      "name": "Herbs",
-     "gate": "A named herb variety with a germination percentage and a date on the pack, because herb seed is the first to go stale."
+     "gate": "A named herb variety with a germination percentage and a date on the pack, because herb seed is the first to go stale.",
+     "empty": "Herb seed on Flipkart is a muddle: basil sold as sabja for weight management, coriander listed as dhania by one seller and as cilantro by the next, and the same packet described two ways. A card needs a named variety with a germination percentage and a date. ActrovaX's coriander F1 is the closest thing to a named variety in the results, and none of the listings I can see prints a germination figure.",
+     "emptyHead": "Waiting on a named variety"
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "Seed by variety and date, because a seed that will not germinate is a packet of hope."
   },
   {
    "slug": "pots-and-planters",
@@ -138,25 +158,33 @@
     {
      "slug": "plastic",
      "name": "Plastic",
-     "gate": "A pot that prints its diameter and volume, has real drainage holes, and is moulded in a plastic that will not go brittle in a Delhi summer."
+     "gate": "A pot that prints its diameter and volume, has real drainage holes, and is moulded in a plastic that will not go brittle in a Delhi summer.",
+     "empty": "The plastic pot shelf is decorative: ribbed planters with stands, a tower pot sold in inches, white pots with a drain tray. A card needs the diameter and the volume in the listing, real drainage holes, and a plastic that survives a Delhi summer on a terrace. The pots that print a size print the top diameter and stop, and volume is what a root ball is chosen by.",
+     "emptyHead": "Waiting on the numbers"
     },
     {
      "slug": "pots-and-planters-ceramic",
      "name": "Ceramic",
-     "gate": "Glazed ceramic with a drainage hole and a saucer, fired rather than painted, in a size that matches a real root ball."
+     "gate": "Glazed ceramic with a drainage hole and a saucer, fired rather than painted, in a size that matches a real root ball.",
+     "empty": "Ceramic pots are sold in sets of two with the gloss finish and the colour named and nothing else: no drainage hole stated, no fired or painted distinction, no volume. A card needs a drainage hole, a saucer and a size that matches a root ball. This branch stays empty until a potter's listing prints them.",
+     "emptyHead": "Waiting on the numbers"
     },
     {
      "slug": "grow-bags",
      "name": "Grow bags",
-     "gate": "A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil."
+     "gate": "A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil.",
+     "empty": "Grow bags do print their size - 12x12, 16x16, 18x18 inches - which is one of the things the branch needs and the listings supply. What they leave out is the fabric's UV stabilisation and the volume in litres, and both decide whether a bag survives two summers on a terrace. A card goes up when one names the fabric and the litres.",
+     "emptyHead": "Waiting on the fabric"
     },
     {
      "slug": "self-watering",
      "name": "Self-watering",
-     "gate": "A reservoir with a stated capacity, a wick or a water-level indicator, and a pot big enough for a vegetable rather than a herb."
+     "gate": "A reservoir with a stated capacity, a wick or a water-level indicator, and a pot big enough for a vegetable rather than a herb.",
+     "empty": "Self-watering pots on the shelf are four to 6.7 inches across, sold in fives for herbs on a windowsill. A card needs a stated reservoir capacity and a pot big enough for a vegetable, and none of the listings I can see gives the reservoir in millilitres. UGAOO's Atlantis is the one from a maker with a catalogue behind it, and it is four inches.",
+     "emptyHead": "Waiting on the reservoir"
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "Pots by size and drainage, because a root ball needs room and a plant drowns without a hole."
   },
   {
    "slug": "pest-control",
@@ -167,20 +195,26 @@
     {
      "slug": "insecticide",
      "name": "Insecticide",
-     "gate": "The active ingredient, its concentration and the approved site printed on the label, with the waiting period before harvest."
+     "gate": "The active ingredient, its concentration and the approved site printed on the label, with the waiting period before harvest.",
+     "empty": "The shelf under this word is botanical sprays with brand names - MealyMagic, Pest Guard, pest control spray - and the active ingredient is not in the listing. A card needs the active, its concentration and the approved site printed in text. This branch stays empty rather than card a bottle whose contents cannot be read from the page.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "sticky-traps",
      "name": "Sticky traps",
-     "gate": "A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs."
+     "gate": "A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs.",
+     "empty": "This is the branch closest to a card. Green Revolution sells a yellow sticky trap with the size printed, 150 mm by 200 mm, and Luxmi Agro sells a pack of 25. A card needs the colour, the size and the count per pack, and those are the numbers these listings give. What is missing is one listing that carries the count and the stakes together, with a maker's page behind it for the rest.",
+     "emptyHead": "Waiting on the count"
     },
     {
      "slug": "neem-based",
      "name": "Neem-based",
-     "gate": "The azadirachtin percentage printed with the carrier and the dose, rather than neem oil with no number on it."
+     "gate": "The azadirachtin percentage printed with the carrier and the dose, rather than neem oil with no number on it.",
+     "empty": "Neem oil is sold by volume - 200 ml, 500 ml, 1 litre, 5 litres - and the azadirachtin percentage, the only number that says whether it will work, is not in any listing title I can see. A card needs that percentage with the carrier and a dose. Garden Genie, Loveleaf and Greenoasis all sell a bottle and none of them prints the number on the listing.",
+     "emptyHead": "Waiting on the numbers"
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "What you spray or hang, by the active ingredient and its strength, because a pest does not care what the bottle is called."
   },
   {
    "slug": "garden-tools",
@@ -191,25 +225,33 @@
     {
      "slug": "pruners",
      "name": "Pruners",
-     "gate": "A bypass blade of hardened steel with a replaceable spring and a lock, sized for one hand."
+     "gate": "A bypass blade of hardened steel with a replaceable spring and a lock, sized for one hand.",
+     "empty": "Pruners on the shelf are unbranded scissors with a spring: DeoDap, Sne and WOQZILINE all call themselves heavy duty and none names the steel. A card needs a bypass blade of hardened steel, a replaceable spring and a lock, from a maker whose page says so. Nothing in the results offers a spare part, and a pruner you cannot re-spring is a scissors with a spring.",
+     "emptyHead": "Waiting on the steel"
     },
     {
      "slug": "trowels",
      "name": "Trowels",
-     "gate": "A one-piece or welded stainless head with a measured width, and a handle that does not part from it in wet soil."
+     "gate": "A one-piece or welded stainless head with a measured width, and a handle that does not part from it in wet soil.",
+     "empty": "The trowel shelf mixes khurpi and fawda with hand shovels, and the material is the only specification offered: stainless steel in the better listings, mild steel in the rest. A card needs a measured width and a head that will not part from the handle in wet soil. Verilux and SAFURE both sell a stainless trowel and neither prints the width or the join.",
+     "emptyHead": "Waiting on the numbers"
     },
     {
      "slug": "watering-cans",
      "name": "Watering cans",
-     "gate": "A can that states its capacity and pours from a rose fine enough not to wash out seed, balanced so it does not spill when full."
+     "gate": "A can that states its capacity and pours from a rose fine enough not to wash out seed, balanced so it does not spill when full.",
+     "empty": "Watering cans are sold by capacity, and 5 litres is the standard. The rose is the part that decides whether the can washes out seed, and no listing I can see describes it. A card needs the capacity, the hole size of the rose and a balance that does not spill when full. RADIANCE PLUS is the name that repeats in the results with a 5 litre can and a long spout.",
+     "emptyHead": "Waiting on the rose"
     },
     {
      "slug": "sprayers",
      "name": "Sprayers",
-     "gate": "A pump sprayer with a stated capacity, a pressure rating and an adjustable nozzle, in parts that can be replaced."
+     "gate": "A pump sprayer with a stated capacity, a pressure rating and an adjustable nozzle, in parts that can be replaced.",
+     "empty": "Pressure sprayers are sold at 2 litres by Alwayscare, omkar and NEXXA, and the number that decides whether one works is the pressure it holds, which none of the listings prints. A card needs the capacity, the pressure rating and an adjustable nozzle, in parts that can be replaced.",
+     "emptyHead": "Waiting on the numbers"
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "Tools by the steel and the edge, because a pruner that bends is a pruner you stop using."
   }
  ]
 }
