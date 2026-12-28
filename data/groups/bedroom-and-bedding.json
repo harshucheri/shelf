@@ -29,8 +29,46 @@
      "slug": "cotton-sateen",
      "name": "Cotton sateen",
      "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
-     "empty": "Sateen is a weave, not a thread count: the yarns float over four and under one, which is what gives the sheen and the slippery feel. The sateen listings on this shelf are unbranded sellers at 3.9 or below, or branded-looking ones with counts in the low teens - Cotton Bolls at 4.3 from 12 ratings, LivSpacey at 3.9. What would earn the place is a sateen sheet that states both the weave and the fibre from a brand with a real count, because a sateen in polyester is the thing that makes people think they hate sateen.",
-     "emptyHead": "Sateen here is unbranded or unrated"
+     "picks": [
+      {
+       "brand": "haus & kinder",
+       "name": "300 TC cotton sateen bedsheet set, king flat or double fitted, with two pillow covers",
+       "price": 3199,
+       "store": "haus & kinder",
+       "url": "https://www.hausandkinder.com/products/luxury-300-tc-sateen-100-cotton-bedsheet-terracotta-dreams",
+       "image": "photos/p6/bedsheet-hauskinder-sateen-300-1.jpg",
+       "images": [
+        "photos/p6/bedsheet-hauskinder-sateen-300-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Thread count",
+         "v": "300 TC, printed on the maker's page"
+        },
+        {
+         "k": "Weave",
+         "v": "Sateen"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Set",
+         "v": "1 bedsheet and 2 pillow covers, 46 x 69 cm"
+        },
+        {
+         "k": "Sizes",
+         "v": "King flat 274 x 274 cm; double fitted 152 x 203 x 30 cm"
+        }
+       ],
+       "proof": "Price, thread count, weave and dimensions read on haus & kinder's own product page on 29 Dec 2026; the maker publishes no buyer rating for this sheet",
+       "what": "A 300 thread count cotton sateen bedsheet from haus & kinder, sold by the maker at Rs 3,199 as a set with two pillow covers, in a king flat or a double fitted size.",
+       "does": "It is the one sheet on this page where all three numbers that matter are printed by the seller rather than inferred from a photograph: 100% cotton, a sateen weave, 300 thread count. Sateen floats its yarns over four and under one, which is what gives the sheen and the cool-hand feel, and 300 TC is dense enough to feel smooth without the glassy finish of a 600. The fitted size states a 30 cm pocket, so it will go over a mattress with a topper rather than riding up at the corners.",
+       "beat": "Where it loses: the maker does not name the cotton's staple length, so the one thing that separates a good 300 TC from a marketing 300 TC is the fact this page leaves out. Sateen sleeps warmer than a percale of the same count, which matters in a Delhi June, and the two sizes on offer leave out a queen flat entirely. At Rs 3,199 it costs about three times a marketplace sheet of the same stated count, and it buys a maker who prints the spec and answers the phone. Suits someone replacing a sheet they intend to keep for years, not a guest-room spare.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "linen",
