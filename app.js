@@ -19,10 +19,11 @@
 
   const allCats = () => DATA.groups.flatMap((g) => g.categories.map((c) => ({ ...c, group: g.name })));
   const catBySlug = (s) => allCats().find((c) => c.slug === s);
-  const picksOf = (c) => c.branches.filter((b) => b.pick);
+  const listPicks = (b) => (b.picks && b.picks.length ? b.picks : (b.pick ? [b.pick] : []));
+  const picksOf = (c) => c.branches.filter((b) => listPicks(b).length);
   const isLive = (c) => picksOf(c).length > 0;
   const branchCount = () => DATA.groups.reduce((n, g) => n + g.categories.reduce((m, c) => m + c.branches.length, 0), 0);
-  const pickSlug = (c, b) => c.slug + '--' + b.slug;
+  const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
 
   function setFoot() {
@@ -39,7 +40,7 @@
       const cats = g.categories.map((c) => {
         const on = activeCat && c.slug === activeCat.slug;
         const sub = on
-          ? `<div class="rail-branches">${c.branches.map((b) => `<a class="rail-branch ${b.pick ? 'has' : ''}" href="#/p/${esc(pickSlug(c, b))}">${esc(b.name)}</a>`).join('')}</div>`
+          ? `<div class="rail-branches">${c.branches.map((b) => `<a class="rail-branch ${listPicks(b).length ? 'has' : ''}" href="#/p/${esc(pickSlug(c, b))}">${esc(b.name)}</a>`).join('')}</div>`
           : '';
         return `<a class="rail-cat ${on ? 'on' : ''} ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}</a>${sub}`;
       }).join('');
@@ -110,7 +111,7 @@
       <header class="hero">
         <span class="eyebrow">A buying guide</span>
         <h1 class="hero-title">One good answer for everything you buy.</h1>
-        <p class="hero-lede">Not a list of ten. Each branch of each category gets one pick, the reason it won, and the store that has it.</p>
+        <p class="hero-lede">Not a list of ten. Each branch of each category gets the pick, the reason it won, and the store that has it, plus a second only when a second product does a different job.</p>
         <div class="hero-stats">
           <div><b>${allCats().length}</b><span>Categories</span></div>
           <div><b>${branchCount()}</b><span>Branches</span></div>
@@ -130,21 +131,18 @@
     const f = floors();
     const answered = picksOf(c).length;
     const rows = c.branches.map((b, i) => {
-      const p = b.pick;
       const bg = (b.gate && b.gate !== c.gate) ? b.gate : '';
-      if (!p) {
+      if (!listPicks(b).length) {
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
           ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
           <div class="empty-card"><h4>Nothing clears the bar yet</h4><p>${esc(b.empty || 'No listing has cleared the bar for this branch yet.')}</p></div>
         </article>`;
       }
-      const img = (p.images && p.images[0]) || '';
-      return `<article class="branch" id="b-${esc(b.slug)}">
-        <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-        ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
-        <a class="pick-card" href="#/p/${esc(pickSlug(c, b))}">
-          <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 ? 'eager' : 'lazy'}">` : ''}
+      const cards = listPicks(b).map((p, k) => {
+        const img = (p.images && p.images[0]) || '';
+        return `<a class="pick-card" href="#/p/${esc(pickSlug(c, b, k))}">
+          <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">` : ''}
             ${p.images && p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}
           </div>
           <div class="pick-card-body">
@@ -154,7 +152,12 @@
             <div class="pick-card-rate">${star}<b>${esc(p.rating.toFixed(1))}</b><span>${esc(count(p.ratings))} ratings</span></div>
             <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
           </div>
-        </a>
+        </a>`;
+      }).join('');
+      return `<article class="branch" id="b-${esc(b.slug)}">
+        <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
+        ${bg ? `<p class="gate-line">${check}<span><b>Enters only if</b> ${esc(bg)}</span></p>` : ''}
+        ${cards}
         ${b.alt ? `<a class="alt" href="#/p/${esc(pickSlug(c, b))}"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
       </article>`;
     }).join('');
@@ -173,13 +176,17 @@
 
   /* ---------- product ---------- */
   function product(id) {
-    const [cs, bs] = id.split('--');
+    const [cs, bs, pi] = id.split('--');
     const c = catBySlug(cs);
     if (!c) return notFound();
     const b = c.branches.find((x) => x.slug === bs);
-    if (!b || !b.pick) return notFound();
+    const pl = b ? listPicks(b) : [];
+    if (!pl.length) return notFound();
+    const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
     renderRail(c); renderChips(c);
-    const p = b.pick;
+    const p = pl[idx];
+    const other = pl.length > 1 ? pl[idx === 0 ? 1 : 0] : null;
+    const otherIdx = idx === 0 ? 1 : 0;
     const f = floors();
     const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const photoNote = (p.images || []).length < 3
@@ -200,6 +207,12 @@
         <p class="tri-row"><span class="tri-n">02</span><span class="tri-t">${esc(p.does || '')}</span></p>
         <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
       </div>
+      ${other ? `<div class="p-section alt-block"><h2>The other pick for this branch</h2>
+        <a class="alt big" href="#/p/${esc(pickSlug(c, b, otherIdx))}">
+          <span class="alt-name">${esc(other.brand)} ${esc(other.name)}</span>
+          <span class="alt-why">${esc(other.what || '')}</span>
+          <span class="alt-line">${other.price ? esc(inr(other.price)) + ' · ' : ''}${esc(other.store || '')}${other.rating ? ' · ' + esc(other.rating.toFixed(1)) + ' with ' + esc(count(other.ratings)) + ' ratings' : ''}</span>
+        </a></div>` : ''}
       <div class="p-section"><h2>What it had to prove</h2>
         <p class="gate-line">${check}<span>${esc(b.gate || c.gate)}</span></p>
         ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
