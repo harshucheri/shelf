@@ -248,40 +248,9 @@
           "slug": "extra-virgin-olive",
           "name": "Extra-virgin olive",
           "gate": "First-press olive oil, unrefined, bought to use raw rather than to fry in.",
-          "picks": [
-            {
-              "brand": "Jivo",
-              "name": "Extra Virgin Olive Oil, imported from Spain, 1000 ml",
-              "price": 930,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 1309,
-              "url": "https://www.flipkart.com/jivo-extra-virgin-olive-oil/p/itm15554e50d2115",
-              "image": "photos/p2/olive-jivo-evoo-1.jpg",
-              "images": [
-                "photos/p2/olive-jivo-evoo-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Grade",
-                  "v": "Extra virgin, first press"
-                },
-                {
-                  "k": "Origin",
-                  "v": "Imported from Spain"
-                },
-                {
-                  "k": "Pack",
-                  "v": "1000 ml PET bottle"
-                }
-              ],
-              "proof": "4.3 with 1,309 ratings on the Flipkart listing that carries the price, Rs 930 for 1 litre",
-              "what": "Unrefined first-press olive oil, bottled in Spain and sold here in a one-litre PET bottle. Extra virgin means no heat or solvent in extraction, so the oil keeps the fruit's polyphenols and its peppery back-of-the-throat finish.",
-              "does": "It is the oil for things you do not cook hard: a dressing, a spoon over a salad or hummus, a chutney ground cold, a finish on pasta. The pepperiness is a fair guide to freshness, because the compounds behind it fade as the oil ages and as light gets at it. Jivo's own page puts the pack sizes and the Spanish origin plainly, and the bottle carries the grade on the front label rather than in small print.",
-              "beat": "Where it loses is packaging and shelf life. A clear PET bottle in an Indian kitchen is the worst home for olive oil, since light and heat are what turn it flat, and one litre is a lot to get through if you only dress salads - the 500 ml is the better buy for a small kitchen, and the oil should live in a cupboard, not beside the stove. It is also not a frying oil: it costs too much per litre to heat, and the flavour you paid for is gone by the time the pan smokes. Against a cheaper extra virgin the difference is real but small; against refined olive oil it is worth paying for if you use it raw. Cost to own: Rs 930 a litre, and a household that dresses two or three salads a week gets through about two litres a year, so roughly Rs 1,900. Suits a kitchen that uses oil as a finish; for daily Indian cooking the fat to buy is a refined or cold-pressed groundnut oil.",
-              "checked": "2026-12-28"
-            }
-          ]
+          "picks": [],
+          "head": "Nothing worth a card yet",
+          "note": "The Jivo listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
         },
         {
           "slug": "a2-ghee",

@@ -348,40 +348,9 @@
           "slug": "sprays",
           "name": "Sprays",
           "gate": "",
-          "picks": [
-            {
-              "brand": "Volini",
-              "name": "Activ Pain Relief Spray, pack of 2",
-              "price": 395,
-              "store": "Flipkart",
-              "rating": 4.4,
-              "ratings": 5082,
-              "url": "https://www.flipkart.com/volini-activ-pain-relief-spray/p/itmbcd9ad805aead",
-              "image": "photos/p2/spray-volini-1.jpg",
-              "images": [
-                "photos/p2/spray-volini-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Topical spray"
-                },
-                {
-                  "k": "Pack",
-                  "v": "2 x 60 g"
-                },
-                {
-                  "k": "Use",
-                  "v": "Sports and muscle pain"
-                }
-              ],
-              "proof": "4.4 with 5,082 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans",
-              "what": "A pain-relief spray in two 60 g cans. The point of a spray over a rub is reach and hygiene: you can get at a shoulder or a calf without help and without touching the skin.",
-              "does": "It delivers the same kind of relief as a rub in a form you can aim. That matters for a sports knock, a shoulder you cannot reach, or a house where two people use the same tube and one of them minds.",
-              "beat": "It wins on the one thing a gel cannot do: reach. Where it loses is dose control - a spray puts less on the skin than a measured rub, so for a large area a gel still does more per application - and it costs more per gram than the Moov tubes. Cost to own: the can is the cost, nothing else, and a 60 g can is roughly a month of daily use on one area. Suits a shoulder, a calf, or someone who will not rub cream into their own back; for a broad lower back the gel is the better buy.",
-              "checked": "2026-12-28"
-            }
-          ]
+          "picks": [],
+          "head": "Nothing worth a card yet",
+          "note": "The Volini listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
         },
         {
           "slug": "heat-and-cold-packs",

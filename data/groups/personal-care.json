@@ -246,42 +246,6 @@
               "does": "It is the paste for a child who spits rather than rinses, or for a house that has decided against fluoride: no fluoride, a low-abrasion formula, and a strawberry flavour a small child will accept.",
               "beat": "The listing's spec sheet confirms fluoride: no and the pack is marked low-abrasive, so it cleans without scratching young enamel; 11,187 ratings at 4.4 is the strongest base of any fluoride-free paste here. Know that no fluoride means no cavity protection from the paste itself, which is exactly why some parents will not want it.",
               "checked": "2026-12-28"
-            },
-            {
-              "brand": "Colgate",
-              "name": "Kids Toothpaste 3-5 years, natural strawberry, 80 g",
-              "price": 152,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 10328,
-              "url": "https://www.flipkart.com/colgate-kids-3-5-years-natural-strawberry-flavour-toothpaste/p/itmcff375cbbc1b8",
-              "image": "photos/p2/toothpaste-colgate-kids35-1.jpg",
-              "images": [
-                "photos/p2/toothpaste-colgate-kids35-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Age",
-                  "v": "3 to 5 years"
-                },
-                {
-                  "k": "Flavour",
-                  "v": "Natural strawberry"
-                },
-                {
-                  "k": "Pack",
-                  "v": "80 g tube"
-                },
-                {
-                  "k": "Claim on pack",
-                  "v": "0% artificial sweeteners and colours"
-                }
-              ],
-              "proof": "4.3 with 10,328 ratings on the Flipkart listing that carries the price, Rs 152 for 80 g",
-              "what": "The supermarket one: an 80 g tube of 3-5 years paste in natural strawberry, sold on a carton that says 0% artificial sweeteners and colours and shows a child on a scooter. Mild flavour, low abrasivity, sized for milk teeth.",
-              "does": "It is the paste a three-year-old will not fight about. Strawberry rather than mint matters more than parents expect, because mint burns a small mouth and a child who dislikes the taste swallows less and brushes for less time. The tube is also easy to squeeze by a child who wants to do it themselves.",
-              "beat": "Where it loses to the Chicco above is plainness. Chicco prints 'No fluoride' on the carton; this Colgate pack leads with what it does not contain rather than what it does, and the listing does not state a fluoride figure at all, so if your child cannot spit reliably, take the one that tells you. What it wins is price and reach: 80 g for Rs 152 against 50 g for Rs 140, and it is in every chemist in the country. Cost to own: a child uses about a quarter of a gram a brush, so 80 g lasts most of a year, roughly Rs 170 annually. Suits a four-year-old who already spits; under three, or a child who swallows, stay with Chicco.",
-              "checked": "2026-12-28"
             }
           ]
         },
@@ -490,40 +454,9 @@
           "slug": "dental-floss",
           "name": "Dental floss",
           "gate": "Floss that slides between tight contacts without shredding.",
-          "picks": [
-            {
-              "brand": "ICPA",
-              "name": "Younifloss Dental Floss, pack of 2",
-              "price": 247,
-              "store": "Flipkart",
-              "rating": 4.3,
-              "ratings": 5307,
-              "url": "https://www.flipkart.com/icpa-younifloss/p/itmb681618e72d29",
-              "image": "photos/p2/floss-icpa-1.jpg",
-              "images": [
-                "photos/p2/floss-icpa-1.jpg"
-              ],
-              "specs": [
-                {
-                  "k": "Type",
-                  "v": "Waxed floss"
-                },
-                {
-                  "k": "Pack",
-                  "v": "2 dispensers"
-                },
-                {
-                  "k": "Use",
-                  "v": "Between teeth"
-                }
-              ],
-              "proof": "4.3 with 5,307 ratings on the Flipkart listing that carries the price, Rs 247 for two dispensers",
-              "what": "Waxed dental floss on a dispenser, two packs. The unglamorous thing that actually removes what a brush leaves between teeth.",
-              "does": "It cleans the two surfaces of each tooth a brush cannot reach, which is where most cavities and gum disease start. Waxed floss slides between tight contacts without shredding.",
-              "beat": "It wins on the only measure that matters here - it is the highest-rated floss on the site with a real review base, 5,307 ratings at 4.3, and it comes as two dispensers so one can live in a bag. Where it loses is to floss picks if you have limited dexterity or a child, and to a water flosser if you have braces or a bridge, where floss cannot get under the wire. Cost to own: two dispensers is roughly six months at once a day, so about Rs 500 a year. Suits anyone with normal teeth and the patience for it; for braces or a bridge, the AGARO water flosser in Personal care > Dental does the job this cannot.",
-              "checked": "2026-12-28"
-            }
-          ]
+          "picks": [],
+          "head": "Nothing worth a card yet",
+          "note": "The ICPA listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
         },
         {
           "slug": "mouthwash",
