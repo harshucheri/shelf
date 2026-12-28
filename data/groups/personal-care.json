@@ -1009,7 +1009,46 @@
      "slug": "hair-oil",
      "name": "Hair oil",
      "gate": "A scalp oil you will actually use often enough to matter.",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Pilgrim",
+       "name": "Spanish Rosemary and Biotin anti-hairfall hair oil, 100 ml, comb applicator",
+       "price": 336,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 17773,
+       "url": "https://www.flipkart.com/pilgrim-spanish-rosemary-biotin-hair-oil/p/itmbc96d14c9e8b1",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "100 ml"
+        },
+        {
+         "k": "Key",
+         "v": "Spanish rosemary, biotin, triple-oil base"
+        },
+        {
+         "k": "Applicator",
+         "v": "Comb nozzle on the bottle"
+        },
+        {
+         "k": "Buyers' growth sub-rating",
+         "v": "3.9 of 5, against 4.2 overall"
+        },
+        {
+         "k": "Wash out",
+         "v": "Yes, an hour before or the night before"
+        }
+       ],
+       "proof": "4.2 from 17,773 ratings on the Flipkart listing that carries the Rs 336 price; its own hair-growth sub-rating is 3.9",
+       "what": "A rosemary and biotin oil in a 100 ml bottle with a comb nozzle, made to go on the scalp rather than the length, and to be washed out after an hour.",
+       "does": "It is the modern version of the hair-oil habit: thin, rosemary-scented, and delivered straight to the scalp by the comb nozzle instead of poured into a palm, which is the part that makes it usable on a weekday. The rosemary is there because one small trial put it near minoxidil over six months, and biotin is there because the label says so; what the oil reliably does is condition the scalp and make the hair you have look denser while it is in.",
+       "beat": "No oil grows hair, and this one's own buyers say so: the hair-growth sub-rating on the listing is 3.9 against 4.2 overall, which is the most honest number on the page. The rosemary trial behind the claim was small, and the effect, if any, takes months of use. It is a wash-out oil, so it is a twenty-minute job plus a shampoo, twice a week at best, and at Rs 336 for 100 ml it costs more than four times what a plain coconut oil does. Suits someone who wants a scalp treatment that does not leave them looking oiled, not someone hoping to regrow a hairline.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "leave-in-serum",
