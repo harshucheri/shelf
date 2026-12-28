@@ -29,45 +29,47 @@
      "picks": [
       {
        "brand": "Portronics",
-       "name": "Power Plate 5, 3 sockets and 3 USB, 1.5 m",
-       "price": 499,
+       "name": "Power Plate 20 multi-plug, 5 sockets each with its own switch, 20 W USB-C and two USB-A, 3 m cord",
+       "price": 1364,
        "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 4128,
-       "url": "https://www.flipkart.com/x/p/itm6ee1966a978c5?pid=SURGANJZ63XKCETS",
+       "rating": 4.5,
+       "ratings": 133,
+       "url": "https://www.flipkart.com/portronics-power-plate-20-multi-plug-5-sockets-20w-type-c-2-usb-ports-3m-cord-socket-extension-boards/p/itm1f98c816a3c1d",
+       "image": "photos/p5/extension-por-pp20-1.jpg",
        "images": [
-        "photos/p10/extension-pp5.jpg"
+        "photos/p5/extension-por-pp20-1.jpg"
        ],
        "specs": [
         {
          "k": "Sockets",
-         "v": "3 universal"
+         "v": "5 universal, each with its own switch"
         },
         {
          "k": "USB",
-         "v": "3, 2.1 A shared"
+         "v": "1 x USB-C at 20 W PD, 2 x USB-A"
         },
         {
-         "k": "Max load",
-         "v": "1,500 W"
+         "k": "Ceiling",
+         "v": "1,440 W printed"
         },
         {
          "k": "Cord",
-         "v": "1.5 m"
+         "v": "3 m"
         },
         {
-         "k": "Warranty",
-         "v": "12 months"
+         "k": "MRP",
+         "v": "Rs 2,999, selling at Rs 1,364"
+        },
+        {
+         "k": "Ratings",
+         "v": "4.5 from 133 - a new SKU, small sample"
         }
        ],
-       "proof": "3 universal sockets and 3 USB ports, 1,500 W printed, 1.5 m cord, Rs 499 on Flipkart, 4.4 from 4,128 ratings",
-       "what": "A round desk board with three universal sockets and three USB-A ports, a phone rest moulded into the top, and a 1,500 W ceiling printed by the maker.",
-       "does": "It replaces three chargers with one plug. The USB ports are the point: a phone, earbuds and a watch charge off the board itself, and the sockets are still free for the laptop and the monitor, which is the arrangement a desk actually needs. The moulded rest holds the phone at an angle while it charges instead of leaving it face down on the table, and the round body takes less room at the back of a desk than a long strip.",
-       "beat": "1,500 W is a real ceiling, and it is the number to read before buying: a 2,000 W room heater, an iron or a kettle will exceed it on its own, and the board is not for those. The USB ports share 2.1 A and do not fast-charge a modern phone, so a phone on this charges slower than on its own charger. There is no surge rating published for it either. If you want more sockets and more headroom, Portronics' own Power Plate 9 is the step up: eight sockets, 2,500 W.",
-       "image": "photos/p10/extension-pp5.jpg",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "What is in it, from Portronics' own page for the Power Plate 5: three universal sockets and three USB ports, 1,500 W maximum, 1.5 m cord, a phone holder, 12-month warranty. The price and the owner record are the Flipkart listing's, Rs 499 and 4.4 from 4,128 ratings, pinned by this variant's product id. The brand is Portronics, an Indian accessories brand selling chargers, hubs, speakers and boards under its own label. On independent evidence: no lab test exists that I could find, and neither Portronics page for the Plate 5 or the Plate 9 publishes a surge energy rating, so neither is sold here as a protector. The field at this money: the Power Plate 9 is the step up, eight sockets and 2,500 W against this board's three and 1,500 W, and Honeywell's 4-socket surge protector is roughly four times the money for a 13,500 A rating and 20 W USB-C PD, with a much thinner owner record behind it. Neither rival's price or count is quoted here because neither was re-read on its listing today; the Portronics and Honeywell figures in this note are the makers' spec sheets, not listing reads. Conclusion: it wins on getting three USB ports and three sockets on one plug with a printed load figure, and it is not good for a heater, a kettle or fast-charging a phone."
+       "proof": "4.5 from 133 ratings on the Flipkart listing that carries the Rs 1,364 price",
+       "what": "A five-socket strip where every socket has its own switch, with a charger block on the end carrying one 20 W USB-C port and two USB-A, on a three metre cord.",
+       "does": "The per-socket switches are what make it work on a desk: you turn the printer or the lamp off without pulling a plug, and the router stays on. The 20 W USB-C port charges a phone or a pair of earbuds as fast as their own charger, so that charger can stay in a bag. Three metres reaches from a floor socket to a desk without an extension on an extension, and the body is ABS with the shutters in the sockets so a child cannot push something in.",
+       "beat": "Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.",
+       "checked": "2026-12-29"
       }
      ]
     }
