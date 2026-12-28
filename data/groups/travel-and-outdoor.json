@@ -23,7 +23,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "travel-adapters",
@@ -47,7 +47,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "rain-gear",
@@ -71,7 +71,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "car-care",
@@ -95,7 +95,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   }
  ]
 }

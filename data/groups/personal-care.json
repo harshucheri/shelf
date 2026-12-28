@@ -159,7 +159,8 @@
      "slug": "kids",
      "name": "Kids",
      "gate": "A fluoride paste for children, with the strength named on the pack or the listing.",
-     "empty": "The most-rated kids paste here is Chicco at 4.4 with 11,187 ratings, and its own spec sheet says fluoride: no, so it belongs in the fluoride-free branch. Colgate Kids 3-5 (4.3, 11,130) and 0-2 (4.2, 4,626) clear the numbers, but neither the Flipkart listing nor Colgate's own page for them names a fluoride strength. This branch asks for the active to be named, so it stays empty until a kids paste states its fluoride on the pack or the listing."
+     "empty": "The most-rated kids paste here is Chicco at 4.4 with 11,187 ratings, and its own spec sheet says fluoride: no, so it belongs in the fluoride-free branch. Colgate Kids 3-5 (4.3, 11,130) and 0-2 (4.2, 4,626) are well rated and well reviewed, but neither the Flipkart listing nor Colgate's own page for them names a fluoride strength, and this branch asks for the active to be named. It stays empty until a kids paste states its fluoride on the pack or the listing.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "fluoride-free",
@@ -273,7 +274,7 @@
      }
     }
    ],
-   "blurb": "8 branches, seven answered. Each one carries the line a product has to prove."
+   "blurb": "8 branches, seven answered. Each one states what gets in."
   },
   {
    "slug": "skincare",
@@ -405,7 +406,8 @@
      "slug": "acne",
      "name": "Acne",
      "gate": "A treatment with the active and its strength named, not a cleanser or a moisturiser that mentions acne.",
-     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, well under the floor, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. Nothing in this branch clears both the count and the line, so it stays empty rather than taking a wash and calling it a treatment."
+     "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with review counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the reviews to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "pigmentation",
@@ -457,7 +459,7 @@
      "gate": ""
     }
    ],
-   "blurb": "8 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "8 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "hair",
@@ -501,7 +503,7 @@
      "gate": ""
     }
    ],
-   "blurb": "7 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "7 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "shaving-and-grooming",
@@ -535,7 +537,7 @@
      "gate": ""
     }
    ],
-   "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "5 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "body-and-bath",
@@ -564,7 +566,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   }
  ]
 }

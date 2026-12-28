@@ -28,7 +28,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "car-seats",
@@ -52,7 +52,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "cribs-and-cots",
@@ -76,7 +76,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "diapers",
@@ -105,7 +105,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "feeding",
@@ -134,7 +134,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "kids-furniture",
@@ -163,7 +163,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   }
  ]
 }

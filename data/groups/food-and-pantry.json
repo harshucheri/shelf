@@ -148,7 +148,8 @@
      "slug": "infused",
      "name": "Infused",
      "gate": "",
-     "empty": "Infused honey is sold in small jars with small review counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. Nothing clears the floor, so the branch stays empty."
+     "empty": "Infused honey is sold in small jars with small review counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
+     "emptyHead": "Nothing worth recommending yet"
     }
    ],
    "floor": {
@@ -156,7 +157,7 @@
     "count": 300,
     "note": "ingested, so both numbers are held high"
    },
-   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "oils-and-ghee",
@@ -253,7 +254,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, two answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, two answered. Each one states what gets in."
   },
   {
    "slug": "dry-fruits-and-nuts",
@@ -482,7 +483,7 @@
      ]
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "spices-and-masalas",
@@ -524,7 +525,7 @@
        "proof": "4.4 with 1,214 ratings on the Flipkart listing that carries the price, Rs 239 for 500 g",
        "what": "Whole cumin seed in a 500 g jar, the jeera that goes into a tadka and into raita.",
        "does": "Whole seed keeps its oil until you crush or heat it, which is why it tastes of more than the powder. The jar matters: cumin goes dusty and tasteless in a paper packet within months.",
-       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and the count is only just over the floor, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
+       "beat": "It wins on being whole and on the jar, and it is the only whole cumin on Flipkart with a count over a thousand at 4.4. Where it loses is freshness against a loose scoop from a spice shop that turns over daily, and its review count is modest, so it has less evidence behind it than the coriander below. Cost to own: 500 g is roughly a year in a small kitchen, about Rs 240 a year, and nothing else to buy. Suits anyone who cooks Indian food daily; buy in smaller quantity if you cook for one.",
        "checked": "2026-12-28"
       }
      ]
@@ -563,7 +564,7 @@
        "proof": "4.4 with 1,012 ratings on the Flipkart listing that carries the price, Rs 80 for 200 g",
        "what": "Ground coriander in a 200 g pouch, from Tata's spice line, with no added colour on the label.",
        "does": "It is the base note of most Indian gravies, and a fresh ground coriander smells citrusy rather than dusty. Buying it in a small pack is the point: ground spice loses its oils within a few months of opening.",
-       "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and the count is barely over the floor. Cost to own: Rs 80 for 200 g, replaced every three to four months, so about Rs 300 a year. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
+       "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and its review count is modest. Cost to own: Rs 80 for 200 g, replaced every three to four months, so about Rs 300 a year. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
        "checked": "2026-12-28"
       }
      ]
@@ -572,16 +573,18 @@
      "slug": "blends",
      "name": "Blends",
      "gate": "",
-     "empty": "The blends on Flipkart are sold in small packs and reviewed in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both under the count floor. Nothing clears it, and a blend is the wrong thing to buy on a thin review base anyway - the spice mix is the one place where a bad batch hides behind a brand name."
+     "empty": "The blends on Flipkart are sold in small packs and reviewed in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin review counts. A blend is also the wrong thing to buy on a thin review base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "organic",
      "name": "Organic",
      "gate": "",
-     "empty": "The organic spices here are all under the count floor: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. Nothing clears both, so the branch stays empty rather than recommending an organic pack nobody has reviewed in numbers."
+     "empty": "The organic spices here all have thin review counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has reviewed in numbers.",
+     "emptyHead": "Nothing worth recommending yet"
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "tea-and-coffee",
@@ -637,7 +640,8 @@
      "slug": "beans",
      "name": "Beans",
      "gate": "",
-     "empty": "Coffee beans are the one thing in this category that Flipkart sells in small numbers. Lavazza's Gusto Crema beans are 4.3 with 713 ratings for a kilo, Coffee Day's are 4.3 with 366, and the high-count listings that look like beans turn out to be instant coffee on the page. Nothing clears the floor, so the branch stays empty rather than sending you to a stale kilo of beans."
+     "empty": "Coffee beans are the one thing in this category that Flipkart sells in small numbers. Lavazza's Gusto Crema beans are 4.3 with 713 ratings for a kilo, Coffee Day's are 4.3 with 366, and the high-count listings that look like beans turn out to be instant coffee on the page. The branch stays empty rather than sending you to a stale kilo of beans.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "ground-coffee",
@@ -718,7 +722,7 @@
      ]
     }
    ],
-   "blurb": "5 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "5 branches, four answered. Each one states what gets in."
   }
  ]
 }

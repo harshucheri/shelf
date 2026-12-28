@@ -41,7 +41,7 @@
        "proof": "4.3 with 76,631 ratings on the Flipkart listing that carries the price, Rs 359 for 30 tablets",
        "what": "A daily multivitamin tablet with the vitamins and minerals at 100% RDA, plus digestive enzymes so it does not sit badly. Thirty tablets is a month.",
        "does": "It covers the gaps a normal Indian diet leaves - vitamin D, B12, zinc - without megadoses that do nothing but make expensive urine. The enzymes are the practical addition: most people who stop a multivitamin stop because it upset their stomach.",
-       "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin is a floor, not a correction. Cost to own: about Rs 360 a month, roughly Rs 4,300 a year, and there is nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
+       "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin covers the gaps, it does not correct a deficiency. Cost to own: about Rs 360 a month, roughly Rs 4,300 a year, and there is nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
        "checked": "2026-12-28"
       },
       {
@@ -228,7 +228,7 @@
      ]
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "first-aid",
@@ -240,13 +240,15 @@
      "slug": "kits",
      "name": "Kits",
      "gate": "",
-     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, under the line, and the better-scored ones are far under the count: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. Nothing here clears both, so the branch stays empty rather than recommending a box whose contents nobody can check."
+     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "bandages",
      "name": "Bandages",
      "gate": "",
-     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, under the line, and the better-scored rolls are under the count floor: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. Nothing clears both, and the branch stays empty."
+     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "antiseptics",
@@ -291,11 +293,11 @@
      "slug": "instant-ice",
      "name": "Instant ice",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
-     "empty": "The Crescent 9 inch ice bag clears: 4.2 with 1,646 ratings at Rs 158 on Flipkart. It has no clean frame. The primary image floats the bag under a composited shower of ice cubes, and the rest of the gallery is a Cold Use / Hot Use how-to panel. What is wanted is one plain photograph of the bag itself, closed, on a white ground, with nothing added around it."
+     "emptyHead": "Rated well, no clean photograph yet",
+     "empty": "The Crescent 9 inch ice bag is the one worth having: 4.2 with 1,646 ratings at Rs 158 on Flipkart. It has no clean frame. The primary image floats the bag under a composited shower of ice cubes, and the rest of the gallery is a Cold Use / Hot Use how-to panel. What is wanted is one plain photograph of the bag itself, closed, on a white ground, with nothing added around it."
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "pain-relief",
@@ -424,11 +426,11 @@
      "slug": "supports",
      "name": "Supports",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
-     "empty": "The Tynor Lumbo Sacral Belt clears: 4.2 with 7,961 ratings, Rs 941 for the medium and Rs 1,056 for the large, on Flipkart. It has no clean frame. The listing photographs it worn on a torso, which hides the shape of the belt and the strapping, and the Nivia knee support at 4.2 with 5,024 is shown only as a drawn illustration rather than a photograph. What is wanted is the belt laid flat on a white ground, front and back, so the panel and the straps can be seen."
+     "emptyHead": "Rated well, no clean photograph yet",
+     "empty": "The Tynor Lumbo Sacral Belt is the one worth having: 4.2 with 7,961 ratings, Rs 941 for the medium and Rs 1,056 for the large, on Flipkart. It has no clean frame. The listing photographs it worn on a torso, which hides the shape of the belt and the strapping, and the Nivia knee support at 4.2 with 5,024 is shown only as a drawn illustration rather than a photograph. What is wanted is the belt laid flat on a white ground, front and back, so the panel and the straps can be seen."
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "home-diagnostics",
@@ -612,7 +614,7 @@
        "proof": "4.2 with 48,707 ratings on the Flipkart listing that carries the price, Rs 300",
        "what": "A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.",
        "does": "It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.",
-       "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946, under the line. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
+       "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
        "checked": "2026-12-28"
       }
      ]
@@ -621,11 +623,11 @@
      "slug": "pulse-oximeters",
      "name": "Pulse oximeters",
      "gate": "",
-     "emptyHead": "Clears the numbers, no clean photograph yet",
-     "empty": "Three clear the numbers: Dr Trust Signature Series at 4.4 with 20,213 ratings and Rs 1,599, Dr Trust Professional Series at 4.4 with 11,253 and Rs 1,699, and BPL SmartOxy at 4.4 with 4,214 and Rs 1,449, all on Flipkart. None has a clean frame. Every Dr Trust frame carries a printed celebrity signature across the image and the BPL one shows a hand wearing the device with a badge on the thumb. What is wanted is the device alone, screen lit, on a white ground, with nothing printed on the image and no hand in the frame."
+     "emptyHead": "Rated well, no clean photograph yet",
+     "empty": "Three are worth having: Dr Trust Signature Series at 4.4 with 20,213 ratings and Rs 1,599, Dr Trust Professional Series at 4.4 with 11,253 and Rs 1,699, and BPL SmartOxy at 4.4 with 4,214 and Rs 1,449, all on Flipkart. None has a clean frame. Every Dr Trust frame carries a printed celebrity signature across the image and the BPL one shows a hand wearing the device with a badge on the thumb. What is wanted is the device alone, screen lit, on a white ground, with nothing printed on the image and no hand in the frame."
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   },
   {
    "slug": "oral-and-personal-hygiene-staples",
@@ -790,7 +792,7 @@
      ]
     }
    ],
-   "blurb": "4 branches, four answered. Each one carries the line a product has to prove."
+   "blurb": "4 branches, four answered. Each one states what gets in."
   }
  ]
 }

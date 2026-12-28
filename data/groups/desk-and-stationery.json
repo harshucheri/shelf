@@ -28,7 +28,7 @@
      "gate": ""
     }
    ],
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "desk-lamps",
@@ -47,7 +47,7 @@
      "gate": ""
     }
    ],
-   "blurb": "2 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "2 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "chairs-and-stands",
@@ -71,7 +71,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "filing",
@@ -95,7 +95,7 @@
      "gate": ""
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   }
  ]
 }

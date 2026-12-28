@@ -21,7 +21,8 @@
        "why": "4.2 with 150 ratings: misses both the rating and the count floor"
       }
      ],
-     "empty": "The Wakefit sheet this branch used to carry shows 4.5 with 814 ratings on the Flipkart listing that carries the price, under the 1,000 floor. Every other 100% cotton king fitted sheet priced on Flipkart sits between 3.5 and 3.9. The branch stays empty rather than filled with a stand-in."
+     "empty": "The Wakefit sheet this branch used to carry shows 4.5 with 814 ratings on the Flipkart listing that carries the price. Every other 100% cotton king fitted sheet priced on Flipkart sits between 3.5 and 3.9. The branch stays empty rather than filled with a stand-in.",
+     "emptyHead": "Nothing worth recommending yet"
     },
     {
      "slug": "cotton-sateen",
@@ -49,7 +50,7 @@
     "count": 500,
     "note": "volume category, so the count matters"
    },
-   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+   "blurb": "1 of 5 branches answered. Each branch states what gets in."
   },
   {
    "slug": "pillows",
@@ -121,7 +122,7 @@
     "count": 300,
     "note": "single models collect fewer reviews than the category"
    },
-   "blurb": "1 of 5 branches answered. Each branch carries its own line for what gets in."
+   "blurb": "1 of 5 branches answered. Each branch states what gets in."
   },
   {
    "slug": "cushions",
@@ -155,7 +156,7 @@
     "count": 300,
     "note": "specialist fit, so the score matters more than volume"
    },
-   "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "4 branches, none answered yet. Each one states what gets in."
   },
   {
    "slug": "mattresses",
@@ -261,7 +262,7 @@
     "count": 200,
     "note": "high ticket, so the score is held higher"
    },
-   "blurb": "2 of 4 branches answered. Each branch carries its own line for what gets in."
+   "blurb": "2 of 4 branches answered. Each branch states what gets in."
   },
   {
    "slug": "duvet-covers-and-quilts",
@@ -285,7 +286,7 @@
      "gate": "A fibre and weight that warm you without weight, in a size that covers the bed."
     }
    ],
-   "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
+   "blurb": "3 branches, none answered yet. Each one states what gets in."
   }
  ]
 }
