@@ -948,8 +948,46 @@
      "slug": "quilts-and-comforters",
      "name": "Quilts and comforters",
      "gate": "A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.",
-     "empty": "A comforter is bought by warmth for a season - AC room, mild winter, heavy winter - and the listings here are Rs 430 to Rs 1,500 unbranded, rated 3.4 to 4.2, with no stated fill weight. What would earn the place is a comforter with a stated GSM and fill from a brand with a real count.",
-     "emptyHead": "Comforters here are unbranded and rated in the low 4s"
+     "picks": [
+      {
+       "brand": "haus & kinder",
+       "name": "Comfy Flip reversible comforter, 220 GSM, single or double",
+       "price": 1499,
+       "store": "haus & kinder",
+       "url": "https://www.hausandkinder.com/products/comfy-flip-solid-reversible-comforter-sky-denim-220-gsm",
+       "image": "photos/p6/comforter-hauskinder-flip-220-1.jpg",
+       "images": [
+        "photos/p6/comforter-hauskinder-flip-220-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill weight",
+         "v": "220 GSM, printed on the maker's page"
+        },
+        {
+         "k": "Material",
+         "v": "Polyester, reversible two-tone"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single and double"
+        },
+        {
+         "k": "Care",
+         "v": "Machine wash warm, tumble dry low, no iron"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,499"
+        }
+       ],
+       "proof": "Price, the 220 GSM fill weight, the polyester shell and the care instructions read on haus & kinder's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A reversible polyester comforter from haus & kinder at 220 GSM, in two tones so either face can be the top, sold at Rs 1,499 in a single or a double.",
+       "does": "220 GSM is the number that decides the season: it is a light comforter, which is what an Indian winter and an air-conditioned room actually need, and it is warm enough to replace a blanket without the weight of a quilt. The quilting holds the fill in place through a machine wash, and the two-tone reversible face means one purchase covers two room schemes.",
+       "beat": "Where it loses: polyester does not breathe the way cotton or a cotton-filled quilt does, so a hot sleeper will wake up damp under it even at 220 GSM, and it will not last the decade a cotton-filled quilt does. There is no fill power or fill material beyond the word polyester, and the sizing is single or double only. Suits a guest room, an AC bedroom or a first comforter bought on a budget, not a cold-climate sleeper.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "blankets",
