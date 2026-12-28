@@ -152,7 +152,7 @@
      "slug": "cushions",
      "name": "Cushions",
      "kind": "mainstream",
-     "gate": "The foam density or fill weight is stated, with the cover material and whether the cover washes. A cushion sold only on its shape fails.",
+     "gate": "Foam that keeps its shape, a cover you can wash, and a size that fits where you will put it.",
      "branches": [
       {
        "slug": "lumbar-and-back",
@@ -326,7 +326,7 @@
      "slug": "sofas",
      "name": "Sofas",
      "kind": "mainstream",
-     "gate": "The frame material, the foam density in kg/m³ and the warranty on the frame are stated. A sofa sold on fabric name alone fails.",
+     "gate": "A frame that holds, foam that does not flatten in a year, and fabric that survives a household.",
      "branches": [
       {
        "slug": "three-seater-fabric",
@@ -365,7 +365,7 @@
      "slug": "beds-and-bed-frames",
      "name": "Beds and bed frames",
      "kind": "mainstream",
-     "gate": "The wood species or board grade, the load rating and the warranty are stated.",
+     "gate": "Wood or board that carries the weight without creaking, in the size the mattress needs.",
      "branches": [
       {
        "slug": "solid-wood",
@@ -404,7 +404,7 @@
      "slug": "wardrobes",
      "name": "Wardrobes",
      "kind": "mainstream",
-     "gate": "The board grade and thickness, the fitting brand and the warranty are stated.",
+     "gate": "Shelving that does not sag under clothes, doors that run true, and fittings that last.",
      "branches": [
       {
        "slug": "sliding",
@@ -437,7 +437,7 @@
      "slug": "dining-tables-and-chairs",
      "name": "Dining tables and chairs",
      "kind": "mainstream",
-     "gate": "The top material and thickness, the load rating and the warranty are stated.",
+     "gate": "A top that takes a hot dish and a chair that takes a person leaning back.",
      "branches": [
       {
        "slug": "solid-wood",
@@ -470,7 +470,7 @@
      "slug": "study-and-office-desks",
      "name": "Study and office desks",
      "kind": "mainstream",
-     "gate": "The load rating, the height range and the warranty are stated.",
+     "gate": "A surface that does not wobble under a monitor, at a height that suits your chair.",
      "branches": [
       {
        "slug": "writing-desks",
@@ -497,7 +497,7 @@
      "slug": "office-chairs",
      "name": "Office chairs",
      "kind": "mainstream",
-     "gate": "The load rating, the adjustable height range, the back recline and the warranty are stated.",
+     "gate": "A back that holds you upright for a long day, at a height that fits your desk.",
      "branches": [
       {
        "slug": "ergonomic-mesh",
@@ -530,7 +530,7 @@
      "slug": "coffee-and-side-tables",
      "name": "Coffee and side tables",
      "kind": "mainstream",
-     "gate": "The top material and thickness are stated, with the load rating.",
+     "gate": "A top that shrugs off a wet glass, in a size that fits the room.",
      "branches": [
       {
        "slug": "wood",
@@ -563,7 +563,7 @@
      "slug": "storage-and-shelving",
      "name": "Storage and shelving",
      "kind": "mainstream",
-     "gate": "The board grade, the load per shelf and the warranty are stated.",
+     "gate": "Shelves that take the books you own without bowing, fixed to the wall or standing steady.",
      "branches": [
       {
        "slug": "bookcases",
@@ -1088,7 +1088,7 @@
      "slug": "ceiling-and-pendant-lights",
      "name": "Ceiling and pendant lights",
      "kind": "mainstream",
-     "gate": "The lumen output, the colour temperature and the CRI are stated.",
+     "gate": "Light you can read and cook under, at a colour that suits the room.",
      "branches": [
       {
        "slug": "pendants",
@@ -1121,7 +1121,7 @@
      "slug": "lamps",
      "name": "Lamps",
      "kind": "mainstream",
-     "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+     "gate": "Enough light for the corner it stands in, warm or cool as you need it.",
      "branches": [
       {
        "slug": "table-lamps",
@@ -1154,7 +1154,7 @@
      "slug": "smart-lighting",
      "name": "Smart lighting",
      "kind": "mainstream",
-     "gate": "The protocol, the lumen output and the app support are stated.",
+     "gate": "Works with the system you already use, and keeps working when the internet does not.",
      "branches": [
       {
        "slug": "smart-bulbs",
@@ -1181,7 +1181,7 @@
      "slug": "mirrors",
      "name": "Mirrors",
      "kind": "mainstream",
-     "gate": "The dimensions, the glass thickness and the mounting are stated.",
+     "gate": "Glass that does not distort, mounted so it stays where you put it.",
      "branches": [
       {
        "slug": "wall-mirrors",
@@ -1214,7 +1214,7 @@
      "slug": "wall-art-and-frames",
      "name": "Wall art and frames",
      "kind": "mainstream",
-     "gate": "The size, the material and whether the frame is included are stated.",
+     "gate": "Something worth looking at, framed so it stays flat.",
      "branches": [
       {
        "slug": "prints",
@@ -1247,7 +1247,7 @@
      "slug": "rugs-and-carpets",
      "name": "Rugs and carpets",
      "kind": "mainstream",
-     "gate": "The material, the knots or pile height and the size in cm are stated.",
+     "gate": "A pile that survives feet and a vacuum, in the size the room needs.",
      "branches": [
       {
        "slug": "hand-knotted",
@@ -1280,7 +1280,7 @@
      "slug": "curtains-and-blinds",
      "name": "Curtains and blinds",
      "kind": "mainstream",
-     "gate": "The fabric, the GSM or blackout percentage and the size are stated.",
+     "gate": "Fabric heavy enough to darken and hang straight, in the size the window needs.",
      "branches": [
       {
        "slug": "blackout",
@@ -1313,7 +1313,7 @@
      "slug": "fragrance-for-the-home",
      "name": "Fragrance for the home",
      "kind": "mainstream",
-     "gate": "The wax or oil type, the burn hours or volume and the scent notes are stated.",
+     "gate": "A scent that fills a room without being sweet, and lasts as long as it claims.",
      "branches": [
       {
        "slug": "candles",
@@ -1351,7 +1351,7 @@
      "slug": "drills-and-drivers",
      "name": "Drills and drivers",
      "kind": "mainstream",
-     "gate": "The torque in Nm, the chuck size and the battery voltage are stated.",
+     "gate": "Torque for the material you drill, and a battery that outlasts the job.",
      "branches": [
       {
        "slug": "cordless-drills",
@@ -1384,7 +1384,7 @@
      "slug": "hand-tools",
      "name": "Hand tools",
      "kind": "mainstream",
-     "gate": "The material, the sizes included and the warranty are stated.",
+     "gate": "Steel that does not round off, in the sizes the job needs.",
      "branches": [
       {
        "slug": "screwdriver-sets",
@@ -1417,7 +1417,7 @@
      "slug": "ladders-and-steps",
      "name": "Ladders and steps",
      "kind": "mainstream",
-     "gate": "The load rating in kg, the height and the standard met are stated.",
+     "gate": "A frame that holds your weight steady, at the height you actually reach.",
      "branches": [
       {
        "slug": "step-ladders",
@@ -1444,7 +1444,7 @@
      "slug": "fasteners-and-fittings",
      "name": "Fasteners and fittings",
      "kind": "mainstream",
-     "gate": "The material grade and the load rating are stated.",
+     "gate": "Steel that does not rust in a bathroom, holding the load it claims.",
      "branches": [
       {
        "slug": "screws",
@@ -1477,7 +1477,7 @@
      "slug": "measuring-tools",
      "name": "Measuring tools",
      "kind": "mainstream",
-     "gate": "The range, the accuracy and the unit are stated.",
+     "gate": "A reading you can trust at the sizes you work in.",
      "branches": [
       {
        "slug": "laser-measures",
@@ -1504,7 +1504,7 @@
      "slug": "safety-gear",
      "name": "Safety gear",
      "kind": "mainstream",
-     "gate": "The standard met and the size are stated.",
+     "gate": "Something that protects you and that you will actually wear.",
      "branches": [
       {
        "slug": "helmets",
@@ -1542,7 +1542,7 @@
      "slug": "strollers",
      "name": "Strollers",
      "kind": "mainstream",
-     "gate": "The weight limit, the folded size and the standard met are stated.",
+     "gate": "A frame that folds with one hand, wheels that take an Indian pavement, and a seat a child sits in.",
      "branches": [
       {
        "slug": "travel-systems",
@@ -1575,7 +1575,7 @@
      "slug": "car-seats",
      "name": "Car seats",
      "kind": "mainstream",
-     "gate": "The weight and height range, the installation type and the standard met are stated.",
+     "gate": "A seat that installs tight, with a harness that fits the child you have.",
      "branches": [
       {
        "slug": "infant",
@@ -1602,7 +1602,7 @@
      "slug": "cribs-and-cots",
      "name": "Cribs and cots",
      "kind": "mainstream",
-     "gate": "The dimensions, the material and the standard met are stated.",
+     "gate": "Bars spaced so a child cannot get through, in a frame that does not wobble.",
      "branches": [
       {
        "slug": "wooden-cribs",
@@ -1629,7 +1629,7 @@
      "slug": "diapers",
      "name": "Diapers",
      "kind": "mainstream",
-     "gate": "The size range in kg and the absorbency claim with its test are stated.",
+     "gate": "Absorbency that lasts a night, in a size that fits the child.",
      "branches": [
       {
        "slug": "taped",
@@ -1662,7 +1662,7 @@
      "slug": "feeding",
      "name": "Feeding",
      "kind": "mainstream",
-     "gate": "The material, the capacity and the standard met are stated.",
+     "gate": "Material safe for hot milk, in a shape a baby can drink from.",
      "branches": [
       {
        "slug": "bottles",
@@ -1695,7 +1695,7 @@
      "slug": "kids-furniture",
      "name": "Kids furniture",
      "kind": "mainstream",
-     "gate": "The dimensions, the load rating and the warranty are stated.",
+     "gate": "Small furniture that takes a child climbing on it, with edges that do not cut.",
      "branches": [
       {
        "slug": "study-tables",
@@ -1733,7 +1733,7 @@
      "slug": "dog-food",
      "name": "Dog food",
      "kind": "mainstream",
-     "gate": "The protein percentage, the life stage and the AAFCO or FEDIAF statement are stated.",
+     "gate": "A named protein first, for the life stage, from a maker who tests their batches.",
      "branches": [
       {
        "slug": "dry",
@@ -1766,7 +1766,7 @@
      "slug": "cat-food",
      "name": "Cat food",
      "kind": "mainstream",
-     "gate": "The protein percentage, the life stage and the AAFCO or FEDIAF statement are stated.",
+     "gate": "Meat first, for the life stage, without filler that passes straight through.",
      "branches": [
       {
        "slug": "dry",
@@ -1799,7 +1799,7 @@
      "slug": "pet-beds",
      "name": "Pet beds",
      "kind": "mainstream",
-     "gate": "The size, the fill and whether the cover washes are stated.",
+     "gate": "Fill that stays up, and a cover you can wash without the bed losing its shape.",
      "branches": [
       {
        "slug": "bolsters",
@@ -1832,7 +1832,7 @@
      "slug": "carriers-and-travel",
      "name": "Carriers and travel",
      "kind": "mainstream",
-     "gate": "The weight limit, the dimensions and the ventilation are stated.",
+     "gate": "A carrier the animal fits in comfortably, that closes and does not tip.",
      "branches": [
       {
        "slug": "soft-carriers",
@@ -1865,7 +1865,7 @@
      "slug": "grooming",
      "name": "Grooming",
      "kind": "mainstream",
-     "gate": "The coat type it suits and the material are stated.",
+     "gate": "Tools that suit the coat, that the animal will tolerate.",
      "branches": [
       {
        "slug": "brushes",
@@ -1898,7 +1898,7 @@
      "slug": "litter-and-hygiene",
      "name": "Litter and hygiene",
      "kind": "mainstream",
-     "gate": "The material, the clumping claim and the size are stated.",
+     "gate": "Litter that clumps and holds odour, in a quantity that lasts.",
      "branches": [
       {
        "slug": "litter",
@@ -2068,7 +2068,7 @@
      "slug": "oral-and-personal-hygiene-staples",
      "name": "Oral and personal hygiene staples",
      "kind": "mainstream",
-     "gate": "The active and its strength are stated, as the dental sheet requires.",
+     "gate": "An active at a strength that does something, from a brand that names it.",
      "branches": [
       {
        "slug": "toothpaste",
@@ -2106,7 +2106,7 @@
      "slug": "dental",
      "name": "Dental",
      "kind": "mainstream",
-     "gate": "The active and its strength are printed on the pack: fluoride ppm, or the named agent. A claim with no number fails.",
+     "gate": "An active at a strength that does something for teeth, named on the pack.",
      "branches": [
       {
        "slug": "whitening",
@@ -2163,7 +2163,7 @@
      "slug": "skincare",
      "name": "Skincare",
      "kind": "mainstream",
-     "gate": "The full INCI list is on the listing and the active carries its %. A marketing name with no ingredient list fails.",
+     "gate": "Ingredients you can read, with the active at a strength that works, and no routine you cannot keep up.",
      "branches": [
       {
        "slug": "face-wash",
@@ -2271,7 +2271,7 @@
      "slug": "shaving-and-grooming",
      "name": "Shaving and grooming",
      "kind": "mainstream",
-     "gate": "The blade count or the trimmer's length settings are stated, and the price of a replacement head or blade pack is listed.",
+     "gate": "A blade or head that shaves close, with replacements you can actually buy.",
      "branches": [
       {
        "slug": "razors-and-blades",
@@ -2310,7 +2310,7 @@
      "slug": "body-and-bath",
      "name": "Body and bath",
      "kind": "mainstream",
-     "gate": "The full ingredient list is on the listing and the pack states the volume in ml.",
+     "gate": "A formula that suits daily washing, in a size that lasts.",
      "branches": [
       {
        "slug": "body-wash",
@@ -2438,7 +2438,7 @@
      "slug": "oils-and-ghee",
      "name": "Oils and ghee",
      "kind": "mainstream",
-     "gate": "The extraction method and the fat figure are stated, and the FSSAI licence number is on the label.",
+     "gate": "A method you can trust, in a fat figure that suits how you cook.",
      "branches": [
       {
        "slug": "cold-pressed",
@@ -2471,7 +2471,7 @@
      "slug": "dry-fruits-and-nuts",
      "name": "Dry fruits and nuts",
      "kind": "mainstream",
-     "gate": "The origin and the net weight are stated, and whether roasted, in which oil.",
+     "gate": "Nuts that are fresh, from an origin worth naming, in a pack that keeps them that way.",
      "branches": [
       {
        "slug": "whole",
@@ -2504,7 +2504,7 @@
      "slug": "spices-and-masalas",
      "name": "Spices and masalas",
      "kind": "mainstream",
-     "gate": "The ingredient and the net weight are stated with an FSSAI licence number. \"Pure\" on its own fails.",
+     "gate": "Whole spice, ground recently, from a brand that names what is in the pack.",
      "branches": [
       {
        "slug": "whole",
@@ -2537,7 +2537,7 @@
      "slug": "tea-and-coffee",
      "name": "Tea and coffee",
      "kind": "mainstream",
-     "gate": "The estate or region and the harvest or roast date are stated. A blend with no stated proportion fails.",
+     "gate": "A garden or region worth naming, and a date that tells you how fresh it is.",
      "branches": [
       {
        "slug": "leaf-tea",
@@ -2614,7 +2614,7 @@
      "slug": "water-purifiers",
      "name": "Water purifiers",
      "kind": "premium",
-     "gate": "The purification stages and the cartridge price are stated. \"Purifies up to X litres\" with no stage list fails.",
+     "gate": "Enough stages for Indian water, with cartridges you can afford to replace.",
      "branches": [
       {
        "slug": "ro",
@@ -2653,7 +2653,7 @@
      "slug": "humidifiers-and-dehumidifiers",
      "name": "Humidifiers and dehumidifiers",
      "kind": "mainstream",
-     "gate": "The tank size in litres and the output in ml per hour are stated.",
+     "gate": "A tank that runs a night, sized for the room it sits in.",
      "branches": [
       {
        "slug": "humidifiers",
@@ -2674,7 +2674,7 @@
      "slug": "fans-and-coolers",
      "name": "Fans and coolers",
      "kind": "mainstream",
-     "gate": "Air delivery in m³/min and the power draw in watts are stated, with the warranty in years.",
+     "gate": "Air that reaches you, at a power draw that does not show on the bill.",
      "branches": [
       {
        "slug": "ceiling",
@@ -2701,7 +2701,7 @@
      "slug": "geysers",
      "name": "Geysers",
      "kind": "mainstream",
-     "gate": "The tank capacity, the rated wattage and the warranty on the tank are stated.",
+     "gate": "Hot water that lasts a shower, in a tank that does not rust.",
      "branches": [
       {
        "slug": "storage",
@@ -2832,7 +2832,7 @@
      "slug": "dinnerware",
      "name": "Dinnerware",
      "kind": "mainstream",
-     "gate": "The material and whether it is microwave and dishwasher safe are stated.",
+     "gate": "Material that takes a microwave and a dishwasher without crazing.",
      "branches": [
       {
        "slug": "ceramic",
@@ -2936,7 +2936,7 @@
      "slug": "dishwash",
      "name": "Dishwash",
      "kind": "mainstream",
-     "gate": "The dose and the number of washes the pack yields are stated.",
+     "gate": "A dose that shifts Indian grease, in a pack that lasts a month.",
      "branches": [
       {
        "slug": "gel-and-liquid",
@@ -2963,7 +2963,7 @@
      "slug": "bins-and-bags",
      "name": "Bins and bags",
      "kind": "mainstream",
-     "gate": "The capacity in litres and the bag size in cm are stated.",
+     "gate": "A bin that opens without fuss, and bags that fit it without splitting.",
      "branches": [
       {
        "slug": "pedal-bins",
@@ -2990,7 +2990,7 @@
      "slug": "cleaning-tools",
      "name": "Cleaning tools",
      "kind": "mainstream",
-     "gate": "The material and the handle length are stated.",
+     "gate": "Tools that reach the dirt, that you will actually use every week.",
      "branches": [
       {
        "slug": "brushes",
@@ -3067,7 +3067,7 @@
      "slug": "soil-and-compost",
      "name": "Soil and compost",
      "kind": "mainstream",
-     "gate": "The composition and the pH or EC are stated, with the net weight.",
+     "gate": "A mix that drains and feeds, from a maker who names what is in it.",
      "branches": [
       {
        "slug": "potting-mix",
@@ -3100,7 +3100,7 @@
      "slug": "seeds",
      "name": "Seeds",
      "kind": "mainstream",
-     "gate": "The variety, the germination rate and the packed-on date are stated.",
+     "gate": "Seed that germinates, of the variety named, packed this season.",
      "branches": [
       {
        "slug": "vegetables",
@@ -3127,7 +3127,7 @@
      "slug": "pots-and-planters",
      "name": "Pots and planters",
      "kind": "mainstream",
-     "gate": "The diameter and depth in cm are stated, with the material.",
+     "gate": "A pot with drainage, in a size the root ball needs.",
      "branches": [
       {
        "slug": "plastic",
@@ -3187,7 +3187,7 @@
      "slug": "garden-tools",
      "name": "Garden tools",
      "kind": "mainstream",
-     "gate": "The blade or head material and the size are stated.",
+     "gate": "Steel that cuts and does not bend, in a size you can use standing.",
      "branches": [
       {
        "slug": "pruners",
@@ -3225,7 +3225,7 @@
      "slug": "extension-boards",
      "name": "Extension boards",
      "kind": "mainstream",
-     "gate": "The rated current in amps, the cable length and the surge rating in joules are stated.",
+     "gate": "A board that takes the load you plug in, with a switch that actually cuts power.",
      "branches": [
       {
        "slug": "with-surge-protection",
@@ -3252,7 +3252,7 @@
      "slug": "stabilisers-and-inverters",
      "name": "Stabilisers and inverters",
      "kind": "mainstream",
-     "gate": "The supported load in kVA or tons and the working voltage range are stated.",
+     "gate": "Enough load for what you run, holding voltage through an Indian supply.",
      "branches": [
       {
        "slug": "for-ac",
@@ -3279,7 +3279,7 @@
      "slug": "switches-and-wiring",
      "name": "Switches and wiring",
      "kind": "mainstream",
-     "gate": "The current rating and the ISI mark are stated, with the wire's cross-section in sq mm.",
+     "gate": "Copper that carries the current, rated for the circuit.",
      "branches": [
       {
        "slug": "modular-switches",
@@ -3306,7 +3306,7 @@
      "slug": "batteries",
      "name": "Batteries",
      "kind": "mainstream",
-     "gate": "The capacity in mAh and the charge cycles are stated.",
+     "gate": "Capacity that holds after a year, from a brand that rates it honestly.",
      "branches": [
       {
        "slug": "aa-and-aaa",
@@ -3338,7 +3338,7 @@
      "slug": "home-gym",
      "name": "Home gym",
      "kind": "mainstream",
-     "gate": "The weight range and the material are stated, plus the warranty.",
+     "gate": "Weight that is stable under load, in a footprint you can live with.",
      "branches": [
       {
        "slug": "dumbbells",
@@ -3371,7 +3371,7 @@
      "slug": "yoga-and-mats",
      "name": "Yoga and mats",
      "kind": "mainstream",
-     "gate": "The thickness in mm and the material are stated.",
+     "gate": "Grip that holds a sweaty hand, thick enough for knees on a hard floor.",
      "branches": [
       {
        "slug": "mats",
@@ -3398,7 +3398,7 @@
      "slug": "recovery",
      "name": "Recovery",
      "kind": "mainstream",
-     "gate": "The stall force or amplitude and the battery hours are stated.",
+     "gate": "Enough force to reach a muscle, at a level you will actually use.",
      "branches": [
       {
        "slug": "massage-guns",
@@ -3430,7 +3430,7 @@
      "slug": "notebooks-and-pens",
      "name": "Notebooks and pens",
      "kind": "mainstream",
-     "gate": "The paper GSM and the page count are stated.",
+     "gate": "Paper that takes ink without bleeding, in a size you carry.",
      "branches": [
       {
        "slug": "notebooks",
@@ -3463,7 +3463,7 @@
      "slug": "desk-lamps",
      "name": "Desk lamps",
      "kind": "mainstream",
-     "gate": "The lumen output, the colour temperature range and the CRI are stated.",
+     "gate": "Light that does not tire your eyes at night, aimed where you need it.",
      "branches": [
       {
        "slug": "study-lamps",
@@ -3484,7 +3484,7 @@
      "slug": "chairs-and-stands",
      "name": "Chairs and stands",
      "kind": "mainstream",
-     "gate": "The load rating, the adjustable height range and the warranty are stated.",
+     "gate": "Something that holds the weight, at a height that saves your neck.",
      "branches": [
       {
        "slug": "chairs",
@@ -3511,7 +3511,7 @@
      "slug": "filing",
      "name": "Filing",
      "kind": "mainstream",
-     "gate": "The capacity and the material are stated.",
+     "gate": "Something that holds the paper you keep, that you will open again.",
      "branches": [
       {
        "slug": "folders",
@@ -3543,7 +3543,7 @@
      "slug": "luggage",
      "name": "Luggage",
      "kind": "mainstream",
-     "gate": "The shell material, the capacity in litres and the warranty are stated.",
+     "gate": "A shell that survives an airport, wheels that roll, and a warranty worth having.",
      "branches": [
       {
        "slug": "hardshell",
@@ -3570,7 +3570,7 @@
      "slug": "travel-adapters",
      "name": "Travel adapters",
      "kind": "mainstream",
-     "gate": "The plug types supported and the wattage limit are stated.",
+     "gate": "Plugs that fit where you are going, rated for what you plug in.",
      "branches": [
       {
        "slug": "universal",
@@ -3597,7 +3597,7 @@
      "slug": "rain-gear",
      "name": "Rain gear",
      "kind": "mainstream",
-     "gate": "The canopy diameter or the fabric's waterproof rating is stated.",
+     "gate": "Something that keeps you dry in real rain, that you will carry.",
      "branches": [
       {
        "slug": "umbrellas",
@@ -3624,7 +3624,7 @@
      "slug": "car-care",
      "name": "Car care",
      "kind": "mainstream",
-     "gate": "The volume and the surface it is meant for are stated.",
+     "gate": "Something that cleans without dulling the paint.",
      "branches": [
       {
        "slug": "cleaning",
