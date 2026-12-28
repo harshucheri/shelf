@@ -402,8 +402,10 @@
        "rating": 4.4,
        "ratings": 16458,
        "url": "https://www.flipkart.com/duracell-alkaline-aa-everyday-devices-clock-toy-remote-battery/p/itm8b9f40c7a4d10?pid=ACCG466JANUJGZG6",
-       "image": "",
-       "images": [],
+       "image": "photos/p13/battery-duracell-aa-10-1.jpg",
+       "images": [
+        "photos/p13/battery-duracell-aa-10-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
@@ -416,16 +418,12 @@
         {
          "k": "Type",
          "v": "Alkaline, 1.5 V"
-        },
-        {
-         "k": "Photo",
-         "v": "None - Duracell's own pack shot is a 2-pack and this card is the 10-pack, so the pack would be the wrong size"
         }
        ],
        "proof": "4.4 from 16,458 ratings on the Flipkart listing that carries the Rs 248 price for a pack of 10",
        "what": "Ten alkaline AA cells for Rs 248, about Rs 25 a cell, for the remotes, the clock and the toys that eat them.",
        "does": "Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.",
-       "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. And the card has no photo: every Flipkart frame is an advert, and the maker's own pack shot is a 2-pack rather than the ten this card is about. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
+       "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
        "checked": "2026-12-29"
       }
      ]

@@ -1304,8 +1304,10 @@
        "rating": 4.1,
        "ratings": 22171,
        "url": "https://www.flipkart.com/bigen-b-102-brown-black/p/itm2cb5a7d6cd7be?pid=HRCE4ANHHVA8HSRN",
-       "image": "",
-       "images": [],
+       "image": "photos/p2/colour-bigen-b102-1.jpg",
+       "images": [
+        "photos/p2/colour-bigen-b102-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
