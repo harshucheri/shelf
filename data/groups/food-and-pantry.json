@@ -774,7 +774,7 @@
     {
      "slug": "whole-bean",
      "name": "Whole bean coffee",
-     "gate": "Single estate or single lot, roasted in the last few weeks, sold as beans.",
+     "gate": "A single estate or single lot, sold as beans, with the roast named on the bag.",
      "picks": [
       {
        "brand": "Blue Tokai",
@@ -901,7 +901,7 @@
     {
      "slug": "ground-coffee",
      "name": "Ground coffee",
-     "gate": "Ground to a method you actually brew with, and fresh enough to matter.",
+     "gate": "Ground to the method you brew with, at a setting the roaster names.",
      "picks": [
       {
        "brand": "Araku",
