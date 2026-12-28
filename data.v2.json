@@ -137,7 +137,7 @@
       {
        "slug": "adjustable-fill",
        "name": "Adjustable fill",
-       "gate": "The filling is removable and the pack states how much fill it ships with.",
+       "gate": "Filling you can add or take out, so the height ends up yours.",
        "empty": "No listing has cleared the bar for this branch yet. It stays empty rather than filled with a stand-in."
       }
      ],
@@ -195,7 +195,7 @@
       {
        "slug": "memory-foam",
        "name": "Memory foam",
-       "gate": "Memory foam dense enough to hold its shape, at a loft that keeps your neck level.",
+       "gate": "Memory foam over a support base, dense enough not to sag, in a medium feel most people sleep well on.",
        "pick": {
         "images": [
          "photos/p2/mattress-foam-1.jpg"
@@ -237,7 +237,7 @@
       {
        "slug": "latex",
        "name": "Latex",
-       "gate": "Natural latex with the spring that keeps it cool and stops it flattening.",
+       "gate": "Real latex over a support layer, springy and cool, firm enough to hold your back straight.",
        "pick": {
         "images": [
          "photos/p2/mattress-latex-1.jpg"
@@ -279,7 +279,7 @@
       {
        "slug": "orthopaedic-firm",
        "name": "Orthopaedic firm",
-       "gate": "Firm support on a stated scale, with foam dense enough to stay firm for years.",
+       "gate": "Support firm enough to keep your spine straight, in foam dense enough to stay firm.",
        "empty": "SleepyCat's Latex Ortho is 4.77 with 296 ratings, under the 1,000 floor. Empty until something clears it."
       }
      ],
