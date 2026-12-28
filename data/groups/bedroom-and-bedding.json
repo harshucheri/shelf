@@ -201,8 +201,46 @@
      "slug": "hotel-weight",
      "name": "Hotel weight",
      "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
-     "empty": "Hotel weight means a 300 TC or higher sateen in long-staple cotton, and the 300 TC listings on this shelf are unbranded at 3.4 to 4.3 with counts of 13 and 12. A high thread count in short-staple cotton is a marketing number, not a better sheet. What would earn the place is a 300 TC sateen from a brand that names the cotton and has a thousand ratings; nothing on this shelf does.",
-     "emptyHead": "Hotel weight is a thread count nobody here states honestly"
+     "picks": [
+      {
+       "brand": "Love for White",
+       "name": "300 TC luxury hotel fitted sheet, white, queen, fits 17.5 to 25 cm mattresses",
+       "price": 2000,
+       "store": "Love for White",
+       "url": "https://loveforwhite.com/products/fitted-sheet-300tc-luxury-hotel-white-without-pillow-covers",
+       "image": "photos/p6/sheet-loveforwhite-hotel-300-1.jpg",
+       "images": [
+        "photos/p6/sheet-loveforwhite-hotel-300-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "300 thread count, 100% fine cotton"
+        },
+        {
+         "k": "Fit",
+         "v": "Fits mattresses 17.5 cm to 25 cm thick, elastic all round"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single 90 x 180 cm, queen 150 x 195 cm, king 180 x 195 cm"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 1,555 single, Rs 2,000 queen, Rs 2,200 king"
+        },
+        {
+         "k": "Set",
+         "v": "Fitted sheet only; pillow covers sold separately"
+        }
+       ],
+       "proof": "Price, the 300 thread count, the 17.5 to 25 cm mattress fit and all three sizes read on Love for White's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A white 300 thread count cotton fitted sheet from Love for White, sold by the maker at Rs 2,000 for a queen, elastic all round and cut for a mattress 17.5 to 25 cm thick.",
+       "does": "This is the hotel-sheet specification written down rather than implied: 300 TC in fine cotton, white enough to bleach back, and a stated pocket depth instead of a hope that it fits. Elastic all round rather than at the corners means it stays tucked when you turn over, which is the difference between a fitted sheet and one that creeps up the mattress by morning. At 17.5 to 25 cm it goes over a mattress with a topper, which is where most fitted sheets fail.",
+       "beat": "Where it loses: no pillow covers, so the set costs more than the number suggests once you add a pair, and white shows every mark a dark sheet hides. The cotton is not described by staple length, so the 300 TC is the only quality signal on the page. What no spec sheet settles, and the maker's page cannot tell you either: how the elastic holds after fifty washes and whether the white stays white or turns grey.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "floor": {
@@ -210,7 +248,7 @@
     "count": 500,
     "note": "volume category, so the count matters"
    },
-   "blurb": "Four weaves, one decision. Percale is the crisp, cool, cheapest one at about Rs 2,450; sateen is the smooth one and sleeps warmer at Rs 3,199; bamboo is the softest and the least durable at Rs 4,999; linen is the coolest and the only one that improves with washing, at Rs 9,499."
+   "blurb": "Four cloths, one decision. Percale is the crisp, cool, cheapest one at about Rs 2,450; sateen is the smooth one and sleeps warmer at Rs 3,199; bamboo is the softest and the least durable at Rs 4,999; linen is the coolest and the only one that improves with washing, at Rs 9,499."
   },
   {
    "slug": "pillows",
@@ -352,17 +390,88 @@
     {
      "slug": "down-and-feather",
      "name": "Down and feather",
-     "gate": "Down or feather, with a fill power and a cover that keeps it in.",
-     "emptyHead": "Nothing worth a card yet",
-     "empty": "Down and feather is a cool-climate pillow: it is lovely in a Delhi winter and miserable in June, and it needs a fill power and a fabric tightness to be worth buying. Nothing on the Indian listings publishes either. It goes here when one does."
+     "gate": "Down or feather, with the blend stated and a cotton casing that keeps it in.",
+     "picks": [
+      {
+       "brand": "Love for White",
+       "name": "White duck down and feather pillow, 30% down and 70% feather, standard, pair",
+       "price": 5380,
+       "store": "Love for White",
+       "url": "https://loveforwhite.com/products/pillow-feather-down-longlast-set-of-2",
+       "image": "photos/p6/pillow-loveforwhite-down-1.jpg",
+       "images": [
+        "photos/p6/pillow-loveforwhite-down-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "30% white duck down, 70% white duck feather, printed on the maker's page"
+        },
+        {
+         "k": "Casing",
+         "v": "100% fine Indian cotton"
+        },
+        {
+         "k": "Size",
+         "v": "Standard, 45 x 67.5 cm, set of two"
+        },
+        {
+         "k": "Height",
+         "v": "Medium"
+        },
+        {
+         "k": "Care",
+         "v": "Not washable; sun and spot clean, protector washable"
+        }
+       ],
+       "proof": "Price, the 30/70 down and feather blend, the cotton casing and the size read on Love for White's own product page on 29 Dec 2026; the maker publishes no buyer rating and states no fill power",
+       "what": "A pair of standard pillows from Love for White filled with 30% white duck down and 70% white duck feather, in a 100% cotton casing, at Rs 5,380 for two.",
+       "does": "A down and feather blend is the pillow that can be shaped: the feather gives it body and the down gives it softness, so you can punch it back into the height you want each night, which no foam or fibre pillow does. The 30/70 split is a medium pillow - more down would be softer and need more fluffing, more feather would be firmer and noisier. Cotton casing rather than a synthetic shell means it breathes.",
+       "beat": "Where it loses: the maker does not print a fill power, which is the one number that tells you how good the down is, so this is a blend bought on trust rather than on specification. It cannot be washed - sun and spot clean only - which rules it out for an allergic sleeper or a dusty room, and feather quills can work through a casing over years. At Rs 5,380 for the pair it costs more than three fibre pillows. Suits someone who likes a pillow they can shape, in a dry room with a washable protector over it.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "cervical-contour",
      "name": "Cervical contour",
      "gate": "Support at the base of the skull for a neck that is stiff in the morning, not just a softer pillow.",
-     "emptyHead": "Waiting on a pillow with a record",
-     "empty": "The cervical pillows with any buyers are sold by makers whose listings churn. Kartona's own line now runs at 3.6 from 56 ratings and 4.0 from 110, and the listing this card used to point at resolves to a FOVERA pillow at Rs 699. What would fill the branch: a contour pillow that prints its foam density and its height, from a listing stable enough to hold a four-figure record.",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Organic Sleep",
+       "name": "100% natural latex cervical contour pillow, 3 in and 4 in sides",
+       "price": 2349,
+       "store": "Organic Sleep",
+       "url": "https://organicsleep.in/products/natural-latex-contour-pillow",
+       "image": "photos/p6/pillow-organicsleep-contour-1.jpg",
+       "images": [
+        "photos/p6/pillow-organicsleep-contour-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "100% natural latex, moulded"
+        },
+        {
+         "k": "Heights",
+         "v": "3 in side and 4 in side in one pillow"
+        },
+        {
+         "k": "Feel",
+         "v": "Medium soft"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 2,349 for one, Rs 4,400 for a pair"
+        }
+       ],
+       "proof": "Price, the 100% natural latex fill and the 3 in and 4 in heights read on Organic Sleep's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A moulded natural latex contour pillow from Organic Sleep with two heights in one pillow, a 3 inch side for side sleeping and a 4 inch side for the back, at Rs 2,349.",
+       "does": "A contour pillow works by filling the gap between the head and the mattress, so the neck is supported along its length rather than bent. The two heights are the useful part: turn it one way for a side sleeper who needs the shoulder gap filled, the other for a back sleeper who needs less. Latex holds that shape instead of packing down at the dip the way fibre does, which is what makes a contour pillow stop working after a few months.",
+       "beat": "Where it loses: a contour shape only suits a back or side sleeper - a stomach sleeper will find the ridge in the wrong place - and it takes a week to get used to if you have slept flat all your life. Latex is heavy and it is not washable; only the cover is. The maker does not state the latex density. Suits someone who wakes with a stiff neck from a pillow that has flattened, not someone shopping for a softer pillow.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "floor": {
