@@ -98,40 +98,9 @@
      "slug": "whitening-toothpaste",
      "name": "Best whitening toothpaste",
      "gate": "A paste that lifts surface stain without scrubbing enamel off.",
-     "picks": [
-      {
-       "brand": "Colgate",
-       "name": "Visible White O2 Oxygenated Whitening Toothpaste (2 x 50 g)",
-       "price": 633,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 7612,
-       "url": "https://www.flipkart.com/colgate-visible-white-o2-teeth-whitening-toothpaste-peppermint-sparkle-50gm-x-2pcs/p/itm331424d5c4e51",
-       "image": "photos/p2/toothpaste-colgate-vwo2-1.jpg",
-       "images": [
-        "photos/p2/toothpaste-colgate-vwo2-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Oxygenated whitening paste"
-        },
-        {
-         "k": "Pack",
-         "v": "2 x 50 g"
-        },
-        {
-         "k": "Claim on pack",
-         "v": "Starts whitening in 3 days"
-        }
-       ],
-       "proof": "4.2 with 7,612 ratings on the Flipkart listing that carries the price, Rs 633 for two 50 g tubes",
-       "what": "Colgate's oxygenated whitening toothpaste, two 50 g tubes, peppermint.",
-       "does": "It goes at stains with an oxygenated formula rather than relying on grit alone, and the pack puts the first result at three days.",
-       "beat": "O2 is Colgate's own step above the ordinary Visible White, which is why it is here rather than the purple colour-correcting tube: 7,612 ratings at 4.2 and a formula built for staining rather than for a cosmetic tint. Know that 50 g tubes are small, and a paste will not do what a dentist's whitening does.",
-       "checked": "2026-12-28"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "No whitening paste worth a card",
+     "empty": "No paste in India whitens teeth, and the modern one does not change that. Colgate's Visible White Purple Color Correcting is the current product: Rs 172 for 120 g, and it sits at 4.0 from 18,766 ratings, under the door this shelf uses. What it does is optical - the purple cancels the yellow cast on the tooth for a few hours - and it removes no stain at all. The oxygenated version that used to be here made a claim the paste could not deliver, which is why it went. A normal fluoride paste does everything else this does, and stains that have set are a dentist's job, not a paste's. The everyday toothpaste card beside this covers the fluoride job."
     },
     {
      "slug": "purple-toothpaste",
