@@ -1,7 +1,7 @@
 {
  "built": "28 Dec 2026",
  "bar": {
-  "intro": "Every product here clears the same two numbers: above 4.2, and at least 1,000 ratings, on the listing that carries the price. No category gets a softer floor and none gets a harder one.",
+  "intro": "Two tests, and which one leads depends on what you are buying. Everyday things have to clear the same two numbers: above 4.2, and at least 1,000 ratings, on the listing that carries the price. Expensive things are chosen on the machine first, with the numbers read as a check rather than a gate.",
   "floor": {
    "rating": 4.2,
    "count": 1000,

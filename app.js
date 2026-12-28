@@ -30,10 +30,14 @@
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
   const floors = () => DATA.bar.floor;
+  const QUALITY_LINE = 'Chosen on the machine first: what it does, what it costs to run, and whether it can be serviced here. The rating and its count are read as a check, not a gate.';
+  const barLine = (c) => (c && c.kind === 'premium')
+    ? QUALITY_LINE
+    : `Every pick here sits above <b>${floors().rating.toFixed(1)}</b> with <b>${count(floors().count)}+</b> ratings on the listing that is priced`;
 
   function setFoot() {
     const live = allCats().filter(isLive);
-    const picks = live.reduce((n, c) => n + picksOf(c).length, 0);
+    const picks = allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
     footmeta.textContent = `${DATA.groups.length} groups · ${allCats().length} categories · ${branchCount()} branches · ${picks} picks · checked ${DATA.built}`;
   }
 
@@ -120,7 +124,7 @@
         <div class="hero-stats">
           <div><b>${allCats().length}</b><span>Categories</span></div>
           <div><b>${branchCount()}</b><span>Branches</span></div>
-          <div><b>${live.reduce((n, c) => n + picksOf(c).length, 0)}</b><span>Picks</span></div>
+          <div><b>${allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0)}</b><span>Picks</span></div>
         </div>
       </header>
       ${feature.length ? `<section class="block"><div class="block-head"><h2>Ready to buy from</h2><span>The picks</span></div><div class="tiles">${cards}</div></section>` : ''}
@@ -174,7 +178,7 @@
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span><span>${esc(c.group)}</span></div>
-        <div class="floor-note">Every pick here sits above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings · ${esc(f.note)}</div>
+        <div class="floor-note">${barLine(c)}</div>
       </header>
       <div class="branches">${rows}</div>
     </div>`;
@@ -225,7 +229,7 @@
         ${p.proof ? `<p class="prove-label">Had to beat</p><p class="proof">${esc(p.proof)}</p>` : ''}
       </div>
       <div class="p-section bar-block">
-        <p class="floor-note">Bar for this category: above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
+        <p class="floor-note">Bar for this category: ${c.kind === 'premium' ? QUALITY_LINE : `above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.`}</p>
         ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
@@ -246,9 +250,10 @@
     renderRail(null); renderChips(null);
     const b = DATA.bar;
     const floorCard = `<div class="bar-card"><span class="label">The floor, every product</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at exactly 4.2, or at 980 ratings, does not go in, and no branch is filled by rounding up.</p></div>`;
+    const qualityCard = `<div class="bar-card"><span class="label">Where quality decides</span><div class="bar-figure">the machine first<small>mattresses, large appliances, phones, laptops, TVs, cameras, purifiers</small></div><p>In the expensive categories the pick is decided on what the machine does: filtration grade, capacity for the room, running and filter cost, noise, build and whether it can be serviced here. A thin rating count is said to be thin rather than used to exclude a better machine. A genuinely bad rating record still keeps a product out.</p></div>`;
     view.innerHTML = `<div class="page fade narrow">
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
-      <div class="bar-cards">${floorCard}</div>
+      <div class="bar-cards">${floorCard}${qualityCard}</div>
       ${b.popular ? `<div class="p-section"><h2>The pick, after the numbers</h2><p>${esc(b.popular)}</p></div>` : ''}
       <div class="p-section"><h2>What disqualifies a listing</h2><ul class="bar-list">${b.disqualify.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
       ${b.photos ? `<div class="p-section"><h2>The photographs</h2><p>${esc(b.photos)}</p></div>` : ''}
