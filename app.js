@@ -118,7 +118,7 @@
           <div><b>${live.reduce((n, c) => n + picksOf(c).length, 0)}</b><span>Picks</span></div>
         </div>
       </header>
-      ${feature.length ? `<section class="block"><div class="block-head"><h2>Ready to buy from</h2><span>One pick a branch</span></div><div class="tiles">${cards}</div></section>` : ''}
+      ${feature.length ? `<section class="block"><div class="block-head"><h2>Ready to buy from</h2><span>The picks</span></div><div class="tiles">${cards}</div></section>` : ''}
       <section class="block"><div class="block-head"><h2>Everything on the shelf</h2><span>${DATA.groups.length} groups</span></div>${tree}</section>
     </div>`;
   }
