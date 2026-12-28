@@ -21,9 +21,46 @@
        "why": "4.2 with 150 ratings: short on both rating and count"
       }
      ],
-     "empty": "The percale bedsheet this card described has been replaced on its own listing: the page now sells a CLOTHOLOGY 240 TC flat sheet at 4.1 from 590 ratings, so the card's link reaches a different brand entirely. What would fill the branch: a percale sheet that prints its thread count and its weave, from a listing with a four-figure record.",
-     "emptyHead": "Waiting on a listing that still sells the sheet",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Belong",
+       "name": "White Essential Percale bedsheet set, 200 TC long staple organic cotton, queen/double",
+       "price": 2449,
+       "store": "Belong",
+       "url": "https://belongindia.com/products/white-bedding-set-of-3-200-tc-organic-cotton-bedsheet-pillow-cover-essential-percale",
+       "image": "photos/p6/bedsheet-belong-percale-200-1.jpg",
+       "images": [
+        "photos/p6/bedsheet-belong-percale-200-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Thread count",
+         "v": "200 TC"
+        },
+        {
+         "k": "Weave",
+         "v": "Percale, printed on the maker's page"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% organic cotton, long staple"
+        },
+        {
+         "k": "Set",
+         "v": "1 bedsheet and 2 pillow covers"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 1,849 single, Rs 2,099 single XL, Rs 2,449 queen/double, Rs 2,649 king"
+        }
+       ],
+       "proof": "Price, 200 thread count, the percale weave and the long staple organic cotton read on Belong's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A white percale bedsheet set from Belong in 200 thread count long staple organic cotton, sold by the maker at Rs 2,449 for a queen or double, with two pillow covers.",
+       "does": "Percale is the weave that sleeps cool: the yarns cross one over one instead of floating, so the cloth is matte, crisp and breathes, which is the opposite of the sheen and warmth of sateen. At 200 TC in long staple cotton it is the sheet for a hot room, and the maker prints the staple length, which is the number most Indian sheet listings leave out. White, one colour, no print.",
+       "beat": "Where it loses: percale creases and stays creased, and 200 TC is a light sheet, so it is a summer sheet rather than a winter one. There is one colour and no print, which is fine for a plain bed and dull for a child's room. At Rs 2,449 for the queen it costs more than a marketplace sheet of the same stated count, and it buys the staple length being named rather than implied. Suits someone who sleeps hot and wants a white sheet they can bleach back, not a decor piece.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "cotton-sateen",
