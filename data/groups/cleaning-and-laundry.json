@@ -152,7 +152,9 @@
     {
      "slug": "manual-mops",
      "name": "Manual mops",
-     "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy."
+     "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy.",
+     "empty": "The spin mops that sell most sit at 4.1 from 63,300 and 4.1 from 55,100 on Amazon, and 3.9 from 49,900 on Flipkart. The biggest sellers here are not the best-liked ones, which is the whole warning about this category. A mop is a wringer and a handle, and this stays open until one is better made rather than better advertised.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, two answered: cordless stick with two picks, wet and dry with one. Robot and mops are still open."
@@ -337,12 +339,16 @@
     {
      "slug": "gel-and-liquid",
      "name": "Gel and liquid",
-     "gate": ""
+     "gate": "",
+     "empty": "Vim's 2 L refill is the one with both the rating and the owners, 4.5 from 37,400 on Amazon. It is also the default, so the card waits until I can say what makes it better than the refills that cost less, instead of saying that it is the one everybody buys.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "bars",
      "name": "Bars",
-     "gate": "A bar that cuts grease on a plate without scratching the glaze."
+     "gate": "A bar that cuts grease on a plate without scratching the glaze.",
+     "empty": "The bar is the cheapest way to wash a dish: Vim's is 4.4 from 8,900 at 60 rupees, and a bar lasts longer per rupee than a bottle of gel. It is the default pick and I have not yet found the bar that beats it on how long it lasts, so the card waits for that comparison.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "machine-tablets",
@@ -402,17 +408,23 @@
     {
      "slug": "pedal-bins",
      "name": "Pedal bins",
-     "gate": ""
+     "gate": "",
+     "empty": "Pedal bins top out at 4.0 from 888 on Amazon and 4.6 from 39 on Flipkart. A pedal bin's whole life is the pedal, and the models with thousands of owners behind them are the ones where the pedal has failed.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "sensor-bins",
      "name": "Sensor bins",
-     "gate": ""
+     "gate": "",
+     "empty": "Sensor bins sit at 4.1 from 223 and 4.1 from 20. The category is small, and a bin whose lid stops sensing is a bin you throw away rather than repair.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "garbage-bags",
      "name": "Garbage bags",
-     "gate": ""
+     "gate": "A bag thick enough not to split on a wet bottle, in the size your bin actually is, sold by the count so you can compare the price per bag.",
+     "empty": "Presto's medium bags are the ones with owners behind them: 4.4 from 56,171 on Amazon, 180 bags at 329 rupees, about 1.83 a bag. That is the leader, not yet the card: a bin bag is bought on thickness and whether the roll tears at the perforation, and I want the owner complaints read before I put one up.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "3 branches, none answered yet. Each one carries the line a product has to prove."
@@ -426,22 +438,30 @@
     {
      "slug": "brushes",
      "name": "Brushes",
-     "gate": ""
+     "gate": "",
+     "empty": "Cleaning brushes reach 4.1 from 1,600 on Amazon and 4.1 from 873 on Flipkart. A brush is bristles and a handle, and the ones that sell are the ones with a wiper bolted on; none of them says what the bristles are.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "wipers",
      "name": "Wipers",
-     "gate": ""
+     "gate": "",
+     "empty": "Scotch-Brite's bathroom wiper is the one with owners behind it, 4.2 from 19,200 at 399 rupees, and the double lip is what stops the water running back. The card waits on a photograph of it above the size standard, which the maker does not publish.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "gloves",
      "name": "Gloves",
-     "gate": ""
+     "gate": "",
+     "empty": "Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "brooms",
      "name": "Brooms",
-     "gate": ""
+     "gate": "",
+     "empty": "The brooms that sell are 4.0 to 4.1. Gala's no-dust broom is the default at 4.1 from 35,700 on Flipkart, and the best-rated result for a floor broom on Amazon is a mop, which tells you how little anyone is engineering this.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
