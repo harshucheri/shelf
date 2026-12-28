@@ -241,22 +241,44 @@
   }
 
   /* ---------- product ---------- */
-  function pickHead(p, b) {
+  /* The photograph count is a fact about one product, so it belongs under that
+     product's name, never above it. When a branch holds two such products the
+     same fact prints once for the branch instead of twice. */
+  function photoNoteText(p) {
+    const n = (p.images || []).length;
+    const tail = ' Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.';
+    if (n === 1) return 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' + tail;
+    if (n === 2) return 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.' + tail;
+    return '';
+  }
+
+  function branchPhotoNote(pl) {
+    const ns = pl.map((p) => (p.images || []).length).filter((n) => n === 1 || n === 2);
+    if (ns.length < 2) return '';
+    const head = ns.every((n) => n === 1)
+      ? 'Only one clean photograph of each of these products is published anywhere we could find, so each row shows one.'
+      : ns.every((n) => n === 2)
+        ? 'Only two clean photographs of each of these products are published anywhere we could find, so each row shows two.'
+        : 'Only one or two clean photographs of each of these products are published anywhere we could find, so each row shows the ones that exist.';
+    return head + ' Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.';
+  }
+
+  function pickHead(p, b, noteMode) {
+    const photoNote = noteMode !== 'none' && photoNoteText(p)
+      ? `<p class="photo-note">${esc(photoNoteText(p))}</p>`
+      : '';
     const r = rateParts(p);
     const specList = (p.specs || []).slice();
     if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
     const specs = specList.map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
-    const nPhotos = (p.images || []).length;
-    const photoNote = (nPhotos === 1 || nPhotos === 2)
-      ? `<p class="photo-note">${nPhotos === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
     return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
-      ${photoNote}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(p.name)}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
         <div class="p-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span><em>${esc(b.name)}</em></div>
       </div>
+      ${photoNote}
       ${specs ? `<div class="specs">${specs}</div>` : ''}
       <div class="tri">
         <p class="tri-row"><span class="tri-n">01</span><span class="tri-t">${esc(p.what || '')}</span></p>
@@ -289,12 +311,14 @@
      then every pick in order, the recommendation first. A route with an index
      still renders that one pick on its own, so links already shared keep working. */
   function branchAll(c, b, pl) {
-    const blocks = pl.map((p) => `${pickHead(p, b)}
+    const bn = branchPhotoNote(pl);
+    const blocks = pl.map((p) => `${pickHead(p, b, bn ? 'none' : 'inline')}
       ${pickProof(p)}
       <div class="p-section"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>`).join('');
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       <p class="branch-intro">${esc(b.gate || c.gate)}</p>
+      ${bn ? `<p class="photo-note branch-photo-note">${esc(bn)}</p>` : ''}
       ${blocks}
       ${branchExtras(c, b)}
     </div>`;
