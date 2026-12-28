@@ -2765,7 +2765,37 @@
        "slug": "stainless-steel",
        "name": "Stainless steel",
        "gate": "Triply or heavy-gauge steel that spreads heat evenly and does not warp.",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/kadhai-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "3.8 litres"
+         },
+         {
+          "k": "Diameter",
+          "v": "26 cm"
+         },
+         {
+          "k": "Warranty",
+          "v": "5 years"
+         }
+        ],
+        "brand": "Prestige",
+        "name": "Platina Popular Kadhai 26 cm, 3.8 L",
+        "price": 1463,
+        "store": "Flipkart",
+        "rating": 4.3,
+        "ratings": 11961,
+        "url": "https://www.flipkart.com/prestige-platina-popular-kadhai-26-cm-diameter-lid-3-8-l-capacity/p/itm952487410b14e",
+        "image": "photos/p2/kadhai-1.jpg",
+        "proof": "3.8 L, 26 cm, impact-forged stainless base, gas and induction, toughened glass lid, 5-year warranty on the product",
+        "what": "A 3.8-litre stainless steel kadhai, 26 cm across, with a toughened glass lid and handles that stay cool.",
+        "does": "It is the one pan for a family-sized sabzi, a dal tadka or a batch of pakoras, on gas or on an induction ring, and it goes straight into the sink afterwards.",
+        "beat": "The cheaper steel kadhais are pressed thin. This one has a forged, bonded bottom that holds heat across the whole base and takes induction, and Prestige gives five years on the product. Know that bare steel sticks until the pan is properly hot, so the first few cooks will teach you the pan."
+       }
       },
       {
        "slug": "cast-iron",
@@ -2792,7 +2822,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "5 branches, one answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "small-appliances",
