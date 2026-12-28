@@ -685,7 +685,7 @@
         "ratings": 24861,
         "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684",
         "image": "photos/p3/ac-split-panasonic-1.jpg",
-        "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
+        "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 \u00b0C ambient",
         "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
         "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
         "beat": "It wins on how it lives rather than on a number: 4.3 from 24,861 buyers, the largest count of any five-star 1.5 ton split that clears the bar, with a filter grade the Daikin at the same rating does not publish. Know that the voice and app features are the sort most people use twice, Panasonic's service reach is thinner than LG's or Voltas', and the PM0.1 filter is a consumable the listing does not price.",
@@ -2456,7 +2456,7 @@
      "slug": "air-purifiers",
      "name": "Air purifiers",
      "kind": "premium",
-     "gate": "Particle CADR in m³/h with its test standard, and the replacement filter price, are both on the listing.",
+     "gate": "Particle CADR in m\u00b3/h with its test standard, and the replacement filter price, are both on the listing.",
      "branches": [
       {
        "slug": "room-purifiers-by-cadr-band",
@@ -2470,7 +2470,7 @@
          "specs": [
           {
            "k": "Particle CADR",
-           "v": "360 m³/h"
+           "v": "360 m\u00b3/h"
           },
           {
            "k": "Filter",
@@ -2478,7 +2478,7 @@
           },
           {
            "k": "Coverage",
-           "v": "up to 43 m²"
+           "v": "up to 43 m\u00b2"
           }
          ],
          "brand": "Xiaomi",
@@ -2489,10 +2489,10 @@
          "ratings": 3014,
          "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832",
          "image": "photos/p2/purifier-mi-1.jpg",
-         "proof": "360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
-         "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
+         "proof": "360 m\u00b3/h particle CADR and 120 m\u00b3/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown",
+         "what": "An air purifier with a 360 m\u00b3/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
          "does": "It pulls a 450 sq ft room from bad air down to clean in about an hour, and the number on the front tells you whether it is working rather than a light that only changes colour.",
-         "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m³/h is a bedroom machine, not a whole-floor one.",
+         "beat": "What it has that the plain boxes do not is a real particle sensor with the reading in front of you, and a cylindrical filter that draws air from every side instead of one face; a reviewer who measured it in a 450 sq ft room watched PM2.5 fall from 150 to 35 in an hour. Know that Xiaomi does not state the HEPA grade anywhere, the filter is one composite you replace whole at about Rs 2,300 roughly every 291 days, and 360 m\u00b3/h is a bedroom machine, not a whole-floor one.",
          "checked": "2026-12-28"
         },
         {
@@ -2502,11 +2502,11 @@
          "specs": [
           {
            "k": "Particle CADR",
-           "v": "520 m³/h"
+           "v": "520 m\u00b3/h"
           },
           {
            "k": "Room",
-           "v": "up to 62 m²"
+           "v": "up to 62 m\u00b2"
           },
           {
            "k": "Filter",
@@ -2525,10 +2525,10 @@
          "ratings": 1824,
          "url": "https://www.flipkart.com/philips-ac3221-63-covers-large-rooms-135-m2-1450-sqft-520-m3-h-cadr-dual-fan-quiet-silentwings-3-layer-hepa-nanoprotect-aerasense-pm2-5-temp-humidity-sensors-air-app-portable-room-air-purifier/p/itm77ec5c34c012e",
          "image": "photos/p2/purifier-philips-1.jpg",
-         "proof": "520 m³/h particle CADR, rooms up to 62 m², 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 µm), PM2.5 and gas sensors, Air+ app, filter Rs 4,995",
-         "what": "A 520 m³/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
-         "does": "It cleans a room up to 62 m², close to twice the floor the Xiaomi covers, and it senses gas and smoke as well as dust, so a kitchen spill or a bad-air night shows up instead of hiding under the particle number.",
-         "beat": "What the cheaper boxes cannot match is 520 m³/h with a gas sensor as well as a particle one, and Philips' service network is the one rated excellent for India rather than unknown. Know that Philips will not name a HEPA class: it claims 99.97% at 0.003 microns, which is H13 territory rather than the H14 the Sharps advertise, the filter is about Rs 4,995 a change, and top speed is loud.",
+         "proof": "520 m\u00b3/h particle CADR, rooms up to 62 m\u00b2, 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 \u00b5m), PM2.5 and gas sensors, Air+ app, filter Rs 4,995",
+         "what": "A 520 m\u00b3/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
+         "does": "It cleans a room up to 62 m\u00b2, close to twice the floor the Xiaomi covers, and it senses gas and smoke as well as dust, so a kitchen spill or a bad-air night shows up instead of hiding under the particle number.",
+         "beat": "What the cheaper boxes cannot match is 520 m\u00b3/h with a gas sensor as well as a particle one, and Philips' service network is the one rated excellent for India rather than unknown. Know that Philips will not name a HEPA class: it claims 99.97% at 0.003 microns, which is H13 territory rather than the H14 the Sharps advertise, the filter is about Rs 4,995 a change, and top speed is loud.",
          "checked": "2026-12-28"
         }
        ]
@@ -3025,27 +3025,161 @@
       {
        "slug": "front-load",
        "name": "Front-load",
-       "gate": "Low-foam for a front loader, with a dose that matches a full drum."
+       "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
+       "pick": {
+        "brand": "Surf excel",
+        "name": "Matic Front Load Liquid Detergent, 1 L",
+        "price": 250,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 30878,
+        "url": "https://www.flipkart.com/surf-excel-matic-front-load-fresh-liquid-detergent/p/itmfcxre7fjb6hff",
+        "images": [
+         "photos/p4/det-front-load.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Form",
+          "v": "Liquid"
+         },
+         {
+          "k": "For",
+          "v": "Front-load machines"
+         },
+         {
+          "k": "Pack",
+          "v": "1 litre"
+         },
+         {
+          "k": "Dose",
+          "v": "Cap measure"
+         }
+        ],
+        "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price",
+        "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
+        "does": "It is built low-foam, which is what a front loader needs: foam that a front loader cannot rinse out stays in the drum and in the weave.",
+        "beat": "It has the widest real-world record of any front-load liquid sold here, 30,878 ratings at 4.4, and it is the one you can rebuy in any shop. Beco Matic Front Load also clears at 4.3 from 7,621 ratings and is the pick if you want a plant-based formula, but it costs more per wash and its lavender scent splits people.",
+        "checked": "2026-12-28",
+        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone."
+       }
       },
       {
        "slug": "top-load",
        "name": "Top-load",
-       "gate": "A formula that rinses clean in a top loader, dosed per load."
+       "gate": "A formula that rinses clean in a top loader, dosed per load.",
+       "pick": {
+        "brand": "Surf excel",
+        "name": "Matic Top Load Liquid Detergent, 5 kg",
+        "price": 710,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 36454,
+        "url": "https://www.flipkart.com/surf-excel-matic-top-load-fresh-liquid-detergent/p/itmfhu5vdnnbzmsh",
+        "images": [
+         "photos/p4/det-top-load.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Form",
+          "v": "Liquid"
+         },
+         {
+          "k": "For",
+          "v": "Top-load machines"
+         },
+         {
+          "k": "Pack",
+          "v": "5 kg pouch"
+         },
+         {
+          "k": "Dose",
+          "v": "Cap measure"
+         }
+        ],
+        "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price",
+        "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
+        "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
+        "beat": "Godrej Genteel Matic for top load clears the same floor at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
+        "checked": "2026-12-28",
+        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone."
+       }
       },
       {
        "slug": "liquid",
        "name": "Liquid",
-       "gate": "A liquid that dissolves in cold water, with a cap that measures."
+       "gate": "A liquid that dissolves in cold water, with a cap that measures.",
+       "more": [
+        {
+         "name": "Ciramist readymix liquid detergent concentrate",
+         "why": "4.0 from 1,163 ratings: the count clears, the rating does not"
+        },
+        {
+         "name": "Rin Ala liquid detergent",
+         "why": "4.1 from 188 ratings: the rating is close, the count is nowhere near"
+        },
+        {
+         "name": "Staypure washing liquid",
+         "why": "3.9 from 1,174 ratings: the count clears, the rating does not"
+        }
+       ],
+       "empty": "Nothing sold here as a general hand-wash or bucket-wash liquid reaches 4.2 from 1,000 ratings. The liquids that do clear the floor are all machine liquids, and they sit in the front-load and top-load branches above. The branch stays empty rather than filled with a stand-in."
       },
       {
        "slug": "bars",
        "name": "Bars",
-       "gate": "A bar that shifts collar grime without shredding the fabric."
+       "gate": "A bar that shifts collar grime without shredding the fabric.",
+       "pick": {
+        "brand": "Tide",
+        "name": "White Detergent Bar, value pack of 5 x 200 g",
+        "price": 114,
+        "store": "Flipkart",
+        "rating": 4.3,
+        "ratings": 1192,
+        "url": "https://www.flipkart.com/tide-white-detergent-bar-soap-value-pack-200-gms-x-5-buy-4-get-1/p/itmf69a98b3103fb",
+        "images": [
+         "photos/p4/det-bars.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Form",
+          "v": "Bar"
+         },
+         {
+          "k": "Pack",
+          "v": "5 x 200 g"
+         },
+         {
+          "k": "For",
+          "v": "Hand wash and pre-treat"
+         }
+        ],
+        "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
+        "what": "Five 200 gram bars of Tide White, wrapped.",
+        "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
+        "beat": "Raj Super White also clears on rating, 4.3, but from 912 ratings, under the floor. Tide is the bar that both clears the floor and is stocked in every kirana, so you can always rebuy the same bar.",
+        "checked": "2026-12-28",
+        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar."
+       }
       },
       {
        "slug": "fabric-care",
        "name": "Fabric care",
-       "gate": "A conditioner or starch that softens without coating the weave."
+       "gate": "A conditioner or starch that softens without coating the weave.",
+       "more": [
+        {
+         "name": "Higard Black Hive fabric conditioner",
+         "why": "4.1 from 1,214 ratings: the count clears, the rating does not"
+        },
+        {
+         "name": "Comfort fabric conditioner, lilac fresh 2 L",
+         "why": "4.0 from 303 ratings: misses both floors"
+        },
+        {
+         "name": "Godrej Ezee liquid fabric conditioner",
+         "why": "4.1 from 74 ratings: misses both floors"
+        }
+       ],
+       "empty": "Fabric conditioner is where the marketplace counts are thinnest: Comfort's own listings top out at 4.0 from 303 ratings, Ezee at 4.1 from 74, and the only listing above 1,000 ratings is a Higard bottle at 4.1. Nothing reaches 4.2 with 1,000 ratings, so the branch stays empty."
       }
      ],
      "blurb": "5 branches, none answered yet. Each one carries the line a product has to prove."
