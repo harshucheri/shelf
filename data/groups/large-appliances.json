@@ -299,7 +299,7 @@
      "gate": "",
      "pick": {
       "images": [
-       "photos/p2/ac-voltas-window-1.jpg"
+       "photos/p2/ac-carrier-window-1.jpg"
       ],
       "specs": [
        {
@@ -315,25 +315,29 @@
         "v": "Inverter window"
        },
        {
-        "k": "Condenser",
-        "v": "Copper"
+        "k": "ISEER",
+        "v": "3.8"
+       },
+       {
+        "k": "Refrigerant",
+        "v": "R32"
        }
       ],
-      "brand": "Voltas",
-      "name": "185INV ELITE 1.5 Ton 5 Star Inverter Window AC",
-      "price": 35490,
+      "brand": "Carrier",
+      "name": "ESTRELLA GXi 1.5 Ton 5 Star Inverter Window AC",
+      "price": 34538,
       "store": "Flipkart",
       "rating": 4.3,
-      "ratings": 9192,
-      "url": "https://www.flipkart.com/voltas-2026-model-1-5-ton-5-star-window-inverter-ac/p/itm239cf489f60e7",
-      "image": "photos/p2/ac-voltas-window-1.jpg",
-      "proof": "1.5 ton 5 star inverter window unit, model 4011566 (185INV ELITE), copper condenser, anti-dust filter, sold in white",
-      "what": "A 1.5 ton window AC with an inverter compressor, a copper condenser and an anti-dust filter.",
-      "does": "It cools a bedroom while drawing far less than a fixed-speed window unit and holds the temperature instead of switching hard on and off, which is the difference you feel at night and see in the bill.",
-      "beat": "A window unit is the only choice when the room has a window opening and nowhere to hang a split's indoor unit, and this is the five-star inverter version of it: the compressor varies its speed instead of switching hard on and off, which is the difference you hear at night and see in the bill, and the condenser is copper rather than the aluminium some cheap window units use. The limit is noise and filtration. A window machine is louder than a split of the same rating because the whole compressor sits in the room with you, and the independent index that scores this family puts the nearest Voltas window inverter at 6.6 out of 10, naming noise and thin filtration, and points to Panasonic's window unit and Voltas's own 185V Vertis Elite A as quieter with better filters. It has not scored this exact model, so read that as a warning about the family rather than a mark for this machine.",
+      "ratings": 1619,
+      "url": "https://www.flipkart.com/carrier-2026-model-1-5-ton-5-star-window-inverter-ac/p/itme2fdae1355c77",
+      "image": "photos/p2/ac-carrier-window-1.jpg",
+      "proof": "1.5 ton 5 star inverter window AC, model CIW19EC5R36F0, ISEER 3.8, R32, dust filter, LCD remote, 52 degree ambient working, sold in white",
+      "what": "A 1.5 ton window AC with an inverter compressor, a 5-star 2026 BEE label at ISEER 3.8, R32 refrigerant and a dust filter.",
+      "does": "It cools a bedroom from a window opening and holds the temperature by slowing the compressor instead of switching it off and on, which is the part you hear at night and see in the bill.",
+      "beat": "A window unit is the right answer when the room has a window and nowhere to hang a split, and this is the cheapest 5-star inverter one I could stand behind: ISEER 3.8 on Carrier's own spec sheet, R32 refrigerant, and a stated working range to 52 degrees, which matters in a Delhi summer when the wall behind the unit is in direct sun. It also lists a blue anti-corrosion coating on the coil, which is the thing that rusts first on a window machine. What it is not: quiet. Carrier's own spec gives 56 dB on high and 54 on low, which is loud for a bedroom, and the only filter is a dust filter, with no carbon or electrostatic stage, so it does nothing for smell or smoke. It takes the window, and no independent test of this exact model exists that I could find.",
+      "evidenceNote": "The rating is Flipkart's, 4.3 from 1,619, on the listing that names the model CIW19EC5R36F0. Amazon sells the same model at about 33,299 but has only 10 ratings there, so Flipkart is the count worth reading. ISEER, noise, the filter list, R32 and the 52 degree figure are all from Carrier Midea India's own specification page, not from the marketplace. There is no independent test of this model that I could find, and I have not borrowed a score from a different Carrier window model to fill the gap.",
       "checked": "2026-12-28",
-      "ratingsNote": "on Flipkart",
-      "evidenceNote": "The rating is Flipkart's, 4.3 from 9,192. The same model sells on Moglix at about 37,859, where 18 ratings give it 4.5 and the reviews praise cooling and sleep mode without calling it quiet. The 6.6/10 is applianceindex's score for the Voltas 185INV TOPAZ, the nearest window inverter it lists, not for this model; no entry exists for the 185INV ELITE. The five-star rating, the copper condenser and the anti-dust filter are as the listing and Voltas's own specification give them."
+      "ratingsNote": "on Flipkart"
      }
     },
     {
@@ -373,15 +377,8 @@
      ],
      "picks": [
       {
-       "brand": "LG",
-       "name": "MS2043BP Solo Microwave Oven, 20 L, 700 W",
-       "price": 7690,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 14096,
-       "url": "https://www.flipkart.com/lg-20-l-i-wave-technology-health-plus-indian-cuisine-solo-microwave-oven/p/itmf3rygebb6pbk7",
        "images": [
-        "photos/p8/mw-lg-ms2043bp.jpg"
+        "photos/p8/mw-panasonic-nn-st26jmfdg.jpg"
        ],
        "specs": [
         {
@@ -390,25 +387,28 @@
         },
         {
          "k": "Power",
-         "v": "700 W, 5 levels"
+         "v": "800 W"
         },
         {
-         "k": "Menus",
-         "v": "45 auto cook"
-        },
-        {
-         "k": "Cavity",
-         "v": "Anti-bacterial coating"
+         "k": "Type",
+         "v": "Solo"
         }
        ],
-       "proof": "4.3 from 14,096 ratings on the Flipkart listing that carries the Rs 7,690 price; 45 auto-cook menus, 700 W output and the anti-bacterial cavity confirmed on lg.com/in for MS2043BP",
-       "what": "LG's 20-litre solo microwave: 700 W, five power levels, a membrane panel and 45 auto-cook menus written around Indian food, with an anti-bacterial coating on the cavity walls and a floral print on the black glass door. It is for the kitchen that reheats, defrosts, warms milk and boils Maggi, not for anyone who wants to grill or bake.",
-       "does": "Forty-five menus is far more than the eight or ten most solos carry, and they are the ones people actually press: reheat roti, sabzi, dal, khichdi, defrost paneer, boil potatoes. The anti-bacterial cavity matters more after a year than on day one, because microwave interiors go dark at the seams from splatter; the coated walls wipe clean instead of staining. Five power levels and a timer are the whole control set, which is also why it lasts: fewer buttons to fail, and LG's service reach covers most cities.",
-       "beat": "A solo microwave is the cheapest useful box in a kitchen: it reheats, defrosts and boils, and it does nothing else, which is all most households ask of it. This one is 700 W with LG's auto-cook menus, and 700 W is the thing to know about it: an independent index scores it 80 out of 100, thirteenth of the sixteen ovens it lists and fifth of the six solo models, and marks the wattage as lower than the Panasonic and IFB solos. The warranty is one year. What it is not for: grilling, baking or anything that needs a browning element, and if you want more power for the same money the Panasonic 20 L solo is about 500 rupees less and scores four points higher on that same index.",
-       "image": "photos/p8/mw-lg-ms2043bp.jpg",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is Flipkart's, 4.3 from 14,096. The 80/100 score, the placing and the Panasonic comparison are from bestappliance's microwave index, read today; the wattage and capacity are LG's own for the model.",
-       "checked": "2026-12-28"
+       "brand": "Panasonic",
+       "name": "NN-ST26JMFDG 20 L Solo Microwave Oven",
+       "price": 7390,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 9706,
+       "url": "https://www.flipkart.com/panasonic-20-l-solo-microwave-oven/p/itm44af8460a2306",
+       "image": "photos/p8/mw-panasonic-nn-st26jmfdg.jpg",
+       "proof": "20 L solo microwave, model NN-ST26JMFDG, 800 W, 51 auto cook menus, vapor clean, child lock, sold in silver",
+       "what": "A 20 litre solo microwave with 800 W of power, 51 auto cook menus written for Indian food, a vapor-clean cycle and a child lock.",
+       "does": "It reheats, defrosts, warms milk and boils, and the auto cook menus take the guesswork out of dal, rice and sabzi, which is what most kitchens actually use a microwave for.",
+       "beat": "The reason to pick this one over the cheaper solos is power and the menu: 800 W against the 700 W of the LG that used to sit here, which is the difference between a plate that is hot at the edges and cold in the middle, and 51 auto cook menus against LG's 45. The vapor-clean cycle is the other part worth having, because the inside of a microwave is the thing nobody wants to scrub. What it is not: a second oven. It cannot grill or bake, 20 litres is tight if you cook for four, and the warranty is one year on the machine with one year on the magnetron, which is the part that fails.",
+       "evidenceNote": "The rating is Flipkart's, 4.4 from 9,706, on the listing that names the model. Amazon lists the same model at the same 7,390 with 4.3 from 7,798, and Panasonic's own store prices it at 7,390 as well, so there is no maker-versus-marketplace gap to report. The 800 W, the 51 menus and the one-year warranty are Panasonic's own; the 80 out of 100 score and the placing on bestappliance's microwave index are that index's, and it scores this four points above the LG.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
       }
      ]
     },
