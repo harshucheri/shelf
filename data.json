@@ -654,7 +654,43 @@
       {
        "slug": "split-inverter",
        "name": "Split inverter",
-       "gate": ""
+       "gate": "",
+       "pick": {
+        "images": [
+         "photos/p3/ac-split-panasonic-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Capacity",
+          "v": "1.5 ton"
+         },
+         {
+          "k": "Star rating",
+          "v": "5 star"
+         },
+         {
+          "k": "Filtration",
+          "v": "PM0.1 filter"
+         },
+         {
+          "k": "Condenser",
+          "v": "Copper"
+         }
+        ],
+        "brand": "Panasonic",
+        "name": "EU 8-in-1 Convertible 1.5 Ton 5 Star Inverter Split AC",
+        "price": 49990,
+        "store": "Flipkart",
+        "rating": 4.3,
+        "ratings": 24861,
+        "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684",
+        "image": "photos/p3/ac-split-panasonic-1.jpg",
+        "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
+        "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
+        "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
+        "beat": "It wins on how it lives rather than on a number: 4.3 from 24,861 buyers, the largest count of any five-star 1.5 ton split that clears the bar, with a filter grade the Daikin at the same rating does not publish. Know that the voice and app features are the sort most people use twice, Panasonic's service reach is thinner than LG's or Voltas', and the PM0.1 filter is a consumable the listing does not price.",
+        "checked": "2026-12-28"
+       }
       },
       {
        "slug": "window",
@@ -710,7 +746,7 @@
        "empty": "Nothing clears the gate. What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each."
       }
      ],
-     "blurb": "4 branches, one answered. The split branch is next."
+     "blurb": "4 branches, two answered. Split inverter leads, because it is the machine most people actually buy."
     },
     {
      "slug": "microwaves-and-ovens",
