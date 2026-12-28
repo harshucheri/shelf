@@ -621,7 +621,8 @@
       {
        "slug": "front-load",
        "name": "Front load",
-       "gate": ""
+       "gate": "",
+       "empty": "The IFB 8 kg front loader clears the numbers: 4.4 from 26,203 ratings at Rs 33,890, with an eco inverter motor, a built-in heater and 2x power steam. What stops it is the photograph: every frame in its gallery is a printed board with the BEE label, the star rating and feature callouts over the machine, and IFB's own site publishes the same artwork. The Bosch 8 kg at 4.3 with 10,413 is the other serious build-led option and its gallery is the same. The branch waits for a clean frame of either."
       },
       {
        "slug": "top-load",
@@ -639,7 +640,7 @@
        "gate": ""
       }
      ],
-     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "4 branches, none answered yet. The front loader that clears the bar is named, with what is missing."
     },
     {
      "slug": "air-conditioners",
