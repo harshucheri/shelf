@@ -39,17 +39,53 @@
     {
      "slug": "kits",
      "name": "Kits",
-     "gate": ""
+     "gate": "",
+     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, under the line, and the better-scored ones are far under the count: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. Nothing here clears both, so the branch stays empty rather than recommending a box whose contents nobody can check."
     },
     {
      "slug": "bandages",
      "name": "Bandages",
-     "gate": ""
+     "gate": "",
+     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, under the line, and the better-scored rolls are under the count floor: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. Nothing clears both, and the branch stays empty."
     },
     {
      "slug": "antiseptics",
      "name": "Antiseptics",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Dettol",
+       "name": "Antiseptic Liquid, 1.3 L",
+       "price": 537,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 121351,
+       "url": "https://www.flipkart.com/dettol-first-aid-personal-hygiene-surface-cleaner-liquid-detergent-handwash-phenyl-antiseptic/p/itm88c27e96a4c6a",
+       "image": "photos/p2/antiseptic-dettol-1.jpg",
+       "images": [
+        "photos/p2/antiseptic-dettol-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "1.3 L"
+        },
+        {
+         "k": "Type",
+         "v": "Chloroxylenol antiseptic"
+        },
+        {
+         "k": "Use",
+         "v": "Cuts, bites, surface, laundry"
+        }
+       ],
+       "proof": "4.5 with 1,21,351 ratings on the Flipkart listing that carries the price, Rs 537 for 1.3 L",
+       "what": "The brown bottle every Indian house already has: a chloroxylenol antiseptic for cleaning a cut, a bite or a surface, sold here in the 1.3 litre size.",
+       "does": "It disinfects. Diluted, it is what you put on a graze before a plaster, and it is the same liquid for the bathroom floor and the laundry, which is why one bottle covers the whole house instead of a shelf of single-purpose sprays.",
+       "beat": "It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "instant-ice",
