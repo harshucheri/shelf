@@ -158,7 +158,8 @@
     {
      "slug": "kids",
      "name": "Kids",
-     "gate": ""
+     "gate": "A fluoride paste for children, with the strength named on the pack or the listing.",
+     "empty": "The most-rated kids paste here is Chicco at 4.4 with 11,187 ratings, and its own spec sheet says fluoride: no, so it belongs in the fluoride-free branch. Colgate Kids 3-5 (4.3, 11,130) and 0-2 (4.2, 4,626) clear the numbers, but neither the Flipkart listing nor Colgate's own page for them names a fluoride strength. This branch asks for the active to be named, so it stays empty until a kids paste states its fluoride on the pack or the listing."
     },
     {
      "slug": "fluoride-free",
@@ -200,15 +201,79 @@
     {
      "slug": "electric-brushes",
      "name": "Electric brushes",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "Oral-B",
+      "name": "Vitality Cross Action Rechargeable Electric Toothbrush",
+      "price": 2148,
+      "store": "Flipkart",
+      "rating": 4.2,
+      "ratings": 1465,
+      "url": "https://www.flipkart.com/oral-b-vitality-black-2-brushing-modes-min-timer-rechargeable-electric-toothbrush/p/itm63306818e515d",
+      "image": "photos/p2/brush-oralb-vitality-1.jpg",
+      "images": [
+       "photos/p2/brush-oralb-vitality-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Action",
+        "v": "Rotating-oscillating"
+       },
+       {
+        "k": "Modes",
+        "v": "2"
+       },
+       {
+        "k": "Timer",
+        "v": "2 minutes"
+       }
+      ],
+      "proof": "4.2 with 1,465 ratings on the Flipkart listing that carries the price, Rs 2,148; the model is Oral-B's own Vitality Cross Action, confirmed on oral-b.co.in",
+      "what": "Oral-B's entry rechargeable: a rotating-oscillating brush head, two cleaning modes, a two-minute timer with a quadrant pulse and one Cross Action head in the box.",
+      "does": "It does the thing a manual brush cannot. The head turns and oscillates to break up plaque, and the timer holds you to the two minutes most people skip.",
+      "beat": "It is the only rechargeable brush in the category that clears the floor on its own listing, 4.2 with 1,465 ratings at Rs 2,148, and Oral-B's rotating-oscillating head is the mechanism the clinical work sits behind, unlike the cheap sonic brushes at half the price. Know that it is the bottom of Oral-B's range: no pressure sensor, and replacement heads are the real running cost.",
+      "checked": "2026-12-28"
+     }
     },
     {
      "slug": "water-flossers",
      "name": "Water flossers",
-     "gate": ""
+     "gate": "",
+     "pick": {
+      "brand": "AGARO",
+      "name": "Ultra Dental Flosser, 200 ml, cordless (SKU 33440)",
+      "price": 1779,
+      "store": "Flipkart",
+      "rating": 4.2,
+      "ratings": 1002,
+      "url": "https://www.flipkart.com/agaro-33440-ultra-oral-irrigator-water-flosser/p/itma7507f4f18abf",
+      "image": "photos/p2/flosser-agaro-33440-1.jpg",
+      "images": [
+       "photos/p2/flosser-agaro-33440-1.jpg"
+      ],
+      "specs": [
+       {
+        "k": "Tank",
+        "v": "200 ml"
+       },
+       {
+        "k": "Modes",
+        "v": "4"
+       },
+       {
+        "k": "Waterproof",
+        "v": "IPX7"
+       }
+      ],
+      "proof": "4.2 with 1,002 ratings on the Flipkart listing that carries the price, Rs 1,779; SKU 33440 and the 200 ml tank confirmed on the maker's page at agarolifestyle.com",
+      "what": "A cordless water flosser with a 200 ml tank, four cleaning modes and a rechargeable body, SKU 33440.",
+      "does": "It reaches the gaps floss misses and does a full session on one fill, and the IPX7 body can go in the shower.",
+      "beat": "It is the only water flosser on Flipkart with a four-figure review count, 4.2 with 1,002 ratings at Rs 1,779, and the maker's own page confirms SKU 33440. Know that 200 ml is small next to a countertop unit's tank, so a second fill mid-session is normal, and the nozzle is the part that wears.",
+      "checked": "2026-12-28"
+     }
     }
    ],
-   "blurb": "8 branches, five answered. Each one carries the line a product has to prove."
+   "blurb": "8 branches, seven answered. Each one carries the line a product has to prove."
   },
   {
    "slug": "skincare",
