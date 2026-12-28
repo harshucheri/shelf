@@ -81,17 +81,93 @@
     {
      "slug": "mats",
      "name": "Mats",
-     "gate": ""
+     "gate": "Enough grip and cushion to do floor work on a hard floor, without spending like a studio.",
+     "picks": [
+      {
+       "brand": "ArrowMax",
+       "name": "Exercise and yoga mat, 6 mm, anti-slip, with carry strap",
+       "price": 498,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 728,
+       "url": "https://www.flipkart.com/arrowmax-exercise-yoga-mat-anti-slip-men-women-kids-gym-home-mats-maroon-6-mm/p/itmb9b32e30bdd6b",
+       "image": "photos/p6/mat-arrowmax-6mm-1.jpg",
+       "images": [
+        "photos/p6/mat-arrowmax-6mm-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Thickness",
+         "v": "6 mm"
+        },
+        {
+         "k": "Material",
+         "v": "EVA foam, textured anti-slip surface"
+        },
+        {
+         "k": "Comes with",
+         "v": "Carry strap"
+        },
+        {
+         "k": "Count",
+         "v": "728 ratings - thin online, mats are mostly bought in shops"
+        }
+       ],
+       "proof": "4.4 from 728 ratings on the Flipkart listing that carries the Rs 498 price",
+       "what": "A 6 mm EVA mat with a textured surface and a carry strap at Rs 498, for floor work at home - stretching, yoga, core, the warm-up before weights.",
+       "does": "Six millimetres is the useful middle: thick enough that knees and elbows do not complain on a tiled floor, thin enough that you do not wobble in a standing balance pose. The texture is what stops hands sliding in a plank when they get sweaty, which is the difference between a mat you use and one you fold away. The strap means it goes to a park or a terrace without a bag.",
+       "beat": "It is EVA foam, so it compresses under the same knee spot over months and it is not a mat for a heavy daily practice - a TPE or rubber mat at twice the price lasts years longer. 728 ratings is a thin record, because mats in India are largely bought in shops rather than online; the volume seller here is Lifelong's 6 mm at Rs 329 with 4.1 from 6,206, cheaper and rated lower. It costs nothing to own after the purchase. Suits someone starting floor work at home who wants grip and a bit of cushion without spending on a mat they may stop using.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "blocks",
      "name": "Blocks",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Nothing here has both a price and a record",
+     "empty": "Yoga blocks are a Rs 300 accessory bought in shops, and the online listings split into two useless groups: unbranded sets with no ratings at all, and branded sets with counts in the low hundreds - Y MOX at 4.3 from 13, HOMEGALLEY at 4.2 from 293. A card here would be a guess dressed as a pick. What would earn the place is a two-block EVA set from a brand with a thousand real ratings at under Rs 400; it does not exist on this shelf yet."
     },
     {
      "slug": "straps",
      "name": "Straps",
-     "gate": ""
+     "gate": "Reach the parts of a stretch your hands cannot.",
+     "picks": [
+      {
+       "brand": "Boldfit",
+       "name": "Cotton yoga belt and stretching strap, 9 ft, with loop",
+       "price": 146,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1211,
+       "url": "https://www.flipkart.com/boldfit-yoga-belt-women-men-stretching-strap-exercise-workout-mat-cotton/p/itm32207a82a2c93",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Length",
+         "v": "9 ft cotton strap"
+        },
+        {
+         "k": "Hardware",
+         "v": "Metal D-ring at one end"
+        },
+        {
+         "k": "Cost",
+         "v": "Rs 146, nothing to replace"
+        },
+        {
+         "k": "Photo",
+         "v": "None - every gallery frame is a sponsor board, a claim graphic or a model"
+        }
+       ],
+       "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price",
+       "what": "A nine-foot cotton strap with a metal loop at Rs 146, for reaching the parts of a stretch your hands cannot.",
+       "does": "It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. It is the cheapest thing on this shelf that makes stretching possible rather than uncomfortable.",
+       "beat": "It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Its Flipkart gallery is all sponsor boards and claim graphics, so the card has no photo rather than a fake one. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
@@ -166,7 +242,9 @@
     {
      "slug": "compression",
      "name": "Compression",
-     "gate": ""
+     "gate": "",
+     "emptyHead": "Compression is a pharmacy purchase, not a shelf pick",
+     "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg."
     }
    ],
    "blurb": "4 branches, one answered with one pick. Chairs, rollers and compression are still open."
