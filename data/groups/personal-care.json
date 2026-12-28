@@ -970,13 +970,6 @@
      "emptyHead": "Acne treatment is a pharmacy product, not a shelf pick"
     },
     {
-     "slug": "body-lotion",
-     "name": "Body lotion",
-     "gate": "A lotion for arms and legs that does not need reapplying by evening.",
-     "emptyHead": "Body lotion is carded in Body and bath",
-     "empty": "The body lotion shelf on this site sits under Body and bath, where the Be Bodywise 10% urea lotion is carded at 300 ml. This heading would card the same tube twice, so it stays empty on purpose rather than being filled with a second pick of the same job. Very dry, cracked skin is the one case it does not cover, and that is a body cream rather than a lotion."
-    },
-    {
      "slug": "fragrance-free-moisturiser",
      "name": "Fragrance-free moisturiser",
      "gate": "A moisturiser with nothing in it to react to, for skin that stings at scented products.",
