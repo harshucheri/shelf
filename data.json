@@ -2213,7 +2213,37 @@
        "slug": "sunscreen",
        "name": "Sunscreen",
        "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "pick": {
+        "images": [
+         "photos/p2/sunscreen-reequil-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "SPF",
+          "v": "50"
+         },
+         {
+          "k": "PA rating",
+          "v": "PA++++"
+         },
+         {
+          "k": "Size",
+          "v": "50 g"
+         }
+        ],
+        "brand": "Re'equil",
+        "name": "Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++",
+        "price": 581,
+        "store": "Flipkart",
+        "rating": 4.4,
+        "ratings": 16492,
+        "url": "https://www.flipkart.com/re-equil-sunscreen-spf-50-pa-ultra-matte-dry-touch-gel/p/itm11de01a862001",
+        "image": "photos/p2/sunscreen-reequil-1.jpg",
+        "proof": "SPF 50 PA++++ with a hybrid filter system (zinc oxide and titanium dioxide plus Uvinul A Plus, Tinosorb S and Iscotrizinol), water resistant, 50 g",
+        "what": "A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.",
+        "does": "It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.",
+        "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes."
+       }
       },
       {
        "slug": "moisturiser",
@@ -2246,7 +2276,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "8 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "8 branches, one answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "hair",
