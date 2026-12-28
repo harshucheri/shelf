@@ -164,7 +164,7 @@
         <h1>${esc(c.name)}</h1>
         <p class="cat-lede">${esc(c.gate)}</p>
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span><span>${esc(c.group)}</span></div>
-        <div class="floor-note">Every pick here holds <b>${f.rating.toFixed(1)}+</b> with <b>${count(f.count)}+</b> ratings · ${esc(f.note)}</div>
+        <div class="floor-note">Every pick here sits above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings · ${esc(f.note)}</div>
       </header>
       <div class="branches">${rows}</div>
     </div>`;
@@ -182,7 +182,7 @@
     const f = floors();
     const specs = (p.specs || []).map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     const photoNote = (p.images || []).length < 3
-      ? `<p class="photo-note">The brand publishes ${(p.images || []).length} clean photo${(p.images || []).length === 1 ? '' : 's'} of this exact product and no more. Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
+      ? `<p class="photo-note">${(p.images || []).length === 1 ? 'Only one clean photograph of this exact product is published anywhere we could find, so the row shows one.' : 'Only two clean photographs of this exact product are published anywhere we could find, so the row shows two.'} Nothing is padded in: no stand-in, no marketing graphic, no spec sheet.</p>` : '';
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       ${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
@@ -202,7 +202,7 @@
       <div class="p-section"><h2>What it had to prove</h2>
         <p class="gate-line">${check}<span>${esc(b.gate)}</span></p>
         ${p.proof ? `<p class="proof"><b>On the listing</b> ${esc(p.proof)}</p>` : ''}
-        <p class="floor-note">Bar for this category: <b>${f.rating.toFixed(1)}+</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
+        <p class="floor-note">Bar for this category: above <b>${f.rating.toFixed(1)}</b> with <b>${count(f.count)}+</b> ratings on the listing that is priced.</p>
       </div>
       ${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
         <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
@@ -221,7 +221,7 @@
   function barPage() {
     renderRail(null); renderChips(null);
     const b = DATA.bar;
-    const floorCard = `<div class="bar-card"><span class="label">The floor, every product</span><div class="bar-figure">${b.floor.rating.toFixed(1)}+<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at 4.19 or at 980 ratings does not go in, and no branch is filled by rounding up.</p></div>`;
+    const floorCard = `<div class="bar-card"><span class="label">The floor, every product</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at exactly 4.2, or at 980 ratings, does not go in, and no branch is filled by rounding up.</p></div>`;
     view.innerHTML = `<div class="page fade narrow">
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
       <div class="bar-cards">${floorCard}</div>
