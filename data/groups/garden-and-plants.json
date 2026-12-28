@@ -16,44 +16,14 @@
      "slug": "complex-npk",
      "name": "Complex NPK",
      "gate": "",
-     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19 at 4.2 from about 3,300 ratings and Rs 138 for 400 g: at the bar, not above it. Everything else in the branch is the same pouch from a different printer, with no test behind it and only packaging photographs."
+     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19 at 4.2 from about 3,300 ratings and Rs 138 for 400 g: rated 4.2, which is not enough to put on a card. Everything else in the branch is the same pouch from a different printer, with no test behind it and only packaging photographs."
     },
     {
      "slug": "organic-manure",
      "name": "Organic manure",
      "gate": "",
-     "pick": {
-      "images": [
-       "photos/p2/vermicompost-ugaoo-1.jpg"
-      ],
-      "specs": [
-       {
-        "k": "Weight",
-        "v": "5 kg"
-       },
-       {
-        "k": "Type",
-        "v": "Vermicompost"
-       },
-       {
-        "k": "Use",
-        "v": "Soil and potting mix"
-       }
-      ],
-      "brand": "Ugaoo",
-      "name": "Organic Vermicompost 5 kg",
-      "price": 322,
-      "store": "Amazon",
-      "rating": 4.3,
-      "ratings": 9300,
-      "url": "https://www.amazon.in/Vermicompost-Earthworm-Micronutrients-Sterilized-Odour-Free/dp/B0BDVN579S",
-      "image": "photos/p2/vermicompost-ugaoo-1.jpg",
-      "proof": "5 kg of screened earthworm-cast vermicompost, weed seeds and debris removed, odour-free, carrying NPK plus micronutrients and soil microbes",
-      "what": "A 5 kg sealed pack of screened vermicompost, earthworm castings with nothing added.",
-      "does": "You dig a handful through the top inch of soil or mix it into a potting mix and it feeds slowly for weeks without burning roots, which is what an organic manure does that a soluble feed cannot.",
-      "beat": "What it has is consistency: screened so the weed seeds and debris are out, odour-free enough for a balcony, and carrying micronutrients and soil microbes that plain cow dung does not. It clears the bar on buyers rather than a test: 4.3 from 9,300 ratings on the Amazon listing, and nobody publishes an independent test of a compost brand. Know that it is slow, so it will not rescue a plant that is already yellow, and a 5 kg bag goes quickly when you are repotting.",
-      "checked": "2026-12-28"
-     }
+     "picks": [],
+     "empty": "Vermicompost is where the deepest buyer records sit on Amazon, which this guide does not cover, and nothing on Flipkart or the makers' own stores carries enough of a record yet to recommend. The branch waits rather than pointing at a listing I cannot stand behind."
     },
     {
      "slug": "micronutrients",
