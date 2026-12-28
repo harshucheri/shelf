@@ -1225,7 +1225,89 @@
     {
      "slug": "leave-in-serum",
      "name": "Leave-in serum",
-     "gate": ""
+     "gate": "A leave-in that takes frizz out of hair that is already dry, worked through damp or dry hair and left there - not a conditioner you rinse out.",
+     "picks": [
+      {
+       "brand": "Livon",
+       "name": "Anti-Frizz Hair Serum with argan oil and vitamin E, 200 ml (2 x 100 ml)",
+       "price": 390,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 120183,
+       "url": "https://www.flipkart.com/livon-hair-serum-smooth-frizz-free-glossy/p/itmf51c63f104aa4",
+       "image": "photos/p2/leavein-livon-1.jpg",
+       "images": [
+        "photos/p2/leavein-livon-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "200 ml (two 100 ml bottles)"
+        },
+        {
+         "k": "Key",
+         "v": "Cyclopentasiloxane and dimethiconol, argan oil, vitamin E"
+        },
+        {
+         "k": "Free from",
+         "v": "Sulphates, per the Flipkart spec sheet"
+        },
+        {
+         "k": "For",
+         "v": "All hair types"
+        },
+        {
+         "k": "Price per use",
+         "v": "About Rs 2 at 1 ml"
+        }
+       ],
+       "proof": "4.4 from 1,20,183 ratings on the Flipkart listing that carries the Rs 390 price",
+       "what": "Two 100 ml pump bottles of a clear serum with argan oil and vitamin E on the label, sold as a 200 ml twin pack.",
+       "does": "The first four ingredients are silicones - cyclopentasiloxane, dimethiconol, C10-11 isoparaffin and dimethicone - and that is exactly what a leave-in serum is for: a light film over the shaft so a humid morning cannot swell the hair and lift the cuticle. Two pumps through damp hair before you comb it, and the flyaways lie down and stay down. Argan oil and vitamin E are in the formula, but they sit behind three silicones, so treat them as label company rather than treatment.",
+       "beat": "It is a coating, not a repair: wash it out and the hair is exactly as it was, and over-applied it builds up and drags fine hair flat. Silicone belongs on the hair, not the scalp, so keep it below the ears if your scalp is oily or flaky. Cost to own is about Rs 2 a use, roughly six months of daily use from the pair, but the twin pack means buying two bottles whether you want them or not. The listing files it under women's products, though the label says all hair types.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Beardo",
+       "name": "Hair Serum with argan oil, 50 ml",
+       "price": 230,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 54023,
+       "url": "https://www.flipkart.com/beardo-hair-serum-50ml-daily-use-serum-men-argan-oil-provides-instant-shine-controls-frizz-makes-silky-smooth-all-types-paraben-free-sulphate/p/itme8911887c916f",
+       "image": "photos/p2/leavein-beardo-1.jpg",
+       "images": [
+        "photos/p2/leavein-beardo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "50 ml"
+        },
+        {
+         "k": "Key",
+         "v": "Argan oil"
+        },
+        {
+         "k": "Free from",
+         "v": "Parabens and sulphates, per the listing"
+        },
+        {
+         "k": "For",
+         "v": "Men"
+        },
+        {
+         "k": "Price per use",
+         "v": "About Rs 4.60 at 1 ml"
+        }
+       ],
+       "proof": "4.2 from 54,023 ratings on the Flipkart listing that carries the Rs 230 price",
+       "what": "A 50 ml pump bottle of clear serum with argan oil, sold in a kraft box, made and marketed for men.",
+       "does": "The small bottle is the point: 50 ml fits a wash bag, and one pump covers short hair, so it is the bottle you finish before it turns. It takes the frizz out of a grown-out cut and puts a little shine on short hair without the wet look a pomade leaves.",
+       "beat": "Its own buyers rate hair growth 3.6 out of 5 against 4.2 for the serum overall, so the growth line on the box is the weakest claim it makes - buy it for frizz and finish, not for regrowth. At 50 ml it is the dearest per millilitre here, about Rs 4.60 a use against Rs 2 for the Livon, though short hair uses less, so the two even out over a few months. Suits someone who wants one small bottle in a bag rather than a twin pack in the bathroom.",
+       "checked": "2026-12-28"
+      }
+     ]
     },
     {
      "slug": "colour",
