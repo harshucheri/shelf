@@ -516,7 +516,38 @@
        "slug": "gaming",
        "name": "Gaming",
        "gate": "",
-       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
+       "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both.",
+       "pick": {
+        "images": [
+         "photos/p2/chair-monster-1.jpg"
+        ],
+        "specs": [
+         {
+          "k": "Armrests",
+          "v": "4-way adjustable"
+         },
+         {
+          "k": "Base",
+          "v": "Metal"
+         },
+         {
+          "k": "Gas lift",
+          "v": "Class 4"
+         }
+        ],
+        "brand": "Green Soul",
+        "name": "Monster Ultimate (T) Gaming Chair",
+        "price": 16990,
+        "store": "Flipkart",
+        "rating": 4.5,
+        "ratings": 1593,
+        "url": "https://www.flipkart.com/green-soul-monster-ult-t-multi-functional-ergonomic-chair-gaming-wfh-supreme-comfort-fabric-gaming-chair/p/itm9a57b7e47bce5",
+        "image": "photos/p2/chair-monster-1.jpg",
+        "proof": "PU leather with breathable spandex panels, 4-way armrests, 180-degree recline, metal base, Class 4 gas lift, 3-year warranty",
+        "what": "A gaming chair with armrests that move four ways, a metal base and a back that lies flat.",
+        "does": "You set the arms where your elbows actually sit and lean back to 180 degrees between sessions, and the seat foam is still firm after three years of daily use.",
+        "beat": "It beat the cheaper gaming chairs on what lasts: metal base, four-way armrests and foam a three-year owner says has not sagged. Know that it is PU leather, which runs warmer than a mesh chair, and the one part that failed in three years was the gas lift, which Green Soul replaced free."
+       }
       },
       {
        "slug": "stools",
@@ -525,7 +556,7 @@
        "empty": "Empty for now. This branch takes a product that clears 4.2 with 1,000 buyers and has a clean photograph of itself. Nothing priced today does both."
       }
      ],
-     "blurb": "4 branches, none answered yet. Each one carries the line a product has to prove."
+     "blurb": "4 branches, one answered. Each one carries the line a product has to prove."
     },
     {
      "slug": "coffee-and-side-tables",
