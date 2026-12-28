@@ -450,7 +450,77 @@
     {
      "slug": "chimneys",
      "name": "Chimneys",
-     "gate": ""
+     "gate": "",
+     "picks": [
+      {
+       "brand": "Faber",
+       "name": "Hood Coral BLDC HC SC FL BK IN 60-T, 1500 m3/hr",
+       "price": 17430,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 2022,
+       "url": "https://www.flipkart.com/faber-hood-coral-bldc-hc-sc-fl-bk-60-t-1500-cmh-60-cm-auto-clean-chimney/p/itm1df20efa42050",
+       "images": [
+        "photos/p9/chimney-faber-coral.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Suction",
+         "v": "1500 m3/hr"
+        },
+        {
+         "k": "Width",
+         "v": "60 cm"
+        },
+        {
+         "k": "Motor",
+         "v": "BLDC"
+        },
+        {
+         "k": "Cleaning",
+         "v": "Auto clean, filterless"
+        }
+       ],
+       "proof": "4.5 from 2,022 ratings on the Flipkart listing that carries the Rs 17,430 price",
+       "what": "A 60 cm wall-mounted chimney with 1500 m3/hr of suction, a BLDC motor and Faber's filterless auto-clean cycle. This is the one for a kitchen that actually fries and tempering that smokes - the suction rating is the number that decides whether the smell leaves the room or settles on the cabinets.",
+       "does": "1500 m3/hr is the top of the domestic range, and it is the difference between a chimney that clears a tadka and one that merely looks like it is trying. The BLDC motor is the part that matters day to day: it draws noticeably less power than a conventional motor at the same suction and runs quieter, so you can leave it on through a long cooking session without the noise driving you out of the kitchen. Filterless auto-clean means the oil runs into a collector instead of clogging a mesh filter you have to degrease by hand.",
+       "beat": "It costs Rs 5,650 more than the Sydney below and has a quarter of its buyer base, so it is not the value pick - it is the one to take if your kitchen is small, your cooking is oily and noise bothers you. What it costs to own is electricity (lower than a conventional motor), an occasional collector wipe, and a duct run if you vent outside; there is no filter to buy."
+      },
+      {
+       "brand": "Faber",
+       "name": "Hood Sydney IN HC SC FL 60, 1200 m3/hr",
+       "price": 11780,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 7905,
+       "url": "https://www.flipkart.com/faber-hood-sydney-hc-sc-fl-60-1200-cmh-cm-curved-glass-touch-gesture-control-autoclean-powerful-suction-filterless-technology-low-noise-auto-clean-chimney/p/itm9a43d7d877920",
+       "images": [
+        "photos/p9/chimney-faber-sydney.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Suction",
+         "v": "1200 m3/hr"
+        },
+        {
+         "k": "Width",
+         "v": "60 cm"
+        },
+        {
+         "k": "Glass",
+         "v": "Curved"
+        },
+        {
+         "k": "Control",
+         "v": "Touch and gesture"
+        }
+       ],
+       "proof": "4.5 from 7,905 ratings on the Flipkart listing that carries the Rs 11,780 price",
+       "what": "A 60 cm curved-glass chimney with 1200 m3/hr, touch and gesture controls and Faber's auto-clean. This is the default buy for a normal Indian kitchen: enough suction for daily cooking, a shape that suits a standard 60 cm hob, and the largest buyer base of any chimney here.",
+       "does": "Gesture control sounds like a gimmick until you are holding a hot kadhai and do not want to touch a panel with oily fingers. 1200 m3/hr handles everyday dal, sabzi and the occasional fry without smoke backing into the room. The 7,905 ratings at 4.5 is the strongest evidence in the branch - this many buyers, this long, and the score holds.",
+       "beat": "It loses to the Coral above on suction and on motor type: 1200 against 1500 m3/hr, and a conventional motor that is louder and thirstier than a BLDC. Take it if the kitchen is a normal size, the budget matters, and you would rather have the model thousands of Indian kitchens already run. Cost to own is the same shape as the Coral - power, a collector wipe, a duct if you vent out - just a little higher on power."
+      }
+     ]
     },
     {
      "slug": "gas-hobs",
