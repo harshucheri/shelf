@@ -11,8 +11,49 @@
      "slug": "flagships",
      "name": "Flagships",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The iPhone 15 is rated 4.6 from 250,765 ratings on Flipkart, and the iPhone 17 4.6 from 54,247. Both are the real answers in this branch; each is waiting on a clean white-ground frame of the exact model and a price read on the day the card goes up."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/phone-iphone15-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Screen",
+         "v": "6.1-inch OLED, 60 Hz"
+        },
+        {
+         "k": "Camera",
+         "v": "48 MP main, 12 MP ultrawide"
+        },
+        {
+         "k": "Chip",
+         "v": "A16 Bionic"
+        },
+        {
+         "k": "Port",
+         "v": "USB-C"
+        },
+        {
+         "k": "Storage",
+         "v": "128 GB"
+        }
+       ],
+       "brand": "Apple",
+       "name": "iPhone 15, 128 GB",
+       "price": 69999,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 250765,
+       "url": "https://www.flipkart.com/apple-iphone-15-black-128-gb/p/itm3234701b0863a",
+       "image": "photos/p5/phone-iphone15-1.jpg",
+       "proof": "6.1-inch OLED, 48 MP main camera with a 2x sensor crop, 12 MP ultrawide, A16 Bionic, USB-C, 128 GB. Compared at Flipkart (4.6 from 250,765 ratings, Rs 69,999), with the frame from Croma's listing of the same 128 GB Black model. The rating count is for the 128 GB Black iPhone 15 on that listing, not an aggregate across variants.",
+       "what": "A 6.1-inch phone with the Dynamic Island, a 48 MP main camera, USB-C and Apple's A16 chip.",
+       "does": "The 48 MP sensor bins down to a 24 MP photo by default and gives a 2x crop that holds up as a real focal length, so two lenses cover three useful views. USB-C means the same cable as a laptop and an iPad, and the A16 will take iOS updates for five or six years, which is the honest reason to pay iPhone money: the phone is still current when a cheaper Android has stopped getting security patches. 4.6 from 250,765 ratings is the largest record of any phone in this branch.",
+       "beat": "Where it loses: the screen is 60 Hz in a market where a Rs 20,000 Android runs 120 Hz, so scrolling looks coarser than the price suggests; charging is slow at around 20 W with no charger in the box; and the 128 GB base fills fast if you shoot 4K video. Cost to own is the battery service around year three - the one predictable expense - against the best resale value in the business. It suits someone who wants one phone for five years; if the high-refresh screen matters, the Pro is the step up.",
+       "checked": "2026-12-28",
+       "mrp": 74900
+      }
+     ]
     },
     {
      "slug": "mid-range",
@@ -32,10 +73,11 @@
      "slug": "refurbished",
      "name": "Refurbished",
      "gate": "",
-     "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next."
+     "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
-   "blurb": "4 branches, none answered yet. Three have a model worth a card waiting on a clean frame."
+   "blurb": "4 branches, one answered. The flagship branch carries a pick; mid-range and budget have models waiting on frames."
   },
   {
    "slug": "laptops",
@@ -47,7 +89,8 @@
      "slug": "thin-and-light",
      "name": "Thin and light",
      "gate": "",
-     "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it."
+     "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "gaming",
@@ -60,13 +103,15 @@
      "slug": "business",
      "name": "Business",
      "gate": "",
-     "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record."
+     "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "refurbished",
      "name": "Refurbished",
      "gate": "",
-     "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind."
+     "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, none answered yet. The gaming branch has one ready; the rest state what the market has."
@@ -84,16 +129,16 @@
      "picks": [
       {
        "images": [
-        "photos/p5/tablet-ipad-9-1.jpg"
+        "photos/p5/ipad-10th-gen-1.jpg"
        ],
        "specs": [
         {
          "k": "Screen",
-         "v": "10.2-inch Retina, 2160x1620"
+         "v": "10.9 in"
         },
         {
          "k": "Chip",
-         "v": "A13 Bionic"
+         "v": "A14 Bionic"
         },
         {
          "k": "Storage",
@@ -101,26 +146,27 @@
         },
         {
          "k": "Port",
-         "v": "Lightning"
+         "v": "USB-C"
         },
         {
-         "k": "Pencil",
-         "v": "Apple Pencil (1st gen)"
+         "k": "Front camera",
+         "v": "12 MP, landscape edge"
         }
        ],
        "brand": "Apple",
-       "name": "iPad (9th generation), 64 GB, Wi-Fi",
-       "price": 32199,
+       "name": "iPad (10th generation), 64 GB, Wi-Fi",
+       "price": 28768,
        "store": "Flipkart",
        "rating": 4.6,
-       "ratings": 56728,
-       "url": "https://www.flipkart.com/apple-ipad-9th-gen-64-gb-rom-10-2-inch-wi-fi-only-a13-bionic-chip-space-grey/p/itmd7d2c4840fa04",
-       "image": "photos/p5/tablet-ipad-9-1.jpg",
-       "proof": "10.2-inch Retina at 2160x1620, A13 Bionic, 64 GB, Lightning port, 3.5 mm headphone jack, works with the first-generation Apple Pencil. Compared at Flipkart (4.6 from 56,728 ratings, Rs 32,199).",
-       "what": "A 10.2-inch tablet with Apple's A13 chip, a Lightning port, a headphone jack and support for the first-generation Apple Pencil.",
-       "does": "It is the cheapest way into an iPad that still gets years of updates, and the things that make an iPad useful are all here: the app library, a screen that stays readable in daylight, battery that lasts a week of evenings, and resale value that holds. For reading, notes, video and schoolwork it does the same job as a tablet costing twice as much, and 4.6 from 56,728 ratings is the largest record in the tablet branch.",
-       "beat": "Where it loses: the design is from 2021 - Lightning instead of USB-C, so you carry a second cable; the screen is not laminated, so there is a visible gap under the glass and the Pencil taps louder than it should; and the A13 will not run the newer on-device Apple Intelligence features. 64 GB fills fast if you keep video offline, so budget for iCloud or buy the 256 GB. Cost to own is low: no consumable, and an iPad of this generation typically holds most of its value for three years. It suits reading, notes, streaming and a first tablet for a child; if you want to draw seriously or use it as a laptop, the Air or a USB-C model is the step up.",
-       "checked": "2026-12-28"
+       "ratings": 18498,
+       "url": "https://www.flipkart.com/apple-ipad-10th-gen-64-gb-rom-10-9-inch-wi-fi-only-gaming-a14-bionic-chip-pink/p/itmaf20456d05879",
+       "image": "photos/p5/ipad-10th-gen-1.jpg",
+       "proof": "Flipkart listing: 10.9-inch, A14 Bionic, 64 GB, USB-C, 4.6 from 18,498 ratings at Rs 28,768. The 9th generation that used to be the value pick reads Rs 42,990 on its own Flipkart listing today (4.6 from 56,728), which is why it is no longer the pick here. The rating count is for the 10.9-inch 64 GB Wi-Fi iPad in pink on that listing, not an aggregate across variants.",
+       "what": "A 10.9-inch iPad with the A14 chip, USB-C instead of Lightning, the newer flat-edge body and the front camera moved to the long edge so a video call frames you properly.",
+       "does": "For reading, notes, streaming and calls it is the iPad to buy: a bigger screen than the 9th generation, the modern flat design, USB-C so the same cable charges it as your laptop and phone, and the landscape front camera that puts you in the middle of the frame instead of off to one side. 64 GB is plenty if the work lives in the cloud and the films are streamed; it is not enough if you keep a photo library or a stack of downloads on the device. Battery still runs a couple of days of light use between charges.",
+       "beat": "Where it loses: it takes the USB-C Apple Pencil, and the first-generation Pencil only through an adapter, so anyone sketching seriously should look at the Air. The screen is not laminated, so it reflects more than the Air's and the Pencil sits a fraction above the glass. 64 GB is the real limit. The price is the story though: the 9th generation, the old cheap way in, now lists at Rs 42,990 on Flipkart - more than this newer, better tablet - so there is no case for buying it. It suits a household tablet, a student reading and typing on a keyboard case, or a second screen for a laptop.",
+       "checked": "2026-12-28",
+       "mrp": 34900
       }
      ]
     },
@@ -135,7 +181,8 @@
      "slug": "with-keyboard",
      "name": "With keyboard",
      "gate": "",
-     "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own."
+     "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "3 branches, one answered. The iPad carries a pick; the Android tablet is waiting on a frame of the exact configuration."
@@ -150,13 +197,15 @@
      "slug": "oled",
      "name": "OLED",
      "gate": "",
-     "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up."
+     "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "qled",
      "name": "QLED",
      "gate": "",
-     "empty": "The QLED sets that sell are 4.2 from 21,256 (a T6D 43-inch) and 4.1 from 25,441 (a 75-inch X Pro). Neither is a panel I would spend my own money on."
+     "empty": "The QLED sets that sell are 4.2 from 21,256 (a T6D 43-inch) and 4.1 from 25,441 (a 75-inch X Pro). Neither is a panel I would spend my own money on.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "led",
@@ -169,7 +218,8 @@
      "slug": "projectors",
      "name": "Projectors",
      "gate": "",
-     "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place."
+     "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "4 branches, none answered yet. The LED branch has one ready; OLED and projectors have nothing."
@@ -184,14 +234,52 @@
      "slug": "mirrorless",
      "name": "Mirrorless",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Canon EOS R50 is rated 4.6 from 1,411 ratings, the Sony A6600 4.6 from 1,381 and the Sony A6400 4.6 from 1,314. The R50 is the one worth a card for a first camera; it is waiting on a clean frame and a price read."
+     "picks": [
+      {
+       "images": [
+        "photos/p5/cam-canon-r50-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sensor",
+         "v": "24.2 MP APS-C"
+        },
+        {
+         "k": "Kit lens",
+         "v": "RF-S 18-45mm f/4.5-6.3"
+        },
+        {
+         "k": "Video",
+         "v": "4K30, 1080p60"
+        },
+        {
+         "k": "Weight",
+         "v": "375 g body"
+        }
+       ],
+       "brand": "Canon",
+       "name": "EOS R50 with RF-S 18-45mm kit lens",
+       "price": 67990,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 1411,
+       "url": "https://www.flipkart.com/canon-eos-r50-mirrorless-camera-body-rf-s-18-45-mm-f-4-5-6-3-stm/p/itmfdd16b16cfce4",
+       "image": "photos/p5/cam-canon-r50-1.jpg",
+       "proof": "24.2 MP APS-C sensor, RF-S 18-45mm f/4.5-6.3 kit lens, 4K30 video, dual-pixel autofocus with subject detection, 375 g body. Compared at Flipkart (4.6 from 1,411 ratings, Rs 67,990), with the frame from Croma's listing of the same body-and-kit-lens combination. The rating count is for the R50 body with the RF-S 18-45 mm kit lens on that listing, not an aggregate across variants.",
+       "what": "A 24.2 MP APS-C mirrorless camera with the RF-S 18-45mm kit lens, 4K video and Canon's subject-detecting autofocus.",
+       "does": "The autofocus is the reason it is the right first camera: it finds an eye, a face, an animal or a vehicle and holds it while you recompose, which is the thing that used to take a beginner a year to learn. The body is 375 g, so it goes in a bag where a DSLR stays at home, and the kit lens covers wide to a short portrait. 4.6 from 1,411 ratings is the best record of any interchangeable-lens camera here.",
+       "beat": "Where it loses: the kit lens is slow at f/4.5-6.3, so indoors you will want a prime or a flash; there is no in-body stabilisation, only the lens's; the battery is good for roughly 300 shots, so a spare is part of the kit; and Canon's RF-S lens range is thinner and dearer than Sony's E-mount. Cost to own is the second lens rather than the body - budget for the 50mm f/1.8 as the first addition. It suits travel, family and a first serious camera; if you want stabilisation in the body and a deep second-hand lens market, the Sony A6600 is the step up.",
+       "checked": "2026-12-28",
+       "mrp": 75995
+      }
+     ]
     },
     {
      "slug": "dslr",
      "name": "DSLR",
      "gate": "",
-     "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back."
+     "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "action",
@@ -228,11 +316,52 @@
        "ratings": 2261,
        "url": "https://www.flipkart.com/gopro-hero-10-waterproof-front-lcd-touch-rear-screens-5-3k60-ultra-hd-video-1080p-live-streaming-webcam-stabilization-sports-action-camera/p/itm5f1f138a6cc3e",
        "image": "photos/p5/cam-gopro-hero10-1.jpg",
-       "proof": "5.3K60 and 4K120 video, 23 MP photos, HyperSmooth 4.0, waterproof to 10 m without a housing, front and rear screens. Compared at Flipkart (4.3 from 2,261 ratings, Rs 14,990), with the frame from Croma's listing of the same HERO10 Black.",
+       "proof": "5.3K60 and 4K120 video, 23 MP photos, HyperSmooth 4.0, waterproof to 10 m without a housing, front and rear screens. Compared at Flipkart (4.3 from 2,261 ratings, Rs 14,990), with the frame from Croma's listing of the same HERO10 Black. The rating count is for the HERO10 Black on that listing, not an aggregate across variants.",
        "what": "A palm-sized action camera with a front screen, 5.3K video, HyperSmooth stabilisation and a body that is waterproof to ten metres without a case.",
        "does": "It is the camera you strap to something and forget about: the stabilisation is good enough that handheld footage from a bicycle or a helmet looks like it came off a gimbal, the front screen lets you frame yourself for a talk-to-camera clip, and it survives being dropped in a pool without a housing. 4.3 from 2,261 ratings at Rs 14,990 is the value point in this branch - the HERO12 does the same job for Rs 27,990.",
        "beat": "Where it loses: battery life is about an hour at 4K, so two spare cells are part of the cost rather than an accessory; low light is poor next to a phone, and the lens is fixed unless you buy the Max Lens Mod. Cost to own is the mounts and batteries - budget two to three thousand rupees on top of the camera. It suits riding, swimming, travel and anything where a phone would get wet or broken; if you shoot mostly in daylight and want the newer sensor and HDR, the HERO12 is the step up.",
        "checked": "2026-12-28"
+      },
+      {
+       "images": [
+        "photos/p5/action-dji-osmo4-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sensor",
+         "v": "1/1.3 in CMOS"
+        },
+        {
+         "k": "Lens",
+         "v": "155 deg, f/2.8"
+        },
+        {
+         "k": "Video",
+         "v": "4K up to 120 fps, 1080p up to 240 fps"
+        },
+        {
+         "k": "Waterproof",
+         "v": "18 m without a case"
+        },
+        {
+         "k": "Weight",
+         "v": "145 g"
+        }
+       ],
+       "brand": "DJI",
+       "name": "Osmo Action 4, standard combo",
+       "price": 24990,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 2409,
+       "url": "https://www.flipkart.com/dji-osmo-action-4-standard-combo-sports-camera/p/itmc32cd2451d693",
+       "image": "photos/p5/action-dji-osmo4-1.jpg",
+       "proof": "Specs from DJI's own Osmo Action 4 spec page: 1/1.3-inch CMOS, 155-degree f/2.8 lens, 4K 16:9 to 120 fps and 1080p to 240 fps, 18 m waterproof without the case (IP68), 145 g, RockSteady 3.0, three microphones. Compared at Flipkart: 4.6 from 2,409 ratings at Rs 24,990, MRP Rs 44,990. The rating count is for the Action 4 standard combo on that listing, not an aggregate across variants.",
+       "what": "A small action camera with a 1/1.3-inch sensor, a 155-degree lens, 4K at up to 120 frames a second, waterproof to 18 metres without a case, and a magnetic mount that snaps off the helmet in one twist.",
+       "does": "The sensor is the reason it exists. 1/1.3 inch is far bigger than what the cheaper action cameras use, so a dim room, a night ride or a shaded trail comes back usable instead of grainy, and the 155-degree view takes in more of the road or the cockpit than the narrower lenses give you. It films 4K at 120 fps and 1080p at 240 for slow motion, stabilises well enough to run with, and three microphones keep wind noise from drowning the sound. Both the front and rear screens work as a viewfinder, and the magnetic quick-release is the quiet win - off the mount and into a pocket without a screw thread.",
+       "beat": "Where it loses: Rs 24,990 against the HERO10's Rs 14,990 is a big premium for a camera most people use a few times a year, and GoPro's mount and accessory ecosystem is deeper. Battery life is the weak point, especially in cold weather, and 4K at 120 fps fills a card fast. Nothing here is serviceable beyond swapping batteries, which are the running cost. It suits someone who shoots at night, in water or on a bike and will use the bigger sensor; the HERO10 stays the value pick for occasional use.",
+       "checked": "2026-12-28",
+       "mrp": 44990
       }
      ]
     },
@@ -240,10 +369,11 @@
      "slug": "lenses",
      "name": "Lenses",
      "gate": "",
-     "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on."
+     "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
-   "blurb": "4 branches, one answered. The action camera carries a pick; mirrorless has a model waiting on its frame."
+   "blurb": "4 branches, two answered. Mirrorless and action both carry a pick."
   },
   {
    "slug": "wearables",
@@ -255,19 +385,22 @@
      "slug": "smartwatches",
      "name": "Smartwatches",
      "gate": "",
-     "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on."
+     "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
      "gate": "",
-     "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card."
+     "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "rings",
      "name": "Rings",
      "gate": "",
-     "empty": "Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196. Nothing in the branch has earned a place."
+     "empty": "Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196. Nothing in the branch has earned a place.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
    "blurb": "3 branches, none answered yet. This is the weakest corner of electronics."
@@ -282,19 +415,22 @@
      "slug": "earbuds",
      "name": "Earbuds",
      "gate": "",
-     "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card."
+     "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "headphones",
      "name": "Headphones",
      "gate": "",
-     "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place."
+     "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "speakers",
      "name": "Speakers",
      "gate": "",
-     "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card."
+     "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "soundbars",
@@ -310,47 +446,30 @@
    "slug": "chargers-and-cables",
    "name": "Chargers and cables",
    "kind": "mainstream",
-   "gate": "Power that goes in at the rate your device can take, without cooking either end.",
+   "gate": "Power that goes in at the rate your device can take, without cooking either end. Chargers, cables, wireless pads and power banks share one answer, so they share one branch.",
    "branches": [
     {
-     "slug": "gan-chargers",
-     "name": "GaN chargers",
+     "slug": "charging",
+     "name": "Charging",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "Samsung's 25 W GaN charger is rated 4.4 from 196,806 ratings, the 45 W 4.4 from 7,385 and the 60 W 4.4 from 1,277. The 45 W is the one that covers a phone and a laptop; all three are waiting on clean frames and prices."
-    },
-    {
-     "slug": "fast-charge-cables",
-     "name": "Fast-charge cables",
-     "gate": "",
-     "empty": "The cables that sell are 4.2 from 81,101 (a boAt 65 W A-to-C) and 4.2 from 76,079. At that rating they are commodity cables, and a cable is the one thing where the record tells you least."
-    },
-    {
-     "slug": "wireless",
-     "name": "Wireless",
-     "gate": "",
-     "empty": "Wireless chargers barely register: the listings in the branch carry 163 to 460 ratings. Nothing here has earned a place."
-    },
-    {
-     "slug": "power-banks",
-     "name": "Power banks",
-     "gate": "",
-     "empty": "Power banks are 4.1 from 269,292 and 4.1 from 51,967 ratings. A 4.1 from a quarter of a million buyers is a product people tolerate, not one they recommend."
+     "emptyHead": "Nothing worth a card yet",
+     "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done."
     }
    ],
-   "blurb": "4 branches, none answered yet. The GaN branch has one ready."
+   "blurb": "Chargers, cables, wireless pads and power banks have one answer between them, so they share one branch and one paragraph."
   },
   {
    "slug": "storage",
    "name": "Storage",
    "kind": "mainstream",
-   "gate": "Speed you will feel on big files, and a warranty long enough to trust the data to.",
+   "gate": "Speed you will feel on big files, and a warranty long enough to trust the data to. Memory cards are the exception: buy the speed class the camera needs, UHS-I V30 for 4K, from SanDisk, Samsung or Lexar, and ignore the capacity claims on an unbranded card.",
    "branches": [
     {
      "slug": "portable-ssd",
      "name": "Portable SSD",
      "gate": "",
-     "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back."
+     "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.",
+     "emptyHead": "Nothing worth a card yet"
     },
     {
      "slug": "hard-drives",
@@ -359,57 +478,48 @@
      "picks": [
       {
        "images": [
-        "photos/p5/hdd-wd-elements-1.jpg",
-        "photos/p5/hdd-wd-elements-2.jpg"
+        "photos/p5/hdd-seagate-expansion-2tb-1.jpg"
        ],
        "specs": [
         {
          "k": "Capacity",
-         "v": "1.5 TB"
+         "v": "2 TB"
         },
         {
-         "k": "Interface",
-         "v": "USB 3.0"
+         "k": "Type",
+         "v": "Portable external hard drive"
         },
         {
-         "k": "Size",
-         "v": "2.5-inch, bus powered"
-        },
-        {
-         "k": "Software",
-         "v": "None needed"
+         "k": "Included",
+         "v": "3 years data recovery service"
         }
        ],
-       "brand": "WD",
-       "name": "Elements 1.5 TB portable hard drive",
-       "price": 7899,
+       "brand": "Seagate",
+       "name": "Expansion Portable 2 TB",
+       "price": 11999,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 99550,
-       "url": "https://www.flipkart.com/wd-elements-1-5-tb-external-hard-disk-drive-hdd-5-gb-s-usb-3-0-cable-compatible-windows-wired/p/itmfcyh2wheuvhbk",
-       "image": "photos/p5/hdd-wd-elements-1.jpg",
-       "proof": "1.5 TB, USB 3.0, 2.5-inch bus-powered drive, no software to install. Compared at Flipkart (4.4 from 99,550 ratings, Rs 7,899); the 4 TB sits at Rs 19,000 on the same record. The frames are WD's own product shots of the Elements shell, which Flipkart uses across the capacities on this listing.",
-       "what": "A 1.5 TB USB 3.0 portable hard drive in a plain black shell, powered from the cable and needing no software to appear on a Windows or Mac machine.",
-       "does": "It is the drive to buy when the job is bulk storage rather than speed: plug it in, it mounts, you copy the photo library and the backups and put it in a drawer. 4.4 from 99,550 ratings is the largest record of any storage product in this group, and the same record carries across the Elements capacities, which is what a commodity drive looks like when it is done properly.",
-       "beat": "Where it loses: it is a spinning disk, so it writes at roughly a tenth of an SSD and it does not forgive being knocked while it is working - a drop on a hard floor can end it. It also has no hardware encryption, unlike WD's My Passport, so if the drive leaves the house with client data on it, pay the extra for that. Cost to own is nil beyond the purchase until the drive dies, and five years of desk life is normal. It suits backups, media libraries and moving big folders; if you edit video off the drive, buy the SSD instead.",
-       "checked": "2026-12-28"
+       "ratings": 11900,
+       "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843",
+       "image": "photos/p5/hdd-seagate-expansion-2tb-1.jpg",
+       "proof": "Flipkart listing title carries 2 TB and the bundled three years of data recovery; on the listing that carries the price it reads 4.4 from 11,900 ratings at Rs 11,999, MRP Rs 22,999. The cheaper WD Elements 1.5 TB reads 4.4 from 838 ratings at Rs 8,667 on its own listing today. The rating count is for the 2 TB Expansion drive on that listing, not an aggregate across variants.",
+       "what": "A 2 TB portable hard drive in a ribbed plastic shell that runs off the USB port, with three years of Seagate's data recovery service bundled.",
+       "does": "It buys capacity. Two terabytes against the WD Elements' 1.5, for about half again the money, and if the job is moving a photo library or a game install folder that has outgrown a laptop, the extra 500 GB is the whole point. The recovery service is worth having on a drive that ends up holding the only copy of something: Seagate will attempt a clean-room recovery for three years, which most drives at this price do not offer. Plug it in, drag the folder across, unplug it - no software needed on Windows, and it mounts read-only on a Mac until you install their driver.",
+       "beat": "Where it loses: Rs 11,999 is a lot for spinning storage, and the cheaper WD Elements 1.5 TB at Rs 8,667 is the better buy per terabyte if 1.5 TB is enough - though that listing carries 838 owner reviews, so there is less to go on. Both are mechanical drives: slow next to an SSD, neither belongs in a bag that gets thrown around, and a large copy is an overnight job rather than a coffee break. The plastic shell is plain and it runs warm under a long transfer. It suits a desk-drawer archive, a console library or a backup that stays put; it is not the drive to edit video from.",
+       "checked": "2026-12-28",
+       "mrp": 22999
       }
      ]
-    },
-    {
-     "slug": "memory-cards",
-     "name": "Memory cards",
-     "gate": "",
-     "empty": "The one memory card with a record is an HP MX310 128 GB at 4.2 from 17,867; everything behind it is 3.4 to 3.5 from a few thousand. Nothing here has earned a place."
     },
     {
      "slug": "nas",
      "name": "NAS",
      "gate": "",
-     "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend."
+     "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.",
+     "emptyHead": "Nothing worth a card yet"
     }
    ],
-   "blurb": "4 branches, one answered. The hard drive branch carries a pick; a true portable SSD did not appear in the listings."
+   "blurb": "Drives are a real decision. Memory cards are not: buy the speed class the camera needs - UHS-I V30 for 4K video - from SanDisk, Samsung or Lexar, and ignore the capacity claims on an unbranded card."
   }
  ]
 }
