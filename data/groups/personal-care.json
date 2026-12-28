@@ -712,12 +712,152 @@
     {
      "slug": "vitamin-c-serum",
      "name": "Vitamin C serum",
-     "gate": "A stable vitamin C at a strength that brightens without stinging."
+     "gate": "A stable vitamin C at a strength that brightens without stinging.",
+     "picks": [
+      {
+       "brand": "Plum",
+       "name": "15% Vitamin C Face Serum, 20 ml",
+       "price": 402,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 58744,
+       "url": "https://www.flipkart.com/plum-15-vitamin-c-face-serum-glowing-skin-brightening-dark-spot-treatment/p/itm34e765a57dd76",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "20 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 2,010"
+        },
+        {
+         "k": "Stated active",
+         "v": "15% vitamin C"
+        },
+        {
+         "k": "Also sold",
+         "v": "10 ml and 30 ml"
+        }
+       ],
+       "proof": "4.2 from 58,744 ratings on the Flipkart listing that carries the 402 price for 20 ml",
+       "what": "A 20 ml dropper bottle of the highest-strength vitamin C serum on this shelf, sold on glow, brightness and dark spots. Two months of nightly use at four or five drops.",
+       "does": "Vitamin C is the one active here with a job you can see: it fades the mark a pimple leaves and evens out the tone a Delhi summer and a Delhi winter both make worse. At 15% it is the strongest dose in the branch, and the 58,744 ratings behind it are the second-largest base on the shelf.",
+       "beat": "It wins on strength and on evidence: 15% against the 10% the other two carry, 58,744 ratings, and 2,010 rupees per 100 ml, which is the cheapest per millilitre of the three despite the higher percentage. Where it loses is in what the label does not say. The listing names a percentage and not the form of the vitamin C, and that is the thing that decides whether a serum works: L-ascorbic acid at a low pH is the one with the trials behind it and it stings and oxidises, while a derivative is gentler and slower. A serum that will not name its form is asking you to trust the number. Suits someone chasing marks and tone who will use it every night and keep the bottle in a drawer, not on a sunny shelf.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Chemist at Play",
+       "name": "10% Vitamin C Face Serum, 30 ml",
+       "price": 569,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 10526,
+       "url": "https://www.flipkart.com/chemist-play-10-vitamin-c-serum-face-women-men-brightens-gives-glow/p/itmba6ecb7bc31b1",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "30 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 1,897"
+        },
+        {
+         "k": "Stated active",
+         "v": "10% vitamin C"
+        }
+       ],
+       "proof": "4.2 from 10,526 ratings on the Flipkart listing that carries the 569 price for 30 ml",
+       "what": "A 30 ml bottle at 10%, the middle strength here, in the largest bottle of the three: three months of nightly use rather than two.",
+       "does": "It does the same job as the Plum at a lower dose, which for a first vitamin C serum is the sensible place to start, and the 30 ml bottle makes it the cheapest per millilitre of the three at 1,897 rupees per 100 ml.",
+       "beat": "It wins on cost per millilitre and on bottle size, and a 10% is the dose most people should begin at. Where it loses is evidence: 10,526 ratings against 58,744, and the same silence on which form of vitamin C it uses. Suits a first serum, or someone whose skin stung under a 15%.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "niacinamide-serum",
      "name": "Niacinamide serum",
-     "gate": "Oil control and barrier repair in one bottle."
+     "gate": "Oil control and barrier repair in one bottle.",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "10% Niacinamide with Zinc Face Serum, 20 ml",
+       "price": 426,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 103728,
+       "url": "https://www.flipkart.com/minimalist-10-niacinamide-zinc-face-serum-men-women-skincare-oily-acne-prone-skin-open-pores-blemishes/p/itm6abaf91c3a47e",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "20 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 2,130"
+        },
+        {
+         "k": "Stated actives",
+         "v": "10% niacinamide, zinc"
+        },
+        {
+         "k": "Also sold",
+         "v": "10 ml, 30 ml, 60 ml"
+        }
+       ],
+       "proof": "4.2 from 1,03,728 ratings on the Flipkart listing that carries the 426 price for 20 ml",
+       "what": "A 20 ml bottle of 10% niacinamide with zinc, the pair that cuts oil and calms the redness a spot leaves behind. This is the one serum on the shelf with an owner base in six figures.",
+       "does": "Niacinamide at 10% is a real dose for sebum and for the dark mark left after a spot, and zinc is there to take the shine off by morning. It layers under a sunscreen without pilling, which is more than most serums manage.",
+       "beat": "It wins on evidence by a distance: 1,03,728 ratings, nearly twice the Plum, on a formula whose two actives are printed on the front. Where it loses is that 10% niacinamide is a strong dose and stings on skin that is already irritated, the bottle is small at 20 ml for 426 rupees, and the zinc makes it chalky on a dry cheek. Suits oily, acne-prone skin and anyone fighting marks rather than tone; a first-time niacinamide user should start with the 5%.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      },
+      {
+       "brand": "Chemist at Play",
+       "name": "Clarifying Serum with 10% Niacinamide, 10 ml",
+       "price": 249,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 1097,
+       "url": "https://www.flipkart.com/chemist-play-clarifying-serum-10-niacinamide-treats-hyperpigmentation-minimizes-pore/p/itm3625b40fc071c",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "10 ml"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 2,490"
+        },
+        {
+         "k": "Stated active",
+         "v": "10% niacinamide"
+        },
+        {
+         "k": "Also sold",
+         "v": "30 ml"
+        }
+       ],
+       "proof": "4.2 from 1,097 ratings on the Flipkart listing that carries the 249 price for 10 ml",
+       "what": "A 10 ml bottle, the smallest and cheapest way to try 10% niacinamide: a month of use for 249 rupees.",
+       "does": "The same active as the Minimalist at the same percentage, without the zinc, so it suits skin that found the zinc chalky or drying.",
+       "beat": "It wins on the entry price and on leaving the zinc out. Where it loses on every other count: 1,097 ratings against 1,03,728, 2,490 rupees per 100 ml against 2,130, and a 10 ml bottle that is gone in a month. Suits someone who wants to test whether niacinamide suits them before buying a full bottle.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart"
+      }
+     ]
     },
     {
      "slug": "sunscreen-oily-skin",
