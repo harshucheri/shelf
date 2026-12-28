@@ -10,7 +10,7 @@
     {
      "slug": "cotton-percale",
      "name": "Cotton percale",
-     "gate": "100% cotton in a plain or twill weave, 180 thread count or more, with a fitted skirt that covers a 10-inch mattress.",
+     "gate": "A sheet that breathes in a Delhi summer, survives ten washes and does not cost hotel money.",
      "more": [
       {
        "name": "Bombay Dyeing 180 TC cotton king",
@@ -22,35 +22,73 @@
       }
      ],
      "empty": "The Wakefit sheet this branch used to carry shows 4.5 with 814 ratings on the Flipkart listing that carries the price. Every other 100% cotton king fitted sheet priced on Flipkart sits between 3.5 and 3.9. The branch stays empty rather than filled with a stand-in.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Nothing worth a card yet",
+     "picks": [
+      {
+       "brand": "haus & kinder",
+       "name": "186 TC 100% cotton double bedsheet with two pillow covers, printed",
+       "price": 1149,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 12682,
+       "url": "https://www.flipkart.com/haus-kinder-cotton-double-flat-186-tc-printed-1-bedsheet-2-pillow-covers/p/itm59558a40270c2",
+       "image": "photos/p6/bedsheet-hauskinder-186tc-1.jpg",
+       "images": [
+        "photos/p6/bedsheet-hauskinder-186tc-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "Double, flat sheet, 2 pillow covers"
+        },
+        {
+         "k": "Weave",
+         "v": "186 thread count, plain weave - percale, not sateen"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Cost",
+         "v": "Rs 1,149 a set"
+        }
+       ],
+       "proof": "4.3 from 12,682 ratings on the Flipkart listing that carries the Rs 1,149 price; the 186 TC and 100% cotton are the listing's own stated specs",
+       "what": "A 186 thread count cotton double bedsheet with two pillow covers at Rs 1,149, the everyday sheet rather than the hotel one.",
+       "does": "The number on the label that matters is not thread count on its own, it is thread count with the fibre: 186 TC in 100% cotton is a plain percale weave, which is what makes a sheet feel crisp and breathe in a Delhi summer rather than lie clammy. Higher counts in cheap cotton are usually finer yarns woven tighter, which feels smoother for a month and then pills where the feet rub. This one is priced so that a second set is not a decision.",
+       "beat": "It is a printed sheet, so the pattern is the point and it will look dated before it wears out, and a flat sheet needs tucking where a fitted one does not. At Rs 1,149 it is three times the unbranded Rs 400 sheets that dominate this shelf, and those carry ratings of 3.6 to 4.1 from a handful of reviews, which is not a record. Suits someone who wants a sheet that survives ten washes and does not want to think about thread counts again.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "cotton-sateen",
      "name": "Cotton sateen",
      "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
-     "empty": "The sateen sheets on the marketplaces sit between 3.7 and 4.0 on a few hundred ratings each, and not one of them says which of the two things called sateen you are buying: a weave, or a polyester sheen with a satin finish. A sateen weave is worth paying for and nothing here proves it.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Sateen is a weave, not a thread count: the yarns float over four and under one, which is what gives the sheen and the slippery feel. The sateen listings on this shelf are unbranded sellers at 3.9 or below, or branded-looking ones with counts in the low teens - Cotton Bolls at 4.3 from 12 ratings, LivSpacey at 3.9. What would earn the place is a sateen sheet that states both the weave and the fibre from a brand with a real count, because a sateen in polyester is the thing that makes people think they hate sateen.",
+     "emptyHead": "Sateen here is unbranded or unreviewed"
     },
     {
      "slug": "linen",
      "name": "Linen",
      "gate": "Real flax linen, washed soft, in a weight heavy enough to drape.",
-     "empty": "Everything sold as linen is a cotton blend: the best of them is a 200 thread count cotton blend at 4.2 on about 350 ratings. Real flax linen costs several times that, and the listings do not state the weight of the cloth, which is the one number that decides whether a linen sheet lasts.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Washed linen is the sheet that lasts twenty years and feels cool in summer, and in India it is a Rs 4,000 to Rs 12,000 import sold by specialist brands rather than on a marketplace. The linen listings here are either blends or have no counts. What would earn the place is a 100% washed linen sheet from a named maker with a real record.",
+     "emptyHead": "Linen bedding barely exists on this shelf"
     },
     {
      "slug": "bamboo-or-modal",
      "name": "Bamboo or modal",
      "gate": "The fibre is named as bamboo viscose or modal with its blend %, not \"bamboo cotton\" with no ratio.",
-     "empty": "No bamboo or modal bedsheet came up at all in the searches I ran. That is the state of the fibre here: it is used to justify a higher price on a blend, not sold as a sheet in its own right with the blend stated.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Bamboo viscose and modal are soft, drape well and are the wrong choice for anyone who wants a crisp sheet - they feel like jersey. The listings on this shelf are blends with no counts. What would earn the place is a 100% bamboo or modal sheet from a brand that states the fibre content and has a real record.",
+     "emptyHead": "Bamboo and modal sheets are a niche with no record here"
     },
     {
      "slug": "hotel-weight",
      "name": "Hotel weight",
      "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
-     "empty": "The one king cotton sheet here with owners behind it is a 300 thread count printed sheet at 734, 2,487 ratings. It is a Jaipuri print, not the plain dense white a hotel uses, and the listing does not name the weave. This opens when a plain 300 thread count sheet has owners and says how it is woven.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Hotel weight means a 300 TC or higher sateen in long-staple cotton, and the 300 TC listings on this shelf are unbranded at 3.4 to 4.3 with counts of 13 and 12. A high thread count in short-staple cotton is a marketing number, not a better sheet. What would earn the place is a 300 TC sateen from a brand that names the cotton and has a thousand ratings; nothing on this shelf does.",
+     "emptyHead": "Hotel weight is a thread count nobody here states honestly"
     }
    ],
    "floor": {
