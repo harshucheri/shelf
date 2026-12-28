@@ -405,6 +405,74 @@
    "blurb": "2 of 4 branches answered. Each branch states what gets in."
   },
   {
+   "slug": "mattress-toppers",
+   "name": "Mattress toppers",
+   "kind": "mainstream",
+   "gate": "A topper that changes how the mattress under you feels, stays put through the night, and comes from a maker who says what the foam is.",
+   "blurb": "A layer that changes how the mattress under you feels, when the mattress itself is still sound.",
+   "branches": [
+    {
+     "slug": "memory-foam",
+     "name": "Memory foam",
+     "gate": "Adaptive memory foam over a support layer, with a base that grips and a cover you can wash.",
+     "picks": [
+      {
+       "images": [
+        "photos/p6/topper-duroflex-memoryfoam.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Build",
+         "v": "2 inch adaptive memory foam"
+        },
+        {
+         "k": "Base",
+         "v": "Anti-skid fabric with corner straps"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year, conditional"
+        },
+        {
+         "k": "Sizes",
+         "v": "Queen 78 x 60, King 78 x 72 inch"
+        }
+       ],
+       "brand": "Duroflex",
+       "name": "Memory Foam Topper",
+       "price": 6749,
+       "store": "Amazon",
+       "rating": 4.2,
+       "ratings": 1021,
+       "url": "https://www.amazon.in/Duroflex-Mattress-Premium-Adaptive-Anti-Skid/dp/B0HLKTWPJC",
+       "image": "photos/p6/topper-duroflex-memoryfoam.jpg",
+       "proof": "2-inch adaptive memory foam in a knitted cover, anti-skid base and corner straps, 1-year conditional warranty",
+       "what": "A 2-inch memory-foam topper in a knitted cover: an adaptive memory-foam layer over support foam, with an anti-skid base fabric and corner straps that hold it round the mattress.",
+       "does": "It softens a mattress that is too firm without replacing it, which is the only job a topper has. The anti-skid base and the straps are the part that matters night after night, because a topper that slides is worse than none. It will not rescue a mattress that has sagged or a spring that has gone; nothing laid on top will.",
+       "beat": "Duroflex sells the queen on its own site at the same 6,749, so the marketplace price is not a markup. The warranty is one year and conditional, which is short and tells you what Duroflex expects of a foam topper's life: the foam is the part that packs down, and two inches is a comfort layer, not a repair. It is made in India and finished in grey with a knit top that wipes clean.",
+       "checked": "2026-12-28",
+       "evidenceNote": "The rating count is the Amazon listing's across both its sizes, and the card says so on the rating line. Duroflex's own store price for the queen is the same 6,749. The photograph is Duroflex's own product shot of this topper on a Duroflex mattress; the maker's name reads on the mattress badge and the topper carries Duroflex's label card.",
+       "ratingsNote": "across sizes"
+      }
+     ]
+    },
+    {
+     "slug": "latex",
+     "name": "Latex",
+     "gate": "Natural latex in a topper, with the maker naming the latex and the cover.",
+     "empty": "The latex toppers on the marketplaces do not clear the bar: the best of them sits under four stars on a few hundred ratings, and a topper is the one place where a badly made layer shows up in a month.",
+     "emptyHead": "Nothing worth a card yet"
+    },
+    {
+     "slug": "fibre-and-quilted",
+     "name": "Fibre and quilted",
+     "gate": "A washable fibre or quilted topper for warmth and a softer surface, from a maker who states the filling.",
+     "empty": "Everything I found in this branch is poly fibre at four stars or under, and none of them says what the filling weighs, so there is nothing to argue from. A topper is a comfort layer you sleep on every night, so this one stays empty until a maker publishes the filling.",
+     "emptyHead": "Nothing worth a card yet"
+    }
+   ]
+  },
+  {
    "slug": "duvet-covers-and-quilts",
    "name": "Duvet covers and quilts",
    "kind": "mainstream",
