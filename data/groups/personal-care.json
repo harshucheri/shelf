@@ -1920,10 +1920,48 @@
        ],
        "proof": "4.4 from 6,318 ratings on the Flipkart listing that carries the 549 price for 300 ml",
        "what": "A 300 ml bottle built around 10% urea, which is a humectant that also softens the thickened outer layer of skin. It is the lotion for shins, elbows and forearms that go scaly in a Delhi winter rather than for a whole body every day.",
-       "does": "Urea at 10% is the one ingredient in this branch that does something a plain emollient cannot: it holds water and breaks down the hard keratin that makes flaky skin flake. The percentage is printed on the label, so the claim is checkable, and 4.4 across 6,318 ratings is the second-largest base here.",
-       "beat": "It wins on the active, not the price: 10% urea printed on the front against a honey-and-almond name on the Joy, and it is the card to take if the skin is actually rough rather than merely dry. Where it loses is cost: 183 rupees per 100 ml, nearly four times the Joy, and a 300 ml bottle is a month of daily full-body use, so it is about 6,600 rupees a year if you use it everywhere. The 48-hour claim is a lab figure, not a day in an Indian winter. Suits very dry or flaky skin, keratosis on the arms, and anyone whose heels and shins crack by January.",
+       "does": "Urea at 10% is the one ingredient in this branch that does something a plain emollient cannot: it holds water and breaks down the hard keratin that makes flaky skin flake. The percentage is printed on the label, so the claim is checkable, and 4.4 across 6,318 ratings is a smaller base than the Nivea below but a base on an active ingredient rather than on a scent.",
+       "beat": "It wins on the active, not the price: 10% urea printed on the front, where the Nivea below carries hyaluron and almond oil and no urea at all, so this is the card to take if the skin is actually rough rather than merely dry. Where it loses is cost: Rs 183 per 100 ml against Rs 90 for the Nivea, about double, and a 300 ml bottle is a month of daily full-body use, so it is about Rs 6,600 a year if you use it everywhere against about Rs 3,200 for the Nivea. The 48-hour claim is a lab figure, not a day in an Indian winter. Suits very dry or flaky skin, keratosis on the arms, and anyone whose heels and shins crack by January.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart"
+      },
+      {
+       "images": [
+        "photos/p2/bodylotion-nivea-bodymilk-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "400 ml pump bottle"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 90"
+        },
+        {
+         "k": "Stated",
+         "v": "Pure hyaluron, almond oil"
+        },
+        {
+         "k": "Skin",
+         "v": "Dry to very dry, per the label"
+        }
+       ],
+       "brand": "NIVEA",
+       "name": "Body Milk nourishing body lotion, 400 ml",
+       "price": 359,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 277031,
+       "url": "https://www.flipkart.com/nivea-body-milk-moisturizer-lotion-deep-moisture-serum-almond-oil-vitamin-e/p/itm3308a667d97d5?pid=MSCET7YRBGWGYYB2",
+       "image": "photos/p2/bodylotion-nivea-bodymilk-1.jpg",
+       "proof": "4.4 from 2,77,031 ratings on the Flipkart listing itself, Rs 359 for the 400 ml pump against a Rs 599 MRP, about Rs 90 per 100 ml",
+       "what": "A 400 ml pump bottle of everyday body lotion, the plain moisturiser half of this branch: hyaluron and almond oil, no urea, no acid, nothing that treats anything.",
+       "does": "It is the cheapest way to keep a whole body moisturised: Rs 90 per 100 ml against Rs 183 for the urea lotion above, so about Rs 3,200 a year at the same ten millilitres a day that makes the other one Rs 6,600. It also has the buyer record nothing else here has, 4.4 from 2,77,031 ratings, which is the number that makes a body lotion safe to buy blind, and the pump is easier to use one-handed after a shower than a flip-cap bottle.",
+       "beat": "Where it loses is that it does not treat anything. Urea at 10 per cent in the card above softens the hard keratin that makes shins and heels flake; hyaluron holds water in skin that is otherwise intact, which is a different job. If your skin is rough rather than dry, this is the wrong bottle and no amount of it will fix a cracked heel. It is also fragranced, which matters if you are layering it under a prescription cream or have had a reaction to a scented lotion before. Know the arithmetic before you compare the two prices: 400 ml at ten millilitres a day is forty days, so a year is nine bottles, not one.",
+       "checked": "2026-12-29",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "What is in it, from the maker's own pack shot and the Flipkart listing: 400 ml pump bottle, pure hyaluron and almond oil named on the label, dry to very dry skin on the label, and the listing's variant selector confirms 400 ml at Rs 90 per 100 ml, Rs 359 against an MRP of Rs 599. The brand is NIVEA, sold here through Flipkart. On independent evidence: no lab test of this lotion that I could find, so the card rests on the label and on the listing's buyer record, 4.4 from 2,77,031 ratings. The photograph is the maker's own pack shot from nivea.in, front of the bottle on white. Conclusion: it earns the second card in this branch as the cheap everyday moisturiser with the largest buyer base, and it is not good for rough or cracked skin, for anyone avoiding fragrance, or for anyone who wants one bottle to last a season."
       }
      ]
     },
