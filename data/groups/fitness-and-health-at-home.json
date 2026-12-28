@@ -141,8 +141,10 @@
        "rating": 4.3,
        "ratings": 1211,
        "url": "https://www.flipkart.com/boldfit-yoga-belt-women-men-stretching-strap-exercise-workout-mat-cotton/p/itm32207a82a2c93",
-       "image": "",
-       "images": [],
+       "image": "photos/p6/strap-boldfit-yoga-belt-1.jpg",
+       "images": [
+        "photos/p6/strap-boldfit-yoga-belt-1.jpg"
+       ],
        "specs": [
         {
          "k": "Length",
@@ -155,16 +157,12 @@
         {
          "k": "Cost",
          "v": "Rs 146, nothing to replace"
-        },
-        {
-         "k": "Photo",
-         "v": "None - every gallery frame is a sponsor board, a claim graphic or a model"
         }
        ],
-       "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price",
+       "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price; the pack shot is Boldfit's own, from boldfit.com",
        "what": "A nine-foot cotton strap with a metal loop at Rs 146, for reaching the parts of a stretch your hands cannot.",
        "does": "It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. It is the cheapest thing on this shelf that makes stretching possible rather than uncomfortable.",
-       "beat": "It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Its Flipkart gallery is all sponsor boards and claim graphics, so the card has no photo rather than a fake one. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.",
+       "beat": "It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.",
        "checked": "2026-12-29"
       }
      ]
