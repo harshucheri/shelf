@@ -798,8 +798,42 @@
      "slug": "duvet-covers",
      "name": "Duvet covers",
      "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
-     "empty": "A duvet cover is a cotton shell that has to match the duvet size and survive washing, and the listings here are unbranded at Rs 470 to Rs 660 with counts in the single digits - Amrange at 4.3 from 4 ratings is the best of them. What would earn the place is a 200 TC cotton cover from a brand with a real count, in the size of the duvet people actually own.",
-     "emptyHead": "Duvet covers here have no record"
+     "picks": [
+      {
+       "brand": "Love for White",
+       "name": "300 TC cotton duvet cover, ecru, queen, 200 x 225 cm",
+       "price": 3390,
+       "store": "Love for White",
+       "url": "https://loveforwhite.com/products/duvet-cover-300tc-luxury-ecru-light-beige",
+       "image": "photos/p6/duvet-loveforwhite-300-1.jpg",
+       "images": [
+        "photos/p6/duvet-loveforwhite-300-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "300 thread count, 100% fine cotton, printed on the maker's page"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single 150 x 225 cm, queen 200 x 225 cm, king 250 x 225 cm"
+        },
+        {
+         "k": "Colour",
+         "v": "Ecru, a light beige"
+        },
+        {
+         "k": "Price by size",
+         "v": "Rs 2,590 single, Rs 3,390 queen, Rs 3,790 king"
+        }
+       ],
+       "proof": "Price, the 300 thread count, the 100% fine cotton and all three sizes read on Love for White's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A 300 thread count cotton duvet cover from Love for White in ecru, sold by the maker at Rs 3,390 for a queen, 200 by 225 cm.",
+       "does": "A duvet cover is the washable shell that decides two things a duvet cannot: how the bed looks and how often you have to wash the duvet inside it. At 300 TC in fine cotton it is smooth enough to sleep against directly, which is what makes a cover worth buying over a second sheet, and the ecru is a neutral that does not fight a coloured room. The queen size, 200 by 225 cm, is cut to take a standard Indian queen duvet without bunching at the foot.",
+       "beat": "Where it loses: the page does not say whether it closes with ties, buttons or a flap, and that is the one detail that decides whether the duvet stays put inside it. The photographs show pillow covers that the description does not list as part of the set, so buy it expecting the cover only. At Rs 3,390 it costs as much as a decent sheet, and ecru shows a mark sooner than white does not. What no spec sheet settles, and the maker's page cannot tell you either: how the cotton feels after ten washes and whether the colour survives the tenth.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "quilts-and-comforters",
