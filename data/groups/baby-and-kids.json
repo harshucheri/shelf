@@ -29,12 +29,16 @@
     {
      "slug": "convertible",
      "name": "Convertible",
-     "gate": ""
+     "gate": "A seat certified to hold a child in a crash, rear-facing long enough, fitted correctly.",
+     "emptyHead": "No seat here is certified and reviewed enough to recommend",
+     "empty": "A convertible seat is the one purchase in this group where the wrong choice is not a wasted Rs 10,000 but a child held in a crash by a shell that was never tested to hold them. The listings here cannot support that decision. baybee's ISOFIX convertible at Rs 12,244 carries 4.3 from 3 ratings; StarAndDaisy's 360 at Rs 11,374 carries 4.8 from 12; Cherilo's certified-looking seat has no count at all. A seat earns a card when it states R129 (i-Size) or ECE R44/04 on the seat itself, faces rear for at least the first 15 months and ideally to four years, and has a thousand real ratings behind it. Nothing on this shelf meets that today, and the seats that do are sold through brand stores and offline, which is exactly why the counts here are single digits. Do not buy a car seat from a listing with three reviews."
     },
     {
      "slug": "booster",
      "name": "Booster",
-     "gate": ""
+     "gate": "A seat that puts the adult belt on a child's shoulder, not their neck.",
+     "emptyHead": "A booster needs a child at 125 cm and a seat that was tested",
+     "empty": "What sits under this heading is a backless cushion at Rs 1,400 to Rs 2,700, rated 3.6 to 3.9, and a booster only does its job once a child is about 125 cm tall and the adult belt lands on the shoulder rather than the neck. Selling one of these as a safety seat would be worse than leaving the branch empty. What would earn the place is an R129 booster with a back and a belt guide, a stated height range, and a real count behind it."
     }
    ],
    "blurb": "3 branches, none answered yet. Each one states what gets in."
@@ -267,7 +271,9 @@
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": ""
+     "gate": "A pump strong enough to express in minutes rather than an hour, and closed so milk cannot back up.",
+     "emptyHead": "Nothing here is rated well enough to put in front of a mother",
+     "empty": "Every pump on this shelf lands between 3.5 and 3.9 - the Rs 800 generics and the Rs 3,399 LuvLap alike - and a pump is the one baby purchase where a weak motor costs a mother forty minutes of expressing for nothing, or a supply that never establishes. What would earn the place is a closed-system double pump from Medela, Spectra or Philips Avent with a real count; those are bought through brand stores and pharmacies here rather than this shelf, which is why the ratings below them are what they are."
     }
    ],
    "blurb": "4 branches, none answered yet. Each one states what gets in."
