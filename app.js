@@ -249,7 +249,7 @@
   function barPage() {
     renderRail(null); renderChips(null);
     const b = DATA.bar;
-    const floorCard = `<div class="bar-card"><span class="label">The floor, every product</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at exactly 4.2, or at 980 ratings, does not go in, and no branch is filled by rounding up.</p></div>`;
+    const floorCard = `<div class="bar-card"><span class="label">The floor, everyday products</span><div class="bar-figure">above ${b.floor.rating.toFixed(1)}<small>${count(b.floor.count)}+ ratings on the listing that is priced</small></div><p>${esc(b.floor.note)}. A product at exactly 4.2, or at 980 ratings, does not go in, and no branch is filled by rounding up.</p></div>`;
     const qualityCard = `<div class="bar-card"><span class="label">Where quality decides</span><div class="bar-figure">the machine first<small>mattresses, large appliances, phones, laptops, TVs, cameras, purifiers</small></div><p>In the expensive categories the pick is decided on what the machine does: filtration grade, capacity for the room, running and filter cost, noise, build and whether it can be serviced here. A thin rating count is said to be thin rather than used to exclude a better machine. A genuinely bad rating record still keeps a product out.</p></div>`;
     view.innerHTML = `<div class="page fade narrow">
       <header class="cathero"><a class="back" href="#/">← The shelf</a><h1>How a pick is made</h1><p class="cat-lede">${esc(b.intro)}</p></header>
