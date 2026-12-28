@@ -1427,8 +1427,10 @@
        "rating": 4.3,
        "ratings": 3985,
        "url": "https://www.flipkart.com/i-feel-gentle-intimate-hygiene-wash-enriched-tea-tree-oil-neem-tulsi-extracts-prevents-odour-itching-rashes-dryness-ph-balanced-formula-no-sulphate-parabens-alcohol-wash/p/itm09522ee6966b8",
-       "image": "",
-       "images": [],
+       "image": "photos/p2/wash-ifeel-gentle.jpg",
+       "images": [
+        "photos/p2/wash-ifeel-gentle.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
