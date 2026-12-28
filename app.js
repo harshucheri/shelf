@@ -94,7 +94,7 @@
 
   /* ---------- gallery ---------- */
   function gallery(images, alt) {
-    if (!images || !images.length) return '<div class="gal-empty"></div>';
+    if (!images || !images.length) return '<p class="no-photo">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
     const slides = images.map((src, i) => `<figure class="slide"><img src="${esc(src)}" alt="${esc(alt)}${i ? ' (view ' + (i + 1) + ')' : ''}" loading="${i ? 'lazy' : 'eager'}"></figure>`).join('');
     const dots = images.length > 1 ? `<div class="dots">${images.map((_, i) => `<span class="${i === 0 ? 'on' : ''}"></span>`).join('')}</div>` : '';
     const thumbs = images.length > 1 ? `<div class="thumbs">${images.map((src, i) => `<button type="button" class="thumb ${i === 0 ? 'on' : ''}" data-i="${i}" aria-label="Photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
@@ -209,9 +209,7 @@
         const r = rateParts(p);
         const img = (p.images && p.images[0]) || '';
         return `<a class="pick-card" href="#/p/${esc(pickSlug(c, b, k))}">
-          <div class="pick-card-shot">${img ? `<img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">` : ''}
-            ${p.images && p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}
-          </div>
+          ${img ? `<div class="pick-card-shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">${p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}</div>` : ''}
           <div class="pick-card-body">
             <span class="pick-brand">${esc(p.brand)}</span>
             <h4 class="pick-card-name">${esc(p.name)}</h4>

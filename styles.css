@@ -258,7 +258,7 @@ ul { margin: 0; padding-left: 18px; }
 .thumb { flex: none; width: 58px; height: 58px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); opacity: .65; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .thumb.on { opacity: 1; border-color: var(--ink); }
-.gal-empty { margin-top: 10px; aspect-ratio: 4/5; background: var(--panel); border-radius: var(--radius); }
+.no-photo { margin-top: 10px; padding-bottom: 2px; font-size: 13.5px; line-height: 1.5; color: var(--ink-3); text-wrap: pretty; }
 .photo-note { padding-top: 10px; font-size: 12px; color: var(--ink-3); }
 
 .p-head { padding-top: 18px; }
