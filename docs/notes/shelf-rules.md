@@ -94,3 +94,10 @@ A card may not derive a per-unit or per-serve number from a listing whose own nu
 ## A counter shared across colours belongs to the product, not the colour
 Fourth level under the rating rule. When a count is identical on sibling variants - 20,079 on the green coil and 20,079 on the yellow - it is one counter across the range, so it may not print beside one variant's price. Same shape as the shop-level average and the line-level count. The tell is the identical number, not a similar one.
 Corollary: a sub-brand's packaging may not sit on a card titled with a different model code. Card the listing whose model code matches the box, or card it under the sub-brand the box names with the code in the copy.
+
+## Which kind of fact closed a branch (29 Dec, parent)
+A branch closed on a listing fact gets re-opened on a schedule, and the note says which kind of fact closed it.
+- "No product clears the bar" is a fact about the market. It holds until something changes it.
+- "No listing carries a product photograph", "the listing disagrees with itself on price", "the listing stopped being that product" are facts about a listing. Listings change - a maker re-shoots a pack, a marketplace re-prices, a chip gets fixed. Those are re-checked on the next price-watch pass rather than left closed forever.
+Otherwise tonight's honest close becomes next year's stale shelf.
+Order photo-held work by whether the maker route needs a browser: maker pages that serve their own images run now; ones only reachable through a JS-rendered stockist wait for a lease.
