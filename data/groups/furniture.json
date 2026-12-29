@@ -1695,16 +1695,122 @@
     {
      "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
-     "gate": "",
+     "gate": "The metal named, all three dimensions printed, and a warranty term.",
      "empty": "The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.",
-     "emptyHead": "Searched: only unnamed tables"
+     "emptyHead": "Searched: only unnamed tables",
+     "desc": "The test is the metal named, all three dimensions and a warranty term, on a table low enough to sit at.",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Dyson rectangular metal coffee table, walnut finish",
+       "price": 6999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/dyson-rectangular-metal-coffee-table-in-walnut-finish-7518970-9420707",
+       "image": "photos/p14/coffee-ul-dyson-1.jpg",
+       "images": [
+        "photos/p14/coffee-ul-dyson-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Metal, hairpin legs"
+        },
+        {
+         "k": "Top",
+         "v": "Walnut finish; the page does not separate top from frame"
+        },
+        {
+         "k": "Outside",
+         "v": "1.15 m x 60 cm x 41 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "20.85 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 6,999 for the Dyson rectangular coffee table in a walnut finish, primary material printed as metal, 1.15 m long, 60 cm wide and 41 cm high, 20.85 kg, delivered pre-assembled, 36 months of warranty. The page prints metal as one material and does not separate the top from the frame, and it prints no buyer rating. The photograph is the store's own room shot with nothing laid over the table.",
+       "what": "A rectangular coffee table on hairpin metal legs, 41 cm high.",
+       "does": "It prints all three dimensions, the weight and 36 months of warranty on a metal frame, and says plainly that the page does not separate the top from the frame.",
+       "beat": "Urban Ladder's Grazia and Linda metal tables print 12 months and give a 70 cm height for a coffee table, which is dining height; the Dyson prints 41 cm and 36 months.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Store's own page, printed material, dimensions, weight and warranty, read 29 Dec 2026. Top and frame not separated on the page.",
+       "why": "1.15 m x 60 cm x 41 cm on metal hairpin legs, 20.85 kg, with 36 months of warranty, at Rs 6,999; the top is not separated from the frame."
+      }
+     ],
+     "more": [
+      {
+       "name": "Urban Ladder Grazia square metal coffee table (Rs 11,167)",
+       "why": "Metal and 12 months of warranty, but it prints a 70 cm height, which is dining height rather than coffee-table height."
+      },
+      {
+       "name": "Urban Ladder Linda round metal coffee table (Rs 10,408)",
+       "why": "Metal, 18.6 kg, 12 months, but the printed height is 75 cm, too tall for a coffee table, so its own figures contradict the use."
+      }
+     ]
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
-     "gate": "",
+     "gate": "The wood named with its species, all three dimensions printed, and a warranty term.",
      "empty": "Nesting table sets are 4.2 from 777 ratings and 4.2 from 473.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "desc": "The test is the species of wood, all three dimensions and a warranty term, since a nest is only as good as the wood in three thin tops.",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Clapton solid wood nest of three tables",
+       "price": 8999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/clapton-nested-table-set-of-3-finish-danish-walnut-8340172",
+       "image": "photos/p14/nest-ul-clapton-1.jpg",
+       "images": [
+        "photos/p14/nest-ul-clapton-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wood",
+         "v": "Solid mango wood, Danish walnut finish"
+        },
+        {
+         "k": "Set",
+         "v": "Three tables, one nesting under the next"
+        },
+        {
+         "k": "Outside",
+         "v": "33.9 x 37.4 x 31 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "14.35 kg for the set"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 8,999 for the Clapton nested set of three in a Danish walnut finish, primary material printed as solid wood with the subtype mango wood, the three dimensions printed as 33.9 x 37.4 x 31 cm, 14.35 kg for the set, 36 months of warranty, assembly required. The page prints no thickness for the tops and no buyer rating. The photograph is the store's own room shot with nothing laid over the tables.",
+       "what": "Three solid mango wood tables that nest one under the next.",
+       "does": "It names the species rather than stopping at solid wood, prints the dimensions and 36 months of warranty, which is the whole of what this branch tests.",
+       "beat": "Wooden Street's Inaya prints sheesham, each of the three tables' dimensions and 36 months at Rs 6,999, which is a better wood for less, but every frame in its gallery carries the shop's name across the tops.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Store's own page, printed species, dimensions, weight and warranty, read 29 Dec 2026.",
+       "why": "Solid mango wood named, 33.9 x 37.4 x 31 cm, 14.35 kg for the three and 36 months of warranty, at Rs 8,999."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wooden Street Inaya sheesham nest of three (Rs 6,999)",
+       "why": "Sheesham, each of the three tables' dimensions in inches, 36 months of warranty, cheaper than the Clapton. Every gallery frame carries the shop's name printed across the tabletops, so there is no clean picture of it to publish."
+      },
+      {
+       "name": "Wooden Street Ayotte solid wood nest of three (Rs 14,999)",
+       "why": "Mango wood with each table's dimensions in inches and centimetres, a 10 kg weight capacity and 36 months. Its frames carry the same shop name across the tops."
+      }
+     ]
     }
    ],
    "blurb": "Coffee tables by the top that takes a hot cup and the size that leaves a walkway, because the room is decided by what is not in it."
