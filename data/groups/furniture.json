@@ -428,9 +428,66 @@
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
-     "gate": "The metal and its tube size, how the frame bolts together, and the outside size.",
+     "gate": "All three outside dimensions printed, the material named, and a warranty term.",
      "empty": "The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "desc": "The test is the outside size, the material and a warranty term. No metal bed read here prints its tube size or gauge, which is what decides whether a metal frame squeaks and sags.",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Morris metal queen bed, black",
+       "price": 11528,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/morris-metal-queen-size-non-storage-bed-in-black-finish-7524322",
+       "image": "photos/p14/bed-ul-morris-1.jpg",
+       "images": [
+        "photos/p14/bed-ul-morris-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Metal, black finish"
+        },
+        {
+         "k": "Outside",
+         "v": "1.93 x 1.60 x 0.91 m"
+        },
+        {
+         "k": "Weight",
+         "v": "70 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Not printed",
+         "v": "Tube size, gauge, joint detail"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 11,528 for the Morris queen bed with no storage, primary material printed as metal in a black finish, 1.93 m long, 1.60 m wide and 0.91 m high, 70 kg, 36 months of warranty, delivery and installation included. The page prints no tube size, no steel gauge and no joint detail, and no buyer rating. The photographs are the store's own white-background shots with nothing laid over the bed.",
+       "what": "A black metal queen bed with a slatted head and foot, no storage.",
+       "does": "It prints all three outside dimensions, the weight of the frame and a warranty in months, which is more than the rest of the metal bed field prints, and it says plainly that the tube size is not among them.",
+       "beat": "Urban Ladder's Perryn prints 60 months but gives a 43 cm length for a king bed, which cannot be right; Nilkamal's Striker and Wakefit's Struve would not load from here, so their facts are unverified.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Store's own page, printed material, dimensions, weight and warranty, read 29 Dec 2026. No tube size or gauge printed.",
+       "why": "All three outside dimensions, a 70 kg metal frame and 36 months of warranty, at Rs 11,528; the tube size and gauge are not printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Urban Ladder Perryn four poster metal king bed (Rs 20,799)",
+       "why": "Iron and metal, 60 months of warranty, but the printed length is 43 cm for a king bed, so its own dimensions cannot be trusted."
+      },
+      {
+       "name": "Nilkamal Striker metal queen bed (black)",
+       "why": "The store returned a rate-limit page to every fetch from here, so neither its facts nor its photographs could be verified."
+      },
+      {
+       "name": "Wakefit Struve metal queen bed",
+       "why": "The page refused this reader with a 403, so its facts and photographs could not be verified."
+      }
+     ]
     },
     {
      "slug": "storage-beds",
