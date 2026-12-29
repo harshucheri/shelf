@@ -184,9 +184,23 @@
      "name": "Recliner",
      "gate": "The upholstery weight, the mechanism brand and a warranty that names the frame and mechanism.",
      "picks": [],
-     "more": [],
+     "more": [
+      {
+       "name": "The Sleep Company Brooklyn recliner (Rs 1,10,999)",
+       "why": "480 GSM micro-fibre leather, 3Z recline, 20,000 Martindale, ten-year frame warranty, tested to 25,000 recline cycles. Its product photographs are not in the page and not in the shop's product feed, so there is no frame of the product to publish."
+      },
+      {
+       "name": "Wooden Street Blacksburg Luxe electric recliner (Rs 84,999)",
+       "why": "ErgoWave motorised recline, zero-wall, 33D and 28D foam, solid wood frame with no MDF or plywood. No upholstery weight is printed and the warranty is twelve months, and its gallery frames carry the shop name across the sofa."
+      },
+      {
+       "name": "Urban Ladder Levanto zero-wall electric recliner (Rs 1,09,900)",
+       "why": "Half leather, motorised, 2.20 m wide, 144.2 kg. No upholstery weight and a twelve-month warranty, so it fails the branch on the two figures that outlast the fabric."
+      }
+     ],
      "emptyHead": "Held for photographs",
-     "empty": "Four SleepyCat recliners were read on 29 Dec 2026 and they clear the bar on the facts: Seika at Rs 21,999 with 540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty; Kairo at Rs 19,999 with 500 GSM, an OKIN mechanism and 40 x 31 x 37 inches printed; Noa at Rs 17,999 with 250 GSM suede; Enso at Rs 32,999 motorised but with no weight, size or warranty printed. Every photograph published for all four, in the maker's gallery and on Flipkart, has advertising copy printed across the chair. The facts wait here until a clean frame exists."
+     "empty": "Four SleepyCat recliners were read on 29 Dec 2026 and they clear the bar on the facts: Seika at Rs 21,999 with 540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty; Kairo at Rs 19,999 with 500 GSM, an OKIN mechanism and 40 x 31 x 37 inches printed; Noa at Rs 17,999 with 250 GSM suede; Enso at Rs 32,999 motorised but with no weight, size or warranty printed. Every photograph published for all four, in the maker's gallery and on Flipkart, has advertising copy printed across the chair. The facts wait here until a clean frame exists.",
+     "desc": "Nothing carded yet. The only recliner that prints its upholstery weight, names its mechanism and warrants the frame for ten years has no photograph of the product that can be published. The two that photograph cleanly print no upholstery weight and a twelve-month warranty."
     },
     {
      "slug": "modular",
