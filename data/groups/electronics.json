@@ -8,9 +8,43 @@
    "gate": "The deciding fact is the printed chipset with the battery capacity and the software update commitment, since a phone is bought for the years it stays current.",
    "branches": [
     {
-     "slug": "flagships",
-     "name": "Flagships",
-     "gate": "",
+     "slug": "software-support",
+     "name": "Software support",
+     "gate": "The years of updates the maker prints, because a phone is kept four years or more and the updates are what keep it safe.",
+     "picks": [
+      {
+       "brand": "Google",
+       "name": "Pixel 9, 256 GB",
+       "price": 79999,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 18564,
+       "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
+       "image": "photos/p6/phone-pixel9-1.jpg",
+       "images": [
+        "photos/p6/phone-pixel9-1.jpg"
+       ],
+       "why": "Seven years of updates, printed by Google, the longest commitment sold here. A screen that stays readable in sunlight, and the Pro's main camera.",
+       "proof": "Google's own India announcement prints seven years of OS, Pixel Drops and security updates for the Pixel 9, and a 6.3 inch Actua display with a 48 MP ultrawide and the same main camera as the Pixel 9 Pro. Rs 79,999 for the 256 GB at Flipkart, 4.6 from 18,564 ratings on that listing, read 29 Dec 2026; the Pixel 9's colour and storage variants sit on separate pids under one listing, so the count is the listing's.",
+       "checked": "2026-12-29"
+      }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: Samsung's Indian newsroom and store, Google's India blog and the Flipkart listing, and Apple's own pages. Two makers print a seven-year commitment - Samsung for the S25 series (seven generations of OS upgrades and seven years of security updates) and Google for the Pixel 9 - and Apple prints no number at all for the iPhone. The Pixel is carded because its seven years covers OS, feature drops and security in one printed sentence and it has 18,564 ratings behind the listing.",
+     "more": [
+      {
+       "name": "Samsung Galaxy S25, 128 GB, Rs 72,999",
+       "why": "prints the same seven generations of OS upgrades and seven years of security updates, on a 4,000 mAh battery in a 15.64 cm body; it ties the Pixel on the fact and loses on battery size and on the sample behind the listing, so it is recorded rather than carded"
+      },
+      {
+       "name": "Apple iPhone 16, 128 GB, Rs 69,900",
+       "why": "Apple prints no support commitment anywhere, so the years cannot be compared on the branch's fact; it is carded in the compact branch, where it wins on size"
+      }
+     ]
+    },
+    {
+     "slug": "compact",
+     "name": "Compact",
+     "gate": "A phone you can reach across with one hand and keep in a jeans pocket, without giving up the camera or the updates.",
      "picks": [
       {
        "images": [
@@ -53,38 +87,23 @@
        "beat": "Where it loses: the screen is still 60 Hz in 2026, and next to a Rs 50,000 Android it looks a generation behind every time you scroll. It costs Rs 20,000 more than Samsung's S24, which is the better phone on paper and was this branch's pick until it went out of stock - at the Delhi pin it shows only Notify Me at Rs 49,999 - and the Pixel 8 in the alternative slot is Rs 17,000 less if you want Android now. There is no charger in the box, charging is 20 W, 128 GB fills quickly if you shoot video, and the A18 is not the fastest chip at this money. It suits someone inside Apple's ecosystem, or someone who upgrades every two or three years and would rather lose less at the end than pay less at the start.",
        "why": "The current iPhone, with years of updates ahead of it, in a size that still fits a hand."
       }
-     ],
-     "alt": {
-      "brand": "Google",
-      "name": "Pixel 8, 128 GB",
-      "price": 52999,
-      "store": "Flipkart",
-      "rating": 4.4,
-      "ratings": 18818,
-      "url": "https://www.flipkart.com/google-pixel-8/p/itm67e2a2531aaac?pid=MOBGT5F2KGVNAPYY",
-      "level": "Rs 17,000 less than the iPhone and the best stills camera of the three, with seven years of updates - but Google's service network in India is thin, charging is slow and the Tensor chip runs warm. The Android to buy today, with Samsung's S24 showing only Notify Me at Rs 49,999."
-     }
+     ]
     },
     {
-     "slug": "mid-range",
-     "name": "Mid-range",
-     "gate": "",
-     "emptyHead": "Waiting on a clean frame of the Nord CE4 lite",
-     "empty": "The OnePlus Nord CE4 lite is rated 4.4 from 36,107 ratings, the Nord CE4 4.4 from 28,010, and the Nord 3 4.3 from 16,030. The CE4 lite is the one worth a card; it is waiting on a clean frame of the exact variant and a same-day price."
+     "slug": "camera",
+     "name": "Camera",
+     "gate": "The sensor size and the lens the maker prints, because a small sensor in a big body still takes night photographs badly.",
+     "picks": [],
+     "empty": "Nothing is carded here yet. The camera branch needs each phone's sensor size and lens printed side by side, and the makers publish those on different pages in different units; it fills when that comparison is done rather than with the best-rated phone in a search.",
+     "emptyHead": "Waiting on a sensor-size comparison"
     },
     {
-     "slug": "budget",
-     "name": "Budget",
-     "gate": "",
-     "emptyHead": "Waiting on a clean frame of the Note 14 Pro 5G",
-     "empty": "The Redmi Note 14 Pro 5G is rated 4.3 from 7,084 ratings and the Note 14 5G 4.2 from 4,826. Waiting on a clean frame of the exact storage variant and a price read."
-    },
-    {
-     "slug": "phones-refurbished",
-     "name": "Refurbished",
-     "gate": "",
-     "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next.",
-     "emptyHead": "No product clears the bar"
+     "slug": "battery-life",
+     "name": "Battery life",
+     "gate": "The printed battery capacity with the charging watts, and whether the maker states the cycles it is rated for.",
+     "picks": [],
+     "empty": "Nothing is carded here yet. Battery life is the branch where the printed number (mAh) and the measured number (hours) disagree most, so it fills when the field has been compared on both rather than on the capacity alone.",
+     "emptyHead": "Waiting on measured battery life"
     }
    ],
    "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
