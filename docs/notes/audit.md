@@ -208,6 +208,28 @@ What this group needs next is not more listing reads but the pack facts: EPA and
 accuracy claims are printed on the pack by the manufacturer, and a maker page carries them where a listing often does
 not. Health and wellness is where the maker-first sweep pays most and it is not finished.
 
+## Batch 7: kitchen (17 cards) - gates set, every maker card re-opened
+
+Gates: base construction (ply and thickness for stainless, wall thickness for cast iron, the coating named) for cookware;
+printed wattage with warranty and serviceable parts for small appliances; steel grade with insulation hours for a flask and
+material grade with the lid seal for a container; material with its microwave and dishwasher rating for dinnerware; micron
+with roll length and oven rating for foil.
+
+All eight maker cards were re-opened on their own stores on 29 Dec and every one still sells at its carded price:
+Wonderchef Natura 20 cm Rs 899 and 24 cm Rs 1,149, Femora loaf pan Rs 418 (two-pack Rs 790), Borosil Klip n Store
+Rs 1,136 for the three 400 ml pieces, Milton Legend Deluxe Rs 637 for two 400 ml (Rs 954 for three, Rs 1,120 for four),
+The Table Fable Azure Rs 7,500, Wonderchef Verona Rs 1,999 and ALU ALU 18 m Rs 301. Each proof line now records that
+re-open and its date.
+
+Two defects fixed in passing. The Milton tiffin card contradicted itself - the proof said the store prints no rating and
+then quoted 4.8 from 15 reviews, while the fields claimed the count; the card now says the count comes from the maker's
+rendered review page, calls fifteen a thin sample, and no longer claims absence. And the nine Flipkart cards in the group
+carried proofs with no price in them; each now opens with the price it was read at and the date, and says the listing
+could not be re-opened because Flipkart answers 429.
+
+That is the first group where every maker card could be verified without a browser: every one of these makers is on
+Shopify and its product record returns the variant and the price in one fetch.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
