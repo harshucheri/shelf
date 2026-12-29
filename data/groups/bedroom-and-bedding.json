@@ -774,7 +774,7 @@
     {
      "slug": "mattresses-memory-foam",
      "name": "Memory foam",
-     "gate": "Memory foam over a support base, dense enough not to sag, in a medium feel most people sleep well on.",
+     "gate": "Memory foam over a support base, medium feel, with the layer stack and the density of the foam printed where the maker prints it and said plainly where it does not.",
      "more": [
       {
        "name": "SleepyCat Ultima memory foam",
@@ -788,16 +788,24 @@
        ],
        "specs": [
         {
-         "k": "Build",
-         "v": "AirGen memory foam"
+         "k": "Layers",
+         "v": "1 in AirGen memory foam, 1 in Aeroflow transition foam, 2 to 8 in super high density base"
         },
         {
-         "k": "Base",
-         "v": "High-density foam"
+         "k": "Foam density",
+         "v": "Not printed for any layer; SleepyCat says only super high density"
+        },
+        {
+         "k": "Trial",
+         "v": "100 nights on SleepyCat own site, standard sizes only, and its fine print excludes marketplace orders"
         },
         {
          "k": "Warranty",
-         "v": "10 years"
+         "v": "10 years; sagging or dips over 1 in covered; free repair or replacement in year 1, pro-rated credit after"
+        },
+        {
+         "k": "Sizes",
+         "v": "4, 5, 6, 8 and 10 in, graded by sleeper weight"
         }
        ],
        "brand": "SleepyCat",
@@ -808,12 +816,12 @@
        "ratings": 8438,
        "url": "https://sleepycat.in/products/original-mattress",
        "image": "photos/p2/mattress-foam-1.jpg",
-       "proof": "AirGen memory foam over support foam, medium feel, 100-night trial; 4.8 from 8,438 reviews on SleepyCat's own store, read 29 Dec 2026",
+       "proof": "Rs 6,549 for the 4 inch, 4.8 from 8,438 reviews on SleepyCat own store, read 29 Dec 2026. Three layers, printed on the maker page: 1 inch of AirGen memory foam, 1 inch of Aeroflow transition foam, and a super high density base running 2 to 8 inches. No density figure in kg/m3 appears on the page. 100-night trial on standard sizes ordered from sleepycat.in, and the maker fine print excludes orders placed through Flipkart, Amazon or quick commerce. 10-year warranty covering sagging over 1 inch, free repair or replacement in the first year and a pro-rated credit after it.",
        "what": "A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.",
        "does": "It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.",
-       "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor.",
+       "beat": "The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor. The density is the gap: SleepyCat prints a layer stack and no number, so the card cannot say how long the base holds, only that the maker calls it super high density and backs the foam for ten years, one year of it with replacement.",
        "checked": "2026-12-28",
-       "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Where a marketplace listing exists for the same mattress it is carded separately rather than mixed in here.",
+       "evidenceNote": "The rating is SleepyCat own store score, not a marketplace count, and the card says so on the rating line. Layer thicknesses and the weight ladder were read on the maker product page the same day. The trial exclusions are from SleepyCat fine print page, which lists marketplace orders as outside the 100 nights. The warranty terms are from the same page: sagging over 2.54 cm covered, year one repair or replacement, pro-rated credit after.",
        "ratingsNote": "on SleepyCat's own store, which prints 4.85 from 8,438 reviews and is shown here to one decimal",
        "countLabel": "reviews"
       },
@@ -823,20 +831,24 @@
        ],
        "specs": [
         {
-         "k": "Build",
-         "v": "Memory foam over a 7-zone layer"
+         "k": "Layers",
+         "v": "Memory foam over a grooved 7-zone layer over firm base foam; per-layer thicknesses not printed"
         },
         {
-         "k": "Base",
-         "v": "Firm support foam"
-        },
-        {
-         "k": "Warranty",
-         "v": "10 years"
+         "k": "Foam density",
+         "v": "72 kg/m3 for the base foam, printed by Wakefit; comfort and zone layers not printed"
         },
         {
          "k": "Size",
          "v": "5 inch, king 72 x 72 inch"
+        },
+        {
+         "k": "Trial",
+         "v": "Wakefit 100-night trial is written as a wakefit.co offer, so it does not travel with a Flipkart order"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years on the foam only; sagging over 1 in covered; replacement only in year 1, pro-rated refund after"
         }
        ],
        "brand": "Wakefit",
@@ -847,20 +859,21 @@
        "ratings": 162906,
        "url": "https://www.flipkart.com/wakefit-shapesense-orthopedic-classic-memory-foam-5-inch-king-high-resilience-hr-mattress/p/itm45f85a4eb4fbd?pid=BEMFGWE3EAKYZY8T",
        "image": "photos/p6/mattress-shapesense-ortho.jpg",
-       "proof": "Rs 12,843 for the 5 inch king, 4.4 from 1,62,906 ratings on the Flipkart listing that carries it, read 29 Dec 2026. Memory foam over a grooved seven-zone layer on firm base foam, medium firm, 100-night trial, 10-year warranty. The count is the listing's own and pools the sizes shown on that page, so it is not the king's alone.",
+       "proof": "Rs 12,843 for the 5 inch king, 4.4 from 1,62,906 ratings on the Flipkart listing that carries it, read 29 Dec 2026. Memory foam over a grooved seven-zone layer on firm base foam, medium firm. Wakefit own durability guide prints 72 kg/m3 for the base foam of this mattress, the only density figure either card in this branch can quote; no other layer thickness or density is printed. Warranty policy: 10 years on the foam, cover and zipper excluded, sagging over 1 inch covered, replacement only within the first year and a pro-rated refund after it.",
        "what": "A 5-inch king memory-foam mattress: a layer of Wakefit's memory foam over a grooved seven-zone pressure layer, on a firm support-foam base, in a removable knitted cover.",
        "does": "The memory foam takes the shape of your hips and shoulders while the zoned layer under it pushes back harder where you are heavy and softer at the neck and legs, which is the whole argument for an orthopaedic mattress. The grooves run the length of that layer so air moves through the foam instead of the mattress holding heat, and the cover unzips for washing, which most mattresses at this price skip.",
-       "beat": "Ten years on the warranty and a 100-night trial, both Wakefit's own terms rather than a retailer's. The honest limit of a 5-inch build is that it is a mattress for one adult or a light couple; Wakefit itself points heavier sleepers to the 8-inch. It is made in India and finished plainly, which is what you want under a sheet.",
+       "beat": "Ten years on the warranty and a 100-night trial, both Wakefit own terms rather than a retailer, and the card says where each one stops: the trial is a wakefit.co offer, and the ten years is one year of replacement followed by a pro-rated refund. The honest limit of a 5-inch build is that it is a mattress for one",
        "checked": "2026-12-29",
-       "evidenceNote": "The rating count is the Flipkart listing's across all of its sizes, not the king alone, and the card says so on the rating line. Wakefit sells the same mattress on its own site with the same 10-year warranty and the 100-night trial. The photograph is the maker's in-context shot, cropped to 4:5, not a white-ground render.",
+       "evidenceNote": "The 72 kg/m3 figure comes from Wakefit own page on which mattresses last, which names the Orthopaedic Memory Foam and its high density base; the product page itself prints no density, so the card says the base figure is printed and the rest are not. Warranty terms are from the Wakefit warranty policy page, read 29 Dec 2026.",
        "ratingsNote": "across sizes on Flipkart"
       }
-     ]
+     ],
+     "desc": "No maker in this branch prints a density for every foam layer. Wakefit prints one number, 72 kg/m3 for the base foam of its orthopaedic mattress, in its own durability guide; SleepyCat prints the thickness of each layer and no density at all. Both cards carry a density row that says which figure is printed and which is missing, because density is what decides how long the foam holds its shape, and a number guessed here would be worse than the gap. Both also carry the warranty in full, since a ten-year warranty in this market means one year of replacement and a pro-rated refund after it."
     },
     {
      "slug": "mattresses-latex",
      "name": "Latex",
-     "gate": "Real latex over a support layer, springy and cool, firm enough to hold your back straight.",
+     "gate": "Real latex, springy and cool, with the trial and return terms printed on the card - because a mattress you cannot send back is a guess, and SleepyCat does not run its trial on marketplace orders.",
      "picks": [
       {
        "images": [
@@ -868,8 +881,12 @@
        ],
        "specs": [
         {
-         "k": "Build",
-         "v": "Pinhole latex over memory foam"
+         "k": "Layers",
+         "v": "Pinhole latex over AirGen memory foam over a 5-zone support base; per-layer thicknesses not printed"
+        },
+        {
+         "k": "Foam density",
+         "v": "Not printed for the latex or the foam layers"
         },
         {
          "k": "Feel",
@@ -880,8 +897,12 @@
          "v": "6 inch, queen 75 x 60 inch"
         },
         {
+         "k": "Trial",
+         "v": "None: SleepyCat fine print excludes Flipkart orders from its 100 nights"
+        },
+        {
          "k": "Warranty",
-         "v": "10 years"
+         "v": "10 years; sagging over 1 in covered; free repair or replacement in year 1, pro-rated credit after"
         }
        ],
        "brand": "SleepyCat",
@@ -892,12 +913,12 @@
        "ratings": 6181,
        "url": "https://www.flipkart.com/sleepycat-hybrid-latex-mattress-back-pain-relief-comfort-6-inch-double-foam/p/itm5548ff33fd328?pid=BEMGD6NGMN3YXX7K",
        "image": "photos/p2/mattress-latex-1.jpg",
-       "proof": "Rs 16,899 for the 6 inch queen, 4.2 from 6,181 ratings on the Flipkart listing that carries it, read 29 Dec 2026. Pinhole Tech latex over AirGen memory foam, firm feel, 10-year warranty, 100-night trial.",
+       "proof": "Rs 16,899 for the 6 inch queen, 4.2 from 6,181 ratings on the Flipkart listing that carries it, read 29 Dec 2026. Pinhole Tech latex over AirGen memory foam, firm feel, 10-year warranty covering sagging over 1 inch with a pro-rated credit after the first year. No trial: SleepyCat fine print excludes orders placed through Flipkart, Amazon or quick commerce, and this card is a Flipkart order.",
        "what": "A firm 6-inch queen mattress, 75 by 60 inches, with a perforated natural latex layer over memory foam and a five-zone support base.",
-       "does": "The latex pushes back, so you turn over and get up easily instead of wallowing, and it sleeps cooler than foam alone. The perforations run through the latex so air moves rather than sitting under you, and you get 100 nights to send it back.",
-       "beat": "Queen at 17,499; a double is 14,599 and a king 20,399 on the same listing, so a cheaper figure you see for this mattress is a smaller bed. It won on support you can feel, latex on top for push-back and foam under it so you never get the deep sink. Know that it is firm rather than a soft hotel bed, and that heavy sleepers should take the 8-inch.",
+       "does": "The latex pushes back, so you turn over and get up easily instead of wallowing, and it sleeps cooler than foam alone. The perforations run through the latex so air moves rather than sitting under you. What you do not get is the 100 nights the maker advertises, because that trial does not apply to a marketplace order, so buying here means committing without the option to send it back.",
+       "beat": "Queen at 17,499; a double is 14,599 and a king 20,399 on the same listing, so a cheaper figure you see for this mattress is a smaller bed. It won on support you can feel, latex on top for push-back and foam under it so you never get the deep sink. Know that it is firm rather than a soft hotel bed, that heavy sleepers should take the 8-inch, and that the trial headline does not reach this listing. If the trial matters more than the price, buy this mattress from SleepyCat own site instead.",
        "checked": "2026-12-29",
-       "evidenceNote": "The price is the six-inch queen, pinned by product id so the page opens on that size. The rating and count are the Flipkart listing's for the whole family of sizes, not the queen's own, and the card says so on the rating line. The ladder was read off the same listing the same day: double 14,599, queen 17,499, king 20,399, with no six-inch single carrying a price. SleepyCat's own store sells this mattress in Single, Double, Queen and King but would not load for me and names no size in its URL, which is why the card sits on the marketplace listing. The photograph is the maker's in-context shot, cropped to 4:5; the SleepyCat label on the mattress is photographed in the scene, not added.",
+       "evidenceNote": "The price is the six-inch queen, pinned by product id so the page opens on that size. The rating and count are the Flipkart listing for the whole family of sizes, not the queen own. The trial exclusion is quoted from SleepyCat refunds and returns page, which lists Flipkart, Amazon and quick commerce orders as outside the 100 nights. No density is printed for the latex or the foam layers, and the card says so rather than quoting a typical figure.",
        "ratingsNote": "across sizes on Flipkart"
       },
       {
@@ -906,20 +927,28 @@
        ],
        "specs": [
         {
-         "k": "Build",
-         "v": "Natural latex"
+         "k": "Layers",
+         "v": "Natural latex over a high density support foam; thickness of each layer not printed"
         },
         {
-         "k": "Base",
-         "v": "High-density support foam"
+         "k": "Foam density",
+         "v": "Not printed for the latex or the support foam"
         },
         {
-         "k": "Warranty",
-         "v": "10 years"
+         "k": "Feel",
+         "v": "Medium firm"
         },
         {
          "k": "Size",
          "v": "6 inch, queen 84 x 60 inch"
+        },
+        {
+         "k": "Trial",
+         "v": "Wakefit 100-night trial is written as a wakefit.co offer, not a Flipkart one"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years on the foam only; sagging over 1 in covered; replacement only in year 1, pro-rated refund after"
         }
        ],
        "brand": "Wakefit",
@@ -930,20 +959,21 @@
        "ratings": 8173,
        "url": "https://www.flipkart.com/wakefit-ecolatex-classic-6-inch-single-latex-foam-mattress/p/itm1d237dc72a786?pid=BEMGF44TFKM4GDHR",
        "image": "photos/p6/mattress-ecolatex.jpg",
-       "proof": "Rs 15,587 for the 6 inch queen, 4.3 from 8,173 ratings on the Flipkart listing that carries it, read 29 Dec 2026. High-density natural latex over a support base, medium firm, 100-night trial, 10-year manufacturer warranty.",
+       "proof": "Rs 15,587 for the 6 inch queen, 4.3 from 8,173 ratings on the Flipkart listing that carries it, read 29 Dec 2026. High density natural latex over a support base, medium firm, 10-year manufacturer warranty on the foam with sagging over 1 inch covered and a pro-rated refund after the first year. No layer thickness or density is printed for this mattress on either the listing or the maker page.",
        "what": "A 6-inch queen latex mattress: a high-density natural latex layer over a support base, in a knitted cover.",
        "does": "Latex pushes back instead of letting you sink into it the way memory foam does, so you sleep on it rather than in it, and it does not hold your body heat. The trade is a firmer feel under a hip or a shoulder than foam gives, and that is the point of it in a hot room.",
-       "beat": "Ten-year manufacturer warranty and the 100-night trial, both Wakefit's own. Latex costs more to make than foam, which is why this sits above the foam cards; Wakefit prices its thicker EcoLatex sizes around 17,846 on its own site, so the marketplace price is not a premium over the maker.",
+       "beat": "Ten-year manufacturer warranty and the 100-night trial, both Wakefit own, with the same two limits the foam cards carry: the trial is written for purchases on wakefit.co, and the ten years is one year of replacement and a pro-rated refund after that. Latex costs more to make than foam, which is why this sits above the foam cards; Wakefit prices its thicker EcoLatex sizes around 17,846 on its own site, so the marketplace price is not a premium over the maker.",
        "checked": "2026-12-29",
-       "evidenceNote": "The rating count is the Flipkart listing's across all of its sizes, not the queen alone, and the card says so on the rating line. The maker's own store score on the same mattress is higher, and it is not used here. The photograph is the maker's in-context shot, cropped to 4:5, not a white-ground render.",
+       "evidenceNote": "The rating count is the Flipkart listing across all of its sizes, not the queen alone. The warranty terms are from the Wakefit warranty policy page read 29 Dec 2026, which covers the foam and excludes the cover and zipper, and which limits replacement to the first year. Neither page prints a latex density or a layer thickness, so the card carries none.",
        "ratingsNote": "across sizes on Flipkart"
       }
-     ]
+     ],
+     "desc": "Latex pushes back instead of letting you sink, which is why it suits a hot room and a back that needs holding rather than moulding. Neither card here prints a density: SleepyCat prints the layer stack and no number, Wakefit prints neither. The sharp difference between them is the trial. SleepyCat excludes marketplace orders from its 100 nights in its own fine print, so the card that sits on Flipkart has no trial at all, and the card says so instead of repeating the maker headline."
     },
     {
      "slug": "pocket-spring",
      "name": "Pocket spring",
-     "gate": "Two people on one bed, neither rolling into the other, without a dip in a year.",
+     "gate": "Two people on one bed, neither rolling into the other, with the spring layer and the foam above it described in the terms the maker actually prints.",
      "picks": [
       {
        "brand": "Wakefit",
@@ -963,22 +993,30 @@
          "v": "8 inch"
         },
         {
-         "k": "Support",
-         "v": "Pocket springs, individually wrapped, under a memory foam layer"
+         "k": "Springs",
+         "v": "Individually wrapped pocket springs; coil count and wire gauge not printed"
+        },
+        {
+         "k": "Comfort layer",
+         "v": "Memory foam over the springs; thickness and density not printed"
         },
         {
          "k": "Size",
          "v": "Queen, 60 x 78 inch"
         },
         {
+         "k": "Trial",
+         "v": "Wakefit 100-night trial is written as a wakefit.co offer, not a Flipkart one"
+        },
+        {
          "k": "Warranty",
-         "v": "10 years on the spring unit, per the maker"
+         "v": "10 years, and the policy covers the mattress foam; no spring is named in its covered list"
         }
        ],
-       "proof": "4.4 from 5,707 ratings on the Flipkart listing that carries the Rs 18,502 price for the 8 inch queen; the 10-year warranty is Wakefit's own",
+       "proof": "4.4 from 5,707 ratings on the Flipkart listing that carries the Rs 18,502 price for the 8 inch queen, read 29 Dec 2026. Individually wrapped pocket springs under a memory foam layer. Neither the coil count nor the wire gauge is printed. Wakefit warranty policy covers the mattress foam, excludes the cover and zipper, pays on sagging over 1 inch, and replaces only within the first year, with a pro-rated refund after it.",
        "what": "An eight-inch queen mattress with individually wrapped pocket springs under memory foam, at Rs 18,502, for two people of different weights on one bed.",
        "does": "Pocket springs are the reason this costs more than foam: each spring moves on its own, so the heavier sleeper does not roll the lighter one out of the dip, and the edge holds when you sit on it to put socks on. The memory foam layer on top takes the pressure off a shoulder or a hip, and eight inches is deep enough that a 90 kg person does not feel the base through it.",
-       "beat": "It is heavy and it cannot be folded, so getting it up a staircase is a two-person job and it will not go round a tight turn. Memory foam on top sleeps warmer than a plain spring mattress, which matters in a Delhi June. At Rs 18,502 it costs about Rs 4,000 more than a good orthopaedic foam mattress, and the money buys motion isolation rather than firmness. Suits a couple, especially two people of different weights; a single sleeper with a bad back should look at the firm foam below.",
+       "beat": "It is heavy and it cannot be folded, so getting it up a staircase is a two-person job and it will not go round a tight turn. Memory foam on top sleeps warmer than a plain spring mattress, which matters in a Delhi June. At Rs 18,502 it costs about Rs 4,000 more than a good orthopaedic foam mattress, and the money buys motion isolation rather than firmness. Know what the warranty covers: the foam, not the springs, and no coil count or gauge is printed to judge the part that does the work.",
        "checked": "2026-12-29"
       },
       {
@@ -993,46 +1031,48 @@
        ],
        "specs": [
         {
+         "k": "Layers",
+         "v": "1 in SmartGRID, 2 in ortho support grid, 0.25 in felt, 4 in pocket springs, 0.5 in high resilience foam"
+        },
+        {
          "k": "Springs",
-         "v": "4 in carbon tempered steel pocketed coils"
+         "v": "4 in carbon tempered steel pocketed coils; coil count and wire gauge not printed"
         },
         {
-         "k": "Comfort layers",
-         "v": "1 in SmartGRID, 2 in Ortho Relief foam, 0.5 in Ortho support foam"
-        },
-        {
-         "k": "Cover",
-         "v": "550 GSM melange fabric, with an anti-skid base"
+         "k": "Foam density",
+         "v": "Not printed for any foam layer"
         },
         {
          "k": "Height",
-         "v": "8 in"
+         "v": "8 in, and the printed layers add to 7.75 in"
         },
         {
-         "k": "Sizes",
-         "v": "Single 72, 75, 78 or 84 in by 36 in; larger sizes on the same listing"
+         "k": "Trial",
+         "v": "100 nights, with a wrong-size report needed within 10 days of delivery"
         },
         {
-         "k": "Price",
-         "v": "Rs 23,290 for a single at 8 in; Rs 24,490 for the 84 in single"
+         "k": "Warranty",
+         "v": "10-year limited; sagging over 1 in covered; pays on a credit schedule capped at 90 per cent"
         }
        ],
-       "proof": "Price, the 8 inch height, the four inch pocketed coil layer and the other layer thicknesses read on The Sleep Company's own product page and its construction diagram on 29 Dec 2026; the page prints 4.8 from 14,989 reviews",
+       "proof": "Price, the 8 inch height and every layer thickness read on The Sleep Company own product page and its construction note on 29 Dec 2026: 1 inch SmartGRID, 2 inches ortho support grid, 0.25 inch felt, 4 inches pocket spring, 0.5 inch high resilience foam. The page prints 4.8 from 14,989 reviews. Trial 100 nights with a size error reported within 10 days. Warranty 10-year limited, sagging over 1 inch covered, paid on a credit schedule that caps at 90 per cent of the purchase price.",
        "what": "A hybrid mattress from The Sleep Company that puts four inches of pocketed steel coils under an inch of its SmartGRID and two inches of orthopaedic foam, sold at Rs 23,290 for a single at eight inches thick.",
        "does": "Pocketed coils are the answer to two people on one bed: each spring sits in its own pocket and compresses on its own, so one person turning over does not lift the other. The SmartGRID layer above them spreads pressure across the contact points, which is what stops the shoulder or the hip taking the load, and the foam layers are stacked in the order the diagram prints, comfort over support over the coils.",
-       "beat": "Where it loses: it is the most expensive mattress in this group at Rs 23,290 for a single, and a hybrid with this much foam on top will still sleep warmer than a plain latex one. The maker publishes no coil count, which is the number that would tell you how dense the spring layer is. Suits a couple who wake each other up, or a back that aches on plain foam; a single sleeper on a budget is paying for springs they do not need.",
+       "beat": "Where it loses: it is the most expensive mattress in this group at Rs 23,290 for a single, and a hybrid with this much foam on top will still sleep warmer than a plain latex one. The maker publishes no coil count and no wire gauge, the two numbers that would tell you how dense and how strong the spring layer is, and no foam density for the layers above it. The warranty pays on a credit schedule that caps at 90 per cent, so the tenth year is not the price back. Suits a couple who wake each other up, or a back that aches on plain foam; a single sleeper on a budget is paying for springs they do not need.",
        "checked": "2026-12-29",
        "rating": 4.8,
        "ratings": 14989,
        "ratingsNote": "on The Sleep Company's own store",
-       "countLabel": "reviews"
+       "countLabel": "reviews",
+       "evidenceNote": "The layer stack is printed on the maker page and the thicknesses add to 7.75 inches against a stated 8, which the card notes rather than rounding away. No foam density and no coil count or gauge is printed anywhere on the page, so the card carries none. The page also carries a doctor endorsement badge from an association the card does not repeat, because no report behind it is published."
       }
-     ]
+     ],
+     "desc": "Pocket springs are the one construction where the number that matters is the coil count and the wire gauge, and neither maker here prints either. The Sleep Company prints every layer thickness and the steel it uses; Wakefit prints the spring type and nothing more. Both cards say which numbers are missing. Read the warranty rows before the price: Wakefit covers the foam and names no spring, and The Sleep Company pays out on a credit schedule that is capped below the purchase price."
     },
     {
      "slug": "orthopaedic-firm",
      "name": "Orthopaedic firm",
-     "gate": "A mattress firm enough to hold the spine straight and thin enough to keep the frame you own.",
+     "gate": "Firm enough to hold the spine straight, thin enough to keep the frame you own, with the warranty quoted from the policy rather than the badge.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -1056,18 +1096,26 @@
          "v": "Medium firm"
         },
         {
-         "k": "Construction",
-         "v": "AirGen memory foam over high-resilience foam"
+         "k": "Layers",
+         "v": "AirGen memory foam over high-resilience foam; thickness and density of each layer not printed"
         },
         {
          "k": "Size",
          "v": "Queen, 60 x 78 inch"
+        },
+        {
+         "k": "Trial",
+         "v": "None: SleepyCat fine print excludes Flipkart orders from its 100 nights"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years; sagging over 1 in covered; free repair or replacement in year 1, pro-rated credit after"
         }
        ],
-       "proof": "4.4 from 12,328 ratings on the Flipkart listing that carries the Rs 13,999 price for the 5 inch queen",
+       "proof": "4.4 from 12,328 ratings on the Flipkart listing that carries the Rs 13,999 price for the 5 inch queen, read 29 Dec 2026. AirGen memory foam over high-resilience foam. No layer thickness or density is printed. Warranty 10 years, sagging over 1 inch covered, free repair or replacement in the first year and a pro-rated credit after it. No trial, because SleepyCat excludes marketplace orders.",
        "what": "A five-inch medium-firm foam mattress at Rs 13,999, for a back that needs the mattress to hold its shape rather than the body to sink into it.",
        "does": "The firmness is the point: medium firm is the setting that keeps the spine straight for most sleepers, and the high-resilience base stops the memory foam layer from bottoming out after a year. Five inches is thin enough that it sits on an existing bed frame without a new base, and the cover comes off to wash.",
-       "beat": "Five inches is the compromise: a heavy sleeper will feel the frame through it and it will not last the decade a deeper mattress does. It is foam, so it sleeps warmer and it does not isolate movement the way pocket springs do - two people on it will feel each other turn. At Rs 13,999 it is Rs 4,500 less than the pocket spring, and the saving is exactly the springs. Suits a single sleeper or a couple who both like a firm bed, and anyone replacing a mattress on a frame that is still good.",
+       "beat": "Five inches is the compromise: a heavy sleeper will feel the frame through it and it will not last the decade a deeper mattress does. It is foam, so it sleeps warmer and it does not isolate movement the way pocket springs do, and two people on it will feel each other turn. At Rs 13,999 it is Rs 4,500 less than the pocket spring, and the saving is exactly the springs. Know that the trial does not reach this listing, so the warranty is the only protection, and the maker prints no density to say how long the foam holds.",
        "checked": "2026-12-29"
       },
       {
@@ -1083,40 +1131,42 @@
        "specs": [
         {
          "k": "Firmness",
-         "v": "Medium firm, on the maker's own scale"
+         "v": "Medium firm, on the maker own scale"
         },
         {
-         "k": "Construction",
-         "v": "5-zone dual density layer, high density bonded foam, HR foam layer"
+         "k": "Layers",
+         "v": "5-zone dual density layer over high density bonded foam, HR foam under the quilting; thicknesses not printed"
         },
         {
-         "k": "Cover",
-         "v": "Knitted fabric with memory foam quilting"
+         "k": "Foam density",
+         "v": "Not printed for any layer"
         },
         {
          "k": "Sizes",
          "v": "72 x 30, 72 x 35, 72 x 36 in, in 6 in and 8 in thickness"
         },
         {
-         "k": "Price by size",
-         "v": "Rs 13,166 for 72 x 30 in at 6 in, up to Rs 19,150 at 72 x 35 in and 8 in"
+         "k": "Warranty",
+         "v": "Policy runs 1 to 10 years by product: core sagging only, dips under 1 in excluded, pro-rated after year 1"
         },
         {
-         "k": "Warranty",
-         "v": "15 years, printed on the maker's page"
+         "k": "Price by size",
+         "v": "Rs 13,166 for 72 x 30 in at 6 in, up to Rs 19,150 at 72 x 35 in and 8 in"
         }
        ],
-       "proof": "Price, the size and thickness ladder, the medium firm rating and the 15 year warranty read on Duroflex's own product page on 29 Dec 2026; the page prints 4.59 from 17 reviews",
+       "proof": "Price, the size and thickness ladder and the medium firm rating read on Duroflex own product page on 29 Dec 2026; the page prints 4.59 from 17 reviews. The warranty is quoted from the Duroflex warranty policy the same day, which runs 1 to 10 years by product, limits failure to sagging of the mattress core, and excludes dips under 1 inch on mattresses up to 5 inches thick and under 1.5 inches above that. The product page states a 15-year warranty and the policy caps at 10, so the card carries the policy and says the two disagree.",
        "what": "An orthopedic mattress from Duroflex built up in foam layers, rated medium firm by the maker, sold at Rs 13,166 for a 72 by 30 inch single at 6 inches thick.",
        "does": "The layering is the argument: a five-zone dual density layer over high density bonded foam, with an HR foam layer under the quilting, which is a construction that holds its shape in the middle where a cheap foam mattress sags first. Medium firm is the rating most back-pain buyers are actually looking for, firm enough to stop you sinking at the hip, soft enough not to leave a shoulder aching. The 15 year warranty is the maker's own statement about how long the foam is expected to last.",
-       "beat": "Where it loses: it is a foam mattress, so it sleeps warmer than a spring or latex one and it has no bounce for anyone who wants that. The maker publishes no foam density, which is the number that would settle how it ages, and the price climbs steeply with size, from Rs 13,166 to Rs 19,150 for a wider and thicker single. Suits a back that aches on a soft mattress, in a room that stays cool; a hot sleeper should look at the latex mattress above.",
+       "beat": "The layering is the argument: a five-zone dual density layer over high density bonded foam, with an HR foam layer under the quilting, which is a construction that holds its shape in the middle where a cheap foam mattress sags first. Medium firm is the rating most back-pain buyers are actually looking for. The warranty needs reading twice: the page says fifteen years and the policy runs one to ten, covers the core sagging only, and excludes a dip under an inch, which is the sag most owners actually notice.",
        "checked": "2026-12-29",
        "rating": 4.6,
        "ratings": 17,
        "ratingsNote": "on Duroflex's own store, which prints 4.59 from 17 reviews and is shown here to one decimal",
-       "countLabel": "reviews"
+       "countLabel": "reviews",
+       "evidenceNote": "No foam density is printed on the maker page or in the layer description, so the card carries none. The warranty row is the policy page, not the product page badge: the policy states 1 to 10 years by product with a pro-rated schedule after the first year, and the product page states 15 years, which is a conflict the card reports rather than resolves in the maker favour."
       }
-     ]
+     ],
+     "desc": "Firm is the easy part to claim and the hard part to check, so these cards lean on what the makers print: the layer stack, the warranty policy and its exclusions. Duroflex and SleepyCat both sell a medium-firm foam mattress at a similar price and their warranties are not similar at all. Duroflex runs one to ten years by product and excludes dips under an inch; SleepyCat covers sagging over an inch and gives a pro-rated credit after the first year. Neither prints a foam density."
     }
    ],
    "floor": {

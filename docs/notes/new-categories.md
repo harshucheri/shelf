@@ -164,3 +164,42 @@ heads so the cost per year is on the card.
   oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short
   term, with the effect smaller in longer studies.
 - The branch line carries the head-cost argument, because that is the number nobody prints.
+
+### Mattresses, 29 Dec 2026
+
+Gate: the layer stack with thicknesses, the foam density in kg/m3 for every layer, coil count and gauge where
+printed, the trial and return terms, and the warranty quoted from the policy rather than the badge.
+
+What the market actually prints:
+- **Density is mostly unpublished.** Across SleepyCat, Wakefit, Duroflex and The Sleep Company, the only
+  per-product density figure found is Wakefit's own durability guide naming 72 kg/m3 for the high-density base
+  foam of its orthopaedic memory foam mattress. SleepyCat prints every layer thickness and no density. Duroflex
+  prints "high density bonded foam" with no number. The Sleep Company prints all five layer thicknesses and no
+  density. Every card now carries a density row that says which figure is printed and which is missing.
+- **Layer thicknesses are printed by two makers**: SleepyCat (1 in memory foam, 1 in transition, 2 to 8 in base)
+  and The Sleep Company (1 in SmartGRID, 2 in ortho grid, 0.25 in felt, 4 in pocket spring, 0.5 in HR foam,
+  which adds to 7.75 in against a stated 8).
+- **No spring maker prints a coil count or a wire gauge.** The Sleep Company names the steel and the coil depth;
+  Wakefit names the spring type. Neither count nor gauge appears anywhere.
+
+Two card errors this pass found and fixed:
+- **Wakefit's ten-year warranty covers the mattress foam.** Its policy names foam as the covered component and
+  excludes the cover, zipper and runner. The pocket-spring card had been carrying "10 years on the spring unit",
+  which the policy does not support. The policy also limits replacement to the first year and pays a pro-rated
+  refund after it, so "ten years" is one year of replacement and nine of partial refund.
+- **SleepyCat's 100-night trial does not apply to marketplace orders.** Its refunds page lists Flipkart, Amazon
+  and quick-commerce orders as outside the trial. The two SleepyCat cards on Flipkart had been repeating the
+  trial headline. They now say there is no trial and, for the latex card, point to the maker's own site if the
+  trial matters more than the price.
+- **Duroflex's own documents disagree**: the product page states a 15-year warranty, the warranty policy runs
+  1 to 10 years by product, limits failure to sagging of the core, and excludes dips under 1 in on mattresses up
+  to 5 in thick. The card carries the policy and says the two disagree.
+
+Warranty shapes across the four makers, all read 29 Dec 2026:
+- SleepyCat: 10 years, sagging over 2.54 cm covered, year one free repair or replacement, pro-rated credit after.
+- Wakefit: 10 years on the foam, sagging over 1 in covered, replacement only in year one, pro-rated refund after.
+- The Sleep Company: 10-year limited, sagging over 1 in covered, credit schedule capped at 90 per cent.
+- Duroflex: 1 to 10 years by product, core sagging only, dips under 1 in excluded, pro-rated after year one.
+
+The Sleep Company's page carries a "Recommended by Doctors at AIHA" badge and calls the mattress AIHA certified.
+No report behind it is published on the page, so the card does not repeat it.
