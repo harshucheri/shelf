@@ -257,62 +257,79 @@
     {
      "slug": "hinged",
      "name": "Hinged",
-     "gate": "",
+     "gate": "The board named, all three dimensions printed, and a warranty term.",
      "picks": [
       {
+       "brand": "Damro",
+       "name": "Carvin two door wardrobe, 200 cm tall",
+       "price": 27890,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/kwca002-wardrobe-carvin-with-2-doors-wgm02m42-13782-Bengaluru",
+       "image": "photos/p14/wardrobe-damro-carvin-1.jpg",
        "images": [
-        "photos/p6/wardrobe-wakefit-twill-1.jpg"
+        "photos/p14/wardrobe-damro-carvin-1.jpg"
        ],
        "specs": [
         {
-         "k": "Doors",
-         "v": "Two, hinged"
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
         },
         {
          "k": "Size",
-         "v": "60 cm wide, 47.6 cm deep, 182.4 cm tall"
+         "v": "100 cm wide x 55 cm deep x 200 cm high"
         },
         {
-         "k": "Shelves",
-         "v": "Three adjustable and one fixed, per the maker"
-        },
-        {
-         "k": "Material",
-         "v": "18 mm particle board, laminate finish"
-        },
-        {
-         "k": "Weight",
-         "v": "65.1 kg"
-        },
-        {
-         "k": "Assembly",
-         "v": "Knock-down, installed on delivery"
+         "k": "Doors",
+         "v": "Two, hinged, with a lock"
         },
         {
          "k": "Warranty",
-         "v": "One year"
-        },
-        {
-         "k": "Also sold",
-         "v": "Rs 10,449 on Flipkart, the listing that states a drawer"
+         "v": "36 months"
         }
        ],
-       "brand": "Wakefit",
-       "name": "Twill 2-Door Wardrobe",
-       "price": 9888,
-       "store": "Wakefit",
-       "rating": 4.4,
-       "ratings": 2507,
-       "url": "https://www.wakefit.co/wardrobes/twill-2-door-wardrobe/WWRB2TWILLCWR2",
-       "image": "photos/p6/wardrobe-wakefit-twill-1.jpg",
-       "proof": "Two SKUs, not two disagreeing descriptions, and the model codes are what told me. The maker's store sells the Twill 2-door as WWRB2TWILLCWR2 (Columbia Walnut), WWRB2TWILLDBR2 (Dark Brown) and WWRB2TWILLNOR2 (Napa Oak, described on its own page as \"without drawer & mirror, no hanging area\"), at Rs 9,888, Rs 9,799 and Rs 9,109, and the Columbia Walnut page describes three adjustable shelves and one fixed shelf, free assembly and a one-year warranty. The Flipkart listing carries WWRB2DTWILLCW - the same code with a D - states the drawer, and sells at Rs 10,449. I searched the maker's own catalogue for WWRB2DTWILLCW and it returns nothing: the D configuration is not on wakefit.co, so the maker's store cannot be its source and the listing is. That also explains the finish mismatch - the maker names Dark Brown and Maple where the listing shows Columbian Walnut - because they are not the same SKU. Dimensions come from the listing's spec block: 60 cm wide, 47.6 cm deep, 182.4 cm tall, 18 mm particle board with laminate, knock-down, 65.1 kg. The rating is the product's, not the seller's: 4.4 from 2,507 ratings, against the seller block one line below that reads 4.5 for Wakefit over eleven years. The frame is the listing's own gallery image, matched on WWRB2DTWILLCW in the file name. Read 28 Dec 2026.",
-       "what": "A two-door hinged wardrobe in 18 mm particle board with a walnut laminate, 60 cm wide, 47.6 cm deep and 182.4 cm tall, sold by Wakefit direct at Rs 9,888 without a drawer, and on Flipkart at Rs 10,449 as a drawer version that the maker's own store does not list.",
-       "does": "The number that decides this branch is 60 cm: it is the narrowest two-door wardrobe of the kind that sells in volume, so it goes into a bedroom wall where a 90 cm wardrobe will not, and 182.4 cm keeps it under a ceiling fan. Inside, the maker describes three adjustable shelves and one fixed shelf, which is more usable than the three-shelf cabinets at this price because you set the gaps to your own boxes, and the 18 mm board is the thickness that stops a shelf sagging under stacked bedding. It is also the cheapest route in the branch at Rs 9,888 bought direct, Rs 561 under the listing. 2,507 ratings at 4.4 on the Flipkart listing is a sample you can read, and the complaints in it are about delivery and assembly rather than the cabinet coming apart.",
-       "beat": "Where it loses: there is no hanging rod in anything the maker describes, so this is a cupboard for folded clothes and boxes rather than a wardrobe you hang shirts in - if hanging matters, the 90 cm wardrobes with a rod are the ones to read. The drawer is a different SKU, not a detail: the maker sells this cabinet without one at Rs 9,888 and the drawer version exists only on the Flipkart listing at Rs 10,449, so if the drawer is the reason you want it, that listing is the only place to buy it. It is particle board under a laminate, so an edge that takes water swells and never recovers, and a one-year warranty will not cover that. At 65.1 kg on a 60 cm footprint it is top-heavy enough to want the wall anchor, and it arrives knock-down, so how square it sits is down to the fitter. Cost to own is nothing beyond a dry cloth. It suits a rented bedroom or a guest room that needs storage without eating floor; the step up is a solid-wood almirah if you expect to move it three times.",
-       "checked": "2026-12-29",
-       "ratingsNote": "4.4 from 2,507 ratings, counted at Flipkart",
-       "countLabel": "ratings",
-       "why": "Sixty centimetres wide, so it goes on a bedroom wall where a 90 cm wardrobe will not, and tall enough to hang a shirt without it touching the shelf."
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 27,890 for the Carvin two door wardrobe, engineered wood with a melamine finish, 100 cm wide by 55 cm deep by 200 cm high, modern style, made by D.R. Exports, with a 36-month warranty. The page prints no weight, no shelf count and no buyer review.",
+       "what": "A two door engineered wood wardrobe with a melamine finish, 200 cm tall and 100 cm wide.",
+       "does": "It prints its full size and three years of warranty, so the wall it fits and how long it is covered are both known before ordering.",
+       "beat": "Damro's Rio prints its size and gives two drawers and a mirror, but its warranty runs 12 months against this one's 36.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood with melamine finish, 100 x 55 x 200 cm printed, and 36 months of warranty."
+      },
+      {
+       "brand": "Damro",
+       "name": "Rio two door wardrobe with mirror, 120 cm wide",
+       "price": 18900,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/bkwb011-wardrobe-with-2-doors-m42-5658-Bengaluru",
+       "image": "photos/p14/wardrobe-damro-rio-1.jpg",
+       "images": [
+        "photos/p14/wardrobe-damro-rio-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "120 cm wide x 54 cm deep x 182 cm high"
+        },
+        {
+         "k": "Doors",
+         "v": "Two, one with a full length mirror"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 18,900 for the Rio two door wardrobe, engineered wood with a melamine finish, 120 cm wide by 54 cm deep by 182 cm high, a full length mirror on one shutter and two drawers at the bottom, with a 12-month warranty. The page prints no weight and no buyer review.",
+       "what": "A two door engineered wood wardrobe with a full length mirror and two bottom drawers, 120 cm wide.",
+       "does": "The mirror is on the door and the drawers are built in, so a bedroom needs no separate mirror and no separate drawer unit.",
+       "beat": "It is wider than the Carvin and carries the mirror and drawers, but it gives 12 months of warranty where the Carvin gives 36.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood, 120 x 54 x 182 cm printed, with a full length mirror, two drawers and 12 months of warranty."
       }
      ]
     },
@@ -650,7 +667,7 @@
     {
      "slug": "bookcases",
      "name": "Bookcases",
-     "gate": "The board named, all three dimensions printed, the shelf count, and a warranty term.",
+     "gate": "Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.",
      "picks": [
       {
        "brand": "Nilkamal",
@@ -693,7 +710,7 @@
     {
      "slug": "tv-units",
      "name": "TV units",
-     "gate": "The board named, all three dimensions printed, and a warranty term.",
+     "gate": "Board, three dimensions and warranty printed. Nilkamal's newer listings print them; older ones print nothing.",
      "picks": [
       {
        "brand": "Nilkamal",
@@ -736,7 +753,7 @@
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
-     "gate": "The board named, all three dimensions printed, the shelf count, and a warranty term.",
+     "gate": "Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.",
      "picks": [
       {
        "brand": "Nilkamal",
@@ -779,9 +796,81 @@
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
-     "gate": "",
-     "empty": "The volume seller is a plastic modular drawer system at 4.1 from 21,701 ratings (Rs 910); the wooden chests of drawers in the branch carry counts in the hundreds.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named, all three dimensions printed, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Damro",
+       "name": "Bestof chest of drawers, 4 drawers and a door, 100 cm wide",
+       "price": 16700,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/kdr008-chest-of-drawers-with-4-drawers-m62m50-8941-Bengaluru",
+       "image": "photos/p14/chest-damro-bestof-1.jpg",
+       "images": [
+        "photos/p14/chest-damro-bestof-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "100 cm wide x 45 cm deep x 93 cm high"
+        },
+        {
+         "k": "Drawers",
+         "v": "Four, plus a cupboard door"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 16,700 for the Bestof chest with four drawers and a door, engineered wood with a melamine finish, 100 cm wide by 45 cm deep by 93 cm high, made by D.R. Exports, with a 36-month warranty. The page prints no weight and no buyer review. Nilkamal's only chest of drawers is a plastic four layer tower at Rs 3,360, which is a different object and does not enter this branch.",
+       "what": "An engineered wood chest with four drawers and a cupboard door, 100 cm wide and 93 cm tall.",
+       "does": "Four drawers and a door in one 100 cm width hold folded clothes and odd things without a separate cupboard.",
+       "beat": "Damro's Topia is 80 cm wide with four drawers only and costs Rs 18,400, so this one holds more in less wall and costs less.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood with melamine finish, 100 x 45 x 93 cm printed, four drawers and a door, 36 months of warranty."
+      },
+      {
+       "brand": "Damro",
+       "name": "Topia chest of drawers, 4 drawers, 80 cm wide",
+       "price": 18400,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/kdr006-chest-of-drawers-with-4-drawers-m42m41-9094-Bengaluru",
+       "image": "photos/p14/chest-damro-topia-1.jpg",
+       "images": [
+        "photos/p14/chest-damro-topia-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "80 cm wide x 48 cm deep x 100 cm high"
+        },
+        {
+         "k": "Drawers",
+         "v": "Four"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 18,400 against a printed MRP of Rs 19,990 for the Topia chest with four drawers, engineered wood with a melamine finish, 80 cm wide by 48 cm deep by 100 cm high, contemporary style, made by D.R. Exports, with a 36-month warranty. The page prints no weight and no buyer review.",
+       "what": "A narrow engineered wood chest of drawers, 80 cm wide and 100 cm tall.",
+       "does": "It is 20 cm narrower than the Bestof, so it fits a gap beside a bed where a wider chest will not.",
+       "beat": "It gives the same four drawers and the same three years of warranty, and it is the one to take when the wall space is 80 cm rather than 100.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood, 80 x 48 x 100 cm printed, four drawers and 36 months of warranty."
+      }
+     ]
     }
    ],
    "blurb": "Shelving by the load a shelf carries and the wall it hangs from, because a shelf that sags or lets go takes everything with it."
