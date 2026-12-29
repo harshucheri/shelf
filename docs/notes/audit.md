@@ -558,3 +558,26 @@ so the branch stays empty with these facts recorded until a clean frame exists.
 
 SleepyCat is a source worth keeping: `sleepycat.in/products/<handle>.json` and
 `sleepycat.in/search/suggest.json?q=<term>&resources[type]=product` both serve the full record without a browser.
+
+## Beds and bed frames: what SleepyCat prints (29 Dec 2026)
+
+SleepyCat's bed records serve to a plain fetch and were read in full. They do not carry the facts this branch needs.
+
+- **Ohayo Bed, Rs 19,799:** acacia solid wood, described as termite resistant, a printed claim that it takes 10,000
+  continuous jumps without a sound, and free installation. No dimensions in centimetres or inches, no warranty
+  term, no weight limit printed.
+- **Katachi Bed, Rs 24,999:** acacia wood with a hand-tufted upholstered headboard, free installation. Again no
+  dimensions and no warranty term.
+
+So the branch gate - solid wood named, dimensions printed, a warranty term - cannot be met from this source. The
+material is named and the construction claim is printed, which is worth having, but a bed is bought against a
+mattress size and a room, and neither is printed here.
+
+That leaves furniture needing a source that prints dimensions and warranty as a matter of course. IKEA does, but its
+Indian store needs a working category page before any product can be reached, and its article-number URLs did not
+resolve in this session. The other candidates (Urban Ladder, Wooden Street, Godrej Interio, Durian) all render by
+script and need the browser.
+
+**Standing lesson, recorded after getting it wrong twice today:** check the photograph before building the card,
+at 390px where any printed copy lands, not in a thumbnail. Three recliner cards were built and pulled before that
+check became a habit.
