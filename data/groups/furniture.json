@@ -56,28 +56,28 @@
      "name": "Leather",
      "gate": "",
      "empty": "Leatherette three-seaters sell in small numbers: the best is 4.2 from 225 ratings at Rs 9,836, and everything behind it is 3.7 from about 106.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one fold-out that comes closest is a 6x3 single jute-fabric sofa bed at 4.3 from 2,550 ratings (Rs 6,549); the rest of the branch is unbranded foam fold-outs with counts in the low hundreds.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "recliner",
      "name": "Recliner",
      "gate": "",
      "empty": "The Sleepyhead RX5 is 4.3 from 784 ratings at Rs 15,499 - a good rating on a thin count - and the recliners behind it are 3.9 from 326.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "modular",
      "name": "Modular",
      "gate": "",
      "empty": "Modular and L-shaped sofas are 3.9 from 3,226 ratings (Rs 14,207) and 4.0 from 1,368 at Rs 24,623; the rest sit at 3.5 with a few hundred.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "5 branches, none answered yet. Sofas sell in volume at 4.2 or under, with the counts split across colour and size variants."
@@ -93,21 +93,21 @@
      "name": "Solid wood",
      "gate": "",
      "empty": "Sheesham beds come from small workshops: the best on Flipkart carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings. The maker who sells solid wood direct is Wakefit, and it publishes no owner count on either of its sheesham beds - the Rico with storage at Rs 30,649 and the Venara without at Rs 25,154 are on wakefit.co with price and stock and nothing else, so there is no sample to put a card behind. That is the finding rather than a gap: on this branch the maker has the product and the listing has the owners, and neither has both.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
      "gate": "",
      "empty": "The only engineered wood bed that comes closest is the Wakefit Taurus box bed, which is a storage bed and is answered in that branch. The plain engineered wood beds that sell in volume are 3.9 from 33,060 ratings (Opus, Rs 13,999) and 4.0 from 13,396 (Carol, Rs 10,999).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "storage-beds",
@@ -157,8 +157,8 @@
      "slug": "upholstered",
      "name": "Upholstered",
      "gate": "",
-     "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and nothing in it has a thousand.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and the listings behind it are in ones and twos.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "5 branches, one answered. Storage beds carry the only bed with a card in this group."
@@ -174,7 +174,7 @@
      "name": "Sliding",
      "gate": "",
      "empty": "Sliding wardrobes come back in ones and twos: the best is 4.5 from 28 ratings at Rs 36,390, the next 3.2 from 13.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "hinged",
@@ -241,14 +241,14 @@
      "name": "Walk-in",
      "gate": "",
      "empty": "What sells as a walk-in is a collapsible PP cupboard at 3.8 from 80,796 ratings (Rs 998); a built-in walk-in system does not come back with a rating and a count to point at.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
      "gate": "",
      "empty": "The almirah results are dominated by an engineered wood wardrobe at 3.7 from 16,335 ratings, and no steel almirah in them is rated well enough to recommend.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. One hinged wardrobe is waiting on a clean photograph."
@@ -264,28 +264,28 @@
      "name": "Solid wood",
      "gate": "",
      "empty": "The one solid wood dining set that comes closest is the Deuba Sheesham 4-seater at 4.4 from 1,201 ratings (Rs 13,861); it is a single set, and it is not on a card yet. Everything that sells in volume is a foldable engineered wood set at 4.2 from 8,449 (Rs 998).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "glass-top",
      "name": "Glass top",
      "gate": "",
      "empty": "Glass-top dining sets are 4.1 from 8,104 ratings (Rs 19,999) and 4.2 from 795 at Rs 29,007.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "extendable",
      "name": "Extendable",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a dining table. The listing that comes closest is a multipurpose adjustable-height table on wheels at 4.3 from 8,254 ratings (Rs 1,764), which is not a dining table; every extendable dining set is 4.1 or below.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one listing that comes closest is a stackable plastic chair set at 4.3 from 1,371 ratings (Rs 9,390); the wooden dining chairs behind it carry 471.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. Foldable engineered wood sets are what sells here."
@@ -301,7 +301,7 @@
      "name": "Writing desks",
      "gate": "",
      "empty": "Study tables sell as Rs 300 folding laptop tables: 3.9 from 70,264 ratings (Rs 498) and 3.9 from 22,174 (Rs 298).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "computer-desks",
@@ -364,7 +364,7 @@
      "name": "Height-adjustable",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a standing desk. What sells is a multipurpose adjustable table at 4.1 from 24,711 ratings; the 4.3 from 8,254 is a wheeled utility table, not a desk you stand at.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "3 branches, none answered yet. The weakest corner of the marketplace."
@@ -430,13 +430,13 @@
      "name": "Executive",
      "gate": "",
      "empty": "Executive chairs top out at 4.1 from 5,828 ratings (Green Soul Vienna, Rs 8,490) and 4.1 from 3,663 (a leatherette executive chair at Rs 7,398).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
      "gate": "",
-     "emptyHead": "Nothing worth a card yet",
+     "emptyHead": "Not built yet",
      "empty": "A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place."
     },
     {
@@ -444,7 +444,7 @@
      "name": "Stools",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a bar stool. The one that comes closest is a dual-step ladder stool at 4.3 from 1,805 ratings (Rs 746), which is a kitchen step, not a bar stool; the stools behind it are 4.0 from 1,980.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, two answered. The mesh chair and the gaming chair both carry a pick; the executive and stool branches state what the market has."
@@ -460,28 +460,28 @@
      "name": "Wood",
      "gate": "",
      "empty": "Coffee tables are 4.1 from 6,864 ratings (Rs 984) and 4.2 from 3,878 (Rs 978), and the wood ones with any build behind them are 3.9 from 2,420.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "marble-and-stone",
      "name": "Marble and stone",
      "gate": "",
      "empty": "Marble-look coffee tables are 4.1 from 3,016 ratings (Rs 2,183), 4.2 from 1,183 (Rs 869) and 4.3 from 401 (Rs 882).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Not built yet"
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
      "gate": "",
      "empty": "Nesting table sets are 4.2 from 777 ratings and 4.2 from 473.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. Coffee tables are flat-pack items at 4.2 or under."
@@ -497,28 +497,28 @@
      "name": "Bookcases",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The volume listings are unbranded wooden and plastic racks: the best is 4.4 from 4,007 ratings for a 4-tier open rack, and the next is 3.7 from 3,706.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "tv-units",
      "name": "TV units",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one unit that comes closest is a wall-mounted engineered wood TV unit with four LED lights at 4.3 from 1,193 ratings (Rs 2,799); the rest of the branch is flat-pack units at 4.2 or under.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
      "gate": "",
      "empty": "Shoe racks sell as cheap engineered wood and bamboo stands: the best of them is 3.8 from 2,786 ratings (Rs 3,298) and the bamboo stands behind it are 3.9 from 1,908 at Rs 795.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
      "gate": "",
      "empty": "The volume seller is a plastic modular drawer system at 4.1 from 21,701 ratings (Rs 910); the wooden chests of drawers in the branch carry counts in the hundreds.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet."
