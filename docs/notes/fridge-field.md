@@ -179,3 +179,19 @@ So the rule tightens: when two models both carry a BEE label, compare BEE with B
 
 What settles it: Bosch's BEE label for this model (the register, or the label image on a retailer page), and a retailer price naming the SKU rather than an aggregated low.
 Both are the next browser pass.
+
+### The register, asked directly (30 Dec, 03:50)
+
+Asked the BEE register mirror (starlabel.in) for all four by brand and model, as the authority rather than a retailer page:
+
+- **Bosch KAN92VI35I: no entry.** The Bosch refrigerator page lists 163 models and this is not among them.
+- **Hitachi: the brand is not in the register index at all.** There is no starlabel.in/refrigerator/hitachi page; the index lists 69 brand spellings and Hitachi is not one of them.
+- **LG GL-X257AMC3: no entry.** The LG page carries 821 models and only two at or above 500 litres (GLT671 at 667 L 1 star 330 units, GLT681 at 674 L 1 star 331 units). The GL-X series is not in the mirror.
+- **Samsung RS76CG8003S9HL: not found** on the Samsung page either.
+
+So the mirror's coverage of large side-by-sides is thin, and the register cannot settle the number this branch turns on. Two consequences, both recorded on the shelf:
+
+1. **The LG's 524 units a year is a maker's figure, not a register figure.** LG's own 2026 catalogue prints it. A maker's number and a register number are not the same claim even when they agree, and the card must say which it is.
+2. **An absent register entry is itself a fact about the model in this market.** It does not mean the fridge is unlabelled - every fridge sold in India carries a BEE label - it means this mirror does not carry it, and the label itself would have to be read from the product or from BEE's own portal, whose search is not reachable without the form.
+
+The branch therefore stands as it is: four candidates, prices and capacities named, the running-cost comparison explicitly not made, and the reason on the page.
