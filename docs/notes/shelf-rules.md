@@ -313,3 +313,12 @@ One product gave three numbers in one hour: the extracted summary block on a pla
 - **The product record names the variants** and their prices, which is how the size the card names gets pinned.
 - **The extracted summary block is never a source.** It disagreed with both of the others.
 Where the page shows a discount, the card states the price the page shows and names the variant, and never prints the MRP as the price.
+
+## Every category names the one printed fact that decides quality (29 Dec, from Harsh)
+The sharpest form of the bar, and it goes in the gate, not in a note.
+
+- **Each category names the single printed fact that decides quality in it**, and every product in that category is judged on that fact: the roast date for coffee, the fluoride ppm for toothpaste, the loft and adjustability for a pillow, the density for foam, the grams of infusion for infused honey, the denier for a soft bag, the printed CADR and decibels for a purifier, the GSM for a towel, the fill weight for a quilt.
+- **A product whose only advantage is a low price comes off the shelf.** A cheaper product stays only where it matches the deciding fact, and the card says that is why it is there. "Good value" is never a reason on its own.
+- **Apply it inside the audit, not as a separate pass.** For each category: write its deciding fact into the category gate first, then audit that category's cards against it. Anything carded on price alone comes off, with the reason recorded. Anything that matches stays and says so on the card.
+
+Worked consequence, same day: the mattress branch's deciding fact is the density for foam and the material, thickness and warranty for latex. The Wakefit foam card stays because it prints a density the others do not, not because it is cheaper; the Hybrid Latex leads on sample, price and its printed latex layer; the Ultima stands beside it with its 4.18 from 131 stated.

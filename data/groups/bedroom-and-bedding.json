@@ -5,7 +5,7 @@
    "slug": "bedsheets",
    "name": "Bedsheets",
    "kind": "mainstream",
-   "gate": "Real cotton or linen you can wash hot, with a thread count and weave that suit daily use and a fitted depth that covers the mattress.",
+   "gate": "The deciding fact is the thread count in a named cotton with the weave stated: percale for a hot room, sateen for a smooth one. A sheet that prints neither is not carded on price.",
    "branches": [
     {
      "slug": "cotton-percale",
@@ -262,7 +262,7 @@
    "slug": "pillows",
    "name": "Pillows",
    "kind": "mainstream",
-   "gate": "A pillow you can set to your own neck: the fill stated plainly, the loft printed, and a height you can change.",
+   "gate": "The deciding fact is the loft and whether you can change it: a printed height in centimetres, or a zip and spare fill. Side sleepers need about 10 to 12 cm, back sleepers 8 to 10, stomach sleepers less.",
    "branches": [
     {
      "slug": "pillows-memory-foam",
@@ -697,7 +697,7 @@
    "slug": "cushions",
    "name": "Cushions",
    "kind": "mainstream",
-   "gate": "Foam that keeps its shape, a cover you can wash, and a size that fits where you will put it.",
+   "gate": "The deciding fact is the printed fill and the shape that holds it where it is needed - a wedge angle, a lumbar curve, a coccyx cut-out - because a cushion that prints neither is a cushion of unknown height.",
    "branches": [
     {
      "slug": "lumbar-and-back",
@@ -856,7 +856,7 @@
    "slug": "mattresses",
    "name": "Mattresses",
    "kind": "premium",
-   "gate": "A layer stack you can understand, foam or latex of a real density, and a feel that matches how you sleep.",
+   "gate": "The deciding fact is the density in kg/m3 for a foam mattress and the material, thickness and warranty for a latex one, since foam fails by the foam collapsing and latex does not fail that way.",
    "branches": [
     {
      "slug": "mattresses-memory-foam",
@@ -1271,7 +1271,7 @@
    "slug": "mattress-toppers",
    "name": "Mattress toppers",
    "kind": "mainstream",
-   "gate": "A topper that changes how the mattress under you feels, stays put, and comes from a maker who prints its thickness and density, with the trial and warranty quoted for the topper rather than the mattress it sits on.",
+   "gate": "The deciding fact is the printed thickness and the fill: a density figure for foam, a GOLS certification and a thickness for latex, and the warranty the maker attaches to the filling.",
    "blurb": "A layer that changes how the mattress under you feels, when the mattress itself is still sound.",
    "branches": [
     {
@@ -1450,7 +1450,7 @@
    "slug": "duvet-covers-and-quilts",
    "name": "Duvet covers and quilts",
    "kind": "mainstream",
-   "gate": "A fill that suits the season, in a cover that breathes, at a weight you can live with.",
+   "gate": "The deciding fact is the printed GSM fill weight for a quilt and the thread count for a cover, because those two numbers are what a warm quilt and a cool cover are made of.",
    "branches": [
     {
      "slug": "duvet-covers",
@@ -1557,7 +1557,7 @@
    "slug": "curtains",
    "name": "Curtains",
    "kind": "mainstream",
-   "gate": "Fabric that actually blocks light, and a panel that covers the window rather than part of it.",
+   "gate": "The deciding fact is the printed blackout figure or lining plus the fabric GSM, since 'blackout' on its own is a word a listing can print on anything.",
    "branches": [
     {
      "slug": "curtains-blackout",
@@ -1610,7 +1610,7 @@
    "slug": "bath-linen",
    "name": "Bath linen",
    "kind": "mainstream",
-   "gate": "A towel heavy enough to dry you in one pass, with the GSM printed rather than described as plush.",
+   "gate": "The deciding fact is the GSM printed by the maker, which is what separates a towel that dries you from a towel that moves water around.",
    "desc": "The towel you use every morning, in the weight the maker states.",
    "branches": [
     {
