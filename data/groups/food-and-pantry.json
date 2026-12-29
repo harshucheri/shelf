@@ -1026,13 +1026,21 @@
         {
          "k": "Price",
          "v": "Rs 665 for 250 g, Rs 1,260 for 500 g"
+        },
+        {
+         "k": "Freshness",
+         "v": "Roasted to order and shipped within two days, printed by the roaster on its own FAQ page, read 29 Dec 2026 - the freshness fact in the form this market publishes it, since the roaster prints no roast date on the bag record"
+        },
+        {
+         "k": "What it does not print",
+         "v": "No estate beyond the Chikmagalur region, no process, no varietal and no roast date on the product record; the card rests on the freshness statement and the 250 g price"
         }
        ],
-       "proof": "Price, roast and grind options read on Third Wave's own product page; no rating is published on the roaster's own page, so the card rests on the roaster's spec. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
+       "proof": "Rs 665 for 250 g, whole bean or ground to the method you pick, read on Third Wave's own product record on 29 Dec 2026. The roaster's FAQ states that all its coffee is roasted to order and shipped within two days, read the same day, which is the freshness fact this market publishes instead of a roast date on the bag. The record prints the Chikmagalur region and nothing further - no estate, no process, no varietal - and the card says so rather than filling the gap.",
        "what": "A Chikmagalur single origin from the café chain that made specialty coffee normal in Indian cities, roasted medium to medium-light and sold whole bean or ground coarse, medium or fine.",
        "does": "Brighter and more citric than the Attikan, with the sweetness that Chikmagalur beans are known for. It is the pick if you already know you like a lighter roast, or if you drink your coffee black and want to taste the fruit instead of the roast.",
        "beat": "Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },
