@@ -404,6 +404,27 @@ between the 217, the 201 and the 202 has not been read), electric toothbrushes (
 (Pedigree against Purepet), laptop stands (the two Portronics), and the three travel adapters. Each needs its printed fact
 read before the order changes, which is the next pass.
 
+## Pulse oximeters: the field widened, and the pick changed (29 Dec)
+
+Harsh's instruction to consider every option rather than the first few was applied to this branch first, because it was
+the obvious sample: three Dr Trust cards, chosen on price and count.
+
+**The field, seven candidates opened:** Contec's CMS50D1, CMS50-Pro and CMS50Q1 on the maker's Indian store, BPL's Smart
+Oxy, and Dr Trust's 217, 201 and 202. **Only Contec prints an accuracy figure at all**, and only Contec's own store sells
+direct to a buyer in India.
+
+- **Carded, new pick: Contec CMS50D1, Rs 859.** The maker prints ±2 per cent SpO2 from 70 to 100 per cent, ±4 per cent
+  below 70 and under low perfusion, and pulse rate ±2 bpm or ±2 per cent across 30 to 250 bpm, with a pulse waveform on
+  the same screen. It also prints the worse figure rather than only the good one, which is the mark of a specification
+  rather than a claim. What it does not print is a clinical validation study, and the card says so.
+- **Removed: Dr Trust 217, Rs 937.** Its own record says "accurately determines" and prints no accuracy figure, so it
+  cannot be judged on this branch's deciding fact, and a cheaper Contec now prints one. Recorded here so no lane re-adds it
+  without the figure.
+- **Left standing pending their pages: Dr Trust 201 and 202.** Their maker URLs 404 on the patterns tried, so whether they
+  print accuracy is unread. If they do, they compete on equal terms; if not, they follow the 217 off the shelf.
+
+The branch now shows its field on the page: seven candidates, one carded, one rejected with the figure that lost it.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health

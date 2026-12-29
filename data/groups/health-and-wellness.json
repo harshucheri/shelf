@@ -754,41 +754,44 @@
      "gate": "A device that prints what it measures - oxygen saturation, pulse rate and the perfusion index - and shows the reading on a display you can read in a dark room.",
      "picks": [
       {
-       "brand": "Dr Trust",
-       "name": "Pulse Oximeter 217, white",
-       "price": 937,
-       "store": "drtrust.in",
-       "url": "https://drtrust.in/products/dr-trust-usa-pulse-oximeter-217-white",
-       "image": "photos/p3/oximeter-drtrust-217.jpg",
+       "brand": "Contec",
+       "name": "CMS50D1 fingertip pulse oximeter with pulse waveform display",
+       "price": 859,
+       "store": "contecmed-india.com",
+       "url": "https://www.contecmed-india.com/products/cms50d1-fingertip-pulse-oximeter-spo-pulse-rate-monitor-with-pulse-waveform-display",
+       "image": "photos/p6/oximeter-contec-cms50d1-1.jpg",
        "images": [
-        "photos/p3/oximeter-drtrust-217.jpg"
+        "photos/p6/oximeter-contec-cms50d1-1.jpg"
        ],
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no rating was read on the maker's page for this model, so the card rests on the printed accuracy specification rather than on a buyer count",
        "specs": [
         {
-         "k": "Measures",
-         "v": "SpO2, pulse rate and perfusion index"
+         "k": "SpO2 accuracy",
+         "v": "±2 per cent from 70 to 100 per cent saturation, printed by Contec"
+        },
+        {
+         "k": "Below 70 per cent",
+         "v": "±4 per cent, and ±4 per cent under low perfusion - the maker prints the worse figure rather than only the good one"
+        },
+        {
+         "k": "Pulse rate",
+         "v": "30 to 250 bpm, ±2 bpm between 30 and 99 and ±2 per cent between 100 and 250"
         },
         {
          "k": "Display",
-         "v": "Large OLED, four-way orientation"
+         "v": "SpO2, pulse rate, perfusion index and a pulse waveform on the same screen"
         },
         {
-         "k": "Finger chamber",
-         "v": "Medical-grade silicone, hypoallergenic"
-        },
-        {
-         "k": "Batteries",
-         "v": "2 x AAA, included"
-        },
-        {
-         "k": "Warranty",
-         "v": "Six months, on registration"
+         "k": "What it does not print",
+         "v": "No clinical validation study and no CE or FDA clearance on the product record; the accuracy figures are the maker's own specification"
         }
        ],
-       "proof": "Rs 937 for the 217 in white read on Dr Trust's own store on 29 Dec 2026; that product page prints the three measurements (SpO2, pulse rate, perfusion index), the OLED display, the medical-grade silicone finger chamber, the two AAA batteries and the six-month warranty. No rating is claimed: Flipkart carries no listing for the 217 at all, checked on 29 Dec 2026, and the maker publishes none. No accuracy band is printed anywhere in this market. Re-opened on Dr Trust's own store on 29 Dec 2026: the page still sells the 217 in white at Rs 937, the only variant on its record.",
-       "what": "A fingertip oximeter: a clip over the nail that shines red and infrared light through the finger and works out how much oxygen the blood is carrying from how much of each colour comes back.",
-       "does": "It shows three numbers rather than one. The perfusion index is the one that matters and the cheap devices leave out: it says how strong the pulse at the fingertip is, so a low reading tells you the 94% beside it may be the device struggling rather than the lungs. The finger chamber is medical-grade silicone rather than hard plastic, which is what makes a two-minute reading comfortable enough to repeat, and it is the cheapest of the three at Rs 937.",
-       "beat": "No rating is claimed for this one, because Flipkart carries no listing for the 217 and the maker publishes none, so the two cards below are the ones with owners behind them. It also makes no water-resistance claim, where both of those print splash resistance. It suits someone who wants the perfusion index on a budget and does not need a record to go with it.",
+       "proof": "Rs 859 on Contec's own Indian store, read 29 Dec 2026, with the full accuracy specification printed on the same record: ±2 per cent SpO2 from 70 to 100 per cent, ±4 per cent below 70 and under low perfusion, and pulse rate ±2 bpm or ±2 per cent across 30 to 250 bpm. That printed specification is why it leads: none of the Dr Trust cards in this branch prints an accuracy figure at all.",
+       "what": "A fingertip oximeter that prints its accuracy the way a measuring instrument should, and shows the pulse waveform beside the number so a reading that is not settled can be seen rather than trusted.",
+       "does": "The number on an oximeter is only worth what its accuracy figure says. This one prints ±2 per cent in the useful band and, unusually, also prints the worse figure below 70 per cent and under low perfusion, which is where a cheap oximeter quietly stops being a measurement.",
+       "beat": "Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.",
        "checked": "2026-12-29"
       },
       {
@@ -871,7 +874,14 @@
        "beat": "The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.",
        "checked": "2026-12-29"
       }
-     ]
+     ],
+     "more": [
+      {
+       "name": "Dr Trust Pulse Oximeter 217, Rs 937",
+       "why": "prints no accuracy figure on its own product record, so it cannot be judged on the branch's deciding fact; a Contec at Rs 859 prints ±2 per cent in the same band"
+      }
+     ],
+     "fieldNote": "Seven candidates were opened for this branch: Contec's CMS50D1, CMS50-Pro and CMS50Q1 on the maker's Indian store, BPL's Smart Oxy, and Dr Trust's 217, 201 and 202. Only Contec prints an accuracy figure, and only Contec's store sells direct to a buyer in India."
     }
    ],
    "blurb": "4 branches, four answered. Each one states what gets in."
