@@ -347,6 +347,22 @@ price belonged to the Pro and the box description to the Lite, and the card was 
 Lite it describes, at Rs 3,949, and names the Pro and its price in a variant row. That is the variant rule catching a
 card that had passed two earlier reads.
 
+## Batch 18: food and pantry, maker cross-check (29 Dec)
+
+Three of the marketplace cards were checked against the makers' own stores, since Flipkart cannot be re-read:
+
+- **Happilo Essentials Californian Almonds 1 kg**: the maker sells the 1 kg at Rs 1,100 against the card's Rs 1,092. Eight
+  rupees apart, so the card is consistent with the maker and the marketplace price is not a different product.
+- **Farmley Trail Mix, 3 x 200 g**: the maker sells the three-pack at Rs 849 against the card's Rs 698. That is 18 per
+  cent, which is either a marketplace discount or a stale price; the card cites Flipkart and Flipkart cannot be read, so
+  the price stands as a dated reading and the maker's figure is recorded here rather than swapped in.
+- **Anveshan Bilona A2 Desi Cow Ghee, 750 ml mason jar**: the maker sells 500 ml at Rs 1,125 and 1 litre at Rs 2,200 and
+  no 750 ml jar at all, so the card's pack size cannot be checked at the maker. Recorded as a gap, not a contradiction.
+
+The lesson for this group is the same one the coffee branch produced: a marketplace price and a maker price for the same
+pack are two different facts, and neither replaces the other. The card keeps the price of the channel it cites, with its
+date, and the maker's figure goes beside it when the two are close enough to confirm the product is the same.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
