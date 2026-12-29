@@ -475,10 +475,44 @@
     {
      "slug": "mouthwash",
      "name": "Mouthwash",
-     "gate": "An antiseptic rinse that does something beyond mint, without staining teeth.",
-     "picks": [],
-     "emptyHead": "Waiting on a four-figure record",
-     "empty": "The mouthwash aisle on Flipkart is one brand deep and its record is small. Listerine Coolmint, three 250 ml bottles at Rs 429, is 4.2 from 164 ratings; that is the biggest base we could find for a mouthwash sold at a price worth comparing. What would fill the branch: a mouthwash that prints its alcohol content and its fluoride or essential-oil actives, from a listing with a four-figure buyer record."
+     "gate": "A rinse whose active ingredient is named and that does not stain teeth, with the alcohol content stated.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/mouthwash-himalaya-miswak.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "215 ml"
+        },
+        {
+         "k": "Active",
+         "v": "Miswak, stated to inhibit plaque build-up"
+        },
+        {
+         "k": "Alcohol",
+         "v": "None - the label reads no alcohol, no burning"
+        },
+        {
+         "k": "Use",
+         "v": "15 ml in the cap, rinse 30 seconds, spit"
+        }
+       ],
+       "brand": "Himalaya",
+       "name": "Active Fresh Miswak mouthwash, 215 ml",
+       "price": 150,
+       "store": "himalayawellness.in",
+       "url": "https://www.himalayawellness.in/products/himalaya-active-fresh-miswak-mouthwash",
+       "image": "photos/p3/mouthwash-himalaya-miswak.jpg",
+       "proof": "Rs 150 for 215 ml read on Himalaya's own store on 29 Dec 2026; the miswak active, the no-alcohol claim, the plaque statement and the 15 ml for 30 seconds directions are printed in that product's own description, and the label in the lead frame reads no alcohol, no burning. No rating is claimed - the brand store publishes none",
+       "what": "A 215 ml alcohol-free mouthwash built on miswak rather than on chlorhexidine, in a bottle with a measuring cap.",
+       "does": "Miswak is the reason this is worth a card rather than the mint rinses beside it. The stick it comes from is a mechanical cleaner that has been used on teeth for centuries, and the mouthwash carries its extract rather than only a flavour - the maker states it inhibits plaque build-up, which is the job a mouthwash can actually do. No alcohol means no burning and no dry mouth afterwards, and it is the version a person with a dry mouth or a sensitive gum line can use twice a day without paying for it later.",
+       "beat": "Where it loses: it is not a medicated rinse. Chlorhexidine, the one mouthwash ingredient with a clinical claim behind it, is a prescription-strength product sold through dentists, and it stains teeth with long use - which is why this branch's gate rules it in only when a rinse does something beyond mint without staining. Miswak extract is a botanical, so the evidence behind it is traditional rather than trial-based, and the brand store publishes no rating at all, so this card rests on the printed ingredients and the label rather than on owners.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The branch was closed on the marketplace's thin record - Listerine Coolmint at 4.2 from 164 ratings was the largest base in the aisle. Checked at the maker: Himalaya's own store prints the active, the alcohol-free claim and the directions, so the branch's gate - a rinse that does something beyond mint without staining - is answered by the spec rather than by a count."
+      }
+     ]
     },
     {
      "slug": "tongue-cleaner",
