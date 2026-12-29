@@ -360,7 +360,7 @@
      "name": "Gloves",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The glove searches returned unbranded multi-packs and no named model carrying both a rating and a count I can point at, so there is no listing here to hold to the numbers.",
-     "emptyHead": "Not built yet"
+     "emptyHead": "Searched: only unbranded multi-packs"
     },
     {
      "slug": "goggles",

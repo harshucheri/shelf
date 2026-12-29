@@ -459,7 +459,7 @@
      "name": "Portable SSD",
      "gate": "",
      "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.",
-     "emptyHead": "Not built yet"
+     "emptyHead": "Searched: only hard disks sold here"
     },
     {
      "slug": "hard-drives",
@@ -516,7 +516,7 @@
      "name": "NAS",
      "gate": "",
      "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.",
-     "emptyHead": "Not built yet"
+     "emptyHead": "Searched: only external drives, no NAS units"
     }
    ],
    "blurb": "Drives are a real decision. Memory cards are not: buy the speed class the camera needs - UHS-I V30 for 4K video - from SanDisk, Samsung or Lexar, and ignore the capacity claims on an unbranded card."
