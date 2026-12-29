@@ -86,7 +86,7 @@
     {
      "slug": "omega-3",
      "name": "Omega-3",
-     "gate": "EPA and DHA in milligrams per capsule printed on the label, with the oil's source and a batch test, not 'omega-3 1000 mg' and nothing else.",
+     "gate": "The EPA and DHA printed in milligrams, not a big omega-3 number and nothing else.",
      "picks": [
       {
        "brand": "MuscleBlaze",
@@ -161,7 +161,7 @@
     {
      "slug": "vitamin-d",
      "name": "Vitamin D",
-     "gate": "Cholecalciferol with the IU per tablet printed, in a strength a doctor would recognise, from a maker who shows the assay.",
+     "gate": "The strength printed in IU, from a maker who shows the assay.",
      "picks": [
       {
        "brand": "hk vitals",
@@ -202,7 +202,7 @@
     {
      "slug": "protein",
      "name": "Protein",
-     "gate": "Protein per scoop with the source named and a per-100 g figure, plus an amino acid profile or a lab test, not a proprietary blend.",
+     "gate": "Protein per scoop with the source named, and a lab test rather than a blend.",
      "picks": [
       {
        "brand": "Optimum Nutrition",
@@ -252,7 +252,7 @@
     {
      "slug": "kits",
      "name": "Kits",
-     "gate": "A box whose contents are listed on the outside and dated, with the sizes you actually use, not forty plasters and no gauze.",
+     "gate": "A box whose contents are listed and dated, with the sizes you actually use.",
      "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
      "emptyHead": "The best-scored kits have the fewest buyers"
     },
@@ -266,7 +266,7 @@
     {
      "slug": "antiseptics",
      "name": "Antiseptics",
-     "gate": "The active - povidone-iodine, chlorhexidine, hydrogen peroxide - with its strength printed, in a pack that will not leak in a cabinet.",
+     "gate": "The active and its strength printed, in a bottle that does not leak in a cabinet.",
      "picks": [
       {
        "brand": "Dettol",
@@ -443,7 +443,7 @@
     {
      "slug": "sprays",
      "name": "Sprays",
-     "gate": "A spray whose label names what is in it, for the places a hand cannot reach, with the cautions that come with the actives.",
+     "gate": "Reaches where a hand cannot, with the active named on the label.",
      "picks": [
       {
        "brand": "Volini",
@@ -527,7 +527,7 @@
     {
      "slug": "supports",
      "name": "Supports",
-     "gate": "A support that holds the joint or the spine still, sized by measurement rather than by small, medium and large, and honest about the fact that it supports rather than fixes.",
+     "gate": "Sized by measurement rather than small-medium-large, and honest that it supports rather than fixes.",
      "picks": [
       {
        "images": [
@@ -578,7 +578,7 @@
     {
      "slug": "bp-monitors",
      "name": "BP monitors",
-     "gate": "A cuff sized for an adult arm with its range printed, a validated model or a named validation study, and memory for two users.",
+     "gate": "A cuff that fits an adult arm, a validated model, and memory for two people.",
      "picks": [
       {
        "brand": "Omron",
@@ -769,7 +769,7 @@
     {
      "slug": "pulse-oximeters",
      "name": "Pulse oximeters",
-     "gate": "A device that prints what it measures - oxygen saturation, pulse rate and the perfusion index - and shows the reading on a display you can read in a dark room.",
+     "gate": "Prints what it measures and how accurate it is, on a screen you can read in the dark.",
      "picks": [
       {
        "brand": "Contec",

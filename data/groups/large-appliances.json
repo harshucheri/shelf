@@ -71,7 +71,7 @@
      "slug": "convertible",
      "name": "Convertible",
      "desc": "Can a fridge switch between fridge, freezer and both, and how much space does each mode actually give you?",
-     "gate": "The conversion modes named and what each does to the litre figures, whether the maker prints a temperature range for them, the star rating and the litres that hold in every mode.",
+     "gate": "The conversion modes named, with what each one does to the litres.",
      "picks": [
       {
        "images": [
@@ -691,7 +691,7 @@
     {
      "slug": "tabletop",
      "name": "Tabletop",
-     "gate": "Place settings and litres per cycle, with the footprint and whether it needs a tap connection or carries its own tank.",
+     "gate": "Place settings and litres per cycle, and whether it needs a tap or carries its own tank.",
      "empty": "The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings.",
      "emptyHead": "No product clears the bar"
     }

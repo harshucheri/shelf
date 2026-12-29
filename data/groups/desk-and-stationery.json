@@ -239,7 +239,7 @@
     {
      "slug": "fine-point-pens",
      "name": "Fine-point pens",
-     "gate": "A pen that states its ink type, its pack size and whether it refills, and prints a tip size where the maker does, with a real sample behind it.",
+     "gate": "A pen with a fine, wet line that does not skip, from a pack that states its tip size.",
      "desc": "The everyday 0.5 mm pen for signing, writing and the school bag, from a seven-rupee gel to a sixty-rupee rollerball.",
      "picks": [
       {

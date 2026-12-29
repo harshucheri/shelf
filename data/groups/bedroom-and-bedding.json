@@ -67,7 +67,7 @@
     {
      "slug": "cotton-sateen",
      "name": "Cotton sateen",
-     "gate": "100% cotton in a sateen weave, 300 thread count or more, smooth enough for every day but not so dense it sleeps hot.",
+     "gate": "Cotton with a smooth, slight sheen that feels cool rather than slippery, dense enough to last.",
      "picks": [
       {
        "brand": "haus & kinder",
@@ -885,7 +885,7 @@
     {
      "slug": "mattresses-memory-foam",
      "name": "Memory foam",
-     "gate": "Memory foam over a support base, medium feel, with the layer stack and the density of the foam printed where the maker prints it and said plainly where it does not.",
+     "gate": "Foam that takes the shape of your hips and shoulders over a base firm enough that you do not sink to the bottom.",
      "more": [
       {
        "name": "SleepyCat Ultima memory foam",
@@ -990,7 +990,7 @@
     {
      "slug": "mattresses-latex",
      "name": "Latex",
-     "gate": "Real latex, springy and cool, with the trial and return terms printed on the card - because a mattress you cannot send back is a guess, and SleepyCat does not run its trial on marketplace orders.",
+     "gate": "Real latex: it springs back, it sleeps cool, and the maker lets you send it back if it is wrong.",
      "picks": [
       {
        "images": [
@@ -1160,7 +1160,7 @@
     {
      "slug": "pocket-spring",
      "name": "Pocket spring",
-     "gate": "Two people on one bed, neither rolling into the other, with the spring layer and the foam above it described in the terms the maker actually prints.",
+     "gate": "Two people on one bed without one rolling into the other, under a top layer soft enough to sleep on.",
      "picks": [
       {
        "brand": "Wakefit",
@@ -1261,7 +1261,7 @@
     {
      "slug": "orthopaedic-firm",
      "name": "Orthopaedic firm",
-     "gate": "Firm enough to hold the spine straight, thin enough to keep the frame you own, with the warranty quoted from the policy rather than the badge.",
+     "gate": "Firm enough to keep the spine straight, thin enough to sit on the frame you already own.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -1377,7 +1377,7 @@
     {
      "slug": "mattress-toppers-memory-foam",
      "name": "Memory foam",
-     "gate": "Adaptive memory foam over a support layer, thickness printed, density stated or its absence named, with a base that grips.",
+     "gate": "Softens a mattress that is too firm, in a thickness that does the job without raising the bed.",
      "picks": [
       {
        "images": [
@@ -1432,7 +1432,7 @@
     {
      "slug": "mattress-toppers-latex",
      "name": "Latex",
-     "gate": "Natural latex in a topper, with the maker naming the latex, the certification and the thickness, and the trial quoted for the topper rather than the mattress.",
+     "gate": "A latex topper that gives pressure back instead of swallowing it, from a maker who names the latex.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -1491,7 +1491,7 @@
     {
      "slug": "fibre-and-quilted",
      "name": "Fibre and quilted",
-     "gate": "A washable fibre or quilted topper for warmth and a softer surface, from a maker who states the filling, the thickness and what holds it in place.",
+     "gate": "A washable fibre layer for warmth and a softer surface, in a thickness that stays where you put it.",
      "picks": [
       {
        "brand": "SleepyCat",

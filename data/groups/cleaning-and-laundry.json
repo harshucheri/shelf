@@ -421,7 +421,7 @@
     {
      "slug": "gel-and-liquid",
      "name": "Gel and liquid",
-     "gate": "A gel whose dose is printed, so you know how many sinks a bottle does, at a strength the maker states rather than implies.",
+     "gate": "A gel whose dose is printed, so you know how many sinks a bottle does.",
      "empty": null,
      "emptyHead": null,
      "desc": "Dish gel is bought by the bottle and used by the teaspoon, so the only number that compares two bottles is the cost per wash. Vim prints no dose on the front of the pouch, but the product directions give one teaspoon, about 5 ml, in a bowl of water, and at that dose the 3 litre pouch is about 600 washes, which is under a rupee a wash. Flipkart also prints the unit price on the listing, Rs 14 per 100 ml for the 3 litre against Rs 18 for the 2 litre, which is the same argument in the marketplace own words.",
@@ -559,7 +559,7 @@
     {
      "slug": "garbage-bags",
      "name": "Garbage bags",
-     "gate": "A bag whose thickness in microns is printed, in the litre size the bin actually is, sold by the count so the price per bag can be worked out.",
+     "gate": "A bag thick enough not to split on the way out, in the litre size your bin actually is.",
      "empty": "The split is clean and it survives reading the packaging. The listings that print a thickness in the title (51 micron) rate 3.7 from 19 ratings. The ones with a buyer base print none, and their pack panels do not either: I read the pack art on three of the best-sampled bags and every one prints the size, the count and a certification badge, and no micron figure. ELLA 19x21 compostable reads 120 bags and ISO 17088; CHIKMA reads 30 bags x 10 packs and ISO 9001:2015; BH Homes reads 120 bags and ISO 17088. The one bag with a large sample behind it, Presto medium at 4.4 from 56,171 on Amazon at about Rs 1.83 a bag, prints no thickness either and Amazon is not reachable from this shelf. So the answer is not that the listings hide it, it is that the category does not print it: a bin bag is bought on thickness and on whether the roll tears at the perforation, and no pack here states either. The branch fills when a pack panel prints microns beside a thousand ratings.",
      "emptyHead": "Neither the listings nor the packs print a thickness"
     }
@@ -583,7 +583,7 @@
     {
      "slug": "wipers",
      "name": "Wipers",
-     "gate": "A doubled blade, the maker own statement of whether the head can be replaced, and a handle that does not bend - because the blade is the part that wears, and whether it can be replaced is the whole cost of owning the thing.",
+     "gate": "Two edges, one wet and one dry, on a blade that can be replaced when it wears.",
      "empty": null,
      "emptyHead": null,
      "desc": "A wiper is a blade on a handle, and the only questions that matter are whether the blade is doubled and whether you can replace it when it dulls. No maker in this market prints the blade material or its width, so the gate asks for what they do print: the dual blade, the replaceability, and the handle. This one has two blades moulded into the handle, which means the whole squeegee is the consumable at Rs 425 rather than a head you swap.",

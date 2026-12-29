@@ -348,7 +348,7 @@
     {
      "slug": "riding-helmets",
      "name": "Riding helmets",
-     "gate": "The certification printed on the helmet and the shell it is built from: ISI 4151 is the legal floor here, ECE 22.06 sits above it, and DOT is an extra rather than a substitute. Where an independent impact test exists, that decides.",
+     "gate": "The certification printed on the helmet and the shell it is built from: ISI is the legal floor, ECE 22.06 sits above it. Where an independent impact test exists, that decides.",
      "picks": [
       {
        "brand": "SMK",
@@ -415,7 +415,7 @@
     {
      "slug": "site-helmets",
      "name": "Site helmets",
-     "gate": "Industrial helmets: IS 2925 and EN 397, protection from a falling object on a site, and not legal headgear on a motorcycle. Karam is the Indian maker that publishes its standards on its own pages, which is why the same name keeps appearing in this group; nothing here is carded on a count.",
+     "gate": "Certified for a site, IS 2925 and EN 397, and not legal on a motorcycle.",
      "picks": [
       {
        "images": [
@@ -466,7 +466,7 @@
     {
      "slug": "safety-gear-gloves",
      "name": "Gloves",
-     "gate": "Hand protection: EN 388 is the standard, and the four-digit code printed on the glove is the only claim worth reading. Karam is the Indian maker publishing that code on its own pages at these prices, which is why it recurs in this group rather than the shelf having looked nowhere else.",
+     "gate": "The printed code tells you what it resists; EN 388 is the standard to read.",
      "picks": [
       {
        "images": [
@@ -513,7 +513,7 @@
     {
      "slug": "goggles",
      "name": "Goggles",
-     "gate": "Eye protection: EN 166 is the standard, and the marking on the lens is what tells you which protection you have. Karam is the Indian maker publishing that marking at these prices, which is why it recurs in this group rather than the shelf having looked nowhere else.",
+     "gate": "Sealed against a splash, with the lens marking that says which protection you have.",
      "picks": [
       {
        "images": [
@@ -556,7 +556,7 @@
     {
      "slug": "dust-masks",
      "name": "Dust masks",
-     "gate": "The certification standard printed - IS 9623, EN 149 or NIOSH - with the filter class as FFP1, FFP2 or FFP3 or the equivalent, the valve and the size, and the spare filter part number and price.",
+     "gate": "The standard and the filter class printed, with the valve, the size and the spare part number.",
      "empty": "Reusable half-mask respirators are the only dust masks here with real owners behind them: 4.2 from 1,390 ratings for a general sanding and spraying mask, and 4.3 from 967 for one sold with A1P2 filters. Both are unbranded imports, and the cartridges are the part you keep buying, so the cost of owning one depends on a filter supply that may not exist in a year. Not good enough to recommend yet. What a card in this branch turns on is the standard rather than the count: a half mask that prints its certification and the filter class is a respirator, and one that prints neither is a dust cloth with straps, however many owners it has.",
      "emptyHead": "No product clears the bar"
     },
@@ -581,7 +581,7 @@
     {
      "slug": "wood-adhesive",
      "name": "Wood adhesive",
-     "gate": "A wood glue whose maker prints its coverage per kilo and its press time, in a pack size you can price per square foot.",
+     "gate": "A glue whose coverage and press time are printed, so you know how far a pack goes.",
      "desc": "For furniture, laminate and anything with two porous faces that can be clamped.",
      "picks": [
       {

@@ -93,28 +93,28 @@
     {
      "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
-     "gate": "The wood named and whether it is solid or a veneer, the external length and width rather than the mattress size, the joinery - bolts, cam locks, dowels, mortise and tenon - a load rating where the maker prints one, the assembly terms and the warranty quoted in component terms.",
+     "gate": "The wood named as solid or veneer, and the outside size rather than the mattress size.",
      "empty": "Sheesham beds come from small workshops: the best on Flipkart carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings. The maker who sells solid wood direct is Wakefit, and it publishes no owner count on either of its sheesham beds - the Rico with storage at Rs 30,649 and the Venara without at Rs 25,154 are on wakefit.co with price and stock and nothing else, so there is no sample to put a card behind. That is the finding rather than a gap: on this branch the maker has the product and the listing has the owners, and neither has both.",
      "emptyHead": "No product clears the bar"
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
-     "gate": "The board named - plywood, MDF or particle board - with the external length and width rather than the mattress size, the joinery and fixings, a load rating where printed, the assembly terms and the warranty quoted in component terms.",
+     "gate": "The board named - plywood, MDF or particle - with the joinery and a load rating where printed.",
      "empty": "The only engineered wood bed that comes closest is the Wakefit Taurus box bed, which is a storage bed and is answered in that branch. The plain engineered wood beds that sell in volume are 3.9 from 33,060 ratings (Opus, Rs 13,999) and 4.0 from 13,396 (Carol, Rs 10,999).",
      "emptyHead": "No product clears the bar"
     },
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
-     "gate": "The metal and its gauge or tube size, the external length and width rather than the mattress size, how the frame is bolted together, a load rating where printed, the assembly terms and the warranty quoted in component terms.",
+     "gate": "The metal and its tube size, how the frame bolts together, and the outside size.",
      "empty": "The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.",
      "emptyHead": "No product clears the bar"
     },
     {
      "slug": "storage-beds",
      "name": "Storage beds",
-     "gate": "The storage volume or the internal box depth printed, the external length and width rather than the mattress size, the lift mechanism and its rating, the joinery, a load rating where printed, the assembly terms and the warranty quoted in component terms.",
+     "gate": "A cavity you can actually reach, with the lift mechanism rated and the outside size stated.",
      "picks": [
       {
        "images": [
@@ -160,7 +160,7 @@
     {
      "slug": "upholstered",
      "name": "Upholstered",
-     "gate": "The upholstery fabric named with its composition, the external length and width rather than the mattress size, the frame under the fabric and its joinery, a load rating where printed, the assembly terms and the warranty quoted in component terms.",
+     "gate": "The fabric named with its composition, and the frame under it described.",
      "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and the listings behind it are in ones and twos.",
      "emptyHead": "No product clears the bar"
     }

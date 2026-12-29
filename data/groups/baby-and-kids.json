@@ -385,7 +385,7 @@
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": "A pump that prints the vacuum it pulls in mmHg and the cycles it runs at, and says whether it is single or double and how it is powered - because a rating cannot tell you any of the four.",
+     "gate": "A pump that pulls gently enough to be comfortable and can be set to your own rhythm, not a fixed suck.",
      "picks": [
       {
        "brand": "Medela",

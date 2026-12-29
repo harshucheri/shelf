@@ -10,7 +10,7 @@
     {
      "slug": "room-purifiers-by-cadr-band",
      "name": "Room purifiers by CADR band",
-     "gate": "Particle CADR in cubic metres per hour with the test standard named, formaldehyde CADR separately where the maker prints it, the filter grade as H13 or H11 or only \"HEPA-type\", the filter price and the interval only where the maker prints one, with a figure per year only when both are printed, and the decibels at the lowest and the highest speed.",
+     "gate": "Enough clean air for the room it stands in, with the noise at the lowest speed printed.",
      "picks": [
       {
        "images": [
@@ -115,21 +115,21 @@
     {
      "slug": "smoke-and-delhi-winter",
      "name": "Smoke and Delhi winter",
-     "gate": "A carbon bed sized for smoke rather than a particle filter alone, with the carbon weight where printed, particle and formaldehyde CADR, the filter price and the interval where the maker prints one and the noise at each speed.",
+     "gate": "A carbon bed for smoke, not only a particle filter, with the noise at each speed.",
      "emptyHead": "No product clears the bar",
      "empty": "What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not."
     },
     {
      "slug": "car-purifiers",
      "name": "Car purifiers",
-     "gate": "A CADR figure the maker publishes for a cabin, the cigarette-lighter or USB draw it needs, and the size that fits between the seats without blocking the view.",
+     "gate": "A published clean-air figure for a cabin, and a size that fits between the seats.",
      "empty": "Car purifiers have almost no owners on either marketplace: the best is 4.0 from 18 ratings, and the Qubo is 3.8 from 27. A car cabin is about three cubic metres and a purifier in it is a small HEPA fan, so the honest answer is that the category has not been bought enough for anyone to know which one works. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
      "emptyHead": "No product clears the bar"
     },
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
-     "gate": "The model numbers the filter fits printed, the grade as H13 or H11 or only \"HEPA-type\", the carbon weight, and the price per filter with the interval the maker states.",
+     "gate": "The model numbers it fits printed, and the grade stated rather than implied.",
      "empty": "What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
      "emptyHead": "No product clears the bar"
     }
@@ -234,7 +234,7 @@
     {
      "slug": "uv-and-uf",
      "name": "UV and UF",
-     "gate": "UV kills what is alive in the water and leaves dissolved solids alone, so it only works where the TDS is already low.",
+     "gate": "UV kills what is alive and leaves dissolved solids alone, so it only works where the water is already low in them.",
      "emptyHead": "No product clears the bar",
      "empty": "UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it."
     },

@@ -11,7 +11,7 @@
      "slug": "pendants",
      "name": "Pendants",
      "desc": "What hangs over a counter or a table, and what does it take to light it?",
-     "gate": "The bulb base it takes and whether a bulb is included, or the integrated LED's wattage where the light is built in, with the shade's diameter and the drop it can hang at, and the finish.",
+     "gate": "The bulb base or the built-in wattage stated, with the diameter and how low it hangs.",
      "empty": "The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407), and the Adwait crystal pendant behind it is 4.2 from 2,289.",
      "emptyHead": "No product clears the bar",
      "picks": [
@@ -56,7 +56,7 @@
      "slug": "chandeliers",
      "name": "Chandeliers",
      "desc": "What lights a room from the ceiling as a centrepiece, and what does it take to keep it lit and clean?",
-     "gate": "Lumens where the maker prints them, or the bulb base and the number of heads where the light comes from bulbs you fit, with the drop and the diameter, and whether the lamps can be replaced.",
+     "gate": "Lumens printed, or the number of bulbs and their base, with the drop and the diameter.",
      "empty": "Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769).",
      "emptyHead": "No product clears the bar",
      "picks": [
@@ -102,14 +102,14 @@
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
      "desc": "What fits into a false ceiling, and how much light does it put into the room?",
-     "gate": "Lumens and colour temperature printed, with the cut-out size and the driver's warranty. A panel is what you fit into a false ceiling; a surface-mounted light is what you fit where there is none - see the branch beside this one.",
+     "gate": "Lumens and colour temperature printed, with the cut-out size for a false ceiling.",
      "empty": "The maker's own page is the better source here, and it is where this branch should be judged. Havells sells the LED Trim NXT 10 W round panel at 4000 K direct: 950 lumens from 10 W, 220-240 V, a two-year warranty, non-dimmable, Rs 311 against an MRP of 729, and no reviews on its own page at all - Havells prints \"be the first to review\" under the price. The marketplace panels the branch was judged on before are MVL's 10 W at 4.1 from 2,440 ratings and Orient's 12 W at 4.1 from 2,152, neither of which is a record that settles a lighting decision. What holds this branch is the photograph: Havells' page does not expose a usable product image to a reader, and the marketplace frames are claim graphics. It also needs one more check before a card: a 10 W panel at 950 lumens is a bathroom, corridor or kitchen-task light, not a room light, so the larger panels in the same range have to be read the same way on Havells' page and the lumens put in the title.",
      "emptyHead": "Held on a photograph"
     },
     {
      "slug": "surface-mounted",
      "name": "Surface mounted",
-     "gate": "A light that screws flat to the ceiling and states its lumens, its colour temperature and its depth, for a room with no false ceiling to recess into.",
+     "gate": "Screws flat where there is no false ceiling, with lumens and colour temperature stated.",
      "picks": [
       {
        "images": [
@@ -165,7 +165,7 @@
      "slug": "table-lamps",
      "name": "Table lamps",
      "desc": "What sits on a side table and lights a corner that has no ceiling point?",
-     "gate": "The bulb base it takes and whether a bulb is included, or the integrated LED's wattage where the light is built in, with the lamp's height, its dimming steps, and whether it runs on a battery.",
+     "gate": "The bulb base or built-in wattage stated, with the height and whether it dims.",
      "picks": [
       {
        "images": [
@@ -216,7 +216,7 @@
      "slug": "lamps-study-lamps",
      "name": "Study lamps",
      "desc": "What do you read or work under at a desk, and does it last an evening without tiring your eyes?",
-     "gate": "The stated wattage and, where the maker prints them, the lumens and the colour rendering, with the colour temperatures it offers, its dimming steps, whether it runs on a battery and for how long the maker claims, and how the head adjusts.",
+     "gate": "Wattage and lumens stated, with the colour temperatures and how the head adjusts.",
      "picks": [
       {
        "images": [

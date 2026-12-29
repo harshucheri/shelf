@@ -918,7 +918,7 @@
     {
      "slug": "water-flosser",
      "name": "Water flosser",
-     "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot, with the tank size and the pressure settings printed.",
+     "gate": "A tank and a jet that reach under a bridge where floss cannot.",
      "picks": [
       {
        "images": [
@@ -1494,7 +1494,7 @@
     {
      "slug": "anti-dandruff",
      "name": "Anti-dandruff",
-     "gate": "The active printed with its percentage, on a formula whose surfactant system is mild enough to use on a scalp that is already irritated.",
+     "gate": "An active at a printed strength, on a wash mild enough for a scalp that is already sore.",
      "desc": "For flaking, itching and seborrheic scalp - a mild one with printed actives for ordinary dandruff, and the prescription strength for the case that will not settle.",
      "picks": [
       {
@@ -1599,7 +1599,7 @@
     {
      "slug": "hair-fall",
      "name": "Hair fall",
-     "gate": "What the label actually prints as the mechanism, with the surfactant class identified - a hair-fall shampoo whose only printed action is a strong anionic cleanser is a detergent with a story on the front.",
+     "gate": "What the label actually claims, on a wash that does not strip the scalp it is meant to help.",
      "desc": "For shedding and breakage, where the shelf has to say plainly that no shampoo on the market carries evidence for it.",
      "picks": [],
      "emptyHead": "No shampoo carries evidence for this",
@@ -1608,7 +1608,7 @@
     {
      "slug": "sulphate-free",
      "name": "Sulphate-free",
-     "gate": "The primary surfactant classed mild or strong, the fragrance's position in the list, and the pH where it is printed - because sulphate-free does not mean gentle, and a glucoside system with a heavy fragrance is not the same product as a glucoside system without one.",
+     "gate": "Mild surfactants and no heavy fragrance, because sulphate-free alone does not mean gentle.",
      "desc": "For treated, coloured or reactive scalps, where the whole formula matters. This card rests on the printed list alone: no dermatologist assessment of this product was found and none is claimed, because sulphate-free is a fact about the bottle rather than an effect. Just Herbs stays off the shelf for the opposite reason - it publishes no ingredient list anywhere, which is an answer in itself.",
      "picks": [
       {
@@ -1667,7 +1667,7 @@
     {
      "slug": "everyday",
      "name": "Everyday",
-     "gate": "Mildness and pH: the surfactant system classed, the fragrance's position in the list, and the pH where the maker prints it, on a formula that can be used as often as a person actually washes.",
+     "gate": "Mild enough to use as often as you actually wash, at a pH close to the scalp's.",
      "desc": "The one bottle for someone with no scalp complaint who washes several times a week - mild surfactants, no added fragrance, a printed pH.",
      "picks": [
       {
@@ -1816,7 +1816,7 @@
     {
      "slug": "leave-in-serum",
      "name": "Leave-in serum",
-     "gate": "A leave-in that takes frizz out of hair that is already dry, worked through damp or dry hair and left there - not a conditioner you rinse out.",
+     "gate": "Something left in the hair that takes frizz out without weighing it down.",
      "picks": [
       {
        "brand": "Livon",
@@ -2734,7 +2734,7 @@
     {
      "slug": "discovery-sets",
      "name": "Discovery sets",
-     "gate": "A sampling set whose composition is printed by the house - which fragrances, what volume each, what concentration - with the price per millilitre shown and an authorised channel.",
+     "gate": "A set that says which scents, what volume and what strength, so you can try before committing.",
      "desc": "A discovery set is not judged like the bottle it samples, and the difference is the point. The bar exists to stop a bad product being recommended; a sampling set produces information, the money at risk is small and bounded, and the buyer is deliberately buying an experiment. So the gate here is composition, concentration, price per millilitre and an authorised channel, and the buyer score is reported rather than used as the door. This set prints all three: 13 named fragrances, 2 ml each, extrait de parfum at over 20 per cent oil, from the house own site.",
      "picks": [
       {
@@ -2786,7 +2786,7 @@
     {
      "slug": "bottles",
      "name": "Full bottles",
-     "gate": "A full bottle whose house prints the concentration and the notes, sold through a channel the house authorises in India, at a price per millilitre that is on the card.",
+     "gate": "A house that prints its strength and its notes, sold through a shop it authorises here.",
      "picks": [],
      "emptyHead": "No full bottle clears the channel test yet",
      "empty": "A full bottle cards only when the house sells it in India itself or names the retailer it authorises. The test a reader can run: Nykaa publishes the list of brands it holds authenticity certificates for, at nykaa.com/authenticity-nykaa-guarantee, and a brand absent from that list rests on the retailer word alone. Tom Ford is absent from it, which is why the Signature Discovery Set is not on this shelf. Two routes remain open and untried: houses that run their own India store, and Indian perfume houses whose own store is the channel. Until one of them yields a bottle that also prints its concentration and notes, the branch stays empty, and an empty branch with this reason is a better page than a bottle bought on trust."

@@ -510,7 +510,7 @@
     {
      "slug": "steel-bottles",
      "name": "Steel bottles",
-     "gate": "Stainless steel, food grade, double-walled so it insulates, with a lid that seals. The grade is named where the brand publishes it.",
+     "gate": "Double-walled steel that keeps a litre at temperature through a working day.",
      "picks": [
       {
        "images": [
@@ -555,7 +555,7 @@
     {
      "slug": "plastic-bottles",
      "name": "Plastic bottles",
-     "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped.",
+     "gate": "Food-grade plastic that does not hold a smell, with a lid that seals.",
      "empty": "Cello's Venice bottle is the obvious candidate: a branded BPA-free bottle with a large and steady buyer record, and it is the next card I take in this branch. What I still want first is Cello's own statement of the plastic grade and whether the body is dishwasher safe, because the marketplace title carries neither.",
      "emptyHead": "Waiting on Cello's own statement of the plastic grade"
     },
@@ -660,7 +660,7 @@
     {
      "slug": "dinnerware-ceramic",
      "name": "Ceramic",
-     "gate": "A set whose body material and care instructions are printed, that you can add to one plate at a time, at a price that still makes sense against an unbranded four-pack.",
+     "gate": "A set whose material and care are printed, that you can add a plate to later.",
      "picks": [
       {
        "images": [
@@ -771,7 +771,7 @@
     {
      "slug": "foil",
      "name": "Aluminium foil",
-     "gate": "Foil thick enough to line a tray without tearing, with the micron printed and what it is rated for stated rather than assumed.",
+     "gate": "Thick enough to line a tray without tearing, with the micron printed.",
      "desc": "The foil that lines a tray or wraps a chapati, in the thickness the maker prints.",
      "picks": [
       {

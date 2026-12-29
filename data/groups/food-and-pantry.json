@@ -10,7 +10,7 @@
     {
      "slug": "manuka-umf-or-mgo",
      "name": "Manuka (UMF or MGO)",
-     "gate": "A UMF grade from a brand the UMF Honey Association lists as a licensee, because a UMF number without a licence is a claim about a trademark rather than a measurement.",
+     "gate": "A grade with real antibacterial activity behind it, from a brand the honey association lists.",
      "alt": {
       "brand": "Comvita",
       "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
@@ -77,7 +77,7 @@
     {
      "slug": "raw-and-unprocessed",
      "name": "Raw and unprocessed",
-     "gate": "Honey that was never heated past the hive, from a named forest or flower, with the purity claim tied to a test the maker can show.",
+     "gate": "Honey that was never heated past the hive, from a named forest or flower.",
      "picks": [
       {
        "brand": "DADEV",
@@ -124,7 +124,7 @@
     {
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
-     "gate": "One flower and one region, both named, with the purity claim tied to a test the maker can show and the review count real.",
+     "gate": "One flower and one region, so the jar tastes of that flower and nothing else.",
      "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened.",
      "emptyHead": "Single-origin honey is rated in the dozens",
      "desc": "A single-origin claim is worth what the jar prints beside it: the flower, the region it was gathered in, and the season. This one names the litchi blossom, Bihar and West Bengal, and the annual flowering window, and it is monofloral rather than a blend with litchi essence, which the maker says in terms. The purity claim is NMR testing on every batch with no laboratory named and no report published, so the card calls it a claim. It is the only jar in this branch so far; the second candidate, a jamun honey that names its region and its March and April harvest, was held because one of its published reviews is a machine-written review pasted in whole, and a store that prints that has not earned a rating on a card.",
@@ -687,7 +687,7 @@
     {
      "slug": "ground",
      "name": "Ground",
-     "gate": "Ground spice that says what is in it and what is not - no colour, no filler - because that is all a packet can promise.",
+     "gate": "Ground spice that smells citrusy when you open it, with nothing added for colour.",
      "picks": [
       {
        "brand": "Tata Sampann",
@@ -792,7 +792,7 @@
     {
      "slug": "green-and-herbal",
      "name": "Green and herbal",
-     "gate": "Green or herbal tea that names what is in it and seals it in bags or a pouch, because a green left open tastes of hay.",
+     "gate": "Tea that names what is in it and comes sealed, so it does not taste of hay.",
      "picks": [
       {
        "brand": "Organic India",
@@ -843,7 +843,7 @@
     {
      "slug": "whole-bean",
      "name": "Whole bean coffee",
-     "gate": "A single estate or single lot, sold as beans, with the freshness stated in whatever form the roaster prints it - a roast date, a roast-to-order statement, or a dispatch window - and the process named.",
+     "gate": "A single estate sold as beans, with the roast date or the roast-to-order promise printed.",
      "picks": [
       {
        "brand": "Blue Tokai",
@@ -979,7 +979,7 @@
     {
      "slug": "ground-coffee",
      "name": "Ground coffee",
-     "gate": "Ground to the method you brew with, at a setting the roaster names, with the freshness stated in whatever form the roaster prints it.",
+     "gate": "Ground for the way you brew it, with the freshness stated by the roaster.",
      "picks": [
       {
        "brand": "Third Wave",

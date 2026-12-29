@@ -103,7 +103,7 @@
     {
      "slug": "plain",
      "name": "Plain",
-     "gate": "A board with a master switch that cuts every socket at once, shutters inside each socket, and enough cord to reach the wall from where the desk actually sits.",
+     "gate": "A board with one switch for everything, shutters in each socket, and a cord long enough to reach.",
      "picks": [
       {
        "brand": "Ambrane",
@@ -161,7 +161,7 @@
     {
      "slug": "with-usb",
      "name": "With USB",
-     "gate": "The same board with USB ports so phones and earbuds charge without a charger in the wall, plus a printed wattage figure that says what it will carry.",
+     "gate": "USB ports so phones charge without a charger, and a wattage figure that says what it will carry.",
      "picks": [
       {
        "brand": "Portronics",
@@ -224,7 +224,7 @@
     {
      "slug": "for-ac",
      "name": "For AC",
-     "gate": "A stabiliser that holds a 1.5 ton split through a Delhi summer, with a printed working range, a cut-off that protects the compressor, and a warranty longer than the season.",
+     "gate": "Holds a 1.5 ton split through a Delhi summer without the compressor cutting out.",
      "picks": [
       {
        "brand": "V-Guard",
@@ -270,7 +270,7 @@
     {
      "slug": "for-fridge",
      "name": "For fridge",
-     "gate": "A fridge stabiliser with a wide printed range, a cut-off at both ends, and a warranty long enough to cover more than one compressor start a day.",
+     "gate": "Keeps the compressor starting on low voltage, which is what kills a fridge quietly.",
      "picks": [
       {
        "brand": "V-Guard",
@@ -316,7 +316,7 @@
     {
      "slug": "inverters",
      "name": "Inverters",
-     "gate": "An inverter with a printed VA and watt rating, a pure sine output, and enough owners behind it to trust the box rather than the brochure.",
+     "gate": "Pure sine output, so fans and fridge motors run properly on backup power.",
      "picks": [
       {
        "images": [
@@ -432,7 +432,7 @@
     {
      "slug": "modular-switches",
      "name": "Modular switches",
-     "gate": "A switch module that prints its rating and its contact material, from a range whose plates are still sold, because a modular switch is bought once and lived with for a decade.",
+     "gate": "A module rated for the circuit it sits on, from a range whose plates are still sold.",
      "picks": [
       {
        "images": [
@@ -479,7 +479,7 @@
     {
      "slug": "wire",
      "name": "Wire",
-     "gate": "A coil that prints its grade on the insulation, names the conductor, and carries a real owner base at the size a house is actually wired in.",
+     "gate": "The grade and the fire behaviour printed on the insulation, at the size a house is wired in.",
      "picks": [
       {
        "images": [
@@ -583,7 +583,7 @@
     {
      "slug": "rechargeable",
      "name": "Rechargeable",
-     "gate": "A charger and cells that pay for themselves, with the capacity and the charge time printed rather than implied, and an owner base big enough to trust.",
+     "gate": "Cells and a charger that end the cycle of buying disposables, with the capacity printed.",
      "picks": [
       {
        "brand": "Envie",
