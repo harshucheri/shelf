@@ -215,3 +215,10 @@ survive as baked text in a card either, because the next person copies the data 
 Where a filing gives a figure for a line rather than a model, it does not transfer. Oral-B's technical manual prints
 8,800 oscillations per minute for its oscillating-rotating brushes as a line; no figure is published for the iO
 specifically, so the iO card says the line figure and says it is the line's, not the model's.
+
+**A page that answers a question with something that is not the answer cannot be used for that question.** The
+listing-mismatch case: VIP's own product page for the Adept returned a Rs 750 figure that belongs to a collection
+and an image that belongs to a collection, not the bag. A price like that is not corrected by hand, the page is
+simply not usable for price. It sits beside the placeholder-report rule, because both are the same failure in
+different clothes: a document that looks like evidence and answers a different question. Use another listing that
+carries the product, and keep the maker's page for what it does print (dimensions, capacity, warranty).
