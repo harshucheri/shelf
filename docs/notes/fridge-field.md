@@ -111,3 +111,17 @@ is the kind of panel the owner has already objected to on a fridge.
 
 Bosch KAN92VI35I's page renders its specification table in JavaScript, so its capacity, star and units need the browser rather than a fetch. That is the next browser pass, with
 Samsung's pincode-gated price.
+
+### Bosch KAN92VI35I, read from Bosch's own spec sheet (30 Dec)
+
+Bosch publishes a spec-sheet PDF for this model, which is the best source any of the four has given so far:
+
+- **Gross capacity 658 L: fridge 407 L, freezer 251 L** - the largest freezer in the field by 37 litres over the Samsung and the LG.
+- **Energy: A++ on the EU scale, 639 kWh a year.** That is an EU measurement, not a BEE one, so it cannot be set against the LG's 524 BEE units as though the two were the
+  same test. The card has to say which regime each figure comes from, or the comparison is false.
+- 91.2 cm wide, 175.6 cm tall, 73.2 cm deep, 114.8 kg, 43 dB(A), two independent cooling circuits with separate controls, VarioInverter, Total No Frost.
+- Finish: brushed steel, anti-fingerprint. A plain panel, which is what the owner asked for, and the only one of the four that is not glass or a colour.
+- **Rs 1,29,420 on Bosch's own India site, with the MRP the same figure** - the cheapest in the field by more than twenty thousand rupees.
+
+That changes the shape of the branch. On freezer litres, finish and price the Bosch leads; the LG's case now rests on a lower measured running cost and a matte black panel, and
+the two energy figures are not comparable until one regime is converted or both are read from the same test.
