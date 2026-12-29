@@ -339,6 +339,52 @@
        "checked": "2026-12-28",
        "evidenceNote": "The same rating total appears on the pack-of-2 and pack-of-4 pages of this listing, so it is the listing's figure across pack sizes and not this pack's own; the card says so on the rating line and argues from the pillow, not the number.",
        "ratingsNote": "across pack sizes on Flipkart"
+      },
+      {
+       "brand": "Love for White",
+       "name": "Supersoft microfiber pillow, standard 45 x 67.5 cm, pair",
+       "price": 1980,
+       "store": "Love for White",
+       "url": "https://loveforwhite.com/products/pillow-supersoft-microfiber-set-of-2-pillows",
+       "image": "photos/p6/pillow-loveforwhite-microfiber-1.jpg",
+       "images": [
+        "photos/p6/pillow-loveforwhite-microfiber-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "100% polyester microfiber, printed on the maker's page"
+        },
+        {
+         "k": "Casing",
+         "v": "100% fine cotton"
+        },
+        {
+         "k": "Height",
+         "v": "Low"
+        },
+        {
+         "k": "Feel",
+         "v": "Very soft"
+        },
+        {
+         "k": "Sizes",
+         "v": "Standard 45 x 67.5 cm, queen 50 x 75 cm"
+        },
+        {
+         "k": "Care",
+         "v": "Machine wash warm at 40 C, tumble dry cool"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,980 the pair standard, Rs 2,580 queen"
+        }
+       ],
+       "proof": "Price, the microfiber fill, the cotton casing, the low height and the wash instructions read on Love for White's own product page on 29 Dec 2026; the maker publishes no buyer rating",
+       "what": "A pair of low, very soft pillows from Love for White filled with polyester microfiber and covered in cotton, at Rs 1,980 for two standards.",
+       "does": "This is the pillow for someone who sleeps on their front or wants almost nothing under their head: the height is low and the fill is soft enough to flatten to a hand's thickness. Microfiber rather than solid foam means it can be machine washed at 40 degrees, which matters because a pillow you cannot wash is a pillow you throw away.",
+       "beat": "Where it loses: a low soft pillow gives no support to a back or side sleeper, and microfiber compacts within a year, so the pair is a two-year purchase rather than a ten-year one. The maker publishes no fill weight, so how much fill is in the standard size is unknown. Suits a front sleeper, a child, or a guest room; anyone with neck pain wants the contour or latex card instead.",
+       "checked": "2026-12-29"
       }
      ]
     },
