@@ -346,8 +346,86 @@
      "slug": "raincoats",
      "name": "Raincoats",
      "gate": "A jacket that keeps a commute dry and states the waterproofing it claims.",
-     "emptyHead": "Not one raincoat here prints a waterproof rating",
-     "empty": "Searched again on 29 Dec 2026, this time for the number itself: 'raincoat 5000 mm waterproof'. The result is the same aisle as before - HI FIVE, HighLands, Diamond Cluster, Crystal Revenue, Romano nx - solid men's rain suits at Rs 376 to Rs 1,988 with no hydrostatic head, no millimetre rating and no taped seam mentioned, and not one of them prints a rating count on the search card. A raincoat is the one piece of clothing where the number is the product: 5,000 mm keeps a commute dry, 1,500 mm does not, and no listing here claims either. What would earn the place: a jacket that states its hydrostatic head and has owners behind it."
+     "picks": [
+      {
+       "brand": "Decathlon",
+       "name": "MH500 men's hiking waterproof jacket",
+       "price": 7999,
+       "store": "Decathlon",
+       "rating": 4.7,
+       "ratings": 2600,
+       "url": "https://www.decathlon.in/p/8785245/men-s-hiking-lightweight-waterproof-jacket-mh500",
+       "image": "photos/p6/raincoat-decathlon-mh500-1.jpg",
+       "images": [
+        "photos/p6/raincoat-decathlon-mh500-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Waterproofing",
+         "v": "20,000 mm H2O, measured to JIS 1092"
+        },
+        {
+         "k": "Membrane",
+         "v": "3-layer polyurethane film"
+        },
+        {
+         "k": "Breathability",
+         "v": "15,000 g/sqm/24h, JIS L 1099 B1"
+        },
+        {
+         "k": "Pockets",
+         "v": "Zip-closed"
+        },
+        {
+         "k": "Hood",
+         "v": "Adjustable, semi-rigid peak"
+        },
+        {
+         "k": "Count",
+         "v": "2,600 reviews on Decathlon's own page"
+        }
+       ],
+       "proof": "4.7 from 2,600 reviews on Decathlon's own page, which prints 20,000 mm H2O waterproofing to JIS 1092 and 15,000 g/sqm/24h breathability, for Rs 7,999",
+       "what": "A three-layer waterproof shell at Rs 7,999, and the only raincoat on this shelf that prints the hydrostatic head it claims.",
+       "does": "Twenty thousand millimetres is the number that matters in a Delhi monsoon: a jacket needs about 5,000 mm to keep a commute dry and anything under 1,500 mm wets through in ten minutes of real rain. The three-layer build bonds the membrane to both the outer fabric and a thin inner scrim, so there is no loose lining to soak up water and the jacket packs to the size of a paperback. The hood adjusts in height and has a semi-rigid peak that keeps rain off glasses, and the pockets close with zips rather than flaps.",
+       "beat": "It wins on being the only card here that answers the gate with a figure instead of the word waterproof, and 20,000 mm with 15,000 g breathability is a mountain shell's spec, not a commute coat's. Where it loses is price and cut: Rs 7,999 is three times the green Decathlon below it, and a fitted hiking cut with raglan sleeves sits under a backpack well but covers less of the thigh than a long commute coat. Cost to own is the jacket and nothing else - the membrane needs no re-proofing spray if it is washed in the right detergent. Suits someone who walks or cycles to work through the monsoon and wants a jacket that also does a hill trip.",
+       "checked": "2026-12-29",
+       "countLabel": "reviews"
+      },
+      {
+       "brand": "Decathlon",
+       "name": "Raincoat, men's hiking lightweight waterproof jacket, green",
+       "price": 2499,
+       "store": "Decathlon",
+       "rating": 4.7,
+       "ratings": 4182,
+       "url": "https://www.decathlon.in/p/8844508/mens-waterproof-hiking-jacket-nh500-imper",
+       "image": "photos/p6/raincoat-decathlon-nh500-1.jpg",
+       "images": [
+        "photos/p6/raincoat-decathlon-nh500-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Waterproofing",
+         "v": "5,000 mm H2O, coating"
+        },
+        {
+         "k": "Pockets",
+         "v": "Two, rip-tab and zip closed"
+        },
+        {
+         "k": "Count",
+         "v": "4,182 reviews on Decathlon's own page"
+        }
+       ],
+       "proof": "4.7 from 4,182 reviews on Decathlon's own page, which prints 5,000 mm H2O waterproofing, for Rs 2,499",
+       "what": "A 5,000 mm coated rain shell at Rs 2,499, cut for a walk or a scooter ride rather than a mountain.",
+       "does": "Five thousand millimetres is the figure that keeps a commute dry - the rain that soaks a rider on a scooter in ten minutes does not get through it - and it is stated on the page rather than implied by the word waterproof. The coating is lighter and stiffer than a membrane, which is why the jacket costs a third of the one above, and the two pockets close with a rip tab over a zip so a phone stays dry.",
+       "beat": "It wins on price and on the sample: 4,182 reviews is the largest owner base of any raincoat here, and at Rs 2,499 it costs less than half the MH500. Where it loses is the build - a coating rather than a membrane, no breathability figure printed, so a fast walk in warm rain gets clammy, and 5,000 mm is a commute number, not a hill number. Cost to own: the jacket, and a re-proofing wash every season or two. Suits a daily two-wheeler or pedestrian commute in a city monsoon.",
+       "checked": "2026-12-29",
+       "countLabel": "reviews"
+      }
+     ]
     },
     {
      "slug": "shoe-covers",

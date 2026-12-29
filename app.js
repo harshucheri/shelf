@@ -26,7 +26,7 @@
     if (p.ratingsNote) bits.push(p.ratingsNote);
     const namesStore = p.ratingsNote && /\bon\b/.test(p.ratingsNote);
     if (p.store && !namesStore) bits.push('on ' + p.store);
-    return { on: !!p.rating, text: count(p.ratings) + ' ratings' + (bits.length ? ' ' + bits.join(' ') : '') };
+    return { on: !!p.rating, text: count(p.ratings) + ' ' + (p.countLabel || 'ratings') + (bits.length ? ' ' + bits.join(' ') : '') };
   }
   const check = '<svg class="gate-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
   const arrow = '<svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>';
