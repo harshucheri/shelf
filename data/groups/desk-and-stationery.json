@@ -228,14 +228,14 @@
    "slug": "writing-and-paper",
    "name": "Writing and paper",
    "kind": "mainstream",
-   "gate": "Pens and paper that state the two things that decide them: the tip size and the paper weight.",
+   "gate": "Pens and paper that state the things the aisle actually prints: ink type, pack size, refill or not, and the tip size where the maker gives it.",
    "desc": "The pen in the drawer and the paper under it, bought again every term.",
    "branches": [
     {
      "slug": "fine-point-pens",
      "name": "Fine-point pens",
-     "gate": "A pen with its tip size printed by the maker, in a stated pack size, with a real sample behind it.",
-     "desc": "A 0.5 mm pen for signing, writing and the school bag.",
+     "gate": "A pen that states its ink type, its pack size and whether it refills, and prints a tip size where the maker does, with a real sample behind it.",
+     "desc": "The everyday 0.5 mm pen for signing, writing and the school bag, from a seven-rupee gel to a sixty-rupee rollerball.",
      "picks": [
       {
        "brand": "Pilot",
@@ -271,6 +271,42 @@
        "what": "A 0.5 mm needle-point rollerball in blue, sold six at a time for Rs 358.",
        "does": "Liquid ink through a needle point is the combination that makes a signature look like one: the ink goes down wet and dark, the needle writes at any angle without skipping, and the line stays 0.5 mm instead of spreading. This is the pen that shape is known for, and at Rs 60 a pen it is the one to keep in a bag rather than hand out.",
        "beat": "It is not a gel pen, so anyone wanting the thicker, slower gel line is not served here. Liquid ink runs out faster than gel in a fine tip, the barrel is not refillable, and Rs 60 a pen is a lot beside the four-rupee pens in any stationery shop - you are paying for the point and the ink, not for volume.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Reynolds",
+       "name": "Jiffy gel pen (blue), pack of 50",
+       "price": 369,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 6473,
+       "url": "https://www.flipkart.com/reynolds-jiffy-gel-pen-blue/p/itmbcf5dd9489160",
+       "image": "photos/p6/pen-reynolds-jiffy-50.jpg",
+       "images": [
+        "photos/p6/pen-reynolds-jiffy-50.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Ink",
+         "v": "Gel, blue, Reynolds' Japanese-ink claim on the pack"
+        },
+        {
+         "k": "Pack",
+         "v": "50 pens in a jar"
+        },
+        {
+         "k": "Price per pen",
+         "v": "Rs 7.4"
+        },
+        {
+         "k": "Tip",
+         "v": "Not printed by the maker, on the listing or on the jar"
+        }
+       ],
+       "proof": "4.2 from 6,473 ratings at Rs 369 for the pack of 50, on the Flipkart listing that carries the price, read 29 Dec 2026. The listing and the maker's own jar photograph print no tip size, so the card claims none.",
+       "what": "Fifty blue gel pens in a jar for Rs 369, about seven rupees a pen.",
+       "does": "This is the pack you buy for a house, an office drawer or a school bag: a gel tip that writes a clean line, fifty of them, at a price where losing one does not matter. The jar keeps them upright and countable, which is the difference between a pen pot and a drawer full of dead pens.",
+       "beat": "A seven-rupee pen is not a fine instrument. The line is heavier than the Pilot's, the ink takes a moment to dry and will smudge under a left hand, and the body is thin plastic that cracks at the clip. Reynolds prints no tip size anywhere, so buy this as a supply, not as a pen you choose for its point.",
        "checked": "2026-12-29"
       }
      ]

@@ -41,3 +41,9 @@ Gate: a pen with its tip size printed by the maker, in a stated pack size, with 
   lincpen.com, unibox/uniball.co.in, camlin, domsindia.com and luxorpen.com expose no products.json.
 - Next route for a second pick: a maker whose page states the tip size (Pentel's Energel 8-piece set
   at Rs 320 is a candidate once a page prints 0.5 mm), or an expanded retailer spec table.
+- **Gate rewritten, 29 Dec 2026 (parent's instruction):** the tip-size requirement selected the one
+  brand that prints a number on its barrel rather than selecting better pens, since no Indian pen
+  maker prints a tip size in anything a person can read. The branch gate is now ink type, pack size,
+  refill or not, and tip size where the maker gives it, with a real sample behind it.
+  Reynolds Jiffy (Blue) pack of 50, Rs 369, 4.2 from 6,473 ratings, carded under the new gate with
+  the tip size stated as not printed.
