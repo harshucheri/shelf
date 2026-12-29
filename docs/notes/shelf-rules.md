@@ -422,3 +422,13 @@ pinned. Nothing is taken from the markup, from JSON-LD, or from a summary block.
 card is not simply updated: the product is re-checked against its branch's gate to see whether it still belongs as the
 pick, and if it does not, the card says so and names what should replace it, for Harsh to decide. A lamp at Rs 298 can be
 the best buy in its branch on value; the same lamp at Rs 949 probably cannot.
+
+## A unit that cannot be true is a parse error (29 Dec, from Harsh)
+
+Any extracted figure whose two units disagree by more than an order of magnitude is a parse error, not a fact. "54 cm
+(1 inch)" came out of a page read today and was passed along by the extractor as a dimension; a human caught it, a check
+would have caught it for free. The same applies to a size in inches that contradicts the centimetres beside it, a weight
+in kilograms with a grams figure that is not a thousandth of it, and a warranty stated in two different terms on one card.
+
+This is the cheapest check on any number that comes off a page, and the next person writing an extractor should build it
+before they build the extractor.
