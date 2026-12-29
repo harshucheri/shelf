@@ -86,7 +86,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, one answered. The flagship branch carries a pick; mid-range and budget have models waiting on frames."
+   "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
   },
   {
    "slug": "laptops",
@@ -123,7 +123,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. The gaming branch has one ready; the rest state what the market has."
+   "blurb": "Laptops by the keyboard, the screen and the ports, because the chip on the box is the part you stop noticing first."
   },
   {
    "slug": "tablets",
@@ -203,7 +203,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "3 branches, one answered. The iPad carries a pick; the Android tablet is waiting on a frame of the exact configuration."
+   "blurb": "Tablets by the app you actually need and the screen you read on, because a tablet is bought for one job and judged on the rest."
   },
   {
    "slug": "tvs",
@@ -240,7 +240,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. The LED branch has one ready; OLED and projectors have nothing."
+   "blurb": "Televisions by the panel, the brightness where you sit and the software that keeps getting updates, because the spec sheet sells the set the shop shows you."
   },
   {
    "slug": "cameras",
@@ -363,7 +363,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, two answered. Mirrorless and action both carry a pick."
+   "blurb": "Cameras by the lens mount and the autofocus that finds a face, because the body is replaced and the glass is kept."
   },
   {
    "slug": "wearables",
@@ -393,7 +393,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "3 branches, none answered yet. This is the weakest corner of electronics."
+   "blurb": "Wearables by the sensor that reads honestly and the battery that lasts a week, because a tracker you charge daily stops being worn."
   },
   {
    "slug": "audio",
@@ -430,7 +430,7 @@
      "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price."
     }
    ],
-   "blurb": "4 branches, none answered yet. The soundbar branch has one ready; earbuds and headphones are commodity."
+   "blurb": "Audio by the fit in your ear and the codec your phone supports, because the driver on the box is the last thing you hear."
   },
   {
    "slug": "chargers-and-cables",
@@ -446,7 +446,7 @@
      "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done."
     }
    ],
-   "blurb": "Chargers, cables, wireless pads and power banks have one answer between them, so they share one branch and one paragraph."
+   "blurb": "Chargers and cables by the standard they name and the wattage they carry, because two cables that look identical can differ by a factor of ten in what they pass."
   },
   {
    "slug": "storage",
@@ -519,7 +519,7 @@
      "emptyHead": "Searched: only external drives, no NAS units"
     }
    ],
-   "blurb": "Drives are a real decision. Memory cards are not: buy the speed class the camera needs - UHS-I V30 for 4K video - from SanDisk, Samsung or Lexar, and ignore the capacity claims on an unbranded card."
+   "blurb": "Drives by whether the disk spins and the backup you keep, because a drive is only worth the second copy."
   }
  ]
 }

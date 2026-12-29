@@ -36,7 +36,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. One drill is waiting on a clean photograph."
+   "blurb": "Drills by the chuck, the clutch and the battery platform, because the kit you buy decides every tool you add later."
   },
   {
    "slug": "hand-tools",
@@ -126,7 +126,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, two answered."
+   "blurb": "Hand tools by the steel and the handle, because a spanner that rounds a nut costs more than the spanner."
   },
   {
    "slug": "ladders-and-steps",
@@ -201,7 +201,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "3 branches, none answered yet. One ladder is waiting on a clean photograph."
+   "blurb": "Ladders by the platform height and the footprint they need, because the wrong ladder is the one you end up standing on the top step of."
   },
   {
    "slug": "fasteners-and-fittings",
@@ -217,7 +217,7 @@
      "empty": "Nothing here is a decision worth researching. Buy a branded box from a hardware shop: the steel and the thread are what fail, and an unbranded bulk pack off a marketplace is where the soft screws come from. Match the screw to the material and the load - a wood screw for timber, a bugle-head drywall screw for plasterboard over a stud, a masonry anchor for brick or concrete - and pick the length so it reaches the stud rather than sitting in the plaster. Hinges and drawer channels follow the same rule: a named brand, a weight rating that covers the door or the drawer, and soft-close only if you will keep adjusting it. The money saved on a cheap box gets spent on stripped heads and a screw extractor."
     }
    ],
-   "blurb": "Screws, anchors, hinges and channels are a hardware-shop purchase, not a research job. One branch, one paragraph."
+   "blurb": "Fasteners by the material they go into, because the screw is the cheapest part of the job and the first to fail."
   },
   {
    "slug": "measuring-tools",
@@ -333,7 +333,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "3 branches, none answered yet. Two models clear the numbers and wait on a clean photograph."
+   "blurb": "Measuring tools by the accuracy they hold and the way they read in daylight, because a measurement you cannot trust is worse than none."
   },
   {
    "slug": "safety-gear",
@@ -546,7 +546,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. The counts in safety gear are thin."
+   "blurb": "Safety gear by the standard it is certified to, because a helmet or a glove is the one purchase where the claim is the product."
   }
  ]
 }
