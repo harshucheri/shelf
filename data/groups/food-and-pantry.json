@@ -154,7 +154,7 @@
      "name": "Infused",
      "gate": "Honey with something steeped in it that you can taste, not a flavour name printed on a label.",
      "empty": "Infused honey is sold in small jars with small rating counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Infused jars are rated in the low hundreds"
     }
    ],
    "floor": {
@@ -599,14 +599,14 @@
      "name": "Blends",
      "gate": "A masala whose ingredient list is printed in order, so you know what you are mostly buying.",
      "empty": "The blends on Flipkart are sold in small packs and rated in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin rating counts. A blend is also the wrong thing to buy on a thin rating base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No blend is rated in real numbers"
     },
     {
      "slug": "organic",
      "name": "Organic",
      "gate": "Organic spice that carries the certification number, not just the word on the front of the pack.",
      "empty": "The organic spices here all have thin rating counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has rated in numbers.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Organic spices are rated under 1,000"
     }
    ],
    "blurb": "Whole, ground and blended, and how much freshness you can actually check."
@@ -744,11 +744,14 @@
          "v": "Rs 700 for 250 g, Rs 1,300 for 500 g"
         }
        ],
-       "proof": "Roast, process, estate, grind options and price read on Blue Tokai's own product page; the roaster publishes no buyer record, so this card rests on their spec and on the estate rather than on a rating count",
+       "proof": "Roast, process, estate, grind options and price read on Blue Tokai's own product page; the page prints 4.5 from 67 reviews, shown here to one decimal, and the estate is what the card rests on rather than the count",
        "what": "A single-estate washed Arabica from the Biligiri hills in Karnataka, roasted medium-dark and ground to whichever brewer you own, at Rs 700 for 250 g.",
        "does": "This is the safest first bag of good coffee in India. Medium-dark washes out the sourness that puts people off light roasts, so it drinks well as a milk coffee and still tastes of something black: cocoa, a bit of dried fruit, a long finish. It is forgiving of a bad grind and a bad ratio, which matters more than any tasting note when you are learning.",
-       "beat": "Where it loses: it is a single estate at Rs 28 a cup, so a supermarket filter powder at Rs 6 a cup will feel like better value on a Monday morning, and there is no chicory here - the body a traditional 80:20 blend gives is missing by design. Blue Tokai publishes no buyer record for this lot, so this card rests on the roaster's own spec rather than on other people's ratings. Suits someone who already owns a filter or a pour-over and wants to taste what one estate does.",
-       "checked": "2026-12-28"
+       "beat": "Where it loses: it is a single estate at Rs 28 a cup, so a supermarket filter powder at Rs 6 a cup will feel like better value on a Monday morning, and there is no chicory here - the body a traditional 80:20 blend gives is missing by design. Blue Tokai's page prints 4.5 from 67 reviews, a real sample but a small one, so the case for the card rests on the estate and the roast rather than on the count. Suits someone who already owns a filter or a pour-over and wants to taste what one estate does.",
+       "checked": "2026-12-28",
+       "rating": 4.5,
+       "ratings": 67,
+       "ratingsNote": "on Blue Tokai's own store, which prints 4.5 from 67 reviews and is shown here to one decimal"
       },
       {
        "brand": "Devan's",

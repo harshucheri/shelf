@@ -94,14 +94,14 @@
      "name": "Benches",
      "gate": "A bench that holds its angle under load, with a pad that does not bottom out and a frame that does not walk.",
      "empty": "The benches that clear four stars are either rated by a few dozen people or are folding benches whose pad thickness nobody publishes. A bench is the one thing in a home gym you load while lying on it, so it waits for a listing that states pad density and frame steel.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No bench states pad density and frame steel"
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
      "gate": "A bar with a stated tensile strength and plates whose weight is what the label says.",
      "empty": "Olympic bars and plate sets in India are sold on price and a photo, and the listings I checked do not state bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is dangerous, so this branch stays empty until a maker publishes both.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No bar prints its tensile strength"
     }
    ],
    "blurb": "The four things a home gym is actually built from, in the order most people buy them."
@@ -228,7 +228,7 @@
      "slug": "massage-chairs",
      "name": "Massage chairs",
      "gate": "A chair that can be serviced where you live, because 60 kg of chair cannot be carried to a service centre.",
-     "emptyHead": "Nothing worth a card yet",
+     "emptyHead": "No chair has owners and service in Delhi",
      "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here."
     },
     {
