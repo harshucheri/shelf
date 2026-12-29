@@ -763,7 +763,7 @@
     {
      "slug": "everyday-tote",
      "name": "Everyday tote",
-     "gate": "Full-grain leather, the hardware metal named, and a warranty that covers stitching and zips.",
+     "gate": "Four facts decide a bag: leather grade, measurements, hardware metal, warranty.",
      "picks": [
       {
        "brand": "Craft & Glory",
@@ -930,52 +930,8 @@
     {
      "slug": "handbag",
      "name": "Handbag",
-     "gate": "The leather named and measured, with the maker's silence about hardware and warranty stated on the card.",
+     "gate": "Four facts decide a bag: leather grade, measurements, hardware metal, warranty.",
      "picks": [
-      {
-       "brand": "Hidesign",
-       "name": "Moon 04 leather tote, vegetable-tanned, 15-inch laptop",
-       "price": 9796.5,
-       "store": "Hidesign",
-       "url": "https://hidesign.com/products/moon-04-women-tan-tote-bag",
-       "image": "photos/p14/purse-hidesign-moon04-1.jpg",
-       "images": [
-        "photos/p14/purse-hidesign-moon04-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Leather",
-         "v": "Vegetable-tanned with natural seeds and barks, grade not named"
-        },
-        {
-         "k": "Hardware",
-         "v": "Solid brass fitting"
-        },
-        {
-         "k": "Size",
-         "v": "Not printed in centimetres"
-        },
-        {
-         "k": "Laptop",
-         "v": "Fits a 15-inch machine"
-        },
-        {
-         "k": "Warranty",
-         "v": "Not printed by the maker"
-        },
-        {
-         "k": "Rating",
-         "v": "No buyer rating printed by the maker"
-        }
-       ],
-       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 9,796.50 for the tan, vegetable-tanned leather tanned with natural seeds and barks, a leather tab with a solid brass fitting, room for a 15-inch laptop and a slip pocket at the back. The page prints no leather grade, no measurements in centimetres and no warranty term, and the store's refund policy prints none either. It prints no buyer rating or count.",
-       "what": "A vegetable-tanned leather tote with solid brass fittings and room for a 15-inch laptop.",
-       "does": "It names how the hide was tanned and what its fittings are made of, which is more than the rest of this branch prints.",
-       "beat": "Da Milano's shopper prints its measurements but not its hardware metal, so this one is the only handbag found that names the metal.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own store, printed product record and refund policy, read 29 Dec 2026.",
-       "why": "Vegetable-tanned leather with solid brass fittings and room for a 15-inch laptop, though Hidesign prints no grade and no warranty."
-      },
       {
        "brand": "Coach",
        "name": "Brooklyn shoulder bag 39, natural grain leather",
@@ -1019,10 +975,54 @@
        "proof": "Read on Coach's own Indian store, coach.in, on 29 Dec 2026: MRP Rs 62,500 inclusive of tax, style CU044 B4 T2, natural grain leather, inside snap pocket, magnetic snap closure, handle with a 12 1/2 inch drop, fits a 15-inch laptop, 15 1/4 x 17 x 4 3/4 inches. The page prints no hardware metal and no warranty term, and 14-day returns are the only cover it offers. It prints no buyer rating or count.",
        "what": "A large natural grain leather shoulder bag with a printed size and room for a 15-inch laptop.",
        "does": "It prints its measurements, its handle drop and what fits inside, which is more than most handbag pages give.",
-       "beat": "Hidesign leads it because Hidesign names the metal of its fittings as solid brass, and this page will not say what its hardware is made of, at more than six times the price.",
+       "beat": "Hidesign names its fittings as solid brass but prints no measurements and no warranty; Da Milano prints its size but not its metal. Coach answers three of the four facts and loses only on the metal.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
        "why": "Natural grain leather measured in inches, a 12.5-inch handle drop and room for a 15-inch laptop, with no hardware metal or warranty printed."
+      },
+      {
+       "brand": "Hidesign",
+       "name": "Moon 04 leather tote, vegetable-tanned, 15-inch laptop",
+       "price": 9796.5,
+       "store": "Hidesign",
+       "url": "https://hidesign.com/products/moon-04-women-tan-tote-bag",
+       "image": "photos/p14/purse-hidesign-moon04-1.jpg",
+       "images": [
+        "photos/p14/purse-hidesign-moon04-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Vegetable-tanned with natural seeds and barks, grade not named"
+        },
+        {
+         "k": "Hardware",
+         "v": "Solid brass fitting"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed in centimetres"
+        },
+        {
+         "k": "Laptop",
+         "v": "Fits a 15-inch machine"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Rating",
+         "v": "No buyer rating printed by the maker"
+        }
+       ],
+       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 9,796.50 for the tan, vegetable-tanned leather tanned with natural seeds and barks, a leather tab with a solid brass fitting, room for a 15-inch laptop and a slip pocket at the back. The page prints no leather grade, no measurements in centimetres and no warranty term, and the store's refund policy prints none either. It prints no buyer rating or count.",
+       "what": "A vegetable-tanned leather tote with solid brass fittings and room for a 15-inch laptop.",
+       "does": "It names how the hide was tanned and what its fittings are made of, which is more than the rest of this branch prints.",
+       "beat": "It names the metal, which neither bag above it does, but it prints no measurements in centimetres and no warranty, so it answers two of the four facts.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record and refund policy, read 29 Dec 2026.",
+       "why": "Vegetable-tanned leather with solid brass fittings and room for a 15-inch laptop, though Hidesign prints no grade and no warranty."
       },
       {
        "brand": "Da Milano",
@@ -1063,7 +1063,7 @@
        "proof": "Read on Da Milano's own store on 29 Dec 2026: Rs 21,999 for the walnut, saffiano leather, zip closure over two compartments, two zip and two open pockets inside and two open pockets outside, 32.5 cm long x 11.5 cm wide x 25 cm high. Saffiano is a textured finish and the page does not say whether the hide under it is full grain. The page prints no hardware metal and no warranty term; the refund policy offers an exchange for a defective or wrong item and nothing longer. It prints no buyer rating or count.",
        "what": "A saffiano leather shopper with a zip top, two compartments and its measurements printed.",
        "does": "It prints its full size and its pocket layout, which most handbags do not.",
-       "beat": "It is behind Hidesign because it will not say what its fittings are made of, and at more than twice the price that is the fact that matters.",
+       "beat": "It prints its measurements but not its metal and not a warranty, so it answers two of the four facts, the same two as the Hidesign above it.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product details and refund policy, read 29 Dec 2026.",
        "why": "Saffiano leather measured at 32.5 x 11.5 x 25 cm with a zip top, and Da Milano prints no hardware metal and no warranty."
