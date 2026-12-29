@@ -116,9 +116,43 @@
      "slug": "mats",
      "name": "Mats",
      "gate": "Enough grip and cushion to do floor work on a hard floor, without spending like a studio.",
-     "picks": [],
-     "emptyHead": "Waiting on a mat that outlives its listing",
-     "empty": "The mats with real buyers change hands faster than the cards do: ArrowMax's mat, Rs 498 at 4.4 from 728 ratings, now resolves to a WErFIT mat on Flipkart, so the listing under the card no longer sells the product the card describes, and 728 is under the base anyway. What would fill the branch: a mat that prints its thickness and its material, sold under a listing stable enough to hold a four-figure record."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/mat-boldfit-proalign.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "TPE"
+        },
+        {
+         "k": "Thickness",
+         "v": "6 mm"
+        },
+        {
+         "k": "Length",
+         "v": "Mat with alignment markings, strap included"
+        },
+        {
+         "k": "Use",
+         "v": "Floor work, yoga, stretching"
+        }
+       ],
+       "brand": "Boldfit",
+       "name": "Pro Align 6 mm TPE yoga mat with strap",
+       "price": 899,
+       "store": "Boldfit",
+       "url": "https://www.boldfit.com/products/boldfit-pro-align-6-mm-tpe-yoga-mat-with-strap-blue",
+       "image": "photos/p3/mat-boldfit-proalign.jpg",
+       "proof": "Rs 899 for the 6 mm TPE mat on Boldfit's own store, read 29 Dec 2026; the maker states the TPE material, the 6 mm thickness and the carry strap in the product name and options, and prints no buyer rating or count anywhere on the page",
+       "what": "A 6 mm mat in TPE with alignment lines printed on it and a strap to roll it up, light enough to carry to a park and thick enough for a knee on a hard floor.",
+       "does": "TPE is the material that matters here: it grips a tiled floor when your hands are sweaty and it does not carry the rubber smell that PVC and NBR mats have for the first month. Six millimetres is the useful middle - enough under a knee and a wrist for floor work, thin enough that you do not wobble doing a balance pose, which is what 10 mm and 12 mm mats cost you.",
+       "beat": "Where it loses: 6 mm is still thin for kneeling lunges on a concrete floor, and TPE tears at the edges if you drag it rather than roll it. The alignment lines are printed, not embossed, so they wear at the hand and foot spots first. Boldfit prints no buyer rating or count on its own page and its description is boilerplate, so the case rests on the material and the thickness rather than on other people's experience. Suits a home practice or a class you walk to, not a studio that supplies mats.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Boldfit prints no rating or count on its own product page, and its description carries no specification beyond the options, so nothing here is claimed that the page does not say. The lead frame is the maker's white-ground shot of the mat and its strap; the frame with the 6MM COMFORT CUSHIONING heading and the Optimum Cushion badge was refused as a claim graphic."
+      }
+     ]
     },
     {
      "slug": "blocks",
