@@ -1202,9 +1202,17 @@
         {
          "k": "Buyer record",
          "v": "392 reviews on Minimalist's own store, which publishes no average score - so no rating is claimed here"
+        },
+        {
+         "k": "Why it holds",
+         "v": "The mild surfactants are the primary cleansers, at positions two to six in the list, so the gentleness is a matter of concentration and not of a token ingredient. Actives printed with the formula, which is what this branch asks for."
+        },
+        {
+         "k": "Where the literature pushes back",
+         "v": "The printed pH range of 5.0 to 6.0 straddles the ceiling: D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) state that a shampoo for the scalp must not sit above pH 5.5, which is scalp pH. The top of this range is above it."
         }
        ],
-       "proof": "Rs 374 for 200 ml read on beminimalist.co on 29 Dec 2026; the bottle's own label prints the three actives and the size, the maker's page prints pH 5.0 to 6.0 and the full ingredient list, and the store shows 392 reviews with no average score published. Doctor layer: Dr Nirupama Parwanda, ZolieSkinClinic, \"Best Anti-Dandruff Shampoos & Treatment\", 3:16 to 3:30, names this shampoo among the ones worth using and names its actives - piroctone olamine, climbazole and salicylic acid.",
+       "proof": "Rs 374 for 200 ml read on beminimalist.co on 29 Dec 2026; the bottle's own label prints the three actives and the size, the maker's page prints pH 5.0 to 6.0 and the full ingredient list, and the store shows 392 reviews with no average score published. Doctor layer: Dr Nirupama Parwanda, ZolieSkinClinic, \"Best Anti-Dandruff Shampoos & Treatment\", 3:16 to 3:30, names this shampoo among the ones worth using and names its actives - piroctone olamine, climbazole and salicylic acid. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): the mild surfactants are the primary cleansers rather than token additions, and the printed pH range of 5.0 to 6.0 has a top end above the 5.5 ceiling that paper sets for scalp shampoos.",
        "what": "An anti-dandruff shampoo with three actives and a mild detergent base: piroctone olamine and climbazole against the fungus, salicylic acid to lift the flakes, and a sulfosuccinate and glutamate system doing the washing.",
        "does": "This is the anti-dandruff shampoo you can use like a shampoo. The actives are the two modern fungistats plus the exfoliant, which is the combination a dermatologist lists first for ordinary flaking, and the detergent base is mild enough that the scalp is not being stripped at the same time as it is being treated - no SLS, no SLES, pH printed at 5.0 to 6.0, which is where a healthy scalp sits.",
        "beat": "It is not the strongest thing in the branch and it is not meant to be: for persistent, treatment-resistant dandruff a doctor goes to ketoconazole at 2%, which this is not. It also publishes no average score, so the card rests on the printed formula and the doctor's assessment rather than on a buyer number. Cost to own is Rs 374 for 200 ml, roughly two months at twice a week.",
@@ -1253,10 +1261,10 @@
      "slug": "hair-fall",
      "name": "Hair fall",
      "gate": "What the label actually prints as the mechanism, with the surfactant class identified - a hair-fall shampoo whose only printed action is a strong anionic cleanser is a detergent with a story on the front.",
-     "desc": "For shedding and breakage, where most of the shelf claims a result it cannot print a mechanism for.",
+     "desc": "For shedding and breakage, where the shelf has to say plainly that no shampoo on the market carries evidence for it.",
      "picks": [],
-     "emptyHead": "Waiting on a printed mechanism",
-     "empty": "Nothing yet prints a mechanism a card can stand on. The hair-fall bottles in this aisle name onion, biotin, redensyl or caffeine on the front and then print an ingredient list whose first surfactant is a lauryl sulfate; the claim and the formula disagree, and the gate is written so that disagreement fails."
+     "emptyHead": "No shampoo carries evidence for this",
+     "empty": "Hair fall is not a shampoo job. D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) describe a shampoo's role as cleaning, conditioning and acting as an adjunct in scalp disorders; neither that paper nor the 2025 multicentre review (Int J Trichology 2025;17(6):450-457) supports a shampoo changing shedding, and the patients in that review were on minoxidil or antifungal treatment, not on a shampoo alone. So this branch stays empty on purpose rather than filled with bottles whose front label names onion, biotin or caffeine and whose ingredient list starts with a lauryl sulfate. What to do instead: treat the scalp if it is flaking or itching - that is the anti-dandruff branch, and it is the one case where a shampoo does something measurable - and if the shedding is real, diffuse or lasting more than a few weeks, that is a doctor's question, not a shelf's."
     },
     {
      "slug": "sulphate-free",
@@ -1297,9 +1305,17 @@
         {
          "k": "Size",
          "v": "250 ml"
+        },
+        {
+         "k": "Why it holds",
+         "v": "Decyl glucoside is the second ingredient and coco glucoside and lauryl glucoside follow at four and five, so the glucosides are the primary cleansers rather than a mild claim buried under a sulphate."
+        },
+        {
+         "k": "Where the literature pushes back",
+         "v": "No pH is printed, and D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) set 5.5 as the ceiling for a shampoo used on the scalp, so this card cannot show that it meets it. Parfum is present, below the herbal extracts."
         }
        ],
-       "proof": "Rs 1,400 for 250 ml on soultree.in, read 29 Dec 2026, with the full ingredient list printed in the store's own product record: aqua, decyl glucoside, glycerine, coco glucoside, lauryl glucoside, erythritol, sodium PCA, glycerol mono oleate, betaine, caprylyl/capryl glucoside, then the herbal infusions, and parfum further down. No sulphate in the list. This is a composition claim, so the printed list settles it; no dermatologist assessment of this product was found, and the card claims none.",
+       "proof": "Rs 1,400 for 250 ml on soultree.in, read 29 Dec 2026, with the full ingredient list printed in the store's own product record: aqua, decyl glucoside, glycerine, coco glucoside, lauryl glucoside, erythritol, sodium PCA, glycerol mono oleate, betaine, caprylyl/capryl glucoside, then the herbal infusions, and parfum further down. No sulphate in the list. This is a composition claim, so the printed list settles it; no dermatologist assessment of this product was found, and the card claims none. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): the glucosides sit at positions two, four and five, so they are the primary cleansers and the mildness is concentration-backed rather than a token; the maker prints no pH, so the paper's 5.5 ceiling cannot be shown to be met.",
        "what": "A glucoside-washed herbal shampoo with licorice and bhringraj, 250 ml, for hair that has gone dull or brittle rather than a scalp that is misbehaving.",
        "does": "This is what sulphate-free looks like when it is real: every surfactant in the list is a glucoside or a glutamate, which are the mildest class in the dermatology literature, and the fragrance sits well below the herbal extracts rather than at the top where a cheap formula hides it. Licorice and bhringraj are the printed actives, and henna, hibiscus and methika are in the infusions.",
        "beat": "Rs 1,400 for 250 ml is the most expensive wash in this category by a wide margin, and that is what the formula costs to make: an all-glucoside surfactant system is dearer than a lauryl sulfate one, so the price is the formula rather than the label. The maker prints no pH, which is the one number that would tell you how kind it is to a scalp that is already irritated, and a glucoside system lathers less than people expect, so it takes a couple of washes to stop reaching for more. Suits treated, coloured or dry hair that reacts to a lauryl sulfate; a flaking scalp needs the anti-dandruff branch instead.",
@@ -1346,9 +1362,13 @@
         {
          "k": "Size",
          "v": "100 ml, also sold at 250 ml for Rs 473"
+        },
+        {
+         "k": "Why it holds",
+         "v": "pH 5.0 is below the 5.5 ceiling D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) set for a shampoo used on the scalp, and the mild anionics are the primary cleansers at positions two to four."
         }
        ],
-       "proof": "Rs 198 for 100 ml read on beminimalist.co on 29 Dec 2026, with pH 5.0, the fragrance-free claim and the full ingredient list printed on the maker's page, and 232 reviews on the store with no average score published. Doctor layer: Dr Vanita Rattan, \"BE MINIMALIST HAIR RANGE REVIEW\", 5:23 to 5:41 - she reads the list on camera, calls it fragrance free and says she loves it and would use it herself.",
+       "proof": "Rs 198 for 100 ml read on beminimalist.co on 29 Dec 2026, with pH 5.0, the fragrance-free claim and the full ingredient list printed on the maker's page, and 232 reviews on the store with no average score published. Doctor layer: Dr Vanita Rattan, \"BE MINIMALIST HAIR RANGE REVIEW\", 5:23 to 5:41 - she reads the list on camera, calls it fragrance free and says she loves it and would use it herself. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): pH 5.0 sits under the 5.5 ceiling that paper sets for scalp shampoos, and the sulfoacetate, isethionate and sulfosuccinate are the primary cleansers at positions two to four rather than a mild ingredient added for the label.",
        "what": "A fragrance-free everyday shampoo with a mild anionic base at pH 5.0, built around a maleic acid bond-repair complex with amino acids, panthenol and ceramide.",
        "does": "This is the bottle for someone with no scalp complaint who washes three or four times a week: the detergent system is mild anionics rather than a lauryl sulfate, there is no added fragrance, and the pH is printed at 5.0 rather than left to the imagination. The bond-repair part is for hair that is coloured, heat-styled or simply long enough to have worn ends - maleic acid and the amino acid blend are what the maker prints on the front of the bottle, and the doctor on the record reads that list and says she would use it herself.",
        "beat": "It is not an anti-dandruff shampoo and it will not treat a flaking scalp - that is the branch above. At Rs 198 for 100 ml it is roughly double the cost per wash of a supermarket bottle, and the bond-repair claim is a maker's claim with no percentage attached to the repair itself, only the 3.5% name on the front. No average score is published, so the card rests on the printed formula and the doctor's read of it.",
