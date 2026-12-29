@@ -792,7 +792,8 @@
        "what": "A fingertip oximeter that prints its accuracy the way a measuring instrument should, and shows the pulse waveform beside the number so a reading that is not settled can be seen rather than trusted.",
        "does": "The number on an oximeter is only worth what its accuracy figure says. This one prints ±2 per cent in the useful band and, unusually, also prints the worse figure below 70 per cent and under low perfusion, which is where a cheap oximeter quietly stops being a measurement.",
        "beat": "Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
       },
       {
        "brand": "Dr Trust",

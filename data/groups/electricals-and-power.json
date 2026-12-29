@@ -148,7 +148,8 @@
        "does": "The single switch is the thing a plain board is for: one press and the monitor, the lamp, the charger and the router are all off, with no standby draw left behind. The child-protection circuit is the shutter that stops a pin going into a live socket, and 3 m is long enough to reach a wall socket from under a desk rather than needing another extension.",
        "beat": "It prints no joule rating and no varistor figure, so the surge claim is a claim and not a number - if a surge number is what you need, this board does not give it. The USB-C ports are PD but the board does not state their wattage.",
        "checked": "2026-12-29",
-       "ratingsNote": "no owner count claimed - Ambrane's page carries none, and no Flipkart count ties to this model"
+       "ratingsNote": "no owner count claimed - Ambrane's page carries none, and no Flipkart count ties to this model",
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
       }
      ],
      "emptyHead": "The board is printed; the owners are not",

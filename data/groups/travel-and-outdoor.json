@@ -304,7 +304,8 @@
        "what": "A block the size of a matchbox that lets an Indian plug go into a UK, EU, US or Australian socket, and lets those plugs go into each other. No cable and no electronics inside: a fuse and a set of sliding pins.",
        "does": "It is rated for the full 2500 W that a 10 A Indian socket delivers, which is the number that matters and the one the unbranded adapters that filled this aisle never printed. The fuse is replaceable behind a labelled door, the body is fire-retardant polycarbonate, and the 9-hole face takes an Indian 3-pin without a second adapter, so one block covers a whole trip for Rs 799.",
        "beat": "It is ungrounded, and the unit says so on its own case - a laptop with an earthed plug loses its earth, and anything with a metal body and a heating element is better run from the room's own socket. It also charges nothing over USB, so a phone still needs its brick. The Travmate 650 below is the one to take if you would rather leave the bricks at home.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
       },
       {
        "brand": "Zebronics",
@@ -350,7 +351,8 @@
        "what": "The same 2500 W travel adapter with a 65 W GaN charger built into it, so the laptop brick stays home.",
        "does": "One block replaces the adapter and the laptop charger: 65 W over Type-C is a full-speed charge for most thin laptops, and there are three more Type-C ports and a USB-A for the phone, the watch and the camera. The AC face still takes any plug in the world, so a hotel lamp or a camera charger works from it too.",
        "beat": "It costs three times the 150 and weighs twice as much, and the 45 W combined limit means the laptop drops to that speed as soon as anything else is plugged in - the laptop alone on the first Type-C port gets the full 65 W. It is ungrounded as well, so the earth still goes missing.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
       },
       {
        "brand": "Ambrane",
@@ -392,7 +394,8 @@
        "what": "A middle-priced universal adapter with a 45 W GaN charger inside and a spare fuse in the box.",
        "does": "It does the same job as the 650 for Rs 500 less: a phone, a tablet or a thin laptop charges from the Type-C port while the AC face runs anything else, and Ambrane prints the protection list - overcurrent, overheating, overvoltage, surge - plus child-safe shutters, which the other two leave unsaid.",
        "beat": "45 W will not charge a 65 W laptop at full speed; it will hold it up rather than fill it. The spare fuse is the one thing it has over the Zebronics pair, and the 650 is the better buy if the laptop is the reason for the adapter.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
       }
      ]
     }
