@@ -63,8 +63,47 @@
      "slug": "car-seats-convertible",
      "name": "Convertible",
      "gate": "A seat certified to hold a child in a crash, rear-facing long enough, fitted correctly.",
-     "emptyHead": "No seat here is certified and rated enough to recommend",
-     "empty": "A convertible seat is the one purchase in this group where the wrong choice is not a wasted Rs 10,000 but a child held in a crash by a shell that was never tested to hold them. The listings here cannot support that decision. baybee's ISOFIX convertible at Rs 12,244 carries 4.3 from 3 ratings; StarAndDaisy's 360 at Rs 11,374 carries 4.8 from 12; Cherilo's certified-looking seat has no count at all. A seat earns a card when it states R129 (i-Size) or ECE R44/04 on the seat itself, faces rear for at least the first 15 months and ideally to four years, and has a thousand real ratings behind it. Nothing on this shelf meets that today, and the seats that do are sold through brand stores and offline, which is exactly why the counts here are single digits. Do not buy a car seat from a listing with three ratings."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/carseat-rfr-grandpro.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Certification",
+         "v": "UN R129 i-Size"
+        },
+        {
+         "k": "Rear-facing",
+         "v": "40 to 105 cm, birth to about 4 years"
+        },
+        {
+         "k": "Forward with harness",
+         "v": "76 to 105 cm"
+        },
+        {
+         "k": "Forward with car belt",
+         "v": "100 to 150 cm, up to 36 kg"
+        },
+        {
+         "k": "Harness",
+         "v": "5-point, with side impact protection"
+        }
+       ],
+       "brand": "R for Rabbit",
+       "name": "Jack N Jill Grand Pro car seat, UN R129 i-Size, 40-150 cm",
+       "price": 7598,
+       "store": "R for Rabbit",
+       "url": "https://rforrabbit.com/products/jack-n-jill-grand-pro-car-seat-grey",
+       "image": "photos/p3/carseat-rfr-grandpro.jpg",
+       "proof": "Rs 7,598 for the grey Grand Pro on R for Rabbit's own store, read 29 Dec 2026; the page states UN R129 i-Size certification tested with Q-series dummies, rear-facing from 40 to 105 cm, forward-facing with the harness from 76 to 105 cm, and forward-facing on the car belt from 100 to 150 cm up to 36 kg. The maker prints no buyer rating or count",
+       "what": "One seat that starts as a rear-facing infant carrier and ends as a belt-positioning booster, certified to UN R129 i-Size, with a five-point harness for the early years.",
+       "does": "It keeps a child rear-facing to 105 cm, which is the whole argument for buying one seat instead of three: rear-facing is the position that protects the neck, and most seats in this price bracket turn forward at 9 kg or 13 kg because that is cheaper to build. R129 also tests side impact, which the older R44 standard did not, and a side hit is the commonest serious crash a child is in.",
+       "beat": "Where it loses: it is a heavy seat that stays in the car rather than moving between them, and at 81 cm tall and 46 cm deep it takes real back-seat space, so a small hatchback with three across is not its home. The cover is removable and washable, but crumbs and spills still get into the harness slots. Nobody publishes a buyer count for it anywhere I can reach, so the case rests on the certification and the rear-facing height rather than on owners. Suits a family keeping one car seat from birth to primary school.",
+       "checked": "2026-12-29",
+       "evidenceNote": "No buyer rating or count: R for Rabbit prints none on its own product page. The lead frame is the maker's dimension drawing from the gallery with the heading cropped off, kept because whether the seat fits the car and the child's height is the decision; every other frame in that gallery shows a child strapped into the seat, which is a model shot and stays out."
+      }
+     ]
     },
     {
      "slug": "booster",
