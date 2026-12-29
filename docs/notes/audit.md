@@ -765,3 +765,10 @@ Quantity, Capacity, Pack of and Net Quantity all appear, and a check that looks 
 label must be read inside the product block, not anywhere in the body text: searching the whole page found "Pack of 4",
 "10 ml" and "1 Units" in recommendation strips and offer blocks, and all four of those flags were false. A check that
 cannot say which part of the page it read is not a check.
+
+### Colgate Total Advance Health settled (29 Dec)
+
+Rs 383 for the 4 x 120 g pack, from two reads an hour apart that agreed: 19:10 and 20:07, both Rs 383 with 4.4 from
+33,611 ratings for that pack. The three reads on 28 Dec that returned 404, 684 and 684 are recorded on the card as the
+reason it once carried Rs 684. The page also shows a bank-offer price of Rs 324, which is not the listed price and is not
+what the card carries.
