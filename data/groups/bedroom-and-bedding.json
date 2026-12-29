@@ -1180,13 +1180,13 @@
    "slug": "mattress-toppers",
    "name": "Mattress toppers",
    "kind": "mainstream",
-   "gate": "A topper that changes how the mattress under you feels, stays put through the night, and comes from a maker who says what the foam is.",
+   "gate": "A topper that changes how the mattress under you feels, stays put, and comes from a maker who prints its thickness and density, with the trial and warranty quoted for the topper rather than the mattress it sits on.",
    "blurb": "A layer that changes how the mattress under you feels, when the mattress itself is still sound.",
    "branches": [
     {
      "slug": "mattress-toppers-memory-foam",
      "name": "Memory foam",
-     "gate": "Adaptive memory foam over a support layer, with a base that grips and a cover you can wash.",
+     "gate": "Adaptive memory foam over a support layer, thickness printed, density stated or its absence named, with a base that grips.",
      "picks": [
       {
        "images": [
@@ -1194,20 +1194,28 @@
        ],
        "specs": [
         {
-         "k": "Build",
-         "v": "2 inch adaptive memory foam"
+         "k": "Thickness",
+         "v": "2 inch, printed on the listing"
+        },
+        {
+         "k": "Foam density",
+         "v": "Not printed"
         },
         {
          "k": "Base",
          "v": "Anti-skid fabric with corner straps"
         },
         {
-         "k": "Warranty",
-         "v": "1 year, conditional"
+         "k": "Size",
+         "v": "Queen 78 x 60 inch"
         },
         {
-         "k": "Size",
-         "v": "Queen 78 x 60 inch, 2 inch deep"
+         "k": "Warranty",
+         "v": "1 year, conditional; the policy excludes softening and settling of thickness"
+        },
+        {
+         "k": "Trial",
+         "v": "None advertised for the topper; sold on Amazon, so returns are Amazon terms"
         }
        ],
        "brand": "Duroflex",
@@ -1221,17 +1229,18 @@
        "proof": "2-inch adaptive memory foam in a knitted cover, anti-skid base and corner straps, 1-year conditional warranty",
        "what": "A 2-inch memory-foam topper in a knitted cover: an adaptive memory-foam layer over support foam, with an anti-skid base fabric and corner straps that hold it round the mattress.",
        "does": "It softens a mattress that is too firm without replacing it, which is the only job a topper has. The anti-skid base and the straps are the part that matters night after night, because a topper that slides is worse than none. It will not rescue a mattress that has sagged or a spring that has gone; nothing laid on top will.",
-       "beat": "Duroflex sells the queen on its own site at the same 6,749, so the marketplace price is not a markup. The warranty is one year and conditional, which is short and tells you what Duroflex expects of a foam topper's life: the foam is the part that packs down, and two inches is a comfort layer, not a repair. It is made in India and finished in grey with a knit top that wipes clean.",
+       "beat": "Duroflex sells the queen on its own site at the same 6,749, so the marketplace price is not a markup. The warranty is one year and conditional, which is short and tells you what Duroflex expects of a foam topper life: the foam is the part that packs down, and the policy sections for accessories exclude softening and settling of thickness from cover. No density is printed for the foam, so the card cannot say how long the two inches hold, only that the maker backs them for a year.",
        "checked": "2026-12-28",
        "evidenceNote": "The rating count is the Amazon listing's across both its sizes, and the card says so on the rating line. Duroflex's own store price for the queen is the same 6,749. The photograph is Duroflex's own product shot of this topper on a Duroflex mattress; the maker's name reads on the mattress badge and the topper carries Duroflex's label card. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
        "ratingsNote": "across sizes on Amazon"
       }
-     ]
+     ],
+     "desc": "A topper is the cheap way to change a bed you already own, so the card has to say what it adds and how long it lasts. The one card here prints its thickness and no density, which is the usual gap: foam toppers are sold on feel and almost never on the number that decides whether the foam packs down in two years. The warranty is one year, and it is the maker policy rather than the listing badge that says what that covers."
     },
     {
      "slug": "mattress-toppers-latex",
      "name": "Latex",
-     "gate": "Natural latex in a topper, with the maker naming the latex and the cover.",
+     "gate": "Natural latex in a topper, with the maker naming the latex, the certification and the thickness, and the trial quoted for the topper rather than the mattress.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -1246,36 +1255,49 @@
        "specs": [
         {
          "k": "Latex",
-         "v": "100% GOLS-certified organic latex, named on the maker's page"
+         "v": "100% GOLS-certified organic latex, named on the maker page"
+        },
+        {
+         "k": "Thickness",
+         "v": "1.5 inch, 3.81 cm"
+        },
+        {
+         "k": "Density",
+         "v": "Not printed"
         },
         {
          "k": "Cover",
          "v": "Removable and washable"
         },
         {
-         "k": "Sizes",
-         "v": "Single 72 x 36 in, single 78 x 36 in, double 72 x 48 in, queen 72 x 60 in"
+         "k": "Trial",
+         "v": "7 days, not the 100 nights the maker runs on mattresses"
         },
         {
-         "k": "Price by size",
-         "v": "Rs 7,224 single to Rs 10,624 queen"
+         "k": "Warranty",
+         "v": "1 year, from the maker page"
+        },
+        {
+         "k": "Sizes",
+         "v": "Single 72 x 36 in to queen 72 x 60 in; Rs 7,224 to Rs 10,624"
         }
        ],
-       "proof": "Price, the GOLS-certified organic latex and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat's own product page, read 29 Dec 2026.",
+       "proof": "Price, the GOLS-certified organic latex, the 1.5 inch thickness, the 1-year warranty and the 7-day trial read on SleepyCat own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat own product page, read 29 Dec 2026.",
        "what": "A natural latex mattress topper from SleepyCat in GOLS-certified organic latex with a removable washable cover, Rs 10,624 for a queen.",
        "does": "A topper is the cheap answer to a mattress that is too firm, and latex is the right material for it: it gives back pressure instead of swallowing it, so it softens the surface without the sinking feeling a memory foam layer gives. The GOLS certification is the useful part of the claim, because it is a third-party organic standard rather than a word the maker chose for itself, and the cover zips off, which is what keeps a topper from becoming a dust trap.",
-       "beat": "Where it loses: at Rs 10,624 for a queen it costs a third of a new mattress, so it only makes sense on a mattress that is firm rather than worn out. Latex is heavy, and the page does not state the topper's thickness or its density, which are the two numbers that would let you compare it with another. Suits a good mattress that is too hard, not an old one that has gone soft.",
+       "beat": "Where it loses: at Rs 10,624 for a queen it costs a third of a new mattress, so it only makes sense on a mattress that is firm rather than worn out. Latex is heavy, and the page prints no density, so the card can name the certification and the thickness and not the number that decides how the latex ages. The trial is 7 days, not the 100 nights the maker advertises on mattresses, and its mattress returns page says in terms that the policy does not apply to bedding.",
        "checked": "2026-12-29",
        "rating": 4.56,
        "ratings": 229,
        "countLabel": "reviews"
       }
-     ]
+     ],
+     "desc": "Latex is the topper that does not pack down, which is why it costs more than the mattress it saves. The card prints the thickness the maker prints, 1.5 inches, and says plainly that no density is published for the latex. The trial is the fact worth reading twice: SleepyCat runs 100 nights on its mattresses and 7 days on this topper, and its mattress returns policy says in terms that it does not apply to bedding."
     },
     {
      "slug": "fibre-and-quilted",
      "name": "Fibre and quilted",
-     "gate": "A washable fibre or quilted topper for warmth and a softer surface, from a maker who states the filling.",
+     "gate": "A washable fibre or quilted topper for warmth and a softer surface, from a maker who states the filling, the thickness and what holds it in place.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -1290,7 +1312,15 @@
        "specs": [
         {
          "k": "Filling",
-         "v": "Virgin microfiber, stated on the maker's page"
+         "v": "Virgin microfiber, stated on the maker page"
+        },
+        {
+         "k": "Thickness",
+         "v": "2 inch"
+        },
+        {
+         "k": "Stitching",
+         "v": "Baffle box, to stop the filling shifting"
         },
         {
          "k": "Cover",
@@ -1301,24 +1331,25 @@
          "v": "Elastic straps, fits mattresses up to 10 in thick"
         },
         {
-         "k": "Sizes",
-         "v": "Single 72 x 36 in to queen 72 x 60 in"
+         "k": "Trial",
+         "v": "None printed for this topper"
         },
         {
-         "k": "Price by size",
-         "v": "Rs 4,449 single to Rs 5,899 queen"
+         "k": "Warranty",
+         "v": "None printed for this topper"
         }
        ],
-       "proof": "Price, the virgin microfiber filling, the removable cover and the 10 inch fit read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat's own product page, read 29 Dec 2026; the latex topper beside it prints the same 229, so the number is shared between the two toppers rather than this one's own.",
+       "proof": "Price, the virgin microfiber filling, the 2 inch height, the baffle box stitching, the removable cover and the 10 inch fit read on SleepyCat own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat own product page, read 29 Dec 2026; the latex topper beside it prints the same 229, so the number is shared between the two toppers rather than this one own. The page prints no warranty and no trial for this product.",
        "what": "A microfiber-filled mattress topper from SleepyCat with a removable zipper cover and elastic straps, Rs 5,899 for a queen.",
        "does": "This is the warmth-and-softness topper rather than the support one: a fibre fill adds a plush layer over a hard mattress, which is what you want in winter or in a guest room where the bed is only slept in occasionally. The straps and the stated 10 inch fit mean it stays on a deep mattress, and the zipper cover means the part that touches you can be washed, which a sewn-shut fibre topper cannot.",
-       "beat": "Where it loses: fibre compacts. A microfiber topper will feel thinner at the hip and shoulder after a year of nightly use, and no amount of shaking brings it fully back, which is why it costs half the latex one. It also sleeps warmer than latex. Suits a guest bed, a hard sofa bed, or a cold room, not a nightly sleeper who wants the mattress to last.",
+       "beat": "Where it loses: fibre compacts. A microfiber topper will feel thinner at the hip and shoulder after a year of nightly use, and no amount of shaking brings it fully back, which is why it costs half the latex one. It also sleeps warmer than latex. The maker prints no warranty and no trial for this topper, against a year and seven days on its latex one, which is the clearest statement of how long it expects the filling to last. Suits a guest bed or a cold room rather than a bed slept in nightly.",
        "checked": "2026-12-29",
        "rating": 4.56,
        "ratings": 229,
        "countLabel": "reviews"
       }
-     ]
+     ],
+     "desc": "A fibre topper is warmth and a softer surface, not support, and the card says so. The maker prints the filling, the stitching that keeps it even, the thickness and the fit; it prints no warranty and no trial for this product, which is the opposite of what the same maker prints on its mattresses."
     }
    ]
   },

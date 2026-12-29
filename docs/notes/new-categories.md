@@ -203,3 +203,31 @@ Warranty shapes across the four makers, all read 29 Dec 2026:
 
 The Sleep Company's page carries a "Recommended by Doctors at AIHA" badge and calls the mattress AIHA certified.
 No report behind it is published on the page, so the card does not repeat it.
+
+### Mattress toppers, 29 Dec 2026
+
+Same gate as mattresses, applied to the three topper cards:
+- **SleepyCat latex topper prints 1.5 in (3.81 cm), a 1-year warranty and a 7-day trial.** Not the 100 nights
+  the maker advertises on mattresses. Its mattress returns page states in terms that the policy "is not
+  applicable on products other than SleepyCat mattresses (such as pillows, bedding...)". The trial trap again,
+  inside one maker's own catalogue.
+- **SleepyCat microfiber topper prints a 2 in height, virgin microfiber, baffle box stitching and elastic straps
+  to a 10 in mattress, and prints no warranty and no trial at all.** The card says that, because the contrast
+  with the latex topper's year and seven days is the maker's own statement of how long it expects the filling to last.
+- **Duroflex memory foam topper prints 2 in and no density**, with a 1-year conditional warranty whose policy
+  sections exclude softening and settling of thickness. Sold on Amazon, so returns are Amazon terms; no topper
+  trial is advertised.
+- No topper prints a foam or latex density. Every card carries a density row saying so.
+
+### Standing shelf rules added 29 Dec 2026 (from main)
+1. **Marketplace trial trap.** Where a maker advertises a trial, return window or guarantee, check whether it
+   applies to the channel the product is sold on, and put the answer on the card. SleepyCat excludes Flipkart,
+   Amazon and quick commerce from its 100 nights; the topper has its own 7 days.
+2. **Warranty from the policy, not the product page.** State which components are covered and what the remedy
+   is in each year. Ten years that means one year of replacement is a different product from ten years of
+   replacement.
+3. **Conflicting maker documents: carry the stricter one and say they disagree.** Duroflex's 15-year product
+   page against its 1-to-10-year policy is the model.
+4. **Expired certification is not a current fact.** The Sleep Company's AIHA badge has a dated record running
+   November 2022 to October 2024 in a government tender document, and no published report. Do not re-add it
+   without one.
