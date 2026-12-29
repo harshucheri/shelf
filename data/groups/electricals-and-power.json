@@ -179,46 +179,49 @@
      "gate": "An inverter with a printed VA and watt rating, a pure sine output, and enough owners behind it to trust the box rather than the brochure.",
      "picks": [
       {
-       "brand": "V-Guard",
-       "name": "Prime 1150 MiLi Pure Sine Wave Inverter, 1000 VA / 800 W",
-       "price": 6899,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 6018,
-       "url": "https://www.flipkart.com/v-guard-prime-1150-mili-1000va-800w-3-year-warranty-pure-sine-wave-inverter/p/itm1e36445dcbd28?pid=INVHM44H2ZJD3AF2",
        "images": [
-        "photos/p11/inverter-prime1150.jpg"
+        "photos/p3/inverter-exide-star-900.jpg"
        ],
-       "image": "photos/p11/inverter-prime1150.jpg",
        "specs": [
         {
+         "k": "Rating",
+         "v": "900 VA, 12 V"
+        },
+        {
          "k": "Output",
-         "v": "1000 VA / 800 W"
+         "v": "Pure sine wave"
         },
         {
-         "k": "Waveform",
-         "v": "Pure sine"
-        },
-        {
-         "k": "Battery",
-         "v": "12 V, 80-230 Ah (not included)"
-        },
-        {
-         "k": "Modes",
-         "v": "UPS and normal"
+         "k": "Input range",
+         "v": "180-270 V in normal mode"
         },
         {
          "k": "Warranty",
-         "v": "3 years"
+         "v": "42 months (36 + 6 on digital registration)"
+        },
+        {
+         "k": "Weight",
+         "v": "9.5 kg"
+        },
+        {
+         "k": "Display",
+         "v": "LCD"
         }
        ],
-       "proof": "1000 VA / 800 W pure sine output, dual UPS and normal modes, 12 V battery from 80 to 230 Ah, 3-year warranty, Rs 6,899 on Flipkart, 4.3 from 6,018 ratings",
-       "what": "The inverter box on the wall that takes over when the mains goes. 1000 VA, 800 watts of real output, pure sine wave, and it runs off one 12 volt battery of 80 to 230 Ah - which is not in the box and is the other half of what you are buying.",
-       "does": "Pure sine is the part that matters: a fan, a fridge compressor or a router on a modified-sine output hums, runs hot or refuses to start, and the cheap inverters in this market are mostly modified sine. This one gives the same waveform as the grid, so anything with a motor or an electronics board runs on it as it would on mains. The dual mode is the practical touch - UPS mode holds a tight voltage window for a desktop, normal mode widens it for a fridge or a fan, and the maker prints a battery water reminder for the lead-acid case.",
-       "beat": "It is half a system. Without a battery it does nothing, and the battery is a separate purchase that can cost as much as the box itself, so budget the pair rather than the inverter. Lithium batteries are now worth pricing beside the lead-acid one this is usually sold with: they cost more up front and last longer, and the shop will rarely offer the choice unless you ask. It will not run an air conditioner or a geyser: 800 watts is a fan, lights, a router, a TV and a fridge, and a 1.5 ton AC needs several times that.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "What is in it, from V-Guard's own page for the Prime 1150: 1000 VA / 800 W, digital sine-wave output, dual mode operation - UPS mode for computer loads and normal mode for domestic appliances - compatible with a 12 V lead-acid battery from 80 to 230 Ah, protection against short circuit, surges, discharge and over temperature, 10 to 12 hours to recharge depending on the battery. The unit's own front panel carries a MiLi badge for lithium-ion packs. The price, the rating and the count are the Flipkart listing's, Rs 6,899 and 4.3 from 6,018 ratings, read on the rendered product page today with this product id pinned; the page also shows Rs 6,416 with a bank offer, so the figure here is the plain price. The brand is V-Guard, an Indian electricals maker whose inverter line is one of its oldest. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's specification and on 6,018 owners rather than on a measured score. The field at this money, read on the same search page today: V-Guard's own Smart Pro 1200 is Rs 7,799 from 1,857 at 4.3, the Smart Pro 1200s Solar is Rs 8,999 from 2,979, and Exide's Star12V900 is Rs 5,000 from 1,120 at 4.3, while V-Guard's Prime 750 at Rs 4,849 has only 8 ratings, which is why the cheap end of this branch is not the card. Conclusion: it wins on a printed 800 W, a pure sine output and 6,018 owners at a price that is mid-market rather than the cheapest, and it is not good without a battery, for an air conditioner, or as a substitute for a stabiliser."
+       "brand": "Exide",
+       "name": "Star 12V 900VA pure sine wave inverter",
+       "price": 6149,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 1121,
+       "url": "https://www.flipkart.com/exide-star12v900-42-months-warranty-pure-sine-wave-inverter/p/itm?pid=INVHBRZFGDMWJSV5",
+       "image": "photos/p3/inverter-exide-star-900.jpg",
+       "proof": "Rs 6,149 and 4.3 from 1,121 ratings read on the Flipkart listing for pid INVHBRZFGDMWJSV5 on 29 Dec 2026; the 900 VA rating, the 12 V system voltage, the pure sine wave output, the 180-270 V input range, the 9.5 kg weight, the LCD and the 42-month warranty are printed on that listing and in its own feature frame",
+       "what": "A 900 VA inverter box that turns battery power into mains-shaped electricity for a Delhi flat: three or four fans and lights, a router, a television, for a few hours on a charged battery. Pure sine wave rather than the cheaper square wave, which is the version that does not hum through a fan or upset a router.",
+       "does": "Pure sine wave is the reason to buy this over a Rs 3,000 square wave box. Anything with a motor in it - a fan, a fridge, a pump - runs on a stepped waveform with a buzz and extra heat, and electronics with switching supplies are happier on a true sine. 900 VA is the size that carries a two-bedroom flat's lights, fans and router without being big enough to need a separate circuit, and the 180-270 V input range means it charges through the dips that a Delhi summer brings. 1,121 ratings at 4.3 is a real owner base for a box that people only think about when the power goes.",
+       "beat": "Where it loses: the listing does not say whether a battery is included, and at 9.5 kg and Rs 6,149 this is the electronics rather than the electronics plus a 150 Ah lead-acid battery, so budget for the battery separately, which is how these are sold in India and where most of the money actually goes. 900 VA also will not start a 1.5 ton air conditioner - that is a 3-4 kVA job - and the 42-month warranty is 36 months plus 6 more only if you register the box on Exide's site, so the sixth half-year is paperwork.",
+       "checked": "2026-12-29",
+       "evidenceNote": "First card in the electricals lane, and the branch it fills is the one where the printed number decides everything: a VA rating and a sine wave claim are on the box, and a buyer who cannot see them is buying a red metal case. Lead frame is the listing's white-ground product shot with the marketing heading cropped off the top."
       }
      ]
     },
