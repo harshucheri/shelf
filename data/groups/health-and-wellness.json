@@ -811,7 +811,8 @@
        "does": "The number on an oximeter is only worth what its accuracy figure says. This one prints ±2 per cent in the useful band and, unusually, also prints the worse figure below 70 per cent and under low perfusion, which is where a cheap oximeter quietly stops being a measurement.",
        "beat": "Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.",
        "checked": "2026-12-29",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own."
+       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
+       "why": "Prints its accuracy, including the worse figure for cold hands, which is what makes the number worth reading."
       },
       {
        "brand": "Dr Trust",
@@ -851,7 +852,8 @@
        "what": "The Dr Trust Signature: a black clip with a rotatable screen that shows saturation, pulse rate, a pulse wave and a strength bar at once.",
        "does": "It carries the biggest sample in this aisle - 4.4 from 20,214 owners - which is the thing the other two cards cannot offer. The screen rotates so it reads from either side, which is what makes it usable on your own finger without turning your hand, and it is rated splash resistant rather than only splash-proof, so a wet hand does not end it. At Rs 1,599 it is the middle price of the three.",
        "beat": "It gives up the perfusion index that the 217 prints, so the cheaper card is the one to take if you want to know whether a low reading is a weak pulse rather than low oxygen. It also costs Rs 662 more than that one, and Rs 100 less than the Professional below, which adds respiratory rate and an alarm.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "why": "The largest sample in the aisle, so the reading you get is the one twenty thousand others got. The screen turns to read either side."
       },
       {
        "brand": "Dr Trust",
@@ -891,7 +893,8 @@
        "what": "The Professional 202: the same fingertip reading with respiratory rate on the screen and an alarm that sounds when a reading leaves its band.",
        "does": "Respiratory rate is the addition that earns it: breaths per minute is the number a doctor asks for first in a fever, and it is what a home oximeter usually cannot give. The audio-visual alarm is what you want on a night when someone is ill and everyone else is asleep, and the IP22 rating means a splash will not end it. It costs Rs 100 more than the Signature.",
        "beat": "The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "why": "Adds breathing rate, the number a doctor asks for first in a fever and the one a home oximeter usually cannot give."
       }
      ],
      "more": [
