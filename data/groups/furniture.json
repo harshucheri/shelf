@@ -700,9 +700,45 @@
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
-     "gate": "",
-     "empty": "Shoe racks sell as cheap engineered wood and bamboo stands: the best of them is 3.8 from 2,786 ratings (Rs 3,298) and the bamboo stands behind it are 3.9 from 1,908 at Rs 795.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named, all three dimensions printed, the shelf count, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Cresta shoe cabinet, 90 cm wide, 11 shelves",
+       "price": 9990,
+       "store": "Nilkamal Furniture",
+       "url": "https://www.nilkamalfurniture.com/products/nilkamal-cresta-engineered-wood-shoe-cabinet-ashwenge-marble-beige",
+       "image": "photos/p14/shoerack-nilkamal-cresta-1.jpg",
+       "images": [
+        "photos/p14/shoerack-nilkamal-cresta-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, golden oak with white statuario"
+        },
+        {
+         "k": "Size",
+         "v": "90 cm wide x 35.5 cm deep x 120 cm high"
+        },
+        {
+         "k": "Shelves",
+         "v": "11, with a drawer on top"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months domestic, parts replaced or the product"
+        }
+       ],
+       "proof": "Read on Nilkamal's own store on 29 Dec 2026: Rs 9,990 for the Cresta in golden oak and white statuario, engineered wood, 90 cm wide by 35.5 cm deep by 120 cm high, 11 shelves plus a drawer, and a warranty summary of 36 months domestic covering replacement of damaged parts or the whole product. The page prints no weight and shows no buyer review. Nilkamal's Alpine cabinet at Rs 5,190 was read in the same pass and prints no dimensions or shelf count, so it does not reach this branch.",
+       "what": "An engineered wood shoe cabinet with 11 shelves, a drawer and two closing doors, 120 cm tall.",
+       "does": "Eleven shelves and a top drawer hold a household's shoes out of sight, and the depth of 35.5 cm fits a hallway.",
+       "beat": "The Alpine in the same catalogue prints no dimensions and no shelf count, so it cannot be checked against a wall or a family's shoes.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty summary, read 29 Dec 2026.",
+       "why": "Engineered wood, 90 x 35.5 x 120 cm and 11 shelves printed, with 36 months of domestic warranty."
+      }
+     ]
     },
     {
      "slug": "chest-of-drawers",
