@@ -432,3 +432,16 @@ in kilograms with a grams figure that is not a thousandth of it, and a warranty 
 
 This is the cheapest check on any number that comes off a page, and the next person writing an extractor should build it
 before they build the extractor.
+
+## A minimum quantity is a price the reader cannot pay (29 Dec, from Harsh)
+
+Where a listing sets a minimum order quantity, the card states the first-order total, not the unit price. Farmley's chia
+seeds read Rs 139 on a listing that will not sell fewer than two units, so the card's Rs 139 was a number nobody could
+check out at; the card now says the minimum and the Rs 278 first order. A reader who clicks through and finds the basket
+at double is the surprise that makes a recommendation feel dishonest.
+
+## Field lengths on the card face (29 Dec)
+
+The three-line fields are hard limits, and checkproof names the one that breaks. The `why` line truncates at three lines:
+141 characters fits, 187 does not. The branch gate truncates at two: 91 characters fits, 149 does not. Write to the
+limit rather than trimming after the check fires.
