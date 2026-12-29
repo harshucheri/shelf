@@ -172,6 +172,20 @@ re-read today. Two of them are worth a second look when a route opens: the Havel
 which is under the door on a very thin sample, and the Philips Breeze prints no lumen figure on its listing. Both
 cards already say what they rest on.
 
+## Batch 5: fitness and health at home (6 cards) - deciding facts set, five of six unreadable
+
+Gates: the load's printed weight with its material; printed thickness in millimetres with the material for a mat;
+printed amplitude with stall force for a massage gun, printed density or hardness for a roller.
+
+The Boldfit Pro Align 6 mm mat was re-opened at the maker on 29 Dec: still Rs 899, the only variant on its record.
+The other five are marketplace cards - Kore dumbbells and Strauss bands on Amazon, the Boldfit strap, AGARO massager
+and Fitness Scout roller on Flipkart - and carry their read dates on their proof lines.
+
+**The honest state of this group: the makers do not print what its gates want.** No dumbbell maker prints a weight
+tolerance, no band maker prints resistance in kilograms, no roller maker prints density. Five of eleven branches are
+carded and the rest are closed on that fact rather than on a bad product. This is the group where the shelf is
+thinnest for a real reason, and it should be said that way rather than left for a reader to discover.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
