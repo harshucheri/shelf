@@ -93,7 +93,8 @@
      "slug": "non-stick-pfas-free",
      "name": "Non-stick, PFAS-free",
      "gate": "A non-stick surface that says what it is made of and is free of PFAS.",
-     "empty": "A pan whose coating names its chemistry and says it is free of PFAS, not just the usual PFOA line. What sells as ceramic non-stick on Flipkart today is mostly unbranded or a marketplace label, and the branded ceramic pans either do not say what the coating is or print PFOA-free and stop there. A card goes up when a maker publishes the coating and stands behind it."
+     "empty": "A pan whose coating names its chemistry and says it is free of PFAS, not just the usual PFOA line. What sells as ceramic non-stick on Flipkart today is mostly unbranded or a marketplace label, and the branded ceramic pans either do not say what the coating is or print PFOA-free and stop there. A card goes up when a maker publishes the coating and stands behind it.",
+     "emptyHead": "No pan here names its coating chemistry"
     },
     {
      "slug": "pressure-cookers",
@@ -178,7 +179,8 @@
      "slug": "bakeware",
      "name": "Bakeware",
      "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.",
-     "empty": "An oven tray or dish from a maker that states the steel gauge or the glass type and the temperature it is rated to. Borosil's borosilicate dishes and AGARO's glass trays are the closest, and both are honest about being glass. What is missing is a metal tin or tray with a stated gauge rather than a brand name printed on a thin sheet."
+     "empty": "An oven tray or dish from a maker that states the steel gauge or the glass type and the temperature it is rated to. Borosil's borosilicate dishes and AGARO's glass trays are the closest, and both are honest about being glass. What is missing is a metal tin or tray with a stated gauge rather than a brand name printed on a thin sheet.",
+     "emptyHead": "No metal tin here prints its gauge"
     }
    ],
    "blurb": "Kadhais, pressure cookers and bakeware, by the metal and the base, because that is what decides how a pan heats and how long it lasts."
@@ -410,7 +412,8 @@
      "slug": "plastic-bottles",
      "name": "Plastic bottles",
      "gate": "A plastic that is food-grade and BPA-free, a body that does not pick up smell or taste, a lid that seals, and a shell that does not crack when it is dropped.",
-     "empty": "Cello's Venice bottle is the obvious candidate: a branded BPA-free bottle with a large and steady buyer record, and it is the next card I take in this branch. What I still want first is Cello's own statement of the plastic grade and whether the body is dishwasher safe, because the marketplace title carries neither."
+     "empty": "Cello's Venice bottle is the obvious candidate: a branded BPA-free bottle with a large and steady buyer record, and it is the next card I take in this branch. What I still want first is Cello's own statement of the plastic grade and whether the body is dishwasher safe, because the marketplace title carries neither.",
+     "emptyHead": "Waiting on Cello's own statement of the plastic grade"
     },
     {
      "slug": "glass-containers",
