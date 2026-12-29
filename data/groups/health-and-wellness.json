@@ -879,6 +879,18 @@
       {
        "name": "Dr Trust Pulse Oximeter 217, Rs 937",
        "why": "prints no accuracy figure on its own product record, so it cannot be judged on the branch's deciding fact; a Contec at Rs 859 prints ±2 per cent in the same band"
+      },
+      {
+       "name": "Contec CMS50-Pro, Rs 859",
+       "why": "same maker, same price and the same printed accuracy as the D1, but its own record marks the perfusion index and the battery indication as optional, so the base unit's specification is less certain than the D1's, which prints every figure without qualification"
+      },
+      {
+       "name": "Contec CMS50Q1 pediatric, Rs 938",
+       "why": "built for children, so it does not answer an adult spot check; its accuracy figures are the same ±2 per cent band"
+      },
+      {
+       "name": "BPL Smart Oxy",
+       "why": "no accuracy figure is printed on the listings or the specification sheet found for it, so it cannot be judged on this branch's deciding fact"
       }
      ],
      "fieldNote": "Seven candidates were opened for this branch: Contec's CMS50D1, CMS50-Pro and CMS50Q1 on the maker's Indian store, BPL's Smart Oxy, and Dr Trust's 217, 201 and 202. Only Contec prints an accuracy figure, and only Contec's store sells direct to a buyer in India."
