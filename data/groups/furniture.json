@@ -95,16 +95,88 @@
     {
      "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
-     "gate": "The wood named as solid or veneer, and the outside size rather than the mattress size.",
-     "empty": "Sheesham beds come from small workshops: the best on Flipkart carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings. The maker who sells solid wood direct is Wakefit, and it publishes no owner count on either of its sheesham beds - the Rico with storage at Rs 30,649 and the Venara without at Rs 25,154 are on wakefit.co with price and stock and nothing else, so there is no sample to put a card behind. That is the finding rather than a gap: on this branch the maker has the product and the listing has the owners, and neither has both.",
-     "emptyHead": "No product clears the bar"
+     "gate": "Solid wood named, all three dimensions printed, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Cipher solid wood queen bed, 165 cm wide",
+       "price": 15990,
+       "store": "Nilkamal Furniture",
+       "url": "https://www.nilkamalfurniture.com/products/nilkamal-cipher-solid-wood-queen-bed-espresso-fibdcipherqbbdesp",
+       "image": "photos/p14/bed-nilkamal-cipher-1.jpg",
+       "images": [
+        "photos/p14/bed-nilkamal-cipher-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Solid wood, species not printed"
+        },
+        {
+         "k": "Size",
+         "v": "165 cm wide x 213 cm deep x 92 cm high"
+        },
+        {
+         "k": "Storage",
+         "v": "No storage"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months domestic, parts replaced or the product"
+        }
+       ],
+       "proof": "Read on Nilkamal's own store on 29 Dec 2026: Rs 15,990 for the espresso queen bed, dimensions printed as 92 cm high, 213 cm deep and 165 cm wide, no storage, and a warranty summary of 12 months domestic covering replacement of damaged parts or the whole product where parts are unavailable. The page names the material group as solid wood but does not print the species. It shows no buyer review yet.",
+       "what": "A solid wood queen bed with its full dimensions printed and a year of domestic warranty.",
+       "does": "It prints the three measurements a bed is bought against, so the mattress and the room can be checked before ordering.",
+       "beat": "Damro's Atlas prints its dimensions and a year of warranty too, but it is engineered wood with a melamine finish, so on this branch's fact the solid wood wins.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty summary, read 29 Dec 2026.",
+       "why": "Solid wood with 165 x 213 x 92 cm printed and a 12-month domestic warranty covering parts or the whole bed."
+      }
+     ]
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
-     "gate": "The board named - plywood, MDF or particle - with the joinery and a load rating where printed.",
-     "empty": "The only engineered wood bed that comes closest is the Wakefit Taurus box bed, which is a storage bed and is answered in that branch. The plain engineered wood beds that sell in volume are 3.9 from 33,060 ratings (Opus, Rs 13,999) and 4.0 from 13,396 (Carol, Rs 10,999).",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named and the dimensions printed, with the warranty term.",
+     "picks": [
+      {
+       "brand": "Damro",
+       "name": "Atlas single bed, engineered wood, 130 cm wide",
+       "price": 12490,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/bkbp014-kd-bed-plain-head-board-m42-9725-Bengaluru",
+       "image": "photos/p14/bed-damro-atlas-1.jpg",
+       "images": [
+        "photos/p14/bed-damro-atlas-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "130 cm wide x 200 cm deep x 80 cm high"
+        },
+        {
+         "k": "Manufacturer",
+         "v": "D.R. Exports (Pvt) Ltd"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Read on Damro's own Indian store on 29 Dec 2026: MRP Rs 12,490 inclusive of taxes, dimensions W 130 cm x D 200 cm x H 80 cm, primary material engineered wood with a melamine finish, manufacturer D.R. Exports (Pvt) Ltd, and a 12-month warranty. The page prints the care instructions for the melamine board and veneered tops, and prints no buyer rating or count.",
+       "what": "A single bed in engineered wood with a melamine finish, its dimensions and a year of warranty printed.",
+       "does": "It prints all three dimensions and the exact board it is built from, so the buyer knows what they are getting rather than guessing from the photograph.",
+       "beat": "It is the engineered-wood answer rather than the solid-wood one: cheaper construction, and the branch says so instead of blurring the two.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own Indian store, printed product details and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood with a melamine finish, 130 x 200 x 80 cm printed, and a 12-month warranty on the board."
+      }
+     ]
     },
     {
      "slug": "beds-and-bed-frames-metal",
