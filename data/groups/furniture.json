@@ -1631,9 +1631,66 @@
     {
      "slug": "marble-and-stone",
      "name": "Marble and stone",
-     "gate": "",
+     "gate": "The stone named, all three dimensions printed, and a warranty term.",
      "empty": "Marble-look coffee tables are 4.1 from 3,016 ratings (Rs 2,183), 4.2 from 1,183 (Rs 869) and 4.3 from 401 (Rs 882).",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "desc": "The test is the stone named, all three dimensions and a warranty term. No marble or stone table read here prints the thickness of its top, so every card on this branch says so.",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Mira Banswara marble and metal coffee table",
+       "price": 14999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/mira-banswara-marble-and-metal-coffee-table-in-glossy-gold-finish-9274478",
+       "image": "photos/p14/coffee-ul-mira-1.jpg",
+       "images": [
+        "photos/p14/coffee-ul-mira-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Top",
+         "v": "Banswara marble, round"
+        },
+        {
+         "k": "Base",
+         "v": "Metal, glossy gold"
+        },
+        {
+         "k": "Outside",
+         "v": "76 x 76 x 44 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "30 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Not printed",
+         "v": "Thickness of the stone top"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 14,999 for the Mira coffee table with a round Banswara marble top on a metal base in a glossy gold finish, 76 cm long, 76 cm wide and 44 cm high, 30 kg, 36 months of warranty, delivery and installation included. The page prints no thickness for the stone and no buyer rating. The photographs are the store's own white-background shots with nothing laid over the table.",
+       "what": "A round Banswara marble top on a metal pedestal, 44 cm high.",
+       "does": "It names the stone and not just marble, prints all three dimensions and 36 months of warranty, and says outright that the thickness of the top is not printed.",
+       "beat": "Wooden Street's Levi prints metal legs and a marble top with no stone named and no thickness at Rs 12,479; Urban Ladder's Largo sintered stone table would not load from here at all.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Store's own page, printed stone, dimensions, weight and warranty, read 29 Dec 2026. No stone thickness printed.",
+       "why": "Banswara marble named on a 76 cm round top over a metal base, 44 cm high and 30 kg, with 36 months of warranty; the stone thickness is not printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wooden Street Levi metal and marble coffee table (Rs 12,479)",
+       "why": "Metal legs and a marble top, 71.1 x 71.1 cm and 40.6 cm high, rated 5 by its buyers. It does not name the stone and prints no thickness."
+      },
+      {
+       "name": "Urban Ladder Largo sintered stone coffee table",
+       "why": "The store returned an error page to every fetch from here, so its facts and photographs could not be verified."
+      }
+     ]
     },
     {
      "slug": "coffee-and-side-tables-metal",
