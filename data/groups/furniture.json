@@ -463,9 +463,13 @@
         {
          "k": "Not printed",
          "v": "Tube size, gauge, joint detail"
+        },
+        {
+         "k": "Shown as",
+         "v": "The maker's illustration, because no photograph of this model is published."
         }
        ],
-       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 11,528 for the Morris queen bed with no storage, primary material printed as metal in a black finish, 1.93 m long, 1.60 m wide and 0.91 m high, 70 kg, 36 months of warranty, delivery and installation included. The page prints no tube size, no steel gauge and no joint detail, and no buyer rating. The photographs are the store's own white-background shots with nothing laid over the bed.",
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 11,528 for the Morris queen bed with no storage, primary material printed as metal in a black finish, 1.93 m long, 1.60 m wide and 0.91 m high, 70 kg, 36 months of warranty, delivery and installation included. The page prints no tube size, no steel gauge and no joint detail, and no buyer rating. The picture is the maker's own product illustration, clean and unannotated, and the card says so because no photograph of this model is published anywhere.",
        "what": "A black metal queen bed with a slatted head and foot, no storage.",
        "does": "It prints all three outside dimensions, the weight of the frame and a warranty in months, which is more than the rest of the metal bed field prints, and it says plainly that the tube size is not among them.",
        "beat": "Urban Ladder's Perryn prints 60 months but gives a 43 cm length for a king bed, which cannot be right; Nilkamal's Striker and Wakefit's Struve would not load from here, so their facts are unverified.",
@@ -554,9 +558,66 @@
     {
      "slug": "sliding",
      "name": "Sliding",
-     "gate": "",
+     "gate": "The board named, all three dimensions printed, and a warranty term.",
      "empty": "Sliding wardrobes come back in ones and twos: the best is 4.5 from 28 ratings at Rs 36,390, the next 3.2 from 13.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "desc": "The test is the board, all three dimensions and a warranty term. No sliding wardrobe read here prints the channel it runs on, so the cards say that outright.",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Jaden two-door sliding wardrobe, walnut",
+       "price": 15999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/jaden-engineered-wood-2-door-sliding-wardrobe-without-mirror-7519279-9420873",
+       "image": "photos/p14/wardrobe-ul-jaden-sliding-1.jpg",
+       "images": [
+        "photos/p14/wardrobe-ul-jaden-sliding-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Board",
+         "v": "Particle board, classic walnut finish"
+        },
+        {
+         "k": "Outside",
+         "v": "1.00 m wide, 1.81 m high, 58.8 cm deep"
+        },
+        {
+         "k": "Weight",
+         "v": "51.5 kg, pre-assembled"
+        },
+        {
+         "k": "Doors",
+         "v": "Two sliding, no mirror"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        },
+        {
+         "k": "Not printed",
+         "v": "Channel and track make"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 15,999 against an MRP of Rs 28,899 for the Jaden two-door sliding wardrobe without mirror in classic walnut, primary material printed as engineered wood with the subtype particle board, the three dimensions printed as 58.8 cm, 1.00 m and 1.81 m, 51.5 kg, delivered pre-assembled, 12 months of warranty, door type slide, no mirror. The page prints no make or specification for the sliding channel and no buyer rating. The photographs are the store's own white-background shots with nothing laid over the wardrobe.",
+       "what": "A two-door sliding wardrobe in particle board, 1.81 m tall, no mirror.",
+       "does": "It names the board down to the subtype, prints all three dimensions and a warranty term, and says plainly that the sliding channel carries no make.",
+       "beat": "Wooden Street's Maple prints engineered wood without the subtype at Rs 89,609 and 12 months, so the board is the only thing it will not name.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Store's own page, printed board subtype, dimensions, weight and warranty, read 29 Dec 2026. No channel specification printed.",
+       "why": "Particle board named, 1.00 m wide by 1.81 m high and 58.8 cm deep, 51.5 kg, with 12 months of warranty, at Rs 15,999."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wooden Street Maple two-door sliding wardrobe (Rs 89,609)",
+       "why": "71 x 24 x 79 inches, 244 kg, no mirror and no lock, 12 months. It prints engineered wood without naming the board, which is the one thing the branch tests."
+      },
+      {
+       "name": "Wooden Street Kosmo Ripples two-door sliding wardrobe in high gloss",
+       "why": "Read in the same sweep; the listing prints a gloss finish and a size but not the board under the finish, so it cannot be carded."
+      }
+     ]
     },
     {
      "slug": "hinged",

@@ -344,3 +344,10 @@ Worked the same day, two picks moved on the printed fact rather than on the crow
   count is the larger.
 - Pressure cookers: Hawkins' Contura leads on a 6.6 mm sandwich base with an AISI 304 body over the Classic Tall's 3.25 mm
   base, though the Classic Tall's count is much the larger.
+
+## Photographs, and where an illustration may stand (ruling, 29 Dec 2026)
+
+A card's picture must be of the product, clean, and unannotated. Where no photograph of that model exists anywhere, a
+clean unannotated product illustration may stand, and the card says so in the same block as the specs ("Shown as: the
+maker's illustration, because no photograph of this model is published"). Anything with arrows, callouts, a watermark,
+a model silhouette or a shop badge is still rejected: those are advertisement frames, not product pictures.
