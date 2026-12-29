@@ -167,9 +167,47 @@
      "slug": "litter",
      "name": "Litter",
      "gate": "Litter that clumps so the tray lasts, and does not track across the floor.",
-     "emptyHead": "Waiting on a listing that still sells the product",
-     "empty": "The clumping litters with real buyers are sold under listings that keep changing hands: the FurrChild listing this branch used to point at now sells a Jimmy Superb litter, and the two current options we found carry thin records - PETOSKA's lavender two-pack at Rs 499 is 4.3 from 790 ratings, Hipkoo's unscented 10 kg at Rs 485 is 4.4 from 79. What would fill the branch: a bentonite litter that prints its grain size and whether it is scented, from a listing stable enough to hold a four-figure record.",
-     "picks": []
+     "picks": [
+      {
+       "images": [
+        "photos/p3/litter-meowsi.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Natural clay and minerals with honeycomb activated carbon"
+        },
+        {
+         "k": "Weight",
+         "v": "5 kg"
+        },
+        {
+         "k": "Scent",
+         "v": "Unscented"
+        },
+        {
+         "k": "Dust",
+         "v": "Maker claims 99% dust-free"
+        },
+        {
+         "k": "Clumping",
+         "v": "Yes, fast-clumping"
+        }
+       ],
+       "brand": "Meowsi by HUFT",
+       "name": "OdourShield unscented clumping cat litter, 5 kg",
+       "price": 499,
+       "store": "Heads Up For Tails",
+       "url": "https://huft.com/products/meowsi-odourshield-cat-litter-unscented-5kg",
+       "image": "photos/p3/litter-meowsi.jpg",
+       "proof": "Rs 499 for the 5 kg pack on Heads Up For Tails' own store, read 29 Dec 2026; the page states natural clay and minerals with honeycomb activated carbon, fast clumping, unscented, 99% dust-free. The store prints no buyer rating or count for it, so the card carries none",
+       "what": "Five kilos of unscented clumping clay litter with activated carbon blended in, enough for one cat for about a month of full changes with daily scooping.",
+       "does": "It clumps hard and fast, so the tray is scooped rather than emptied: the clump lifts out whole and the clean litter around it stays dry, which is what makes a bag last. The carbon is the part that matters in a small flat, because it adsorbs the ammonia instead of perfuming over it, and unscented means a cat with a sensitive nose does not refuse the tray.",
+       "beat": "Where it loses: clay is heavy and it tracks, so a mat at the tray mouth is part of the cost, and 99% dust-free still means dust when you pour a fresh bag. A bag of this size is also awkward to store in a small bathroom. Nobody has rated this litter anywhere I can reach, so the case rests on the spec and on HUFT making it themselves rather than on owners. Suits one cat in a flat where the tray sits in a room people use.",
+       "checked": "2026-12-29",
+       "evidenceNote": "No buyer rating or count: Heads Up For Tails prints none on its own product page, and the marketplace listings for clumping litter churn between sellers, which is why this branch had been held. The lead frame is the maker's pack shot of the 5 kg bag, which is the product itself rather than a composed scene; the claim graphics on the same page were left out."
+      }
+     ]
     }
    ],
    "blurb": "Litter that clumps, and the tray that goes under it."
