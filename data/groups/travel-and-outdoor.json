@@ -157,8 +157,138 @@
      "slug": "universal",
      "name": "Universal",
      "gate": "One adapter that covers the countries you are going to, rated for the watts you will plug into it.",
-     "emptyHead": "Every adapter here is unbranded",
-     "empty": "The universal adapters on this shelf are Rs 160 to Rs 770 with no brand behind them and no counts at all, and this is the one travel item where a bad one can take a phone charger or a laptop brick with it. What would earn the place is a named adapter with a stated wattage, a fuse and a real record - Skross, or an Indian brand that publishes its ratings. Until then the honest advice is to buy the adapter at the airport or from the brand that made the laptop. A country-specific plug is a Rs 100 item and it is the one that fails least: India to UK or India to EU pins have no electronics inside to fail. The listings here are unbranded and uncounted, which is fine for a plug and not fine for a converter. What would earn the place is a plain, well-made plug from a brand that states the pin standard."
+     "picks": [
+      {
+       "brand": "Zebronics",
+       "name": "Travmate 150 universal travel adapter, 2500 W",
+       "price": 799,
+       "store": "shop.zebronics.com",
+       "url": "https://shop.zebronics.com/products/travmate-150-universal-travel-adapter",
+       "image": "photos/p3/adapter-zebronics-travmate-150.jpg",
+       "images": [
+        "photos/p3/adapter-zebronics-travmate-150.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Input",
+         "v": "AC 110-250 V, 50/60 Hz"
+        },
+        {
+         "k": "Max output",
+         "v": "2500 W at 10 A"
+        },
+        {
+         "k": "Pins",
+         "v": "EU, UK, US and AU, slide-select"
+        },
+        {
+         "k": "Socket",
+         "v": "9-hole universal, takes an Indian 3-pin"
+        },
+        {
+         "k": "Fuse",
+         "v": "10 A, replaceable"
+        },
+        {
+         "k": "Weight",
+         "v": "94 g"
+        }
+       ],
+       "proof": "Rs 799 for the Travmate 150 read on Zebronics' own store on 29 Dec 2026; the 2500 W at 10 A rating, the 10 A replaceable fuse, the EU-UK-US-AU pin set and the 94 g weight are printed in that product's own specification table, and the unit in the maker's photograph is marked 'no grounding, indoor use only'. No rating is claimed - the brand store publishes none.",
+       "what": "A block the size of a matchbox that lets an Indian plug go into a UK, EU, US or Australian socket, and lets those plugs go into each other. No cable and no electronics inside: a fuse and a set of sliding pins.",
+       "does": "It is rated for the full 2500 W that a 10 A Indian socket delivers, which is the number that matters and the one the unbranded adapters that filled this aisle never printed. The fuse is replaceable behind a labelled door, the body is fire-retardant polycarbonate, and the 9-hole face takes an Indian 3-pin without a second adapter, so one block covers a whole trip for Rs 799.",
+       "beat": "It is ungrounded, and the unit says so on its own case - a laptop with an earthed plug loses its earth, and anything with a metal body and a heating element is better run from the room's own socket. It also charges nothing over USB, so a phone still needs its brick. The Travmate 650 below is the one to take if you would rather leave the bricks at home.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Zebronics",
+       "name": "Travmate 650 universal travel adapter with 65 W USB-C",
+       "price": 2499,
+       "store": "shop.zebronics.com",
+       "url": "https://shop.zebronics.com/products/travmate-650-universal-travel-adapter",
+       "image": "photos/p3/adapter-zebronics-travmate-650.jpg",
+       "images": [
+        "photos/p3/adapter-zebronics-travmate-650.jpg"
+       ],
+       "specs": [
+        {
+         "k": "AC output",
+         "v": "2500 W at 10 A, universal socket"
+        },
+        {
+         "k": "USB-C",
+         "v": "Four ports, 65 W PD on the first"
+        },
+        {
+         "k": "USB-A",
+         "v": "QC 3.0, 18 W"
+        },
+        {
+         "k": "Combined USB",
+         "v": "45 W maximum when shared"
+        },
+        {
+         "k": "Pins",
+         "v": "EU, UK, US and AU, swappable"
+        },
+        {
+         "k": "Fuse",
+         "v": "10 A"
+        },
+        {
+         "k": "Weight",
+         "v": "190 g"
+        }
+       ],
+       "proof": "Rs 2,499 for the Travmate 650 read on Zebronics' own store on 29 Dec 2026; the 2500 W AC output, the 65 W PD Type-C port, the four Type-C and one USB-A ports, the 45 W combined USB limit, the 10 A fuse and the 190 g weight are printed in that product's own specification table. No rating is claimed - the brand store publishes none.",
+       "what": "The same 2500 W travel adapter with a 65 W GaN charger built into it, so the laptop brick stays home.",
+       "does": "One block replaces the adapter and the laptop charger: 65 W over Type-C is a full-speed charge for most thin laptops, and there are three more Type-C ports and a USB-A for the phone, the watch and the camera. The AC face still takes any plug in the world, so a hotel lamp or a camera charger works from it too.",
+       "beat": "It costs three times the 150 and weighs twice as much, and the 45 W combined limit means the laptop drops to that speed as soon as anything else is plugged in - the laptop alone on the first Type-C port gets the full 65 W. It is ungrounded as well, so the earth still goes missing.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Ambrane",
+       "name": "ATA-04 universal travel adapter with 45 W USB-C",
+       "price": 1999,
+       "store": "ambraneindia.com",
+       "url": "https://ambraneindia.com/products/ata-04",
+       "image": "photos/p3/adapter-ambrane-ata-04.jpg",
+       "images": [
+        "photos/p3/adapter-ambrane-ata-04.jpg"
+       ],
+       "specs": [
+        {
+         "k": "AC output",
+         "v": "2500 W, universal socket"
+        },
+        {
+         "k": "USB-C",
+         "v": "Three ports, 45 W PD on the first"
+        },
+        {
+         "k": "USB-A",
+         "v": "Two ports"
+        },
+        {
+         "k": "Pins",
+         "v": "EU, UK, US and AU, customisable"
+        },
+        {
+         "k": "Fuse",
+         "v": "10 A, with a spare in the box"
+        },
+        {
+         "k": "Protection",
+         "v": "Overcurrent, overheating, overvoltage and surge, with child-safe shutters"
+        }
+       ],
+       "proof": "Rs 1,999 for the ATA-04 read on Ambrane's own store on 29 Dec 2026; the 2500 W AC output, the 45 W Type-C charging, the three USB-C and two USB-A ports, the spare 10 A fuse and the protection circuits are printed in that product's own description. No rating is claimed - the brand store publishes none.",
+       "what": "A middle-priced universal adapter with a 45 W GaN charger inside and a spare fuse in the box.",
+       "does": "It does the same job as the 650 for Rs 500 less: a phone, a tablet or a thin laptop charges from the Type-C port while the AC face runs anything else, and Ambrane prints the protection list - overcurrent, overheating, overvoltage, surge - plus child-safe shutters, which the other two leave unsaid.",
+       "beat": "45 W will not charge a 65 W laptop at full speed; it will hold it up rather than fill it. The spare fuse is the one thing it has over the Zebronics pair, and the 650 is the better buy if the laptop is the reason for the adapter.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "Plugs for the countries you are going to."

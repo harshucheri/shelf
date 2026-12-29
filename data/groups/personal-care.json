@@ -1055,9 +1055,46 @@
      "slug": "fragrance-free-moisturiser",
      "name": "Fragrance-free moisturiser",
      "gate": "A moisturiser with nothing in it to react to, for skin that stings at scented products.",
-     "picks": [],
-     "emptyHead": "Out of stock, and pointing at the wrong size",
-     "empty": "Cetaphil's Moisturising Lotion was the card here, and at Delhi on 29 Dec 2026 the whole listing is out of stock on both sizes - Notify Me, no add to cart. It was also wrong as written: the card's Rs 1,649 at 4.4 from 1,155 ratings is the 500 ml, while the link carried the 250 ml pid, which sells at Rs 683. Whoever restores this branch should card the size they can actually buy, with that size's own pid, price and count."
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "B12 + Repair Complex 5.5% face moisturiser, 50 g",
+       "price": 359,
+       "store": "beminimalist.co",
+       "url": "https://beminimalist.co/products/vitamin-b12-repair-complex-5-5-face-moisturizer",
+       "image": "photos/p3/moisturiser-minimalist-b12.jpg",
+       "images": [
+        "photos/p3/moisturiser-minimalist-b12.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Formula",
+         "v": "Vitamin B12, five ceramides, betaine, vitamin B5"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None - the maker's page prints fragrance free"
+        },
+        {
+         "k": "Size",
+         "v": "50 g"
+        },
+        {
+         "k": "Skin",
+         "v": "All skin types, including skin that reacts"
+        },
+        {
+         "k": "Use",
+         "v": "Morning and night"
+        }
+       ],
+       "proof": "Rs 359 for 50 g read on Minimalist's own store on 29 Dec 2026; that product page prints 'fragrance free' and lists the formula - vitamin B12, five ceramides, betaine, vitamin B5 - and the tube states 'for all skin types'. No rating is claimed - the brand store publishes none.",
+       "what": "A fragrance-free face moisturiser built around ceramides, the fats skin makes its own barrier from, with vitamin B12 for redness.",
+       "does": "There is nothing in it to react to: no fragrance, and no scent to cover one. Ceramides replace what a stripped barrier is missing, which is the repair job reactive skin needs rather than a thicker cream, and it is light enough to sit under sunscreen twice a day. At Rs 359 for 50 g it is about Rs 718 per 100 g, against Rs 330 per 100 g for the Cetaphil lotion this branch used to hold.",
+       "beat": "It is maintenance, not treatment - eczema or rosacea needs a dermatologist's cream and this will not replace one. The brand store publishes no rating, so the card rests on the printed formula rather than on owners. The Cetaphil Moisturising Lotion that used to hold this branch is out of stock in Delhi on both sizes as of 29 Dec 2026, which is why the branch moved.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "Washes, serums and sunscreens for a face that is oily, dry or both at once."
@@ -1393,9 +1430,84 @@
      "slug": "styling",
      "name": "Hair styling",
      "gate": "A product that holds a short cut in shape through a working day and still looks like hair at six, not like product.",
-     "picks": [],
-     "emptyHead": "Waiting on a hold claim with a base behind it",
-     "empty": "Every styling product with a large buyer base is sold on adjectives rather than numbers. urbangabru's Zero to Hair Wax at Rs 299 is 3.9 from 686 ratings, which is both a weak score and a thin record, and its listing is the only one we checked. What would fill the branch: a clay or wax that prints its hold level and finish, from a maker whose buyers number in the thousands."
+     "picks": [
+      {
+       "brand": "Arata",
+       "name": "Medium Hold Styling Cream, 100 ml",
+       "price": 499,
+       "store": "arata.in",
+       "url": "https://arata.in/products/medium-hold-styling-cream-100ml",
+       "image": "photos/p3/hair-arata-medium-hold-cream.jpg",
+       "images": [
+        "photos/p3/hair-arata-medium-hold-cream.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Hold",
+         "v": "Medium, up to 48 hours by the maker's claim"
+        },
+        {
+         "k": "Finish",
+         "v": "Natural, no stiffness"
+        },
+        {
+         "k": "Formula",
+         "v": "Luviquat Supreme polymers with niacinamide, panthenol, hyaluronic acid and UV filters"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml"
+        },
+        {
+         "k": "Washes out",
+         "v": "Yes, water-soluble"
+        }
+       ],
+       "proof": "Rs 499 for 100 ml read on Arata's own store on 29 Dec 2026; the tube itself prints medium hold up to 48 hours, 92% moisture lock, 24-hour softness, natural finish and humidity resistance, and the maker's page names the Luviquat Supreme polymer system. No rating is claimed - the brand store publishes none.",
+       "what": "A styling cream: a leave-in that holds shape with polymers instead of wax, so the hair stays soft and can be re-run with the fingers through the day.",
+       "does": "Medium hold with a natural finish is the pair a short cut actually needs. It keeps the shape without the hair reading as coated, and the maker prints a humidity claim, which is the thing that flattens a style in a Delhi summer by two in the afternoon. It is water-soluble, so shampoo takes it out and it does not build up along the hairline.",
+       "beat": "It will not hold a slicked wet look or a spike that has to survive a helmet - that is the gel below. No rating is claimed, because the brand store publishes none, so this rests on printed claims rather than on owners. At a fingertip a day, 100 ml is roughly two months of use, which is the cost to own.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Arata",
+       "name": "Strong Hold Styling Gel, 100 ml",
+       "price": 449,
+       "store": "arata.in",
+       "url": "https://arata.in/products/arata-hair-styling-gel-100ml",
+       "image": "photos/p3/hair-arata-strong-hold-gel.jpg",
+       "images": [
+        "photos/p3/hair-arata-strong-hold-gel.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Hold",
+         "v": "Strong, up to 72 hours by the maker's claim"
+        },
+        {
+         "k": "Finish",
+         "v": "Glossy, wet look"
+        },
+        {
+         "k": "Feel",
+         "v": "Zero crunch, by the maker's claim"
+        },
+        {
+         "k": "Formula",
+         "v": "Luviquat Supreme with flaxseed extract, niacinamide, panthenol and UV filters"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml"
+        }
+       ],
+       "proof": "Rs 449 for 100 ml read on Arata's own store on 29 Dec 2026; the tube prints strong hold up to 72 hours, 24-hour humidity resistance, 24-hour wet look and a glossy zero-crunch finish. No rating is claimed - the brand store publishes none.",
+       "what": "A strong-hold gel for a set, slicked or spiked style: the polymer film is the hold, and the wet look is the point.",
+       "does": "This is the one that keeps a shape through a full working day and past it - 72 hours of hold and a humidity claim on the pack, with enough flexibility that the hair does not crack when it moves. At Rs 449 for 100 ml it is the cheaper of the two Arata products.",
+       "beat": "The glossy wet look is the trade: at six in the evening the hair reads as product, which is exactly what this branch's gate asks a card not to do. Take the cream above when the hair has to look like hair; take this when the shape matters more than the finish. No rating is claimed, because the brand store publishes none.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "tools",
