@@ -386,6 +386,24 @@ exactly on price, so the method is not producing noise. **The pattern across the
 have been standing in for variant counts on this shelf**, and every card the JSON-LD read touches should be checked for
 it. Where a card keeps a pooled number, it must say the number is pooled, as the mattress cards already do.
 
+## Picks re-decided on the fact, not the count (29 Dec)
+
+Harsh's ruling that ratings never decide the pick was applied to the twenty-four branches whose leading card was also the
+cheapest in its branch. Most are right as they stand because the cheap card genuinely wins the printed fact - STIM's 1000
+ppm over Curaprox's 950, Third Wave's roast-to-order statement over Araku's silence, Wakefit's adjustable pillow over
+everything else in its branch.
+
+Two were wrong and are moved:
+- **Water flossers**: the Oracura OC450 Pro now leads. 450 ml tank and eight tips against the OC200's 200 ml, and the
+  OC200's larger count is the reason it led before.
+- **Pressure cookers**: Hawkins' Contura now leads. A 6.6 mm sandwich base with an AISI 304 body against the Classic
+  Tall's 3.25 mm aluminium base, and the Classic Tall's 56,010 pooled ratings are the reason it led before.
+
+Still to decide on the fact, not the count: pulse oximeters (Dr Trust 217 leads on price, and the printed difference
+between the 217, the 201 and the 202 has not been read), electric toothbrushes (Philips 4300 against the iO9), dog food
+(Pedigree against Purepet), laptop stands (the two Portronics), and the three travel adapters. Each needs its printed fact
+read before the order changes, which is the next pass.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health

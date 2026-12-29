@@ -898,45 +898,6 @@
      "picks": [
       {
        "images": [
-        "photos/p3/flosser-oracura-oc200.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Tank",
-         "v": "200 ml"
-        },
-        {
-         "k": "Modes",
-         "v": "4 (Clean, Shoot, Pulse, Custom)"
-        },
-        {
-         "k": "Pressure",
-         "v": "8 adjustable settings"
-        },
-        {
-         "k": "Nozzle",
-         "v": "360 degree rotary, 2 tips included (standard and tongue scraper)"
-        },
-        {
-         "k": "Power",
-         "v": "Rechargeable over USB"
-        }
-       ],
-       "brand": "Oracura",
-       "name": "Optimal Care OC200 water flosser, 200 ml",
-       "price": 2299,
-       "store": "oracura.in",
-       "url": "https://www.oracura.in/products/oracura-optimal-care-water-flosser-oc200",
-       "image": "photos/p3/flosser-oracura-oc200.jpg",
-       "proof": "Rs 2,299 read on Oracura's own store for model OC200 on 29 Dec 2026; the 200 ml tank, the 4 modes, the 8 adjustable pressure settings, the 360 degree rotary nozzle, the two tips and the USB charging are printed in that product's own description on the same store. No rating is claimed - the brand store publishes none",
-       "what": "A rechargeable water flosser with a 200 ml tank, four modes and eight pressure settings, a nozzle that rotates through 360 degrees, and two tips: a standard one and a tongue scraper.",
-       "does": "The pressure settings are the reason to buy this over the Rs 800 pocket flossers. A water flosser is only useful if you can start at a pressure that does not make your gums bleed and move up as they toughen; eight steps gives you somewhere to start. Four modes including a pulse mode is the other half: a steady jet rinses, a pulsed jet lifts, and the difference matters most around a crown or a bridge where the food actually sits. 200 ml is about one full mouth at a moderate setting, so it is a flosser you refill once rather than carry a reservoir around.",
-       "beat": "Where it loses: 200 ml is small for two people, and the tank is not the 450 ml the family model carries, so a household sharing one unit refills between users. The brand store publishes no rating at all, so this card rests on the printed spec rather than on anyone's experience of the motor lasting. And a flosser is not a substitute for floss where teeth touch - it cleans under a bridge and around a brace, which is the job in the gate, not the job between two tight molars.",
-       "checked": "2026-12-29",
-       "evidenceNote": "This branch was held because the listing under its old card had changed hands and now sold a different flosser. It is carded again from the maker's own store, which prints the tank, the modes and the pressure settings - the three facts the gate asks for - and publishes no rating, so none is claimed."
-      },
-      {
-       "images": [
         "photos/p3/flosser-oracura-oc450.jpg"
        ],
        "specs": [
@@ -980,6 +941,45 @@
        "rating": 4.3,
        "ratings": 458,
        "countLabel": "reviews"
+      },
+      {
+       "images": [
+        "photos/p3/flosser-oracura-oc200.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Tank",
+         "v": "200 ml"
+        },
+        {
+         "k": "Modes",
+         "v": "4 (Clean, Shoot, Pulse, Custom)"
+        },
+        {
+         "k": "Pressure",
+         "v": "8 adjustable settings"
+        },
+        {
+         "k": "Nozzle",
+         "v": "360 degree rotary, 2 tips included (standard and tongue scraper)"
+        },
+        {
+         "k": "Power",
+         "v": "Rechargeable over USB"
+        }
+       ],
+       "brand": "Oracura",
+       "name": "Optimal Care OC200 water flosser, 200 ml",
+       "price": 2299,
+       "store": "oracura.in",
+       "url": "https://www.oracura.in/products/oracura-optimal-care-water-flosser-oc200",
+       "image": "photos/p3/flosser-oracura-oc200.jpg",
+       "proof": "Rs 2,299 read on Oracura's own store for model OC200 on 29 Dec 2026; the 200 ml tank, the 4 modes, the 8 adjustable pressure settings, the 360 degree rotary nozzle, the two tips and the USB charging are printed in that product's own description on the same store. No rating is claimed - the brand store publishes none",
+       "what": "A rechargeable water flosser with a 200 ml tank, four modes and eight pressure settings, a nozzle that rotates through 360 degrees, and two tips: a standard one and a tongue scraper.",
+       "does": "The pressure settings are the reason to buy this over the Rs 800 pocket flossers. A water flosser is only useful if you can start at a pressure that does not make your gums bleed and move up as they toughen; eight steps gives you somewhere to start. Four modes including a pulse mode is the other half: a steady jet rinses, a pulsed jet lifts, and the difference matters most around a crown or a bridge where the food actually sits. 200 ml is about one full mouth at a moderate setting, so it is a flosser you refill once rather than carry a reservoir around.",
+       "beat": "Where it loses: 200 ml is small for two people, and the tank is not the 450 ml the family model carries, so a household sharing one unit refills between users. The brand store publishes no rating at all, so this card rests on the printed spec rather than on anyone's experience of the motor lasting. And a flosser is not a substitute for floss where teeth touch - it cleans under a bridge and around a brace, which is the job in the gate, not the job between two tight molars.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This branch was held because the listing under its old card had changed hands and now sold a different flosser. It is carded again from the maker's own store, which prints the tank, the modes and the pressure settings - the three facts the gate asks for - and publishes no rating, so none is claimed."
       }
      ]
     }

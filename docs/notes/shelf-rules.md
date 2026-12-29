@@ -322,3 +322,20 @@ The sharpest form of the bar, and it goes in the gate, not in a note.
 - **Apply it inside the audit, not as a separate pass.** For each category: write its deciding fact into the category gate first, then audit that category's cards against it. Anything carded on price alone comes off, with the reason recorded. Anything that matches stays and says so on the card.
 
 Worked consequence, same day: the mattress branch's deciding fact is the density for foam and the material, thickness and warranty for latex. The Wakefit foam card stays because it prints a density the others do not, not because it is cheaper; the Hybrid Latex leads on sample, price and its printed latex layer; the Ultima stands beside it with its 4.18 from 131 stated.
+
+## Ratings never decide the pick (29 Dec, from Harsh)
+"over just rating or middle class popularity." A star rating and a review count are never the reason a product is the pick.
+They are what the crowd happened to buy, and on 29 Dec several of them turned out not even to be the product's own number.
+
+- **The pick is decided by the category's printed fact** - material, specification, standard, construction - and nothing else.
+- **Ratings appear on a card as a supporting line**, with their sample named, never as the argument for the card.
+- **If a card's case for being the pick is its rating, its review count or its popularity, the pick is wrong.** Re-decide it
+  on the fact, and if a better product on the fact exists in the branch, it leads.
+- **A thin sample is not a disqualifier when the fact is right.** Say the sample is thin and keep the product. This is the
+  same ruling as the thin-sample rule, seen from the other side.
+
+Worked the same day, two picks moved on the printed fact rather than on the crowd:
+- Water flossers: the Oracura OC450 Pro leads on a 450 ml tank and 8 tips over the OC200's 200 ml, though the OC200's
+  count is the larger.
+- Pressure cookers: Hawkins' Contura leads on a 6.6 mm sandwich base with an AISI 304 body over the Classic Tall's 3.25 mm
+  base, though the Classic Tall's count is much the larger.
