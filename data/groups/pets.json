@@ -5,12 +5,12 @@
    "slug": "dog-food",
    "name": "Dog food",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed crude protein and fat percentages with the first named ingredient, because a bag that prints neither is a bag of unknown food.",
+   "gate": "Good dog food names its meat before anything else and prints its protein and fat. A bag that prints neither tells you nothing.",
    "branches": [
     {
      "slug": "dog-food-dry",
      "name": "Dry",
-     "gate": "Complete food a healthy adult dog can eat every day, at a cost per kilo you can live with.",
+     "gate": "Complete food a healthy adult dog can eat every day, with meat first instead of grain.",
      "picks": [
       {
        "brand": "Farmina",
@@ -76,7 +76,7 @@
    "slug": "cat-food",
    "name": "Cat food",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed protein with the taurine figure, since taurine is the nutrient a cat cannot make and the one a cheap food leaves out.",
+   "gate": "A cat cannot make taurine, so a good cat food prints it. A food that leaves it out is not feeding a cat properly.",
    "branches": [
     {
      "slug": "cat-food-dry",
@@ -129,7 +129,7 @@
    "slug": "grooming",
    "name": "Grooming",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed blade or comb size with the motor rating, since a grooming tool is bought for the coat length it handles.",
+   "gate": "A grooming tool is bought for the coat it handles, so the comb or blade size is the first thing to read.",
    "branches": [
     {
      "slug": "clippers",
@@ -146,7 +146,7 @@
    "slug": "litter-and-hygiene",
    "name": "Litter and hygiene",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed material with the clumping and odour claim and the pack weight, because litter is bought by the kilo and judged by whether it clumps.",
+   "gate": "Litter is judged on whether the clump holds and whether it stays in the tray, not on what it smells like.",
    "branches": [
     {
      "slug": "litter",
@@ -250,7 +250,7 @@
     {
      "slug": "soft-carriers",
      "name": "Soft carriers",
-     "gate": "A carrier that prints its outer size and the weight it holds, because those two numbers decide whether the animal fits and whether the airline will take it.",
+     "gate": "A carrier the animal fits in, the airline will take, and you can carry with one hand.",
      "picks": [
       {
        "images": [
@@ -327,7 +327,7 @@
      ]
     }
    ],
-   "gate": "The deciding fact is the printed dimensions with the weight it holds, since a carrier is bought against an airline's or a car's limit."
+   "gate": "A carrier is bought against a limit, so its outside size and the weight it holds come first."
   }
  ]
 }

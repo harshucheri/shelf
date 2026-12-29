@@ -5,14 +5,14 @@
    "slug": "oral-care",
    "name": "Oral care",
    "kind": "mainstream",
-   "gate": "A paste that prints its fluoride concentration in ppm and names its abrasive system, or a brush that prints its filament diameter in millimetres.",
+   "gate": "A paste that prints its fluoride, or a brush that prints how soft it really is. A number on the pack is the difference between a claim and a fact.",
    "desc": "The two things a person uses twice a day, judged on the numbers the pack prints rather than the word on the box.",
    "blurb": "A toothpaste is decided by two printed numbers, the fluoride in ppm and the abrasive it carries, and a brush by one, the filament diameter in millimetres. Soft is a measurement, not a word. Where a pack prints neither, it does not go up, however good the box looks.",
    "branches": [
     {
      "slug": "toothpaste",
      "name": "Toothpaste",
-     "gate": "A paste that prints its fluoride concentration in ppm, with the abrasive system named beside it. 1000 ppm is the line that matters; 1350 to 1500 is the higher-risk tier, and in India that tier is not on sale because the law caps cosmetic toothpaste at 1000.",
+     "gate": "A paste that prints its fluoride and names its abrasive. A thousand parts per million is the line that protects teeth.",
      "desc": "Judged on the printed ppm and the printed abrasive. 1000 ppm or above prevents caries on moderate-to-high-certainty evidence (Delivering Better Oral Health, chapter 9, updated September 2025); 1350 to 1500 is advocated for higher-risk patients and from age 7. In India that tier cannot be bought: Cosmetics Rules 2020, rule 38(i), G.S.R. 763(E) of 15 December 2020, caps fluoride in toothpaste at 1000 ppm, so the only thing above it is a dentist-directed 5000 ppm paste. Safety, once: EFSA's 2025 tolerable daily intake is 3.3 mg of fluoride for adults and children over 8, and a gram of 1450 ppm paste carries 1.45 mg of which most is spat out - normal use is nowhere near the ceiling.",
      "picks": [
       {
@@ -104,7 +104,7 @@
     {
      "slug": "toothbrush",
      "name": "Toothbrush",
-     "gate": "A brush that prints its filament diameter in millimetres, because soft is a measurement and not a word on the box.",
+     "gate": "A brush that prints how fine its bristles are, because soft is a measurement and not a word on the box.",
      "desc": "Judged on the printed filament diameter. 0.09 to 0.12 mm is what extra soft means; a brush that prints no diameter rests on nothing.",
      "picks": [
       {
@@ -155,7 +155,7 @@
     {
      "slug": "interdental",
      "name": "Interdental brushes",
-     "gate": "A brush whose maker prints the ISO size class, because that is the size a dentist specifies and the only size fact most packs carry.",
+     "gate": "A brush sized by the class a dentist specifies, for the gap a toothbrush cannot reach.",
      "desc": "For the gaps between teeth. The ISO class is the printed fact; where the maker publishes the millimetre equivalent it is stated, and where they do not, the card says the class is all there is.",
      "picks": [
       {
@@ -206,7 +206,7 @@
     {
      "slug": "electric",
      "name": "Electric toothbrushes",
-     "gate": "A brush that prints its oscillation or pulsation frequency, priced with its heads so the cost per year is on the card - because a brush whose heads cost more than the brush is a subscription, not a product.",
+     "gate": "A brush whose cleaning action and pressure feedback are worth the heads you will keep buying.",
      "desc": "For anyone who wants the best clean rather than the cheapest brush. The Cochrane review of powered versus manual brushing (CD002281, 2014, 56 trials) found oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short term, with the effect smaller in longer studies. Two brushes clear the shelf: one prints its frequency, the other is far cheaper to keep in heads. The card gives the annual head cost beside the purchase price, because that is the number nobody prints.",
      "picks": [
       {
@@ -295,7 +295,7 @@
    "slug": "dental",
    "name": "Dental",
    "kind": "mainstream",
-   "gate": "A paste or a brush that does the job its label claims, at a price that makes twice a day affordable.",
+   "gate": "A paste or brush that does the job its label claims, twice a day, without making the mouth sore.",
    "branches": [
     {
      "slug": "electric-toothbrush",
@@ -789,7 +789,7 @@
     {
      "slug": "dental-floss",
      "name": "Dental floss",
-     "gate": "The thing that cleans between the teeth, cheap enough to keep doing.",
+     "gate": "The thing that cleans between the teeth, in a length that keeps you doing it.",
      "picks": [
       {
        "brand": "Oral-B",
@@ -1016,7 +1016,7 @@
    "slug": "skincare",
    "name": "Skincare",
    "kind": "mainstream",
-   "gate": "An active named at a percentage you can read, in a formula built for the skin type it is sold for.",
+   "gate": "An active named at a strength you can read, in a formula built for the skin it is sold for.",
    "branches": [
     {
      "slug": "salicylic-acid-face-wash",
@@ -1489,7 +1489,7 @@
    "slug": "hair",
    "name": "Hair",
    "kind": "mainstream",
-   "gate": "The printed ingredient list, with the primary surfactant identified and classed mild or strong, the actives named with their percentages, the pH where the maker prints it, and the fragrance's position in the list. The word on the front of the bottle is not evidence.",
+   "gate": "The ingredient list tells you whether the wash is mild, what the actives are, and where the fragrance sits.",
    "branches": [
     {
      "slug": "anti-dandruff",
@@ -2182,12 +2182,12 @@
    "slug": "shaving-and-grooming",
    "name": "Shaving and grooming",
    "kind": "mainstream",
-   "gate": "A blade or head that shaves close, with replacements you can actually buy.",
+   "gate": "A blade that shaves close with replacements you can keep buying, and something on the skin that stops the burn.",
    "branches": [
     {
      "slug": "razors-and-blades",
      "name": "Razors and blades",
-     "gate": "A razor that shaves close and edges a beard line without a second tool, on cartridges you can afford to keep buying.",
+     "gate": "A razor that shaves close and edges a beard line without a second tool, on blades you can keep buying.",
      "picks": [
       {
        "brand": "Gillette",
@@ -2235,7 +2235,7 @@
     {
      "slug": "trimmers",
      "name": "Trimmers",
-     "gate": "A cordless trimmer that keeps a beard even and gets body hair without a second device, on a charge you can live with.",
+     "gate": "A cordless trimmer that keeps a beard even and does body hair without a second device.",
      "picks": [
       {
        "brand": "Philips",
@@ -2287,7 +2287,7 @@
     {
      "slug": "shaving-gel-and-cream",
      "name": "Shaving gel and cream",
-     "gate": "Something between the blade and the skin that stops razor burn and does not cost more than the blades.",
+     "gate": "Something between the blade and the skin that stops razor burn without hiding the jaw line.",
      "picks": [
       {
        "brand": "Gillette",
@@ -2503,7 +2503,7 @@
    "slug": "body-and-bath",
    "name": "Body and bath",
    "kind": "mainstream",
-   "gate": "What goes on the skin in the shower and after it, in sizes that last a month.",
+   "gate": "What goes on the skin in the shower and after it, in a size that lasts.",
    "branches": [
     {
      "slug": "body-wash",
@@ -2553,7 +2553,7 @@
     {
      "slug": "body-lotion",
      "name": "Body lotion",
-     "gate": "A moisturiser that keeps shins and arms from flaking through a Delhi winter, cheap enough to use by the litre.",
+     "gate": "A moisturiser that keeps shins and arms from flaking through a Delhi winter, in a size you use.",
      "picks": [
       {
        "brand": "Be Bodywise",
@@ -2728,7 +2728,7 @@
   {
    "slug": "fragrance",
    "name": "Fragrance",
-   "gate": "A house that prints its concentration, names what is in the bottle and prices it per millilitre, sold through a channel the house itself runs or authorises.",
+   "gate": "A house that prints its concentration, says what is in the bottle, and sells through its own or an authorised shop.",
    "desc": "Perfume is the category where almost every claim is unfalsifiable, so the cards here rest only on what a house prints: the concentration, the composition, and the price per millilitre. The first card is a discovery set, and that is deliberate. Fragrance cannot be judged from a description, a bottle costs a month of most budgets, and a set of 2 ml vials costs a fraction of one and answers the only question that matters, which is whether you want to smell like this.",
    "branches": [
     {

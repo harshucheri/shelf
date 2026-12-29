@@ -281,6 +281,19 @@ ul { margin: 0; padding-left: 18px; }
   text-wrap: pretty; max-width: 62ch;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
+/* The branch intro is two lines and the standard behind it is a link. */
+.branch-intro {
+  -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;
+}
+.judge { margin-top: 10px; }
+.judge > summary {
+  list-style: none; cursor: pointer; display: inline-block;
+  font: 500 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);
+  border-bottom: 1px solid var(--line); padding-bottom: 4px;
+}
+.judge > summary::-webkit-details-marker { display: none; }
+.judge p { padding-top: 12px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+
 /* Everything that is not the card's four things waits behind this. */
 .checked { margin-top: 18px; border-top: 1px solid var(--line); }
 .checked > summary {

@@ -61,6 +61,16 @@
     return `<details class="checked"><summary>How this was checked</summary><div class="checked-body">${bits.join('')}</div></details>`;
   }
 
+  /* The branch page is an intro and then cards. The standard behind the branch is
+     worth keeping but it belongs behind a link, not in eight lines above the first
+     card. */
+  function judgeLine(c, b) {
+    const intro = (b.gate || b.desc || '').trim();
+    const standard = (c.gate || '').trim();
+    if (!standard || standard === intro) return '';
+    return `<details class="judge"><summary>How we judge this</summary><p>${esc(standard)}</p></details>`;
+  }
+
   function shortReason(p) {
     if (p.why) return p.why;
     const src = p.does || p.what || '';
@@ -292,7 +302,7 @@
     const answered = picksOf(c).length;
     const pickTotal = c.branches.reduce((n, b) => n + listPicks(b).length, 0);
     const rows = c.branches.map((b, i) => {
-      const bg = b.desc || ((b.gate && b.gate !== c.gate) ? b.gate : '');
+      const bg = (b.gate && b.gate !== c.gate) ? b.gate : (b.desc || '');
       if (!listPicks(b).length) {
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
@@ -409,8 +419,8 @@
     const blocks = pl.map((p) => pickHead(p, b, bn ? 'none' : 'inline')).join('');
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
-      <p class="branch-intro">${esc(b.desc || b.gate || c.gate)}</p>
-      ${bn ? `<p class="photo-note branch-photo-note">${esc(bn)}</p>` : ''}
+      <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
+      ${judgeLine(c, b)}
       ${blocks}
       ${fieldLine(b, pl)}
       ${branchExtras(c, b)}
@@ -441,7 +451,8 @@
           <span class="alt-line">${o.price ? esc(inr(o.price)) + ' · ' : ''}${esc(o.store || '')}${o.rating ? ' · ' + esc(o.rating.toFixed(1)) + ' with ' + esc(count(o.ratings)) + ' ratings' : ''}</span>
         </a>`).join('')}</div>` : ''}
       <div class="p-section">
-        <p class="branch-intro">${esc(b.desc || b.gate || c.gate)}</p>
+        <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
+        ${judgeLine(c, b)}
       </div>
       ${branchExtras(c, b)}
     </div>`;
