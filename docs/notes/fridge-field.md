@@ -117,11 +117,22 @@ Samsung's pincode-gated price.
 Bosch publishes a spec-sheet PDF for this model, which is the best source any of the four has given so far:
 
 - **Gross capacity 658 L: fridge 407 L, freezer 251 L** - the largest freezer in the field by 37 litres over the Samsung and the LG.
-- **Energy: A++ on the EU scale, 639 kWh a year.** That is an EU measurement, not a BEE one, so it cannot be set against the LG's 524 BEE units as though the two were the
-  same test. The card has to say which regime each figure comes from, or the comparison is false.
+- **Energy: A++ on the EU scale, 639 kWh a year.** A unit is a kilowatt hour, so this and the LG's 524 are the same quantity in the same unit. The regimes differ - EU A++
+  against BEE 3 star, different ambient and loading - which makes the gap indicative rather than exact, but the direction is not in doubt: **the LG draws about 115 units a
+  year less**, which at a Delhi tariff of about eight rupees is a bit under a thousand rupees a year. The label is not the measurement; the measurements are comparable, so
+  compare them and name the caveat.
 - 91.2 cm wide, 175.6 cm tall, 73.2 cm deep, 114.8 kg, 43 dB(A), two independent cooling circuits with separate controls, VarioInverter, Total No Frost.
 - Finish: brushed steel, anti-fingerprint. A plain panel, which is what the owner asked for, and the only one of the four that is not glass or a colour.
 - **Rs 1,29,420 on Bosch's own India site, with the MRP the same figure** - the cheapest in the field by more than twenty thousand rupees.
 
 That changes the shape of the branch. On freezer litres, finish and price the Bosch leads; the LG's case now rests on a lower measured running cost and a matte black panel, and
 the two energy figures are not comparable until one regime is converted or both are read from the same test.
+
+### The comparison, stated properly (30 Dec)
+
+The labels are not comparable; the measurements are. LG 524 kWh a year against Bosch 639, both declared by the maker, both in the same unit, measured under different test
+regimes - so the gap is indicative rather than exact and the direction is not in doubt: the LG draws about 115 units less a year, roughly Rs 920 at a Delhi domestic tariff.
+
+What that is worth: over a ten-year life, about nine thousand rupees. What the Bosch costs less than the LG: sixty thousand. So on running cost the LG wins a thousand a year
+and on price the Bosch wins sixty thousand once, plus 37 litres more freezer, two independent cooling circuits, a plain brushed-steel finish and a maker spec sheet that prints
+everything. That arithmetic is the card's argument, and it currently points at the Bosch.
