@@ -984,3 +984,13 @@ rather than "checked 28 Dec 2026".
 The footer also carries the build stamp, taken from the ?v= the page loaded with, so a stale tab is visible at a glance instead of costing a night: "332 picks ·
 oldest check 28 Dec 2026 · build 29 Dec 2026, 22:00". Two stale tabs in one evening is what it is for - the reader can now tell "this page is old" from "this page is
 broken" without opening devtools, and so can I.
+
+### A missing figure is not a verdict (29 Dec)
+
+The side-by-side pass ended with a sentence that had to be struck before it became a habit: "if Samsung never publishes the figure, the LG stands as the only side by
+side with a maker-printed running cost". That is a pick decided by which spec sheet is complete rather than by which fridge is better - the same fault as the stroller
+that cleared its gate on a printed suspension line while a better stroller failed it for silence.
+
+The rule, and it applies to every branch: an absent figure is a fact about the maker's marketing, not about the product. Where a number cannot be found, the card
+says the number is missing and the pick is made on the facts that are knowable - for a fridge, freezer litres, build, compressor warranty and price. A product never
+wins because its sheet was the complete one, and a gap in the record never becomes the verdict.

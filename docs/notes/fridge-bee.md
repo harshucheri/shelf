@@ -84,5 +84,9 @@ outright that it has no annual figure for this model. So the 653 litre Samsung h
 unknown from any source reached tonight.
 
 **Blocked, not decided.** The cloud browser lease limit for the day was reached (1500), which is what would have read the JavaScript prices; it resets at local
-midnight. Next pass: read the prices in the browser, get Samsung's BEE label figure from its label image or spec PDF, and only then card the branch. If Samsung's
-figure stays unpublished, the LG stands as the only side by side with a maker-printed running cost, and the card says exactly that rather than implying the LG is better.
+midnight. Next pass, in this order: the real street prices in the browser (Smartprix's Rs 1,90,990 and Rs 80,990 are leads, and the LG figure reads as MRP, which is
+probably not what anyone pays), then Samsung's BEE figure from its label image or spec PDF if it exists, then the decision.
+
+**And the decision is not made on what is printed.** An absent running cost is a fact about Samsung's marketing, not about Samsung's fridge. If the figure cannot be
+found, the card says the figure is missing and the pick is made on freezer litres, build, compressor warranty and price - the four things a person actually weighs.
+A product must never win because its spec sheet happened to be the complete one; that is the fault this shelf is being rebuilt to remove.
