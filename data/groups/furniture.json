@@ -71,64 +71,10 @@
      "slug": "recliner",
      "name": "Recliner",
      "gate": "The upholstery weight, the mechanism brand and a warranty that names the frame and mechanism.",
-     "picks": [
-      {
-       "brand": "SleepyCat",
-       "name": "Noa recliner, 250 GSM suede, manual R1",
-       "price": 17999,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/sleepycat-fabric-manual-recliner/p/itm167fb32273447?pid=RECHZTSDXQJG6YR2",
-       "image": "photos/p14/recliner-noa-1.jpg",
-       "images": [
-        "photos/p14/recliner-noa-1.jpg"
-       ],
-       "rating": 4.1,
-       "ratings": 20,
-       "specs": [
-        {
-         "k": "Upholstery",
-         "v": "Soft-touch suede, 250 GSM"
-        },
-        {
-         "k": "Mechanism",
-         "v": "Manual R1, branded"
-        },
-        {
-         "k": "Seat",
-         "v": "Extra-wide leg rest, about 8 inches beyond the armrests"
-        },
-        {
-         "k": "Size",
-         "v": "Not printed by the maker"
-        },
-        {
-         "k": "Warranty",
-         "v": "Not printed by the maker"
-        }
-       ],
-       "proof": "Upholstery, mechanism and leg rest read on SleepyCat's own store on 29 Dec 2026: 250 GSM soft-touch suede, a branded manual R1 reclining mechanism, and a leg rest that extends about 8 inches beyond the armrests. The maker prints no overall dimensions and no warranty term. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 17,999, 4.1 from 20 ratings, which is a thin sample and stated as one rather than led with. The photograph is the maker's own room set, the only clean frame published for any of the four recliners read.",
-       "what": "A wide-seated manual recliner in 250 GSM suede with an extended leg rest.",
-       "does": "It prints its upholstery weight and a leg rest that gives about 8 inches more room than the armrests.",
-       "beat": "Seika and Kairo print heavier upholstery and a warranty, and are recorded rather than carded because every frame published for them has advertising copy printed across the chair.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Facts from SleepyCat's own store, price and sample from the Flipkart listing, photograph from the maker's gallery, all read 29 Dec 2026.",
-       "why": "250 GSM suede with a branded manual mechanism and a leg rest that runs 8 inches past the armrests."
-      }
-     ],
-     "more": [
-      {
-       "name": "SleepyCat Seika, Rs 21,999",
-       "why": "540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty - the strongest record here, held only because all four of its published frames carry advertising copy across the chair"
-      },
-      {
-       "name": "SleepyCat Kairo, Rs 19,999",
-       "why": "500 GSM leatherette on a branded OKIN mechanism with 40 x 31 x 37 inches printed, held for the same reason: all four of its frames are annotated advertisements"
-      },
-      {
-       "name": "SleepyCat Enso, Rs 32,999",
-       "why": "prints a motorised mechanism but no upholstery weight, no dimensions and no warranty term, so it cannot be judged on this branch's facts"
-      }
-     ]
+     "picks": [],
+     "more": [],
+     "emptyHead": "Held for photographs",
+     "empty": "Four SleepyCat recliners were read on 29 Dec 2026 and they clear the bar on the facts: Seika at Rs 21,999 with 540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty; Kairo at Rs 19,999 with 500 GSM, an OKIN mechanism and 40 x 31 x 37 inches printed; Noa at Rs 17,999 with 250 GSM suede; Enso at Rs 32,999 motorised but with no weight, size or warranty printed. Every photograph published for all four, in the maker's gallery and on Flipkart, has advertising copy printed across the chair. The facts wait here until a clean frame exists."
     },
     {
      "slug": "modular",
