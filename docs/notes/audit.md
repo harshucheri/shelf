@@ -1044,3 +1044,16 @@ The clearly wrong three, which the signals agree on:
 
 The 135 that cannot be told are the honest pile and the bigger problem: 15 categories carry a single card and 25 carry two, so there is no field for a pick to be the best of, and
 the signals have nothing to compare against. That is a research gap rather than a wrong pick, and it is where the re-decides should start after the fridges.
+
+### Two of the three clearly-wrong picks replaced (29 Dec)
+
+**Oral care / toothpaste.** STIM Spark Everyday Whitening (Rs 199) is out. It prints "maximum 1000ppm when packed" - a ceiling, not a figure - and no RDA, so on the
+branch's own gate, which asks for a printed fluoride and a named abrasive, it proves less than the Curaprox Be You that sits beside it. Curaprox (Rs 1,200) prints 950 ppm
+and RDA 50.0 from the maker's Swiss page, so the branch keeps the one paste that answers the gate with numbers rather than a maximum.
+
+**Detergents / bars.** Tide White value pack (Rs 114) and Earthy Sapo (Rs 340) are out. The gate asks what the bar is made of, because it goes straight onto a collar and
+then onto a hand. BubbleNut Wash (Rs 399) names its two ingredients - soapnut saponin and coconut oil - and is the only one of the three that does; Tide is a synthetic
+mass-market bar and Earthy Sapo states what it is free from rather than what it is made of. One card, the one that answers the gate.
+
+**Safety gear / gloves is still open.** Karam Frontier FT406 at Rs 34 is the last of the three and needs a real market read rather than a swap: the branch asks for a
+printed EN 388 code, and the best gloves of that kind in India are the professional cut-resistant pairs (Ansell HyFlex and its peers), not a hardware-shop PU glove.

@@ -354,69 +354,6 @@
        "images": [
         "photos/p6/laundry-bar-bubblenut-1.jpg"
        ]
-      },
-      {
-       "brand": "Earthy Sapo",
-       "name": "Laundry wash bar, unscented, 100 g",
-       "price": 340,
-       "store": "Earthy Sapo",
-       "url": "https://earthysapo.com/products/laundry-wash-bar-100g",
-       "why": "Unscented and free of synthetic detergent, which is what makes it safe on baby clothes and on skin that reacts to a supermarket bar.",
-       "proof": "Earthy Sapo prints 100% natural and handmade, unscented, no synthetic detergents, and sells the 100 g bar at Rs 340 on the maker's own store, read 29 Dec 2026. The store carries no customer rating, and the page prints no surfactant figure.",
-       "checked": "2026-12-29",
-       "image": "photos/p6/laundry-bar-earthysapo-1.jpg",
-       "images": [
-        "photos/p6/laundry-bar-earthysapo-1.jpg"
-       ],
-       "evidenceNote": "The maker's page prints 'Price: 100 INR' beside the net weight line; the store's own product data gives Rs 340, which is the price on the card."
-      },
-      {
-       "brand": "Tide",
-       "name": "White Detergent Bar, value pack of 5 x 200 g",
-       "price": 114,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 1192,
-       "url": "https://www.flipkart.com/tide-white-detergent-bar-soap-value-pack-200-gms-x-5-buy-4-get-1/p/itmf69a98b3103fb?pid=WBRFTHQNVNHKQD46",
-       "images": [
-        "photos/p4/det-bars.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Form",
-         "v": "Bar"
-        },
-        {
-         "k": "Pack",
-         "v": "5 bars of 200 g"
-        },
-        {
-         "k": "For",
-         "v": "Hand wash and pre-treat"
-        },
-        {
-         "k": "Printed dose",
-         "v": "No dose printed: a bar is rubbed on the fabric, so there is no per-wash figure to divide"
-        },
-        {
-         "k": "Cost per wash",
-         "v": "Cannot be worked from the page"
-        },
-        {
-         "k": "Active content",
-         "v": "No surfactant percentage printed by the maker"
-        }
-       ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 114 unchanged, 4.3 from 1,192 ratings for the five-bar pack, where the listing's pooled count reads 1,192. 4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price for five 200 g bars, read 29 Dec 2026. Tide prints no per-wash dose for a bar, because a bar is rubbed on the fabric rather than measured, so the card cannot turn the price into a cost per wash and does not try.",
-       "what": "Five 200 gram bars of Tide White, wrapped.",
-       "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
-       "beat": "Where it loses: a bar has no dose, so there is no cost per wash to compare with the liquids, only a price per kilo of soap. It is the right tool for a collar or a cuff before the machine, and for hand washing where there is no machine at all, and it is the cheapest way to pre-treat. It prints no surfactant percentage, like the liquids. Suits a household that pre-treats stains and hand washes small loads rather than one that runs a machine every day.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
-       "image": "photos/p4/det-bars.jpg",
-       "ratingsNote": "4.3 from 1,192 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Puts the detergent straight on a collar or cuff before the wash, which is the step a liquid cannot do. For grime that survives the machine.",
-       "countLabel": "ratings"
       }
      ],
      "fieldNote": "Swept on 29 Dec 2026: the supermarket bar brands through the marketplaces, and the specialist laundry bars at BubbleNut Wash, Bon Organics and Earthy Sapo. No bar in this field prints a surfactant percentage, so the comparison is what the bar is made of: the specialist bars print saponified oils or soapnut saponin, and the supermarket bars print neither an ingredient list nor a figure on their own pages.",
