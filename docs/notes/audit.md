@@ -312,11 +312,12 @@ without one, and none of them should be padded with a stand-in from a sibling si
 274 cards across 214 carded branches in nineteen groups. Every category on the shelf now names the one printed fact that
 decides quality in it, which is Harsh's rule and the spine the rest of the work hangs on.
 
-- **26 cards were re-opened at their own maker today** and every one still sells at its carded price, except the SwitchBot
-  motor, which was 58 per cent wrong and is corrected.
+- **60 cards were re-opened at their own maker today** and every one still sells at its carded price, except the SwitchBot
+  motor, which was 58 per cent wrong and is corrected. The tally counts only cards whose proof says the link was opened
+  again today, so it undercounts nothing: where a card was read yesterday it says yesterday.
 - **29 cards are marketplace-only and dated.** They say on the card when their listing was read and that Flipkart answers
   429 or Amazon is unavailable. Their prices are as true as their read date, not as true as today.
-- **219 cards carry a price with a read date but were not re-opened today.** That is the honest remaining number, and it is
+- **185 cards carry a price with a read date but were not re-opened today.** That is the honest remaining number, and it is
   the queue: each one needs its own link opened, the variant pinned, and the price compared before it can be called
   verified.
 - **8 cards have no photograph** and are listed above by name.
