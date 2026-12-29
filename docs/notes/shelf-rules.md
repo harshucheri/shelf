@@ -121,3 +121,12 @@ A refresh keyed by file plus branch plus store collapses two picks that share a 
 
 ## The maker route splits the photograph from the owners
 The picture and the owner evidence do not have to come from the same page. Take the frame from whoever photographs the device properly - usually the maker, whose white-ground render carries no celebrity signature, no hand and no comparison panel - and take the rating and count from whoever actually sold it, on the marketplace listing for that exact model. Name both in the proof line, with the maker's own price if it differs. Only say "no rating is claimed" when no listing for that exact model carries one, and say what you checked when you do. Identity of "the same device" rests on the line name, the colour and the features both records print - never on a guessed model number. (Set by main, 29 Dec 2026, on the Dr Trust oximeters.)
+
+## A branch intro is a sentence, the gate is a checklist (29 Dec, parent)
+What a reader meets at the top of a branch says what question the branch answers, in a sentence a person would say out loud. The gate is a list of what a card must prove, and it lives in the data rather than on the page. `desc` carries the sentence; a branch without one falls back to its gate, so a gate written as a checklist of measurements is a gate that needs a `desc`. Convertible was the case that surfaced it ("the conversion modes named with the temperature range of each"), and the long lighting intros had the same shape.
+
+## A gate asks for what a maker actually prints (29 Dec, parent)
+A gate may ask only for something a maker prints. Where the maker prints the mode but no range, the gate asks for the mode and the card says the range is not printed. The requirement moves to where it can be met; it never disappears. This is the third gate rewritten on that ground, so it is a rule and not a case.
+
+## A pooled count belongs to the listing, not the model (29 Dec, catalogue lane)
+Flipkart pools ratings across capacity variants on one listing: the Samsung 236 L and 256 L fridges both read 4.4 from 47,634 because they are two variants of one listing. When a count looks implausibly large for the model, check whether the listing pools variants before treating it as the model's own sample, and have the card say so.

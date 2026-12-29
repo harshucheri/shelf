@@ -31,6 +31,7 @@
     {
      "slug": "convertible",
      "name": "Convertible",
+     "desc": "Can a fridge switch between fridge, freezer and both, and how much space does each mode actually give you?",
      "gate": "The conversion modes named with the temperature range of each, and the litre figure that holds in every mode.",
      "emptyHead": "Held on a photograph",
      "empty": "The fridge is chosen: the Samsung 236 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price. Only the picture is missing: Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
@@ -833,6 +834,7 @@
     {
      "slug": "hobs-and-chimney-sets",
      "name": "Hobs and chimney sets",
+     "desc": "When the hob and the chimney are sold as one set, is the set better than the two parts bought separately?",
      "gate": "Both halves specified to the standard of the single cards, with the suction and the burner kW printed.",
      "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to.",
      "emptyHead": "No product clears the bar"
