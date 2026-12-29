@@ -700,6 +700,26 @@ in the place they are printed (a "Closure" line in the maker's own description, 
 
 The first five cards now carry both facts with the re-read noted. Nothing was removed.
 
+### The nineteen, tallied (29 Dec, evening)
+
+Seven of the nineteen gained a fact their own page prints and the card said was absent:
+- Closure and dimensions, five bags: Mihira tote, Nagaur sling, Charter crossbody, Radio camera bag, Marina crossbody.
+- Warranty, two: Mokobara Coupe backpack (12 months, plus its external dimensions and 1.32 kg) and the SleepyCat
+  microfiber topper (1 year).
+
+Eight checked and found accurate: American Tourister Hemis, Kamiliant Ather, Le Pliage Xtra S, Zakkaa ZMS-9 (no
+warranty anywhere on its page), SleepyCat Ultima (its layer thicknesses and 10-year warranty are already on the card;
+"no density figure" is true), Coach Brooklyn (magnetic snap closure is printed, the hardware metal is not), the down
+pillow, and the Mihira's warranty claim.
+
+Four still open, each with the reason it could not be read tonight: Decathlon MH500 (fabric weight not in the page text),
+Curaprox CS 5460 (head size sits in an accordion a text read does not open), Damilano Saffiano shopper (page timed out
+twice), and the hardware metal on the two Coach bags and the Brooklyn, which the pages do not print.
+
+So the catalogue was understating its own gaps on seven cards out of nineteen that claimed one - more than the two this
+was first reported as, and every gain was a fact the maker prints somewhere other than where the card's extraction
+looked: a "Closure" line in the description, a delivery block, a layer table.
+
 ### Re-extract: what the nineteen actually gained (29 Dec, in progress)
 
 The Mokobara Coupe backpack said "warranty not printed by the maker" and its page prints twelve months, a thirty-day
