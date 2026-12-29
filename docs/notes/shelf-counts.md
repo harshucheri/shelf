@@ -272,3 +272,19 @@ Snapshot at 29 Dec 2026. Generated from the group files; counts are the figure t
 | Travmate 150 universal travel adapter, 2500 W | Zebronics | shop.zebronics.com | no owner count claimed |
 | Travmate 650 universal travel adapter with 65 W USB-C | Zebronics | shop.zebronics.com | no owner count claimed |
 | ATA-04 universal travel adapter with 45 W USB-C | Ambrane | ambraneindia.com | no owner count claimed |
+
+## Counts that disagree about the same thing, 29 Dec 2026
+
+The cases below are the same species of contradiction: a number that looks like one product's
+record and is not.
+
+- **Classmate Octane Gel Pen, pack of 25.** Two live Flipkart listings for the same pack read
+  21,302 ratings and 7,310 ratings. A reader comparing them would conclude one pen is three times
+  more popular. Neither count is this pen's own.
+- **DOMS Proxima ball pen jar of 50.** Two live listings, 4.2 from 4,335 ratings at Rs 267 and
+  4.2 from 94 ratings at Rs 261. The card uses the 4,335 listing and claims nothing about the other.
+- **Scalpe Plus Expert versus Nizral 2%.** Both print ketoconazole at 2%. Apollo Pharmacy sells
+  Scalpe Plus Expert on its over-the-counter path and files Nizral 2% as a prescription drug, and
+  Dr Nirupama Parwanda's video classes 2% ketoconazole as prescription strength. Same active, same
+  percentage, two answers from the same pharmacy - a fact about how the pharmacy files these, not
+  about the drugs. Nizral is carded because its own label and the doctor agree; Scalpe is held out.
