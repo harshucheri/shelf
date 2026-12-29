@@ -522,10 +522,87 @@
     {
      "slug": "water-flosser",
      "name": "Water flosser",
-     "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot.",
-     "picks": [],
-     "emptyHead": "Waiting on a listing that still sells the product",
-     "empty": "The water flosser this card described is gone from its own listing: the Flipkart page now sells a Queue portable flosser at 3.5 from 200 ratings, so the link under the card no longer reaches the AGARO irrigator at all. What would fill the branch: a flosser that prints its pressure range and its tank size, from a listing with a four-figure record behind it."
+     "gate": "A tank and a jet that gets under a bridge or a brace where floss cannot, with the tank size and the pressure settings printed.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/flosser-oracura-oc200.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Tank",
+         "v": "200 ml"
+        },
+        {
+         "k": "Modes",
+         "v": "4 (Clean, Shoot, Pulse, Custom)"
+        },
+        {
+         "k": "Pressure",
+         "v": "8 adjustable settings"
+        },
+        {
+         "k": "Nozzle",
+         "v": "360 degree rotary, 2 tips included (standard and tongue scraper)"
+        },
+        {
+         "k": "Power",
+         "v": "Rechargeable over USB"
+        }
+       ],
+       "brand": "Oracura",
+       "name": "Optimal Care OC200 water flosser, 200 ml",
+       "price": 2299,
+       "store": "oracura.in",
+       "url": "https://www.oracura.in/products/oracura-optimal-care-water-flosser-oc200",
+       "image": "photos/p3/flosser-oracura-oc200.jpg",
+       "proof": "Rs 2,299 read on Oracura's own store for model OC200 on 29 Dec 2026; the 200 ml tank, the 4 modes, the 8 adjustable pressure settings, the 360 degree rotary nozzle, the two tips and the USB charging are printed in that product's own description on the same store. No rating is claimed - the brand store publishes none",
+       "what": "A rechargeable water flosser with a 200 ml tank, four modes and eight pressure settings, a nozzle that rotates through 360 degrees, and two tips: a standard one and a tongue scraper.",
+       "does": "The pressure settings are the reason to buy this over the Rs 800 pocket flossers. A water flosser is only useful if you can start at a pressure that does not make your gums bleed and move up as they toughen; eight steps gives you somewhere to start. Four modes including a pulse mode is the other half: a steady jet rinses, a pulsed jet lifts, and the difference matters most around a crown or a bridge where the food actually sits. 200 ml is about one full mouth at a moderate setting, so it is a flosser you refill once rather than carry a reservoir around.",
+       "beat": "Where it loses: 200 ml is small for two people, and the tank is not the 450 ml the family model carries, so a household sharing one unit refills between users. The brand store publishes no rating at all, so this card rests on the printed spec rather than on anyone's experience of the motor lasting. And a flosser is not a substitute for floss where teeth touch - it cleans under a bridge and around a brace, which is the job in the gate, not the job between two tight molars.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This branch was held because the listing under its old card had changed hands and now sold a different flosser. It is carded again from the maker's own store, which prints the tank, the modes and the pressure settings - the three facts the gate asks for - and publishes no rating, so none is claimed."
+      },
+      {
+       "images": [
+        "photos/p3/flosser-oracura-oc450.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Tank",
+         "v": "450 ml"
+        },
+        {
+         "k": "Modes",
+         "v": "2 (Clean and Pulse)"
+        },
+        {
+         "k": "Pressure",
+         "v": "5 settings"
+        },
+        {
+         "k": "Jet",
+         "v": "6 mm ultra-fine spray, 360 degree rotary nozzle"
+        },
+        {
+         "k": "In the box",
+         "v": "Unit, 2 nozzle tips, carry pouch"
+        }
+       ],
+       "brand": "Oracura",
+       "name": "FamilyCare OC450 water flosser, 450 ml",
+       "price": 3949,
+       "store": "oracura.in",
+       "url": "https://www.oracura.in/products/oc450-lite-countertop-smart-water-flosser",
+       "image": "photos/p3/flosser-oracura-oc450.jpg",
+       "proof": "Rs 3,949 read on Oracura's own store for model OC450 on 29 Dec 2026; the 450 ml tank, the 2 modes, the 5 pressure settings, the 6 mm jet and the two tips with a pouch are printed in that product's own description on the same store. No rating is claimed - the brand store publishes none",
+       "what": "A larger water flosser with a 450 ml tank, two modes, five pressure settings, a 6 mm jet and a carry pouch, sized for a household rather than a handbag.",
+       "does": "450 ml is the whole point: it is more than two full mouths at a moderate setting, so two people can floss one after the other without refilling, which is what makes a shared unit actually get used. The 6 mm jet is stated, which is the number that decides whether the stream reaches under a bridge rather than splashing the gum.",
+       "beat": "Where it loses: fewer settings than the OC200 - two modes and five pressures against four and eight - so a person with sensitive gums has less room to start low and climb. It is also the household unit rather than the travel one: bigger tank, bigger body, and the pouch is for storage rather than for a suitcase. If one person is the only user, the OC200 does the same job for Rs 1,650 less and with finer control.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The second card in the branch, carded so a reader can see the actual trade: tank size against pressure control. Both come from the maker's own store and neither claims a rating."
+      }
+     ]
     }
    ],
    "blurb": "Brushes, pastes and floss for the two minutes morning and night, including the children's. Nothing here bleaches: the colour-correcting films are cosmetic and wash off at the next brush."
