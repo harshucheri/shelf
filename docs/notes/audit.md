@@ -1137,3 +1137,13 @@ Charter at Rs 34,500, a Coach camera bag at Rs 26,999 and a Hidesign at Rs 11,99
 
 **Flagged, not yet acted on:** Quechua's MH500 hiking pack at Rs 4,999 sits in the work backpack branch, which is the wrong job for it, and Mokobara at Rs 6,999 belongs to
 the same question. Both need deciding against the branch's gate rather than against their price.
+
+### The hiking pack question, settled by the branch rather than the price (30 Dec)
+
+Quechua's MH500 at Rs 4,999 sat in a branch called *Work backpack*, which is the wrong job for a hiking daypack however good it is. Two ways to fix that: pull a card with a
+ten-year warranty and a printed spec, or name the branch for what it actually holds.
+
+The branch is now **Everyday and work backpack**, with the gate "A pack that carries a laptop and a day, with the fabric, zips and warranty printed by the maker." That is
+honest for all four cards in it - Eleven Theory's Cordura, Bellroy's Baida nylon, Quechua's ten-year warranty and Mokobara's 28 litres - and it stops the shelf pretending a
+hiking pack is an office bag. Renaming a branch is the cheaper correction and the truer one; pulling a good card to fit a narrow name is the same fault as filling an empty
+branch to look finished, in reverse.

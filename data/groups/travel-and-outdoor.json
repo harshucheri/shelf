@@ -783,8 +783,8 @@
     },
     {
      "slug": "work-backpack",
-     "name": "Work backpack",
-     "gate": "Material and its grade named, measurements given, closure named, warranty where given.",
+     "name": "Everyday and work backpack",
+     "gate": "A pack that carries a laptop and a day, with the fabric, zips and warranty printed by the maker.",
      "picks": [
       {
        "brand": "Eleven Theory",
