@@ -915,9 +915,110 @@
      "slug": "work-backpack",
      "name": "Work backpack",
      "gate": "Fabric weight and zipper brand printed, litres measured, and a warranty that covers the seams.",
-     "emptyHead": "Waiting on the technical field",
-     "empty": "Eleven Theory's Daily Dash is the one complete record read so far: 1680D Cordura, YKK zips, 24 litres measured, 1.28 kg, and a lifetime warranty that registers itself. One maker's page is not a comparison, so the branch stays open until the rest of the field is read.",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Eleven Theory",
+       "name": "Daily Dash 24L, 1680D Cordura, YKK zips",
+       "price": 9990,
+       "store": "Eleven Theory",
+       "url": "https://eleventheory.in/products/daily-dash",
+       "image": "photos/p14/bag-eleventheory-dailydash-1.jpg",
+       "images": [
+        "photos/p14/bag-eleventheory-dailydash-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "1680D Cordura ballistic nylon"
+        },
+        {
+         "k": "Zips",
+         "v": "YKK Racquet Coil, #8 main"
+        },
+        {
+         "k": "Capacity",
+         "v": "24 litres, measured usable"
+        },
+        {
+         "k": "Size",
+         "v": "48 x 32 x 20 cm, 1.28 kg"
+        },
+        {
+         "k": "Laptop",
+         "v": "Suspended padded sleeve, 1-inch raised false bottom"
+        },
+        {
+         "k": "Lining",
+         "v": "230D high-tenacity polyester"
+        },
+        {
+         "k": "Warranty",
+         "v": "Lifetime, registers itself when the bag is bought"
+        }
+       ],
+       "proof": "Read on Eleven Theory's own store on 29 Dec 2026: Rs 9,990, 1680D Cordura ballistic nylon, YKK Racquet Coil zips (#8 on the main opening, lockable), 24 litres measured usable, 48 x 32 x 20 cm, 1.28 kg, 230D high-tenacity polyester lining, WOOJIN POM hardware, 3D spacer mesh back panel over EVA foam, suspended laptop sleeve with a 1-inch raised false bottom, 30-day returns and a lifetime warranty that registers itself at purchase. The store prints no buyer rating or count.",
+       "what": "A 24-litre backpack in 1680D Cordura with YKK zips and a suspended laptop sleeve, carrying a lifetime warranty.",
+       "does": "It prints every fact that decides a technical bag: the fabric weight, the zipper maker, the litres measured rather than claimed, and a warranty that lasts.",
+       "beat": "Mokobara's Coupe prints its size and 28 litres but names its fabric only as premium nylon, names no zipper maker and prints no warranty term.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
+       "why": "1680D Cordura with YKK zips, 24 litres measured rather than claimed, and a lifetime warranty that registers itself."
+      },
+      {
+       "brand": "Mokobara",
+       "name": "Coupe backpack, 28 litres, 16-inch laptop",
+       "price": 6999,
+       "store": "Mokobara",
+       "url": "https://mokobara.com/products/the-coupe-backpack",
+       "image": "photos/p14/bag-mokobara-coupe-1.jpg",
+       "images": [
+        "photos/p14/bag-mokobara-coupe-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "Nylon, weight not printed"
+        },
+        {
+         "k": "Zips",
+         "v": "Maker not printed"
+        },
+        {
+         "k": "Capacity",
+         "v": "28 litres"
+        },
+        {
+         "k": "Size",
+         "v": "42.5 x 37 x 18 cm"
+        },
+        {
+         "k": "Laptop",
+         "v": "Compartment for a 16-inch machine, microsuede lining"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Mokobara's own store on 29 Dec 2026: Rs 6,999, premium nylon with vegan leather trims, 28 litres, 42.5 x 37 x 18 cm, a dedicated 16-inch laptop compartment with scratch-proof microsuede lining, an 11-inch iPad sleeve, front organiser and two side zip pockets, luggage strap. The page does not print the fabric's denier, the zipper maker or a warranty term, and prints no buyer rating or count.",
+       "what": "A 28-litre nylon backpack with a padded 16-inch laptop compartment and its size printed.",
+       "does": "It prints its dimensions and capacity and gives the laptop compartment a lined, scratch-proof sleeve.",
+       "beat": "It is behind the Cordura bag because it will not print the fabric weight, the zipper maker or a warranty, so the two facts that decide how a technical bag wears are missing.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
+       "why": "28 litres with a padded 16-inch laptop sleeve, though Mokobara prints no fabric weight, zipper maker or warranty."
+      }
+     ],
+     "more": [
+      {
+       "name": "Mokobara Transit 20L, Rs 5,499",
+       "why": "prints 20 litres and a 15-inch laptop compartment but names its materials only as durable water-resistant, names no zipper maker and no warranty"
+      },
+      {
+       "name": "Uppercase, backpack range",
+       "why": "the store's product feed returns luggage first and no technical backpack with a printed fabric weight or zipper maker could be read"
+      }
+     ]
     },
     {
      "slug": "compact-carry",
