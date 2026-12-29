@@ -923,3 +923,28 @@ branch's date back with it. A date that never moves is decoration; this one move
 
 The rule that follows: a price is re-read before a branch is called current, not copied forward from the last time it was written. Rs 4,492 now, with the read named in
 the proof.
+
+### The chimneys page rendered in a 296px column (29 Dec)
+
+Harsh sent a screenshot of `#/c/chimneys-and-hobs` at desktop width: everything squeezed into a column about 200px wide, the card title breaking one word per line,
+the rest of the page empty. It was the Broadsheet pass that broke it, and the cause was named before anything was changed.
+
+**Measured at a 1264px viewport, before the fix:** `.shell` was `display: grid` with tracks `296px 968px`, `.main` was **296px** wide, `.wrap` 296, each `.pick` 252,
+and each card's own grid had collapsed to two tracks of 116 and 104. `styles.css` makes the shell a two-column grid at 1080px, the first track holding the rail. The
+Broadsheet pass hides the rail with `display: none` on these two pages - and a hidden grid item does not give its track back, so `.main` moved into the 296px rail
+track and the real content column stayed empty. Nothing was wrong with the card's own grid; it was inheriting a 296px parent.
+
+**Fix:** `body.bs .shell { display: block }`, plus `body.bs .brand { display: inline-flex }` because `styles.css` hides the wordmark at 1080 where the rail
+normally carries it. After the fix, same viewport: `.main` 1264, `.wrap` 940, each `.pick` 896 with tracks of 412 and 452, and the wordmark back in the top bar.
+
+**The card count was a red herring, and it is worth recording as one.** The page's header said "5 picks" on a fresh load and the DOM contained all five `.pick`
+elements before the fix as well as after - nothing was filtered, and nothing was missing. The screenshot showed "3 picks" because that tab had loaded the data
+before two induction-hob cards were added tonight; the count was stale in the browser, not wrong in the build.
+
+**The sweep, because one broken page means a shared-layout fault.** Every category page was loaded and measured at 1280 and at a narrow width, with the harness
+kept in `docs/notes/layout/` (`sweep.html`, `measure.html`; copy to the site root to run). Result: **111 pages checked at each width, 88 carrying cards and 23
+empty, 0 failures** - every page with cards renders two columns at desktop and one at phone, the card count on screen equals the number in the header, and no page
+scrolls horizontally.
+
+The rule this leaves behind: hiding a grid item is not the same as removing its track. When a layout hides a column, the grid template has to be changed in the
+same breath, and the measurement to prove it is two numbers - the container's width and the card's.

@@ -342,7 +342,16 @@ body.bs .buy:focus-visible { outline: 2px solid var(--bs-brass); outline-offset:
 }
 
 /* ---------- the shell on these two pages: no rail, no chips, a two-line foot ---------- */
+/* The rail is hidden on these pages, so the shell must stop being the two-column
+   grid that holds it. Left as a grid, .main lands in the 296px rail track and the
+   whole page renders in a 296px column with the real content column left empty -
+   which is what broke the chimneys page at 1280 on 29 Dec. */
+body.bs .shell { display: block; }
+body.bs .main { width: 100%; }
 body.bs .rail, body.bs .chips { display: none; }
+/* styles.css hides the wordmark at 1080 because the rail carries it there; on
+   these pages the top bar carries it, so it comes back. */
+body.bs .brand { display: inline-flex; }
 body.bs .topbar { justify-content: flex-start; border-bottom: 1px solid var(--bs-line); }
 body.bs .searchwrap { flex: 1 1 auto; max-width: none; margin: 0 0 0 16px; }
 body.bs .foot { padding: 0; }

@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sweep</title>
+<body>
+<iframe id="f" src="./index.html#/c/kitchen" style="width:100%;height:900px;border:0"></iframe>
+<pre id="out">waiting</pre>
+<script>
+const f = document.getElementById('f');
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  // category slugs straight from the data
+  const man = await (await fetch('./data/manifest.json')).json();
+  const slugs = [];
+  for (const g of man.groups) {
+    const d = await (await fetch('./' + g.file)).json();
+    for (const c of d.categories) slugs.push(c.slug);
+  }
+  const results = [];
+  for (const s of slugs) {
+    f.contentWindow.location.hash = '#/c/' + s;
+    await wait(420);
+    const d = f.contentDocument, w = f.contentWindow;
+    const wrap = d.querySelector('.wrap');
+    const picks = [...d.querySelectorAll('.pick')];
+    const meta = d.querySelector('.meta');
+    const mt = meta ? meta.textContent : '';
+    const headerN = parseInt((mt.match(/^(\d+)\s+pick/) || [])[1] || '0', 10);
+    const cols = picks[0] ? w.getComputedStyle(picks[0]).gridTemplateColumns : 'none';
+    const ncols = cols && cols !== 'none' ? cols.split(' ').length : 1;
+    results.push({
+      slug: s,
+      wrapW: wrap ? Math.round(wrap.getBoundingClientRect().width) : null,
+      cards: picks.length,
+      headerN,
+      ncols,
+      hscroll: d.documentElement.scrollWidth > w.innerWidth + 1,
+      meta: mt.trim().slice(0, 40)
+    });
+  }
+  document.getElementById('out').textContent = 'RESULT ' + JSON.stringify({
+    viewport: f.contentWindow.innerWidth,
+    total: results.length,
+    results
+  });
+})();
+</script>
