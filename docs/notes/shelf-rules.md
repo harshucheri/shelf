@@ -282,3 +282,16 @@ So after every patch application, before reporting: run `tmp/checkproof.py`, `do
 `docs/notes/blurb-sweep.py` and `docs/notes/rate-sweep.py`, then render the affected category pages and read them.
 Re-apply whatever the patch undid, and say in the report that the patch carried older card bodies - that tells the
 parent the source is sending whole cards and which fields are at risk on the next one.
+
+## The best sample may be the maker's own site, and a price names its variant (29 Dec, parent, audit batch 1)
+
+**Count check looks at both sides.** A marketplace listing can be the thinnest record for a product the maker sells well.
+Oral-B's iO9 shows 4.4 from 9 ratings on Flipkart while oral-b.co.in shows 4.3 from 834 reviews for the same brush, so the
+card cites the maker count, names it as the maker's, and says the marketplace listing is thin. Removing a product because
+the wrong listing was counted is the same error as carding one on a stale figure.
+
+**A price states the size or variant it belongs to, every time.** Three cards in audit batch 1 nearly took a wrong price
+because the fetched page defaults to a different variant: the American Tourister Circurity page opened on the 55 cm cabin
+variant at Rs 4,085 while the card is the 68 cm check-in at Rs 5,390; the Wakefit Elevate page opened on 6 inch variants
+while the card is the 8 inch queen; the STIM interdental page opened on 6 brushes at Rs 180 while the card's 10-brush pack
+is Rs 230 and was right all along. Read the variant list, match the size the card names, and only then compare.
