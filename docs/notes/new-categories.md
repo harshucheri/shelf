@@ -314,3 +314,23 @@ runs at, and says whether it is single or double and how it is powered.
   where a pump's real specification lives when the marketing page prints none.
 - Neither maker prints the words closed or open. The Swing manual shows tubing, a valve head and a valve membrane,
   and the card describes that rather than converting it into a label.
+
+### Luggage, first pass 29 Dec 2026
+
+Gate: printed dimensions including wheels and handles, printed capacity in litres, and the warranty quoted by
+component. The cabin branch adds the airline test.
+
+- **IndiGo cabin allowance read at source (goindigo.in):** 55 x 35 x 25 cm, sum not over 115 cm, one piece up to
+  7 kg, and the dimension includes handles and wheels. That last clause is what makes most "cabin" bags a gamble.
+- **uppercase Cargo cabin, Rs 2,280:** 25 x 36.5 x 52 cm, 47 litres, 2.26 kg. Fits with 1.5 cm spare on the sum.
+  Warranty 2000 days; the policy ships wheels, handles, telescopic handle and lock as parts, replaces shell cracks
+  in India and repairs zips in India only.
+- **Mokobara Transit Cabin, Rs 6,999:** 54 x 37.5 x 23.5 cm, 40 litres, 3.23 kg, Makrolon polycarbonate. Sums to
+  exactly 115 cm, so it fits with no margin. Warranty is 3 years on the Transit series (6 years on the main line),
+  and the policy names wheels, zips, handles, nylon compression pads and shell cracks, with parts shipped.
+- **Mokobara The Cabin is the cautionary case:** 37 x 22.8 x 57.8 cm and 41 litres, which is 2.8 cm over IndiGo's
+  55 cm maximum and 2.6 cm over the 115 cm sum, while being sold as a cabin bag. Not carded.
+- **American Tourister Circurity 68 cm:** 45 x 68 x 27 cm, 4.75 kg, no litre capacity printed; 3-year Samsonite
+  global warranty, defects only, repair or replace at a service centre, capped at the product value.
+- The AT Hemis and Kamiliant Ather cabin cards print "55 cm" as a case height and no overall dimension, so the
+  IndiGo test cannot be run on them from the page, and both cards now say that instead of implying a fit.

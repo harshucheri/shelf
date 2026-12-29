@@ -26,8 +26,16 @@
        ],
        "specs": [
         {
-         "k": "Size",
-         "v": "68 cm medium check-in"
+         "k": "Dimensions",
+         "v": "45 x 68 x 27 cm, printed by the maker"
+        },
+        {
+         "k": "Weight",
+         "v": "4.75 kg empty"
+        },
+        {
+         "k": "Capacity",
+         "v": "Not printed in litres"
         },
         {
          "k": "Shell",
@@ -39,18 +47,15 @@
         },
         {
          "k": "Warranty",
-         "v": "3 years international, manufacturing defects"
-        },
-        {
-         "k": "Count",
-         "v": "989 ratings - just under the shelf's thousand"
+         "v": "3 years global, manufacturing defects only: repair or replacement at a service centre, limited to the value of the bag"
         }
        ],
-       "proof": "4.4 from 989 ratings on the Flipkart listing that carries the Rs 5,390 price",
+       "proof": "4.4 from 989 ratings on the Flipkart listing that carries the Rs 5,390 price, read 29 Dec 2026. The maker prints 45 x 68 x 27 cm and 4.75 kg for the 68 cm spinner, and prints no capacity in litres. Warranty is 3 years, and the policy is Samsonite global: manufacturing defects only, repaired or replaced at a service centre at their discretion, limited to the value of the product.",
        "what": "A 68 cm hardshell check-in at Rs 5,390, for a week's clothes and the trip where the bag goes in the hold.",
        "does": "Sixty-eight centimetres is the size that takes a week of clothes plus shoes, and it is the largest that most airlines still call medium, so it avoids the oversized-bag fee on a domestic flight. The polypropylene shell takes baggage-handler treatment better than the thin ABS that most Rs 2,000 check-in bags use, and the four wheels roll it loaded without the wobble that eight small wheels get on carpet.",
        "beat": "Four wheels rather than eight means it will not spin in a tight aisle, and at 5,390 it costs twice the Kamiliant medium, which is rated 3.8 from 236 - so the money is buying the record as much as the shell. 989 ratings sits a hair under this shelf's thousand, stated rather than rounded up. Suits one or two hold trips a year where the bag has to survive the belt; anyone flying monthly should look at a soft bag with a lifetime warranty instead.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Dimensions and weight are from the maker product page read 29 Dec 2026; the maker prints no litre capacity for this bag, so the card does not invent one from the box volume. Warranty wording is the maker policy, not the retailer badge: defects only, repair or replace at their discretion, capped at the product value."
       }
      ]
     },
@@ -126,7 +131,11 @@
        "specs": [
         {
          "k": "Size",
-         "v": "55 cm, 21 inch - the size Indian carriers take as cabin"
+         "v": "55 cm, 21 inch"
+        },
+        {
+         "k": "Cabin fit",
+         "v": "55 cm is the case height the maker names; overall dimensions including wheels are not printed, so the IndiGo test cannot be run from the page"
         },
         {
          "k": "Shell",
@@ -142,7 +151,7 @@
         },
         {
          "k": "Warranty",
-         "v": "3 years international, manufacturing defects"
+         "v": "3 years global, manufacturing defects only, repair or replacement at a service centre, limited to the bag value"
         }
        ],
        "proof": "4.4 from 6,856 ratings on the Flipkart listing that carries the Rs 2,799 price; the three-year international warranty is American Tourister's own",
@@ -166,7 +175,11 @@
        "specs": [
         {
          "k": "Size",
-         "v": "55 cm, 21 inch - the size Indian carriers take as cabin"
+         "v": "55 cm, 21 inch"
+        },
+        {
+         "k": "Cabin fit",
+         "v": "55 cm is the case height the maker names; overall dimensions including wheels are not printed, so the IndiGo test cannot be run from the page"
         },
         {
          "k": "Shell",
@@ -178,7 +191,7 @@
         },
         {
          "k": "Warranty",
-         "v": "3 years international, manufacturing defects"
+         "v": "3 years global, manufacturing defects only, repair or replacement at a service centre, limited to the bag value"
         }
        ],
        "proof": "4.3 from 2,138 ratings on the Flipkart listing that carries the Rs 1,699 price",
@@ -186,6 +199,51 @@
        "does": "It does the cabin job: legal size, spins upright, and the expansion zip buys about three centimetres of depth on the way home, which is the difference between closing it and sitting on it. Kamiliant is American Tourister's own budget brand, so the warranty is the same three years even though the shell is thinner.",
        "beat": "The shell flexes more than the Hemis, and on a full flight the thinner polycarbonate is the part that dents rather than springs back. The wheels are the same design but the housings are lighter, and the expansion zip is a weak point that can split if it is over-packed every trip. Suits two or three trips a year and a tight budget; someone flying weekly should pay the extra Rs 1,100.",
        "checked": "2026-12-29"
+      },
+      {
+       "brand": "Mokobara",
+       "name": "The Transit Cabin hardshell trolley, 40 litres",
+       "price": 6999,
+       "store": "Mokobara",
+       "rating": null,
+       "ratingsNote": "sold direct from the maker, no rating published on the maker page",
+       "url": "https://mokobara.com/products/the-transit-cabin-luggage",
+       "image": "photos/p2/luggage-mokobara-transit-cabin.jpg",
+       "images": [
+        "photos/p2/luggage-mokobara-transit-cabin.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Dimensions",
+         "v": "54 x 37.5 x 23.5 cm, printed by the maker"
+        },
+        {
+         "k": "Capacity",
+         "v": "40 litres, printed"
+        },
+        {
+         "k": "Weight",
+         "v": "3.23 kg empty"
+        },
+        {
+         "k": "IndiGo fit",
+         "v": "Fits by a centimetre on length, and sums to exactly 115 cm, so there is no margin at the gate"
+        },
+        {
+         "k": "Shell",
+         "v": "German Makrolon polycarbonate, printed on the page"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years on the Transit series: wheels, zips, handles, compression pads and shell cracks, parts shipped to you"
+        }
+       ],
+       "proof": "Rs 6,999 on Mokobara own store, against a printed Rs 11,999, read 29 Dec 2026. The maker prints 54 x 37.5 x 23.5 cm, 40 litres and 3.23 kg. Warranty on the Transit series is 3 years, and the policy names what is covered: wheels, zips, handles, nylon compression pad breakages and shell cracks, with spare parts shipped to the buyer rather than a trip to a service centre. No buyer rating is published on the product page.",
+       "what": "A polycarbonate cabin trolley at Rs 6,999 that prints 54 by 37.5 by 23.5 cm, 40 litres and 3.23 kg, and lands exactly on the IndiGo cabin allowance rather than under it.",
+       "does": "The numbers are all printed, which is rare in this branch: 54 cm long against IndiGo 55 cm limit, and a sum of 115 cm against a 115 cm limit. It fits, and it fits with nothing to spare, so a soft tape at the gate and a packed front pocket are the difference between the cabin and the hold. The shell is Makrolon polycarbonate rather than the moulded plastic on the cheaper card, which is what the extra Rs 4,700 buys, and the warranty ships parts to you.",
+       "beat": "Where it loses: it sits exactly on the IndiGo limit, so it is the bag most likely to be measured and the one with no slack if it is. The warranty is 3 years on the Transit series, while Mokobara gives 6 years on its main luggage line, so this is the shorter cover of the same brand. At Rs 6,999 it costs three times the uppercase card, which fits with 1.5 cm to spare; the money buys the polycarbonate shell and the part-shipping warranty, not more room. No rating is published, so nothing here rests on other buyers.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Dimensions, capacity, weight, the Makrolon shell and the 3-year Transit warranty are from the maker product page and warranty page read 29 Dec 2026. The IndiGo allowance was read at source on goindigo.in: 55 x 35 x 25 cm, 115 cm sum, 7 kg, measured including handles and wheels. The fit is arithmetic on the printed dimensions. No rating is published for this product."
       }
      ],
      "desc": "The cabin allowance is the fact this branch turns on, and it is tighter than most bags sold as cabin luggage. IndiGo takes one piece up to 55 by 35 by 25 cm, sum 115 cm, and the measurement includes handles and wheels, so a bag has to be measured as it stands, not as its shell. This card fits with 1.5 cm to spare on the sum. The litre figure matters less than it looks: at 47 litres the bag holds more than 7 kg of clothes, so the airline weight limit, not the volume, is what stops you filling it."
