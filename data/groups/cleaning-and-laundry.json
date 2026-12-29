@@ -34,14 +34,14 @@
        "name": "D10 Plus Gen 2, robot vacuum and mop with a self-emptying dock",
        "price": 22999,
        "store": "Dreame",
-       "url": "https://in.dreametech.com/products/d10-plus-gen-2-robot-vacuum",
+       "url": "https://in.dreametech.com/products/d10-plus-gen2-robot-vacuum",
        "image": "photos/p2/dreame_final.jpg",
        "proof": "The maker's own page: 6,000 Pa Vormax suction, 2-in-1 vacuum and mop, 5,200 mAh battery, up to 285 minutes, self-emptying dock with a 4 litre dust bag, Rs 22,999 sold direct by Dreame in India. Dreame publishes no rating on its own store, so this card carries none.",
        "what": "A robot vacuum that also mops, with a base it empties itself into, so the dust you have to touch is a bag you change about once a quarter rather than a bin you tip every day.",
        "does": "It runs a mapped route over hard floors, docks itself, and pushes what it collects into a 4 litre bag in the base, while a pad on a small water tank wipes the same pass. The maker claims 6,000 Pa of suction and up to 285 minutes of running, and it is sold direct by Dreame in India at Rs 22,999.",
        "beat": "What it wins on is the dock at this money: self-emptying is usually a feature of machines that cost twice as much, and the independent test agrees it is the cheapest way into one that also cleans hard floors well. Tom's Guide tested it and came away with a split verdict: excellent on hard floors, and it falters on carpet, where it called the suction low, with mopping that is basic and a water tank you refill by hand because the base only empties dust. What it is not good for: a home with wall-to-wall carpet, a heavy-shedding pet, or anyone who wants the mop to scrub rather than wipe.",
        "checked": "2026-12-29",
-       "evidenceNote": "The price is Dreame's own, on its Indian store, Rs 22,999, and there is no struck-through price on the card because the one the maker prints - Rs 49,998 - is not a price this machine is known to have sold at: when Dreame launched the D10 Plus Gen 2 in India in August 2024 it announced the machine at Rs 39,999, and no source I could find puts it near Rs 49,998 at any point. What the card says instead is the real movement: Rs 39,999 at launch, Rs 22,999 now, direct from the maker. This card cites the maker rather than a marketplace listing and carries no marketplace rating on its face. Everything in the specification is the maker's own claim about its own product: 6,000 Pa, 5,200 mAh, up to 285 minutes, a 4 litre bag the maker says lasts 90 days. None of those has been measured here, and they are attributed to Dreame wherever they appear. The independent evidence is Tom's Guide's tested review, which found it excellent on hard flooring, called the suction low for carpet, described the mopping as basic, measured a runtime of four hours forty-five minutes, and liked the app and the fast mapping; it is the only test of this machine I could find. The other machine this branch was waiting on, ECOVACS's DEEBOT N30, is still blocked on a photograph: the maker's only white-ground frame has a phone pasted over the robot's rim, so it cannot go on a white card. The picture is Croma's 1600 px studio render of this model on a transparent ground, composited onto white; the DREAME wordmark on the machine is the maker's printing and stays."
+       "evidenceNote": "The price is Dreame's own, on its Indian store, Rs 22,999, and there is no struck-through price on the card because the one the maker prints - Rs 49,998 - is not a price this machine is known to have sold at: when Dreame launched the D10 Plus Gen 2 in India in August 2024 it announced the machine at Rs 39,999, and no source I could find puts it near Rs 49,998 at any point. What the card says instead is the real movement: Rs 39,999 at launch, Rs 22,999 now, direct from the maker. This card cites the maker rather than a marketplace listing and carries no marketplace rating on its face. Everything in the specification is the maker's own claim about its own product: 6,000 Pa, 5,200 mAh, up to 285 minutes, a 4 litre bag the maker says lasts 90 days. None of those has been measured here, and they are attributed to Dreame wherever they appear. The independent evidence is Tom's Guide's tested review, which found it excellent on hard flooring, called the suction low for carpet, described the mopping as basic, measured a runtime of four hours forty-five minutes, and liked the app and the fast mapping; it is the only test of this machine I could find. The other machine this branch was waiting on, ECOVACS's DEEBOT N30, is still blocked on a photograph: the maker's only white-ground frame has a phone pasted over the robot's rim, so it cannot go on a white card. The picture is Croma's 1600 px studio render of this model on a transparent ground, composited onto white; the DREAME wordmark on the machine is the maker's printing and stays. Re-read on 29 Dec: the maker's page has moved to /products/d10-plus-gen2-robot-vacuum, the old address now returns a page-not-found, and the price is unchanged at Rs 22,999 against a compare-at Rs 49,998. That compare-at is not used on the card: the launch price reported when this model came out was Rs 39,999, so the maker's own higher figure is not a price this model was sold at, and the card keeps the launch-versus-current reading instead."
       }
      ]
     },
@@ -202,7 +202,7 @@
    "gate": "A dose that cleans a real load, in the machine you actually have.",
    "branches": [
     {
-     "slug": "detergents-front-load",
+     "slug": "front-load",
      "name": "Front-load",
      "gate": "Low-foam for a front loader, with a dose that matches a full drum.",
      "picks": [
@@ -212,7 +212,7 @@
        "price": 250,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 30878,
+       "ratings": 30897,
        "url": "https://www.flipkart.com/surf-excel-matic-front-load-fresh-liquid-detergent/p/itmfcxre7fjb6hff?pid=LDTEUHDNZRFJEGDH",
        "images": [
         "photos/p4/det-front-load.jpg"
@@ -239,7 +239,7 @@
        "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
        "does": "The job a front-load liquid has to do first is stay low-foam. A front loader washes in a fraction of the water a top loader uses, so a high-foam detergent leaves suds in the drum and in the weave, the rinse cannot carry them out, and clothes come back stiff and grey after a few months of that. Matic is built for the machine: the cap dose is small, the lather collapses early in the cycle, and the rinse clears it. It also dissolves in a cold wash, which is where most front-load cycles run in an Indian flat.",
        "beat": "It loses on control and on what is doing the cleaning: the cap is a fixed dose, so a lightly soiled load gets the same detergent as a school uniform, and the formula is scent-led rather than enzyme-led, which shows on stains that have already dried in. Beco Matic Front Load is the plant-based alternative and costs more per wash. Take it if you want a low-foam liquid at a low price per wash that you can rebuy in any shop - the count behind it is the widest of any front-load liquid sold here, which is why it is the safe default rather than a bold pick.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
        "image": "photos/p4/det-front-load.jpg",
        "ratingsNote": "on Flipkart"
@@ -247,7 +247,7 @@
      ]
     },
     {
-     "slug": "detergents-top-load",
+     "slug": "top-load",
      "name": "Top-load",
      "gate": "A formula that rinses clean in a top loader, dosed per load.",
      "picks": [
@@ -257,7 +257,7 @@
        "price": 710,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 36454,
+       "ratings": 36486,
        "url": "https://www.flipkart.com/surf-excel-matic-top-load-fresh-liquid-detergent/p/itmfhu5vdnnbzmsh?pid=LDGH8G23DZYKHNW9",
        "images": [
         "photos/p4/det-top-load.jpg"
@@ -284,7 +284,7 @@
        "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
        "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
        "beat": "Godrej Genteel Matic for top load sits at the same numbers at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
        "image": "photos/p4/det-top-load.jpg",
        "ratingsNote": "on Flipkart"
@@ -313,9 +313,9 @@
      "emptyHead": "Not built yet"
     },
     {
-     "slug": "detergents-bars",
+     "slug": "bars",
      "name": "Bars",
-     "gate": "A bar that cuts grease on a plate without scratching the glaze.",
+     "gate": "A bar that shifts collar grime without shredding the fabric.",
      "picks": [
       {
        "brand": "Tide",
@@ -346,14 +346,12 @@
        "what": "Five 200 gram bars of Tide White, wrapped.",
        "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
        "beat": "It wins on price per wash and on being everywhere: Tide scores as well as the rival at 4.3 and costs less each time, and every kirana keeps it, so you can always rebuy the same bar. Know what a bar cannot do: it does not go in a machine, so this is for hand-washing only. It leaves residue on dark fabrics if it is not rinsed properly, which shows as a dull grey film on blacks and navies. And in hard water it goes soft and wastes away between washes, so it wants a dish that drains rather than a wet soap tray. The rival to know about is Raj Super White at 4.3 from 912 ratings, which is a thinner record than this one.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
        "image": "photos/p4/det-bars.jpg",
        "ratingsNote": "on Flipkart"
       }
-     ],
-     "emptyHead": "No product clears the bar",
-     "empty": "The bar is the cheapest way to wash a dish: Vim's is 4.4 from 8,900 at 60 rupees, and a bar lasts longer per rupee than a bottle of gel. It is the default pick and I have not yet found the bar that beats it on how long it lasts, so the card waits for that comparison."
+     ]
     },
     {
      "slug": "fabric-care",
@@ -393,7 +391,7 @@
      "emptyHead": "No product clears the bar"
     },
     {
-     "slug": "dishwash-bars",
+     "slug": "bars",
      "name": "Bars",
      "gate": "A bar that cuts grease on a plate without scratching the glaze.",
      "empty": "The bar is the cheapest way to wash a dish: Vim's is 4.4 from 8,900 at 60 rupees, and a bar lasts longer per rupee than a bottle of gel. It is the default pick and I have not yet found the bar that beats it on how long it lasts, so the card waits for that comparison.",
@@ -407,10 +405,10 @@
       {
        "brand": "Finish",
        "name": "All in 1 Max Powerball Dishwasher Tablets, 24 tabs",
-       "price": 615,
+       "price": 674,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 1421,
+       "ratings": 1423,
        "url": "https://www.flipkart.com/finish-dishwasher-all-1-max-powerball-dishwashing-detergent/p/itm24f5d488a31b4?pid=DWDFNY4KF7YHUG9R",
        "images": [
         "photos/p4/det-dishwash-finish-powerball-24.jpg"
@@ -441,7 +439,7 @@
        "what": "A 24-tablet pouch of Finish All in 1 Max Powerball: a wrapped tablet with a red gel centre, dropped in whole without unwrapping. It suits a normal Indian kitchen running a dishwasher on hard water - one tablet a load, no separate salt or rinse aid to buy.",
        "does": "The All in 1 part is the point: detergent, rinse aid and salt action in one tablet, so a machine without a full salt setup still rinses clear instead of leaving the white film that hard water leaves on glass. The gel centre is aimed at that film, the tablet dissolves in the main wash rather than needing a pre-rinse cycle, and the pack's own print says no pre-rinsing, which is the habit that saves the most water in a daily load.",
        "beat": "It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, roughly Rs 840 a month at one load a day.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
        "image": "photos/p4/det-dishwash-finish-powerball-24.jpg",
        "ratingsNote": "on Flipkart"
@@ -502,7 +500,7 @@
      "emptyHead": "Waiting on a clean photograph"
     },
     {
-     "slug": "cleaning-tools-gloves",
+     "slug": "gloves",
      "name": "Gloves",
      "gate": "The material with its thickness in mil and the size, and whether they are flock-lined.",
      "empty": "Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.",

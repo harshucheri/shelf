@@ -29,7 +29,7 @@
      "empty": "The fridge is chosen: the Voltas Beko 472 L INOX side-by-side, 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Only the picture is missing, and it is one model code away. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
     {
-     "slug": "refrigerators-convertible",
+     "slug": "convertible",
      "name": "Convertible",
      "gate": "The conversion modes named with the temperature range of each, and the litre figure that holds in every mode.",
      "emptyHead": "Held on a photograph",
@@ -45,7 +45,7 @@
    "gate": "A machine that lifts Indian stains, with a drum and motor that last past the warranty.",
    "branches": [
     {
-     "slug": "washing-machines-front-load",
+     "slug": "front-load",
      "name": "Front load",
      "gate": "Capacity in kg and spin speed printed, with the water and energy per cycle, and a drum warranty in years.",
      "picks": [
@@ -55,7 +55,7 @@
        "price": 42990,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 22826,
+       "ratings": 22870,
        "url": "https://www.flipkart.com/lg-9-kg-5-star-ai-direct-drive-6-motion-inverter-steam-wi-fi-enabled-fully-automatic-front-load-washing-machine-in-built-heater-black/p/itmca7b136b2e120?pid=WMNGPYWTEFA3VFHF",
        "images": [
         "photos/p9/wm-lg-fhp1209z5m.jpg"
@@ -93,7 +93,7 @@
        "image": "photos/p9/wm-lg-fhp1209z5m.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The motor type, the 6 Motion cycles and the ten-year motor warranty are LG's own for this model on lg.com; the card says plainly that the ten years covers the motor and not the machine. The rating is Flipkart's, 4.4 from 22,826.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       },
       {
        "brand": "Bosch",
@@ -101,7 +101,7 @@
        "price": 29390,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 10413,
+       "ratings": 10424,
        "url": "https://www.flipkart.com/bosch-7-kg-steam-fully-automatic-front-load-washing-machine-in-built-heater-silver/p/itm956123c917c10?pid=WMNGSCF5HTDGKRGV",
        "images": [
         "photos/p6/wm-bosch-front.jpg"
@@ -128,7 +128,7 @@
        "what": "A 7 kg front loader with an in-built heater and a steam cycle, in silver. This is the machine for a household that wants clothes washed gently and rinsed properly without pouring a bucket of water at every load, and that can give it a permanent inlet connection and a level floor.",
        "does": "The drum tumbles rather than agitates, so the same wash uses a fraction of the water a top loader needs and puts far less strain on the weave; a shirt washed here lasts longer than the same shirt washed in a top loader. The in-built heater is the part that matters most day to day: it holds a genuinely hot wash, which is what lifts oil and sweat out of cottons and what sanitises towels. Bosch's build is the reason it sits first here - a brushless motor, a quiet spin, and a door and drum assembly that stays true over years rather than months.",
        "beat": "It is the value pick and it loses to the LG above on capacity, on features and on how it looks: 7 kg against 9, no steam refresh worth the name, no app, and a silver box with a knob where the LG has a black glass front and a touch panel. What it wins on is simplicity and money - Rs 29,390 against Rs 42,990, a Bosch drum and door assembly that stays true for years, and no software deciding your cycle. Take it if the loads are simple and the budget is the point.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Model code taken from Bosch's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-bosch-front.jpg",
        "ratingsNote": "on Flipkart"
@@ -136,7 +136,7 @@
      ]
     },
     {
-     "slug": "washing-machines-top-load",
+     "slug": "top-load",
      "name": "Top load",
      "gate": "Capacity in kg, the wash system named (agitator, pulsator, impeller) and a lint filter you can reach.",
      "picks": [
@@ -146,7 +146,7 @@
        "price": 21990,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 98473,
+       "ratings": 98512,
        "url": "https://www.flipkart.com/lg-7-kg-5-star-smart-inverter-technology-turbodrum-diagnosis-soft-closing-door-fully-automatic-top-load-washing-machine-black/p/itma69f01a7f0c0a?pid=WMNH83HJX58HU3CD",
        "images": [
         "photos/p6/wm-lg-top.jpg"
@@ -173,7 +173,7 @@
        "what": "A 7.5 kg fully automatic top loader with LG's inverter motor and TurboDrum, in middle black. This is the machine for a household that wants to drop clothes in from the top, needs no plumbing work to install it, and washes a full family load in one go.",
        "does": "The inverter motor is the part that decides how long the machine lasts and how loud it is, and it is the reason this one sits first: it has no brushes to wear out and it spins up smoothly instead of thumping. TurboDrum moves the water in a stronger current than a plain pulsator, which is what actually shifts mud and grime out of cotton rather than just wetting it. The 7.5 kg drum takes a family's daily load plus a bedsheet, and a top loader lets you add a forgotten sock mid-cycle, which a front loader does not.",
        "beat": "It loses to a front loader on water and on gentleness - a top loader uses several times the water per wash and works the fabric harder, so it is the wrong choice for delicate clothing. Among top loaders, Whirlpool and Samsung machines that clear the same numbers cost about the same; LG wins on the motor and on how far its service reaches. The 98,473 is the count on this TurboDrum listing rather than a per-model figure, and it is the largest in the category. Cost to own is water and power - the inverter motor keeps the power modest, but you will use noticeably more water than a front loader every single wash.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Model code taken from LG's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-lg-top.jpg",
        "ratingsNote": "on Flipkart"
@@ -191,7 +191,7 @@
        "price": 13590,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 51027,
+       "ratings": 51069,
        "url": "https://www.flipkart.com/samsung-7-5-kg-5-star-air-turbo-drying-semi-automatic-top-load-washing-machine-grey-red/p/itm23dd5eeaad69d?pid=WMNGZVGSHK5MWTWZ",
        "images": [
         "photos/p6/wm-samsung-semi.jpg"
@@ -218,7 +218,7 @@
        "what": "A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. This is the machine for a rented flat, a home with no permanent inlet, or a house that loses water pressure - you fill it yourself and it needs nothing but a drain.",
        "does": "Two tubs do two jobs properly: the wash tub soaks and agitates, and the spin tub dries far harder than any top loader's spin, so clothes come out close to line-dry and dry in a fraction of the time in monsoon. Air Turbo pushes air through the spin tub, which is what keeps a heavy load from sitting damp. Because nothing is plumbed in, it works through a water cut, moves house with you, and can be repaired by any local technician.",
        "beat": "It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station sits at the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-samsung-semi.jpg",
        "ratingsNote": "on Flipkart"
@@ -287,14 +287,14 @@
        "price": 49990,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 24861,
+       "ratings": 24865,
        "url": "https://www.flipkart.com/panasonic-2026-model-1-5-ton-5-star-split-inverter-wi-fi-smart-dustbuster-tech-matter-enabled-ai-higher-airflow-4-way-swing-cools-55-deg-c-copper-condenser-8in1-convertible-pm0-1-filter-ac/p/itmc906016840684?pid=ACNHJZN5F8GKZ59X",
        "image": "photos/p3/ac-split-panasonic-1.jpg",
        "proof": "1.5 ton 5 star inverter split, copper condenser, PM0.1 filter, 8-in-1 convertible modes, Wi-Fi and app control, rated to cool at 55 °C ambient",
        "what": "A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.",
        "does": "It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.",
        "beat": "The case for it is running cost and filtration together: a five-week tested review of the 1.5 ton five-star Panasonic convertible measured the highest ISEER in its group at about 5.80 and the lowest running cost of the six units at a settled 24 degrees, and it carries a PM 0.1 filter and nanoe-X, which is the part that matters in Delhi from October to February. What it is not: quick to service. The same review scored after-sales at 5.4 out of 10, with slow installation and repair in some cities, and found cooling slower than the LG at 45 degrees. It also costs more than the Carrier for similar cooling.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 24,861. The tested figures are from The Consumer Review's five-week test of the Panasonic CS/CU-NU18BKY5WX, which scored it 7.4 out of 10: that review is evidence for that model, and the Flipkart listing on this card prints no model code, so this card does not claim the listing is the same machine. The filtration and condenser are as the listing describes them."
       }
@@ -344,7 +344,7 @@
        "does": "It cools a bedroom from a window opening and holds the temperature by slowing the compressor instead of switching it off and on, which is the part you hear at night and see in the bill.",
        "beat": "A window unit is the right answer when the room has a window and nowhere to hang a split, and this is the cheapest 5-star inverter one I could stand behind: ISEER 3.8 on Carrier's own spec sheet, R32 refrigerant, and a stated working range to 52 degrees, which matters in a Delhi summer when the wall behind the unit is in direct sun. It also lists a blue anti-corrosion coating on the coil, which is the thing that rusts first on a window machine. What it is not: quiet. Carrier's own spec gives 56 dB on high and 54 on low, which is loud for a bedroom, and the only filter is a dust filter, with no carbon or electrostatic stage, so it does nothing for smell or smoke. It takes the window, and no independent test of this exact model exists that I could find.",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 1,619, on the listing that names the model CIW19EC5R36F0. Amazon sells the same model at about 33,299 but has only 10 ratings there, so Flipkart is the count worth reading. ISEER, noise, the filter list, R32 and the 52 degree figure are all from Carrier Midea India's own specification page, not from the marketplace. There is no independent test of this model that I could find, and I have not borrowed a score from a different Carrier window model to fill the gap.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "ratingsNote": "on Flipkart"
       }
      ]
@@ -410,7 +410,7 @@
        "price": 7390,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 9706,
+       "ratings": 9710,
        "url": "https://www.flipkart.com/panasonic-20-l-solo-microwave-oven/p/itm44af8460a2306?pid=MRCFTZ8EWHBBPCSC",
        "image": "photos/p8/mw-panasonic-nn-st26jmfdg.jpg",
        "proof": "20 L solo microwave, model NN-ST26JMFDG, 800 W, 51 auto cook menus, vapor clean, child lock, sold in silver",
@@ -418,7 +418,7 @@
        "does": "It reheats, defrosts, warms milk and boils, and the auto cook menus take the guesswork out of dal, rice and sabzi, which is what most kitchens actually use a microwave for.",
        "beat": "The reason to pick this one over the cheaper solos is power and the menu: 800 W against the 700 W of the LG that used to sit here, which is the difference between a plate that is hot at the edges and cold in the middle, and 51 auto cook menus against LG's 45. The vapor-clean cycle is the other part worth having, because the inside of a microwave is the thing nobody wants to scrub. What it is not: a second oven. It cannot grill or bake, 20 litres is tight if you cook for four, and the warranty is one year on the machine with one year on the magnetron, which is the part that fails.",
        "evidenceNote": "The rating is Flipkart's, 4.4 from 9,706, on the listing that names the model. Amazon lists the same model at the same 7,390 with 4.3 from 7,798, and Panasonic's own store prices it at 7,390 as well, so there is no maker-versus-marketplace gap to report. The 800 W, the 51 menus and the one-year warranty are Panasonic's own; the 80 out of 100 score and the placing on bestappliance's microwave index are that index's, and it scores this four points above the LG.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-29",
        "ratingsNote": "on Flipkart"
       }
      ]
@@ -444,7 +444,7 @@
        "price": 9350,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 2754,
+       "ratings": 2755,
        "url": "https://www.flipkart.com/samsung-23-l-ceramic-cavity-keep-warm-grill-microwave-oven/p/itm72b04f1b19524?pid=MRCGAEKADP2QKWDH",
        "images": [
         "photos/p8/mw-samsung-mg23a3515.jpg"
@@ -474,7 +474,7 @@
        "image": "photos/p8/mw-samsung-mg23a3515.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 2,754. The 7.7/10, the four-week test, the single-element grill, the 54 dB and the sticker-versus-listing wattage discrepancy are from The Consumer Review's test, which borrowed the unit from Samsung India and says the brand had no say in the review. The 800 W, the 1,100 W grill, the ceramic enamel cavity and the ten-year cavity warranty are Samsung's own.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },
@@ -489,7 +489,7 @@
        "price": 13990,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 4255,
+       "ratings": 4258,
        "url": "https://www.flipkart.com/lg-28-l-251-health-plus-menu-ghee-12-mins-quartz-heater-convection-microwave-oven/p/itmew8zysndynd86?pid=MRCEW8ZYMU2AMKZX",
        "images": [
         "photos/p7/mw-lg-convection.jpg"
@@ -519,7 +519,7 @@
        "image": "photos/p7/mw-lg-convection.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.4 from 4,255. The 84/100 score, the placing and the comparison with the non-rotisserie 28 L are from bestappliance's microwave index, read today; the capacity and the rotisserie are LG's own for the model.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },
@@ -550,7 +550,7 @@
        "price": 45490,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 5384,
+       "ratings": 5387,
        "url": "https://www.flipkart.com/bosch-sms66gw01i-free-standing-13-place-settings-intensive-kadhai-cleaning-no-pre-rinse-required-dishwasher/p/itmfdzsgahybprgb?pid=DSWFDZSG7MCTU3GY",
        "images": [
         "photos/p8/dw-bosch.jpg"
@@ -588,7 +588,7 @@
        "image": "photos/p8/dw-bosch.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 5,384. The running-cost figure and the service note are from a long-form owner review of the same 13-place Bosch (masalamonk, SMS66GW01I vs SMS66GI01I), and the machine's own spec is Bosch's.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },
@@ -626,7 +626,7 @@
        "price": 17430,
        "store": "Flipkart",
        "rating": 4.5,
-       "ratings": 2023,
+       "ratings": 2024,
        "url": "https://www.flipkart.com/faber-hood-coral-bldc-hc-sc-fl-bk-60-t-1500-cmh-60-cm-auto-clean-chimney/p/itm1df20efa42050?pid=CHYHBA67NSWMXF5Z",
        "images": [
         "photos/p9/chimney-faber-coral.jpg"
@@ -656,7 +656,7 @@
        "image": "photos/p9/chimney-faber-coral.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.5 from 2,023. The 86/100 score and the Elica comparison are from bestappliance's chimney index, read today, and the suction figure is Faber's own for the model.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       },
       {
        "brand": "Faber",
@@ -664,7 +664,7 @@
        "price": 11780,
        "store": "Flipkart",
        "rating": 4.5,
-       "ratings": 7905,
+       "ratings": 7910,
        "url": "https://www.flipkart.com/faber-hood-sydney-hc-sc-fl-60-1200-cmh-cm-curved-glass-touch-gesture-control-autoclean-powerful-suction-filterless-technology-low-noise-auto-clean-chimney/p/itm9a43d7d877920?pid=CHYH28J54HNFQWT4",
        "images": [
         "photos/p9/chimney-faber-sydney.jpg"
@@ -693,7 +693,8 @@
        "beat": "It loses to the Coral BLDC above on running cost and on motor life: the Coral's brushless motor is the more efficient of the two, and it carries a longer motor warranty. What Sydney wins is price - Rs 11,780 against Rs 17,430 - and a simpler filterless body with one cup to empty. An independent review of this 60 cm 1,200 m3/hr model is honest about the limits: it puts noise at 58 to 65 dB, quiet on low and noticeable on high, says it is a chimney for daily Indian cooking rather than heavy frying, and notes that installation is charged on top and that the noise figure varies between sources. Take it if the kitchen is a normal Indian one that fries daily and you want the smoke gone for the least money; take the Coral if the hood runs for hours, the kitchen is open to the rest of the flat, or you want it quiet. Cost to own is electricity, the occasional auto-clean cycle, and nothing else - no filter to buy.",
        "image": "photos/p9/chimney-faber-sydney.jpg",
        "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is Flipkart's, 4.5 from 7,905, on the listing that names the Sydney 60 cm 1,200 m3/hr model. The 58 to 65 dB noise range, the installation charge and the note that published noise figures disagree are from kitchenchimney.in's review of this model. The 1,200 m3/hr, the filterless auto-clean and the touch and gesture controls are Faber's own."
+       "evidenceNote": "The rating is Flipkart's, 4.5 from 7,905, on the listing that names the Sydney 60 cm 1,200 m3/hr model. The 58 to 65 dB noise range, the installation charge and the note that published noise figures disagree are from kitchenchimney.in's review of this model. The 1,200 m3/hr, the filterless auto-clean and the touch and gesture controls are Faber's own.",
+       "checked": "2026-12-29"
       }
      ]
     },
@@ -708,7 +709,7 @@
        "price": 3898,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 25319,
+       "ratings": 25321,
        "url": "https://www.flipkart.com/elica-703-ct-vetro-blk-glass-manual-gas-stove/p/itmf681f9fd1a091?pid=GSTF7HUFF5RCKFFF",
        "images": [
         "photos/p9/hob-elica-703.jpg"
@@ -742,7 +743,7 @@
        "image": "photos/p9/hob-elica-703.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 25,319, on the listing that names the 703 CT VETRO BLK with three burners, so the count is this model's own. The 86 out of 100 and the second-of-twelve placing are bestappliance's gas stove index, which also warns that Amazon pools the Vetro rating across the 2-, 3- and 4-burner models - that pooling is not present on the Flipkart count used here. The brass burners, the burner sizes and the two-year warranty are Elica's own.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },
@@ -787,7 +788,7 @@
        "image": "photos/p9/ind-philips-hd4938.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 17,924. The 86 out of 100, the placing, the 2,100 W draw of about 2.1 units an hour, the one-year warranty and the comparison with the cheaper Philips HD4928 are from bestappliance's induction index. The 2,100 W, the ten Indian presets, the three-hour timer and the 24-hour preset are Philips' own; Philips' own store page for the model showed no price and marked it out of stock when re-read today, so no maker price is quoted here.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       },
       {
        "brand": "Prestige",
@@ -795,7 +796,7 @@
        "price": 2599,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 11492,
+       "ratings": 11503,
        "url": "https://www.flipkart.com/prestige-2000-w-induction-cooktop-touch-panel/p/itm31b4afefdf610?pid=ICTGT3ZYFXJH2QSG",
        "images": [
         "photos/p9/ind-prestige-atlas.jpg"
@@ -825,7 +826,7 @@
        "image": "photos/p9/ind-prestige-atlas.jpg",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.2 from 11,492, on the listing that names the Atlas Touch. No independent test of this model exists in the indexes I use, and I have not borrowed a score from Prestige's PIC models to stand in for one. The 2000 W, the touch panel and the labelled Indian presets are Prestige's own.",
-       "checked": "2026-12-28"
+       "checked": "2026-12-29"
       }
      ]
     },

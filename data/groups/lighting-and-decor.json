@@ -10,23 +10,131 @@
     {
      "slug": "pendants",
      "name": "Pendants",
-     "gate": "Lumens, colour temperature and the shade's dimensions, with the bulb type it takes.",
+     "gate": "The bulb base it takes and whether a bulb is included, or the integrated LED's wattage where the light is built in, with the shade's diameter and the drop it can hang at, and the finish.",
      "empty": "The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407), and the Adwait crystal pendant behind it is 4.2 from 2,289.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/pendant-philips-diffused-1.jpg"
+       ],
+       "image": "photos/p2/pendant-philips-diffused-1.jpg",
+       "specs": [
+        {
+         "k": "Light source",
+         "v": "Integrated 7 W LED"
+        },
+        {
+         "k": "Size",
+         "v": "595 mm long, 56 mm across"
+        },
+        {
+         "k": "Body",
+         "v": "Black aluminium"
+        }
+       ],
+       "brand": "Philips",
+       "name": "Diffused Pendant Light, 595 mm linear",
+       "price": 3139,
+       "store": "Philips",
+       "url": "https://in.shop.lighting.philips.com/products/philips-diffused-pendant-light",
+       "proof": "Philips' own shop: Rs 3,139 for the integrated-LED version, sold direct and in stock. Philips prints a 7 W integrated LED, a 595 mm x 56 mm x 56 mm black aluminium body and a non-dimmable driver. It prints no lumen output and no colour temperature for this fitting, and the store carries no customer rating, so this card carries neither.",
+       "what": "A 595 mm linear pendant with the LED built in, in a black aluminium tube, for hanging over a counter or a table.",
+       "does": "It hangs on its own cable and lights a kitchen counter, a breakfast bar or a dining table with nothing to buy afterwards: the LED sits inside the tube and the diffuser at the end spreads it along the length rather than into one hotspot.",
+       "beat": "What it wins on is being a complete light. There is no bulb to buy, match or replace, one 7 W integrated LED runs it, and the 595 mm body puts light along a counter instead of a pool in the middle of it, in a black aluminium finish that suits a modern kitchen. What it is not good for: anyone who needs to know how bright it is, because Philips prints 7 W and no lumens and no colour temperature for this fitting, so its output is the maker's silence rather than a number; a room where you want to change the colour of the light or swap the lamp when it fades, because the LED is sealed inside the tube and the driver is not dimmable; and a wide table, because the shade is 56 mm across and throws a narrow line, not a wash.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Everything here is Philips' own, read on its Indian shop: Rs 3,139, sold direct and in stock, with the product record printing an integrated 7 W LED, 595 mm x 56 mm x 56 mm, aluminium in black, non-dimmable, made by Signify Innovations India. Two gaps on that record, both stated on the card rather than filled in: it prints no lumens and no colour temperature, so the card gives the wattage and nothing more, and the store runs no review system at all, so there is no customer rating to carry. There is no independent test of this fitting that I could find. The photograph is Philips' own product image on white, the fitting as it ships with its cable and ceiling rose. On the gate: this branch asks for the bulb base and the shade's diameter rather than a lumen figure, because a pendant in this market is a shade with a holder and the bulb is the buyer's. That was checked across four makers before the gate was written that way - Philips' hanging-lights range, Havells' pendant and home-art pages, Wipro's decorative range and Orient's pendant catalogue - and none of them prints lumens for an E27 or E14 pendant. The lumen requirement still stands where it can be met, on the ceiling panels and the surface-mounted lights, which do print it."
+      }
+     ]
     },
     {
      "slug": "chandeliers",
      "name": "Chandeliers",
-     "gate": "Lumens and colour temperature with the drop and diameter, and whether the LEDs can be replaced.",
+     "gate": "Lumens where the maker prints them, or the bulb base and the number of heads where the light comes from bulbs you fit, with the drop and the diameter, and whether the lamps can be replaced.",
      "empty": "Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769).",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/chandelier-philips-magnifiq-1.jpg"
+       ],
+       "image": "photos/p2/chandelier-philips-magnifiq-1.jpg",
+       "specs": [
+        {
+         "k": "Heads",
+         "v": "34 G9 heads, 4 W bulbs included"
+        },
+        {
+         "k": "Output",
+         "v": "11,800 lm, Philips' figure"
+        },
+        {
+         "k": "Size",
+         "v": "1,200 mm x 1,200 mm, drop 1,310-3,100 mm"
+        },
+        {
+         "k": "Weight",
+         "v": "12.49 kg"
+        }
+       ],
+       "brand": "Philips",
+       "name": "Magnifiq 34H Pendant Light",
+       "price": 115624,
+       "store": "Philips",
+       "url": "https://in.shop.lighting.philips.com/products/philips-magnifiq-34h-pendant-light",
+       "proof": "Philips' own shop: Rs 1,15,624 for the 34-head Magnifiq in shiny gold with matte white opal glass, sold direct. Philips prints 11,800 lm for the 34 G9 4 W bulbs it supplies with it, a 1,200 mm x 1,200 mm spread, a drop adjustable from 1,310 mm to 3,100 mm and 12.49 kg. It prints no colour temperature and no CRI for those bulbs, and the store carries no customer rating, so this card carries neither.",
+       "what": "A 34-head chandelier in shiny gold with matte white opal glass, 1.2 m across, for a room with the height to hang it in.",
+       "does": "It fills a double-height living room, a stairwell or a large foyer with 11,800 lumens from 34 small G9 lamps on gold arms, and the drop adjusts from 1,310 mm to 3,100 mm so it can hang down into the void rather than sit against the ceiling.",
+       "beat": "What it wins on is scale with a stated output. At 1,200 mm square it is a piece for a room with height, the drop covers 1.8 m of adjustment, and of the chandeliers Philips sells in India it is the one that prints its lumen figure, 11,800 lm from the 34 bulbs in the box, where the rest state a bulb holder and leave the light to you. What it is not good for: an ordinary 2.7 m flat ceiling, where it hangs in the way; a ceiling that cannot take a 12.49 kg fixing plus its bracket; a room where the colour of the light matters, because no colour temperature or CRI is printed for the G9 bulbs; and a dimmer circuit, because nothing on the page promises dimming.",
+       "checked": "2026-12-29",
+       "evidenceNote": "All of it is Philips' own, read on its Indian shop: Rs 1,15,624, sold direct, with the product record printing 34 heads, 34 x 4 W G9 bulbs included, 11,800 lm, 1,200 mm x 1,200 mm, a drop of 1,310 mm to 3,100 mm, 12.49 kg, made by Signify Innovations India. The 11,800 lm is Philips' own figure for the bulbs it supplies, quoted as the maker's number and not as a measurement; no colour temperature or CRI is printed beside it, so the card does not claim one. The store runs no review system, so there is no customer rating and the card carries none. There is no independent test of this fitting that I could find. The photograph is Philips' own product image on white, the chandelier as it ships, ceiling rose included. On the gate: this branch asks for lumens where the maker prints them and the bulb base and head count where the light comes from bulbs you fit, because a chandelier in this market is usually a frame of E14 or E27 holders with no lamp in the box. Checked across Philips' chandelier range, Havells' home-art pages, Wipro's decorative range and Orient's pendant catalogue before the gate was written that way. Where a maker does print a lumen figure - as Philips does here - the card carries it as the maker's own."
+      }
+     ]
     },
     {
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
-     "gate": "Lumens and colour temperature printed, with the cut-out size and the driver's warranty.",
+     "gate": "Lumens and colour temperature printed, with the cut-out size and the driver's warranty. A panel is what you fit into a false ceiling; a surface-mounted light is what you fit where there is none - see the branch beside this one.",
      "empty": "The maker's own page is the better source here, and it is where this branch should be judged. Havells sells the LED Trim NXT 10 W round panel at 4000 K direct: 950 lumens from 10 W, 220-240 V, a two-year warranty, non-dimmable, Rs 311 against an MRP of 729, and no reviews on its own page at all - Havells prints \"be the first to review\" under the price. The marketplace panels the branch was judged on before are MVL's 10 W at 4.1 from 2,440 ratings and Orient's 12 W at 4.1 from 2,152, neither of which is a record that settles a lighting decision. What holds this branch is the photograph: Havells' page does not expose a usable product image to a reader, and the marketplace frames are claim graphics. It also needs one more check before a card: a 10 W panel at 950 lumens is a bathroom, corridor or kitchen-task light, not a room light, so the larger panels in the same range have to be read the same way on Havells' page and the lumens put in the title.",
      "emptyHead": "Held on a photograph"
+    },
+    {
+     "slug": "surface-mounted",
+     "name": "Surface mounted",
+     "gate": "A light that screws flat to the ceiling and states its lumens, its colour temperature and its depth, for a room with no false ceiling to recess into.",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/surface-light-philips-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wattage",
+         "v": "18 W"
+        },
+        {
+         "k": "Output",
+         "v": "1,800 lm, printed on the pack"
+        },
+        {
+         "k": "Size",
+         "v": "20 cm across, 2.9 cm deep"
+        }
+       ],
+       "brand": "Philips",
+       "name": "Full Glow LED Surface Light 18 W round, 20 cm",
+       "price": 1055,
+       "store": "Philips",
+       "url": "https://in.shop.lighting.philips.com/products/philips-full-glow-led-surface-light-copy?variant=45610672423102",
+       "image": "photos/p2/surface-light-philips-1.jpg",
+       "proof": "Philips' own shop: 18 W round in warm white at Rs 1,055, the pack printing 1,800 lm and a two-year warranty, the maker's page printing 100 lm/W efficacy, CRI 80, a 15,000-hour life and 20 cm across by 2.9 cm deep. Philips publishes no customer rating on that store, so this card carries none.",
+       "what": "A surface-mounted ceiling light, 20 cm across and under three centimetres deep, that screws flat to the ceiling where there is no false ceiling to recess a panel into.",
+       "does": "It lights a kitchen, a corridor, a bathroom or a balcony at 1,800 lumens from 18 W, in warm white, neutral or cool day light, and because it sits on the surface rather than inside a cavity it needs no cut-out and no false ceiling to hold it.",
+       "beat": "What it wins on is the fit: a recessed panel needs a false ceiling and a hole cut to size, and this screws to whatever ceiling the flat already has, at 2.9 cm deep it barely shows, and the rimless face gives the even wash a panel gives without the carpentry. The maker's numbers are the maker's: 1,800 lm printed on the pack, 100 lm/W, CRI 80, 15,000 hours, two-year warranty. What it is not good for: a room where you want the light to disappear into the ceiling, because it does not; a dimmable circuit, because this one is not dimmable; and anyone who needs more than about 1,800 lumens from a single fitting should be looking at two of these rather than one bigger unit.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Everything here is Philips' own, read on its Indian shop and its product page: Rs 1,055 for the 18 W round in warm white, sold direct and in stock, with the pack printing 18 W, 1,800 lm and a two-year warranty, and the product page printing 100 lm/W efficacy, CRI 80, a 15,000-hour life, 2.9 cm depth and a 20 cm face. One warning about that page: its own lumen field prints 0, which is a broken field rather than a zero-output lamp, so the 1,800 lm on this card is the figure printed on the pack and not a multiplication of wattage by efficacy. Philips publishes no customer rating on its shop, so the card carries none and says so. There is no independent test of this fitting that I could find. The photograph is Philips' own pack shot of the 18 W unit on white, box and lamp together, which is the pack that arrives."
+      }
+     ]
     },
     {
      "slug": "track-lights",
@@ -36,7 +144,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. A pendant is a shade on a length of flex over a table; a panel or a track light is a fixed run of light for a whole room. The choice is which of those the room needs, and what the ceiling fitting is rated to carry."
+   "blurb": "Ceiling lights, by the lumens they put out and the colour they put them out at, because a fitting that is the wrong size for the room is the wrong fitting however it looks."
   },
   {
    "slug": "lamps",
@@ -47,9 +155,44 @@
     {
      "slug": "table-lamps",
      "name": "Table lamps",
-     "gate": "Lumens, colour temperature and the bulb base, with the shade's height and a switch you can find in the dark.",
-     "empty": "Nothing here has earned a place yet as a table lamp. The lamps that sell are 4.1 from 12,548 (a crystal night light at Rs 183) and Crompton's Deskmate at 4.1 from 6,387; the 4.4 from 68,001 is a gooseneck study lamp, answered in that branch.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The bulb base it takes and whether a bulb is included, or the integrated LED's wattage where the light is built in, with the lamp's height, its dimming steps, and whether it runs on a battery.",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/table-lamp-havells-moderna-1.jpg"
+       ],
+       "image": "photos/p2/table-lamp-havells-moderna-1.jpg",
+       "specs": [
+        {
+         "k": "Light source",
+         "v": "6 W integrated LED, CCT tunable"
+        },
+        {
+         "k": "Battery",
+         "v": "2,200 mAh, up to 5 hours at full brightness"
+        },
+        {
+         "k": "Size",
+         "v": "302 mm tall, 176 x 134 mm base"
+        },
+        {
+         "k": "Dimming",
+         "v": "Three steps, per Havells' description"
+        }
+       ],
+       "brand": "Havells",
+       "name": "LTS Moderna Plus 3 IN 1 Rechargeable Table Lamp, 6 W",
+       "price": 1110,
+       "store": "Havells",
+       "url": "https://havells.com/lighting/portable-lighting/lts-moderna-plus-3-in-1-lhexbzpncn1r006.html",
+       "proof": "Havells' own site: Rs 1,110 against an MRP of Rs 1,999, in stock. Havells prints 6 W of integrated LED, a tunable colour temperature, three dimming steps, a 2,200 mAh Li-ion battery with up to five hours at full brightness, CRI 80 or better, an integrated torch sensor, USB-C charging, 302 mm tall on a 176 x 134 mm base, and a six-month warranty. It prints no lumen output, and its own page carries no customer review, so this card carries neither.",
+       "what": "A rechargeable table lamp on a flexible neck, 302 mm tall, that runs for five hours off its own battery and changes colour temperature.",
+       "does": "It sits on a bedside table or a study desk and keeps working when the power goes, dims in three steps, moves between warm and cool white, and turns into a torch off the same battery.",
+       "beat": "What it wins on is the power cut. A 2,200 mAh battery with up to five hours at full brightness for Rs 1,110 is the thing a bedside lamp in this city actually has to do, and the tunable white plus three dimming steps let the same lamp read at night and work in the day. What it is not good for: a room where you need to know how much light you are getting, because Havells prints 6 W and no lumens and no beam angle, so the brightness is unstated; a lamp you plan to keep, because the warranty is six months on a thing that will be charged every day; a bulb you can replace, because the LED is sealed into the head; and anything that needs a switch you can find in the dark, because the touch control sits on the base. One thing to check before you buy: Havells lists three dimming steps in its key features and prints \"Non Dimmable\" in the specification table on the same page, so if dimming is the reason you are choosing this lamp, confirm it with the seller first.",
+       "checked": "2026-12-29",
+       "evidenceNote": "All of it is Havells' own, read on havells.com: Rs 1,110 special price against an MRP of Rs 1,999, in stock, 6 W LED, CCT tunable, CRI 80 or better, 2,200 mAh Li-ion, up to five hours at full brightness, a torch sensor, micro-USB charging, 302 mm x 176 mm x 134 mm, six-month warranty, made by Havells India. Havells' page does not agree with itself and the card puts that in front of the buyer rather than resolving it: the key features promise a 2,000 mAh battery and three-step dimming, the specification table prints 2,200 mAh and \"Non Dimmable\". The battery figure on the card is the specification table's, because a capacity belongs in a specification field and feature copy is where it gets rounded; the dimming claim is stated with the conflict beside it, because a card that asserts dimming and is wrong costs the reader a return. Havells prints no lumens for this lamp, and its page has no customer review, so there is neither a lumen figure nor a rating to carry. There is no independent test. The photograph is Havells' own product image on white, the lamp with its base and the wordmark on it. On the gate: this branch asks for the bulb base or the integrated wattage rather than a lumen figure because table lamps in this market do not print one - checked on Philips' own table and desk lamp range, Havells' portable lighting pages and Wipro's table lamp range, and none of them states lumens for a table lamp. The lumen requirement stays on the fixed ceiling lights, which do print it."
+      }
+     ]
     },
     {
      "slug": "floor-lamps",
@@ -61,9 +204,47 @@
     {
      "slug": "lamps-study-lamps",
      "name": "Study lamps",
-     "gate": "Lumens at the desk with a CRI above 90, a flicker-free driver, and an arm that holds its angle.",
-     "emptyHead": "No product clears the bar",
-     "empty": "The desk lamp that was here, Philips' 61013 at Rs 949, has come off: it is a fixed 6500 K cool white light with no dimmer and no USB, which is the answer a desk lamp gave twenty years ago. The job now is light you can dim and warm as the evening goes on. Two things stand in the way of carding that. Xiaomi's Mi Smart Desk Lamp 1S is the right object at Rs 2,999 but carries only 345 ratings, too few to stand behind. The unbranded touch lamps that sell in volume - 4.2 from 9,509 at Rs 398 - are a different problem: the only photograph published for the one worth a look is a bedroom scene marked AI assisted, so there is nothing honest to show, and a Rs 398 lamp with no brand on it is not something to recommend on a rating alone. Nothing here has earned a place yet."
+     "gate": "The stated wattage and, where the maker prints them, the lumens and the colour rendering, with the colour temperatures it offers, its dimming steps, whether it runs on a battery and for how long the maker claims, and how the head adjusts.",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/study-lamp-wipro-aries-1.jpg"
+       ],
+       "image": "photos/p2/study-lamp-wipro-aries-1.jpg",
+       "specs": [
+        {
+         "k": "Light source",
+         "v": "6 W LED, glare-free head"
+        },
+        {
+         "k": "Battery",
+         "v": "1,200 mAh, up to 5 hours claimed"
+        },
+        {
+         "k": "Size",
+         "v": "36.3 cm tall, 11 cm base"
+        },
+        {
+         "k": "Dimming",
+         "v": "Three steps, touch control"
+        }
+       ],
+       "brand": "Wipro",
+       "name": "Aries 6W Rechargeable LED Table Lamp",
+       "price": 860,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/wipro-aries-6w-rechargeable-led-3-grade-dimming-touch-control-upto-5-hrs-backup-table-lamp/p/itm16df7f5cdfc4f?pid=TLPGN5MHNEBYWYCN",
+       "rating": 4.3,
+       "ratings": 5683,
+       "ratingsNote": "sold by SuperComNet, with brightness rated 4.4 by those buyers",
+       "proof": "Flipkart, read on 29 Dec: Rs 860 against an MRP of Rs 1,399, sold by SuperComNet, 4.3 from 5,683 ratings with brightness rated 4.4 by the same buyers. Wipro prints 6 W of LED, a 1,200 mAh battery, up to five hours of backup, three dimming steps, a glare-free head, touch control, ABS body and a 36.3 cm height. Neither Wipro nor the listing prints a lumen output or a CRI for this lamp, so the card states none.",
+       "what": "A rechargeable LED desk lamp on a flexible neck, 36.3 cm tall, with three brightness steps and a touch control on the base.",
+       "does": "It lights a study table for three hours at a stretch on its own battery, dims in three steps, and folds down to the desk when the work is done, so it keeps working through a power cut and does not need a socket beside the books.",
+       "beat": "What it wins on is being the rechargeable desk lamp with a record behind it: 4.3 from 5,683 ratings, brightness rated 4.4 by the people who own it, three dimming steps and a glare-free head at Rs 860 from Wipro rather than from a name made up for the listing. What it is not good for: a long evening of study, because Wipro claims five hours of backup and the reviews under the listing report about two and a half at full brightness; anyone who needs to know the light output in lumens or the colour rendering, because neither Wipro nor Flipkart prints either, and the brightness figure above is the buyers' rating rather than a measurement; a desk you share, because the body is light ABS and the reviewers say so; and a socket-free desk lamp with a replaceable battery, because this one is sealed in.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Two sources, both read on 29 Dec. Flipkart's listing carries the price, Rs 860 against an MRP of Rs 1,399, the seller SuperComNet, 4.3 from 5,683 ratings, the sub-ratings (adjustability 4.4, brightness 4.4, design 4.4, build quality 4.2, energy efficiency 4.2), a six-month warranty and seven-day replacement; the specification tab prints 6 W, LED, rechargeable, 1,200 mAh, up to five hours, three-step dimming, glare-free, ABS, 36.3 cm tall and 11 cm wide. The reviews underneath it are the independent half and they include the negative the card repeats: several buyers put the real backup at about two and a half hours against the five claimed, and one calls the plastic light. No lumen figure and no CRI exist for this lamp in either source, which is the reason the card carries the buyers' brightness rating instead of a measured output. The photograph is Flipkart's transparent product image of the retail box and the lamp together, composited on white, so it is the pack that arrives rather than a promotional render. On the gate: this branch asks for the stated wattage and the colour temperatures rather than a lumen figure, because no maker checked prints lumens or CRI for a desk lamp - Philips' EyeComfort desk lamp prints 5 W and nothing else, Havells' portable lamps print wattage and CRI 80 with no lumens, Wipro's own page prints no output figure, and Flipkart's specification field for the whole study-lamp shelf is power requirement, not luminous flux. Where a maker does print lumens, the card carries it as the maker's claim."
+      }
+     ]
     },
     {
      "slug": "lamps-monitor-light-bars",
@@ -73,7 +254,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, one answered. The study lamp carries a pick; the floor lamp is waiting on a frame that is not a printed board."
+   "blurb": "Lamps for a corner, a desk or a screen, by the light they throw where you need it and the switch you can find in the dark."
   },
   {
    "slug": "smart-lighting",
@@ -103,7 +284,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "3 branches, none answered yet. The choice is between a bulb that talks to a phone and a strip that is a decorative string in a photograph that looks like a light fitting. They are sold in the same aisle and the difference is not visible in the picture."
+   "blurb": "Bulbs, strips and panels that answer to an app, by whether they keep working when the internet does not."
   },
   {
    "slug": "mirrors",
@@ -140,7 +321,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "4 branches, none answered yet. Wall mirrors here are stickers, and the full-length mirror in the branch has 997 ratings."
+   "blurb": "Mirrors by the glass and the mounting, because a mirror that distorts or a fitting that lets go is worse than a bare wall."
   },
   {
    "slug": "wall-art-and-frames",
@@ -149,14 +330,14 @@
    "gate": "Something worth looking at, framed so it stays flat.",
    "branches": [
     {
-     "slug": "wall-art-and-frames",
+     "slug": "wall-art",
      "name": "Wall art and frames",
      "gate": "The print size in inches, the paper or canvas named, and a frame with glass or acrylic stated.",
      "emptyHead": "Not built yet",
      "empty": "Sizing is where most walls go wrong. A single frame wants to be about two thirds the width of the furniture under it, hung so its centre sits at eye level, roughly 145 to 155 cm off the floor. A gallery wall gets laid out on the floor first, 5 to 8 cm between frames, before anything goes on a nail. Print quality shows at size: a 3,000 px image is sharp at A3 and soft at A1, so ask for the pixel size before ordering a canvas. A mount makes a cheap print look considered, and glass over a canvas is a waste of money."
     }
    ],
-   "blurb": "4 branches, none answered yet."
+   "blurb": "What goes on the wall, by the size that suits the wall and the frame that stays flat."
   },
   {
    "slug": "rugs-and-carpets",
@@ -186,7 +367,7 @@
      "emptyHead": "No product clears the bar"
     }
    ],
-   "blurb": "Rugs are a real decision - size, pile and what the room is used for. Doormats are not: coir outside for scraping mud, a washable microfibre inside, and a width that fits two feet side by side."
+   "blurb": "Rugs and dhurries by the pile, the material and the size in feet, because a rug that sheds or slides is a rug you roll up."
   },
   {
    "slug": "curtains-and-blinds",
@@ -230,7 +411,7 @@
       {
        "brand": "SwitchBot",
        "name": "Curtain 3 Rod, retrofit motor for existing curtain rods",
-       "price": 10620,
+       "price": 16815,
        "store": "Architech Labs",
        "url": "https://architechlabs.in/products/switchbot-curtain-3-rod",
        "images": [
@@ -259,12 +440,12 @@
          "v": "SwitchBot Hub for remote, Hub 2 for Matter"
         }
        ],
-       "proof": "Retrofit motor that clamps onto a rod you already have, up to 15 kg of curtain, rechargeable with an optional solar panel, Rs 9,000 plus 18% GST at checkout",
+       "proof": "Retrofit motor that clamps onto a rod you already have, up to 15 kg of curtain, rechargeable with an optional solar panel, Rs 14,250 plus 18% GST at checkout, which is Rs 16,815",
        "what": "A motor that clamps onto the curtain rod you already have and pulls the curtain along it. Two of them meet in the middle for a centre-opening pair, and it runs off its own rechargeable battery, so there is no wire to the window.",
        "does": "It solves the problem without a renovation: no new track, no electrician, no channel cut into the ceiling. The QuietDrift mode moves the curtain slowly and quietly enough to wake you with light instead of noise, and a gentle pull on the fabric starts it, which is the feature that makes it usable by someone who has not opened the app. With a SwitchBot Hub it joins Alexa, Google and Siri; with Hub 2 specifically it joins Matter, so it can sit inside Apple Home or Home Assistant alongside everything else.",
-       "beat": "Nothing on the market reads a hand gesture at the window. On Aqara's motor the hand gestures are the Apple Watch's - clench a fist or double tap - and the Watch fires an Apple Home scene; a presence sensor detects a person in the room, not a wave; and SwitchBot's Touch & Go is a tug on the fabric. What this one gives you instead is the cheapest way into a curtain that opens itself, with two catches printed rather than buried: the hub is a separate purchase, and Matter needs Hub 2 specifically, not any SwitchBot hub. It is also a rod motor for up to 15 kg - a heavy lined curtain or a long span wants the rail version or a mains motor.",
+       "beat": "Nothing on the market reads a hand gesture at the window. On Aqara's motor the hand gestures are the Apple Watch's - clench a fist or double tap - and the Watch fires an Apple Home scene; a presence sensor detects a person in the room, not a wave; and SwitchBot's Touch & Go is a tug on the fabric. What this one gives you instead is the least invasive way into a curtain that opens itself, with two catches printed rather than buried: the hub is a separate purchase, and Matter needs Hub 2 specifically, not any SwitchBot hub. It is also a rod motor for up to 15 kg - a heavy lined curtain or a long span wants the rail version or a mains motor.",
        "checked": "2026-12-29",
-       "evidenceNote": "What is in it, from SwitchBot's own product page and its Indian seller's listing: the rod version retrofits compatible curtain rods, carries up to 15 kg of curtain, runs on a rechargeable battery with Solar Panel 3 sold separately, connects over Bluetooth 5.0, and gives app control, schedules, QuietDrift and Touch & Go; remote and voice control need a compatible SwitchBot Hub and Matter needs Hub 2. The price is the Indian listing's at Architech Labs, Rs 9,000 plus 18% GST calculated at checkout, which is Rs 10,620, read today and pinned to that product page; it is the only Indian listing I found that both stocks the rod version and publishes a price. The brand is SwitchBot, the Shenzhen smart-home maker whose business is retrofit devices that avoid rewiring. On independent evidence: no lab test of this model that I could find. The review widget on SwitchBot's own European store prints 4.64 out of 5 from 132 reviews, pooled across the rail, rod and accessory versions sold on that one page, which the card shows as 4.6 from 132; the US storefront prints a different count for the same product, and the Indian seller who carries the price publishes no ratings at all, which is why the rating line names the store it came from rather than implying it belongs to the listing being bought from. The field at this money: Aqara's C100 is the better motor on paper - mains power, Matter over Thread without any vendor hub, 1.2 N-m - but it cannot be bought in India today at a published price, and Beakn's motor is stronger still at 100 kg with a five-year warranty but has no installer in Delhi. Both are described in the branch note rather than carded. Conclusion: it wins on being the one motor you can buy in India today, on the rod you already own, without an electrician, and it is not good for heavy curtains, for anyone unwilling to buy a hub, or for anyone expecting to wave at it.",
+       "evidenceNote": "What is in it, from SwitchBot's own product page and its Indian seller's listing: the rod version retrofits compatible curtain rods, carries up to 15 kg of curtain, runs on a rechargeable battery with Solar Panel 3 sold separately, connects over Bluetooth 5.0, and gives app control, schedules, QuietDrift and Touch & Go; remote and voice control need a compatible SwitchBot Hub and Matter needs Hub 2. The price is the Indian listing's at Architech Labs, read on 29 Dec: the page prints Rs 14,250 online plus 18% GST calculated at checkout, which is Rs 16,815, and it was Rs 9,000 plus GST when this card was first written, so the base price has risen by more than half; it is the only Indian listing I found that both stocks the rod version and publishes a price, and the page shows stock. The brand is SwitchBot, the Shenzhen smart-home maker whose business is retrofit devices that avoid rewiring. On independent evidence: no lab test of this model that I could find. The review widget on SwitchBot's own European store prints 4.64 out of 5 from 132 reviews, pooled across the rail, rod and accessory versions sold on that one page, which the card shows as 4.6 from 132; the US storefront prints a different count for the same product, and the Indian seller who carries the price publishes no ratings at all, which is why the rating line names the store it came from rather than implying it belongs to the listing being bought from. The field at this money: Aqara's C100 is the better motor on paper - mains power, Matter over Thread without any vendor hub, 1.2 N-m - but it cannot be bought in India today at a published price, and Beakn's motor is stronger still at 100 kg with a five-year warranty but has no installer in Delhi. Both are described in the branch note rather than carded. Conclusion: it wins on being the one motor you can buy in India today, on the rod you already own, without an electrician, and it is not good for heavy curtains, for anyone unwilling to buy a hub, or for anyone expecting to wave at it.",
        "rating": 4.6,
        "ratings": 132,
        "ratingsNote": "on SwitchBot's own European store, across the versions sold there"
@@ -273,7 +454,7 @@
      "gate": "The motor's protocol and whether it runs without a hub, with the width it can carry and how it is powered."
     }
    ],
-   "blurb": "4 branches, none answered yet."
+   "blurb": "Curtains and blinds by how much light they stop and how they hang, in the size the window actually is."
   },
   {
    "slug": "fragrance-for-the-home",
@@ -289,7 +470,7 @@
      "empty": "What lasts and what does not. A candle burns for the hours on its label only if the wax is soy or a soy blend and the wick is trimmed to about 5 mm before each burn; a cheap paraffin candle smells of soot once it is half down. Reed diffusers run two to three months and are the safest thing to leave out in a room. Incense and room sprays are the ones that read synthetic, because they hit hard for a minute and then vanish. Anything with an open flame goes on something that will not burn, away from a curtain, and never stays lit in a room nobody is in."
     }
    ],
-   "blurb": "4 branches, none answered yet."
+   "blurb": "Scent for a room, by how long it lasts and what it actually smells of."
   }
  ]
 }

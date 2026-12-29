@@ -114,3 +114,6 @@ A category blurb says what the category is for and what a buyer is choosing betw
 
 ## The cheapest maker-image route: append .json (29 Dec, catalogue lane)
 Appending `.json` to a Shopify product URL returns the full product record with every image at full resolution, named per variant - fourteen images on one Philips light, one per wattage. One plain fetch, no browser, no lease. Use it before any stockist route.
+
+## Refresh scripts key by URL, never by branch plus store
+A refresh keyed by file plus branch plus store collapses two picks that share a branch and a store - the two front-load washers, the two chimneys, the two induction hobs, the two purifiers, the two geysers - and writes one pick's numbers onto its neighbour. Key every row by its URL and re-derive from there. (Catalogue lane, 29 Dec 2026, caught on its own alignment check.)
