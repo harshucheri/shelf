@@ -264,7 +264,52 @@
      "name": "Bakeware",
      "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.",
      "empty": "Re-read on 29 Dec 2026 including the structured record, and the temperature this branch said nobody prints is printed. Femora's own store sells a borosilicate glass loaf pan, 1800 ml, 30 x 12 x 7 cm, described as oven safe up to 300 degrees C, microwave, freezer and dishwasher safe, with a one-year replacement warranty, at Rs 418 for one and Rs 790 for two - and its carbon steel loaf pan states 232 C. So the gate is answerable at Femora on the glass type and the temperature together. What is missing is owners: Femora's own page carries no rating count at all, and the marketplace listings for the same pan are a different capacity - a 1 L loaf pan on Bigbasket, a 1000 + 1600 ml dish set on Flipkart - so neither count belongs to this SKU. What would fill the branch: a rating count on this exact pan, or another maker that prints the glass type and the temperature and has one.",
-     "emptyHead": "The figure is printed at one maker; the owners are not"
+     "emptyHead": "The figure is printed at one maker; the owners are not",
+     "picks": [
+      {
+       "brand": "Femora",
+       "name": "Borosilicate glass loaf pan, 1800 ml",
+       "price": 418,
+       "store": "femora.in",
+       "url": "https://femora.in/products/borosilicate-glass-baking-loaf-pan-microwave-safe-1800-ml-set-of-2",
+       "image": "photos/p6/bakeware-femora-loaf-pan-1.jpg",
+       "images": [
+        "photos/p6/bakeware-femora-loaf-pan-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Borosilicate glass, BPA free"
+        },
+        {
+         "k": "Oven",
+         "v": "Stated oven safe to 300 C"
+        },
+        {
+         "k": "Capacity",
+         "v": "1800 ml"
+        },
+        {
+         "k": "Care",
+         "v": "Dishwasher, microwave and freezer safe"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year, replacement against manufacturing defect"
+        },
+        {
+         "k": "Size",
+         "v": "Not quoted: the listing prints two figures that disagree, 30 x 12 x 7 cm in the description and 27 x 14 x 7 cm in its own drawing"
+        }
+       ],
+       "proof": "The glass type, the 300 C oven rating, the 1800 ml capacity, the dishwasher and freezer claims and the one-year replacement warranty are printed on Femora's own store record on 29 Dec 2026, at Rs 418 for one pan and Rs 790 for two. No owner count is claimed for this exact pan: Femora's page carries no reviews at all, and the marketplace listings under the Femora name are a different capacity - a 1 L loaf pan on Bigbasket, a 1000 + 1600 ml dish set on Flipkart - so no count there belongs to this SKU.",
+       "what": "A borosilicate glass loaf pan for a banana bread, a meatloaf or a small bake, at Rs 418.",
+       "does": "Borosilicate is the right glass for an oven: it takes the heat shock of a cold batter in a hot oven, and 300 C is well above what a home oven reaches, so the pan is not the limit in a bake. It is also the pan you can serve from and put in the dishwasher, which a non-stick tin is not.",
+       "beat": "The listing disagrees with itself on size - 30 x 12 x 7 cm in the description, 27 x 14 x 7 cm in its own dimension drawing - so measure the oven shelf before you buy. And it is glass: no grill, no stovetop, and no drop.",
+       "checked": "2026-12-29",
+       "ratingsNote": "no owner count claimed - Femora's page carries none, and the marketplace listings are a different capacity"
+      }
+     ]
     }
    ],
    "blurb": "Kadhais, pressure cookers and bakeware, by the metal and the base, because that is what decides how a pan heats and how long it lasts."
