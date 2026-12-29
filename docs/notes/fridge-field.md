@@ -101,3 +101,13 @@ Mitsubishi either a range page or a recorded line saying the maker does not sell
 **The shape of the field is already visible:** the LG is the dearest at Rs 1,90,990 and the only one with a maker-printed running cost; the Bosch is the cheapest at
 Rs 1,29,420 on its own maker page; the Hitachi sits between at Rs 1,52,900. Price alone decides nothing here - the LG has to earn a Rs 60,000 gap on running cost, build and
 finish, and the Bosch has to be shown to be weaker on something other than price before it loses.
+
+### Hitachi R-W720FPND1X, read 30 Dec
+
+638 L, glass black ("Big French Deluxe"), Rs 1,52,900 at Reliance Digital. From the listing: inverter control, dual fan cooling with independent freezer and fridge circuits,
+automatic ice maker, tempered glass shelves rated 100 kg each, R600a refrigerant, mould-proof door gasket, one-year manufacturer warranty. **Not stated:** the star rating, the
+annual units, the freezer/fridge split, and the compressor warranty - so it cannot be compared on this branch's axis yet, and it is the one model where the finish (glass black)
+is the kind of panel the owner has already objected to on a fridge.
+
+Bosch KAN92VI35I's page renders its specification table in JavaScript, so its capacity, star and units need the browser rather than a fetch. That is the next browser pass, with
+Samsung's pincode-gated price.
