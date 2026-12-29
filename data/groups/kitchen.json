@@ -379,7 +379,43 @@
      "slug": "glass-containers",
      "name": "Glass containers",
      "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
-     "empty": "Borosil's lidded containers are the candidates, with a real buyer record behind them. The unbranded six-packs that dominate the search are cheaper and rate well but publish nothing about the glass they are made of. The card goes up when I have the maker's borosilicate claim and a lid that is stated as sealing rather than airtight in a title."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/containers-borosil-klip.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Glass",
+         "v": "100% borosilicate, colour-tinted"
+        },
+        {
+         "k": "Pack",
+         "v": "3 containers, 400 ml each"
+        },
+        {
+         "k": "Lids",
+         "v": "Leak-proof, airtight clip lids, BPA-free"
+        },
+        {
+         "k": "Heat",
+         "v": "Microwave safe without the lid; dishwasher safe"
+        }
+       ],
+       "brand": "Borosil",
+       "name": "Colors Kube Blue Round Klip n Store set, 3 x 400 ml",
+       "price": 1136,
+       "store": "Borosil",
+       "url": "https://myborosil.com/products/colors-kube-blue-round-klip-n-store-set-2",
+       "image": "photos/p3/containers-borosil-klip.jpg",
+       "proof": "Rs 1,136 for the pack of three 400 ml containers on Borosil's own store, read 29 Dec 2026; the page states 100% borosilicate glass, microwave safe without the lid, leak-proof airtight lids and dishwasher safe. The store prints one 3.9 from 51 reviews across its container sets rather than a count for this set, so no per-product rating is claimed here",
+       "what": "Three 400 ml glass containers with clip-on lids, in a tinted blue that is colour in the glass rather than a print, sized for a lunch portion or last night's dal.",
+       "does": "It takes a microwave, a fridge and a dishwasher without clouding, staining or holding the smell of what was in it, which is the whole reason to own glass instead of plastic. The clip lids seal hard enough to carry a curry in a bag upright, and the tint hides a little of what a clear box shows at the office fridge.",
+       "beat": "Where it loses: glass is heavy, so three of these weigh more in a bag than the same volume in plastic, and the lids must come off before the microwave, which is one more thing to remember at lunch. At about Rs 379 a container it costs three times a plastic box of the same size. The maker's store shows one average across its whole container range rather than a score for this set, so how owners rate this exact pack is not something I can tell you. Suits a kitchen that already cooks extra and wants to reheat in the same vessel it stored in.",
+       "checked": "2026-12-29",
+       "evidenceNote": "No per-product buyer count: Borosil's store prints the same 3.9 from 51 reviews on every container set page, so it is a shop-wide average rather than this set's own. The lead frame is the maker's white-ground shot of the three containers stacked; the styled table shot on the same page was left out."
+      }
+     ]
     },
     {
      "slug": "lunch-boxes",
