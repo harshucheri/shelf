@@ -345,6 +345,18 @@
       </div>`;
   }
 
+  /* The field a pick was chosen from. A pick with no visible field behind it is a
+     casual pick, so every carded branch states how many candidates were recorded
+     here, and says plainly when that is the shelf's own record rather than an
+     enumeration of the market. */
+  function fieldLine(b, pl) {
+    const rejects = (b.more || []).length;
+    const cards = pl.length;
+    const total = cards + rejects;
+    const note = b.fieldNote || 'the candidates recorded on this shelf, not yet an enumeration of the market';
+    return `<p class="field-line"><strong>${total}</strong> candidate${total === 1 ? '' : 's'} considered here: ${cards} carded, ${rejects} rejected with the figure that lost it. ${esc(note)}</p>`;
+  }
+
   function branchExtras(c, b) {
     return `${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
         <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
@@ -366,6 +378,7 @@
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       <p class="branch-intro">${esc(b.desc || b.gate || c.gate)}</p>
+      ${fieldLine(b, pl)}
       ${bn ? `<p class="photo-note branch-photo-note">${esc(bn)}</p>` : ''}
       ${blocks}
       ${branchExtras(c, b)}

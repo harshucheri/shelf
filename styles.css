@@ -435,3 +435,7 @@ body.is-home .foot { display: none; }
 /* The chips row is the only navigation on a phone, so the back chip stays put
    while the row scrolls: a control that scrolls out of reach is not there. */
 .chips-in .chip-back { position: sticky; left: 0; z-index: 3; background: var(--paper); }
+
+/* The field a pick was chosen from: the count is the argument against a casual pick. */
+.field-line{margin:.1rem 0 1.1rem;font-size:.86rem;line-height:1.5;color:var(--muted,#6b6558);max-width:46rem}
+.field-line strong{font-weight:600;color:inherit}
