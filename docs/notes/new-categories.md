@@ -67,3 +67,23 @@ is this pen's own count. If a Classmate is ever carded, the card says the two li
 neither count is claimed. Held for now on the photograph: every frame on both listings is a
 composed advert, and two of the three show pens the listing does not sell (blue and black in one,
 the neon jar in another).
+
+## 5. Kitchen textiles — PARKED, 29 Dec 2026
+
+The first branch is oven mitts, and the deciding figure is a heat rating. No maker in India prints
+one in anything a person can read:
+
+- Wonderchef's Chestnut oven mitt record on `wonderchef.com` prints no heat figure and is marked
+  unavailable. Its `products.json` route does not answer.
+- The Better Home sells Kuber Industries mitts (`thebetterhome.com`, Shopify, records readable) with
+  no heat figure, and they are cleaning mitts rather than oven mitts.
+- Spaces has no mitts, aprons or kitchen towels at all (its suggest route returns only bath and hand
+  linen).
+- Bombay Dyeing, Welspun and Trident expose no product records.
+- The Flipkart aisle for oven mitts is unbranded marketplace stock (COINFINITIVE, Devi, Newsparsh,
+  Bakers Cutlery) with no maker and no printed figure. The kitchen linen aisle is the same, sold as
+  "Cotton Kitchen Linen Set" by OASIS, CRAZYWEAVES and similar.
+
+Parked on a market fact, not a listing fact, so it stays parked until the market changes. Retry route
+if it does: a retailer spec table that has been expanded, or a photograph of the pack printing the
+heat figure in degrees - the same route that is open for bulbs.
