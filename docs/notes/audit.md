@@ -581,3 +581,43 @@ script and need the browser.
 **Standing lesson, recorded after getting it wrong twice today:** check the photograph before building the card,
 at 390px where any printed copy lands, not in a thumbnail. Three recliner cards were built and pulled before that
 check became a habit.
+
+## The eight no-photo cards, four closed (29 Dec)
+
+Flipkart is readable in the cloud browser (config-b), and every listing carries its gallery per variant pid: the size
+options are anchors, each with its own pid in the query string, so the variant can be pinned by URL instead of clicked.
+That gave the eight cards their prices, their counts and their galleries in one pass.
+
+**Four cards now have a photograph** (d8ebe87): Gillette Series shave gel 60 g, Be Bodywise 10% urea lotion 200 ml,
+Strauss silicone loop bands, Moov 3 x 50 g. Each frame was checked at 390px: a product on a plain ground, no callout,
+no watermark, no shop badge, and the pack size matching the pid the card prices.
+
+**Four still have none, and the reason is the frames, not the products.** Every gallery image on these listings is an
+annotated marketing frame:
+- Plum 15% vitamin C 20 ml: five frames, all with headline text ("7/10 users experienced reduction in dark spots",
+  "REASONS TO LOVE", "GOODNESS INSIDE", a "KNOW YOUR SERUM" comparison table).
+- Minimalist 10% niacinamide 20 ml: a "Who is it for?", an arrow-callout frame, an ingredient list, and a before/after
+  customer-review frame.
+- Pilgrim rosemary oil 100 ml: a "NEW & IMPROVED FORMULA - THIS OR THAT" frame, a "Powerful Ingredients" frame, and a
+  headline frame; the fourth image in the gallery is a different brand's oil.
+- Pampers Premium Care pants New Born 70: infographic frames with callouts (340 degree cottony softness, 10 million
+  breathable air pores, "Voted India's #1 softest diaper").
+
+They stay uncarded on the face and keep failing checkproof until a clean frame exists, which for these four means the
+maker's own pack shot of the exact size, not the marketplace gallery.
+
+### The JSON-LD count is not the ratings count (29 Dec)
+
+The audit's Flipkart method reads `reviewCount` out of the page's JSON-LD as the variant's count. Checked against the
+page's own words on 29 Dec, it is not the ratings figure:
+
+- Gillette shave gel 60 g is a single-variant listing, so its ratings cannot be pooled with anything. The page prints
+  "based on 1,138 ratings by Verified Buyers"; the JSON-LD `reviewCount` for that same pid is 86.
+- Minimalist niacinamide 20 ml prints "based on 1,03,833 ratings"; the JSON-LD for that pid is 3,974.
+
+So `reviewCount` is a smaller number than the ratings count on a listing where nothing can be pooled - it reads like
+written reviews rather than ratings. **The two count corrections the audit made from it - Wakefit ShapeSense 5 inch king
+(162,906 to 26,105) and LuvLap Sunshine pram (13,687 to 1,665) - therefore need re-checking**, and the Minimalist
+niacinamide card's claim that 3,974 is "the 20 ml's own" needs the same re-check. The visible "based on N ratings by
+Verified Buyers" line is the figure to trust, and on a multi-size listing it is pooled across sizes, which the card must
+say rather than replace with a smaller number of unknown meaning.
