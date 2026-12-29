@@ -5,12 +5,12 @@
    "slug": "honey",
    "name": "Honey",
    "kind": "mainstream",
-   "gate": "The jar names its origin and its grade, and a Manuka carries a UMF or MGO number. A blend sold as a single origin fails.",
+   "gate": "A Manuka carries a UMF licence number the association lists, and every other jar says whether the maker publishes an NMR or C4 result, from which laboratory, and names its floral source by region and season. A blend sold as single origin fails.",
    "branches": [
     {
      "slug": "manuka-umf-or-mgo",
      "name": "Manuka (UMF or MGO)",
-     "gate": "A jar that prints its UMF or MGO number on the front, because that grade is the only thing you are paying for.",
+     "gate": "A UMF grade from a brand the UMF Honey Association lists as a licensee, because a UMF number without a licence is a claim about a trademark rather than a measurement.",
      "alt": {
       "brand": "Comvita",
       "name": "Manuka Honey UMF 10+ MGO 263+ 500 g",
@@ -39,7 +39,15 @@
         },
         {
          "k": "MGO",
-         "v": "263+"
+         "v": "263+, the same grade on the other scale"
+        },
+        {
+         "k": "Licence",
+         "v": "UMFHA licence 1074, listed against Manuka Health New Zealand Limited"
+        },
+        {
+         "k": "Batch testing",
+         "v": "Every batch sold under the UMF mark is independently tested, per the association"
         },
         {
          "k": "Size",
@@ -54,20 +62,21 @@
        "ratings": 8061,
        "url": "https://in.iherb.com/pr/manuka-health-raw-manuka-honey-umf-10-mgo-263-8-8-oz-250-g/59630",
        "image": "photos/p2/honey-manuka-1.jpg",
-       "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand; 4.8 from 8,061 reviews on iHerb's own listing, read 29 Dec 2026",
+       "proof": "UMF 10+ and MGO 263+ printed on the jar, 250 g, New Zealand; 4.8 from 8,061 reviews on iHerb own listing, read 29 Dec 2026. The brand is a UMF Honey Association licensee: the association brand directory lists Manuka Health under licence 1074 on 29 Dec 2026, and states that every batch sold under the mark is independently tested by the association.",
        "what": "Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.",
        "does": "That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.",
-       "beat": "What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a certified grade rather than a marketing word, with 8,038 buyers at 4.8 behind it. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jars sold for throat claims, and 250 g is a small jar.",
+       "beat": "What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a licensed grade rather than a marketing word, with 8,038 buyers at 4.8 behind it and the brand on the association licensee list. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jar sold for a sore throat.",
        "checked": "2026-12-28",
-       "evidenceNote": "Rating and count were read on the store's own page on 28 Dec 2026. That store blocks automated re-reads, so this one is a hand check and will not update on its own.",
+       "evidenceNote": "The grade and the price are from the iHerb listing; the licence is not taken from the jar or the brand site but from the UMF Honey Association brand directory, which lists Manuka Health as licence 1074 for Manuka Health New Zealand Limited. The MGO figure on the jar is the same grade on the other scale, not a second measurement: UMF 10+ corresponds to MGO 263+.",
        "countLabel": "reviews"
       }
-     ]
+     ],
+     "desc": "The grade is the whole product here, and a grade is only worth reading if the brand is licensed to use the mark. The association publishes its licensee list, and this card carries the licence number it found there rather than the number on the jar alone. It also carries the conversion, because readers compare UMF and MGO as if they were two products: UMF 10+ is MGO 263+, and the same honey gets sold under either figure."
     },
     {
      "slug": "raw-and-unprocessed",
      "name": "Raw and unprocessed",
-     "gate": "Honey that was never heated past the hive, in a jar that names the forest or the flower it came from.",
+     "gate": "Honey that was never heated past the hive, from a named forest or flower, with the purity claim tied to a test the maker can show.",
      "picks": [
       {
        "brand": "DADEV",
@@ -84,25 +93,31 @@
        "specs": [
         {
          "k": "Type",
-         "v": "Raw, unprocessed"
+         "v": "Raw, unprocessed, unheated"
         },
         {
          "k": "Size",
-         "v": "250 g"
+         "v": "250 g glass jar"
         },
         {
-         "k": "Test",
-         "v": "NMR tested"
+         "k": "Purity test",
+         "v": "NMR, maker says every batch is tested in Germany; no laboratory named, no report published"
+        },
+        {
+         "k": "Licence",
+         "v": "FSSAI, which sets the honey standard but does not test each batch"
         }
        ],
-       "proof": "4.4 with 2,630 ratings on the Flipkart listing that carries the price, Rs 258 for 250 g",
+       "proof": "4.4 with 2,630 ratings on the Flipkart listing that carries the price, Rs 258 for 250 g, read 29 Dec 2026. Raw, unheated forest honey. DADEV own trust page states that every batch is NMR tested at testing facilities in Germany; it names no laboratory and publishes no batch report, and the card says so rather than calling the honey verified.",
        "what": "Raw, unheated forest honey in a 250 g glass jar. Multi-floral rather than single-source: the bees work whatever is flowering in the forest, so the honey is darker and stronger than a mono-floral jar and it changes with the season.",
        "does": "Raw means it has not been heated or fine-filtered, so pollen and enzymes stay in and the honey crystallises in winter, which is normal rather than a fault. The maker ships an NMR test report with the batch, and after the CSE investigation found 77 per cent of the honey it bought was adulterated, a test report is the whole point rather than marketing.",
-       "beat": "At Rs 1,032 a kilo it is the expensive way to buy honey, and it will not taste the same twice, because it is a forest harvest and not a formula. Crystallisation puts people off; stand the jar in warm water and it goes liquid again. Suits someone who eats honey by the spoon or in warm water rather than stirring it into tea.",
+       "beat": "At Rs 1,032 a kilo it is the expensive way to buy honey, and it will not taste the same twice, because it is a forest harvest and not a formula. Crystallisation puts people off; stand the jar in warm water and it goes liquid again. The purity claim is the part to hold at arms length: the maker says every batch is NMR tested in Germany and publishes neither the laboratory nor a report, so the strongest evidence behind this jar is a test you cannot read. Suits someone who eats honey by the spoon or in warm water rather than baking with it.",
        "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The purity row separates what the maker claims from what a buyer can check: the claim is on the maker trust page read 29 Dec 2026, and no laboratory name or report is published there or on the product page. The FSSAI point is the CSE 2020 investigation, which found 77 per cent of the honey it bought on the Indian market adulterated despite licences, so a licence is not evidence that a jar is honey."
       }
-     ]
+     ],
+     "desc": "Raw honey is the part of this aisle where the claim and the proof separate. The jar in this branch is harvested from forest, unheated and unfiltered, and the maker says every batch is NMR tested in Germany, which is the test that catches the syrup adulteration Indian honey is known for. What the maker does not do is name the laboratory or publish a report, so the card says that too: the claim is a claim until the batch report is in your hands, and an FSSAI licence is not a substitute, because the 2020 CSE investigation bought honey on Indian shelves with licences and found most of it adulterated."
     },
     {
      "slug": "single-origin-floral",

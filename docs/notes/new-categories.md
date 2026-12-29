@@ -231,3 +231,31 @@ Same gate as mattresses, applied to the three topper cards:
 4. **Expired certification is not a current fact.** The Sleep Company's AIHA badge has a dated record running
    November 2022 to October 2024 in a government tender document, and no published report. Do not re-add it
    without one.
+
+### Honey, first pass 29 Dec 2026
+
+Gate: a Manuka carries a UMF licence number the association lists; every other jar says whether the maker publishes
+an NMR or C4 result, from which laboratory; floral source needs a named region and season.
+
+- **Manuka Health Raw Manuka Honey UMF 10+ / MGO 263+.** Checked against the UMF Honey Association brand directory
+  on 29 Dec 2026: the association lists **Manuka Health under licence 1074**, for Manuka Health New Zealand Limited,
+  and states that every batch sold under the mark is independently tested by the association. The card carries the
+  licence number and the conversion (UMF 10+ is MGO 263+, one grade on two scales, not two products).
+  The directory is a GET form: `https://www.umf.org.nz/certified-brands/?s=<brand>#brands` returns the matching
+  brands with their licence numbers. That URL is the fast way to check any manuka brand.
+- **DADEV raw forest honey.** The maker trust page says every batch is NMR tested "at advanced international
+  testing facilities in Germany". It names no laboratory and publishes no batch report, and the product page
+  publishes none either. The card says exactly that rather than calling the honey verified. FSSAI licensing is
+  not a substitute: the CSE 2020 investigation found 77 per cent of the honey it bought on the Indian market
+  adulterated despite licences.
+
+Still to do in this category: single-origin floral and infused are empty branches. Candidates with the right
+evidence so far, all needing a review count checked before they card:
+- Shuddhta Litchi Blossom Honey: monofloral litchi, region named (Bihar and West Bengal), NMR claimed per batch,
+  50 g Rs 74 / 250 g Rs 299 / 500 g Rs 515 / 1 kg Rs 949. No laboratory named, no report published.
+- Indigenous Honey Raw Jamun Blossom, 530 g Rs 779: Maharashtra forest, harvest named as March and April (the only
+  jar found that names both region and season), unheated, "lab tested every batch", report on request only.
+- Indigenous Honey with Turmeric, 530 g Rs 779: raw multiflora plus certified organic turmeric powder, NMR tested,
+  NPOP organic, report on request.
+- Honey Twigs ginger infused, Rs 325: infusion is real ginger, but the page prints no jar weight, so the price
+  cannot be turned into a per-100 g figure yet.
