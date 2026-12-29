@@ -534,8 +534,8 @@
     {
      "slug": "dust-masks",
      "name": "Dust masks",
-     "gate": "",
-     "empty": "Reusable half-mask respirators are the only dust masks here with real owners behind them: 4.2 from 1,390 ratings for a general sanding and spraying mask, and 4.3 from 967 for one sold with A1P2 filters. Both are unbranded imports, and the cartridges are the part you keep buying, so the cost of owning one depends on a filter supply that may not exist in a year. Not good enough to recommend yet.",
+     "gate": "The certification standard printed - IS 9623, EN 149 or NIOSH - with the filter class as FFP1, FFP2 or FFP3 or the equivalent, the valve and the size, and the spare filter part number and price.",
+     "empty": "Reusable half-mask respirators are the only dust masks here with real owners behind them: 4.2 from 1,390 ratings for a general sanding and spraying mask, and 4.3 from 967 for one sold with A1P2 filters. Both are unbranded imports, and the cartridges are the part you keep buying, so the cost of owning one depends on a filter supply that may not exist in a year. Not good enough to recommend yet. What a card in this branch turns on is the standard rather than the count: a half mask that prints its certification and the filter class is a respirator, and one that prints neither is a dust cloth with straps, however many owners it has.",
      "emptyHead": "No product clears the bar"
     },
     {
