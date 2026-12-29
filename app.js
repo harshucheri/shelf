@@ -15,7 +15,11 @@
   const star = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.6l2.9 6.1 6.7.9-4.9 4.6 1.2 6.6L12 17.7 6.1 20.8l1.2-6.6L2.4 9.6l6.7-.9z"/></svg>';
   // Rating line: names where the count comes from, and says so when there is no public count.
   function rateParts(p) {
-    if (!p.ratings) return { on: false, text: 'no public rating count' };
+    // A score with no count of its own is still evidence: show it, and say what the count really is.
+    if (!p.ratings) {
+      if (p.rating) return { on: true, text: p.ratingsNote || 'count shared across variants, so none is claimed' };
+      return { on: false, text: p.ratingsNote || 'no public rating count' };
+    }
     // A note that already opens with the rating and count replaces the prefix rather than following it.
     if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: false, text: p.ratingsNote };
     const bits = [];
