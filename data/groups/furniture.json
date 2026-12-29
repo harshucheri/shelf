@@ -56,16 +56,128 @@
     {
      "slug": "leather",
      "name": "Leather",
-     "gate": "",
+     "gate": "Genuine leather named, the foam density printed, the frame wood named and a warranty term.",
      "empty": "Leatherette three-seaters sell in small numbers: the best is 4.2 from 225 ratings at Rs 9,836, and everything behind it is 3.7 from about 106.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "The Rustic Home",
+       "name": "Hudson three seater in tan buff leather",
+       "price": 110000,
+       "store": "The Rustic Home",
+       "url": "https://www.rustichome.in/products/the-hudson-modern-tan-leather-3-seater-sofa",
+       "image": "photos/p14/sofa-rustichome-hudson-1.jpg",
+       "images": [
+        "photos/p14/sofa-rustichome-hudson-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Genuine buff leather"
+        },
+        {
+         "k": "Foam",
+         "v": "40 density high-resilience foam by Sleepwell"
+        },
+        {
+         "k": "Frame",
+         "v": "Solid sal wood"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Size",
+         "v": "213 x 81 x 76 cm, seat height 46 cm"
+        }
+       ],
+       "proof": "Read on The Rustic Home's own store on 29 Dec 2026: Rs 1,10,000 for the three seater in genuine buff leather, 40 density high-resilience foam by Sleepwell, solid sal wood frame, 36-month warranty, free pan-India delivery, made to order in four to five weeks. The three seater measures 84 x 32 x 30 inches (213 x 81 x 76 cm) with an 18-inch seat height. The page prints no product weight and no buyer rating. The photographs are the maker's own gallery frames, clean and unmarked.",
+       "what": "A three seater sofa in tan genuine buff leather on a solid sal wood frame.",
+       "does": "It is the only leather sofa read for this branch that prints the foam density as well as the frame wood and a warranty, which is the test this category sets.",
+       "beat": "Wooden Street's Milano names top-grain leather and a solid wood frame but prints no foam density and covers 12 months; Duraster prints 40 density foam and solid wood legs but no warranty at all.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Genuine leather, 40 density Sleepwell foam, a solid sal wood frame and 36 months warranty, all printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Duraster Chesterfield three seater, Rs 1,10,890",
+       "why": "genuine leather with 40 DNS high-resilience foam, solid wood legs and 75 kg printed, but the page carries no warranty term at all, so the one fact this category tests for after the foam is missing."
+      },
+      {
+       "name": "Wooden Street Milano three seater, Rs 1,82,549",
+       "why": "100% genuine top-grain leather on a solid wood frame, but no foam density printed anywhere and only 12 months of warranty."
+      },
+      {
+       "name": "Urban Ladder Weston three seater, Rs 90,999",
+       "why": "Italian leather and 36 months warranty, but the page prints neither the foam density nor the frame wood."
+      },
+      {
+       "name": "Pepperfry Castle leather three seater, Rs 60,999",
+       "why": "a 36-month warranty and leather, but no foam density and no frame material printed, so it cannot be compared on the fact that decides a sofa."
+      }
+     ]
     },
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
-     "gate": "",
+     "gate": "The foam density printed, the frame wood named and a warranty term, since this is a sofa and a bed in one.",
      "empty": "Nothing here has earned a place yet. The one fold-out that comes closest is a 6x3 single jute-fabric sofa bed at 4.3 from 2,550 ratings (Rs 6,549); the rest of the branch is unbranded foam fold-outs with counts in the low hundreds.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Ganpati Arts",
+       "name": "Maharaja three seater sofa cum bed in sheesham wood",
+       "price": 39199,
+       "store": "Ganpati Arts",
+       "url": "https://ganpatiarts.com/products/maharaja-solid-sheesham-wood-three-seater-sofa-cum-bed-floral",
+       "image": "photos/p14/sofa-cum-bed-ganpati-maharaja-1.jpg",
+       "images": [
+        "photos/p14/sofa-cum-bed-ganpati-maharaja-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Solid sheesham wood"
+        },
+        {
+         "k": "Foam",
+         "v": "PU foam, 32 density, 280 GSM chenille cover"
+        },
+        {
+         "k": "As a bed",
+         "v": "145 x 188 cm inner"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years, plus lifetime against termite in the wood"
+        }
+       ],
+       "proof": "Read on Ganpati Arts' own store on 29 Dec 2026: Rs 39,199 for the Maharaja three seater in solid sheesham wood, PU foam at 32 density under a 280 GSM chenille cover rated at 20,000 Martindale rubs, 57 x 74 inches as a bed and 57 x 30 inches as a sofa, 3-year warranty plus a lifetime warranty against termites in the wood, basic assembly needed and hardware supplied. The page prints no product weight and no buyer rating. The photograph is the maker's own room shot, clean and unmarked.",
+       "what": "A solid sheesham wood three seater that folds out into a 145 x 188 cm bed.",
+       "does": "It prints the foam density as well as the frame wood and the warranty, which is what this category tests a sofa on and what most sofa beds leave out.",
+       "beat": "Pepperfry's Imperial prints 24 months and no foam density or frame; Wakefit's Flipper prints 32 density foam and 5 years but no frame material anywhere.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Solid sheesham frame, 32 density PU foam and 3 years warranty, plus lifetime cover against termite."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wakefit Flipper three seater, about Rs 14,487",
+       "why": "32 density foam and 5 years of warranty printed, but no frame material anywhere, and the product page would not serve so nothing else could be read."
+      },
+      {
+       "name": "Pepperfry Imperial fabric convertible, Rs 62,699",
+       "why": "a 24-month warranty and 4.5 from 23 ratings, but no foam density and no frame material printed, so it fails both facts this branch tests."
+      },
+      {
+       "name": "Wooden Street folding sofa cum beds",
+       "why": "the range page describes charcoal-infused high-resilience foam and a sheesham frame as the line's approach but prints no density figure per product, so no single listing can be compared on it."
+      }
+     ]
     },
     {
      "slug": "recliner",
@@ -79,9 +191,97 @@
     {
      "slug": "modular",
      "name": "Modular",
-     "gate": "",
+     "gate": "The foam density printed, the frame named with its wood, and a warranty that says what it covers.",
      "empty": "Modular and L-shaped sofas are 3.9 from 3,226 ratings (Rs 14,207) and 4.0 from 1,368 at Rs 24,623; the rest sit at 3.5 with a few hundred.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Furniture Tree",
+       "name": "Modular Comfort L-shaped sofa, 9 x 6 ft",
+       "price": 47999,
+       "store": "Furniture Tree",
+       "url": "https://furnituretree.in/products/modular-comfort-l-shaped-sofa",
+       "image": "photos/p14/sofa-modular-furnituretree-1.jpg",
+       "images": [
+        "photos/p14/sofa-modular-furnituretree-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Pine wood with 19 mm plywood"
+        },
+        {
+         "k": "Foam",
+         "v": "Duroflex foam, 32 density"
+        },
+        {
+         "k": "Size",
+         "v": "9 x 6 ft, seat depth 22 in, overall depth 34 in, seat height 18 in"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years against manufacturing defects"
+        }
+       ],
+       "proof": "Read on Furniture Tree's own store on 29 Dec 2026: Rs 47,999 for the L-shaped modular in 350 GSM Europa fabric, Duroflex foam at 32 density, a pine wood frame on 19 mm plywood, 9 x 6 feet with a 22-inch seat depth, a 34-inch overall depth and an 18-inch seat height, and a 3-year warranty against manufacturing defects. Custom densities of 40 or 50 are offered at extra cost. The page prints no product weight and no buyer rating. The photograph is the maker's own room shot, clean and unmarked.",
+       "what": "A nine by six foot L-shaped sofa on a pine and plywood frame, in 350 GSM fabric.",
+       "does": "It prints the foam density, the frame wood and the plywood thickness, the fabric weight and what the warranty covers, which is more of the deciding facts than any other modular read here.",
+       "beat": "Uberlyfe's Mio prints the foam and the frame but its three years cover the foam against sagging only; Maple Tree's Solace covers five years but its gallery frames are another model's photographs.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "32 density Duroflex foam, a pine frame on 19 mm ply and 3 years warranty covering the whole piece."
+      },
+      {
+       "brand": "Uberlyfe",
+       "name": "Mio L-shaped sectional with removable covers",
+       "price": 49999,
+       "store": "Uberlyfe",
+       "url": "https://uberlyfe.com/products/uberlyfe-mio-sofa",
+       "image": "photos/p14/sofa-modular-uberlyfe-mio-1.jpg",
+       "images": [
+        "photos/p14/sofa-modular-uberlyfe-mio-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Solid wood, pinewood and structural plywood"
+        },
+        {
+         "k": "Foam",
+         "v": "32 density high-resilience with a 40 density support layer"
+        },
+        {
+         "k": "Covers",
+         "v": "Removable, zippered, dry-cleanable"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years against foam sagging"
+        }
+       ],
+       "proof": "Read on Uberlyfe's own store on 29 Dec 2026: Rs 49,999 for the Mio sectional, 32 density high-resilience seat foam over a 40 density support layer, virgin poly fibre back cushions, a frame of solid wood, pinewood and structural plywood with reinforced rails, chrome legs, removable zippered covers, a 25-inch seat width and 30-inch seat depth with a 65-inch lounger, and a 3-year warranty against foam sagging. The page prints no product weight and no buyer rating. The photograph is the maker's own room shot, clean and unmarked.",
+       "what": "An L-shaped sectional with zippered covers you can take off and have dry-cleaned.",
+       "does": "It does the job the other card does not: the covers come off, so a spill or a dusty year is a cleaning bill rather than a new sofa.",
+       "beat": "Furniture Tree's card prints no removable cover; this one states the covers unzip and the foam stays protected while they are cleaned.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Zippered covers you can dry-clean, 32 density foam on a 40 density base, and a solid wood frame."
+      }
+     ],
+     "more": [
+      {
+       "name": "The Maple Tree Solace modular sectional, Rs 49,999",
+       "why": "40 density Sleepwell foam, a Marandi wood and teak ply frame and a 5-year warranty - the longest cover and the best facts in the field - but every frame in its gallery is another model's stock photograph, so it could not be shown honestly."
+      },
+      {
+       "name": "Modholic Haven sectional, price not printed in the page served",
+       "why": "32 density open-cell foam and a termite-resistant solid wood and plywood frame printed, but no warranty term anywhere on the page."
+      },
+      {
+       "name": "Aarvyn modular sofa",
+       "why": "a kiln-dried sheesham frame, 40 density seat foam and a 36-month structural warranty printed, but the page served no price, so it could not be compared against the others."
+      }
+     ]
     }
    ],
    "blurb": "Sofas by the size that fits the room and the frame that survives the move, because a sofa is the one thing in the flat you cannot take back easily."
