@@ -68,14 +68,14 @@
      "slug": "mid-range",
      "name": "Mid-range",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Nord CE4 lite",
      "empty": "The OnePlus Nord CE4 lite is rated 4.4 from 36,107 ratings, the Nord CE4 4.4 from 28,010, and the Nord 3 4.3 from 16,030. The CE4 lite is the one worth a card; it is waiting on a clean frame of the exact variant and a same-day price."
     },
     {
      "slug": "budget",
      "name": "Budget",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Note 14 Pro 5G",
      "empty": "The Redmi Note 14 Pro 5G is rated 4.3 from 7,084 ratings and the Note 14 5G 4.2 from 4,826. Waiting on a clean frame of the exact storage variant and a price read."
     },
     {
@@ -83,7 +83,7 @@
      "name": "Refurbished",
      "gate": "",
      "empty": "Refurbished phones are dominated by a single 4.1 from 22,052 ratings, and refurbished stock turns over weekly, so there is no model here worth standing behind from one week to the next.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, one answered. The flagship branch carries a pick; mid-range and budget have models waiting on frames."
@@ -99,13 +99,13 @@
      "name": "Thin and light",
      "gate": "",
      "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "laptops-gaming",
      "name": "Gaming",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Lenovo LOQ",
      "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price."
     },
     {
@@ -113,14 +113,14 @@
      "name": "Business",
      "gate": "",
      "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "laptops-refurbished",
      "name": "Refurbished",
      "gate": "",
      "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. The gaming branch has one ready; the rest state what the market has."
@@ -174,8 +174,7 @@
        "what": "A 10.9-inch iPad with the A14 chip, USB-C instead of Lightning, the newer flat-edge body and the front camera moved to the long edge so a video call frames you properly.",
        "does": "For reading, notes, streaming and calls it is the iPad to buy: a bigger screen than the 9th generation, the modern flat design, USB-C so the same cable charges it as your laptop and phone, and the landscape front camera that puts you in the middle of the frame instead of off to one side. 64 GB is plenty if the work lives in the cloud and the films are streamed; it is not enough if you keep a photo library or a stack of downloads on the device. Battery still runs a couple of days of light use between charges. And it beat its own successor on merit: the 11th generation is Rs 49,900 with 4.7 from 18,151 owners - Rs 21,132 more for a newer chip and a slightly bigger screen, which is not a trade worth making on a tablet bought for reading, notes and films.",
        "beat": "Where it loses: it takes the USB-C Apple Pencil, and the first-generation Pencil only through an adapter, so anyone sketching seriously should look at the Air. The screen is not laminated, so it reflects more than the Air's and the Pencil sits a fraction above the glass. 64 GB is the real limit. The price is the story though: the 9th generation, the old cheap way in, now lists at Rs 42,990 on Flipkart - more than this newer, better tablet - so there is no case for buying it. It suits a household tablet, a student reading and typing on a keyboard case, or a second screen for a laptop. What it is not good for, and what else does the job: the Galaxy Tab A9+ does the same reading, streaming and video-call work at Rs 15,950 - 4.5 from 42,203 owners on its own Flipkart listing - which is Rs 12,818 less than this iPad. The difference buys the app library that actually exists on iPadOS (Procreate, LumaFusion, the tablet builds of Word and Excel that behave like desktop software), an update run Apple has kept to five or six years on tablets this cheap, and a screen that stays smooth as the storage fills. If none of that matters and the job is films in bed, the Samsung is the better buy and the iPad is the wrong purchase.",
-       "checked": "2026-12-28",
-       "mrp": 34900
+       "checked": "2026-12-28"
       }
      ],
      "alt": {
@@ -193,15 +192,15 @@
      "slug": "android",
      "name": "Android",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Wi-Fi tablet worth a card here is the Galaxy Tab A9+, 4 GB / 64 GB in Mystic Silver: 4.5 from 42,203 owners at Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing that carries the price. It is the one to buy for films, video calls and reading, and it costs Rs 12,818 less than the iPad in that branch. The card is not up for one reason only: there is no clean photograph of the silver body we can reach. Flipkart's only image is a marketing composite with a 5G badge over a Wi-Fi listing, Croma stocks the exact SKU but serves no image to a fetch, and Samsung's own gallery for the silver 64 GB model is built in JavaScript and needs a browser to read. Waiting on a clean photograph, nothing else."
+     "emptyHead": "Waiting on a clean frame of the Tab A9+, 4/64 in silver",
+     "empty": "The Wi-Fi tablet worth a card here is the Galaxy Tab A9+, 4 GB / 64 GB in Mystic Silver: 4.5 from 42,203 owners at Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing that carries the price. It is the one to buy for films, video calls and reading, and it costs Rs 12,818 less than the iPad in that branch. The card is not up for one reason only: there is no clean photograph of the silver body we can reach. Flipkart's only image is a marketing composite with a 5G badge over a Wi-Fi listing, Croma stocks the exact SKU but serves no image to a fetch, and Samsung's own gallery for the silver 64 GB model is built in JavaScript and needs a browser to read. Waiting on a clean photograph, nothing else. The maker-image route was tried on Samsung and does not work: both the product page and the buy page return a JavaScript shell with no image URLs in the markup, so the hold on a clean frame for the Tab A9+ stands, and it now has a reason recorded rather than an assumption. Samsung's own product page and buy page were both read today and each returns a JavaScript shell with no image URLs in the markup, so the maker route is closed here as well and the frame has to come from a browser session or a retailer that serves a full-size image."
     },
     {
      "slug": "with-keyboard",
      "name": "With keyboard",
      "gate": "",
      "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "3 branches, one answered. The iPad carries a pick; the Android tablet is waiting on a frame of the exact configuration."
@@ -217,28 +216,28 @@
      "name": "OLED",
      "gate": "",
      "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "qled",
      "name": "QLED",
      "gate": "",
      "empty": "The QLED sets that sell are 4.2 from 21,256 (a T6D 43-inch) and 4.1 from 25,441 (a 75-inch X Pro). Neither is a panel I would spend my own money on.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "led",
      "name": "LED",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "LG's Crystal 4K is rated 4.4 from 91,593 ratings and its F Series 4.3 from 91,504. The Crystal 4K is the one worth a card; it is waiting on a clean frame of the exact screen size and a same-day price."
+     "emptyHead": "Held: the listing does not name the model",
+     "empty": "The photograph problem is solved and the price problem is not. LG's own product page for the 43UT73006LA (UT7300 series, 108 cm, 4K, WebOS, alpha 5 AI Processor 4K Gen7) publishes a clean white-ground front view at 2010 x 1334 in its gallery folder, so the frame no longer needs a browser or a retailer. What is missing is a listing that ties a price to that exact model: Flipkart's LG 108 cm 43-inch UHD listing (pid TVSH83PDFGCRMWVA) sells at Rs 32,991 but prints its series as NA, carries no model number, and returned no rating block at all when read, so neither the price nor a count can be attached to the 43UT73006LA without guessing that it is the same set. The card waits on a listing that names the model, not on a picture."
     },
     {
      "slug": "projectors",
      "name": "Projectors",
      "gate": "",
      "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. The LED branch has one ready; OLED and projectors have nothing."
@@ -288,8 +287,7 @@
        "what": "A 24.2 MP APS-C mirrorless camera with the RF-S 18-45mm kit lens, 4K video and Canon's subject-detecting autofocus.",
        "does": "The autofocus is the reason it is the right first camera: it finds an eye, a face, an animal or a vehicle and holds it while you recompose, which is the thing that used to take a beginner a year to learn. The body is 375 g, so it goes in a bag where a DSLR stays at home, and the kit lens covers wide to a short portrait. 4.6 from 1,411 ratings is the best record of any interchangeable-lens camera here.",
        "beat": "Where it loses: the kit lens is slow at f/4.5-6.3, so indoors you will want a prime or a flash; there is no in-body stabilisation, only the lens's; the LP-E17 is a small battery - a day of stills on one charge and less if you shoot video, so a spare is part of the kit; and Canon's RF-S lens range is thinner and dearer than Sony's E-mount. Cost to own is the second lens rather than the body - budget for the 50mm f/1.8 as the first addition. It suits travel, family and a first serious camera; if you want stabilisation in the body and a deep second-hand lens market, the Sony A6600 is the step up.",
-       "checked": "2026-12-28",
-       "mrp": 75995
+       "checked": "2026-12-28"
       }
      ]
     },
@@ -298,7 +296,7 @@
      "name": "DSLR",
      "gate": "",
      "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "action",
@@ -339,12 +337,11 @@
        "ratings": 2409,
        "url": "https://www.flipkart.com/dji-osmo-action-4-standard-combo-sports-camera/p/itmc32cd2451d693?pid=SAYGRVESMZSD48DQ",
        "image": "photos/p5/action-dji-osmo4-1.jpg",
-       "proof": "Specs from DJI's own Osmo Action 4 spec page: 1/1.3-inch CMOS, 155-degree f/2.8 lens, 4K 16:9 to 120 fps and 1080p to 240 fps, 18 m waterproof without the case (IP68), 145 g, RockSteady 3.0, three microphones. Compared at Flipkart: 4.6 from 2,409 ratings at Rs 23,990, MRP Rs 44,990 (read at the Delhi pin on 29 December, having read Rs 24,990 the day before). The rating count is for the Action 4 standard combo on that listing, not an aggregate across variants.",
+       "proof": "Specs from DJI's own Osmo Action 4 spec page: 1/1.3-inch CMOS, 155-degree f/2.8 lens, 4K 16:9 to 120 fps and 1080p to 240 fps, 18 m waterproof without the case (IP68), 145 g, RockSteady 3.0, three microphones. Compared at Flipkart: 4.6 from 2,409 ratings at Rs 23,990, read at the Delhi pin on 29 December, having read Rs 24,990 the day before). The rating count is for the Action 4 standard combo on that listing, not an aggregate across variants.",
        "what": "A small action camera with a 1/1.3-inch sensor, a 155-degree lens, 4K at up to 120 frames a second, waterproof to 18 metres without a case, and a magnetic mount that snaps off the helmet in one twist.",
        "does": "The sensor is the reason it exists. 1/1.3 inch is far bigger than what the cheaper action cameras use, so a dim room, a night ride or a shaded trail comes back usable instead of grainy, and the 155-degree view takes in more of the road or the cockpit than the narrower lenses give you. It films 4K at 120 fps and 1080p at 240 for slow motion, stabilises well enough to run with, and three microphones keep wind noise from drowning the sound. Both the front and rear screens work as a viewfinder, and the magnetic quick-release is the quiet win - off the mount and into a pocket without a screw thread.",
        "beat": "Where it loses: battery life is the weak point, especially in cold weather, and 4K at 120 fps fills a card fast. It has a fixed lens - no zoom beyond the crop - and the screens are small enough that framing on a bright day is guesswork. Nothing here is serviceable beyond swapping batteries, which are the running cost, and GoPro's mount ecosystem is deeper and its app better polished. The premium is the other objection: the GoPro HERO10 that used to sit above it cost Rs 14,990 and this is Rs 23,990 - nine thousand more for a bigger sensor, usable low light, 4K120 and a magnetic mount. It suits someone who shoots at night, in water or on a bike and will use the bigger sensor; if the budget is Rs 15,000, this branch has no card for you.",
-       "checked": "2026-12-28",
-       "mrp": 44990
+       "checked": "2026-12-28"
       }
      ],
      "alt": {
@@ -363,7 +360,7 @@
      "name": "Lenses",
      "gate": "",
      "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, two answered. Mirrorless and action both carry a pick."
@@ -379,21 +376,21 @@
      "name": "Smartwatches",
      "gate": "",
      "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
      "gate": "",
      "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "rings",
      "name": "Rings",
      "gate": "",
      "empty": "Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196. Nothing in the branch has earned a place.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "3 branches, none answered yet. This is the weakest corner of electronics."
@@ -409,27 +406,27 @@
      "name": "Earbuds",
      "gate": "",
      "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "headphones",
      "name": "Headphones",
      "gate": "",
      "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "speakers",
      "name": "Speakers",
      "gate": "",
      "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "soundbars",
      "name": "Soundbars",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Aavante 1550 Plus",
      "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price."
     }
    ],
@@ -445,7 +442,7 @@
      "slug": "charging",
      "name": "Charging",
      "gate": "",
-     "emptyHead": "Nothing worth a card yet",
+     "emptyHead": "Not built yet",
      "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done."
     }
    ],
@@ -462,7 +459,7 @@
      "name": "Portable SSD",
      "gate": "",
      "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Searched: only hard disks sold here"
     },
     {
      "slug": "hard-drives",
@@ -519,7 +516,7 @@
      "name": "NAS",
      "gate": "",
      "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Searched: only external drives, no NAS units"
     }
    ],
    "blurb": "Drives are a real decision. Memory cards are not: buy the speed class the camera needs - UHS-I V30 for 4K video - from SanDisk, Samsung or Lexar, and ignore the capacity claims on an unbranded card."
