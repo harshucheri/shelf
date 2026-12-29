@@ -377,3 +377,16 @@ JSON-LD says 86 - so it is measuring written reviews, not ratings. It must never
 Two cards were corrected the wrong way on 29 Dec by reading it as the variant's count, and are reverted the same day:
 Wakefit ShapeSense 5 inch king back to 1,62,906 (the listing's pooled figure) and LuvLap Sunshine pram back to 13,687.
 A card that shows 26,105 where the listing says 162,906 is not more accurate, it is answering a question nobody asked.
+
+## A price is never taken from JSON-LD (29 Dec, from Harsh)
+
+The displayed price of the pinned variant is the price, read on the page with that size, pack or colour selected. The
+`price` field in the page's JSON-LD is not a source: on 48 cards it disagreed with the card, and two of those figures were
+Rs 1 and Rs 58, which are not this product's price at all. A figure like that is proof the field cannot be trusted for
+money.
+
+Where a pinned variant shows no price at all, the card keeps its dated price and says on the card that it is dated.
+
+And one visit per card carries everything: the price, the ratings count and today's date come from the same reading of the
+same pinned variant, so no card mixes a price read today with a count read yesterday. When a figure has moved, the old one
+stays in the proof with the date it was read, so the change is visible rather than silent.
