@@ -1125,3 +1125,15 @@ Two corrections in one hour on the fridge field, and they are the same lesson in
 **The rule: before two figures are compared, establish that they are the same measurement and not merely the same unit.** Where the same test exists for both products, use
 it; where only one carries it, say which regime each figure comes from on the card. Appliances are full of this - gross and net capacity, star labels, test regimes, "rated"
 against "measured" - and the next person will not think of it unless it is written down.
+
+### Bags: the category already exists, and one card came off (30 Dec)
+
+The bags category is not new - it carries four branches (everyday tote, work backpack, compact carry, handbag) and fourteen cards, including genuine premium (Longchamp
+Le Pliage Xtra at Rs 71,000, Coach Brooklyn at Rs 62,500, Coach Charter at Rs 34,500, Da Milano at Rs 21,999). What it needs is re-reading to the standard Harsh set:
+the leather stated for what it is, hardware named, a warranty covering stitching and zips, and nothing on the page a person shopping for a good bag would question.
+
+**Pulled: Jeengar Nagaur sling, Rs 1,785, from compact carry.** An embossed-leather sling at that price is not a premium compact carry, and the branch already holds a Coach
+Charter at Rs 34,500, a Coach camera bag at Rs 26,999 and a Hidesign at Rs 11,995. It answered a question this category is not asking.
+
+**Flagged, not yet acted on:** Quechua's MH500 hiking pack at Rs 4,999 sits in the work backpack branch, which is the wrong job for it, and Mokobara at Rs 6,999 belongs to
+the same question. Both need deciding against the branch's gate rather than against their price.

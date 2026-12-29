@@ -994,54 +994,6 @@
      "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
-       "brand": "Jeengar",
-       "name": "Nagaur sling, embossed leather, 18 cm",
-       "price": 1785,
-       "store": "Jeengar",
-       "url": "https://jeengar.com/products/the-nagaur-sling",
-       "image": "photos/p14/bag-jeengar-nagaur-1.jpg",
-       "images": [
-        "photos/p14/bag-jeengar-nagaur-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Leather",
-         "v": "Certified real leather, natural grain, tanned with babul bark"
-        },
-        {
-         "k": "Size",
-         "v": "18 x 13 x 6 cm"
-        },
-        {
-         "k": "Weight",
-         "v": "About 175 g"
-        },
-        {
-         "k": "Lining",
-         "v": "Ajrakh-print cotton"
-        },
-        {
-         "k": "Hardware",
-         "v": "Not printed by the maker"
-        },
-        {
-         "k": "Warranty",
-         "v": "1 year"
-        },
-        {
-         "k": "Closure",
-         "v": "Zip across the top, per the maker"
-        }
-       ],
-       "proof": "Read on Jeengar's own store on 29 Dec 2026: Rs 1,785, or Rs 1,695 paying online, certified real leather with natural grain, tanned with babul bark and worked by hand, Ajrakh-print cotton lining, 18 x 13 x 6 cm, about 175 g, one-year warranty, and it holds a phone, cards, keys, earphones and lip balm. The page prints no hardware metal and no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
-       "what": "A small embossed leather sling for a phone, cards and keys, with its size, weight and warranty printed.",
-       "does": "It prints its weight to the gram, its size to the centimetre and a one-year warranty, and the leather is certified and tanned by a named method.",
-       "beat": "It answers more of the four facts than any crossbody above it: only the hardware metal is missing, where Coach prints no metal and no warranty and Hidesign prints no size.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
-       "why": "Certified real leather tanned with babul bark, 18 x 13 x 6 cm at about 175 g, and a one-year warranty printed by the maker."
-      },
-      {
        "brand": "Coach",
        "name": "Charter crossbody bag 19, pebble leather",
        "price": 34500,
