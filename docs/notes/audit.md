@@ -554,5 +554,7 @@ Every image in the Seika and Kairo galleries is an annotated advertisement - "Me
 clean frame. A branch with one card and two advertisement shots is worse than an empty branch that says why,
 so the branch stays empty with these facts recorded until a clean frame exists.
 
+**The retailer gallery is annotated too.** Flipkart stocks only the Noa, in colour variants, and its gallery frames carry the same advertising copy ("Sink in, stretch out, and unwind in complete comfort") printed across the chair. So there is no clean frame for any of the four from either source, and the branch stays empty.
+
 SleepyCat is a source worth keeping: `sleepycat.in/products/<handle>.json` and
 `sleepycat.in/search/suggest.json?q=<term>&resources[type]=product` both serve the full record without a browser.
