@@ -147,6 +147,55 @@
        "checked": "2026-12-29"
       }
      ]
+    },
+    {
+     "slug": "interdental",
+     "name": "Interdental brushes",
+     "gate": "A brush whose maker prints the ISO size class, because that is the size a dentist specifies and the only size fact most packs carry.",
+     "desc": "For the gaps between teeth. The ISO class is the printed fact; where the maker publishes the millimetre equivalent it is stated, and where they do not, the card says the class is all there is.",
+     "picks": [
+      {
+       "brand": "STIM",
+       "name": "Interdental Angular brushes, ISO 2 narrow gap, pack of 10",
+       "price": 230,
+       "store": "stim.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count published on the maker's store",
+       "url": "https://stim.in/products/interdental-brush-for-narrow-gaps-iso-2-pack-of-2",
+       "image": "photos/p2/interdental-stim-iso2.jpg",
+       "images": [
+        "photos/p2/interdental-stim-iso2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size class",
+         "v": "ISO 2, printed on the pack as \"ISO 2 NARROW GAP\" in the maker's own photograph"
+        },
+        {
+         "k": "Millimetres",
+         "v": "Not published by the maker for this class - the ISO code is the printed fact and the millimetre is not"
+        },
+        {
+         "k": "Count",
+         "v": "10 brushes, printed on the pack"
+        },
+        {
+         "k": "Shape",
+         "v": "Angular head for reaching the back teeth, and reusable"
+        },
+        {
+         "k": "Other classes",
+         "v": "The same brush is sold as ISO 1 for tight gaps and ISO 3 for wide gaps, both at the same price"
+        }
+       ],
+       "proof": "Rs 230 for the pack of 10 on stim.in, the maker's own store, read 29 Dec 2026; the pack in the maker's photograph prints ISO 2, NARROW GAP and COUNT 10, and the same range is listed as ISO 1 and ISO 3 for tight and wide gaps. The maker publishes no millimetre figure for the class, so none is claimed.",
+       "what": "A reusable interdental brush in the ISO 2 class - the middle of three sizes - for the gaps between teeth that a toothbrush cannot reach, with an angled head for the back ones.",
+       "does": "This is the piece of oral care that a brush and floss both miss: the space just under the gum line between two teeth, where the plaque that causes bleeding starts. The ISO class is how a dentist specifies the size, and buying by class rather than by guesswork is what stops a person forcing a brush that is too wide through a tight gap. The angular head reaches the molars without the contortions a straight brush needs, and the brushes are reusable until the filaments splay.",
+       "beat": "The maker prints no millimetre figure, so the class is the only size fact on the pack - if your dentist has told you a diameter, you are translating. The price is Rs 230 for ten, and they are consumables: used daily, a pack lasts a couple of months, so the real cost is a few hundred rupees a year. Anyone with very tight contacts may need the ISO 1, and anyone with bridges or implants should be sized by their dentist rather than from a shelf.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
