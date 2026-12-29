@@ -619,3 +619,23 @@ listing pools it across sizes the card says the count is the listing's rather th
 different kind. Reverted accordingly: Wakefit ShapeSense 5 inch king back to 1,62,906 and LuvLap Sunshine pram back to
 13,687, both now labelled as the listing's pooled count; the Minimalist niacinamide 20 ml card carries 1,03,833 with the
 pooling stated and no longer claims 3,974 is the size's own. The rule is in shelf-rules.md.
+
+## The variant-link sweep, all 174 (29 Dec)
+
+Every Flipkart card was opened and its page's own selectors read against the card's title: size, thickness, capacity,
+quantity and shade. The method is the one in shelf-rules.md - open the card's link, read what the page says is selected,
+compare with the title, and only then read the price and count off that same selection.
+
+Result: **2 confirmed wrong links, 1 flagged, the rest matched.**
+- Wakefit Elevate pocket spring, card "8 inch queen": link opens on Double + 6 inch.
+- SleepyCat Original Ortho, card "5 inch queen": link opens on Double + 4 inch.
+- Flagged, not confirmed: American Tourister Circurity 27 inch check-in reads "S" in the size selector, which on that
+  brand is the cabin size. Needs a second look before anything is changed.
+- Volini spray, card "2 x 60 g", page "120 g Bottle": the same thing labelled differently, accepted with the
+  equivalence noted on the card.
+
+Also settled on this pass, on Harsh's rulings: Colgate Total Advance Health pinned to its 4 x 120 g selection shows
+33,611 ratings, so the 33,581 was that pack's own count and not a pooled figure; its price read Rs 383 after four reads
+of 404, 684, 684 and 383, so it is being read twice more an hour apart before it is called settled. The Pilot Hi-Tecpoint
+listing's count has been reset to 14 from 160, so the card carries 14 and shows no rating on the face, with the old figure
+and its date kept in the proof.
