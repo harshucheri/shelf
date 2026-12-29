@@ -363,6 +363,29 @@ The lesson for this group is the same one the coffee branch produced: a marketpl
 pack are two different facts, and neither replaces the other. The card keeps the price of the channel it cites, with its
 date, and the maker's figure goes beside it when the two are close enough to confirm the product is the same.
 
+## Flipkart is readable in a browser, and it changes the counts (29 Dec)
+
+A plain fetch of Flipkart answers 429, but the cloud browser gets through, and each product page carries a JSON-LD block
+with the price, the rating and the review count for that exact pid. One line of script returns all three:
+
+    const s=[...document.querySelectorAll('script[type="application/ld+json"]')].map(x=>x.textContent).join(" ");
+    price = s.match(/"price"\s*:\s*"?([0-9.]+)/); rating = s.match(/"ratingValue"\s*:\s*"?([0-9.]+)/);
+    count  = s.match(/"reviewCount"\s*:\s*"?([0-9]+)/);
+
+That turns the 185 unopened cards from a wall into a queue. Two things it settled on the first pass, and both are
+corrections rather than confirmations:
+
+- **Wakefit ShapeSense 5 inch king: Rs 12,843 to Rs 12,969**, and the count is **26,105 for this size**, not the
+  162,906 the card carried. That 162,906 is the listing's pooled count across sizes. The card now carries the size's
+  own sample and says the pooled figure exists.
+- **LuvLap Sunshine pram: Rs 4,673 to Rs 4,499**, and **4.2 from 1,665 ratings for this variant**, not 13,687, which is
+  the pooled count across the listing's variants.
+
+Prestige's kadhai, Pampers' taped diapers, LuvLap's glass bottle and the Philips Avent bottle all matched their cards
+exactly on price, so the method is not producing noise. **The pattern across the two corrections is that pooled counts
+have been standing in for variant counts on this shelf**, and every card the JSON-LD read touches should be checked for
+it. Where a card keeps a pooled number, it must say the number is pooled, as the mattress cards already do.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
