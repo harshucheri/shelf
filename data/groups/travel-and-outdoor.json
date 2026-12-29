@@ -1122,9 +1122,186 @@
      "slug": "compact-carry",
      "name": "Compact carry",
      "gate": "A bag for a phone, cards and keys that prints its own size, weight and warranty.",
-     "emptyHead": "Waiting on the crossbody field",
-     "empty": "Jeengar's Nagaur sling prints 18 x 13 x 6 cm, about 175 g and a one-year warranty, which is a complete record. A complete record is not a comparison, so the branch stays open until the other makers in the field are read.",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Jeengar",
+       "name": "Nagaur sling, embossed leather, 18 cm",
+       "price": 1785,
+       "store": "Jeengar",
+       "url": "https://jeengar.com/products/the-nagaur-sling",
+       "image": "photos/p14/bag-jeengar-nagaur-1.jpg",
+       "images": [
+        "photos/p14/bag-jeengar-nagaur-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Certified real leather, natural grain, tanned with babul bark"
+        },
+        {
+         "k": "Size",
+         "v": "18 x 13 x 6 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "About 175 g"
+        },
+        {
+         "k": "Lining",
+         "v": "Ajrakh-print cotton"
+        },
+        {
+         "k": "Hardware",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Read on Jeengar's own store on 29 Dec 2026: Rs 1,785, or Rs 1,695 paying online, certified real leather with natural grain, tanned with babul bark and worked by hand, Ajrakh-print cotton lining, 18 x 13 x 6 cm, about 175 g, one-year warranty, and it holds a phone, cards, keys, earphones and lip balm. The page prints no hardware metal and no buyer rating or count.",
+       "what": "A small embossed leather sling for a phone, cards and keys, with its size, weight and warranty printed.",
+       "does": "It prints its weight to the gram, its size to the centimetre and a one-year warranty, and the leather is certified and tanned by a named method.",
+       "beat": "It answers more of the four facts than any crossbody above it: only the hardware metal is missing, where Coach prints no metal and no warranty and Hidesign prints no size.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
+       "why": "Certified real leather tanned with babul bark, 18 x 13 x 6 cm at about 175 g, and a one-year warranty printed by the maker."
+      },
+      {
+       "brand": "Coach",
+       "name": "Charter crossbody bag 19, pebble leather",
+       "price": 34500,
+       "store": "Coach India",
+       "url": "https://coach.in/product/charter-crossbody-bag-19-17630636",
+       "image": "photos/p14/bag-coach-charter19-1.jpg",
+       "images": [
+        "photos/p14/bag-coach-charter19-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Polished pebble leather, grade not named"
+        },
+        {
+         "k": "Size",
+         "v": "19.1 x 12.7 x 5.7 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "440 g"
+        },
+        {
+         "k": "Strap",
+         "v": "Detachable, 55.2 cm drop"
+        },
+        {
+         "k": "Hardware",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 34,500 inclusive of tax, style CR782 BLK, polished pebble leather, zip closure, detachable strap with a 55.2 cm drop, 19.1 x 12.7 x 5.7 cm, 440 g, made in the Philippines and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count.",
+       "what": "A small polished pebble leather crossbody with its size and weight printed.",
+       "does": "It prints the measurements, the weight to the gram and the exact strap drop, so the fit on a body is a fact.",
+       "beat": "It is behind the sling above it because it prints no warranty and no hardware metal, and behind on the leather, which is named as a finish rather than a grade.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
+       "why": "Polished pebble leather at 19.1 x 12.7 x 5.7 cm and 440 g with a 55.2 cm strap drop, though no metal or warranty is printed."
+      },
+      {
+       "brand": "Coach",
+       "name": "Radio camera bag, natural grain leather",
+       "price": 26999,
+       "store": "Coach India",
+       "url": "https://coach.in/product/radio-camera-bag-17630675",
+       "image": "photos/p14/bag-coach-radio-1.jpg",
+       "images": [
+        "photos/p14/bag-coach-radio-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Natural grain leather, grade not named"
+        },
+        {
+         "k": "Size",
+         "v": "22.9 x 15.2 x 6.3 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "430 g"
+        },
+        {
+         "k": "Strap",
+         "v": "Detachable, 55.2 cm drop"
+        },
+        {
+         "k": "Hardware",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, made in Vietnam and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count.",
+       "what": "A camera-shaped crossbody in natural grain leather, with its size and weight printed.",
+       "does": "It carries the same printed measurements and weight as the bag above at a larger size, in natural grain rather than pebbled leather.",
+       "beat": "It prints the same three facts and the same two gaps as the Charter, so it sits beside it rather than above.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
+       "why": "Natural grain leather at 22.9 x 15.2 x 6.3 cm and 430 g with a 55.2 cm strap drop, and no metal or warranty printed."
+      },
+      {
+       "brand": "Hidesign",
+       "name": "Marina crossbody, natural grain Soweto leather",
+       "price": 11995,
+       "store": "Hidesign",
+       "url": "https://hidesign.com/products/marina-women-brown-crossbody",
+       "image": "photos/p14/bag-hidesign-marina-1.jpg",
+       "images": [
+        "photos/p14/bag-hidesign-marina-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Natural grain Soweto leather, grade not named"
+        },
+        {
+         "k": "Hardware",
+         "v": "Solid brass, lock-and-key closure"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 11,995, natural grain Soweto leather, solid brass hardware including a lock-and-key closure and a fully leather-lined bound flap. The page prints no measurements, no warranty term and no buyer rating or count.",
+       "what": "A small crossbody in natural grain leather with solid brass and a lock-and-key closure.",
+       "does": "It names its metal as solid brass and lines the flap in leather, which is more than the two bags above say about their fittings.",
+       "beat": "It prints no size at all, so a reader cannot tell whether it fits what they carry, and it prints no warranty.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
+       "why": "Natural grain leather with solid brass and a lock-and-key closure, though Hidesign prints no size and no warranty."
+      }
+     ],
+     "more": [
+      {
+       "name": "Mokobara sling range",
+       "why": "the store's product feed truncates before its slings and no printed size, weight or warranty could be read"
+      },
+      {
+       "name": "Da Milano crossbody range",
+       "why": "the house prints measurements and a leather name but no hardware metal and no warranty, the same two gaps that put its shopper third on the handbag branch"
+      }
+     ]
     },
     {
      "slug": "handbag",
