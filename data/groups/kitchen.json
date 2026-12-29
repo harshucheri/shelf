@@ -522,7 +522,47 @@
      "slug": "steel",
      "name": "Steel",
      "gate": "Food-grade steel heavy enough not to bend in the hand, with rims that stay round.",
-     "empty": "Classic Essentials' 24-piece set is the closest, with a large buyer record and a price under a thousand rupees, and it is the next card I take here. What I want first is the maker's gauge and steel grade, because a steel plate is only as good as its gauge and the listing does not state one."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/plates-wonderchef-verona.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Steel",
+         "v": "SS304, food grade"
+        },
+        {
+         "k": "Thickness",
+         "v": "0.6 mm"
+        },
+        {
+         "k": "Size",
+         "v": "30 cm across, 12 in"
+        },
+        {
+         "k": "Pack",
+         "v": "6 dinner plates"
+        },
+        {
+         "k": "Wash",
+         "v": "Dishwasher safe"
+        }
+       ],
+       "brand": "Wonderchef",
+       "name": "Verona SS304 dinner plates, 30 cm, set of 6",
+       "price": 1999,
+       "store": "Wonderchef",
+       "url": "https://www.wonderchef.com/products/verona-ss304-12-dinner-plates-set-of-6",
+       "image": "photos/p3/plates-wonderchef-verona.jpg",
+       "proof": "Rs 1,999 for the six-plate set on Wonderchef's own store, read 29 Dec 2026; the page states 304-grade food-grade stainless steel, 0.6 mm plate thickness and dishwasher safe. Wonderchef prints one 4.5 from 20 across its whole range rather than a count for this set, so no rating or count is claimed here",
+       "what": "Six 30 cm dinner plates pressed from 304 stainless steel at 0.6 mm, mirror polished, sized for a full thali rather than a single serving.",
+       "does": "It takes a hot dal, a knife and a dishwasher without chipping, staining or holding a smell, which is what steel buys over melamine and what melamine buys over ceramic. The 304 grade is the one that does not rust or pit in Indian kitchens; cheaper plates are often 201, which spots within a year.",
+       "beat": "Where it loses: 0.6 mm is the light end for a dinner plate, so it will flex a little under a hand pressing hard on it and it dents more readily than a 0.8 mm plate; the maker's phrase is warp-resistant, and the number is the thing to judge it by. Steel also gets hot in a microwave, so these are plates for serving, not for reheating. Suits a household that wants a stack of plates that outlives a set of crockery, and Rs 333 a plate is honest for 304.",
+       "checked": "2026-12-29",
+       "evidenceNote": "No per-product buyer count: Wonderchef's store prints the same 4.5 from 20 on unrelated products in its range, so it is a shop-wide average and the card claims neither score nor count. The lead frame is the maker's white-ground shot of the six plates stacked; the styled table shot with the 30 cm dimension callout was left out because it carries the maker's banner."
+      }
+     ]
     }
    ],
    "blurb": "Plates and bowls for the table, by the material and the glaze, because that is what decides whether they chip, stain or go in the dishwasher."
