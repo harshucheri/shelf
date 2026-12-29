@@ -6,6 +6,7 @@
   const footmeta = document.getElementById('footmeta');
   const topbar = document.getElementById('topbar');
   let DATA = null;
+  let DATAHASH = '';
 
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   /* A price with paise prints both digits: a single trailing digit reads as a
@@ -29,6 +30,17 @@
     const d = new Date(Date.UTC(+m.slice(0, 4), +m.slice(4, 6) - 1, +m.slice(6, 8), +m.slice(8, 10), +m.slice(10, 12)));
     return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
   })();
+  /* The data stamp: a short hash of every byte the page loaded, printed beside
+     the build so two open tabs can be compared at a glance. The ?v= build only
+     moves when the app itself changes, which is why a night of data pushes left
+     the footer reading the same date - a stale tab and a fresh one looked
+     identical. The hash moves whenever any group file, price or reason line does. */
+  const dataHash = (o) => {
+    const s = JSON.stringify(o);
+    let h = 0x811c9dc5;
+    for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return (h >>> 0).toString(16).padStart(8, '0').slice(0, 6);
+  };
   const count = (n) => Number(n).toLocaleString('en-IN');
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -149,7 +161,7 @@
     const oldest = siteOldest();
     const counts = document.getElementById('footcounts');
     if (counts) counts.textContent = `${DATA.groups.length} groups · ${cats.length} categories · ${branchCount()} branches`;
-    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · oldest check ${oldest ? prettyDate(oldest) : DATA.built}${BUILD ? ' · build ' + BUILD : ''}`;
+    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · oldest check ${oldest ? prettyDate(oldest) : DATA.built}${BUILD ? ' · build ' + BUILD : ''}${DATAHASH ? ' · data ' + DATAHASH : ''}`;
   }
 
   /* The date a branch, a category or the whole shelf was checked is the OLDEST
@@ -610,7 +622,7 @@
       .then(([meta, man]) => Promise.all(man.groups.map((g) => j('./' + g.file)))
         .then((parts) => ({ ...meta, groups: parts.map((p, i) => ({ name: man.groups[i].name, categories: p.categories })) })))
       .then((d) => {
-        DATA = d; setFoot(); route(); wireSearch();
+        DATA = d; DATAHASH = dataHash(d); setFoot(); route(); wireSearch();
         window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
       })
       .catch((e) => { view.innerHTML = '<div class="page"><p>The shelf could not load its data.</p></div>'; console.error(e); });

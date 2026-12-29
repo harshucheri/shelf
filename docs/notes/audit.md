@@ -1160,3 +1160,17 @@ and a named crystal; a named movement with the crystal stated and a battery or s
 Every branch is closed with a heading and a note, and every note says what would open it. Nothing is carded, because nothing has been read yet - the four gates are written so
 the first maker page that prints them is the first candidate. Checked rendering at 390 px: the category page reads clean, 19 groups / 112 categories / 393 branches in the
 footer, no clipped rows.
+
+### The build stamp now moves with the data, not only with the app (30 Dec)
+
+Main caught it: the footer read "build 29 Dec 2026, 22:00" on a screenshot taken minutes after two pushes on the 30th. The cause was not a stale screenshot. The stamp was
+derived from the `?v=` on app.js, and that number is only bumped when the app itself changes - so a night of data-only pushes left every footer reading the same date, and a
+stale tab and a fresh one looked identical. The one thing the stamp exists to prevent.
+
+The footer now carries a second stamp, `data <hash>`, a six-character hash of every byte the page loaded. It moves whenever any group file, price or reason line moves, with no
+manual bump to forget. The app stamp stays beside it, because when app.js changes the hash moves anyway but the date is the readable one.
+
+Footer now reads: `325 picks · oldest check 28 Dec 2026 · build 30 Dec 2026, 05:00 · data 16fdb9`.
+
+Also fixed, found by the same sweep: the Farmina reason line was 149 characters and clipped 25 px on the product page - the only clipped route of 506. It is now 131 and says
+the same thing: "A complete adult food: chicken is 24% of the recipe and dehydrated chicken protein another 22%, so the protein is named and animal."
