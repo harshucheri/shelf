@@ -392,46 +392,36 @@
        "proof": "Read on Damro's own store on 29 Dec 2026: Rs 56,000 against a printed MRP of Rs 61,000 for the Cooper six seater set, primary material sheesham wood with a matte lacquered finish, table 150 cm wide by 90 cm deep by 77 cm high, chairs 45 x 45 x 90 cm, bench 120 x 35 x 45 cm, 12-month warranty. The page prints no weight and no buyer review.",
        "what": "A sheesham wood dining set for six: a 150 cm table, four chairs and a bench.",
        "does": "The species is printed, the table's three dimensions are printed, and the bench means six can sit without a fifth and sixth chair taking floor space.",
-       "beat": "Damro's Atlanta set is solid wood but names no species, and its table is 160 cm with six chairs and no bench; this one says what timber it is.",
+       "beat": "Damro's Atlanta is solid wood but names no species; Wooden Street's Wertex prints sheesham, its size, its weight and three years of warranty but every frame in its gallery is either watermarked across the table or a dimension diagram with arrows, so it cannot be shown here.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
        "why": "Sheesham wood named, table 150 x 90 x 77 cm printed, six seats with a bench, and 12 months of warranty."
+      }
+     ],
+     "more": [
+      {
+       "name": "Damro Atlanta six seater, Rs 39,900",
+       "why": "solid wood named, table 160 x 90 x 75 cm and a 12-month warranty printed, but the species is not named, so it fails this branch's test"
       },
       {
-       "brand": "Damro",
-       "name": "Atlanta six seater dining set, table 160 cm",
-       "price": 39900,
-       "store": "Damro",
-       "url": "https://www.damroindia.com/atlanta-6-seater-dining-set-73557347-Bengaluru",
-       "image": "photos/p14/dining-damro-atlanta-1.jpg",
-       "images": [
-        "photos/p14/dining-damro-atlanta-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Material",
-         "v": "Solid wood, lacquered, species not printed"
-        },
-        {
-         "k": "Table",
-         "v": "160 cm wide x 90 cm deep x 75 cm high"
-        },
-        {
-         "k": "Seats",
-         "v": "Six, chairs 46 x 51 x 90 cm"
-        },
-        {
-         "k": "Warranty",
-         "v": "12 months"
-        }
-       ],
-       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 39,900 against a printed MRP of Rs 49,902 for the Atlanta six seater set, primary material solid wood with a lacquered finish, table 160 cm wide by 90 cm deep by 75 cm high, chairs 46 x 51 x 90 cm, 12-month warranty, made by D.R. Exports. The page does not print which species the solid wood is, and shows no buyer review.",
-       "what": "A solid wood dining set for six with a 160 cm table and six chairs.",
-       "does": "It prints the table's three dimensions and a solid wood build, so the room it fits is known before ordering.",
-       "beat": "It is 10 cm longer than the Cooper and comes in lower, but it does not name its species, which is the fact this branch is decided on.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
-       "why": "Solid wood with the table printed at 160 x 90 x 75 cm, six chairs, and 12 months of warranty."
+       "name": "Wooden Street Wertex six seater table, Rs 29,999",
+       "why": "sheesham named, 170.2 x 91.4 x 76.2 cm, 63 kg and a 36-month warranty printed - the fullest record of any maker read - but every frame in its gallery is watermarked across the table top or is a dimension diagram with arrows, so there is no clean photograph"
+      },
+      {
+       "name": "Wooden Street Janet six seater table, Rs 19,999",
+       "why": "sheesham named, 149.9 x 91.4 x 76.2 cm and 36 months of warranty, table only, and its gallery carries the same watermark"
+      },
+      {
+       "name": "Wooden Street Saumik six seater, Rs 74,999",
+       "why": "sheesham frame but a quartz top rather than a wood top, table only, and the same watermark"
+      },
+      {
+       "name": "Damro Venis six seater, Rs 58,000",
+       "why": "solid wood structure with an MDF and veneer top, so the top is not solid wood"
+      },
+      {
+       "name": "Nilkamal dining tables, Rs 3,590 to Rs 25,500",
+       "why": "engineered wood or marble-top tables, no species named anywhere in the catalogue"
       }
      ]
     },
@@ -549,51 +539,79 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": "",
+     "gate": "Mesh named for the back, a gas lift, the three dimensions printed, and a warranty term.",
      "picks": [
       {
+       "brand": "Damro",
+       "name": "Velfire mid back chair, mesh seat and back",
+       "price": 15720,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/lmbocm014-velfire-chair-with-mesh-seat-mb-whitegrey-14460-Bengaluru",
+       "image": "photos/p14/chair-damro-velfire-1.jpg",
        "images": [
-        "photos/p5/chair-featherlite-amaze-1.jpg",
-        "photos/p5/chair-featherlite-amaze-2.jpg",
-        "photos/p5/chair-featherlite-amaze-3.jpg"
+        "photos/p14/chair-damro-velfire-1.jpg"
        ],
        "specs": [
         {
-         "k": "Seat height",
-         "v": "470-570 mm"
+         "k": "Back and seat",
+         "v": "Mesh on both, over PU foam"
         },
         {
-         "k": "Seat",
-         "v": "505 mm wide, 485 mm deep"
+         "k": "Build",
+         "v": "Nylon base, castors, gas lifter, adjustable arms"
         },
         {
-         "k": "Mesh",
-         "v": "AN70, medium back"
-        },
-        {
-         "k": "Mechanism",
-         "v": "Self-calibrating Multilock"
+         "k": "Size",
+         "v": "71 cm wide x 71 cm deep x 105 cm high"
         },
         {
          "k": "Warranty",
-         "v": "3 years on mechanisms"
+         "v": "24 months"
         }
        ],
-       "brand": "Featherlite",
-       "name": "Amaze MB mesh office chair, medium back",
-       "price": 11011,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 1655,
-       "url": "https://www.flipkart.com/featherlite-amaze-mb-mesh-fabric-office-executive-chair/p/itmf256c045e9474?pid=OSCFS4KTUQFZNPTM",
-       "image": "photos/p5/chair-featherlite-amaze-1.jpg",
-       "proof": "AN70 mesh, self-calibrating Multilock mechanism, lumbar that adjusts independently of the back, adjustable arms, seat 505 mm wide and 485 mm deep at 470-570 mm height, three-year warranty on the mechanisms, seven-day returns. Compared at Flipkart (4.4 from 1,655 ratings, Rs 11,011) and on Featherlite's own store, which lists the same medium-back without headrest at Rs 11,989 today - so Flipkart is Rs 978 cheaper than the maker. The rating count is for the Amaze MB medium-back chair on that listing, not an aggregate across variants. A third long-term owner, independent of the first two: in r/hyderabad (December 2024) a buyer who has had the Amaze since 2020 describes almost five years of heavy use and says it is still running. The rating and count on this card are Flipkart's, read on 28 December 2026.",
-       "what": "A medium-back mesh chair with a self-calibrating Multilock mechanism, a lumbar pad that moves independently of the back, adjustable arms and a fabric seat, from the largest office-chair maker in the country.",
-       "does": "The lumbar pad is the reason this chair keeps coming up: it slides up and down on its own track rather than being moulded into the back, so it lands in the curve of your lower back instead of digging in or floating in space. The mechanism calibrates its recline resistance to your weight with no lever to fiddle with, and the AN70 mesh stays taut enough that you sit against support rather than sinking into slack fabric. Longevity is what separates it from the Rs 5,000 chairs: an owner eight years in, ten hours a day, reports it still going, and a 2020 owner rates it above a costlier Featherlite on thigh and lumbar support.",
-       "beat": "Where it loses: several owners find the headrest-version mesh slightly loose out of the box, and a few need a thin lumbar cushion because of a gap at the very bottom of the back - at 5 ft 8 the seat depth is right, at 6 ft 2 check it. Featherlite's own quality control is not perfect: one buyer was sent what looked like a returned unit, and the Astro model's lumbar has been reported arriving tilted. Cost to own is low - no consumable, three years of cover on the mechanisms, and mesh does not flatten like foam - but you are tied to Featherlite for parts after that. It suits someone who sits eight hours a day and wants one chair for a decade; if you want a chair that reclines flat and looks like a racing seat, the gaming branch above is the other answer.",
-       "checked": "2026-12-28",
-       "ratingsNote": "across the colour and headrest options",
-       "why": "The lumbar pad slides to the curve of your lower back instead of sitting where the mould put it."
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 15,720 against a printed MRP of Rs 17,000 for the Velfire mid back chair, PU foam, castors, nylon base, gas lifter, chair arms and chair control, mesh for both the backrest and the seat, 71 cm wide by 71 cm deep by 105 cm high, 24-month warranty. The page prints no weight limit and no buyer review.",
+       "what": "A mid back office chair with mesh on the seat as well as the back, on a gas lift and castors.",
+       "does": "Mesh under the seat as well as behind it lets air through both, which is the point of a mesh chair in a warm room.",
+       "beat": "Damro's Quartz and Jazz put mesh on the back only, with a fabric seat, so they are half a mesh chair.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Mesh seat and back, gas lift and adjustable arms, 71 x 71 x 105 cm printed, 24 months of warranty."
+      },
+      {
+       "brand": "Damro",
+       "name": "Quartz mid back mesh chair, 106 cm high",
+       "price": 7400,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/lmbocm012-quartz-with-netted-chair-mb-black-14458-Bengaluru",
+       "image": "photos/p14/chair-damro-quartz-1.jpg",
+       "images": [
+        "photos/p14/chair-damro-quartz-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Back",
+         "v": "Mesh, with a fabric seat over PU foam"
+        },
+        {
+         "k": "Build",
+         "v": "Nylon base, castors, gas lifter, arms"
+        },
+        {
+         "k": "Size",
+         "v": "71 cm wide x 71 cm deep x 106 cm high"
+        },
+        {
+         "k": "Warranty",
+         "v": "24 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 7,400 against a printed MRP of Rs 8,000 for the Quartz mid back chair, PU foam, castors, gas lifter, chair arms and chair control, mesh fabric for the backrest with fabric upholstery on the seat, 71 cm wide by 71 cm deep by 106 cm high, 24-month warranty. The page prints no weight limit and no buyer review.",
+       "what": "A mid back mesh chair with a padded fabric seat, on a gas lift and castors.",
+       "does": "It prints its full size and two years of warranty, and the mesh back keeps a desk chair from going damp against the spine.",
+       "beat": "It does the other job in this branch: mesh behind you for air, but a padded fabric seat under you rather than mesh, and it stands 1 cm taller at 106 cm.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Mesh back, gas lift and arms, 71 x 71 x 106 cm printed, with 24 months of warranty."
       }
      ]
     },

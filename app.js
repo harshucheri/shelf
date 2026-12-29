@@ -429,8 +429,8 @@
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
-      ${judgeLine(c, b)}
       ${blocks}
+      ${judgeLine(c, b)}
       ${fieldLine(b, pl)}
       ${branchExtras(c, b)}
     </div>`;
