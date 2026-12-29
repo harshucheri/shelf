@@ -12,8 +12,8 @@
      "name": "With surge protection",
      "gate": "A board that clamps a spike, holds the plugs you actually own and states its rating.",
      "picks": [],
-     "emptyHead": "Waiting on a joule rating",
-     "empty": "Every board sold as surge protection on Flipkart is a board whose buyers number in the dozens or the low hundreds, and this is the one aisle where a thin record cannot tell you whether the thing works. Portronics' Power Plate 9 Pro, the 2,500 W seven-in-one cube at Rs 1,099, is 4.4 from 62 ratings; the boards at Rs 200 that also claim surge protection print neither a joule rating nor a clamping voltage, so there is nothing to compare them on at all. What would fill the branch: a board that prints its joule rating and its clamping voltage, from a maker whose buyers number in the thousands. The failure here is a dead laptop rather than a disappointing kettle, so a small record is not a small problem."
+     "emptyHead": "Havells prints a high-power MOV and no joule figure",
+     "empty": "Checked at the maker on 29 Dec. Havells' own Spike Star 4+1 surge and spikeguard page states the protection as \"a high power MOV\" and adequate socket spacing, and prints no joule rating anywhere on it - no figure to compare against another board, which is the one number this branch's gate asks for. A MOV is the component that does the clamping; its joule rating is how much energy it can absorb before it stops protecting, and without that number two boards at Rs 700 and Rs 2,400 look identical on paper. What would fill this branch: a board whose own maker page prints its surge energy in joules and its clamping voltage, with a fuse rating. Until then the honest advice is that any board with a MOV is better than a plain strip, and none of them can be ranked."
     },
     {
      "slug": "plain",
