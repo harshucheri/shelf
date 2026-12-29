@@ -224,8 +224,8 @@
      "slug": "infused",
      "name": "Infused",
      "gate": "Honey with something steeped in it that you can taste, not a flavour name printed on a label.",
-     "empty": "Infused honey is sold in small jars with small rating counts: Nature's Nectar tulsi honey is 4.3 with 255 ratings, Nutricrate's tulsi honey 4.2 with 135, and the higher-count jars are plain wild forest honey with no infusion. The branch stays empty.",
-     "emptyHead": "Infused jars are rated in the low hundreds"
+     "empty": "Infused honey fails the same way soft luggage does, on two facts at once. The listings that carry a real buyer count on Flipkart are tulsi and ginger jars rated 4.1 from 76, 4.1 from 57 and 3.4 from 5, all under the shelf bar, and none of them prints how much of the infusion is in the jar, which is the number that would tell you whether you are buying honey with ginger in it or honey with a flavour name on the label. The house stores that do print their ingredients have no review base at all, and the one that prints composition and a count together, Indigenous Honey, publishes a machine-written review in its own list. So the branch stays empty. It fills the day a maker prints the grams of infusion per jar beside a real sample.",
+     "emptyHead": "No infused jar has both a printed infusion and a buyer base"
     }
    ],
    "floor": {
