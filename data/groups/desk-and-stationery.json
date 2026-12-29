@@ -218,8 +218,8 @@
      "slug": "label-printers",
      "name": "Label printers",
      "gate": "A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.",
-     "emptyHead": "Label printers are a real decision with no data here",
-     "empty": "Thermal against inkjet is a real question - thermal needs no ink but only prints on thermal labels, and a Brother or Casio label maker is the thing most homes actually want. The listings here are generic thermal printers with no counts. What would earn the place is a named label maker with a real record and a stated label cost."
+     "emptyHead": "The label printer makers have no readable store either",
+     "empty": "Checked at the makers on 29 Dec: niimbot.in, niimbotindia.com and supvanindia.com do not resolve, and Portronics' catalogue - 250 products, the largest Indian accessories store that publishes one - carries no label printer. What the marketplace sells is either a shipping-label printer for a warehouse or a price gun for a shop, and neither is the desk label maker this branch is about. What would fill it: a label printer whose own page prints its resolution in dpi, its maximum label width and whether it needs a phone or works standalone."
     }
    ],
    "blurb": "Label printers and the paper you keep, kept findable."
