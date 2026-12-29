@@ -307,6 +307,25 @@ Two maker frames were fetched and both were refused on inspection, which is why 
 So the honest state is that these eight cards wait on a photograph of the size they name. They should not publish
 without one, and none of them should be padded with a stand-in from a sibling size.
 
+## Where the audit stands, 29 Dec 2026
+
+274 cards across 214 carded branches in nineteen groups. Every category on the shelf now names the one printed fact that
+decides quality in it, which is Harsh's rule and the spine the rest of the work hangs on.
+
+- **26 cards were re-opened at their own maker today** and every one still sells at its carded price, except the SwitchBot
+  motor, which was 58 per cent wrong and is corrected.
+- **29 cards are marketplace-only and dated.** They say on the card when their listing was read and that Flipkart answers
+  429 or Amazon is unavailable. Their prices are as true as their read date, not as true as today.
+- **219 cards carry a price with a read date but were not re-opened today.** That is the honest remaining number, and it is
+  the queue: each one needs its own link opened, the variant pinned, and the price compared before it can be called
+  verified.
+- **8 cards have no photograph** and are listed above by name.
+
+Four kinds of defect were found and fixed along the way, each of which had been invisible: proofs that never printed the
+price they proved (more than a hundred), a shared counter claimed by two products (the SleepyCat toppers), a card that
+contradicted itself on whether a count exists (the Milton tiffin), and two links that no longer were the product they
+named (the Havells switch, now fixed, and the SwitchBot price, corrected).
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
