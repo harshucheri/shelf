@@ -366,8 +366,45 @@
      "slug": "steel-bottles",
      "name": "Steel bottles",
      "gate": "Stainless steel, food grade, double-walled so it insulates, with a lid that seals. The grade is named where the brand publishes it.",
-     "empty": "The bottle is chosen: the Milton Aura 1000, 4.3 from 6,640 buyers at Rs 988, in stock. Only the picture is missing. Milton, Flipkart and Nykaa publish it beside its printed retail box, pasted into a desk scene under a printed banner, or as marketing graphics with callouts. A frame of the bottle alone would fill this branch.",
-     "emptyHead": "Waiting on a clean photograph"
+     "picks": [
+      {
+       "images": [
+        "photos/p3/bottle-milton-aura1000.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1000 ml"
+        },
+        {
+         "k": "Steel",
+         "v": "SS304 inside and outside"
+        },
+        {
+         "k": "Insulation",
+         "v": "Double wall, vacuum, copper coated"
+        },
+        {
+         "k": "Certification",
+         "v": "ISI marked"
+        }
+       ],
+       "brand": "Milton",
+       "name": "Aura 1000 thermosteel bottle, ISI certified, 1000 ml",
+       "price": 903,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 36568,
+       "url": "https://www.flipkart.com/milton-aura-1000-thermosteel-water-bottle-isi-certified-24-hr-hot-cold-ml-stainless-steel-flask/p/itmfcbd58a9baa92?pid=BOTGFKXH5YHYGYWG",
+       "image": "photos/p3/bottle-milton-aura1000.jpg",
+       "proof": "4.3 from 36,568 ratings on the Flipkart listing that carries the Rs 903 price, down from an MRP of Rs 1,270, read 29 Dec 2026; the page states SS304 stainless steel inside and outside, vacuum insulation and a copper coating, and the bottle carries the ISI mark",
+       "what": "A one-litre steel flask with a double wall, a vacuum gap and a copper coating between the two skins, sealed by a screw lid with a carry strap.",
+       "does": "It holds a litre of water at temperature for most of a working day, which is the job: the copper layer is there to stop heat crossing the vacuum gap by radiation, and it is the difference between a flask that is still cold at four o'clock and one that is merely not warm. The ISI mark is the one claim here that a third party checked rather than the maker.",
+       "beat": "Where it loses: a litre of steel weighs about a kilo full, so it is a bag bottle rather than a desk bottle, and the wide body does not fit a car cup holder. The coating is a finish, not armour, so a drop on a hard floor dents the outer skin and a dent can break the vacuum seal. At Rs 903 it costs three times a plastic bottle that does the same job badly. Suits someone carrying water to an office or a site all day, not someone who wants a light bottle for a walk.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The lead frame is Milton's construction cutaway from the Flipkart gallery with the heading cropped off, kept because the double wall, the vacuum gap and the copper coating are what the money buys on a flask. The bottle-beside-its-box shot and the coloured claim graphics on the same gallery were refused."
+      }
+     ]
     },
     {
      "slug": "plastic-bottles",
