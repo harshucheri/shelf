@@ -22,3 +22,22 @@ The rule for all ten: if the first branch cannot be carded from a maker who prin
 **Foil.** HOMEFOIL's own store sells ALU ALU 18 m at Rs 301 with the record printing 11 micron, 18 metres, aluminium, microwaveable: no. That is the deciding figure, printed at the maker. Its rating count is unverified - the page needs a read. Flipkart's foil aisle is house labels (AAYAR, WrapAll, Kitchenmate) with micron in the title and counts in the hundreds at best, so the maker route is the one to use.
 
 **Frame check.** Both candidates have a usable frame: the EVEREADY pack shot is ten bulbs and boxes on white at 1500 px, and ALU ALU's is the pack with a drawn sheet on white. Both seen, both usable.
+
+## 4. Writing and paper — CARDED (one pick), 29 Dec 2026
+
+Branch `fine-point-pens` under `writing-and-paper` in `desk-and-stationery.json`.
+Gate: a pen with its tip size printed by the maker, in a stated pack size, with a real sample.
+
+- **Carded: Pilot Hi-Tecpoint 05, 0.5 mm, pack of 6, Rs 358, 4.4 from 160 ratings on Flipkart.**
+  Tip size is printed on the barrel in the maker's own photograph and in the listing title, which
+  also names it a roller ball rather than a gel pen.
+- **Held out: Reynolds Jiffy (Blue), pack of 50, Rs 369, 4.2 from 6,473 ratings** on
+  `flipkart.com/reynolds-jiffy-gel-pen-blue/p/itmbcf5dd9489160`. Neither the listing nor its own
+  jar photograph prints a tip size, so it fails the gate as written. Re-check if a Reynolds page
+  or an expanded retailer spec table states 0.5 mm.
+- **Held out: Classmate Octane Gel Pen, pack of 25, Rs 187, 4.3 from 21,302 ratings.** No tip size
+  printed on the page at all. 21,302 is also large enough to suspect a shared counter.
+- Maker routes tried: pentel.co.in products.json works but records are title and price only;
+  lincpen.com, unibox/uniball.co.in, camlin, domsindia.com and luxorpen.com expose no products.json.
+- Next route for a second pick: a maker whose page states the tip size (Pentel's Energel 8-piece set
+  at Rs 320 is a candidate once a page prints 0.5 mm), or an expanded retailer spec table.
