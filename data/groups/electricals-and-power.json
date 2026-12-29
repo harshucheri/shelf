@@ -103,8 +103,8 @@
      "name": "Plain",
      "gate": "A board with a master switch that cuts every socket at once, shutters inside each socket, and enough cord to reach the wall from where the desk actually sits.",
      "picks": [],
-     "emptyHead": "No plain board worth a card yet",
-     "empty": "The board that was here was called a spike guard and had no joule rating, no fuse and no metal-oxide varistor, so it sold the name and not the protection. The current answer to this job states its surge energy in joules and carries a fuse; until one does, this branch stays empty."
+     "emptyHead": "The board is printed; the owners are not",
+     "empty": "Re-read on 29 Dec 2026 against the gate rather than against the joules. Ambrane's own store prints what this branch asks for on the SmartStrip+: a single switch that cuts every socket, a child-protection circuit in the sockets, and a 3 m cord, at Rs 1,199, plus 2500 W, surge and short-circuit protection, ABS body and a 365-day warranty. It prints no joule rating and no metal-oxide varistor figure, which the earlier note treated as the bar; the gate as written asks for the switch, the shutters and the cord, and this board states all three. What is missing is owners - Ambrane's own page carries no rating count, and the Flipkart results for this board are a mixed grid where the counts cannot be tied to the model. What would fill it: a rating count on this board, or another maker printing the same three facts with one."
     },
     {
      "slug": "with-usb",
