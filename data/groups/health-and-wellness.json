@@ -45,7 +45,7 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 76,636 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Covers what an Indian diet usually misses - vitamin D, B12 and zinc - at doses the body can use rather than megadoses.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       },
       {
        "brand": "Revital H",
@@ -81,7 +81,7 @@
        "ratingsNote": "4.4 from 35,057 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "evidenceNote": "The rating is the Flipkart listing's, 4.4 from 35,051 ratings. The price is Rs 337 for the 30-count pack, read on that listing today; the page's default pin was 400020 because 110022 could not be set, so the figure is a Mumbai reading and a Delhi pin may differ by a few rupees. Two things about the pack word, which the listing gets wrong and the card does not: the seller's selection label says capsules, but the pack photograph prints 30 TABLETS, Tata 1mg sells the same 30-count as tablets at Rs 375, and Flipkart's own MRP for the 30-count is Rs 375, which is the tablets price. Three sources agree on tablets against one label, so the card describes the box: 30 tablets. The listing also carries a 60-count pack at Rs 518, which is not the pack this card prices. Amazon is unreachable for a read and is treated as closed.",
        "why": "The one with trials behind the formula rather than only a label, so a doctor is unlikely to raise an eyebrow.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       }
      ]
     },
@@ -123,7 +123,7 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 84,353 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "A standard daily dose of the two omega-3 fats, at the strength the evidence is for. Take it with food and it does not repeat.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       },
       {
        "brand": "Tata 1mg",
@@ -158,7 +158,7 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 23,634 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "The same daily omega-3 dose from a company that dispenses medicines, so the sourcing is somebody's actual business.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       }
      ]
     },
@@ -200,7 +200,7 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 12,006 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Keeps vitamin D topped up and adds K2, which steers the calcium D3 helps absorb into bone rather than artery.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       }
      ]
     },
@@ -242,7 +242,7 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.2 from 91,236 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Protein per gram that real food struggles to match in India, from a label that has been independently assayed for years.",
-       "countLabel": "listing"
+       "countLabel": "ratings"
       }
      ]
     }
