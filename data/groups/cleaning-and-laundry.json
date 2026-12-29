@@ -337,8 +337,37 @@
     {
      "slug": "bars",
      "name": "Bars",
-     "gate": "A bar that shifts collar grime without shredding the fabric.",
+     "gate": "What the bar is made of, because it is rubbed straight onto a collar and then onto the hands.",
      "picks": [
+      {
+       "brand": "BubbleNut Wash",
+       "name": "Natural laundry detergent bar, pack of 3 x 100 g",
+       "price": 399,
+       "store": "BubbleNut Wash",
+       "url": "https://bubblenutwash.com/products/natural-laundry-detergent-bar-100gm",
+       "why": "Made from soapnut saponin and saponified coconut oil rather than a synthetic detergent, so it lifts collar grime without leaving the fabric stiff or the hands sore.",
+       "proof": "BubbleNut prints the full ingredient list - saponin extracted from soapnuts, water, saponified coconut oil and essential oil - and sells this as a pack of three 100 g bars at Rs 399 on the maker's own store, read 29 Dec 2026. The store carries no customer rating. No bar in this field prints a surfactant percentage, so the ingredient list is the fact here.",
+       "checked": "2026-12-29",
+       "image": "photos/p6/laundry-bar-bubblenut-1.jpg",
+       "images": [
+        "photos/p6/laundry-bar-bubblenut-1.jpg"
+       ]
+      },
+      {
+       "brand": "Earthy Sapo",
+       "name": "Laundry wash bar, unscented, 100 g",
+       "price": 340,
+       "store": "Earthy Sapo",
+       "url": "https://earthysapo.com/products/laundry-wash-bar-100g",
+       "why": "Unscented and free of synthetic detergent, which is what makes it safe on baby clothes and on skin that reacts to a supermarket bar.",
+       "proof": "Earthy Sapo prints 100% natural and handmade, unscented, no synthetic detergents, and sells the 100 g bar at Rs 340 on the maker's own store, read 29 Dec 2026. The store carries no customer rating, and the page prints no surfactant figure.",
+       "checked": "2026-12-29",
+       "image": "photos/p6/laundry-bar-earthysapo-1.jpg",
+       "images": [
+        "photos/p6/laundry-bar-earthysapo-1.jpg"
+       ],
+       "evidenceNote": "The maker's page prints 'Price: 100 INR' beside the net weight line; the store's own product data gives Rs 340, which is the price on the card."
+      },
       {
        "brand": "Tide",
        "name": "White Detergent Bar, value pack of 5 x 200 g",
@@ -384,7 +413,18 @@
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
        "image": "photos/p4/det-bars.jpg",
        "ratingsNote": "Rs 114 unchanged, 4.3 from 108 ratings for the five-bar pack, where the listing's pooled count reads 1,192",
-       "why": "A bar puts the detergent straight on a collar or cuff before the wash, which is the step a liquid cannot do. For grime that survives the machine."
+       "why": "Puts the detergent straight on a collar or cuff before the wash, which is the step a liquid cannot do. For grime that survives the machine."
+      }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: the supermarket bar brands through the marketplaces, and the specialist laundry bars at BubbleNut Wash, Bon Organics and Earthy Sapo. No bar in this field prints a surfactant percentage, so the comparison is what the bar is made of: the specialist bars print saponified oils or soapnut saponin, and the supermarket bars print neither an ingredient list nor a figure on their own pages.",
+     "more": [
+      {
+       "name": "Bon Organics Bio Laundry Bar, Rs 127",
+       "why": "prints saponified organic oils with no harsh chemicals, colours or fragrance, but its own page prints no weight, so it cannot be put on a per-100 g footing with the two carded bars"
+      },
+      {
+       "name": "Anuved Bio-D laundry bar",
+       "why": "markets itself on being gentle but prints no ingredient list on its page, so it cannot be judged on what it is made of"
       }
      ]
     },
