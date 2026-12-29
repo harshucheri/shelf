@@ -62,8 +62,10 @@
        "rating": 4.2,
        "ratings": 2696,
        "url": "https://www.flipkart.com/strauss-silicone-resistance-bands-loop-band-exercise-stretch/p/itm85b53d5965930?pid=FNBG6UQYMECVVZVM",
-       "image": "",
-       "images": [],
+       "image": "photos/p14/bands-strauss-silicone-1.jpg",
+       "images": [
+        "photos/p14/bands-strauss-silicone-1.jpg"
+       ],
        "specs": [
         {
          "k": "In the box",

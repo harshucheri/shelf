@@ -2312,8 +2312,10 @@
        "rating": 4.5,
        "ratings": 1137,
        "url": "https://www.flipkart.com/gillette-shaving-gel-sensitive-skin-aloe/p/itmex2q2xzzjhxej?pid=SCREUFSYFYYDAQAV",
-       "image": "",
-       "images": [],
+       "image": "photos/p14/gel-gillette-sensitive-60g-1.jpg",
+       "images": [
+        "photos/p14/gel-gillette-sensitive-60g-1.jpg"
+       ],
        "specs": [
         {
          "k": "Size",
@@ -2578,8 +2580,10 @@
        "rating": 4.4,
        "ratings": 6318,
        "url": "https://www.flipkart.com/bodywise-10-urea-body-lotion-48-hour-dry-skin-relief-very-flaky/p/itm38483416e694e?pid=BWSH4EAXN89YXZXG",
-       "image": "",
-       "images": [],
+       "image": "photos/p14/bodylotion-bodywise-urea-1.jpg",
+       "images": [
+        "photos/p14/bodylotion-bodywise-urea-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
