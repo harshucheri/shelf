@@ -148,8 +148,21 @@ summary block is not a source.** Where the page is showing a discount, the card 
 names the variant, and never prints the MRP as the price. This cost an hour today and would have put three wrong
 prices on cards.
 
+## Batch 3: cleaning and laundry (10 cards) - partial
+
+Only one card in this group cites a maker. Dreame D10 Plus Gen 2 reads Rs 22,999 on in.dreametech.com, matching the
+card, against an MRP of Rs 49,998, with 6,000 Pa, 90 days of dust collection, a 2-in-1 vacuum and mop, a floating
+brush and a 5,200 mAh battery printed in its own product record. The card's caution stands: the manual prints 75 W
+rated power and no pascal figure, so the 6,000 Pa is the page's marketing number, not a measured one.
+
+The other nine are marketplace-only and could not be re-read today: Dyson V8 Absolute, AGARO Supreme cordless, Tineco
+Floor ONE i5 Stretch Plus II (all Amazon, unavailable), and Surf Excel front and top load, Tide bars, Vim gel, Finish
+tablets and the Scotch-Brite squeegee (all Flipkart, which answers 429 to every fetch). Their prices, counts and
+printed facts stand as dated readings until a route to those listings opens; none of them is a maker page, so the
+maker-first sweep has nothing to fall back on here. Recorded rather than guessed.
+
 ## What remains
 
-Bedroom and bedding is closed. About 106 cards left: cleaning and laundry, desk and stationery, electricals and power, fitness, health
+Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
 and wellness, kitchen, pets, travel and outdoor, tools and hardware, and the large appliances. Work them in that order,
 variant pinned on every price, and append findings here as each category closes.
