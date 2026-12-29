@@ -5,7 +5,7 @@
    "slug": "supplements",
    "name": "Supplements",
    "kind": "specialist",
-   "gate": "An active at a dose that does something, from a maker who will show you the test.",
+   "gate": "The deciding fact is the printed active with its dose per serving - the EPA and DHA in milligrams, the IU of a vitamin, the CFU of a probiotic - because a supplement that prints a blend and no dose has told you nothing you can check.",
    "branches": [
     {
      "slug": "multivitamins",
@@ -241,7 +241,7 @@
    "slug": "first-aid",
    "name": "First aid",
    "kind": "mainstream",
-   "gate": "The things you reach for in the first five minutes, complete and in date.",
+   "gate": "The deciding fact is the printed active ingredient with its percentage and the pack size, since the active is what the bottle does and the percentage is how much of it there is.",
    "branches": [
     {
      "slug": "kits",
@@ -351,7 +351,7 @@
    "slug": "pain-relief",
    "name": "Pain relief",
    "kind": "mainstream",
-   "gate": "What is in the tube decides what it does: a counterirritant rub changes what you feel, a topical anti-inflammatory gel works on the joint. Neither replaces a doctor when pain lasts.",
+   "gate": "The deciding fact is the printed active ingredient with its percentage, because a counterirritant rub and a local anaesthetic gel are different medicines in the same aisle.",
    "branches": [
     {
      "slug": "topical-gels",
@@ -560,7 +560,7 @@
    "slug": "home-diagnostics",
    "name": "Home diagnostics",
    "kind": "specialist",
-   "gate": "A reading you can trust, on a device that survives daily use.",
+   "gate": "The deciding fact is the printed accuracy claim - millimetres of mercury for a blood pressure monitor, a percentage of oxygen saturation for a pulse oximeter - with the validation behind it, since a reading you cannot trust is worse than no reading.",
    "branches": [
     {
      "slug": "bp-monitors",
@@ -785,7 +785,7 @@
          "v": "Six months, on registration"
         }
        ],
-       "proof": "Rs 937 for the 217 in white read on Dr Trust's own store on 29 Dec 2026; that product page prints the three measurements (SpO2, pulse rate, perfusion index), the OLED display, the medical-grade silicone finger chamber, the two AAA batteries and the six-month warranty. No rating is claimed: Flipkart carries no listing for the 217 at all, checked on 29 Dec 2026, and the maker publishes none. No accuracy band is printed anywhere in this market.",
+       "proof": "Rs 937 for the 217 in white read on Dr Trust's own store on 29 Dec 2026; that product page prints the three measurements (SpO2, pulse rate, perfusion index), the OLED display, the medical-grade silicone finger chamber, the two AAA batteries and the six-month warranty. No rating is claimed: Flipkart carries no listing for the 217 at all, checked on 29 Dec 2026, and the maker publishes none. No accuracy band is printed anywhere in this market. Re-opened on Dr Trust's own store on 29 Dec 2026: the page still sells the 217 in white at Rs 937, the only variant on its record.",
        "what": "A fingertip oximeter: a clip over the nail that shines red and infrared light through the finger and works out how much oxygen the blood is carrying from how much of each colour comes back.",
        "does": "It shows three numbers rather than one. The perfusion index is the one that matters and the cheap devices leave out: it says how strong the pulse at the fingertip is, so a low reading tells you the 94% beside it may be the device struggling rather than the lungs. The finger chamber is medical-grade silicone rather than hard plastic, which is what makes a two-minute reading comfortable enough to repeat, and it is the cheapest of the three at Rs 937.",
        "beat": "No rating is claimed for this one, because Flipkart carries no listing for the 217 and the maker publishes none, so the two cards below are the ones with owners behind them. It also makes no water-resistance claim, where both of those print splash resistance. It suits someone who wants the perfusion index on a budget and does not need a record to go with it.",
