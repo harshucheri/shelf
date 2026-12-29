@@ -295,3 +295,9 @@ because the fetched page defaults to a different variant: the American Tourister
 variant at Rs 4,085 while the card is the 68 cm check-in at Rs 5,390; the Wakefit Elevate page opened on 6 inch variants
 while the card is the 8 inch queen; the STIM interdental page opened on 6 brushes at Rs 180 while the card's 10-brush pack
 is Rs 230 and was right all along. Read the variant list, match the size the card names, and only then compare.
+
+**The price check, as a procedure rather than a care.** Open the card's own cited URL. Where the listing carries a
+variant selector, pin it to the size, pack or colour the card names, and only then read the number. If the selector
+cannot be pinned to that variant, the price is unverified and the card keeps what it has - a wrong price is worse than a
+stale one, because it is confidently wrong and it looks like work. Note which variant was read, in the proof line, when
+the page carries more than one.
