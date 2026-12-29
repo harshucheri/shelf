@@ -468,3 +468,8 @@ body.is-home .foot { display: none; }
 /* The field a pick was chosen from: the count is the argument against a casual pick. */
 .field-line{margin:.1rem 0 1.1rem;font-size:.86rem;line-height:1.5;color:var(--muted,#6b6558);max-width:46rem}
 .field-line strong{font-weight:600;color:inherit}
+
+/* A closed disclosure needs to look like it opens: the marker is the only affordance. */
+.more > summary, .judge > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.more-x::after { content: '+'; font: 500 15px/1 var(--sans); color: var(--ink-3); }
+details[open] > summary .more-x::after { content: '\2212'; }

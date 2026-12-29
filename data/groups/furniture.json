@@ -362,6 +362,42 @@
      "gate": "Solid wood named with its species, the table's three dimensions printed, and a warranty term.",
      "picks": [
       {
+       "brand": "Wooden Street",
+       "name": "Wertex six seater dining table in sheesham, 170 cm",
+       "price": 29999,
+       "store": "Wooden Street",
+       "url": "https://www.woodenstreet.com/product/wertex-6-seater-dining-table",
+       "image": "photos/p14/dining-woodenstreet-wertex-1.jpg",
+       "images": [
+        "photos/p14/dining-woodenstreet-wertex-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Sheesham wood, honey finish"
+        },
+        {
+         "k": "Size",
+         "v": "170.2 cm long x 91.4 cm wide x 76.2 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "63 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Wooden Street's own store on 29 Dec 2026: Rs 29,999 against a printed MRP of Rs 56,999 for the Wertex six seater table, sheesham wood throughout including the top, honey finish, 170.2 cm long by 91.4 cm wide by 76.2 cm high, 63 kg, no storage, with a 36-month warranty and free installation. The page prints no buyer rating on this listing. The photograph is a customer's own picture from the listing's review gallery, which is the only unmarked frame in the gallery: the studio frames carry a Wooden Street label printed on the table top and the rest are dimension diagrams.",
+       "what": "A sheesham wood dining table for six, 170 cm long, with its weight and full size printed.",
+       "does": "It prints the species, all three dimensions, the weight and three years of warranty, which is the fullest record of any dining table read for this branch.",
+       "beat": "Damro's Cooper names sheesham and gives a year of warranty, and Wooden Street's own Janet stops at 149.9 cm; this one is longer, heavier and covered for three years.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026; photograph is the listing's customer picture.",
+       "why": "Sheesham named, 170.2 x 91.4 x 76.2 cm and 63 kg printed, and 36 months of warranty with free installation."
+      },
+      {
        "brand": "Damro",
        "name": "Cooper six seater dining set in sheesham, table 150 cm",
        "price": 56000,
@@ -392,7 +428,7 @@
        "proof": "Read on Damro's own store on 29 Dec 2026: Rs 56,000 against a printed MRP of Rs 61,000 for the Cooper six seater set, primary material sheesham wood with a matte lacquered finish, table 150 cm wide by 90 cm deep by 77 cm high, chairs 45 x 45 x 90 cm, bench 120 x 35 x 45 cm, 12-month warranty. The page prints no weight and no buyer review.",
        "what": "A sheesham wood dining set for six: a 150 cm table, four chairs and a bench.",
        "does": "The species is printed, the table's three dimensions are printed, and the bench means six can sit without a fifth and sixth chair taking floor space.",
-       "beat": "Damro's Atlanta is solid wood but names no species; Wooden Street's Wertex prints sheesham, its size, its weight and three years of warranty but every frame in its gallery is either watermarked across the table or a dimension diagram with arrows, so it cannot be shown here.",
+       "beat": "It is the other job in this branch: the Wertex is the table alone, while this brings the seating with it - four chairs and a 120 cm bench - so a room that needs to seat six from one order takes this one.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
        "why": "Sheesham wood named, table 150 x 90 x 77 cm printed, six seats with a bench, and 12 months of warranty."
@@ -402,10 +438,6 @@
       {
        "name": "Damro Atlanta six seater, Rs 39,900",
        "why": "solid wood named, table 160 x 90 x 75 cm and a 12-month warranty printed, but the species is not named, so it fails this branch's test"
-      },
-      {
-       "name": "Wooden Street Wertex six seater table, Rs 29,999",
-       "why": "sheesham named, 170.2 x 91.4 x 76.2 cm, 63 kg and a 36-month warranty printed - the fullest record of any maker read - but every frame in its gallery is watermarked across the table top or is a dimension diagram with arrows, so there is no clean photograph"
       },
       {
        "name": "Wooden Street Janet six seater table, Rs 19,999",
@@ -422,6 +454,10 @@
       {
        "name": "Nilkamal dining tables, Rs 3,590 to Rs 25,500",
        "why": "engineered wood or marble-top tables, no species named anywhere in the catalogue"
+      },
+      {
+       "name": "Wooden Street Wertex in walnut finish, Rs 29,999",
+       "why": "same table and facts in the other finish; the honey finish is carded because its review gallery carries a customer photograph of the actual table"
       }
      ]
     },
@@ -458,65 +494,96 @@
     {
      "slug": "writing-desks",
      "name": "Writing desks",
-     "gate": "",
-     "empty": "Study tables sell as Rs 300 folding laptop tables: 3.9 from 70,264 ratings (Rs 498) and 3.9 from 22,174 (Rs 298).",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named, the three dimensions printed, a cupboard or drawer count, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Damro",
+       "name": "Carrel study desk with drawer and cupboard, 120 cm wide",
+       "price": 13220,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/ksd019-study-desk-with-2-door--adjustable-top-m42m41-7155-Bengaluru",
+       "image": "photos/p14/desk-damro-carrel-1.jpg",
+       "images": [
+        "photos/p14/desk-damro-carrel-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "120 cm wide x 60 cm deep x 93 cm high"
+        },
+        {
+         "k": "Storage",
+         "v": "Top shelf, drawer and a two door cupboard"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 13,220 against a printed MRP of Rs 14,690 for the Carrel study desk with a drawer and a two door cupboard, engineered wood with a melamine finish, 120 cm wide by 60 cm deep by 93 cm high, with a raised shelf along the back, 36-month warranty, made by D.R. Exports. The page prints no weight and no buyer review.",
+       "what": "An engineered wood study desk with a raised back shelf, a locking drawer and a two door cupboard, 120 cm wide.",
+       "does": "It prints all three dimensions and keeps the books and papers in the desk rather than on it, with a 60 cm depth that takes a laptop and a file.",
+       "beat": "Damro's Maniac prints the same build, and the small computer tables in the other branch stop at 40 cm deep with no cupboard, so this is the one that holds a study.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood, 120 x 60 x 93 cm printed, drawer and two door cupboard, and 36 months of warranty."
+      }
+     ]
     },
     {
      "slug": "computer-desks",
      "name": "Computer desks",
-     "gate": "",
+     "gate": "The board named, the three dimensions printed, and a warranty term.",
      "picks": [
       {
+       "brand": "Damro",
+       "name": "Aero computer table on castors, 80 cm wide",
+       "price": 4990,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/kct034-computer-table-with-castors-m42-9231-Bengaluru",
+       "image": "photos/p14/desk-damro-aero-1.jpg",
        "images": [
-        "photos/p6/desk-wakefit-shea-1.jpg"
+        "photos/p14/desk-damro-aero-1.jpg"
        ],
        "specs": [
         {
-         "k": "Worktop",
-         "v": "120 x 60 cm, 18 mm engineered wood"
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
         },
         {
-         "k": "Finish",
-         "v": "Pumic grey laminate"
+         "k": "Size",
+         "v": "80 cm wide x 40 cm deep x 79 cm high"
         },
         {
-         "k": "Height",
-         "v": "75 cm"
-        },
-        {
-         "k": "Frame",
-         "v": "Powder-coated steel, anti-wobble bracing"
-        },
-        {
-         "k": "Weight",
-         "v": "19.5 kg"
-        },
-        {
-         "k": "Assembly",
-         "v": "Knock-down, on delivery"
+         "k": "Build",
+         "v": "Keyboard shelf, drawer, tower shelf, on castors"
         },
         {
          "k": "Warranty",
-         "v": "One year"
+         "v": "12 months"
         }
        ],
-       "brand": "Wakefit",
-       "name": "Shea Engineered Wood Study Table",
-       "price": 5849,
-       "store": "Wakefit",
-       "rating": 4.3,
-       "ratings": 2603,
-       "url": "https://www.wakefit.co/study-tables/shea-study-table/WSTSHEAPG",
-       "image": "photos/p6/desk-wakefit-shea-1.jpg",
-       "proof": "Maker's own page, read 29 December 2026: Rs 5,849 in stock, rated 4.3 from 2,603 reviews - reviews, not ratings, because the maker asks for one where a marketplace collects a star tap, and the two are not the same unit. Flipkart carries the same table twice: the Pumic Grey study listing (pid OSTGXDEVGHA39ZPT) at Rs 5,909 with 4.5 from 29 ratings, and the Columbian Walnut multipurpose listing (pid OSTGHUCBZGZYKKGH) at Rs 5,869 with 4.5 from 193 - different variants of one line, which is why neither listing carries the maker's sample. Dimensions, board thickness, warranty and frame come from the study listing's spec block: width 120 cm, height 75 cm, depth 60 cm, 18 mm engineered wood at 680-750 kg/m3, powder-coated metal frame, cable port, knock-down, one-year warranty. The frame is the Pumic Grey listing's own gallery image, matched on model WSTSHEAPG; the first frame I built was the Walnut variant's render and was replaced, because a render of the sibling is the same failure as a borrowed rating.",
-       "what": "A 120 x 60 cm desk at 75 cm - the height a normal chair expects - in 18 mm engineered wood on a powder-coated steel frame, sold by Wakefit direct at Rs 5,849.",
-       "does": "This is the first desk in this group that is furniture rather than a folding laptop table, and the two numbers that make it one are the 18 mm board and the 75 cm height. Most desks at this money are 15 mm particle board on thin legs, which is why they bow under a monitor in a year and why the height comes out at 72 or 73 cm, low enough that you sit hunched. Wakefit's own store carries 2,603 reviews at 4.3, which is a real sample rather than the twenty-nine on its Flipkart study-table listing. It also has a cable port through the top, edge banding on the board, and enough weight in the steel frame that it does not walk across the floor when you push back from it.",
-       "beat": "Where it loses: the top is particle board under a laminate, so a wet glass left overnight swells an edge and the swelling never goes back - the one-year warranty will not cover it, and one year is short for furniture you keep for a decade. It arrives knock-down, so any wobble it has is the wobble you assembled into it, and there are no drawers at all, only the open shelf underneath, which means papers live in a box on top of the desk. At 60 cm deep a 27-inch monitor sits closer than you would like; if that is the plan, the 75 cm deep desks are worth the extra. Cost to own is nothing beyond a dry cloth. It suits a rented flat or a corner of a bedroom that has to work as an office; the step up is a height-adjustable desk if standing part of the day matters.",
-       "checked": "2026-12-29",
-       "ratingsNote": "4.3 from 2,603 reviews, the maker's own count",
-       "countLabel": "reviews",
-       "why": "A proper desk rather than a folding table: 75 cm high so the wrists sit level, and 18 mm board that does not flex under a monitor."
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 4,990 for the Aero computer table, engineered wood with a melamine finish, 80 cm wide by 40 cm deep by 79 cm high, on castors with a pull-out keyboard shelf, a locking drawer and a shelf for the tower, 12-month warranty. The page prints no weight and no buyer review. Damro's Swift table prints the same dimensions and warranty without castors and comes in lower, so it is recorded as a drop rather than a second card.",
+       "what": "An engineered wood computer table with a pull-out keyboard shelf, a drawer and a tower shelf, on castors.",
+       "does": "It prints its size and takes the whole setup - monitor on top, keyboard on the shelf, tower below - in 80 cm of wall.",
+       "beat": "Damro's Swift prints the same size and the same year of warranty but has no castors, so it cannot be moved to clean behind.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Engineered wood, 80 x 40 x 79 cm printed, keyboard shelf and drawer, castors, and 12 months of warranty."
+      }
+     ],
+     "more": [
+      {
+       "name": "Damro Swift computer table, Rs 3,690",
+       "why": "same 80 x 40 x 79 cm and the same 12-month warranty, but no castors, so it does not do anything the Aero cannot"
+      },
+      {
+       "name": "Nilkamal's computer tables",
+       "why": "the catalogue's desk listings print no dimensions or warranty at all"
       }
      ]
     },

@@ -74,7 +74,7 @@
     const intro = (b.gate || b.desc || '').trim();
     const standard = (c.gate || '').trim();
     if (!standard || standard === intro) return '';
-    return `<details class="judge"><summary>How we judge this</summary><p>${esc(standard)}</p></details>`;
+    return `<details class="judge"><summary>How we judge this<span class="more-x" aria-hidden="true"></span></summary><p>${esc(standard)}</p></details>`;
   }
 
   function shortReason(p) {
@@ -417,7 +417,7 @@
           <span class="alt-why">${esc(b.alt.level)}</span>
           <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
         </a></div>` : ''}
-      ${b.more && b.more.length ? `<details class="more"><summary>Also considered · ${b.more.length}</summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}`;
+      ${b.more && b.more.length ? `<details class="more" open><summary>Also considered · ${b.more.length}<span class="more-x" aria-hidden="true"></span></summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}`;
   }
 
   /* A branch with no index in its route reads as one page: the branch line once,
