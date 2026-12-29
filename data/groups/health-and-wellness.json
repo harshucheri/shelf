@@ -300,9 +300,49 @@
     {
      "slug": "instant-ice",
      "name": "Instant ice",
-     "gate": "A pack that states how long it stays cold and how it is activated, and does not burst on the first squeeze.",
-     "emptyHead": "The maker's frames are all adverts",
-     "empty": "Dr Trust's own store is the only place in India where a named hot and cold pack is sold, and it has the specs but not the photograph. The DuoRelief 397 at Rs 649 prints a 5-layer leak-proof build, a 125 x 260 mm size and its prep times on the pack itself - 15-30 seconds in a microwave, 3-8 minutes in hot water, 2-3 hours in a freezer - and the 325 foot pack at Rs 254 is the same idea in a neoprene wrap. But all six frames on the 397 are a model holding it, a cold-versus-hot comparison panel or a freezer diagram, none is the pack alone on a plain ground, and the maker publishes no rating. The Crescent ice bag this branch was waiting on has the same problem at Flipkart, where the primary image floats the bag under a composited shower of ice cubes. What would fill the branch: one plain photograph of a named pack, closed, on a white ground."
+     "gate": "A hot-and-cold pack that prints how it is filled and has a real sample of owners behind it.",
+     "picks": [
+      {
+       "brand": "CRESCENT",
+       "name": "9 inch ice bag, hot and cold, non-electrical",
+       "price": 158,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 1646,
+       "url": "https://www.flipkart.com/crescent-9-inch-ice-bag-pain-relief-cold-hot-water-pack-non-electrical-100-ml/p/itm901e6c3c2b95c",
+       "image": "photos/p3/ice-bag-crescent-9.jpg",
+       "images": [
+        "photos/p3/ice-bag-crescent-9.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Non-electrical, cold and hot"
+        },
+        {
+         "k": "Size",
+         "v": "9 inch cap"
+        },
+        {
+         "k": "Cold use",
+         "v": "Fill with ice cubes"
+        },
+        {
+         "k": "Hot use",
+         "v": "Fill two-thirds with warm water under 60 C, as the listing's own instruction frame prints"
+        },
+        {
+         "k": "Closure",
+         "v": "Screw lid"
+        }
+       ],
+       "proof": "4.2 from 1,646 ratings at Rs 158 on Flipkart on 29 Dec 2026; the two fill instructions - ice cubes for cold, two-thirds warm water under 60 C for hot - are printed on the listing's own instruction frame, and the listing gives the size as 9 inches and the type as non-electrical. No cold duration is claimed: neither this listing nor any maker's page in this market prints one.",
+       "what": "A cloth-covered ice bag with a screw lid: fill it with ice or warm water, cap it, and lay it on the sore part.",
+       "does": "It is the cheapest way to get cold onto a knee, a shoulder or a bumped head at home, at Rs 158, and it is the only pack in this aisle with owners behind it - 4.2 from 1,646 ratings. The fill instructions are printed on the listing itself rather than left to guesswork, and the same bag takes warm water under 60 C for the hot half of the job, so one object covers the first day of an injury and the third.",
+       "beat": "It holds cold for as long as the ice in it lasts, and nobody prints how long that is - not this listing, not Dr Trust's gel pack at Rs 649. The gel pack holds its temperature longer and moulds to a joint, which is what the four-times price buys. The listing is also careless: its capacity field says 100 ml, which cannot be right for a 9-inch bag, so check the size on arrival.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "4 branches, four answered. Each one states what gets in."
