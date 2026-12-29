@@ -203,10 +203,14 @@ own page for the OC450 in the same store printed 4.3 from 458 reviews. A phrase 
 survive as baked text in a card either, because the next person copies the data file, not the shell.
 
 **Three places a number hides, in order of how often they pay.**
-1. **The regulator's filing.** For anything with a motor, a sensor or a measuring function, the maker's FDA 510(k)
-   summary or equivalent regulatory document states performance rather than marketing. Medela's Swing vacuum and
-   cycle rate (0 to 250 mmHg, up to 130 cpm) exist nowhere on its Indian pages and are printed in K053052.
-   `accessdata.fda.gov/cdrh_docs/pdf<YY>/K<number>.pdf` is the URL shape; search the device name plus "510(k)".
+1. **The maker's own manual or spec sheet, first.** For almost anything, the manual is the document that either
+   confirms the marketing or exposes it: Philips' HX6807 frequency (31,000 brush-head vibrations per minute) is in
+   its specification sheet, not the product page, and Dreame's D10 Plus Gen 2 manual prints 75 W rated power and no
+   pascal figure at all, which tells you the 6,000 Pa on the page is a marketing number.
+   **The regulatory filing is the special case:** it exists only for regulated devices, and where it exists it states
+   performance rather than marketing. Medela's Swing vacuum and cycle rate (0 to 250 mmHg, up to 130 cpm) are printed
+   in its FDA 510(k) summary K053052 and nowhere on its Indian pages;
+   `accessdata.fda.gov/cdrh_docs/pdf<YY>/K<number>.pdf` is the URL shape. Do not go looking for a filing on a kettle.
 2. **The body that owns the mark.** UMF grades are only real if the UMF Honey Association lists the brand as a
    licensee: `https://www.umf.org.nz/certified-brands/?s=<brand>#brands` returns brands with licence numbers.
 3. **The manual or spec-sheet PDF.** Philips' HX6807 frequency (31,000 brush-head vibrations per minute) is in the
