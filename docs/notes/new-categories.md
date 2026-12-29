@@ -562,3 +562,23 @@ on a slower read. It is not yet the whole field and the disclosure line says so.
 - **Longchamp India** (longchamp.com/in/en) loads and prints material, so it is worth a product-level read next.
 - Coach India remains the only international house found so far with a live Indian store that prints the full
   specification in rupees.
+
+### Michael Kors, the two-facts split done 29 Dec 2026
+
+Main's method: spec from the maker's global page, price and availability from the Indian marketplace. Both halves
+hold for the Jet Set Travel Large Tote, and the result is a finding rather than a card:
+
+- **Maker's spec** (michaelkors.com, style 35F6GTVT7S, read 29 Dec 2026): **bonded leather blend - 55% bonded
+  leather, 40% polyester, 5% polyurethane**, trim 60% polyurethane / 40% polyester, gold-tone hardware,
+  15.5 in (39.4 cm) wide, 9.75 in (24.8 cm) high. The maker prints the composition rather than the word "leather"
+  on its own.
+- **Indian availability and price** (luxury.tatacliq.com, read 29 Dec 2026): the Black Jet Set Travel Large Tote,
+  Rs 14,000 against an MRP of Rs 20,000, sold by Genesis Luxury Fashion, inclusive of tax.
+
+So the bag can be bought in India and the maker does print its specification - and the specification is bonded
+leather, which is leather fibre glued to a backing, the bottom of the grade ladder. On this shelf's test that is a
+recorded reject rather than a card: the printed grade is the fact that decides, and a bonded blend loses to the
+full-grain bags already carded at a third of the price. The brand is not the reason; the printed composition is.
+
+Worth carrying forward: for a fashion house, the maker's page often prints composition percentages rather than a
+grade word. Read the percentages before believing the word "leather" anywhere on the page.
