@@ -275,3 +275,27 @@ evidence so far, all needing a review count checked before they card:
 - Honey Twigs still cannot card: its page prints no jar weight, and a price with no weight is not a price.
 - No maker in the category prints moisture. Above 18 per cent honey ferments, which is why it is the number to
   print, and why the category line will say nobody prints it.
+
+### Review-integrity rule (added 29 Dec 2026, from main)
+A store that publishes a machine-written review in its own review list has no buyer base to measure, and the card
+says that rather than carrying a rating from it. The tells: a review that ends with the model offering to make the
+review more specific or realistic, a review that addresses the reader rather than describing a purchase, or the
+same sentence repeated across different reviewer names. Held case: Indigenous Honey Raw Jamun Blossom, whose 18
+reviews include a pasted chatbot answer complete with its closing offer to "make it more specific, realistic, and
+impactful". It stays held until a seller with a real review list carries the same jar, and the infused branch cards
+from a marketplace listing with an independent count rather than from that store.
+
+### Perfume gate (from main, 29 Dec 2026)
+Built from the few facts that are printed rather than felt:
+1. **Concentration, printed by the house.** EDP, EDT and parfum are concentration bands; a maker who will not say
+   which is selling an impression. Where the house prints the percentage, print it.
+2. **The house's own note pyramid**, quoted from the house, not a retailer or a reviewer.
+3. **Price per millilitre, always.** Bottle sizes are chosen to make that comparison hard.
+4. **Authorised distribution in India.** Grey-market and counterfeit fragrance is the norm, so a genuine bottle
+   from an unauthorised seller is not a good price. Card the authorised channel and say what it is.
+5. **The expected lead finding: a discovery set or decants beat a bottle.** Fragrance cannot be judged from a
+   description, a house discovery set costs a fraction of a bottle and is sold authorised, so if a house sells one
+   in India that card goes first, ahead of any single bottle.
+Not gate facts: longevity and projection (they vary by skin and batch, and a card promising eight hours is
+guessing). Worth a row where printed: reformulation date or batch code scheme, because a reformulated fragrance is
+a different product from the one the reviews describe.
