@@ -534,3 +534,25 @@ seeds), Longchamp, Hidesign, Carmanyaa, Craft & Glory, Eleven Theory, Mokobara, 
 So the four groups are a browser-first job. The shape that works, proven on bags and phones: one lease per group,
 maker or retailer pages read inside it, every reject recorded with the figure that lost it, and the counts script
 re-run at the end of each group.
+
+## Furniture: recliners read, held for photographs (29 Dec 2026)
+
+SleepyCat's own store served its recliner records to a plain fetch, so the branch's facts are settled. The cards
+are not built, because the maker publishes no clean product frame for the two that would lead.
+
+- **Seika, Rs 21,999:** 540 GSM leatherette with a 50,000 rub count, a branded manual R1 mechanism, and a
+  12-month warranty covering the structure and the mechanism. No overall dimensions printed.
+- **Kairo, Rs 19,999:** 500 GSM leatherette, branded OKIN mechanism, 40 x 31 x 37 inches, about 8 inches of
+  clearance needed behind it when fully extended. No warranty term printed.
+- **Noa, Rs 17,999:** 250 GSM soft-touch suede, branded manual R1, a leg rest that runs about 8 inches past the
+  armrests. No dimensions and no warranty printed.
+- **Enso, Rs 32,999:** motorised mechanism, but no printed upholstery weight, no dimensions and no warranty term,
+  so it cannot be judged on this branch's facts at all.
+
+Every image in the Seika and Kairo galleries is an annotated advertisement - "Meet Seika", "Easy Recline",
+"Wrapped in Comfort" with arrows and callouts printed across the furniture. The Noa gallery does contain one
+clean frame. A branch with one card and two advertisement shots is worse than an empty branch that says why,
+so the branch stays empty with these facts recorded until a clean frame exists.
+
+SleepyCat is a source worth keeping: `sleepycat.in/products/<handle>.json` and
+`sleepycat.in/search/suggest.json?q=<term>&resources[type]=product` both serve the full record without a browser.
