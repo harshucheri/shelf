@@ -1110,3 +1110,18 @@ The sweep of every card already up, for a reason line leaning on popularity, fou
 card carries no proof of what the food is. It needs the named protein and its proportion on a dry-matter basis, whether it is complete for the life stage printed on the bag, the
 nutritional standard it is made to and who formulates it, where it is manufactured, and what is absent given the grain-free claim - with the ten ratings as a footnote and never
 as the reason. If the Farmina does not survive that read against the other food in the branch, it comes off.
+
+### Same units, different thing: the fifth standing order (30 Dec)
+
+Two corrections in one hour on the fridge field, and they are the same lesson in different clothes. Both were numbers in the same units that were not measuring the same thing.
+
+- **Gross against net.** Bosch's spec sheet prints gross capacity (658 L total, 407 fridge, 251 freezer); LG's catalogue prints net (630 L, 416, 214). Gross counts the space
+  the insulation and the compressor housing take, net is what a person can fill. Setting them side by side made the Bosch look 28 litres bigger when on a like-for-like basis
+  it is probably smaller, and Bosch publishes no net figure at all.
+- **EU against BEE.** Bosch's sheet gives A++ at 639 kWh a year on the EU test; LG's gives 3 star BEE at 524. A unit is a kilowatt hour in both, so the numbers look
+  comparable, but the tests differ in ambient and loading - and if the Bosch is sold in India under a BEE label, the correct comparison is BEE against BEE, where a 5 star
+  658 litre Bosch may well draw less than a 3 star LG.
+
+**The rule: before two figures are compared, establish that they are the same measurement and not merely the same unit.** Where the same test exists for both products, use
+it; where only one carries it, say which regime each figure comes from on the card. Appliances are full of this - gross and net capacity, star labels, test regimes, "rated"
+against "measured" - and the next person will not think of it unless it is written down.
