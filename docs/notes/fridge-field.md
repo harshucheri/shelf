@@ -136,3 +136,18 @@ regimes - so the gap is indicative rather than exact and the direction is not in
 What that is worth: over a ten-year life, about nine thousand rupees. What the Bosch costs less than the LG: sixty thousand. So on running cost the LG wins a thousand a year
 and on price the Bosch wins sixty thousand once, plus 37 litres more freezer, two independent cooling circuits, a plain brushed-steel finish and a maker spec sheet that prints
 everything. That arithmetic is the card's argument, and it currently points at the Bosch.
+
+### Where the field stands at 01:51, and what is next
+
+Read with a primary source: LG (maker catalogue: 630 L, 416/214, 3 star, 524 kWh, matte black, Rs 1,90,990 Vijay Sales), Bosch (maker spec sheet: 658 L gross, 407/251,
+A++ EU, 639 kWh, brushed steel anti-fingerprint, Rs 1,29,420 on Bosch's own site), Hitachi (Reliance Digital: 638 L, glass black, Rs 1,52,900 - star and units not stated).
+
+Unconfirmed: the Hitachi's "5 star" headline and its Rs 98,490 aggregated price (Gadgets360), the Samsung's annual units and any verified price, and the star and units for the
+Bosch on the BEE scale (its sheet gives only the EU A++).
+
+Dead ends worth not repeating: `starlabel.in/refrigerator/hitachi` does not exist, so the register cannot be read for Hitachi under that name; Samsung's support page for
+RS76CG8003S9HL returns no energy figures; Croma shows no price without a pincode.
+
+Next, in order: Hitachi's own India sheet for the star and units; a retailer that prints the Samsung's price with the SKU (Reliance Digital or Vijay Sales, in the browser);
+then Siemens, Haier, Panasonic, Sharp and Mitsubishi, each a range page or a recorded line that the maker does not sell a side by side in India. Then the pick, with the
+arithmetic already worked out in this note.
