@@ -14,6 +14,51 @@
      "picks": [
       {
        "images": [
+        "photos/p3/lamp-havells-moderna.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Power",
+         "v": "6 W, rechargeable (2200 mAh Li-ion)"
+        },
+        {
+         "k": "Colour temperature",
+         "v": "Tunable: warm white, neutral white and cool white from one touch control"
+        },
+        {
+         "k": "Backup",
+         "v": "Up to 5 hours at full brightness"
+        },
+        {
+         "k": "Charging",
+         "v": "USB-C port, charging indicator"
+        },
+        {
+         "k": "Colour rendering",
+         "v": "CRI 80 or better"
+        },
+        {
+         "k": "Warranty",
+         "v": "6 months"
+        }
+       ],
+       "brand": "Havells",
+       "name": "Moderna Plus 6W 3-in-1 rechargeable table lamp",
+       "price": 1619,
+       "store": "Flipkart",
+       "rating": 4.0,
+       "ratings": 6,
+       "url": "https://www.flipkart.com/havells-moderna-plus-touch-sensor-6w-3-in-1-rechargeable-lamp-5-hrs-lantern-emergency-light/p/itmc12d4c0223d8e?pid=TLPHHQSNPECFPTZX",
+       "image": "photos/p3/lamp-havells-moderna.jpg",
+       "proof": "Rs 1,619 and 4.0 from 6 ratings read on the Flipkart listing for pid TLPHHQSNPECFPTZX on 29 Dec 2026; the wattage, the tunable colour temperatures, the CRI figure, the 2200 mAh battery, the five-hour backup, the USB-C port and the six-month warranty are Havells' own published spec for model LHEXBZPNCN1R006, whose product page also supplies the lead frame",
+       "what": "A rechargeable desk lamp that changes colour temperature - warm white, neutral white and cool white - from a touch strip on the base, so the same lamp can be a warm bedside light and a cool study light. Six watts, a 2200 mAh battery for up to five hours at full brightness, and a USB-C port, so it charges off the same cable as everything else.",
+       "does": "The colour temperature is the reason to pay for this one. A cool white light at 6,000 K or so is what you want over a page at night, and a warm light is what you want on the same table an hour later; most lamps at any price fix you to one. CRI 80 or better means colours read close to how they read in daylight, which matters if you are looking at printed photographs or fabric samples rather than a textbook. The battery means it moves - to the balcony, to a power cut - without a cable.",
+       "beat": "Where it loses: six ratings is not a sample, it is a hint. The 4.0 is four people's opinion and the number beside it should not be read as evidence that the lamp lasts. The six-month warranty is the shortest in the branch and a third of what a wired lamp from a lighting brand usually carries, which tells you Havells expects the battery, not the LED, to be the part that goes. And Rs 1,619 buys a battery and a touch sensor as well as light; the Philips below does the light for Rs 298 if all you need is a patch of it on a page.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The expensive end of the branch, and carded because the market prints the fact that matters - colour temperature - only at this price. The cheap end sits directly below: the Philips Breeze at Rs 298 with a far larger sample and no colour temperature stated at all, which is the trade this branch exists to make plain. The lead frame is Havells' own white-ground studio shot of the lamp, 1200 px square, from the product page for LHEXBZPNCN1R006; every frame on the Flipkart listing is a claim graphic, a hand on the touch sensor or a model reading."
+      },
+      {
+       "images": [
         "photos/p3/lamp-philips-breeze.jpg"
        ],
        "specs": [
