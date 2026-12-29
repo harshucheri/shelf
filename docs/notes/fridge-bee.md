@@ -1,0 +1,61 @@
+# Fridges: what the BEE register actually says
+
+Read 29 Dec 2026. The method first, so the numbers can be re-taken rather than trusted.
+
+## Where the numbers come from
+
+`starlabel.in/refrigerator/<brand>` mirrors the Bureau of Energy Efficiency's register of star-labelled models, one line per model:
+
+```
+GLD215
+ 5★ BEE · 201L · 111 kWh/yr
+```
+
+That gives the model string, the star rating, the rated capacity and the annual consumption in units, which is the number a BEE label prints and the
+number the electricity bill is actually made of. A star count alone is not comparable across sizes: two 3 star fridges of the same capacity can differ by
+forty units a year.
+
+Brand pages read: lg, samsung, haier, bosch, whirlpool. The whirlpool page returned empty on this pass and needs a retry. The LG page lists 821 registered
+models but the fetch returned a subset, so a model absent from these notes may still be registered.
+
+## Double door, 250 to 400 litres
+
+**Nothing frost-free in this band is above 3 star.** The only 4 star in the band is LG's `GL-B281` family at 261 L and 138 kWh/yr, which is a direct-cool
+fridge with a manual defrost - a different job from a frost-free double door.
+
+So the star number is not a decision at this size. The axis is annual units and freezer litres:
+
+| Model | Capacity | Star | Units/yr |
+| --- | --- | --- | --- |
+| Samsung RT40H30U3T (the carded pick) | 256 L | 3 | 202 |
+| Samsung RT34HG5A23BXHL | 330 L | 3 | 210 |
+| Samsung RT34HG5A23S8HL / A43B1HL | 330 L | 3 | 210 |
+| LG GLT283 | 276 L | 3 | 206 |
+| LG GLT323 | 322 L | 3 | 211 |
+| Haier HEB-293 | 282 L | 3 | 210 |
+| Bosch CTC29 family | 269 L | 2 | 245 |
+
+The 330 L Samsung is the better fridge on both axes - 75 L freezer against 53, 210 units against 202 - and is recorded in the branch's also-considered list
+because no seller in India names it at a price (Flipkart returns a title with no price, Reliance Digital and Croma carry only older SKUs in that class,
+Vijay Sales shows a category page, Pai International's page is gone, Amazon is unreachable from this environment).
+
+## Single door, 150 to 270 litres
+
+This band is where 5 star actually exists, because direct-cool fridges are cheap to run:
+
+| Model | Capacity | Star | Units/yr |
+| --- | --- | --- | --- |
+| LG GLD215 | 201 L | 5 | 111 |
+| LG GLD195 | 185 L | 5 | 115 |
+| Samsung RR21H2 family (many colour codes) | 189 L | 5 | 115 |
+| LG GLD225 | 210 L | 5 | 117 |
+| LG GLD235 | 224 L | 5 | 118 |
+
+The single-door branch is empty on the shelf. LG's `GLD215` at 201 L and 111 units a year is the efficiency leader in the band; the next step is a price on
+a listing that names the SKU, then the freezer and shelf facts from the maker, then the card.
+
+## What to do next time
+
+Read the register first, not the retailer. It answers the star-and-units question for every model at once, it is the label's own number, and it turns a
+market sweep from twenty product pages into two. Then verify the finalists on the maker's sheet for capacity split, freezer litres, dimensions and warranty,
+and only then look for a price that names the SKU.
