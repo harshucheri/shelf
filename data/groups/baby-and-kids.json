@@ -375,9 +375,48 @@
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": "A pump strong enough to express in minutes rather than an hour, and closed so milk cannot back up.",
-     "emptyHead": "Nothing here is rated well enough to put in front of a mother",
-     "empty": "Every pump on this shelf lands between 3.5 and 3.9, and the counts are large enough that this is the market's verdict rather than a thin sample: LuvLap's manual pump, the volume seller, is 3.8 from 35,500 ratings at Rs 599; the Adore electric is 3.9 from 9,185 at Rs 3,399; the Glory hands-free is 3.6 from 662 at Rs 4,080. A pump is the one baby purchase where a weak motor costs a mother forty minutes of expressing for nothing, or a supply that never establishes. What would earn the place is a closed-system double pump from Medela, Spectra or Philips Avent with a real count; those are bought through brand stores rather than this marketplace. Read on 29 Dec 2026."
+     "gate": "A pump that states what its system is - closed or open - whether it is single or double, and how it is powered, because a rating cannot tell you any of the three.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/breast-pump-avent-scf323.jpg"
+       ],
+       "specs": [
+        {
+         "k": "System",
+         "v": "Closed expression system - milk stays out of the tubing"
+        },
+        {
+         "k": "Pumping",
+         "v": "Single pump, 4 stimulation and 4 expression settings"
+        },
+        {
+         "k": "Power",
+         "v": "Rechargeable, USB-C charging"
+        },
+        {
+         "k": "Cushion",
+         "v": "Soft adaptive silicone, one size"
+        },
+        {
+         "k": "Model",
+         "v": "SCF323/11"
+        }
+       ],
+       "brand": "Philips Avent",
+       "name": "Avent single electric breast pump, SCF323/11",
+       "price": 7495,
+       "store": "shop.philips.co.in",
+       "url": "https://www.shop.philips.co.in/products/electric-breast-pump-scf323-11",
+       "image": "photos/p3/breast-pump-avent-scf323.jpg",
+       "proof": "Rs 7,495 read on Philips' own Indian store for model SCF323/11 on 29 Dec 2026; the closed expression system, the 4 + 4 stimulation and expression settings, the soft adaptive silicone cushion and the USB-C charging are printed on Philips' product page for the same model. No rating is claimed: the brand store publishes none, and the marketplace ratings in this category belong to other pumps",
+       "what": "A single electric breast pump with a closed expression system: the pump body, a bottle, and a soft silicone cushion that sits on the breast. Four stimulation settings to start a let-down and four expression settings to pump, rechargeable over USB-C.",
+       "does": "The closed system is the reason to pay for this one. In an open pump the milk path runs into the tubing and the motor housing, which is why open pumps grow mould in the tube and have to be taken apart to clean; a closed system keeps milk in the bottle and the flange, and only those two parts need washing. That is the difference a mother actually lives with six times a day. The soft adaptive cushion is the second thing: it conforms rather than pressing a hard funnel, which is what makes a pump usable at 3 a.m. with a let-down that will not come.",
+       "beat": "Where it loses: it is a single pump, so expressing both sides takes two sittings or a hand on the other side - a double pump halves that time, and every working mother's complaint about pumping is the time. Rs 7,495 also buys no rating at all: the brand store publishes none, and the marketplace's own pumps are rated 3.6 to 3.9 from tens of thousands, which tells you the category is hard to make well rather than that this one is good. It is a card on the printed spec, not on a record.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The first card in this branch and the reason the branch's gate changed. The marketplace verdict stays in the note - 35,500 buyers at 3.8 for LuvLap's manual pump - but the brand store states the three things that decide a pump: closed system, single, USB-C rechargeable. When the sample cannot carry the card, the printed spec can. Lead frame is Philips' own white-ground pack shot from the store's product record."
+      }
+     ]
     }
    ],
    "blurb": "Bottles and pumps for the first year of feeding."
