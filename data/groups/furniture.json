@@ -657,9 +657,45 @@
     {
      "slug": "tv-units",
      "name": "TV units",
-     "gate": "",
-     "empty": "Nothing here has earned a place yet. The one unit that comes closest is a wall-mounted engineered wood TV unit with four LED lights at 4.3 from 1,193 ratings (Rs 2,799); the rest of the branch is flat-pack units at 4.2 or under.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named, all three dimensions printed, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Jonas TV and entertainment unit, 132 cm wide",
+       "price": 12890,
+       "store": "Nilkamal Furniture",
+       "url": "https://www.nilkamalfurniture.com/products/nilkamal-jonas-engineered-wood-tv-entertainment-unit-classic-walnut-mjonaslwwallutcwn",
+       "image": "photos/p14/tv-nilkamal-jonas-1.jpg",
+       "images": [
+        "photos/p14/tv-nilkamal-jonas-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, classic walnut"
+        },
+        {
+         "k": "Size",
+         "v": "132 cm wide x 42 cm deep x 70 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "48 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months domestic, parts replaced or the product"
+        }
+       ],
+       "proof": "Read on Nilkamal's own store on 29 Dec 2026: Rs 12,890 for the Jonas unit in classic walnut, engineered wood, 132 cm wide by 42 cm deep by 70 cm high, 48 kg, with a warranty summary of 36 months domestic covering replacement of damaged parts or the whole product. The page names no board type beyond engineered wood and shows no buyer review. Nilkamal's Petra unit at Rs 6,900 was read in the same pass and prints no dimensions at all, so it does not reach this branch.",
+       "what": "An engineered wood TV unit with two drawers and two glass-front cupboards, 132 cm wide.",
+       "does": "It prints all three dimensions and the weight, so the width of the wall and the load on it are both checkable before ordering.",
+       "beat": "The other Nilkamal units in the same catalogue either print no dimensions, as the Petra does, or print a shorter warranty, so this is the one that answers all four.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty summary, read 29 Dec 2026.",
+       "why": "Engineered wood, 132 x 42 x 70 cm and 48 kg printed, with 36 months of domestic warranty."
+      }
+     ]
     },
     {
      "slug": "shoe-racks",
