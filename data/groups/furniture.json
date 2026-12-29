@@ -1169,9 +1169,86 @@
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
-     "gate": "",
+     "gate": "The recline range, the gas-lift class, the weight it holds and a warranty term.",
      "emptyHead": "Not built yet",
-     "empty": "A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place."
+     "empty": "A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place.",
+     "picks": [
+      {
+       "brand": "Green Soul",
+       "name": "Monster Pro gaming chair",
+       "price": 29990,
+       "store": "Green Soul",
+       "url": "https://www.greensoul.online/products/green-soul-monster-pro-gaming-chair",
+       "image": "photos/p14/office-gaming-monsterpro-1.jpg",
+       "images": [
+        "photos/p14/office-gaming-monsterpro-1.jpg"
+       ],
+       "rating": 4.5,
+       "ratings": 30,
+       "countLabel": "reviews",
+       "specs": [
+        {
+         "k": "Recline",
+         "v": "180 degrees with tilt lock"
+        },
+        {
+         "k": "Gas lift",
+         "v": "Class 4"
+        },
+        {
+         "k": "Support",
+         "v": "Foam lumbar support and a velour neck pillow"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years"
+        }
+       ],
+       "proof": "Read on Green Soul's own store on 29 Dec 2026: Rs 29,990 against a printed MRP of Rs 62,990 for the Monster Pro, a Class 4 gas lift, 180-degree recline with a tilt-lock mechanism, foam lumbar support and a velour neck pillow, and a 3-year warranty. The listing carries 30 reviews. It prints no seat height and no maximum weight capacity, and the card does not claim either. The photograph is the maker's own lifestyle frame with its mark in one corner, not across the chair.",
+       "what": "A gaming chair that reclines to 180 degrees on a Class 4 gas lift, with lumbar and neck cushions.",
+       "does": "It prints the recline range, the gas-lift class and a warranty term together, which no other gaming chair read here does.",
+       "beat": "Green Soul's own Assassin Neo prints a 135 kg capacity and a height suitability but not the lift class; this one names the class and the full recline.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "A 180-degree recline with tilt lock, a Class 4 gas lift and 3 years warranty, all printed."
+      },
+      {
+       "brand": "Green Soul",
+       "name": "Assassin Neo gaming chair for taller users",
+       "price": 25990,
+       "store": "Green Soul",
+       "url": "https://www.greensoul.online/products/green-soul-assassin-neo-gaming-chair",
+       "image": "photos/p14/office-gaming-assassinneo-1.jpg",
+       "images": [
+        "photos/p14/office-gaming-assassinneo-1.jpg"
+       ],
+       "rating": 4.5,
+       "ratings": 2,
+       "countLabel": "reviews",
+       "specs": [
+        {
+         "k": "Holds",
+         "v": "135 kg"
+        },
+        {
+         "k": "Sized for",
+         "v": "A stated height range"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years"
+        }
+       ],
+       "proof": "Read on Green Soul's own store on 29 Dec 2026: Rs 25,990 for the Assassin Neo, built to hold 135 kg and suited to a stated height range, with a 3-year warranty. The listing carries 2 reviews, too few to weigh. It prints no gas-lift class and no recline range. The photograph is the maker's own product frame, clean and unmarked.",
+       "what": "A gaming chair built to hold 135 kg and sized for a stated height range.",
+       "does": "It does the job the other card does not: it names the weight it holds and the heights it suits, which is what decides a chair for a bigger or taller person.",
+       "beat": "Monster Pro names the lift class and recline but prints no weight capacity; this one prints the 135 kg figure.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "It states the 135 kg it holds and the heights it suits, with 3 years warranty."
+      }
+     ],
+     "more": []
     },
     {
      "slug": "stools",
