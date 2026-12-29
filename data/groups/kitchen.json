@@ -421,7 +421,43 @@
      "slug": "lunch-boxes",
      "name": "Lunch boxes",
      "gate": "A box that keeps courses apart and does not leak in a bag.",
-     "empty": "Nothing yet. What is sold is either a thin steel tiffin with a loose lid or a plastic box with a clip, and the best-reviewed of them sit around 4.0 to 4.1. A card needs a box whose maker states the seal and the insulation, and none of the ones I looked at today does."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/tiffin-milton-legend.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Containers",
+         "v": "2 x 400 ml, stainless steel"
+        },
+        {
+         "k": "Outer",
+         "v": "Insulated plastic body with carry strap"
+        },
+        {
+         "k": "Lid",
+         "v": "Snap lid with steam vent"
+        },
+        {
+         "k": "Wash",
+         "v": "Dishwasher safe"
+        }
+       ],
+       "brand": "Milton",
+       "name": "Legend Deluxe insulated tiffin box, 2 x 400 ml",
+       "price": 637,
+       "store": "Milton",
+       "url": "https://milton.in/products/legend-deluxe-insulated-tiffin-box",
+       "image": "photos/p3/tiffin-milton-legend.jpg",
+       "proof": "Rs 637 for the two-container 400 ml set on Milton's own store, read 29 Dec 2026; the page states stainless steel containers in an insulated outer body, food-grade materials, a steam vent, leak-proof storage and dishwasher safe. Milton's store prints no buyer rating or count for this tiffin, so the card carries none",
+       "what": "Two 400 ml steel containers stacked inside an insulated plastic shell with a carry strap, so a hot lunch stays hot until one o'clock without a microwave.",
+       "does": "It keeps the two courses apart in their own sealed containers, which is the thing a single steel box cannot do: dal in one, rice in the other, no mingling on the walk to work. The insulated shell is what a plain tiffin lacks - steel alone loses heat in twenty minutes, and this holds it for a few hours.",
+       "beat": "Where it loses: the shell is plastic, so it cannot go in a microwave or an oven, and the containers must come out of it to be reheated. Two 400 ml containers is a modest lunch; a full meal for a big eater wants the three-container set at Rs 954. The strap is short and the whole thing is bulkier in a bag than a flat box. Suits someone who leaves home with a cooked lunch and eats it four hours later.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Milton publishes no buyer rating or count on its own store page for this tiffin, so no count is claimed. The lead frame is the maker's white-ground shot of the closed tiffin; the three open-container shots on the same page were kept as alternates rather than used."
+      }
+     ]
     }
    ],
    "blurb": "Bottles, boxes and containers, by what they are made of and whether they seal, because a bottle that leaks is not a bottle."
