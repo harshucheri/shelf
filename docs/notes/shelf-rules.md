@@ -301,3 +301,15 @@ variant selector, pin it to the size, pack or colour the card names, and only th
 cannot be pinned to that variant, the price is unverified and the card keeps what it has - a wrong price is worse than a
 stale one, because it is confidently wrong and it looks like work. Note which variant was read, in the proof line, when
 the page carries more than one.
+
+## Above the bar with a thin sample (29 Dec, parent's ruling)
+The mirror of the thin-sample rule. Below the bar with a thin sample is not carded. Above the bar with a thin sample is carded only where the count is stated on the card and nothing in the branch has a real sample behind it. The card says the sample is thin in its own words; it never dresses three reviews up as a verdict.
+- Kept under it: SleepyCat lumbar cushion, 4.56 from 9 reviews; Sleepsia coccyx, 4.65 from 26. Both are the whole sample the product has, and the branch would be empty without them.
+- Held under it: Love for White 300 TC duvet cover, 5.0 from 3 reviews. Three reviews are too few even for a branch with nothing else, and the card's own proof already said so. The branch now carries a heading naming the cover and what would bring it back.
+
+## A price has three sources on a Shopify store, and they disagree (29 Dec, audit)
+One product gave three numbers in one hour: the extracted summary block on a plain fetch said Rs 3,999 for a variant, the product record at `<url>.json` said Rs 4,449, and the rendered page said Rs 4,449 on sale. On another the record said Rs 999 while the page said Rs 899 after the store's discount.
+- **The rendered page is the price.** It is what a buyer pays.
+- **The product record names the variants** and their prices, which is how the size the card names gets pinned.
+- **The extracted summary block is never a source.** It disagreed with both of the others.
+Where the page shows a discount, the card states the price the page shows and names the variant, and never prints the MRP as the price.

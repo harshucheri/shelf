@@ -262,12 +262,12 @@
    "slug": "pillows",
    "name": "Pillows",
    "kind": "mainstream",
-   "gate": "A fill that holds its shape through the night, a loft that suits how you sleep, and a cover you can wash.",
+   "gate": "A pillow you can set to your own neck: the fill stated plainly, the loft printed, and a height you can change.",
    "branches": [
     {
      "slug": "pillows-memory-foam",
      "name": "Memory foam",
-     "gate": "A foam that holds the neck where the spine wants it, and a cover you can wash.",
+     "gate": "A foam whose fill and loft are both printed, with a cover you can wash and a core that does not trap heat.",
      "picks": [
       {
        "images": [
@@ -289,6 +289,18 @@
         {
          "k": "Warranty",
          "v": "1 year"
+        },
+        {
+         "k": "Loft",
+         "v": "4 in, 10 cm, on all three sizes; the size the page opens on is 22 x 14 x 4 in"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: no zip, spare fill or removable layer is offered or printed"
+        },
+        {
+         "k": "Sleeps hot",
+         "v": "Perforated foam core, the maker's own answer to foam trapping heat, under a bamboo fabric cover; solid memory foam without perforation is the hot version"
         }
        ],
        "brand": "SleepyCat",
@@ -324,6 +336,18 @@
         {
          "k": "Cover",
          "v": "CoolTEC knit, machine washable"
+        },
+        {
+         "k": "Loft",
+         "v": "4 in, 10 cm, printed as the Standard 25 x 16 in height"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: no zip, spare fill or removable layer is printed"
+        },
+        {
+         "k": "Sleeps hot",
+         "v": "Gel-infused foam under a CoolTEC knit cover, which is the maker's cooling line rather than a standard memory foam pillow"
         }
        ],
        "brand": "SleepyCat",
@@ -348,7 +372,7 @@
     {
      "slug": "fibre-and-everyday",
      "name": "Fibre and everyday",
-     "gate": "Washable, cheap enough to replace, and the right height for a soft sleeper.",
+     "gate": "A fibre pillow that prints its loft, washes clean, and is cheap enough to replace when it packs down.",
      "picks": [
       {
        "brand": "Wakefit",
@@ -378,6 +402,18 @@
         {
          "k": "Pack",
          "v": "2 pillows"
+        },
+        {
+         "k": "Loft",
+         "v": "Not printed: the listing gives 68.58 x 40.64 cm and no height, so the gate's loft figure is missing"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: no zip or spare fill is printed"
+        },
+        {
+         "k": "Care",
+         "v": "Not printed on the listing"
         }
        ],
        "proof": "Rs 846 for the pack of two on the Flipkart listing, read 28 Dec 2026, which carries 4.5 from 49,998 ratings across pack sizes rather than for this pack alone, the polyester fibre fill and the 68.58 x 40.64 cm size.",
@@ -426,6 +462,14 @@
         {
          "k": "Price",
          "v": "Rs 1,980 the pair standard, Rs 2,580 queen"
+        },
+        {
+         "k": "Loft",
+         "v": "Not printed in centimetres: the maker describes it as low, which is the soft-sleeper end"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: no zip or spare fill is printed"
         }
        ],
        "proof": "Rs 1,980 for the standard pair, against Rs 2,580 for the queen pair, read on Love for White's own product page on 29 Dec 2026, with the microfiber fill, the cotton casing, the low height and the wash instructions printed there; the maker publishes no buyer rating.",
@@ -439,7 +483,7 @@
     {
      "slug": "pillows-latex",
      "name": "Latex",
-     "gate": "Natural latex that springs back instead of packing down.",
+     "gate": "Natural latex that springs back instead of packing down, with the loft printed.",
      "picks": [
       {
        "brand": "Organic Sleep",
@@ -471,6 +515,18 @@
         {
          "k": "Price",
          "v": "Rs 2,449 for one, Rs 4,749 for a pair"
+        },
+        {
+         "k": "Loft",
+         "v": "5 in, 12.7 cm, which sits in the side-sleeper band"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: the pincore mould is a single height"
+        },
+        {
+         "k": "Sleeps hot",
+         "v": "Pincore holes ventilate the block, which is the latex answer to sleeping hot; latex itself is cooler than solid memory foam"
         }
        ],
        "proof": "Rs 2,449 for one pillow and Rs 4,749 for the pair, read on Organic Sleep's own product page on 29 Dec 2026, with the 100% natural latex fill, the 27 x 15 x 5 in size and the cotton cover printed there. The maker publishes no buyer rating: its review block reads \"Honest reviews, coming soon\", checked on the rendered page on 29 Dec 2026.",
@@ -485,7 +541,7 @@
     {
      "slug": "down-and-feather",
      "name": "Down and feather",
-     "gate": "Down or feather, with the blend stated and a cotton casing that keeps it in.",
+     "gate": "Down or feather, with the blend and the loft stated and a cotton casing that keeps it in.",
      "picks": [
       {
        "brand": "Love for White",
@@ -517,6 +573,14 @@
         {
          "k": "Care",
          "v": "Not washable; sun and spot clean, protector washable"
+        },
+        {
+         "k": "Loft",
+         "v": "Not printed: the maker gives the size and a medium height in words, not a figure"
+        },
+        {
+         "k": "Adjustable",
+         "v": "No: no zip or spare fill is printed"
         }
        ],
        "proof": "Rs 5,380 for the pair, read on Love for White's own product page on 29 Dec 2026, with the 30/70 down and feather blend, the cotton casing and the size printed there; the maker publishes no buyer rating and states no fill power.",
@@ -530,7 +594,7 @@
     {
      "slug": "cervical-contour",
      "name": "Cervical contour",
-     "gate": "Support at the base of the skull for a neck that is stiff in the morning, not just a softer pillow.",
+     "gate": "Support at the base of the skull, with the height of each side printed.",
      "picks": [
       {
        "brand": "Organic Sleep",
@@ -558,6 +622,14 @@
         {
          "k": "Price",
          "v": "Rs 2,349 for one, Rs 4,400 for a pair"
+        },
+        {
+         "k": "Loft",
+         "v": "3 in and 4 in sides in one pillow, 7.6 cm and 10.2 cm, so the sleeper picks a side rather than a fill"
+        },
+        {
+         "k": "Adjustable",
+         "v": "Partly: two printed heights in one mould, which is a choice of two and not a continuous adjustment"
         }
        ],
        "proof": "Rs 2,349 for one pillow and Rs 4,400 for the pair, read on Organic Sleep's own product page on 29 Dec 2026, with the 100% natural latex fill and the 3 in and 4 in heights printed there; the maker publishes no buyer rating.",
@@ -586,6 +658,14 @@
         {
          "k": "Pack",
          "v": "1 pillow"
+        },
+        {
+         "k": "Loft",
+         "v": "5 in, 12.7 cm, printed as a dual-height pillow: 24 x 16 x 5 in"
+        },
+        {
+         "k": "Adjustable",
+         "v": "Partly: the dual-height cut gives two positions, not a fill you can add to"
         }
        ],
        "brand": "The Sleep Company",
@@ -613,7 +693,8 @@
     "count": 300,
     "note": "single models collect fewer ratings than the category"
    },
-   "blurb": "Foam, fibre and latex, sorted by how you sleep rather than by brand."
+   "blurb": "Foam, fibre and latex, sorted by how you sleep rather than by brand.",
+   "desc": "Which pillow suits you is a fit, not a spec sheet: side sleepers need about 10 to 12 cm of loft, back sleepers 8 to 10, and stomach sleepers less, so the loft is the number that decides it."
   },
   {
    "slug": "cushions",
@@ -1374,46 +1455,9 @@
      "slug": "duvet-covers",
      "name": "Duvet covers",
      "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
-     "picks": [
-      {
-       "brand": "Love for White",
-       "name": "300 TC cotton duvet cover, ecru, queen, 200 x 225 cm",
-       "price": 3390,
-       "store": "Love for White",
-       "url": "https://loveforwhite.com/products/duvet-cover-300tc-luxury-ecru-light-beige",
-       "image": "photos/p6/duvet-loveforwhite-300-1.jpg",
-       "images": [
-        "photos/p6/duvet-loveforwhite-300-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Fabric",
-         "v": "300 thread count, 100% fine cotton, printed on the maker's page"
-        },
-        {
-         "k": "Sizes",
-         "v": "Single 150 x 225 cm, queen 200 x 225 cm, king 250 x 225 cm"
-        },
-        {
-         "k": "Colour",
-         "v": "Ecru, a light beige"
-        },
-        {
-         "k": "Price by size",
-         "v": "Rs 2,590 single, Rs 3,390 queen, Rs 3,790 king"
-        }
-       ],
-       "proof": "Rs 3,390 for the queen, against Rs 2,590 single and Rs 3,790 king, read on Love for White's own product page on 29 Dec 2026, with the 300 thread count and the 100% fine cotton printed there; the page prints 5.0 from three reviews, which is too few to be a verdict on anything.",
-       "what": "A 300 thread count cotton duvet cover from Love for White in ecru, sold by the maker at Rs 3,390 for a queen, 200 by 225 cm.",
-       "does": "A duvet cover is the washable shell that decides two things a duvet cannot: how the bed looks and how often you have to wash the duvet inside it. At 300 TC in fine cotton it is smooth enough to sleep against directly, which is what makes a cover worth buying over a second sheet, and the ecru is a neutral that does not fight a coloured room. The queen size, 200 by 225 cm, is cut to take a standard Indian queen duvet without bunching at the foot.",
-       "beat": "Where it loses: the page does not say whether it closes with ties, buttons or a flap, and that is the one detail that decides whether the duvet stays put inside it. The photographs show pillow covers that the description does not list as part of the set, so buy it expecting the cover only. At Rs 3,390 it costs as much as a decent sheet, and ecru shows a mark sooner than white does not. What no spec sheet settles, and the maker's page cannot tell you either: how the cotton feels after ten washes and whether the colour survives the tenth.",
-       "checked": "2026-12-29",
-       "rating": 5.0,
-       "ratings": 3,
-       "ratingsNote": "on Love for White's own store - three reviews, enough to show nobody has complained and not enough to mean more",
-       "countLabel": "reviews"
-      }
-     ]
+     "picks": [],
+     "emptyHead": "Held on a sample: Love for White 300 TC duvet cover",
+     "empty": "The only duvet cover that cleared the price and spec read - 300 TC fine cotton, Rs 3,390 for the queen, Rs 2,590 single and Rs 3,790 king on the maker's own page - stands on 5.0 from three reviews. Three reviews cannot carry a card: they show nobody has complained, not that the cover is good. Held on 29 Dec 2026 by the parent's ruling; it comes back when a real sample exists, on that store or on a listing for the same cover."
     },
     {
      "slug": "quilts-and-comforters",
