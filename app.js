@@ -32,6 +32,32 @@
   }
   const check = '<svg class="gate-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
   const arrow = '<svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>';
+
+  /* One buy action per card, in one place: directly under the price, so the price
+     and the way to buy are read together and nobody has to scroll a long card to
+     find the shop. Same treatment on every card in every category. */
+
+  /* The card's argument, four lines at most: why this is the pick. A card that
+     needs more than four lines to justify itself is a pick that is not clear
+     enough, so this takes the written reason when a card has one and otherwise
+     the first two sentences of the printed-fact paragraph. */
+  function shortReason(p) {
+    if (p.why) return p.why;
+    const src = p.does || p.what || '';
+    const sentences = src.match(/[^.!?]+[.!?]+/g) || [src];
+    let out = '';
+    for (const sent of sentences) {
+      if (out && (out + sent).length > 260) break;
+      out += sent;
+      if (out.length > 120) break;
+    }
+    return out.trim();
+  }
+
+  function buyRow(p) {
+    if (!p.url) return '';
+    return `<div class="buy-row"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>Buy at ${esc(p.store)}</span>${arrow}</a></div>`;
+  }
   const chev = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
   const allCats = () => DATA.groups.flatMap((g) => g.categories.map((c) => ({ ...c, group: g.name })));
@@ -264,8 +290,7 @@
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
             ${p.checked ? `<span class="checked-stamp">checked ${esc(shortDate(p.checked))}</span>` : ''}
             <div class="pick-card-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span></div>
-            <p class="pick-card-why">${esc(p.what || p.why || '')}</p>
-            ${(p.beat || p.why) ? `<p class="pick-card-why2">${esc(p.beat || p.why)}</p>` : ''}
+            <p class="pick-card-why">${esc(shortReason(p))}</p>
           </div>
         </a>`;
       }).join('');
@@ -316,34 +341,22 @@
       ? `<p class="photo-note">${esc(photoNoteText(p))}</p>`
       : '';
     const r = rateParts(p);
-    const specList = (p.specs || []).slice();
-    if (p.mrp) specList.push({ k: 'MRP', v: inr(p.mrp) });
-    const specs = specList.map((s) => `<div class="spec"><span>${esc(s.k)}</span><b>${esc(s.v)}</b></div>`).join('');
     return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(p.name)}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
+        ${buyRow(p)}
         <div class="p-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span><em>${esc(b.name)}</em></div>
       </div>
       ${photoNote}
-      ${specs ? `<div class="specs">${specs}</div>` : ''}
-      <div class="tri">
-        <p class="tri-row"><span class="tri-n">01</span><span class="tri-t">${esc(p.what || '')}</span></p>
-        <p class="tri-row"><span class="tri-n">02</span><span class="tri-t">${esc(p.does || '')}</span></p>
-        <p class="tri-row"><span class="tri-n">03</span><span class="tri-t">${esc(p.beat || p.why || '')}</span></p>
-      </div>`;
+      <p class="p-why">${esc(shortReason(p))}</p>
+      ${p.proof ? `<p class="proof"><b>Proof</b>${esc(p.proof)}</p>` : ''}
+      ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
+      ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}`;
   }
 
-  function pickProof(p) {
-    return `<div class="p-section">
-        ${p.proof ? `<p class="proof">${esc(p.proof)}</p>` : ''}
-      </div>
-      <div class="p-section proof-block">
-        ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
-        ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
-      </div>`;
-  }
+
 
   /* The field a pick was chosen from. A pick with no visible field behind it is a
      casual pick, so every carded branch states how many candidates were recorded
@@ -376,15 +389,13 @@
      still renders that one pick on its own, so links already shared keep working. */
   function branchAll(c, b, pl) {
     const bn = branchPhotoNote(pl);
-    const blocks = pl.map((p) => `${pickHead(p, b, bn ? 'none' : 'inline')}
-      ${pickProof(p)}
-      <div class="p-section"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>`).join('');
+    const blocks = pl.map((p) => pickHead(p, b, bn ? 'none' : 'inline')).join('');
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
       <p class="branch-intro">${esc(b.desc || b.gate || c.gate)}</p>
-      ${fieldLine(b, pl)}
       ${bn ? `<p class="photo-note branch-photo-note">${esc(bn)}</p>` : ''}
       ${blocks}
+      ${fieldLine(b, pl)}
       ${branchExtras(c, b)}
     </div>`;
     wireGallery(view);
@@ -414,15 +425,8 @@
         </a>`).join('')}</div>` : ''}
       <div class="p-section">
         <p class="branch-intro">${esc(b.desc || b.gate || c.gate)}</p>
-        ${p.proof ? `<p class="proof">${esc(p.proof)}</p>` : ''}
-      </div>
-      <div class="p-section proof-block">
-        ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
-        ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}
       </div>
       ${branchExtras(c, b)}
-      <div class="buybar"><div class="buybar-price">${p.price ? esc(inr(p.price)) : ''}<span>${esc(p.store)}${p.checked ? ' · checked ' + esc(shortDate(p.checked)) : ''}</span></div>
-        <a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Buy at ${esc(p.store)} ${arrow}</a></div>
     </div>`;
     wireGallery(view);
   }
