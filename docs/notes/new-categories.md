@@ -146,3 +146,21 @@ New category `oral-care` under personal care, branch `toothpaste`.
 - **Carded as the gentle option: Curaprox Be You, 60 ml, Rs 1,200 on curaprox.in.** 950 ppm, RDA 50.0,
   SLS-free, silica-led base; figures from the maker's Swiss page with the Indian ingredient list
   matched to it.
+
+### Oral care: electric toothbrushes, 29 Dec 2026
+
+Branch `electric` under oral-care. Gate: a printed oscillation or pulsation frequency, priced with its
+heads so the cost per year is on the card.
+
+- **Philips Sonicare ProtectiveClean 4300 (HX6807), Rs 5,144 on 1mg.** Frequency printed in Philips'
+  own specification sheet for the HX6807: 31,000 brush-head vibrations per minute. Heads are the C2
+  HX9022/10 at Rs 1,220 each on 1mg, and Philips states a 3-month interval - about Rs 4,880 a year,
+  close to the price of the handle.
+- **Oral-B iO9, Rs 10,898 on Flipkart (4.4 from 9 ratings; Oral-B India's own site shows 4.3 from
+  834 reviews).** Prints no frequency anywhere - the product page and the user manual both describe
+  oscillating-rotating movement with micro-vibrations and give no number. Heads are the iO Ultimate
+  Clean at Rs 952 for two (rated 3.6 from 137 ratings), about Rs 1,904 a year.
+- Evidence layer: Cochrane review, powered versus manual toothbrushing, CD002281, 2014, 56 trials -
+  oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short
+  term, with the effect smaller in longer studies.
+- The branch line carries the head-cost argument, because that is the number nobody prints.

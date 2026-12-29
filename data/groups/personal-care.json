@@ -196,6 +196,88 @@
        "checked": "2026-12-29"
       }
      ]
+    },
+    {
+     "slug": "electric",
+     "name": "Electric toothbrushes",
+     "gate": "A brush that prints its oscillation or pulsation frequency, priced with its heads so the cost per year is on the card - because a brush whose heads cost more than the brush is a subscription, not a product.",
+     "desc": "For anyone who wants the best clean rather than the cheapest brush. The Cochrane review of powered versus manual brushing (CD002281, 2014, 56 trials) found oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short term, with the effect smaller in longer studies. Two brushes clear the shelf: one prints its frequency, the other is far cheaper to keep in heads. The card gives the annual head cost beside the purchase price, because that is the number nobody prints.",
+     "picks": [
+      {
+       "brand": "Philips",
+       "name": "Sonicare ProtectiveClean 4300 (HX6807) electric toothbrush",
+       "price": 5144,
+       "store": "1mg",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count published on the 1mg listing",
+       "url": "https://www.1mg.com/otc/philips-hx6807-24-sonicare-protectiveclean-4300-electric-toothbrush-otc980063",
+       "image": "photos/p2/electric-philips-4300.jpg",
+       "images": [
+        "photos/p2/electric-philips-4300.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frequency",
+         "v": "31,000 brush-head vibrations per minute, printed in Philips' own specification sheet for the HX6807"
+        },
+        {
+         "k": "Heads",
+         "v": "C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"
+        },
+        {
+         "k": "Replacement",
+         "v": "Every 3 months, the interval Philips states for its heads"
+        },
+        {
+         "k": "Cost to own",
+         "v": "About Rs 4,880 a year in heads - close to the price of the brush itself"
+        }
+       ],
+       "proof": "Rs 5,144 for the HX6807/24 on 1mg, read 29 Dec 2026. The frequency is printed in Philips' own specification sheet for the HX6807: 31,000 brush-head vibrations per minute. The heads are Rs 1,220 each for the C2 HX9022/10 on 1mg, and Philips states a 3-month replacement interval, which is about Rs 4,880 a year - the figure that decides whether an electric is worth owning.",
+       "what": "A sonic brush that vibrates its head 31,000 times a minute, with a pressure sensor that tells you when you are pressing too hard, and a head that costs about as much per year as the handle did.",
+       "does": "This is the electric that prints the number: 31,000 vibrations a minute is the maker's own figure, and sonic action of that order is what shifts plaque from the gum line without the scrubbing a manual needs. The pressure sensor is the part that matters for a person who has been brushing hard for years - it lights up before the enamel is worn, which is the failure a manual brush cannot warn you about.",
+       "beat": "The heads decide it: Rs 1,220 for one, replaced every three months, is about Rs 4,880 a year - within a few hundred rupees of the brush itself, every year, for as long as you own it. That is the cost nobody prints on the box. The handle is the cheaper of the two electrics here and the only one that publishes its frequency; it is not the one with the cheaper running cost.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Oral-B",
+       "name": "iO9 electric toothbrush",
+       "price": 10898,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 9,
+       "ratingsNote": "4.4 from 9 ratings on Flipkart; Oral-B's own Indian site shows 4.3 from 834 reviews for the same brush",
+       "url": "https://www.flipkart.com/oral-b-io9-electric-toothbrush-7-modes-pressure-sensor-display-ai-personalization-toothbrush/p/itm8ea8413796904",
+       "image": "photos/p2/electric-oralb-io9.jpg",
+       "images": [
+        "photos/p2/electric-oralb-io9.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frequency",
+         "v": "Not printed by the maker - Oral-B describes oscillating-rotating movement with micro-vibrations and publishes no strokes or oscillations per minute"
+        },
+        {
+         "k": "Heads",
+         "v": "iO Ultimate Clean, Rs 952 for a pack of two on Flipkart, about Rs 476 a head"
+        },
+        {
+         "k": "Replacement",
+         "v": "Every 3 months, the interval Oral-B states"
+        },
+        {
+         "k": "Cost to own",
+         "v": "About Rs 1,904 a year in heads - roughly two-fifths of the Sonicare's running cost"
+        }
+       ],
+       "proof": "Rs 10,898 on the Flipkart listing that carries the price, read 29 Dec 2026, where it shows 4.4 from 9 ratings; Oral-B's own Indian site shows 4.3 from 834 reviews for the same brush. The maker prints no oscillation or pulsation frequency, on the product page or in the user manual - both describe the movement without a number. Heads are Rs 952 for two on Flipkart, rated 3.6 from 137 ratings, and at a 3-month interval that is about Rs 1,904 a year.",
+       "what": "The expensive electric: a magnetic-drive oscillating-rotating brush with a pressure sensor and a display, whose heads cost about Rs 476 each instead of Rs 1,220.",
+       "does": "This is the one to buy if the running cost is the deciding fact. At Rs 476 a head against the Sonicare's Rs 1,220, the annual head bill is about Rs 1,904 instead of Rs 4,880 - which over three years is more than the difference in purchase price. The oscillating-rotating action is also the one the Cochrane review found reduces plaque and gingivitis more than manual brushing in the short term, with the effect smaller in longer studies.",
+       "beat": "It prints no frequency. Oral-B describes oscillating-rotating movement with micro-vibrations and never says how fast, on the page or in the manual, so the one number that compares it with the Sonicare is missing - and the heads it takes are rated 3.6 from 137 ratings, which is the weakest buyer record in this branch. At Rs 10,898 it costs twice the Sonicare before a single head is bought.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
