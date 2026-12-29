@@ -19,6 +19,16 @@
      reads as a mistake, and it will happen on hundreds of cards without this.
      A non-breaking space is the fix, applied at render so the data stays plain. */
   const nb = (x) => String(x == null ? '' : x).replace(/(\d)\s+(kg|g|cm|mm|km|ml|L|l|GB|TB|MB|kW|W|V|mAh|in|inch|ft|hours?|hrs?|years?|yrs?)\b/g, '$1\u00a0$2');
+  /* The build stamp is the ?v= this page loaded with, printed in the footer so a
+     reader can tell a stale tab from a broken page without opening devtools. Two
+     stale tabs in one night is the reason it exists. */
+  const BUILD = (() => {
+    const el = [...document.scripts].find((x) => /app\.js/.test(x.src || ''));
+    const m = el && (el.src.match(/[?&]v=(\d{12})/) || [])[1];
+    if (!m) return '';
+    const d = new Date(Date.UTC(+m.slice(0, 4), +m.slice(4, 6) - 1, +m.slice(6, 8), +m.slice(8, 10), +m.slice(10, 12)));
+    return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
+  })();
   const count = (n) => Number(n).toLocaleString('en-IN');
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -139,7 +149,7 @@
     const oldest = siteOldest();
     const counts = document.getElementById('footcounts');
     if (counts) counts.textContent = `${DATA.groups.length} groups · ${cats.length} categories · ${branchCount()} branches`;
-    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · checked ${oldest ? prettyDate(oldest) : DATA.built}`;
+    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · oldest check ${oldest ? prettyDate(oldest) : DATA.built}${BUILD ? ' · build ' + BUILD : ''}`;
   }
 
   /* The date a branch, a category or the whole shelf was checked is the OLDEST

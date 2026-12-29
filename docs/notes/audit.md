@@ -972,3 +972,15 @@ Home 1 checked, 0 failed. Group 19 checked, 0 failed. Category 111 checked, 0 fa
 
 The harness is docs/notes/layout/sweep-by-shape.html. It reports per shape rather than as one total, so a shape that was never swept shows up as a missing line instead of hiding
 inside a good number.
+
+### Two checked dates, and a build stamp in the footer (29 Dec)
+
+The group footer said "checked 28 Dec 2026" while a category page said 29 Dec, which reads as one of them being stale. Neither is: they are the same rule at two
+scopes. The category date is the oldest check under that category, which is 29 Dec because every card in it was re-read today. The footer date is the oldest check
+anywhere on the shelf, and **63 cards still carry 28 Dec** (the reading wedge, the Duroflex topper, the cordless vacuums, the V-Guard stabilisers, the iPhone 16,
+the iPad, the Canon R50, the DJI Action 4 and the Kore dumbbells among them). One source, two scopes, and the footer now says which it is: "oldest check 28 Dec 2026"
+rather than "checked 28 Dec 2026".
+
+The footer also carries the build stamp, taken from the ?v= the page loaded with, so a stale tab is visible at a glance instead of costing a night: "332 picks ·
+oldest check 28 Dec 2026 · build 29 Dec 2026, 22:00". Two stale tabs in one evening is what it is for - the reader can now tell "this page is old" from "this page is
+broken" without opening devtools, and so can I.
