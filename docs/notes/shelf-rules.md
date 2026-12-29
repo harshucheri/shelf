@@ -90,3 +90,7 @@ A hold names the actual obstruction, and the heading changes when the obstructio
 
 ## No unit price out of a listing that disagrees with itself (29 Dec, parent)
 A card may not derive a per-unit or per-serve number from a listing whose own numbers contradict each other. A Duracell AA page showing a Rs 315 headline, a chip printing Rs 25 a cell, and an MRP pair of 300 and 194 is a listing disagreeing with itself; any number computed out of it belongs to the card, not to the listing. When the headline and the chip disagree, the card carries no unit price until one pack size reads clean.
+
+## A counter shared across colours belongs to the product, not the colour
+Fourth level under the rating rule. When a count is identical on sibling variants - 20,079 on the green coil and 20,079 on the yellow - it is one counter across the range, so it may not print beside one variant's price. Same shape as the shop-level average and the line-level count. The tell is the identical number, not a similar one.
+Corollary: a sub-brand's packaging may not sit on a card titled with a different model code. Card the listing whose model code matches the box, or card it under the sub-brand the box names with the code in the copy.
