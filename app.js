@@ -41,17 +41,33 @@
      needs more than four lines to justify itself is a pick that is not clear
      enough, so this takes the written reason when a card has one and otherwise
      the first two sentences of the printed-fact paragraph. */
+  /* Everything that is not the card's four things - what it is, what it costs, why
+     this one, and the buy button - lives behind one small disclosure, so a reader
+     who wants the working can open it and a reader who does not never sees it. */
+  function checkDisclosure(p, photoNote) {
+    const r = rateParts(p);
+    const bits = [];
+    if (r.on || r.text) bits.push(`<p class="d-rate">${r.on ? star : ''}<b>${r.on ? esc(p.rating.toFixed(1)) : ''}</b> ${esc(r.text)}</p>`);
+    if (p.proof) bits.push(`<p class="d-proof">${esc(p.proof)}</p>`);
+    if (p.checked) bits.push(`<p class="d-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>`);
+    if (p.evidenceNote) bits.push(`<p class="d-line">${esc(p.evidenceNote)}</p>`);
+    if (photoNote) bits.push(photoNote);
+    if (!bits.length) return '';
+    return `<details class="checked"><summary>How this was checked</summary><div class="checked-body">${bits.join('')}</div></details>`;
+  }
+
   function shortReason(p) {
     if (p.why) return p.why;
     const src = p.does || p.what || '';
-    const sentences = src.match(/[^.!?]+[.!?]+/g) || [src];
+    const sentences = (src.match(/[^.!?]+[.!?]+/g) || [src]).map((x) => x.trim());
     let out = '';
     for (const sent of sentences) {
-      if (out && (out + sent).length > 260) break;
-      out += sent;
-      if (out.length > 120) break;
+      if (out && (out + ' ' + sent).length > 165) break;
+      out = out ? out + ' ' + sent : sent;
     }
-    return out.trim();
+    /* Never end a card mid-sentence: one long opening sentence is left whole for
+       the copy pass to tighten, rather than cut into an ellipsis. */
+    return out;
   }
 
   function buyRow(p) {
@@ -288,8 +304,6 @@
             <span class="pick-brand">${esc(p.brand)}</span>
             <h4 class="pick-card-name">${esc(p.name)}</h4>
             <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
-            ${p.checked ? `<span class="checked-stamp">checked ${esc(shortDate(p.checked))}</span>` : ''}
-            <div class="pick-card-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span></div>
             <p class="pick-card-why">${esc(shortReason(p))}</p>
           </div>
         </a>`;
@@ -347,13 +361,9 @@
         <h1 class="p-name">${esc(p.name)}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
         ${buyRow(p)}
-        <div class="p-rate">${r.on ? star + `<b>${esc(p.rating.toFixed(1))}</b>` : ''}<span>${esc(r.text)}</span><em>${esc(b.name)}</em></div>
       </div>
-      ${photoNote}
       <p class="p-why">${esc(shortReason(p))}</p>
-      ${p.proof ? `<p class="proof"><b>Proof</b>${esc(p.proof)}</p>` : ''}
-      ${p.checked ? `<p class="checked-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>` : ''}
-      ${p.evidenceNote ? `<p class="checked-line">${esc(p.evidenceNote)}</p>` : ''}`;
+      ${checkDisclosure(p, photoNote)}`;
   }
 
 
@@ -366,6 +376,8 @@
     const rejects = (b.more || []).length;
     const cards = pl.length;
     const total = cards + rejects;
+    /* A field of one stated as a field is worse than saying nothing. */
+    if (total < 2) return '';
     const carded = cards === 1 ? 'one carded' : cards + ' carded';
     const rejected = rejects
       ? (rejects === 1 ? 'one rejected with the figure that lost it' : rejects + ' rejected with the figure that lost each')
