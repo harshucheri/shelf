@@ -848,3 +848,18 @@ What stayed: **UGREEN 55001, 65 W GaN with AC outlet, Rs 6,449**, the only one o
 the gate, which is the rule working as the owner set it: quality decides, and price does not veto.
 
 Recorded this way rather than as "removed for the one-pick rule" on purpose. A removal recorded as a rule is a removal the next reader undoes.
+
+### Photograph bands cropped out of the assets (29 Dec)
+
+The white strips around product photographs were inside the files, not a CSS fault: the stroller asset was 1200x1500 with pure-white bands at the top and
+bottom. Styling around that produced a framed thumbnail at desktop and only worked at phone width by luck of the aspect ratio.
+
+Every image behind a card was measured against its own corner colour, and cropped to the content bounding box plus a 2% margin. **325 images checked,
+279 cropped, 45 already tight enough to leave alone, 1 handled by hand** (the Voltaren tube, which is a palette PNG saved with a .jpg name and needed
+converting before it could be written back).
+
+What the crop removed, at the extremes: a Curaprox brush lost 47% of its canvas, a Philips pendant 43%, a Sonicare brush 41%, the two Wonderchef pans
+39%, a Havells table lamp 38%, a Curaprox toothpaste 38%, a bedsheet and the Karam goggles 37% each. The product itself is never cut: the box is the
+content, with 2% of white kept around it so the crop does not look sheared.
+
+The rule for new cards: an asset is cropped to its content before it is committed. A photograph with a band in it is not a photograph ready for a card.
