@@ -2642,6 +2642,73 @@
     }
    ],
    "blurb": "Wash, lotion and foot care for the skin below the neck."
+  },
+  {
+   "slug": "fragrance",
+   "name": "Fragrance",
+   "gate": "A house that prints its concentration, names what is in the bottle and prices it per millilitre, sold through a channel the house itself runs or authorises.",
+   "desc": "Perfume is the category where almost every claim is unfalsifiable, so the cards here rest only on what a house prints: the concentration, the composition, and the price per millilitre. The first card is a discovery set, and that is deliberate. Fragrance cannot be judged from a description, a bottle costs a month of most budgets, and a set of 2 ml vials costs a fraction of one and answers the only question that matters, which is whether you want to smell like this.",
+   "branches": [
+    {
+     "slug": "discovery-sets",
+     "name": "Discovery sets",
+     "gate": "A sampling set whose composition is printed by the house - which fragrances, what volume each, what concentration - with the price per millilitre shown and an authorised channel.",
+     "desc": "A discovery set is not judged like the bottle it samples, and the difference is the point. The bar exists to stop a bad product being recommended; a sampling set produces information, the money at risk is small and bounded, and the buyer is deliberately buying an experiment. So the gate here is composition, concentration, price per millilitre and an authorised channel, and the buyer score is reported rather than used as the door. This set prints all three: 13 named fragrances, 2 ml each, extrait de parfum at over 20 per cent oil, from the house own site.",
+     "picks": [
+      {
+       "brand": "NEESH",
+       "name": "Discovery Set, 13 x 2 ml extrait de parfum",
+       "price": 2950,
+       "store": "NEESH",
+       "rating": 4.7,
+       "ratings": 115,
+       "countLabel": "reviews",
+       "ratingsNote": "on NEESH's own store, which prints 79 five-star and 36 four-star reviews",
+       "url": "https://neeshperfumes.com/products/neesh-discovery-set",
+       "image": "photos/p2/fragrance-neesh-discovery-set.jpg",
+       "images": [
+        "photos/p2/fragrance-neesh-discovery-set.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Concentration",
+         "v": "Extrait de parfum, over 20 per cent oil, aged six months, printed by the house"
+        },
+        {
+         "k": "Volume",
+         "v": "13 vials of 2 ml, 26 ml in total, printed on the box"
+        },
+        {
+         "k": "Price per ml",
+         "v": "Rs 113 a millilitre"
+        },
+        {
+         "k": "Composition",
+         "v": "13 named fragrances, each with its note family printed on the page"
+        },
+        {
+         "k": "Channel",
+         "v": "Sold by the house on its own store, which is the authorised channel by definition"
+        }
+       ],
+       "proof": "Rs 2,950 for 13 vials of 2 ml, 26 ml in total, which is Rs 113 a millilitre, read on NEESH own store on 29 Dec 2026. The house prints all 13 names with their note families, from Haute Tobacco and Glazed Water through Tsunara, Milky Way, Luxe Aoud and Shafran to Splendid Rose, and prints the concentration as extrait de parfum at over 20 per cent oil aged six months. The store review widget shows 115 reviews, 79 five-star and 36 four-star.",
+       "what": "A box of 13 two-millilitre vials of NEESH extrait de parfum, 26 ml in all for Rs 2,950, which is the cheapest honest way to find out which of a house fragrances you actually want to wear.",
+       "does": "Each vial is two millilitres, which is around twenty sprays, enough to wear a fragrance for two or three days rather than sniff it once on a paper strip. That is the difference between a sample and an experiment: you find out how it behaves on your skin at hour six, not just what it smells like in the first minute. The house prints all 13 names and their families, so you know what you are getting, and the extrait concentration at over 20 per cent oil is why 2 ml goes as far as it does.",
+       "beat": "Where it loses: Rs 113 a millilitre is more than a designer eau de toilette costs per millilitre at retail, so this is not a cheap way to buy perfume, it is a cheap way to avoid buying the wrong bottle. Thirteen is a lot of vials and some will be wasted on you; the house prints the families, not a way to choose only the ones you want. It is an Indian house rather than a French one, which matters if you want a known name on the bottle. Suits anyone about to spend Rs 10,000 or more on a full bottle, and anyone who wants to wear something nobody at the office has.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The composition, the concentration, the volumes and the price are printed on the house own product page and on the box itself, which reads \"13 fragrances, net contents 0.067 fl oz / 2 ml each, total net volume 0.88 fl oz / 26 ml\". The rating is the store review widget, 115 reviews with 79 five-star and 36 four-star, which averages 4.7; it is reported rather than used as the gate, because a buyer score on a sampling set says little about the fragrances in it. No longevity or projection claim is made on the card: the house prints 10+ hours, and that is the house talking about skin it has never met."
+      }
+     ]
+    },
+    {
+     "slug": "bottles",
+     "name": "Full bottles",
+     "gate": "A full bottle whose house prints the concentration and the notes, sold through a channel the house authorises in India, at a price per millilitre that is on the card.",
+     "picks": [],
+     "emptyHead": "No full bottle clears the channel test yet",
+     "empty": "A full bottle is the expensive half of this category and the half where the channel decides everything: grey-market and counterfeit fragrance is the norm in India rather than the exception, so a bottle cards only when the house sells it here or names the retailer it authorises. Checking that properly means reading a house authorisation document, not a retailer promise of authenticity, and none has been read yet for a bottle that also prints its concentration and notes. The discovery set above is the better first purchase anyway."
+    }
+   ]
   }
  ]
 }

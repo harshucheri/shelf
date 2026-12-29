@@ -222,3 +222,11 @@ and an image that belongs to a collection, not the bag. A price like that is not
 simply not usable for price. It sits beside the placeholder-report rule, because both are the same failure in
 different clothes: a document that looks like evidence and answers a different question. Use another listing that
 carries the product, and keep the maker's page for what it does print (dimensions, capacity, warranty).
+
+**A sampling set is a different product class, and its gate answers a different question.** The 4.2 bar exists to
+stop a bad product being recommended. A discovery set's job is to produce information: the amount at risk is
+bounded and small, and the buyer is deliberately buying an experiment. So the gate for a sampling set is the
+composition printed by the house (which fragrances, what volume each, what concentration each), the price per
+millilitre, and an authorised Indian channel. The buyer score is reported on the card and is not the door, because
+twenty-seven people rating a nine-millilitre set tells you almost nothing about the fragrances inside it. This is
+not the below-bar exception being widened: it is a different question, and the card says which question it answers.

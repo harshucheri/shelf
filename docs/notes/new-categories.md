@@ -334,3 +334,20 @@ component. The cabin branch adds the airline test.
   global warranty, defects only, repair or replace at a service centre, capped at the product value.
 - The AT Hemis and Kamiliant Ather cabin cards print "55 cm" as a case height and no overall dimension, so the
   IndiGo test cannot be run on them from the page, and both cards now say that instead of implying a fit.
+
+### Fragrance, opened 29 Dec 2026
+
+New category in personal-care.json with two branches: discovery-sets (carded) and full bottles (open, empty).
+
+- **NEESH Discovery Set carded**, Rs 2,950 for 13 vials of 2 ml, 26 ml in total, which is Rs 113 a millilitre.
+  Extrait de parfum at over 20 per cent oil, aged six months, printed by the house; all 13 fragrances named with
+  their note families; sold on the house's own store, which is the authorised channel by definition. The store
+  review widget shows 115 reviews, 79 five-star and 36 four-star, averaging 4.7, reported rather than used as the
+  gate because this is a sampling set.
+- **Tom Ford Signature Discovery Set (Nykaa, Rs 3,350 for six 1.5 ml eau de parfums, Rs 372 a millilitre) not
+  carded.** The price and the composition are fine, but the channel is unverified: Nykaa's published authenticity
+  certificate wall lists eight brands (Glamglow, Laneige, Bioderma, Wella, Huda, L'Oreal, Smashbox, HUL) and Tom
+  Ford is not among them, and no house authorisation document was found for it in India. A retailer's promise of
+  authenticity is not a house authorisation.
+- Full bottles stay empty until a house either sells here itself or names the retailer it authorises, because
+  grey-market and counterfeit fragrance is the norm in this market rather than the exception.
