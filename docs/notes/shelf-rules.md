@@ -87,3 +87,6 @@ A lane that reads "Samsung does not work" saves the next person a lease; "the ma
 
 ## A hold says what it is holding
 A hold names the actual obstruction, and the heading changes when the obstruction does. A branch held on a photograph that later gets its photograph is not still "held on a photograph" - it is held on whatever is now missing, often something smaller and more specific (a listing that sells a set with no model number on the page, so the price cannot be attached to it).
+
+## No unit price out of a listing that disagrees with itself (29 Dec, parent)
+A card may not derive a per-unit or per-serve number from a listing whose own numbers contradict each other. A Duracell AA page showing a Rs 315 headline, a chip printing Rs 25 a cell, and an MRP pair of 300 and 194 is a listing disagreeing with itself; any number computed out of it belongs to the card, not to the listing. When the headline and the chip disagree, the card carries no unit price until one pack size reads clean.

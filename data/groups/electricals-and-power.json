@@ -298,42 +298,40 @@
      "gate": "A coil that prints its grade on the insulation, names the conductor, and carries a real owner base at the size a house is actually wired in.",
      "picks": [
       {
-       "brand": "Polycab",
-       "name": "Optima+ LF FR Copper Wire, 1.5 sq mm, 90 m",
-       "price": 3717,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 20071,
-       "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm5e6e7af77fc78?pid=ELWGQTCTH7UYPJDW",
        "images": [
-        "photos/p11/wire-polycab-optima.jpg"
+        "photos/p3/wire-polycab-optima-1-5.jpg"
        ],
-       "image": "photos/p11/wire-polycab-optima.jpg",
        "specs": [
         {
          "k": "Size",
-         "v": "1.5 sq mm"
-        },
-        {
-         "k": "Length",
-         "v": "90 m coil"
+         "v": "1.5 sq mm, 90 m coil, green"
         },
         {
          "k": "Conductor",
-         "v": "Copper"
+         "v": "Stranded copper, 99.97% pure per the maker"
         },
         {
-         "k": "Grade",
-         "v": "LF FR (lead free, flame retardant)"
+         "k": "Insulation",
+         "v": "FR-LF - flame retardant, low fume PVC"
+        },
+        {
+         "k": "Model",
+         "v": "LDIS09CYUAYF001C1.5SB060S"
         }
        ],
-       "proof": "90 m coil of 1.5 sq mm copper wire with LF FR insulation, Rs 3,717 on Flipkart, 4.4 from 20,071 ratings across the colours",
-       "what": "A 90 metre coil of 1.5 square millimetre copper wire, the size that runs lighting circuits and most of the socket points in a flat. The grade printed on the coil is LF FR: lead-free PVC insulation, and flame retardant.",
-       "does": "The two letters on the coil are the whole argument. LF means the insulation contains no lead, which matters because this wire sits inside a wall for thirty years. FR means the insulation resists carrying a flame, so a fault in one room is slower to travel down the conduit into the next. Polycab's own page adds that the compound holds up in humid coastal air and damp bathroom walls, and that it survives a long conduit pull without scuffing down to the conductor - which is the failure that turns a cheap coil into a rewire.",
-       "beat": "It is one size, and 1.5 sq mm is not the wire for everything: a 15 A socket circuit, an air conditioner point or a geyser wants 2.5 or 4 sq mm, and buying this for those is how houses end up with warm cables. On grade, LF FR is the minimum and not the modern default: for wire pulled through conduit in a wall, ask for FRLS (low smoke, low halogen), which is what you want behind plaster where you cannot get at it. It is also a coil, not a job: the electrician, conduit and boxes are separate.",
-       "checked": "2026-12-28",
-       "ratingsNote": "across colours on Flipkart",
-       "evidenceNote": "What is in it, from Polycab's own page for Optima+: copper conductor, 90 metre coils, sizes from 1 to 6 sq mm, and the grade printed on every coil is LF FR - lead free, so no lead in the PVC insulation, and flame retardant, so the insulation resists flame spread along the wire; the maker also states it holds up in humid conditions and survives conduit pulls. The price, the rating and the count are the Flipkart listing's, Rs 3,717 for the green 1.5 sq mm 90 m coil, 4.4 from 20,071 ratings, read on the rendered product page today with this product id pinned; the page offers Rs 3,531 with a bank offer, so the figure here is the plain price. The count is pooled across the colours - green, yellow and blue all show 20,074 on the search page - so the note says across colours rather than claiming it is this colour's own. The brand is Polycab, India's largest wires and cables maker by revenue. On independent evidence: no lab test of this coil that I could find, and a wire is not really a rated product in the way an appliance is; the case rests on the maker's grade and on 20,071 owners. The field at this money, read on the same search page today: Polycab's own Primma 1.5 sq mm 90 m is Rs 3,263 from 5 ratings, and its Green Wire+ heat-resistant coil is Rs 3,922 from 6, both too thin to judge; the other listings at this size are re-sellers of the same coils. Conclusion: it wins on a printed LF FR grade, a copper conductor and the largest owner base at this size, and it is not good for socket, AC or geyser circuits, which need a heavier gauge, and it is not a substitute for an electrician's loading calculation."
+       "brand": "Polycab",
+       "name": "Optima Plus FR-LF house wire, 1.5 sq mm, 90 m, green",
+       "price": 3717,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm?pid=ELWGQTCTH7UYPJDW",
+       "image": "photos/p3/wire-polycab-optima-1-5.jpg",
+       "proof": "Rs 3,717 and 4.4 read on the Flipkart listing for pid ELWGQTCTH7UYPJDW on 29 Dec 2026, with the coil's 1.5 sq mm cross-section, 90 m length, stranded copper conductor and FR-LF insulation printed on that listing and on the maker's box in the lead frame. The listing shows 20,079 ratings, but the same 20,079 appears on the yellow variant of the same coil, so the card claims no count - it is one counter across the colours, not this coil's own sample. The struck MRP of Rs 6,300 is not repeated: nothing suggests anyone paid it",
+       "what": "A 90 metre coil of 1.5 square millimetre house wire in green, the size that carries the socket circuits in a flat - the plug points, not the lights - with stranded copper inside a flame-retardant low-fume PVC sheath.",
+       "does": "Two things matter in wire and both are on the box: the cross-section and what the insulation does in a fire. 1.5 sq mm is the size a 16 A socket circuit is wired in, so a 2 kW heater or a microwave does not warm the cable; 1.0 sq mm is for lighting and 2.5 for a heavy single circuit. FR-LF means the sheath resists catching and gives off less smoke and acid gas than plain PVC, which is the version worth the extra few hundred rupees in a flat where the wiring runs inside the walls and above a false ceiling. Stranded copper rather than aluminium: aluminium is cheaper, needs bigger cross-sections for the same current and is where loose, hot joints come from. Polycab is the largest cable maker in the country, which matters for the one thing wire needs - that the same colour and grade is still on the shelf in five years when you add a point.",
+       "beat": "Where it loses: green is the earth colour, and if you are wiring from scratch you need red, yellow and blue for the phases plus green for earth, so this coil is one of four and the price is per coil. The listing prints 20,079 ratings but that same number sits on the yellow coil too, so it is one counter across the range rather than a record for this colour, and this card does not put a count beside the score for that reason. And wire is the one purchase where the seller matters more than the rating: a coil that has sat in a damp godown or been sold by weight rather than by the maker's seal is a coil to refuse, whatever the score says.",
+       "checked": "2026-12-29",
+       "evidenceNote": "First card in the wire branch. The lead frame is the maker's own box and coil on white, which for wire is the honest picture: you are buying a sealed box with a grade printed on it, and the box in the frame is the one that should arrive."
       }
      ]
     },
@@ -341,8 +339,8 @@
      "slug": "mcbs",
      "name": "MCBs",
      "gate": "A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.",
-     "emptyHead": "No branded breaker prints its breaking capacity",
-     "empty": "A 16 A single-pole MCB runs 173 to 300 rupees and the counts are thin: the Dewon is 4.3 and the Polycab Polyshield C16 is 4.1, and most of the shelf prints no rating at all. An MCB is bought on its breaking capacity, and the listings that print a 10 kA figure are the unbranded ones with no owners behind them, so the branch stays empty until a branded unit carries both."
+     "emptyHead": "Every breaker here prints its breaking capacity, and none has a thousand owners",
+     "empty": "The heading on this branch was wrong and is now corrected: Polycab's Polyshield C16 does print 10 kA in its own name, Dewon's prints 10 kA, and Havells' X7 is a 16 A single pole at Rs 448. What none of them has is owners - the Polycab carries 34 ratings, the Dewon 13, the Havells 4, and a 16 A breaker runs Rs 173 to Rs 300 with the counts thin across the whole aisle. A breaker is the one thing in a house that is never looked at again until it saves you, so a branch closed on a missing sample is the right answer here rather than a card built on thirteen opinions."
     }
    ],
    "blurb": "Switches, breakers and wire, by the rating printed on them."
