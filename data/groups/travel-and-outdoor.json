@@ -926,6 +926,101 @@
      "emptyHead": "Waiting on the crossbody field",
      "empty": "Jeengar's Nagaur sling prints 18 x 13 x 6 cm, about 175 g and a one-year warranty, which is a complete record. A complete record is not a comparison, so the branch stays open until the other makers in the field are read.",
      "picks": []
+    },
+    {
+     "slug": "handbag",
+     "name": "Handbag",
+     "gate": "The leather named and measured, with the maker's silence about hardware and warranty stated on the card.",
+     "picks": [
+      {
+       "brand": "Hidesign",
+       "name": "Moon 04 leather tote, vegetable-tanned, 15-inch laptop",
+       "price": 9796.5,
+       "store": "Hidesign",
+       "url": "https://hidesign.com/products/moon-04-women-tan-tote-bag",
+       "image": "photos/p14/purse-hidesign-moon04-1.jpg",
+       "images": [
+        "photos/p14/purse-hidesign-moon04-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Vegetable-tanned with natural seeds and barks, grade not named"
+        },
+        {
+         "k": "Hardware",
+         "v": "Solid brass fitting"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed in centimetres"
+        },
+        {
+         "k": "Laptop",
+         "v": "Fits a 15-inch machine"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Rating",
+         "v": "No buyer rating printed by the maker"
+        }
+       ],
+       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 9,796.50 for the tan, vegetable-tanned leather tanned with natural seeds and barks, a leather tab with a solid brass fitting, room for a 15-inch laptop and a slip pocket at the back. The page prints no leather grade, no measurements in centimetres and no warranty term, and the store's refund policy prints none either. It prints no buyer rating or count.",
+       "what": "A vegetable-tanned leather tote with solid brass fittings and room for a 15-inch laptop.",
+       "does": "It names how the hide was tanned and what its fittings are made of, which is more than the rest of this branch prints.",
+       "beat": "Da Milano's shopper prints its measurements but not its hardware metal, so this one is the only handbag found that names the metal.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record and refund policy, read 29 Dec 2026.",
+       "why": "Vegetable-tanned leather with solid brass fittings and room for a 15-inch laptop, though Hidesign prints no grade and no warranty."
+      },
+      {
+       "brand": "Da Milano",
+       "name": "Saffiano leather shopper, 32.5 cm, zip top",
+       "price": 21999,
+       "store": "Da Milano",
+       "url": "https://www.damilano.com/products/saffiano-leather-shopper-bag-walnut-lb-00052dwalnutfranzy",
+       "image": "photos/p14/purse-damilano-saffiano-1.jpg",
+       "images": [
+        "photos/p14/purse-damilano-saffiano-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Saffiano, a textured finish, grade not named"
+        },
+        {
+         "k": "Size",
+         "v": "32.5 x 11.5 x 25 cm"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip, two compartments"
+        },
+        {
+         "k": "Pockets",
+         "v": "2 zip and 2 open inside, 2 open outside"
+        },
+        {
+         "k": "Hardware",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed, exchange only for a defective or wrong item"
+        }
+       ],
+       "proof": "Read on Da Milano's own store on 29 Dec 2026: Rs 21,999 for the walnut, saffiano leather, zip closure over two compartments, two zip and two open pockets inside and two open pockets outside, 32.5 cm long x 11.5 cm wide x 25 cm high. Saffiano is a textured finish and the page does not say whether the hide under it is full grain. The page prints no hardware metal and no warranty term; the refund policy offers an exchange for a defective or wrong item and nothing longer. It prints no buyer rating or count.",
+       "what": "A saffiano leather shopper with a zip top, two compartments and its measurements printed.",
+       "does": "It prints its full size and its pocket layout, which most handbags do not.",
+       "beat": "It is behind Hidesign because it will not say what its fittings are made of, and at more than twice the price that is the fact that matters.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product details and refund policy, read 29 Dec 2026.",
+       "why": "Saffiano leather measured at 32.5 x 11.5 x 25 cm with a zip top, and Da Milano prints no hardware metal and no warranty."
+      }
+     ]
     }
    ]
   }
