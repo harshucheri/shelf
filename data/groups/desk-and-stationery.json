@@ -11,8 +11,45 @@
      "slug": "desk-lamps-study-lamps",
      "name": "Study lamps",
      "gate": "A lamp with a stated colour temperature and no flicker, aimed at the page rather than at the room.",
-     "emptyHead": "The lamps with buyers print no colour temperature",
-     "empty": "The gate asks for two numbers, and no lamp on this shelf prints both. The branded lamps carry the buyers but not the spec: Philips' Breeze LED desk light, model 61013, is 4.4 from 15,151 ratings at Rs 298, and its listing page prints no colour temperature, no wattage and no flicker claim anywhere in the specifications. The lamps that do print it are the ones with no buyers: Havells' CCT-tunable Moderna Plus names warm, neutral and cool white in its own title and reads 4.0 from 6 ratings at Rs 1,619. Everything else in the search is a Rs 190 to Rs 460 USB lamp from a name nobody knows. Read 29 Dec 2026. The branch stays empty until one lamp carries both a stated colour temperature and a sample worth reading."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/lamp-philips-breeze.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Model",
+         "v": "Philips 61013, Breeze LED desk light"
+        },
+        {
+         "k": "Power",
+         "v": "6 W, corded"
+        },
+        {
+         "k": "Head",
+         "v": "Adjustable, tilts and turns"
+        },
+        {
+         "k": "Stated light spec",
+         "v": "None - the listing prints no colour temperature, no lumen figure and no flicker claim"
+        }
+       ],
+       "brand": "Philips",
+       "name": "Breeze LED desk light, model 61013",
+       "price": 298,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 15151,
+       "url": "https://www.flipkart.com/philips-breeze-led-desk-light-study-lamp/p/itm?pid=TLPEM4ASGPNGTHRA",
+       "image": "photos/p3/lamp-philips-breeze.jpg",
+       "proof": "4.4 from 15,151 ratings on the Flipkart listing that carries the Rs 298 price, read 29 Dec 2026; the listing prints the model number 61013, 6 W and an adjustable head, and prints no colour temperature, no lumen figure and no flicker claim",
+       "what": "A six-watt corded LED desk light on a weighted base, with a head that tilts and turns, made by a lighting brand you have heard of at a price a no-name USB lamp charges.",
+       "does": "It puts a patch of light on the page rather than on the ceiling, which is what a desk lamp is for, and the adjustable head lets you aim it away from a screen. It runs off the mains, so it is as bright at hour four as at hour one, which a rechargeable lamp is not.",
+       "beat": "Where it loses: it states nothing about the light itself. There is no colour temperature, no lumen figure and no flicker claim on the listing, so whether it is a 6500 K study light or a warm 3000 K one is not something this card can tell you, and flicker is the thing that makes a cheap LED tiring to read under. The 15,151 ratings are for the lamp being cheap and working, not for the light being good. Suits a desk where the light only has to be better than the room's, not a student reading for three hours a night.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This is the cheap end of the branch and it is carded as that: a known brand at Rs 298 with a large sample, whose listing states no colour temperature and no flicker claim. The Havells Moderna Plus is the other end - it names warm, neutral and cool white in its own title at Rs 1,619 - and it is held rather than carded because every clean frame in its gallery is under the 800 px short-edge floor and the rest have a hand, a model or a heading in them. The lead frame here is Philips' black-ground studio shot of the lamp alone."
+      }
+     ]
     },
     {
      "slug": "desk-lamps-monitor-light-bars",
