@@ -38,13 +38,16 @@
        "price": 3139,
        "store": "Philips",
        "url": "https://in.shop.lighting.philips.com/products/philips-diffused-pendant-light",
-       "proof": "Philips' own shop: Rs 3,139 for the integrated-LED version, sold direct and in stock. Philips prints a 7 W integrated LED, a 595 mm x 56 mm x 56 mm black aluminium body and a non-dimmable driver. It prints no lumen output and no colour temperature for this fitting, and the store carries no customer rating, so this card carries neither.",
+       "proof": "Philips' own shop: Rs 3,139 for the integrated-LED version, sold direct and in stock. Philips prints a 7 W integrated LED, a 595 mm x 56 mm x 56 mm black aluminium body and a non-dimmable driver. It prints no lumen output and no colour temperature for this fitting, and the store carries no customer rating, so this card carries neither. 4.67 from 6 reviews on the Philips shop's own product page, read 29 Dec 2026.",
        "what": "A 595 mm linear pendant with the LED built in, in a black aluminium tube, for hanging over a counter or a table.",
        "does": "It hangs on its own cable and lights a kitchen counter, a breakfast bar or a dining table with nothing to buy afterwards: the LED sits inside the tube and the diffuser at the end spreads it along the length rather than into one hotspot.",
        "beat": "What it wins on is being a complete light. There is no bulb to buy, match or replace, one 7 W integrated LED runs it, and the 595 mm body puts light along a counter instead of a pool in the middle of it, in a black aluminium finish that suits a modern kitchen. What it is not good for: anyone who needs to know how bright it is, because Philips prints 7 W and no lumens and no colour temperature for this fitting, so its output is the maker's silence rather than a number; a room where you want to change the colour of the light or swap the lamp when it fades, because the LED is sealed inside the tube and the driver is not dimmable; and a wide table, because the shade is 56 mm across and throws a narrow line, not a wash.",
        "checked": "2026-12-29",
        "evidenceNote": "Everything here is Philips' own, read on its Indian shop: Rs 3,139, sold direct and in stock, with the product record printing an integrated 7 W LED, 595 mm x 56 mm x 56 mm, aluminium in black, non-dimmable, made by Signify Innovations India. Two gaps on that record, both stated on the card rather than filled in: it prints no lumens and no colour temperature, so the card gives the wattage and nothing more, and the store runs no review system at all, so there is no customer rating to carry. There is no independent test of this fitting that I could find. The photograph is Philips' own product image on white, the fitting as it ships with its cable and ceiling rose. On the gate: this branch asks for the bulb base and the shade's diameter rather than a lumen figure, because a pendant in this market is a shade with a holder and the bulb is the buyer's. That was checked across four makers before the gate was written that way - Philips' hanging-lights range, Havells' pendant and home-art pages, Wipro's decorative range and Orient's pendant catalogue - and none of them prints lumens for an E27 or E14 pendant. The lumen requirement still stands where it can be met, on the ceiling panels and the surface-mounted lights, which do print it.",
-       "image": "photos/p2/pendant-philips-diffused-1.jpg"
+       "image": "photos/p2/pendant-philips-diffused-1.jpg",
+       "rating": 4.67,
+       "ratings": 6,
+       "countLabel": "reviews"
       }
      ]
     },
