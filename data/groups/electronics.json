@@ -842,6 +842,46 @@
     }
    ],
    "blurb": "Drives by whether the disk spins and the backup you keep, because a drive is only worth the second copy."
+  },
+  {
+   "slug": "watches",
+   "name": "Watches",
+   "gate": "A watch is judged by its movement, its case and what the maker prints about both, because those decide how it keeps time and how it survives a wrist.",
+   "blurb": "A watch splits by kind before it splits by price: a mechanical dress watch, a dive watch, a daily quartz and a smartwatch are four different questions.",
+   "branches": [
+    {
+     "slug": "mechanical-dress",
+     "name": "Mechanical dress",
+     "gate": "An automatic movement named, a case size printed, and a service route in India.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "An automatic dress watch is the kind that lasts a lifetime and needs a service every five to seven years. This branch opens when the movement, the case and the service route are read from the maker - not before."
+    },
+    {
+     "slug": "dive-and-sports",
+     "name": "Dive and sports",
+     "gate": "A depth rating, a bezel that turns one way, and a crystal named.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "A dive watch is a tool with a printed depth rating and a unidirectional bezel. Nothing is carded until a maker prints both and the crystal and lume are named."
+    },
+    {
+     "slug": "daily-quartz",
+     "name": "Daily quartz",
+     "gate": "A movement named, a sapphire or mineral crystal stated, and a battery or solar line.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "The watch worn every day and rarely thought about: a quartz movement, a crystal that does not scratch in a week, and a maker who says which of the two it is."
+    },
+    {
+     "slug": "smartwatch",
+     "name": "Smartwatch",
+     "gate": "Health sensors named with what they actually measure, battery life in days, and the phone it works with.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "A smartwatch is judged on what its sensors really measure and how long it runs between charges, not on its watch faces."
+    }
+   ]
   }
  ]
 }

@@ -1147,3 +1147,16 @@ The branch is now **Everyday and work backpack**, with the gate "A pack that car
 honest for all four cards in it - Eleven Theory's Cordura, Bellroy's Baida nylon, Quechua's ten-year warranty and Mokobara's 28 litres - and it stops the shelf pretending a
 hiking pack is an office bag. Renaming a branch is the cheaper correction and the truer one; pulling a good card to fit a narrow name is the same fault as filling an empty
 branch to look finished, in reverse.
+
+### Watches opened as a category, split by kind before price (30 Dec)
+
+`watches` under electronics, four branches, no cards yet: **mechanical dress**, **dive and sports**, **daily quartz**, **smartwatch**. A mechanical dress watch, a dive watch, a
+daily quartz and a smartwatch are four different questions - one is bought for a lifetime and a service route, one for a depth rating and a bezel, one for a crystal that does not
+scratch, one for what its sensors actually measure - so they are four branches, not one list sorted by price.
+
+Each branch gate asks for the figure that decides its kind: a named automatic movement with case size and an India service route; a depth rating with a unidirectional bezel
+and a named crystal; a named movement with the crystal stated and a battery or solar line; sensors named with what they measure and battery life in days.
+
+Every branch is closed with a heading and a note, and every note says what would open it. Nothing is carded, because nothing has been read yet - the four gates are written so
+the first maker page that prints them is the first candidate. Checked rendering at 390 px: the category page reads clean, 19 groups / 112 categories / 393 branches in the
+footer, no clipped rows.
