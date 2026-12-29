@@ -544,7 +544,7 @@
      "slug": "upholstered",
      "name": "Upholstered",
      "gate": "The fabric named with its composition, and the frame under it described.",
-     "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and the listings behind it are in ones and twos.",
+     "empty": "Every upholstered bed read prints the covering as \"Fabric\" and stops there: no composition, no weight, no rub count. The frame under it is \"premium solid wood\" with no species. Wooden Street's Nuvo (Rs 41,999) and Adhiraj (Rs 78,999) both print exactly that much. The branch's test is the fabric named with its composition, and no listing in the field passes it.",
      "emptyHead": "No product clears the bar"
     }
    ],
@@ -702,8 +702,8 @@
     {
      "slug": "walk-in",
      "name": "Walk-in",
-     "gate": "",
-     "empty": "What sells as a walk-in is a collapsible PP cupboard at 3.8 from 80,796 ratings (Rs 998); a built-in walk-in system does not come back with a rating and a count to point at.",
+     "gate": "The carcass material, the internal dimensions and a warranty printed for the same system.",
+     "empty": "Two things carry the word walk-in here: a collapsible PP cupboard at Rs 998, and made-to-measure systems a modular studio or carpenter builds per foot. Neither prints the carcass material, the internal dimensions and a warranty on the same listing, which is the branch's test. No ready-made walk-in that prints all three came back in the sweep.",
      "emptyHead": "No product clears the bar"
     },
     {
@@ -1678,7 +1678,7 @@
        "beat": "Wooden Street's Levi prints metal legs and a marble top with no stone named and no thickness at Rs 12,479; Urban Ladder's Largo sintered stone table would not load from here at all.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Store's own page, printed stone, dimensions, weight and warranty, read 29 Dec 2026. No stone thickness printed.",
-       "why": "Banswara marble named on a 76 cm round top over a metal base, 44 cm high and 30 kg, with 36 months of warranty; the stone thickness is not printed."
+       "why": "Banswara marble named, 76 cm round top on a metal base, 44 cm high, 30 kg, 36 months warranty; stone thickness not printed."
       }
      ],
      "more": [
