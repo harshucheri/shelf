@@ -87,7 +87,7 @@
         <div class="rail-cats">${cats}</div>
       </div>`;
     }).join('');
-    rail.innerHTML = `<a class="rail-home" href="#/">Shelf</a>${groups}`;
+    rail.innerHTML = `<a class="rail-home" href="#/categories">Shelf</a>${groups}`;
     rail.querySelectorAll('.rail-group-name').forEach((btn) => btn.addEventListener('click', () => btn.parentElement.classList.toggle('open')));
     const on = rail.querySelector('.rail-cat.on');
     if (on) on.scrollIntoView({ block: 'center' });
@@ -187,6 +187,31 @@
     view.innerHTML = `<div class="page fade"><div class="gtiles">${tiles}</div></div>`;
   }
 
+
+  function categoriesIndex() {
+    renderRail(null); renderChips(null);
+    const blocks = DATA.groups.map((g) => {
+      const n = g.categories.length;
+      const rows = g.categories.map((c) => {
+        const answered = picksOf(c).length;
+        const meta = answered ? `${answered} of ${c.branches.length} answered` : `${c.branches.length} branches`;
+        return `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
+          <span class="catline-name">${esc(c.name)}</span>
+          <span class="catline-meta">${meta}</span>${chev}
+        </a>`;
+      }).join('');
+      return `<section class="catindex-group">
+        <h2 class="catindex-head"><a href="#/g/${esc(slug(g.name))}">${esc(g.name)}</a><span>${n} ${n === 1 ? 'category' : 'categories'}</span></h2>
+        <div class="treegroup">${rows}</div>
+      </section>`;
+    }).join('');
+    view.innerHTML = `<div class="page fade">
+      <header class="hero"><h1 class="hero-title">Categories</h1></header>
+      <p class="hero-lede">Every category on the shelf, and how many of its branches carry a card.</p>
+      <div class="catindex">${blocks}</div>
+    </div>`;
+  }
+
   function group(s) {
     const g = groupBySlug(s);
     if (!g) return notFound();
@@ -242,7 +267,7 @@
 
     view.innerHTML = `<div class="page fade">
       <header class="cathero">
-        <a class="back" href="#/">← The shelf</a>
+        <a class="back" href="#/categories">← All categories</a>
         <h1>${esc(c.name)}</h1>
         ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return `${rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''}<p class="cat-blurb">${esc(head)}</p>`; })()}
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
@@ -374,7 +399,7 @@
   }
 
   function notFound() {
-    view.innerHTML = `<div class="page fade"><h1 class="hero-title">Not here</h1><p class="hero-lede">That page does not exist. <a href="#/" style="text-decoration:underline">Back to the shelf</a>.</p></div>`;
+    view.innerHTML = `<div class="page fade"><h1 class="hero-title">Not here</h1><p class="hero-lede">That page does not exist. <a href="#/categories" style="text-decoration:underline">Back to all categories</a>.</p></div>`;
   }
 
   function route() {
@@ -382,6 +407,7 @@
     const h = location.hash.replace(/^#\/?/, '');
     if (!h) return home();
     if (h === 'bar') return home();
+    if (h === 'categories') return categoriesIndex();
     let m = h.match(/^c\/([a-z0-9-]+)/);
     if (m) return category(m[1]);
     m = h.match(/^g\/([a-z0-9-]+)/);

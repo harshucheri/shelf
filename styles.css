@@ -420,3 +420,14 @@ body.is-home .foot { display: none; }
 .branch-intro { padding: 10px 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
 .checked-stamp { display: block; margin-top: 4px; font: 500 10px/1 var(--sans); letter-spacing: .06em; color: var(--ink-3); }
 .cat-blurb { padding-top: 10px; max-width: 52ch; color: var(--ink-2); font-size: 14.5px; line-height: 1.45; text-wrap: pretty; }
+
+/* Category index: every category on one page, two columns when there is room. */
+.catindex { margin-top: 34px; }
+.catindex-group { margin: 0 0 30px; break-inside: avoid; }
+.catindex-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  margin: 0 0 2px; font: 400 19px/1.2 var(--serif); letter-spacing: .01em; color: var(--ink);
+}
+.catindex-head a { color: inherit; }
+.catindex-head span { font: 500 10.5px/1 var(--sans); letter-spacing: .13em; text-transform: uppercase; color: var(--ink-3); }
+@media (min-width: 900px) { .catindex { columns: 2; column-gap: 56px; } }
