@@ -8,7 +8,13 @@
   let DATA = null;
 
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const inr = (n) => '₹' + Number(n).toLocaleString('en-IN');
+  /* A price with paise prints both digits: a single trailing digit reads as a
+     number that got cut off. Whole-rupee prices stay whole. */
+  const inr = (n) => {
+    const v = Number(n);
+    const paise = Math.round(v * 100) % 100;
+    return '₹' + v.toLocaleString('en-IN', paise ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : { maximumFractionDigits: 0 });
+  };
   const count = (n) => Number(n).toLocaleString('en-IN');
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
