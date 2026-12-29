@@ -497,3 +497,16 @@ carries it as the stronger or better-value alternative in one line.
 
 The three that cannot be lost: price fairness for the capacity, safety (electrical rating, stabiliser range, refrigerant), and
 how long it lasts (compressor warranty). A challenger that loses on any of those does not replace the pick.
+
+## Quality decides; price only breaks ties (29 Dec, overrides the earlier rule)
+
+The owner's words: "i am not looking for to save money but to buy the best quality product". So a dearer product that is genuinely
+better replaces a cheaper pick, and the card says what the extra money buys - capacity, the compressor, the warranty, the fabric
+weight. Price is for two things only: breaking a tie between two products of equal quality, and flagging a product that costs more
+without being better than something cheaper. That second case is not a replacement; it is a card whose pick needs reconsidering.
+
+The lines that cannot be lost are now two: **safety** and **how long it lasts**. Price fairness has come off that list. A product
+that lasts twelve years beats one that lasts seven even at a higher price.
+
+The reason line says why the pick is the best, not why it is good value. A pick that is only there because it was the cheapest thing
+that cleared the bar is now a candidate for replacement, not a safe default.

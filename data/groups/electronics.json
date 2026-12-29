@@ -508,8 +508,52 @@
      "slug": "led",
      "name": "LED",
      "gate": "",
-     "emptyHead": "Held: the listing does not name the model",
-     "empty": "The photograph problem is solved and the price problem is not. LG's own product page for the 43UT73006LA (UT7300 series, 108 cm, 4K, WebOS, alpha 5 AI Processor 4K Gen7) publishes a clean white-ground front view at 2010 x 1334 in its gallery folder, so the frame no longer needs a browser or a retailer. What is missing is a listing that ties a price to that exact model: Flipkart's LG 108 cm 43-inch UHD listing (pid TVSH83PDFGCRMWVA) sells at Rs 32,991 but prints its series as NA, carries no model number, and returned no rating block at all when read, so neither the price nor a count can be attached to the 43UT73006LA without guessing that it is the same set. The card waits on a listing that names the model, not on a picture."
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "43UA7350 43-inch 4K LED smart TV, WebOS",
+       "price": 36490,
+       "store": "Reliance Digital",
+       "url": "https://www.reliancedigital.in/product/lg-1092-cm-43-inch-uhd-tv-43ua73506la-mkdqav-9722243",
+       "specs": [
+        {
+         "k": "Panel",
+         "v": "LED, 3840 x 2160, 60 Hz"
+        },
+        {
+         "k": "Energy",
+         "v": "BEE label: 141.00 units a year"
+        },
+        {
+         "k": "System",
+         "v": "WebOS"
+        },
+        {
+         "k": "Ports",
+         "v": "3 HDMI, 2 USB"
+        },
+        {
+         "k": "Sound",
+         "v": "20 W, AI Sound Pro"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rs 36,490 against an MRP of Rs 54,390 on the Reliance Digital listing that names 43UA73506LA, read 29 Dec 2026. LG's own page for the same code gives 109.22 cm, 3840 x 2160 at 60 Hz, WebOS, and its render of the set carries the BEE label at 141.00 units a year.",
+       "what": "A 43-inch LED television: 3840 x 2160 at 60 Hz, WebOS with LG's apps and ThinQ, three HDMI and two USB ports, 20 W of sound, and a BEE label that reads 141.00 units a year. The panel is edge-lit LED, not full-array, not QLED and not OLED.",
+       "does": "Free-to-air and streaming television in a room where the set sits six to eight feet from the sofa, which is what 43 inches is for. It upscales 1080p to 4K and runs the apps itself, so no stick is needed unless you want one for a service WebOS does not carry.",
+       "beat": "What the card is claiming is the panel and the draw, not the picture quality of a dearer set: at 60 Hz it is the standard refresh, and an OLED or a QLED in the branches beside this one will beat it on contrast and on motion, for more money. What to watch in this branch is the model code, because LG sells three 43-inch 4K sets that look identical on a shelf - UT73, UA73 and UT80 - at prices within a few thousand of each other, and only the code tells them apart. One discrepancy worth knowing: the BEE label rendered on LG's own image prints the screen as 108.60 cm, while LG's page and the retailer both say 109.22 cm; the label is a rounded figure from the certification filing, not a different set.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Two source classes. The maker, LG, for the panel, resolution, refresh rate, WebOS, ports and the BEE label on its own product render, and for the dimensions. The retailer, Reliance Digital, only for the price and the SKU name, because a retailer's bullet list is a copy of the maker's with errors added; the port count and the sound figure are the retailer's, which is why they are stated without the maker's page behind them. No rating is claimed because the Reliance listing carries no count. The photograph is LG's own white-ground render of 43UA73506LA, taken from LG's gallery folder. This branch was held for a listing that names the exact model: the earlier candidate, 43UT73006LA, has a clean LG frame but no retailer in India names it, and Flipkart's LG 43-inch listing prints its series as NA and no model code at all. This card is the named SKU instead, and the branch still owes a full comparison under the new research standard.",
+       "images": [
+        "photos/p16/tv-lg-ua7350-43-1.jpg"
+       ],
+       "image": "photos/p16/tv-lg-ua7350-43-1.jpg",
+       "why": "A 43-inch 4K panel that draws 141 units a year on the BEE label, with WebOS and three HDMI ports."
+      }
+     ]
     },
     {
      "slug": "projectors",
