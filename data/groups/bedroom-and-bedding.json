@@ -697,7 +697,7 @@
    "slug": "cushions",
    "name": "Cushions",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed fill and the shape that holds it where it is needed - a wedge angle, a lumbar curve, a coccyx cut-out - because a cushion that prints neither is a cushion of unknown height.",
+   "gate": "The deciding fact is the fill and the shape that holds it where it is needed - a wedge angle, a lumbar curve, a coccyx cut-out. Density is not the test here: it is a foam-mattress test for a slab that has to survive years of body weight, and a cushion is judged on whether its shape does the job. No Indian cushion maker prints a density either, so asking for one would empty the branch on a fact nobody publishes rather than on a product that fails.",
    "branches": [
     {
      "slug": "lumbar-and-back",
@@ -1592,6 +1592,10 @@
         {
          "k": "Pack",
          "v": "2 panels"
+        },
+        {
+         "k": "Blackout",
+         "v": "No blackout percentage and no fabric GSM are printed on this listing. The card rests on the 4.4 from 3,685 ratings and on the 152.4 cm size, and says here what the listing does not print, rather than dressing the word blackout up as a measurement"
         }
        ],
        "proof": "Rs 695 for the pack of two 5 ft panels on the Flipkart listing, read 28 Dec 2026, which carries 4.4 from 3,685 ratings, the 152.4 cm window size and the eyelet header; the listing's fabric claim is 'silk', which at this price is polyester and is stated as such on the card.",
