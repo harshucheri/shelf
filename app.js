@@ -28,7 +28,9 @@
     const m = el && (el.src.match(/[?&]v=(\d{12})/) || [])[1];
     if (!m) return '';
     const d = new Date(Date.UTC(+m.slice(0, 4), +m.slice(4, 6) - 1, +m.slice(6, 8), +m.slice(8, 10), +m.slice(10, 12)));
-    return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
+    /* Printed in the reader's timezone, not UTC: the number in ?v= is UTC, and
+       showing it unlabelled read as local time five and a half hours out. */
+    return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Kolkata' }) + ' IST';
   })();
   /* The data stamp: a short hash of every byte the page loaded, printed beside
      the build so two open tabs can be compared at a glance. The ?v= build only

@@ -1174,3 +1174,6 @@ Footer now reads: `325 picks · oldest check 28 Dec 2026 · build 30 Dec 2026, 0
 
 Also fixed, found by the same sweep: the Farmina reason line was 149 characters and clipped 25 px on the product page - the only clipped route of 506. It is now 131 and says
 the same thing: "A complete adult food: chicken is 24% of the recipe and dehydrated chicken protein another 22%, so the protein is named and animal."
+
+The stamp also now prints in IST and says so: the `?v=` number is UTC, and the footer was showing it unlabelled, so a change made at 04:56 IST read as "05:00" - a time five and a half hours
+in the future to the person reading it. `?v=` is now written from the real UTC clock (202612292326 for this change) and printed as "30 Dec 2026, 04:56 IST".
