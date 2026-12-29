@@ -606,8 +606,8 @@
      "slug": "organic",
      "name": "Organic",
      "gate": "Organic spice that carries the certification number, not just the word on the front of the pack.",
-     "empty": "The organic spices here all have thin rating counts: the best-scoring turmeric is Two Brothers Lakadong at 4.4 with 764 ratings, and the organic coriander and chilli listings sit under 500. The branch stays empty rather than recommending an organic pack nobody has rated in numbers.",
-     "emptyHead": "Organic spices are rated under 1,000"
+     "empty": "Checked at the makers on 29 Dec. Conscious Food's own store, 98 products, sells haldi and jeera and dhania with descriptions that say \"our turmeric is organic and iron-pounded\" and nothing else - no certification body, no licence number, no Jaivik Bharat mark in the record. This branch's gate asks for the certification number precisely because \"organic\" on a pack is a claim and a number is a fact. The marketplace counts are thin as well - Two Brothers Lakadong turmeric is 4.4 from 764 - but the gate is what closes it, and now it closes at the source rather than at the listing. What would fill it: a spice whose own product record prints its NPOP or Jaivik Bharat certification number and the body that issued it.",
+     "emptyHead": "The makers print the word organic and not the certification number"
     }
    ],
    "blurb": "Whole, ground and blended, and how much freshness you can actually check."
