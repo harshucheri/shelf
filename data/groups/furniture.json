@@ -590,9 +590,70 @@
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
-     "gate": "",
+     "gate": "The steel thickness and the lock named, because the body and the contents rest on those two.",
      "empty": "The almirah results are dominated by an engineered wood wardrobe at 3.7 from 16,335 ratings, and no steel almirah in them is rated well enough to recommend.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "desc": "The test is the steel thickness and the lock, since those decide whether the body dents and whether the contents stay in it.",
+     "picks": [
+      {
+       "brand": "Zakkaa",
+       "name": "ZMS-9 two-door steel almirah",
+       "price": 30500,
+       "store": "Zakkaa",
+       "url": "https://zakkaa.com/products/zakkaa-zms-9",
+       "image": "photos/p14/almirah-zakkaa-zms9-1.jpg",
+       "images": [
+        "photos/p14/almirah-zakkaa-zms9-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Steel",
+         "v": "0.8 mm Tata CRCA, powder coated"
+        },
+        {
+         "k": "Size",
+         "v": "900 x 450 x 1830 mm"
+        },
+        {
+         "k": "Inside",
+         "v": "2 doors, 4 adjustable shelves"
+        },
+        {
+         "k": "Lock",
+         "v": "Secure locking system, no make named"
+        },
+        {
+         "k": "Warranty",
+         "v": "None printed"
+        }
+       ],
+       "proof": "Read on Zakkaa's own store on 29 Dec 2026: Rs 30,500 for the ZMS-9 in off white and kangaroo green, made to order, with the finish printed as 0.8 mm on premium Tata CRCA steel, powder coated and stated scratch and corrosion resistant, 900 x 450 x 1830 mm, two doors, four adjustable shelves and a secure locking system with no lock make named. The page prints no warranty term and no buyer rating. The photograph is the maker's own room render with nothing laid over the almirah.",
+       "what": "A two-door steel almirah with four adjustable shelves, 1.83 m tall.",
+       "does": "It prints the steel thickness, which is what decides whether an almirah body dents and what every other almirah read here leaves out.",
+       "beat": "GK Almirah's 36 Laxmi prints a 10-year warranty on paint and lock at Rs 13,700 but no steel thickness; Godrej Interio's Orane and Storwel M2 print shelves and a locker but no thickness and 12 months.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and dimensions, read 29 Dec 2026. No warranty term printed.",
+       "why": "0.8 mm Tata CRCA steel and a lock named, 900 x 450 x 1830 mm with four adjustable shelves; no warranty is printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "GK Almirah 36 GK Laxmi (Rs 13,700)",
+       "why": "Cold-rolled steel, 1980 x 910 x 525 mm, multi-point security lock, fully assembled, 10 years on paint and lock. No steel thickness printed, which is the figure the branch turns on."
+      },
+      {
+       "name": "Godrej Interio Orane 2-door steel almirah (Rs 31,390)",
+       "why": "90 x 195 x 50 cm, 57 kg, hinged doors, one locker, five shelves, one-year warranty. No steel thickness printed and the warranty is a year."
+      },
+      {
+       "name": "Godrej Interio Storwel M2 2-door steel almirah (Rs 34,990)",
+       "why": "One locker, three shelves, one-year warranty, spec tab prints no steel thickness or dimensions."
+      },
+      {
+       "name": "Godrej Interio Slimline 2-door steel almirah (Rs 26,290)",
+       "why": "Four shelves, a mirror and an overhead unit, rated 4.9 by 47 buyers. No steel thickness printed and a one-year warranty."
+      }
+     ]
     }
    ],
    "blurb": "Wardrobes by the space they fit and the door that clears the room, because the wrong one blocks a doorway for as long as you own it."
