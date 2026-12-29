@@ -871,3 +871,23 @@ It is idempotent: run over the 279 already cropped it finds nothing left to do.
 
 One file class to know about: the Voltaren tube is a palette PNG saved with a .jpg name. It cannot be written back as JPEG without converting to RGB
 first, and a batch of new assets will contain more of them. The script converts rather than skips, which is the only reason that file was cropped at all.
+
+### Strollers, best overall: the Pact Pro replaces the Muze LX (29 Dec)
+
+The branch was left open on one question - whether the Pact Pro prints the certification and the suspension, which is what the owner's "quality decides" rule turns on.
+Both were settled from sources that print them rather than from the Indian listing's silence:
+
+- **Certification.** Joie's own instruction manual for the Pact Pro, the PDF on their download server, opens with "approved to European safety
+  standards EN 1888-2:2018+A1:2022" and states the carry limit as "up to 22kg or 4 years whichever comes first". A manual has to print this; a marketing page does not.
+- **Suspension.** Joie's own product page for the Pact Pro prints "all-wheel suspension" and lockable front swivel wheels; the UK retailer Cocun enumerates the same
+  model as "4 wheel with all wheel suspension".
+
+So the pick moved. **Joie Pact Pro, Rs 26,999 at Mothercare (item 96728519), 6.3 kg, folded 66.1 x 47.1 x 24.3 cm, birth to 22 kg.** The deciding parameter is
+the pair the branch was built on: it is the only one of the two that prints both the standard and all-wheel suspension, and it does it while weighing 4.5 kg less
+and folding 16 cm shallower than the Muze.
+
+The Muze moved to `more[]` with the figure that lost it, not with "removed for the rule". Its own discrepancy is recorded there and in the audit trail: Joie's
+global sheet says 22 kg and 10.8 kg, the Indian listing says 15 kg and 9.36 kg, and no source says which is right - which is itself a reason not to lead a branch with it.
+
+Lesson recorded for the next branch: an absence on a marketing page is not a fact about a product. The manual, the label and the certification line are where
+a standard is printed, and the read is cheap - one PDF, one grep.

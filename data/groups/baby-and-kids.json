@@ -14,55 +14,69 @@
      "picks": [
       {
        "brand": "Joie",
-       "name": "Muze LX stroller, birth to 15 kg",
-       "price": 14599,
+       "name": "Pact Pro stroller, 6.3 kg, birth to 22 kg",
+       "price": 26999,
        "store": "Mothercare",
-       "url": "https://mothercare.in/en/product/joie-stroller-muze-lx-cobble-stone-birth-to-15-kg-96728551",
+       "url": "https://mothercare.in/en/product/joie-stroller-pact-pro-shale-birth-to-22-kg-96728519",
+       "images": [
+        "photos/p17/stroller-joie-pact-pro-1.jpg"
+       ],
+       "image": "photos/p17/stroller-joie-pact-pro-1.jpg",
+       "checked": "2026-12-29",
        "specs": [
         {
          "k": "Certified",
-         "v": "EN 1888-2:2018 +A1:2022 (maker)"
+         "v": "EN 1888-2:2018 +A1:2022 (printed in Joie's instruction manual)"
         },
         {
          "k": "Carries",
-         "v": "Birth to 15 kg (India listing); 22 kg (approx. 4 years) on Joie's global sheet"
+         "v": "Birth to 22 kg, or four years, whichever comes first (manual)"
         },
         {
          "k": "Weight",
-         "v": "9.36 kg (India listing); 10.8 kg on Joie's global sheet"
+         "v": "6.3 kg"
         },
         {
          "k": "Folded",
-         "v": "81.7 x 54 x 40 cm (maker)"
-        },
-        {
-         "k": "Recline",
-         "v": "Multi-position, flat, with a two-position calf rest"
-        },
-        {
-         "k": "Canopy",
-         "v": "UPF 50+, with a viewing window"
+         "v": "66.1 x 47.1 x 24.3 cm (maker)"
         },
         {
          "k": "Suspension",
-         "v": "All four wheels (retailer listing)"
+         "v": "All four wheels (Joie's product page; a UK retailer lists it as four-wheel all-wheel suspension)"
+        },
+        {
+         "k": "Brake",
+         "v": "One-touch step-on lever on the rear axle"
+        },
+        {
+         "k": "Front wheels",
+         "v": "Swivel, with a lock for uneven ground"
+        },
+        {
+         "k": "Recline",
+         "v": "Lie-flat, from birth"
+        },
+        {
+         "k": "Canopy",
+         "v": "UPF 50+, water-repellent"
         },
         {
          "k": "Fold",
-         "v": "One-hand"
+         "v": "One-hand, free-standing"
         }
        ],
-       "proof": "Rs 14,599 on the Mothercare listing that names the SKU (item 96728551), read 29 Dec 2026. Joie's own sheet for the Muze LX gives the certification as EN 1888-2:2018 +A1:2022, the folded size as 81.7 x 54 x 40 cm, birth to 22 kg (about four years) and 10.8 kg; the Indian listing prints 15 kg and 9.36 kg for the same model name.",
-       "what": "A full stroller rather than a buggy: a steel-and-alloy frame on four suspended wheels, a seat that reclines flat and stays usable to 15 kg, a UPF 50+ canopy with a window, an oversized basket and a five-point harness. 9.36 kg with everything on it.",
-       "does": "The suspension is the part that matters on a Delhi footpath: it takes the joints and the paving instead of passing them to a sleeping child. The flat recline is not a newborn-only feature here - it keeps the seat usable for naps at two and three years, which is where cheap strollers have already been outgrown. It folds with the canopy and basket fitted, stands on its own when folded, and fits a small boot.",
-       "beat": "What it costs is weight: 9.36 kg on the Indian listing, 10.8 kg on Joie's own sheet, is a car stroller rather than one you carry up three flights, and the lightweight branch is the honest answer for that job. Two numbers differ between Joie's global sheet and the Indian listing - the carry limit, 22 kg (about four years) against 15 kg, and the weight, 10.8 kg against 9.36 kg - and the card prints both rather than picking the flattering one, because a 15 kg limit and a 22 kg limit are the difference between a stroller used until four and one replaced at two and a half. The brake, the wheel material and whether the wheels are puncture-proof are not printed on either page, so the card claims none of them. Spares: no published list in India; Joie is sold and serviced here through Mothercare and FirstCry and carries a two-year warranty from Joie India, so ask the seller before buying. Owner reports: 17 parent reviews collected on Strollberry average 3.6 out of 5, and the recurring complaint is the wheels - squeaking, then stiffening in the swivel after a few months - rather than the frame.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Source classes. The maker, Joie's own global product sheet, for the certification (EN 1888-2:2018 +A1:2022), the folded size (81.7 x 54 x 40 cm), the 22 kg / approximately four year carry limit and the 10.8 kg weight. The Indian retailer, Mothercare, for the price (Rs 14,599, SKU 96728551), the Indian carry limit of 15 kg, the Indian weight of 9.36 kg, the all-wheel suspension, the flat multi-position recline, the UPF 50+ canopy with viewing window and the oversized basket. The maker again, Joie Baby India, for the two-year warranty. Owner reports: 17 reviews aggregated on Strollberry, 3.6 out of 5, recurring wheel complaints - a European sample, named as such rather than implied to be Indian. Where the two disagree the card prints both figures and says which source each came from, rather than choosing one. The brake, the wheel material and puncture-proofing are printed on neither and are not claimed.",
-       "images": [
-        "photos/p17/stroller-joie-muze-lx-1.jpg"
-       ],
-       "image": "photos/p17/stroller-joie-muze-lx-1.jpg",
-       "why": "Certified to EN 1888, flat reclining, and folds to a boot-sized 81.7 x 54 x 40 cm with the canopy on."
+       "proof": "Rs 26,999 (MRP) on the Mothercare listing that names the SKU, item 96728519, read 29 Dec 2026. The certification is printed in Joie's own instruction manual for the Pact Pro: EN 1888-2:2018+A1:2022, suitable up to 22 kg or four years. Joie's product page prints all-wheel suspension and lockable front swivel wheels; a UK retailer enumerates it as four-wheel all-wheel suspension.",
+       "what": "A compact stroller with a lie-flat seat that folds one-handed into a shape 24 cm deep.",
+       "does": "Takes a newborn flat and a four-year-old upright, absorbs a footpath on all four wheels, and stands folded in a boot or a hallway.",
+       "why": "Certified to EN 1888-2 with all-wheel suspension, 6.3 kg, and a fold 24 cm deep that goes into a boot with the canopy on.",
+       "beat": "It costs more than the Muze: Rs 26,999 against Rs 14,599, and that is the one number where it loses. On the two that decide a stroller in Delhi it wins plainly. Weight: 6.3 kg against 10.8 kg on Joie's own sheet for the Muze, which is the difference between lifting it into a boot with one hand and using both. Fold: 24.3 cm deep against 40 cm, with the canopy and basket still on. Carry limit: 22 kg, about four years, printed in the manual - where the Muze's Indian listing prints 15 kg against the maker's 22 kg, and nobody says which is right. Suspension: all four wheels, on Joie's own product page for this model. The brake is a single step-on lever on the rear axle; the front wheels swivel and lock for a footpath. Not printed anywhere and so not claimed: the wheel material and whether the tyres are puncture-proof. Spares: no published parts list in India; Joie is sold and serviced here through Mothercare and FirstCry, with a two-year warranty from Joie India, so ask the seller before buying.",
+       "evidenceNote": "Source classes. The maker's instruction manual, the PDF on Joie's own download server, for the certification (EN 1888-2:2018+A1:2022), the 22 kg or four year carry limit, and the brake and front swivel lock procedure. The maker's own product page for this model for all-wheel suspension. A UK retailer, Cocun, which enumerates the same model as four-wheel all-wheel suspension - used because the maker states it in prose rather than as a specification line. The Indian retailer, Mothercare, for the price (Rs 26,999 MRP, item 96728519), the 6.3 kg weight and the folded size. Joie's own global sheet for the same figures: 6.3 kg and a fold of 66.1 x 47.1 x 24.3 cm. The maker again, Joie Baby India, for the two-year warranty. No independent measured test of this model in India was found; the suspension claim rests on the maker plus a retailer, and the card says which. The wheel material and puncture-proofing are printed on none of these and are not claimed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Joie Muze LX stroller",
+       "why": "Rs 14,599 at Mothercare. Certified to the same EN 1888-2:2018+A1:2022 and sprung on all four wheels, but 10.8 kg on Joie's own sheet and a fold 40 cm deep against 24.3 - the two numbers this branch is decided on. Its Indian listing also prints a 15 kg limit where the maker's sheet says 22 kg, and the card cannot say which is right."
       }
      ]
     },
