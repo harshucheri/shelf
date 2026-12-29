@@ -1195,6 +1195,450 @@
      "picks": [],
      "emptyHead": "Being read now",
      "empty": "This is where a doctor's praise and the label part company. Dr Rithu Thiyagarajan's review of Head and Shoulders 2-in-1 calls it good at cleansing the scalp, hydrating and affordable while saying plainly it is not sulphate-free; the label carries a lauryl sulfate system, so the card would have to say both, and the gate does not let the praise carry it alone. A formula that is mild by its own ingredient list is still being read."
+    },
+    {
+     "slug": "conditioner",
+     "name": "Best conditioner",
+     "gate": "Smooths the mid-lengths and ends without weighing the root down.",
+     "picks": [
+      {
+       "brand": "L'Oreal Paris",
+       "name": "Hyaluron Moisture 72H conditioner, 175 ml",
+       "price": 217,
+       "store": "Amazon",
+       "rating": 4.3,
+       "ratings": 26495,
+       "url": "https://www.amazon.in/dp/B0B6Y3FNV7",
+       "image": "photos/p2/cond-loreal-hyaluron-1.jpg",
+       "images": [
+        "photos/p2/cond-loreal-hyaluron-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "175 ml"
+        },
+        {
+         "k": "Key",
+         "v": "Hyaluronic acid"
+        },
+        {
+         "k": "For",
+         "v": "Dry, frizzy, fine hair"
+        },
+        {
+         "k": "Silicone",
+         "v": "Yes"
+        },
+        {
+         "k": "Price per wash",
+         "v": "About Rs 5 at 10 ml"
+        }
+       ],
+       "proof": "4.3 from 26,495 ratings on the Amazon listing that carries the Rs 217 price",
+       "what": "A hyaluronic-acid conditioner for dry and frizzy hair, sold in a 175 ml tube. Meant to be left on for a minute and rinsed, not used as a leave-in.",
+       "does": "It is the conditioner that makes the most difference for the least money on hair that frizzes in Delhi air: a small amount through the mid-lengths and ends, a minute, rinse, and combing stops being a fight. It does not weigh fine hair down the way a keratin conditioner can.",
+       "beat": "It is silicone-based, so it coats the hair shaft and smooths it rather than repairing it; stop using it and the frizz comes back. Cost to own about Rs 5 a wash, Rs 400 to Rs 600 a year depending on hair length. Suits fine to medium hair that frizzes; coarse hair needs something heavier.",
+       "checked": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "slug": "hair-oil",
+     "name": "Hair oil",
+     "gate": "A scalp oil you will actually use often enough to matter.",
+     "picks": [
+      {
+       "brand": "Pilgrim",
+       "name": "Spanish Rosemary and Biotin anti-hairfall hair oil, 100 ml, comb applicator",
+       "price": 336,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 17773,
+       "url": "https://www.flipkart.com/pilgrim-spanish-rosemary-biotin-hair-oil/p/itmbc96d14c9e8b1?pid=HOLGSQN4MZ9ZH62U",
+       "image": "",
+       "images": [],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "100 ml"
+        },
+        {
+         "k": "Key",
+         "v": "Spanish rosemary, biotin, triple-oil base"
+        },
+        {
+         "k": "Applicator",
+         "v": "Comb nozzle on the bottle"
+        },
+        {
+         "k": "Buyers' growth sub-rating",
+         "v": "3.9 of 5, against 4.2 overall"
+        },
+        {
+         "k": "Wash out",
+         "v": "Yes, an hour before or the night before"
+        }
+       ],
+       "proof": "4.2 from 17,773 ratings on the Flipkart listing that carries the Rs 336 price; its own hair-growth sub-rating is 3.9",
+       "what": "A rosemary and biotin oil in a 100 ml bottle with a comb nozzle, made to go on the scalp rather than the length, and to be washed out after an hour.",
+       "does": "It is the modern version of the hair-oil habit: thin, rosemary-scented, and delivered straight to the scalp by the comb nozzle instead of poured into a palm, which is the part that makes it usable on a weekday. The rosemary is there because one small trial put it near minoxidil over six months, and biotin is there because the label says so; what the oil reliably does is condition the scalp and make the hair you have look denser while it is in.",
+       "beat": "No oil grows hair, and this one's own buyers say so: the hair-growth sub-rating on the listing is 3.9 against 4.2 overall, which is the most honest number on the page. The rosemary trial behind the claim was small, and the effect, if any, takes months of use. It is a wash-out oil, so it is a twenty-minute job plus a shampoo, twice a week at best, and at Rs 336 for 100 ml it costs more than four times what a plain coconut oil does. Suits someone who wants a scalp treatment that does not leave them looking oiled, not someone hoping to regrow a hairline.",
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "slug": "leave-in-serum",
+     "name": "Leave-in serum",
+     "gate": "A leave-in that takes frizz out of hair that is already dry, worked through damp or dry hair and left there - not a conditioner you rinse out.",
+     "picks": [
+      {
+       "brand": "Livon",
+       "name": "Anti-Frizz Hair Serum with argan oil and vitamin E, 200 ml (2 x 100 ml)",
+       "price": 390,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 120183,
+       "url": "https://www.flipkart.com/livon-hair-serum-smooth-frizz-free-glossy/p/itmf51c63f104aa4?pid=HSMEMWKET3P2MXFA",
+       "image": "photos/p2/leavein-livon-1.jpg",
+       "images": [
+        "photos/p2/leavein-livon-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "200 ml (two 100 ml bottles)"
+        },
+        {
+         "k": "Key",
+         "v": "Cyclopentasiloxane and dimethiconol, argan oil, vitamin E"
+        },
+        {
+         "k": "Free from",
+         "v": "Sulphates, per the Flipkart spec sheet"
+        },
+        {
+         "k": "For",
+         "v": "All hair types"
+        },
+        {
+         "k": "Price per use",
+         "v": "About Rs 2 at 1 ml"
+        }
+       ],
+       "proof": "4.4 from 1,20,183 ratings on the Flipkart listing that carries the Rs 390 price",
+       "what": "Two 100 ml pump bottles of a clear serum with argan oil and vitamin E on the label, sold as a 200 ml twin pack.",
+       "does": "The first four ingredients are silicones - cyclopentasiloxane, dimethiconol, C10-11 isoparaffin and dimethicone - and that is exactly what a leave-in serum is for: a light film over the shaft so a humid morning cannot swell the hair and lift the cuticle. Two pumps through damp hair before you comb it, and the flyaways lie down and stay down. Argan oil and vitamin E are in the formula, but they sit behind three silicones, so treat them as label company rather than treatment.",
+       "beat": "It is a coating, not a repair: wash it out and the hair is exactly as it was, and over-applied it builds up and drags fine hair flat. Silicone belongs on the hair, not the scalp, so keep it below the ears if your scalp is oily or flaky. Cost to own is about Rs 2 a use, roughly six months of daily use from the pair, but the twin pack means buying two bottles whether you want them or not. The listing files it under women's products, though the label says all hair types.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Beardo",
+       "name": "Hair Serum with argan oil, 50 ml",
+       "price": 230,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 54023,
+       "url": "https://www.flipkart.com/beardo-hair-serum-50ml-daily-use-serum-men-argan-oil-provides-instant-shine-controls-frizz-makes-silky-smooth-all-types-paraben-free-sulphate/p/itme8911887c916f?pid=HSMEHRX58MHGCUUT",
+       "image": "photos/p2/leavein-beardo-1.jpg",
+       "images": [
+        "photos/p2/leavein-beardo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "50 ml"
+        },
+        {
+         "k": "Key",
+         "v": "Argan oil"
+        },
+        {
+         "k": "Free from",
+         "v": "Parabens and sulphates, per the listing"
+        },
+        {
+         "k": "For",
+         "v": "Men"
+        },
+        {
+         "k": "Price per use",
+         "v": "About Rs 4.60 at 1 ml"
+        }
+       ],
+       "proof": "4.2 from 54,023 ratings on the Flipkart listing that carries the Rs 230 price",
+       "what": "A 50 ml pump bottle of clear serum with argan oil, sold in a kraft box, made and marketed for men.",
+       "does": "The small bottle is the point: 50 ml fits a wash bag, and one pump covers short hair, so it is the bottle you finish before it turns. It takes the frizz out of a grown-out cut and puts a little shine on short hair without the wet look a pomade leaves.",
+       "beat": "Its own buyers rate hair growth 3.6 out of 5 against 4.2 for the serum overall, so the growth line on the box is the weakest claim it makes - buy it for frizz and finish, not for regrowth. At 50 ml it is the dearest per millilitre here, about Rs 4.60 a use against Rs 2 for the Livon, though short hair uses less, so the two even out over a few months. Suits someone who wants one small bottle in a bag rather than a twin pack in the bathroom.",
+       "checked": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "slug": "colour",
+     "name": "Hair colour",
+     "gate": "A colour you can apply yourself at home, that covers grey or holds a shade without wrecking the hair you have.",
+     "picks": [
+      {
+       "brand": "Bigen",
+       "name": "B-102 Brown Black men's beard colour, 40 g colour plus 40 g developer",
+       "price": 459,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 22171,
+       "url": "https://www.flipkart.com/bigen-b-102-brown-black/p/itm2cb5a7d6cd7be?pid=HRCE4ANHHVA8HSRN",
+       "image": "photos/p2/colour-bigen-b102-1.jpg",
+       "images": [
+        "photos/p2/colour-bigen-b102-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "40 g colour tube plus 40 g developer tube"
+        },
+        {
+         "k": "Form",
+         "v": "Non-drip cream, mix the two tubes"
+        },
+        {
+         "k": "Ammonia",
+         "v": "No"
+        },
+        {
+         "k": "Shade",
+         "v": "B-102 Brown Black"
+        },
+        {
+         "k": "Tool",
+         "v": "Comb applicator in the pack"
+        },
+        {
+         "k": "Listing note",
+         "v": "Flipkart sells it as the 40 g variant, pack of 1, MRP Rs 499 - the same MRP the 80 g box carries on Nykaa"
+        }
+       ],
+       "proof": "4.1 from 22,171 ratings on the Flipkart listing that carries the Rs 459 price",
+       "what": "A no-ammonia cream colour in two tubes with a comb applicator, sold for beard and hair grey coverage rather than for changing your shade.",
+       "does": "The cream is thick enough not to run, which is what makes it usable on a beard you are doing yourself in front of a mirror, and the comb gets it down to the skin between short hairs. Brown Black reads as natural rather than flat black, so a first grey patch does not announce itself. No ammonia means the smell is mild enough to sit through at home. Two 40 g tubes mix one-to-one, which is several beard applications to a pack.",
+       "beat": "The pack is small for the money: reviewers on the listing say the quantity is less and call it over-priced for what arrives, so a full beard needs a second pack on the shelf. At Rs 459 a pack it is the dearer way to cover grey than a Garnier box, and it is slower to apply because you work it in with the comb rather than brushing a cream on. If you want to shift your shade rather than cover grey, this is the wrong product. Suits someone touching up a beard or sideburns every few weeks and willing to pay for no drip, no ammonia and a shade that does not look dyed.",
+       "checked": "2026-12-28"
+      },
+      {
+       "brand": "Garnier",
+       "name": "New Naturals ammonia-free keratin hair colour, Shade 3 Darkest Brown, 70 ml + 60 g",
+       "price": 239,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 19679,
+       "url": "https://www.flipkart.com/garnier-new-naturals-hair-color-keratin-permanent-ammonia-free-shade-3-darkest-brown/p/itm9f51accefda62?pid=HRCDFNKQRNZEGX6F",
+       "image": "photos/p6/haircolour-garnier-shade3-1.jpg",
+       "images": [
+        "photos/p6/haircolour-garnier-shade3-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "Colourant 70 ml + developer 60 g, one application"
+        },
+        {
+         "k": "Ammonia",
+         "v": "Free"
+        },
+        {
+         "k": "Shade",
+         "v": "3 Darkest Brown"
+        },
+        {
+         "k": "Price per 100 ml",
+         "v": "Rs 341"
+        },
+        {
+         "k": "Time",
+         "v": "30 minutes, mix equal parts"
+        },
+        {
+         "k": "MRP",
+         "v": "Rs 367, selling at Rs 239"
+        }
+       ],
+       "proof": "4.3 from 19,679 ratings on the Flipkart listing that carries the Rs 239 price",
+       "what": "A permanent cream colour with no ammonia, in a dark brown dark enough to cover grey without reading as black, one application to a box.",
+       "does": "This is the shade that does the job a man with a fixed routine actually has: grey at the temples and in the beard shadow, covered without a colour that announces itself. Darkest Brown lands close to natural Indian hair rather than the flat black most men's dyes give, and with no ammonia the smell and the sting on the scalp are both milder, which is what makes doing it at home on a Sunday tolerable. Mixes one to one, thirty minutes, rinse.",
+       "beat": "It is still a permanent dye with a developer, so the grey comes back in four to five weeks and the root line is the thing you keep paying for: about Rs 240 a box, so roughly Rs 2,000 a year at five touch-ups. It will not lift your hair lighter - going up in lightness needs bleach and a salon - and one box covers short hair only. Suits covering grey or even-ing out the beard shadow at home, not a visible shade change.",
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "slug": "styling",
+     "name": "Hair styling",
+     "gate": "A product that holds a short cut in shape through a working day and still looks like hair at six, not like product.",
+     "picks": [
+      {
+       "brand": "Arata",
+       "name": "Medium Hold Styling Cream, 100 ml",
+       "price": 499,
+       "store": "arata.in",
+       "url": "https://arata.in/products/medium-hold-styling-cream-100ml",
+       "image": "photos/p3/hair-arata-medium-hold-cream.jpg",
+       "images": [
+        "photos/p3/hair-arata-medium-hold-cream.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Hold",
+         "v": "Medium, up to 48 hours by the maker's claim"
+        },
+        {
+         "k": "Finish",
+         "v": "Natural, no stiffness"
+        },
+        {
+         "k": "Formula",
+         "v": "Luviquat Supreme polymers with niacinamide, panthenol, hyaluronic acid and UV filters"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml"
+        },
+        {
+         "k": "Washes out",
+         "v": "Yes, water-soluble"
+        }
+       ],
+       "proof": "Rs 499 for 100 ml read on Arata's own store on 29 Dec 2026; the tube itself prints medium hold up to 48 hours, 92% moisture lock, 24-hour softness, natural finish and humidity resistance, and the maker's page names the Luviquat Supreme polymer system. No rating is claimed - the brand store publishes none.",
+       "what": "A styling cream: a leave-in that holds shape with polymers instead of wax, so the hair stays soft and can be re-run with the fingers through the day.",
+       "does": "Medium hold with a natural finish is the pair a short cut actually needs. It keeps the shape without the hair reading as coated, and the maker prints a humidity claim, which is the thing that flattens a style in a Delhi summer by two in the afternoon. It is water-soluble, so shampoo takes it out and it does not build up along the hairline.",
+       "beat": "It will not hold a slicked wet look or a spike that has to survive a helmet - that is the gel below. No rating is claimed, because the brand store publishes none, so this rests on printed claims rather than on owners. At a fingertip a day, 100 ml is roughly two months of use, which is the cost to own.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Arata",
+       "name": "Strong Hold Styling Gel, 100 ml",
+       "price": 449,
+       "store": "arata.in",
+       "url": "https://arata.in/products/arata-hair-styling-gel-100ml",
+       "image": "photos/p3/hair-arata-strong-hold-gel.jpg",
+       "images": [
+        "photos/p3/hair-arata-strong-hold-gel.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Hold",
+         "v": "Strong, up to 72 hours by the maker's claim"
+        },
+        {
+         "k": "Finish",
+         "v": "Glossy, wet look"
+        },
+        {
+         "k": "Feel",
+         "v": "Zero crunch, by the maker's claim"
+        },
+        {
+         "k": "Formula",
+         "v": "Luviquat Supreme with flaxseed extract, niacinamide, panthenol and UV filters"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml"
+        }
+       ],
+       "proof": "Rs 449 for 100 ml read on Arata's own store on 29 Dec 2026; the tube prints strong hold up to 72 hours, 24-hour humidity resistance, 24-hour wet look and a glossy zero-crunch finish. No rating is claimed - the brand store publishes none.",
+       "what": "A strong-hold gel for a set, slicked or spiked style: the polymer film is the hold, and the wet look is the point.",
+       "does": "This is the one that keeps a shape through a full working day and past it - 72 hours of hold and a humidity claim on the pack, with enough flexibility that the hair does not crack when it moves. At Rs 449 for 100 ml it is the cheaper of the two Arata products.",
+       "beat": "The glossy wet look is the trade: at six in the evening the hair reads as product, which is exactly what this branch's gate asks a card not to do. Take the cream above when the hair has to look like hair; take this when the shape matters more than the finish. No rating is claimed, because the brand store publishes none.",
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "slug": "tools",
+     "name": "Tools",
+     "gate": "Something that gets short hair dry and pointed the right way before product goes in, without a salon bill.",
+     "picks": [
+      {
+       "brand": "Nova",
+       "name": "NHP 8232 Professional hair dryer, 2000 W, with concentrator, comb and diffuser",
+       "price": 1799,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 2559,
+       "url": "https://www.flipkart.com/nova-nhp-8232-professional-hair-dryer/p/itmb03a6c17f6f91?pid=HDRHEZKMXF7YZY8Y",
+       "image": "photos/p2/dryer-nova-8232-1.jpg",
+       "images": [
+        "photos/p2/dryer-nova-8232-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Power",
+         "v": "2000 W"
+        },
+        {
+         "k": "In the box",
+         "v": "Dryer, concentrator, comb attachment, diffuser"
+        },
+        {
+         "k": "Settings",
+         "v": "Heat and speed control with a cool shot button"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year domestic"
+        },
+        {
+         "k": "MRP",
+         "v": "Rs 2,995"
+        }
+       ],
+       "proof": "4.4 from 2,559 ratings on the Flipkart listing that carries the Rs 1,799 price, against an MRP of Rs 2,995",
+       "what": "A 2000 W dryer with a concentrator, a comb attachment and a diffuser, at Rs 1,799, for a man who wants his hair dry and sitting where he put it before the clay goes in.",
+       "does": "The concentrator is the part that matters: it aims the air at the roots and along the direction you want the hair to lie, which is how you get volume at the front and a flat side without a brush and ten minutes. Two thousand watts dries short hair in under two minutes, and the cool shot sets the shape so it holds longer than it would after hot air alone. The comb attachment is useful for longer hair, the diffuser for anyone with any curl.",
+       "beat": "It is a salon-shaped dryer, so it is bulky and it wants a 15 A socket at full power; on a shared extension it will trip a 6 A circuit. The same brand's NHP 8215 is Rs 1,398 with 1800 W and 1,02,451 ratings, and for short hair it does nearly the same job for Rs 400 less. There is no ionic or brushless claim here, so it is a plain hot-air dryer, not the fast modern kind. Suits someone who blow-dries most days and wants attachments and a cool shot rather than the cheapest thing that blows hot air.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Winston",
+       "name": "Ionic foldable hair dryer, 1400 W, with snap-on concentrator",
+       "price": 949,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1855,
+       "url": "https://www.flipkart.com/winston-foldable-women-men-hair-dryer/p/itmfc82f62e12dbf?pid=HDRGJHHM82FPPXX7",
+       "image": "photos/p2/dryer-winston-foldable-1.jpg",
+       "images": [
+        "photos/p2/dryer-winston-foldable-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Power",
+         "v": "1400 W"
+        },
+        {
+         "k": "Folds",
+         "v": "Yes, hinge folds the handle into the body"
+        },
+        {
+         "k": "Ionic",
+         "v": "Yes, per the maker"
+        },
+        {
+         "k": "Cool shot",
+         "v": "Yes"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year doorstep replacement"
+        }
+       ],
+       "proof": "4.4 from 1,855 ratings on the Flipkart listing that carries the Rs 949 price, against an MRP of Rs 2,090",
+       "what": "A 1400 W dryer with a folding handle, ionic claim and a magnetic snap-on concentrator, at Rs 949, for a small bathroom shelf or a bag.",
+       "does": "It folds into roughly the size of a paperback, which is the whole reason to own it: it goes in a cabin bag and does not need shelf space. The snap-on concentrator gives enough direction for short hair, the cool shot sets the shape, and the ionic claim is meant to cut frizz on hair that goes fluffy in Delhi humidity.",
+       "beat": "At 1400 W it is slower: thick or long hair takes a few minutes more than the Nova, and the motor is a small one, so it will not last as long as a salon dryer under daily use. The plastic body and the hinge are the parts that fail first, and the ionic label on a Rs 949 dryer is a claim rather than something you will feel. Suits short hair, a shared bathroom, or a dryer that lives in a bag; anyone drying daily should spend the extra on the Nova.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "blurb": "A shampoo is chosen by what is wrong with the scalp, not by which bottle wins. Four jobs, four gates, and no card without a printed formula. Gate set from D'Souza and Rathi, Indian J Dermatol 2015;60(3):248-254, on the five detergent classes and which suits which scalp, and from Vaidya, Patel and Sonar, Int J Trichology 2025;17(6):450-457, on sulfate-free cleansers as adjunct therapy - a retrospective chart review of one cleanser rather than a class-wide trial, with an adverse-event rate worth quoting beside the improvement figures."
