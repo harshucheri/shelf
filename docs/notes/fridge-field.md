@@ -60,3 +60,17 @@ The field table (`fridge-field.csv`) is not started, because a table with two ma
 Correction from reading the LG catalogue itself (29 Dec): it carries the full spec line - BEE rating, units a year, capacity split - for **GL-X257AMC3 only**. The other two
 models LG lists on its India range page, GL-X257AMCX and GL-X257ABSX, are not in it, and they must not be given the AMC3's 524 units by assumption. Each needs its own
 figure from the register or its own page, or a line saying the figure was not found.
+
+## Field, second pass (30 Dec, 00:00)
+
+Maker paths that actually work, so the next run does not guess again:
+
+- **Bosch India**: `bosch-home.in/en/product/fridges-freezers/side-by-side/side-by-side/<model>` - the catalogue path is `/en/category/fridges-freezers/side-by-side`, not
+  `/products/refrigerators/side-by-side` which returns not-found. First model seen: KAN92VI35I.
+- **Hitachi**: the range is sold through retailers rather than a readable maker page. Models seen: R-W720FPND1X (638 L, Glass Black "Big French Deluxe", Reliance Digital) and
+  R-WB730PND5 (650 L, Grey, JioMart). Both need the maker's spec sheet and a BEE figure before they can be compared.
+- **Siemens India**: the BSH sibling of Bosch, same catalogue shape; not yet found.
+- **Haier, Panasonic, Sharp, Mitsubishi**: no side-by-side range page found yet in India. Each needs either a range page or a recorded line saying the maker does not sell
+  that kind here.
+
+Nothing in this pass is a candidate yet - a model string without its capacity split, star, units and street price is a lead, not a fridge.
