@@ -606,18 +606,16 @@ annotated marketing frame:
 They stay uncarded on the face and keep failing checkproof until a clean frame exists, which for these four means the
 maker's own pack shot of the exact size, not the marketplace gallery.
 
-### The JSON-LD count is not the ratings count (29 Dec)
+### The JSON-LD count is not the ratings count (29 Dec) - resolved
 
 The audit's Flipkart method reads `reviewCount` out of the page's JSON-LD as the variant's count. Checked against the
-page's own words on 29 Dec, it is not the ratings figure:
+page's own words on 29 Dec, it is not the ratings figure: Gillette's 60 g shave gel is a single-variant listing, so
+nothing can be pooled, and its page prints "based on 1,138 ratings by Verified Buyers" while the JSON-LD for that pid
+says 86. Minimalist's 20 ml prints "based on 1,03,833 ratings" against a JSON-LD of 3,974. `reviewCount` is written
+reviews, not ratings.
 
-- Gillette shave gel 60 g is a single-variant listing, so its ratings cannot be pooled with anything. The page prints
-  "based on 1,138 ratings by Verified Buyers"; the JSON-LD `reviewCount` for that same pid is 86.
-- Minimalist niacinamide 20 ml prints "based on 1,03,833 ratings"; the JSON-LD for that pid is 3,974.
-
-So `reviewCount` is a smaller number than the ratings count on a listing where nothing can be pooled - it reads like
-written reviews rather than ratings. **The two count corrections the audit made from it - Wakefit ShapeSense 5 inch king
-(162,906 to 26,105) and LuvLap Sunshine pram (13,687 to 1,665) - therefore need re-checking**, and the Minimalist
-niacinamide card's claim that 3,974 is "the 20 ml's own" needs the same re-check. The visible "based on N ratings by
-Verified Buyers" line is the figure to trust, and on a multi-size listing it is pooled across sizes, which the card must
-say rather than replace with a smaller number of unknown meaning.
+Harsh ruled the same day: the visible "based on N ratings by Verified Buyers" sentence is the figure, and where a
+listing pools it across sizes the card says the count is the listing's rather than swapping in a smaller number of a
+different kind. Reverted accordingly: Wakefit ShapeSense 5 inch king back to 1,62,906 and LuvLap Sunshine pram back to
+13,687, both now labelled as the listing's pooled count; the Minimalist niacinamide 20 ml card carries 1,03,833 with the
+pooling stated and no longer claims 3,974 is the size's own. The rule is in shelf-rules.md.

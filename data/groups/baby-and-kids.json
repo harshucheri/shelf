@@ -18,7 +18,7 @@
        "price": 4499,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 1665,
+       "ratings": 13687,
        "url": "https://www.flipkart.com/luvlap-sunshine-stroller-pram-easy-fold-newborn-baby-kids-0-3-years-stroller/p/itm097ea8bd0916a?pid=STREHHUXMKFBH6NX",
        "image": "photos/p6/stroller-luvlap-sunshine-1.jpg",
        "images": [
@@ -42,13 +42,14 @@
          "v": "Yes, with a storage basket underneath"
         }
        ],
-       "proof": "Rs 4,499 and 4.2 from 1,665 ratings for this variant, read on the Flipkart listing in a browser on 29 Dec 2026; the listing's pooled count across its variants reads 13,687, which is not this pram's own sample and is no longer used. The reversible handlebar, the three-position recline, the five-point harness, the fold and the storage basket are printed on that listing and sit in the card's spec rows.",
+       "proof": "Rs 4,499 and 4.2 from 13,687 ratings on the Flipkart listing, read in a browser on 29 Dec 2026, which is the listing's count pooled across its variants. The reversible handlebar, the three-position recline, the five-point harness, the fold and the storage basket are printed on that listing and sit in the card's spec rows.",
        "what": "A stroller that lies flat for a newborn and folds for a car boot, at Rs 4,673, for the years when a baby goes where the family goes.",
        "does": "The flat recline is the part that matters in the first months: a newborn cannot sit up, so a stroller that only sits is useless until about six months. The reversible handlebar lets you pull it with the baby facing you, the five-point harness keeps a wriggling toddler in, and the canopy extends far enough to shade a sleeping face. It folds to roughly a boot-sized bundle and the basket takes a changing bag.",
        "beat": "At about 9 kg it is not a cabin stroller and it will not fit an overhead bin, so this is the one that lives in the car rather than the one you carry onto a flight. The wheels are small plastic ones, which is fine on a mall floor and unpleasant on a Delhi footpath. 4.2 from 13,687 is good but not the top of the category, and the StarAndDaisy at Rs 10,999 is rated 4.3 from 28 ratings, which is not a record to pay double for. Suits a family with a car doing everyday trips; anyone who mostly walks rough pavements should spend more on bigger wheels.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.2 from 1,665 ratings for this variant on Flipkart, read 29 Dec 2026; the listing's pooled count across its variants reads 13,687, which is not this pram's own sample",
-       "why": "A newborn cannot sit up, so a stroller that lies flat is the only kind that works in the first months. It folds one-handed."
+       "ratingsNote": "4.2 from 13,687 ratings on the Flipkart listing, read 29 Dec 2026. That is the listing's count pooled across its variants, not this variant's own.",
+       "why": "A newborn cannot sit up, so a stroller that lies flat is the only kind that works in the first months. It folds one-handed.",
+       "countLabel": "listing"
       }
      ]
     }
@@ -267,8 +268,10 @@
        "rating": 4.4,
        "ratings": 26714,
        "url": "https://www.flipkart.com/pampers-premium-care-pant-diapers-new-born/p/itme82d2d6cd5807?pid=DPRFNGTF45EJ4AGB",
-       "image": "",
-       "images": [],
+       "image": "photos/p14/diaper-pampers-premium-pants-1.jpg",
+       "images": [
+        "photos/p14/diaper-pampers-premium-pants-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",

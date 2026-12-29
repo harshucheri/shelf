@@ -351,3 +351,17 @@ A card's picture must be of the product, clean, and unannotated. Where no photog
 clean unannotated product illustration may stand, and the card says so in the same block as the specs ("Shown as: the
 maker's illustration, because no photograph of this model is published"). Anything with arrows, callouts, a watermark,
 a model silhouette or a shop badge is still rejected: those are advertisement frames, not product pictures.
+
+## A ratings count comes from the page's own sentence, never from JSON-LD (29 Dec, from Harsh)
+
+The number to print is the one the page says in words: "based on N ratings by Verified Buyers". On a listing that sells
+several sizes or colours it is pooled across them, and the card then says the count is the listing's rather than
+pretending it belongs to the size in the title.
+
+`reviewCount` in the page's JSON-LD block is **not** that number. It is smaller than the ratings count on a
+single-variant listing, where nothing can be pooled at all - Gillette's 60 g shave gel prints 1,138 ratings and its
+JSON-LD says 86 - so it is measuring written reviews, not ratings. It must never be used to correct a ratings count.
+
+Two cards were corrected the wrong way on 29 Dec by reading it as the variant's count, and are reverted the same day:
+Wakefit ShapeSense 5 inch king back to 1,62,906 (the listing's pooled figure) and LuvLap Sunshine pram back to 13,687.
+A card that shows 26,105 where the listing says 162,906 is not more accurate, it is answering a question nobody asked.
