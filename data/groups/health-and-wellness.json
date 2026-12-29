@@ -745,48 +745,90 @@
          "v": "Six months, on registration"
         }
        ],
-       "proof": "Rs 937 for the 217 in white read on Dr Trust's own store on 29 Dec 2026; that product page prints the three measurements (SpO2, pulse rate, perfusion index), the OLED display, the medical-grade silicone finger chamber, the two AAA batteries and the six-month warranty. No rating is claimed - the brand store publishes none - and the accuracy band is not printed anywhere in this market.",
+       "proof": "Rs 937 for the 217 in white read on Dr Trust's own store on 29 Dec 2026; that product page prints the three measurements (SpO2, pulse rate, perfusion index), the OLED display, the medical-grade silicone finger chamber, the two AAA batteries and the six-month warranty. No rating is claimed: Flipkart carries no listing for the 217 at all, checked on 29 Dec 2026, and the maker publishes none. No accuracy band is printed anywhere in this market.",
        "what": "A fingertip oximeter: a clip over the nail that shines red and infrared light through the finger and works out how much oxygen the blood is carrying from how much of each colour comes back.",
-       "does": "It shows three numbers rather than one. The perfusion index is the one that matters and the cheap devices leave out: it says how strong the pulse at the fingertip is, so a low reading tells you the 94% beside it may be the device struggling rather than the lungs. The finger chamber is medical-grade silicone rather than hard plastic, which is what makes a two-minute reading comfortable enough to repeat.",
-       "beat": "No device in this branch prints an accuracy band - not this one, not the BPL, not the Flipkart listings - so the honest claim stops at what it measures. It also has no rating behind it, because the maker publishes none, where the Flipkart devices carry thousands. It suits someone who wants a second reading at home during an illness, not a clinic.",
+       "does": "It shows three numbers rather than one. The perfusion index is the one that matters and the cheap devices leave out: it says how strong the pulse at the fingertip is, so a low reading tells you the 94% beside it may be the device struggling rather than the lungs. The finger chamber is medical-grade silicone rather than hard plastic, which is what makes a two-minute reading comfortable enough to repeat, and it is the cheapest of the three at Rs 937.",
+       "beat": "No rating is claimed for this one, because Flipkart carries no listing for the 217 and the maker publishes none, so the two cards below are the ones with owners behind them. It also makes no water-resistance claim, where both of those print splash resistance. It suits someone who wants the perfusion index on a budget and does not need a record to go with it.",
        "checked": "2026-12-29"
       },
       {
        "brand": "Dr Trust",
-       "name": "Pulse Oximeter 213, black, with a digital thermometer",
-       "price": 1030,
-       "store": "drtrust.in",
-       "url": "https://drtrust.in/products/dr-trust-usa-pulse-oximeter-213-black",
-       "image": "photos/p3/oximeter-drtrust-213.jpg",
+       "name": "Signature Series 201 fingertip pulse oximeter, midnight black",
+       "price": 1599,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 20214,
+       "url": "https://www.flipkart.com/trust-usa-signature-series-fingertip-audio-visual-alarm-water-resistant-midnight-black-pulse-oximeter/p/itmf3j842vbz9z5q?pid=POXEXFZ3VHK9RQ7G",
+       "image": "photos/p3/oximeter-drtrust-201.jpg",
        "images": [
-        "photos/p3/oximeter-drtrust-213.jpg"
+        "photos/p3/oximeter-drtrust-201.jpg"
        ],
        "specs": [
         {
          "k": "Measures",
-         "v": "SpO2, pulse rate, perfusion index and respiratory rate"
+         "v": "SpO2, pulse rate, pulse wave and bar graph"
         },
         {
          "k": "Display",
-         "v": "Rotatable OLED with an alarm"
+         "v": "Rotatable multi-directional OLED"
         },
         {
-         "k": "Finger chamber",
-         "v": "Medical-grade silicone"
+         "k": "Water",
+         "v": "Splash resistant, water-resistant and not waterproof"
         },
         {
          "k": "In the box",
-         "v": "Oximeter, batteries, lanyard and a digital thermometer"
+         "v": "Oximeter, batteries, lanyard"
         },
         {
          "k": "Warranty",
          "v": "Six months, on registration"
         }
        ],
-       "proof": "Rs 1,030 for the 213 in black read on Dr Trust's own store on 29 Dec 2026; that product page prints the four measurements (SpO2, pulse rate, perfusion index and respiratory rate), the rotatable OLED with an alarm, the medical-grade silicone chamber, the free digital thermometer in the box and the six-month warranty. No rating is claimed - the brand store publishes none.",
-       "what": "The same fingertip reading as the 217 with a respiratory rate on the screen, an alarm, and a thermometer in the box.",
-       "does": "Respiratory rate is the addition that earns the extra rupee: breaths per minute is the number a doctor asks for first in a fever, and it is the one a home oximeter usually cannot give. The alarm sounds when saturation or pulse falls outside a set band, which is what you want on a night when someone is ill and everyone else is asleep, and the box carries a digital thermometer so the two readings a fever needs come from one purchase.",
-       "beat": "It costs Rs 93 more than the 217 and does the same core job; if you only want to watch saturation, the cheaper one is the right buy. Same limit as everything here: no accuracy band is printed, and the maker publishes no rating, so the card rests on the spec sheet.",
+       "proof": "4.4 from 20,214 ratings at Rs 1,599 on Flipkart on 29 Dec 2026, pid POXEXFZ3VHK9RQ7G; the photograph is Dr Trust's own white-ground frame of the same device, which the maker sells as the Signature 201 in black at Rs 1,399, and its record prints the splash resistance, the rotatable OLED, the pulse wave, the bar graph and the six-month warranty.",
+       "what": "The Dr Trust Signature: a black clip with a rotatable screen that shows saturation, pulse rate, a pulse wave and a strength bar at once.",
+       "does": "It carries the biggest sample in this aisle - 4.4 from 20,214 owners - which is the thing the other two cards cannot offer. The screen rotates so it reads from either side, which is what makes it usable on your own finger without turning your hand, and it is rated splash resistant rather than only splash-proof, so a wet hand does not end it. At Rs 1,599 it is the middle price of the three.",
+       "beat": "It gives up the perfusion index that the 217 prints, so the cheaper card is the one to take if you want to know whether a low reading is a weak pulse rather than low oxygen. It also costs Rs 662 more than that one, and Rs 100 less than the Professional below, which adds respiratory rate and an alarm.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Dr Trust",
+       "name": "Professional Series 202 fingertip pulse oximeter, blue",
+       "price": 1699,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 11254,
+       "url": "https://www.flipkart.com/trust-usa-professional-series-finger-tip-audio-visual-alarm-respiratory-index-pulse-oximeter/p/itmf2d5fsjpnvat7?pid=POXF2BHUCP3BXH7S",
+       "image": "photos/p3/oximeter-drtrust-202.jpg",
+       "images": [
+        "photos/p3/oximeter-drtrust-202.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Measures",
+         "v": "SpO2, pulse rate, respiratory rate and perfusion index"
+        },
+        {
+         "k": "Alarm",
+         "v": "Audio-visual alarm on out-of-range readings"
+        },
+        {
+         "k": "Water",
+         "v": "IP22 splash resistant"
+        },
+        {
+         "k": "Display",
+         "v": "Rotatable multi-directional"
+        },
+        {
+         "k": "Warranty",
+         "v": "Six months, on registration"
+        }
+       ],
+       "proof": "4.4 from 11,254 ratings at Rs 1,699 on Flipkart on 29 Dec 2026, pid POXF2BHUCP3BXH7S; the photograph is Dr Trust's own frame of the same device, which the maker lists at Rs 1,699, and its record prints the IP22 splash resistance, the audio-visual alarm, the respiratory rate and the six-month warranty.",
+       "what": "The Professional 202: the same fingertip reading with respiratory rate on the screen and an alarm that sounds when a reading leaves its band.",
+       "does": "Respiratory rate is the addition that earns it: breaths per minute is the number a doctor asks for first in a fever, and it is what a home oximeter usually cannot give. The audio-visual alarm is what you want on a night when someone is ill and everyone else is asleep, and the IP22 rating means a splash will not end it. It costs Rs 100 more than the Signature.",
+       "beat": "The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.",
        "checked": "2026-12-29"
       }
      ]

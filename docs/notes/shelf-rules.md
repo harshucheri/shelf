@@ -117,3 +117,6 @@ Appending `.json` to a Shopify product URL returns the full product record with 
 
 ## Refresh scripts key by URL, never by branch plus store
 A refresh keyed by file plus branch plus store collapses two picks that share a branch and a store - the two front-load washers, the two chimneys, the two induction hobs, the two purifiers, the two geysers - and writes one pick's numbers onto its neighbour. Key every row by its URL and re-derive from there. (Catalogue lane, 29 Dec 2026, caught on its own alignment check.)
+
+## The maker route splits the photograph from the owners
+The picture and the owner evidence do not have to come from the same page. Take the frame from whoever photographs the device properly - usually the maker, whose white-ground render carries no celebrity signature, no hand and no comparison panel - and take the rating and count from whoever actually sold it, on the marketplace listing for that exact model. Name both in the proof line, with the maker's own price if it differs. Only say "no rating is claimed" when no listing for that exact model carries one, and say what you checked when you do. Identity of "the same device" rests on the line name, the colour and the features both records print - never on a guessed model number. (Set by main, 29 Dec 2026, on the Dr Trust oximeters.)
