@@ -93,15 +93,15 @@
      "slug": "benches",
      "name": "Benches",
      "gate": "A bench that holds its angle under load, with a pad that does not bottom out and a frame that does not walk.",
-     "empty": "The benches that clear four stars are either rated by a few dozen people or are folding benches whose pad thickness nobody publishes. A bench is the one thing in a home gym you load while lying on it, so it waits for a listing that states pad density and frame steel.",
-     "emptyHead": "No bench states pad density and frame steel"
+     "empty": "The benches with four-figure samples are both rated 3.8 - SLOVIC's seven-position bench from 4,563 ratings and Sporto's S-102 from 1,163 - and the ones that clear four stars are rated by a few hundred people at most (Lifelong 4.4 from 429, Sparnod 4.1 from 56). Boldfit's ProLift prints the two things a bench ought to print, a 250 kg capacity and eight backrest positions on a triangular steel frame, at Rs 4,899, but prints no pad density and carries no rating count anywhere. Pad density is printed by no bench sold in India at any price, so the gate here is answerable and the door is what closes the branch: the market's benches are either cheap and rated low by thousands or decent and rated by hundreds.",
+     "emptyHead": "No bench here clears four stars on a real sample"
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
      "gate": "A bar with a stated tensile strength and plates whose weight is what the label says.",
-     "empty": "Olympic bars and plate sets in India are sold on price and a photo, and the listings I checked do not state bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is dangerous, so this branch stays empty until a maker publishes both.",
-     "emptyHead": "No bar prints its tensile strength"
+     "empty": "Olympic bars and plate sets in India are sold on price and a photo. YMD's 7 ft bar is 4.3 from 164 ratings, LCARNO's 5 ft 4.5 from 89, Konark's 4.1 from 23 - and none of them states bar tensile strength or plate tolerance, the two numbers that decide whether a bar bends under a squat and whether a 10 kg plate weighs 10 kg. The four-figure samples in this search belong to home gym combos sold by the kilo, not to bars. That is the one place in a home gym where a wrong number is a broken wrist, so the branch stays closed with both halves of the reason named.",
+     "emptyHead": "No bar prints its tensile strength, and no set is rated by a thousand"
     }
    ],
    "blurb": "The four things a home gym is actually built from, in the order most people buy them."
@@ -158,8 +158,8 @@
      "slug": "blocks",
      "name": "Blocks",
      "gate": "A block that holds your weight on one hand without flexing, in a pair you can stack.",
-     "emptyHead": "Nothing here has both a price and a record",
-     "empty": "Yoga blocks are a Rs 300 accessory bought in shops, and the online listings split into two useless groups: unbranded sets with no ratings at all, and branded sets with counts in the low hundreds - Y MOX at 4.3 from 13, HOMEGALLEY at 4.2 from 293. A card here would be a guess dressed as a pick. What would earn the place is a two-block EVA set from a brand with a thousand real ratings at under Rs 400; it does not exist on this shelf yet."
+     "emptyHead": "No block here is rated by a thousand people",
+     "empty": "The yoga blocks in this market are Rs 250 to Rs 550 accessories, and the best samples are HOMEGALLEY's pair with a belt at 674 ratings, Strauss at 379 and GOCART at 285. Nothing reaches four figures, so the branch is closed by the door rather than by the gate: a block either holds your weight on one hand or it does not, and no listing that sells enough of them to be worth trusting has been found."
     },
     {
      "slug": "straps",
@@ -269,9 +269,41 @@
      "slug": "foam-rollers",
      "name": "Foam rollers",
      "gate": "Something that gets into a tight muscle at home, without a massage appointment.",
-     "picks": [],
-     "emptyHead": "Waiting on a listing that still sells the roller",
-     "empty": "The grid foam roller this card described no longer sits on its own listing: the page now sells a Fitness Scout roller at 4.2 from 654 ratings. What would fill the branch: a roller that prints its density and its length, from a listing stable enough to hold a four-figure record."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/foam-roller-fitness-scout.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "33 cm long (13 in), 15 cm across (6 in)"
+        },
+        {
+         "k": "Material",
+         "v": "EVA foam, hollow core"
+        },
+        {
+         "k": "Surface",
+         "v": "Grid pattern in blocks of differing depth"
+        }
+       ],
+       "brand": "Fitness Scout",
+       "name": "Grid foam roller, 33 cm",
+       "price": 345,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 5706,
+       "url": "https://www.flipkart.com/fitness-scout-grid-foam-roller/p/itmfb4b2d3f2a3e8?pid=FORGTJ8KVRNSQZSK",
+       "image": "photos/p3/foam-roller-fitness-scout.jpg",
+       "proof": "Rs 345 and 4.2 from 5,706 ratings read on the Flipkart listing for pid FORGTJ8KVRNSQZSK on 29 Dec 2026; the 33 cm length and 15 cm diameter are printed in that listing's own dimension drawing, which is the lead frame with the maker's headings cropped off. The struck-through Rs 2,999 on the card is not repeated here because nothing suggests anyone paid it",
+       "what": "A hollow EVA foam roller 33 cm long and 15 cm across, with a grid of raised blocks cut to different depths, for rolling out a back, a calf or a thigh on the floor at home.",
+       "does": "The grid is the point. A flat roller presses evenly and the muscle slides away from it; the raised blocks dig in at intervals and the gaps let the tissue sink, which is the difference between a pleasant roll and one that reaches a knot. The 15 cm diameter is the other useful number: it is wide enough to lie on without the roller rolling out from under your spine, and small enough to get under a calf. 33 cm is one thigh or the length of a spine, which is all a home roller needs to be.",
+       "beat": "Where it loses: it is foam, and foam softens. The listing says high density and multi-density, which is a description rather than a number, and no roller sold in India prints a density figure in kg per cubic metre, so how long this one stays firm is the one thing this card cannot tell you. The hollow core helps, because a hollow roller keeps its shape better than a solid one under a body's weight, but it is still the part that will give first. The 4.2 is a real sample at 5,706 ratings, which is more than any other roller in this search carries.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This fills a branch that was empty for a month on a photograph rather than on the product: the earlier card described a grid roller whose listing had changed hands. The roller itself is unremarkable and the branch is a one-card branch because it should be - a foam roller is a Rs 345 object with one job, and the second-best in this market is rated from 654 ratings or fewer."
+      }
+     ]
     },
     {
      "slug": "compression",
