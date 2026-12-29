@@ -780,9 +780,53 @@
     {
      "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
-     "gate": "",
+     "gate": "The seat height printed, the wood named and a warranty term.",
      "empty": "Nothing here has earned a place yet. The one listing that comes closest is a stackable plastic chair set at 4.3 from 1,371 ratings (Rs 9,390); the wooden dining chairs behind it carry 471.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Woodtrend",
+       "name": "Sheesham dining chairs, set of two",
+       "price": 6879,
+       "store": "Woodtrend",
+       "url": "https://woodtrend.in/products/woodtrend-sheesham-wood-dining-chairs-set-of-2",
+       "image": "photos/p14/dining-chairs-woodtrend-1.jpg",
+       "images": [
+        "photos/p14/dining-chairs-woodtrend-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wood",
+         "v": "Solid sheesham, dark finish"
+        },
+        {
+         "k": "Seat height",
+         "v": "45 cm"
+        },
+        {
+         "k": "Size",
+         "v": "40 cm wide x 40 cm deep x 100 cm high"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years, plus lifetime against termite in the wood"
+        }
+       ],
+       "proof": "Read on Woodtrend's own store on 29 Dec 2026: Rs 6,879 for the set of two in solid sheesham, 40 cm wide by 40 cm deep by 100 cm high with a 45 cm seat height, cushioned seat and slatted back, no assembly required, a 3-year warranty in the listing title with lifetime cover against termite in the wood. The description leaves the defect cover as the brand's policy rather than spelling it out, and the page prints no weight capacity and no buyer rating. The photograph is the seller's own product shot, clean and unmarked.",
+       "what": "A pair of solid sheesham dining chairs with a 45 cm seat height and a cushioned seat.",
+       "does": "It prints the seat height as a figure, which is the measurement that decides whether a chair sits right under a table, and no other chair read here does.",
+       "beat": "Pepperfry's Merritt set prints 36 months and sheesham but leaves the seating-height value unrendered, so the one figure this branch turns on could not be read.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "A 45 cm seat height, solid sheesham and 3 years warranty, all printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Pepperfry Merritt sheesham dining chairs, set of two, Rs 12,499",
+       "why": "36-month warranty and sheesham wood printed, and the page labels a seating height but its value did not render in the text served, so the figure this branch is decided on could not be read."
+      }
+     ]
     }
    ],
    "blurb": "Dining sets by the seat that stays comfortable through a long meal and the top that survives a hot vessel, because the table is the room."
