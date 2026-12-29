@@ -17,9 +17,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/pendant-philips-diffused-1.jpg"
-       ],
-       "image": "photos/p2/pendant-philips-diffused-1.jpg",
+               ],
        "specs": [
         {
          "k": "Light source",
@@ -58,9 +56,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/chandelier-philips-magnifiq-1.jpg"
-       ],
-       "image": "photos/p2/chandelier-philips-magnifiq-1.jpg",
+               ],
        "specs": [
         {
          "k": "Heads",
@@ -108,8 +104,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/surface-light-philips-1.jpg"
-       ],
+               ],
        "specs": [
         {
          "k": "Wattage",
@@ -129,7 +124,6 @@
        "price": 1055,
        "store": "Philips",
        "url": "https://in.shop.lighting.philips.com/products/philips-full-glow-led-surface-light-copy?variant=45610672423102",
-       "image": "photos/p2/surface-light-philips-1.jpg",
        "proof": "Philips' own shop: 18 W round in warm white at Rs 1,055, the pack printing 1,800 lm and a two-year warranty, the maker's page printing 100 lm/W efficacy, CRI 80, a 15,000-hour life and 20 cm across by 2.9 cm deep. Philips publishes no customer rating on that store, so this card carries none.",
        "what": "A surface-mounted ceiling light, 20 cm across and under three centimetres deep, that screws flat to the ceiling where there is no false ceiling to recess a panel into.",
        "does": "It lights a kitchen, a corridor, a bathroom or a balcony at 1,800 lumens from 18 W, in warm white, neutral or cool day light, and because it sits on the surface rather than inside a cavity it needs no cut-out and no false ceiling to hold it.",
@@ -163,9 +157,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/table-lamp-havells-moderna-1.jpg"
-       ],
-       "image": "photos/p2/table-lamp-havells-moderna-1.jpg",
+               ],
        "specs": [
         {
          "k": "Light source",
@@ -213,9 +205,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/study-lamp-wipro-aries-1.jpg"
-       ],
-       "image": "photos/p2/study-lamp-wipro-aries-1.jpg",
+               ],
        "specs": [
         {
          "k": "Light source",

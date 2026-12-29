@@ -14,8 +14,7 @@
      "picks": [
       {
        "images": [
-        "photos/p2/dreame_final.jpg"
-       ],
+               ],
        "specs": [
         {
          "k": "Suction",
@@ -35,7 +34,6 @@
        "price": 22999,
        "store": "Dreame",
        "url": "https://in.dreametech.com/products/d10-plus-gen2-robot-vacuum",
-       "image": "photos/p2/dreame_final.jpg",
        "proof": "The maker's own page: 6,000 Pa Vormax suction, 2-in-1 vacuum and mop, 5,200 mAh battery, up to 285 minutes, self-emptying dock with a 4 litre dust bag, Rs 22,999 sold direct by Dreame in India. Dreame publishes no rating on its own store, so this card carries none.",
        "what": "A robot vacuum that also mops, with a base it empties itself into, so the dust you have to touch is a bag you change about once a quarter rather than a bin you tip every day.",
        "does": "It runs a mapped route over hard floors, docks itself, and pushes what it collects into a 4 litre bag in the base, while a pad on a small water tank wipes the same pass. The maker claims 6,000 Pa of suction and up to 285 minutes of running, and it is sold direct by Dreame in India at Rs 22,999.",
