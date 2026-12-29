@@ -84,16 +84,72 @@ Price absent: Revital H (card Rs 337, no price returned), Tata 1mg fish oil (car
 
 ## Open questions
 
-**Duroflex Back Magic Pro Plus, 4.6 from 17.** The maker page prints no count, its judge.me widget is script-only so a
-fetch returns nothing, and the Flipkart listing found under that search is the Back Magic Pro Duropedic, a different
-mattress. "Seventeen is the only sample" is a claim and needs the widget read in a browser. **Blocked on 29 Dec:** the
-cloud browser pool was full at 5 of 5 across all configs. This is the first thing to do when a slot frees.
+**Duroflex Back Magic Pro Plus, 4.6 from 17 - CLOSED 29 Dec 2026.** Read in a browser on the maker's own
+product page: it prints 4.6 out of 5 from 17 reviews, and the price is Rs 13,166 against an MRP of Rs 15,133, both
+matching the card. The widget is script-rendered, which is why a plain fetch returned nothing; the cloud browser
+pool had a slot at 12:38. The card's proof line now carries the browser read. The lesson is the one already in
+shelf-rules: a claim of absence is a claim, and a script-rendered widget is not an absence.
 
 **SleepyCat latex topper (4.56 from 229), Shuddhta litchi (4.8 from 59), Oral-B iO9** all stay: real samples at the bar,
 and the iO9 card already carries the maker's 834-review count.
 
+
+## Batch 2: bedroom and bedding (34 cards)
+
+Read in a browser and through each maker's own product record, 29 Dec 2026. Four corrections, then the lists.
+
+Corrected:
+- **SleepyCat SoftTouch pillow: Rs 999 to Rs 899**, and the card now names its size. The page opens on the regular
+  22 x 14 x 4 in at Rs 899 after the store's own discount; full size is Rs 1,099 and king Rs 1,999. Count refreshed
+  from 1,829 to 1,827 reviews, and the rating to the 4.75 the page prints (the card shows one decimal).
+- **haus & kinder 300 TC sateen**: the card carried one price for two sizes. King flat is Rs 3,199 and double
+  fitted Rs 3,099, and the spec rows now say which is which.
+- **Both SleepyCat topper cards claimed a shared counter.** The latex topper prints 4.56 from 229 reviews and the
+  microfiber topper 4.56 from 230: identical score, counts one apart, so it is one counter across the topper range
+  and neither card may claim it. The rating fields are now empty and each card's rating line carries the sentence
+  instead. This was the shop/line test in shelf-rules applied to a case the batch-1 pass had let stand.
+- **Eighteen proof lines never printed the price they were proving.** The card said Rs 2,449 and the proof said
+  "Price, thread count and weave read on..." with no number in it. Every bedroom proof now carries the price, the
+  variant it belongs to and the read date.
+
+Verified unchanged at the maker: Belong percale Rs 2,449 queen/double (review block reads "Be the first to write a
+review", so the card's no-rating claim now rests on a rendered read); Kinavu linen Rs 9,499 with 28 reviews; Hygge
+Life bamboo Rs 4,999 queen; Love for White fitted sheet Rs 2,000 queen and the 17.5 to 25 cm fit; Love for White
+microfiber pair Rs 1,980 and down pair Rs 5,380; Organic Sleep latex pillow Rs 2,449 (its review block reads
+"Honest reviews, coming soon", so no count); Organic Sleep contour Rs 2,349; SleepyCat CoolTEC Rs 2,299 with 193
+reviews; SleepyCat lumbar Rs 999 black and Rs 899 blue with 9 reviews; Sleepsia U-shape Rs 1,399 with 26 reviews;
+The Sleep Company cervical Rs 2,299 with 4,682 reviews; The Sleep Company Smart Ortho Hybrid single 8 in Rs 23,290;
+Duroflex Back Magic Pro Plus Rs 13,166 with 4.6 from 17; SleepyCat latex topper Rs 10,624 queen; SleepyCat
+microfiber topper Rs 5,899 queen; Love for White duvet cover Rs 3,390 queen; haus & kinder comforter Rs 1,499
+double; all three Spaces towels at Rs 1,549, Rs 1,249 and Rs 1,049 with no review block on the rendered page.
+
+Unverified, card untouched: every Flipkart and Amazon card in the group - Wakefit pillow Rs 846, Wakefit ShapeSense
+5 in king Rs 12,843, SleepyCat Hybrid Latex queen Rs 16,899, Wakefit EcoLatex queen Rs 15,587, Wakefit Elevate 8 in
+queen Rs 18,502, SleepyCat Original Ortho queen Rs 13,999, BSB Home sherpa Rs 1,750, COMFY HOME curtains Rs 695,
+FOVERA wedge Rs 1,649, Duroflex topper Rs 6,749. Flipkart returns 429 to every fetch; Amazon is unavailable. The
+two Amazon cards already say their count is a dated reading. One more: SleepyCat Original mattress Rs 6,549 - the
+page shows Rs 5,999 "starts at" and the product record would not parse, so the size the card's price belongs to is
+still unconfirmed.
+
+Rulings to take: three cards stand on samples thinner than anything else on the shelf - SleepyCat lumbar 9 reviews,
+Sleepsia coccyx 26, Love for White duvet cover 3 (score 5.0). The duvet cover is the weakest: three reviews cannot
+carry a card under the door rule, and the card's own words say so. The other two are above the bar on a thin
+sample, which the bar rule does not cover either way.
+
+### A price has three sources on a Shopify store and they can disagree (29 Dec, audit)
+
+The same product gave three different numbers today. The extracted "Pricing & Reviews" block on a plain fetch read
+Rs 3,999 for the microfiber topper's single; the product record at `<url>.json` read Rs 4,449 for that variant; the
+rendered page in a browser read Rs 4,449 on sale. The record and the page agreed, the extracted block was wrong.
+On the SoftTouch pillow the record said Rs 999 while the rendered page said Rs 899 after a 43 per cent discount.
+
+So: **the rendered page is the price, the product record names the variants and their prices, and the extracted
+summary block is not a source.** Where the page is showing a discount, the card states the price the page shows and
+names the variant, and never prints the MRP as the price. This cost an hour today and would have put three wrong
+prices on cards.
+
 ## What remains
 
-About 140 cards in bedroom and bedding, cleaning and laundry, desk and stationery, electricals and power, fitness, health
+Bedroom and bedding is closed. About 106 cards left: cleaning and laundry, desk and stationery, electricals and power, fitness, health
 and wellness, kitchen, pets, travel and outdoor, tools and hardware, and the large appliances. Work them in that order,
 variant pinned on every price, and append findings here as each category closes.

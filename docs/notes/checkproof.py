@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Proof check: the card's own proof line has to support the card's own numbers.
+
+Rebuilt 29 Dec 2026 after the handover (the earlier copy lived in tmp/, which git
+ignores, so it died with its author). Run before every push:
+
+    python3 docs/notes/checkproof.py
+
+Four failures, each one a card that tells a reader something its evidence does not:
+
+  1. price missing from the proof line - the card says Rs X and the proof never
+     mentions Rs X, so a reader checking the number has nowhere to go. This is the
+     Colgate Visible White case (body Rs 172, proof Rs 237) that the old checker
+     existed to catch.
+  2. a rating with no count, or a count with no rating - half a rating line.
+  3. a rating claimed while the proof says no count is claimed - the card renders
+     a number the proof disowns. Found on both SleepyCat topper cards, 29 Dec.
+  4. no read date in the proof - a proof line that does not say when it was read
+     cannot go stale visibly.
+"""
+import json, glob, os, re, sys
+
+PRICE = re.compile(r'Rs\.?\s?([\d,]+(?:\.\d+)?)')
+DATE = re.compile(r'\b(?:19|20)\d\d\b')
+DISOWN = re.compile(r'no count[^.]{0,80}claimed|no count is claimed', re.I)
+
+def rs(v):
+    return int(round(float(str(v).replace(',', ''))))
+
+rows = []
+for f in sorted(glob.glob('data/groups/*.json')):
+    d = json.load(open(f))
+    for c in d.get('categories', []):
+        for b in c.get('branches', []):
+            for p in b.get('picks') or []:
+                rows.append((f, c['slug'], b['slug'], p))
+
+fails = []
+for f, cslug, bslug, p in rows:
+    where = '%s %s/%s %s' % (f.split('/')[-1], cslug, bslug, (p.get('name') or '')[:40])
+    proof = p.get('proof') or ''
+    if not p.get('url'):
+        fails.append((where, 'no url'))
+    img = p.get('image') or ''
+    if not img:
+        fails.append((where, 'no image'))
+    elif not os.path.exists(img):
+        fails.append((where, 'image file missing: %s' % img))
+    if not proof:
+        fails.append((where, 'no proof line'))
+        continue
+    prices = {rs(x) for x in PRICE.findall(proof)}
+    if p.get('price') is not None and rs(p['price']) not in prices:
+        fails.append((where, 'price Rs %s not in proof (proof has %s)' % (p['price'], sorted(prices) or 'none')))
+    if p.get('rating') is not None and p.get('ratings') is None:
+        fails.append((where, 'rating without a count'))
+    if p.get('ratings') is not None and p.get('rating') is None:
+        fails.append((where, 'count without a rating'))
+    if p.get('rating') is not None and DISOWN.search(proof):
+        fails.append((where, 'rating claimed but the proof says no count is claimed'))
+    if not DATE.search(proof):
+        fails.append((where, 'no read date in the proof'))
+
+for w, why in fails:
+    print('FAIL %-95s %s' % (w, why))
+print('\n%d cards, %d failures' % (len(rows), len(fails)))
+sys.exit(1 if fails else 0)
