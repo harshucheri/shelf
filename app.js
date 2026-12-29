@@ -306,15 +306,25 @@
       const cards = listPicks(b).map((p, k) => {
         const r = rateParts(p);
         const img = (p.images && p.images[0]) || '';
-        return `<a class="pick-card" href="#/p/${esc(pickSlug(c, b, k))}">
-          ${img ? `<div class="pick-card-shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">${p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}</div>` : ''}
-          <div class="pick-card-body">
-            <span class="pick-brand">${esc(p.brand)}</span>
-            <h4 class="pick-card-name">${esc(p.name)}</h4>
-            <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
+        /* The buy action sits under the price on the category card too, so a
+           reader never has to open a product to find the way to buy it. The card
+           itself is no longer one big anchor: a link inside a link is not a link,
+           so the photograph, brand, name and price are the link and the buy row
+           sits beside it, one per card. */
+        return `<div class="pick-card">
+          <a class="pick-card-link" href="#/p/${esc(pickSlug(c, b, k))}">
+            ${img ? `<div class="pick-card-shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">${p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}</div>` : ''}
+            <div class="pick-card-body">
+              <span class="pick-brand">${esc(p.brand)}</span>
+              <h4 class="pick-card-name">${esc(p.name)}</h4>
+              <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
+            </div>
+          </a>
+          <div class="pick-card-tail">
+            ${buyRow(p)}
             <p class="pick-card-why">${esc(shortReason(p))}</p>
           </div>
-        </a>`;
+        </div>`;
       }).join('');
       return `<article class="branch" id="b-${esc(b.slug)}">
         <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
