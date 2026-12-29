@@ -8,175 +8,56 @@
    "gate": "The deciding fact is the printed capacity in litres with the star rating and the annual energy consumption in units, because a fridge is bought for the room it cools and the bill it runs up.",
    "branches": [
     {
-     "slug": "single-door",
-     "name": "Single door",
-     "gate": "Direct cool means a manual defrost, so the pick is the most litres and freezer for the fewest units a year.",
-     "emptyHead": "Held on a photograph",
-     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, HED-204DS-P in Dazzle Steel, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing. The frames that exist are all callout boards: Croma's 1600 px render of this exact model prints \"ICE FORMATION IN 60 MIN\" across the door under a red \"NEW MODEL 2023\" badge, its render of the HED-203DSP prints \"TOUGHENED Glass Shelves\" across the door instead, and Flipkart's gallery is printed boards throughout. Haier's own site and Reliance Digital did not return a usable product frame. What is wanted is the same unit, plain, on white, at least 1000 px, with the BEE sticker and the Haier wordmark left where they are.",
-     "more": [
-      {
-       "name": "Samsung RR21H2H25S8 189 L 5 star",
-       "why": "Samsung's own sheet and the BEE register both print 189 litres at 115 units a year, which is twelve litres less than this card for four more units, and its freezer is smaller again. Read on Samsung India and in the register; not carded because it loses both numbers this branch is decided by."
-      }
-     ],
-     "picks": [
-      {
-       "brand": "LG",
-       "name": "GLD2156ZHSL 201 L single door, 5 star",
-       "price": 22590,
-       "store": "Reliance Digital",
-       "url": "https://www.reliancedigital.in/product/lg-201-l-5-star-single-door-direct-cool-refrigerator-with-smart-inverter-compressor-base-stand-drawer-scarlet-lotus-gld2156zhsl-mm0i50-9935787",
-       "images": [
-        "photos/p2/fridge-lg-201-1.jpg"
-       ],
-       "image": "photos/p2/fridge-lg-201-1.jpg",
-       "checked": "2026-12-29",
-       "specs": [
-        {
-         "k": "Capacity",
-         "v": "201 L net: 177 L fridge, 24 L freezer"
-        },
-        {
-         "k": "Star",
-         "v": "5 star, 111 units a year (LG's sheet and the BEE register)"
-        },
-        {
-         "k": "Cooling",
-         "v": "Direct cool, manual defrost"
-        },
-        {
-         "k": "Size",
-         "v": "56.5 cm wide, 69.5 cm deep, 132.2 cm tall"
-        },
-        {
-         "k": "Compressor",
-         "v": "Smart inverter, 10-year compressor warranty, one year on the product"
-        },
-        {
-         "k": "Supply",
-         "v": "Stabiliser-free operation"
-        }
-       ],
-       "proof": "Rs 22,590 on the Reliance Digital listing that names the SKU, GLD2156ZHSL, read 29 Dec 2026, against an MRP of Rs 28,190. LG's own page for the GLD215 family prints 111 kWh a year, 5 star, a smart inverter BLDC compressor and 565 x 1322 x 695 mm; the Bureau of Energy Efficiency register lists GLD215 at 201 L, 5 star, 111 kWh a year. Croma's spec table for the same SKU gives the 177 L fridge and 24 L freezer split, manual defrost, direct cool and stabiliser-free operation.",
-       "what": "A direct-cool single door with a 24 litre freezer box and a base drawer.",
-       "does": "Keeps a week of fresh food cold on about two units a week, in the smallest floor space a fridge of this capacity comes in.",
-       "why": "The lowest draw in its size: 201 litres on 111 units a year, 5 star, and a ten-year compressor warranty for Rs 22,590.",
-       "beat": "What it wins on is the bill. 111 units a year is the lowest figure in the whole 150 to 270 litre band in the BEE register, and the nearest 5 star rival, Samsung's 189 litre RR21H2, draws 115 for twelve litres less capacity. What it costs: a 24 litre freezer holds ice trays and a few packets, not a week of food - the double door branch is the answer when the freezer matters. Direct cool means a manual defrost, so the box has to be emptied and left to melt a couple of times a year, and ice build-up costs money if it is left. Not claimed, because nobody publishes it: the noise figure in dB, and the consumption actually measured through a Delhi summer rather than on the label. Spares and service: LG runs the widest service network of the fridge brands in Delhi, the compressor is the part that fails first and it carries ten years, and the one-year product warranty is the part to weigh against the price.",
-       "evidenceNote": "Source classes. The Bureau of Energy Efficiency register, read through starlabel.in, for the star rating, capacity and annual units, which is the label's own number. The maker, LG's own product page for the GLD215 family, for the same 111 kWh a year, the 5 star grade, the smart inverter BLDC compressor and the dimensions. The Indian retailer, Reliance Digital, for the price (Rs 22,590, SKU GLD2156ZHSL, MRP Rs 28,190). A second retailer, Croma, for the capacity split (177 L fridge, 24 L freezer), manual defrost, direct cool and stabiliser-free operation, read against LG's sheet. No independent measured test of this model in India was found, so the running cost is the label's figure rather than a measured one, and the card says so."
-      }
-     ]
-    },
-    {
-     "slug": "double-door",
-     "name": "Double door",
-     "gate": "Every frost-free double door this size is 3 star, so units a year and freezer litres are what separate them.",
-     "picks": [
-      {
-       "images": [
-        "photos/p2/fridge-samsung-256-1.jpg"
-       ],
-       "image": "photos/p2/fridge-samsung-256-1.jpg",
-       "specs": [
-        {
-         "k": "Capacity",
-         "v": "256 L net: 203 L fridge, 53 L freezer"
-        },
-        {
-         "k": "Star rating",
-         "v": "3 star, frost free"
-        },
-        {
-         "k": "Size",
-         "v": "55.5 cm wide, 1.63 m tall, 65.7 cm deep, 52 kg"
-        },
-        {
-         "k": "Compressor",
-         "v": "Digital inverter, 10-year compressor warranty"
-        }
-       ],
-       "brand": "Samsung",
-       "name": "RT40H30U3T 256 L frost-free double door, Refined Inox",
-       "price": 32690,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/samsung-256-l-frost-free-double-door-3-star-refrigerator-convertible-digital-inverter-2026-model/p/itmc4d9316de59fc?pid=RFRHJFA74HFTSWAZ",
-       "rating": 4.4,
-       "ratings": 47644,
-       "ratingsNote": "4.4 from 47,644 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 32,690 unchanged, 4.4 from 47,644 ratings for the 256 L, where the listing pools its variants and reads 47,634. Flipkart, read on 29 Dec: Rs 32,690 against an MRP of Rs 39,999 for the 2026 256 L, 4.4 from 47,634 ratings, sold on a listing that also sells the 236 L, so that count is the pair's and not this model's own. Samsung's own page gives 256 L net (203 L fridge, 53 L freezer), 55.5 cm wide by 1.63 m tall by 65.7 cm deep, 52 kg, 3 star, frost free, a digital inverter compressor with a ten-year warranty on the compressor alone, stabiliser-free operation from 100 to 300 V, and 2-in-1 smart conversion that Samsung says frees up to 88 litres of fridge space.",
-       "what": "A 256 litre frost-free double door in Refined Inox, 55.5 cm wide, with a digital inverter compressor and a freezer that converts to fridge space.",
-       "does": "It holds a week of frozen food in a 53 litre freezer and 203 litres of fresh food, defrosts itself, rides out voltage swings from 100 to 300 V without a separate stabiliser, and keeps food frozen for up to 12 hours through a power cut on the cool pack Samsung fits.",
-       "beat": "What it wins on is fitting a real Indian kitchen and a real power supply: 55.5 cm of width goes through a standard doorway and into a 60 cm gap, the compressor is the part that fails first and it carries ten years, and stabiliser-free operation to 300 V is the thing that matters on a Delhi supply. On the two numbers this branch is decided by, it draws 202 units a year and gives a 53 litre freezer. What it is not: the best fridge in the size. Samsung's own 330 litre RT34HG5A23BXHL prints 210 units a year with a 75 litre freezer, which is twenty-two more litres of freezer for eight more units a year, and that is a better fridge rather than a trade. It is not carded because no seller in India will name it at a price: Flipkart returns the model with no price, Reliance Digital and Croma list the 330 litre class only under older SKUs, and the aggregators show an MRP rather than a selling price. What it is also not good for: a family that freezes a lot, because 53 litres of freezer is small and the 88 litre conversion Samsung claims is tested on other models and stated as depending on model and use.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Every frost-free double door registered with the Bureau of Energy Efficiency between 250 and 400 litres is 3 star or below; the only 4 star in that band is LG's 261 litre direct cool, which is a manual-defrost fridge and a different job. So the star number is not a choice at this size and the branch is decided on annual units and freezer litres. Two sources. Flipkart carries the price, Rs 32,690 against an MRP of Rs 39,999, the rating of 4.4 from 47,634 and the listing itself; its specification tab prints model name RT40H30U3THL, Refined Inox, frost free, 3 star, digital inverter, toughened glass shelves, built-in stabiliser, R-600a. Samsung's own page for RT40H30U3T gives the dimensions, the net capacities, the ten-year compressor warranty, stabiliser-free range and the 2-in-1 conversion claim, and prints no customer rating at all. The rating is the weaker half of the evidence and the card says why: the same 4.4 from 47,634 sits on both the 236 L and 256 L variants of this listing, so it belongs to the pair rather than to this model, and it is quoted as the pair's. Samsung's 88 litre conversion figure is attributed to Samsung and flagged as tested on other models in its own footnote. The photograph is Samsung's own studio image of RT40H30U3THL on white, doors closed, at 2052 px, the unit as it is sold.",
-       "why": "A week of frozen food and a full fridge, defrosting itself, and it rides out Delhi's voltage swings without a stabiliser.",
-       "countLabel": "ratings",
-       "more": null
-      }
-     ],
-     "more": [
-      {
-       "name": "Samsung RT34HG5A23BXHL 330 L 3 star",
-       "why": "The better fridge on this branch's own axis: 210 units a year and a 75 litre freezer against this card's 202 and 53, and Samsung prints twin cooling and the same digital inverter. It is not carded because no seller in India names it at a price - Flipkart returns a title with no price, Amazon is unreachable from here, Reliance Digital and Croma list the 330 litre class only under older SKUs, and Smartprix shows an MRP. A better fridge with no named price is a lead, not a card."
-      }
-     ]
-    },
-    {
      "slug": "side-by-side",
      "name": "Side-by-side",
-     "gate": "Litres, star rating and an inverter compressor named, in a width that fits an Indian kitchen.",
-     "emptyHead": "Held on a photograph",
-     "empty": "The fridge is chosen: the Voltas Beko 472 L INOX side-by-side, 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Only the picture is missing, and it is one model code away. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
+     "gate": "The biggest fridge a normal kitchen takes, so the freezer litres and the build decide it.",
+     "emptyHead": "Not checked yet",
+     "empty": "The side by side branch is being read now: the biggest fridges a normal kitchen takes, judged on freezer litres, build, finish and street price. Nothing is carded until the comparison is done rather than until the first product is found."
+    },
+    {
+     "slug": "french-door",
+     "name": "French door",
+     "gate": "Two doors and wide shelves: only worth it if the kitchen has the width for it.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "A French door is the widest fridge most kitchens can take. This branch opens when a French door has been read against the side by sides it competes with, not before."
     },
     {
      "slug": "convertible",
      "name": "Convertible",
      "desc": "Can a fridge switch between fridge, freezer and both, and how much space does each mode actually give you?",
      "gate": "The conversion modes named, with what each one does to the litres.",
-     "picks": [
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "The convertible branch reopens when a convertible has been compared against the side by sides and double doors at the same money, on freezer litres, build and finish."
+    },
+    {
+     "slug": "double-door",
+     "name": "Double door",
+     "gate": "A double door at 250 to 400 litres: units a year and freezer litres are what separate them.",
+     "picks": [],
+     "more": [
       {
-       "images": [
-        "photos/p2/fridge-samsung-236-1.jpg"
-       ],
-       "image": "photos/p2/fridge-samsung-236-1.jpg",
-       "specs": [
-        {
-         "k": "Capacity",
-         "v": "236 L net: 183 L fridge, 53 L freezer"
-        },
-        {
-         "k": "Conversion",
-         "v": "Freezer to fridge, up to 88 L extra, Samsung's figure"
-        },
-        {
-         "k": "Size",
-         "v": "55.5 cm wide, 1.54 m tall, 65.7 cm deep, 51 kg"
-        },
-        {
-         "k": "Running cost",
-         "v": "200 units a year, 3 star (BEE register)"
-        },
-        {
-         "k": "Star rating",
-         "v": "3 star, frost free, digital inverter"
-        }
-       ],
-       "brand": "Samsung",
-       "name": "RT40H28U3F 236 L convertible double door, Black DOI",
-       "price": 29490,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/samsung-256-l-frost-free-double-door-3-star-refrigerator-convertible-digital-inverter-2026-model/p/itmc4d9316de59fc?pid=RFRHJFA74HFTSWAZ",
-       "rating": 4.4,
-       "ratings": 47634,
-       "ratingsNote": "on the 236 L and 256 L variants of this one listing, not this variant alone",
-       "proof": "The Bureau of Energy Efficiency register lists RT40H28U3F at 236 L, 3 star and 200 units a year. Flipkart, read on 29 Dec: the 2026 236 L variant is Rs 29,490 against an MRP of Rs 35,999, on a listing rated 4.4 from 47,634 across both its 236 L and 256 L variants, so the count is the pair's. Samsung's own page for RT40H28U3F gives 236 L net (183 L fridge, 53 L freezer), 55.5 cm wide by 1.54 m tall by 65.7 cm deep, 51 kg, 3 star, frost free, a digital inverter compressor with ten years on the compressor alone, and 2-in-1 smart conversion that turns the freezer into fridge space, which Samsung says is up to 88 litres.",
-       "what": "A 236 litre frost-free double door in black, 55.5 cm wide, whose freezer can be turned into fridge space when the season changes.",
-       "does": "It runs as a normal double door with 183 litres of fridge and 53 litres of freezer, and when you need more fresh space the freezer converts to fridge, which Samsung puts at up to 88 litres more. It is frost free, rides 100 to 300 V without a stabiliser, and the compressor carries ten years.",
-       "beat": "What it wins on is the conversion for a small flat: 236 litres is a two-person fridge, and the season you need a bigger freezer is the season you have less fresh food, so a freezer that becomes fridge space is worth more here than another shelf. It is also 55.5 cm wide and 1.54 m tall, which is the smallest double door Samsung sells at this capacity. What it is not good for: a family of four, because 236 litres net is small once the freezer is being used as a freezer; anyone who wants the conversion modes spelled out, because Samsung names one conversion - freezer to fridge - and prints no temperature range for it and no litre figure per mode beyond the 88 litre claim, which its own footnote says was tested on other models; and a colour match in a light kitchen, because this variant is black.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Two sources. Flipkart carries the price, Rs 29,490 for the 2026 236 L against an MRP of Rs 35,999, the rating of 4.4 from 47,634 and the listing; its specification tab prints the model name for the 256 L variant, RT40H30U3THL, which is how the family was identified before the maker's pages were read. Samsung's page for RT40H28U3F gives the net capacities, dimensions, weight, star rating, compressor warranty, stabiliser-free range and the conversion claim, and prints no customer rating. The rating is the pair's, not this model's: the same 4.4 from 47,634 sits on both variants of the listing, and the card says so rather than borrowing it. On the gate: Samsung names one conversion mode and no temperature range, so the gate was rewritten to ask what the maker prints - the modes, what each does to the litres, and whether a temperature range exists - rather than to demand a number no page carries. The photograph is Samsung's own studio image of RT40H28U3FHL on white, doors closed, at 2052 px.",
-       "why": "A normal double door that turns its freezer into fridge space when a party or a month of cooking needs it."
+       "name": "Samsung RT34HG5A23BXHL 330 L 3 star",
+       "why": "The better fridge on this branch's own axis: 210 units a year and a 75 litre freezer against this card's 202 and 53, and Samsung prints twin cooling and the same digital inverter. It is not carded because no seller in India names it at a price - Flipkart returns a title with no price, Amazon is unreachable from here, Reliance Digital and Croma list the 330 litre class only under older SKUs, and Smartprix shows an MRP. A better fridge with no named price is a lead, not a card."
       }
-     ]
+     ],
+     "emptyHead": "Not checked yet",
+     "empty": "The double door cards were pulled on 29 Dec: at 236 to 256 litres they were entry-level appliances answering a question this category is not asking. The branch reopens with a double door that would be the best of its kind."
+    },
+    {
+     "slug": "single-door",
+     "name": "Single door and small fridges",
+     "gate": "For a second fridge, a small flat or a rented room, not the main fridge for a family.",
+     "emptyHead": "Not checked yet",
+     "empty": "A small fridge for a second kitchen, a small flat or a rented room. The 201 litre card was pulled on 29 Dec because it was answering this question while the page was being read as a main-fridge category.",
+     "more": [
+      {
+       "name": "Samsung RR21H2H25S8 189 L 5 star",
+       "why": "Samsung's own sheet and the BEE register both print 189 litres at 115 units a year, which is twelve litres less than this card for four more units, and its freezer is smaller again. Read on Samsung India and in the register; not carded because it loses both numbers this branch is decided by."
+      }
+     ],
+     "picks": []
     }
    ],
    "blurb": "Fridges by size and door, because a kitchen has one gap and a family has a fixed number of litres to keep cold."

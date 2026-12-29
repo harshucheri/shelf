@@ -994,3 +994,34 @@ that cleared its gate on a printed suspension line while a better stroller faile
 The rule, and it applies to every branch: an absent figure is a fact about the maker's marketing, not about the product. Where a number cannot be found, the card
 says the number is missing and the pick is made on the facts that are knowable - for a fridge, freezer litres, build, compressor warranty and price. A product never
 wins because its sheet was the complete one, and a gap in the record never becomes the verdict.
+
+### The fridge cards are pulled, and the shelf standard is restated (29 Dec)
+
+Harsh saw the single-door card and was angry: "why are you introducing such cheap products please i want good lucuruious best quality fridges", then "how dare you add all these",
+and on the picture of the burgundy floral fridge, "aesthetically my house will look shit with this fridge".
+
+He is right on both counts. **Pulled on 29 Dec, off the page rather than deprioritised:**
+
+| Branch | Card pulled | Price |
+| --- | --- | --- |
+| Single door | LG GLD2156ZHSL, 201 L, 5 star | Rs 22,590 |
+| Double door | Samsung RT40H30U3T, 256 L, 3 star | Rs 32,690 |
+| Convertible | Samsung RT40H28U3F, 236 L, 3 star | Rs 29,490 |
+
+Each was a defensible card and each was the wrong product for a category a person opens to buy a good fridge. They answered a question he did not ask. The branch notes now say what
+each branch is for, and the category is ordered the way a person buying a good fridge chooses: side by side, French door, convertible, double door, and small fridges last, described
+as a second fridge for a small flat or a rented room rather than as a price bracket.
+
+**The standard, restated for the whole shelf and not just fridges.** Every branch picks the best product of its kind - the one a person who wants the best would actually buy. Nothing
+gets on for being cheap, for being popular, or for being the one whose facts were easiest to print. The companion rule matters as much as the first: where the genuinely best thing
+happens to cost little, the card says why it is the best rather than reaching for something pricier to look premium. Best quality, not highest price.
+
+**And appearance is a criterion.** A fridge is the largest object in a kitchen and it stays for a decade, so finish, colour, plain panel against printed panel, how the handles sit and
+whether it reads modern all count, in every category where the thing is looked at in a home rather than hidden in a cupboard. A plain finish in a good material beats a decorated panel
+at the same money. A product is not the best of its kind if it would ruin the room it lives in, and the card says what it looks like rather than only what it measures.
+
+Two consequences for the photographs: a real photograph of the product in place tells a reader more than a white-background render, so prefer it where one exists; and a decorated panel
+is a fact to state, not a taste to ask about.
+
+**Both halves of the figure rule now stand together:** an absent figure is not a verdict, and a present figure is not a verdict either. A spec sheet that prints everything wins
+nothing by itself, and one that prints nothing loses nothing by itself.
