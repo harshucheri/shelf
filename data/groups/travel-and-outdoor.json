@@ -267,8 +267,40 @@
     {
      "slug": "universal",
      "name": "Universal",
-     "gate": "One adapter that covers the countries you are going to, rated for the watts you will plug into it.",
+     "gate": "What it is rated to carry on the mains, and whether it earths: a travel adapter that halves the socket's capacity will not run a hair dryer.",
      "picks": [
+      {
+       "brand": "UGREEN",
+       "name": "55001 universal travel adapter, 65W GaN, with AC outlet",
+       "price": 6449,
+       "store": "Ugreen India",
+       "url": "https://www.ugreenindia.com/collections/chargers/products/ugreen-55001-universal-travel-adapter-gan-65w-with-usb-c-pd-usb-a-ac-outlet-grounded-plug-retractable-pins",
+       "image": "photos/p6/adapter-ugreen-55001-1.jpg",
+       "images": [
+        "photos/p6/adapter-ugreen-55001-1.jpg"
+       ],
+       "why": "Carries the full load an Indian socket gives, so a hair dryer or a travel iron runs off it, and it charges a laptop at full speed from the same block. Earthed, with pins that retract.",
+       "proof": "UGREEN prints a 10 A maximum AC outlet protected by a 10 A fuse, 65 W of USB charging over two USB-C and one USB-A port, a grounded plug, retractable pins and four plug types (US, EU, UK, AU). Rs 6,449 on Ugreen's Indian store, read 29 Dec 2026; the listing carried no customer rating, so the printed rating and fuse are the evidence.",
+       "specs": [
+        {
+         "k": "AC outlet",
+         "v": "10 A maximum, 10 A fuse"
+        },
+        {
+         "k": "USB",
+         "v": "65 W total, 2 x USB-C and 1 x USB-A"
+        },
+        {
+         "k": "Earth",
+         "v": "Grounded plug"
+        },
+        {
+         "k": "Plug types",
+         "v": "US, EU, UK, AU, retractable pins"
+        }
+       ],
+       "checked": "2026-12-29"
+      },
       {
        "brand": "Zebronics",
        "name": "Travmate 150 universal travel adapter, 2500 W",
@@ -404,6 +436,25 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "The same job as the 650 for less: a phone, tablet or thin laptop charges over Type-C while the AC face takes the hair dryer."
+      }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: Ugreen's and Zebronics' Indian stores, Ambrane's store, Tanotis for the Swiss Skross, the marketplaces and the specialist travel-gear listings. Three candidates print the full mains rating this branch turns on - Zebronics' 150 and 650 and UGREEN's 55001 all carry 10 A / 2,500 W with a 10 A fuse. What separates them is the earth: only the UGREEN's plug is grounded, so only it passes an earth through to a three-pin appliance. Skross, the premium name here, is rated 5 A, which is half a socket.",
+     "more": [
+      {
+       "name": "Zebronics Travmate 650, Rs 2,499",
+       "why": "prints the same 10 A / 2,500 W AC output and the same 65 W USB-C as the UGREEN, but its plug is not grounded, so a three-pin appliance loses its earth"
+      },
+      {
+       "name": "Skross Combo World to India, Rs 3,083",
+       "why": "earths properly and takes plugs from eight countries, but it is rated 5 A / 250 V, which is half an Indian socket: a hair dryer will trip it or blow its fuse"
+      },
+      {
+       "name": "Ceptics universal adapters",
+       "why": "print no mains amperage on their Indian listings, so the one number this branch turns on cannot be read"
+      },
+      {
+       "name": "Marketplace universal adapters (Tukzer and the like)",
+       "why": "print neither an amperage nor an earth, and several are two-pole only"
       }
      ]
     }
