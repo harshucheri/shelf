@@ -327,6 +327,19 @@ price they proved (more than a hundred), a shared counter claimed by two product
 contradicted itself on whether a count exists (the Milton tiffin), and two links that no longer were the product they
 named (the Havells switch, now fixed, and the SwitchBot price, corrected).
 
+### Personal care, second pass: the OC450 priced the wrong variant (29 Dec)
+
+Ten maker cards in this group were re-opened: STIM toothpaste Rs 199 and the interdental 10-brush pack Rs 230 (the
+6-brush pack is Rs 180, which is the trap the batch-1 note recorded), Minimalist's B12 moisturiser at Rs 359 for 50 g
+(the 30 g is Rs 269) and its maleic bond shampoo at Rs 198 for 100 ml, Arata's strong-hold gel Rs 449, NEESH's
+discovery set Rs 2,950.
+
+**And one card was pricing the wrong variant.** The Oracura OC450 card carried Rs 4,499 while describing a box with two
+nozzle tips. Oracura's own record has two variants: Lite with 2 tips at Rs 3,949 and Pro with 8 tips at Rs 4,499. So the
+price belonged to the Pro and the box description to the Lite, and the card was a hybrid of the two. It now prices the
+Lite it describes, at Rs 3,949, and names the Pro and its price in a variant row. That is the variant rule catching a
+card that had passed two earlier reads.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
