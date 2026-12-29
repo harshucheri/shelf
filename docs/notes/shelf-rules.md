@@ -102,3 +102,9 @@ A branch closed on a listing fact gets re-opened on a schedule, and the note say
 - "No listing carries a product photograph", "the listing disagrees with itself on price", "the listing stopped being that product" are facts about a listing. Listings change - a maker re-shoots a pack, a marketplace re-prices, a chip gets fixed. Those are re-checked on the next price-watch pass rather than left closed forever.
 Otherwise tonight's honest close becomes next year's stale shelf.
 Order photo-held work by whether the maker route needs a browser: maker pages that serve their own images run now; ones only reachable through a JS-rendered stockist wait for a lease.
+
+## A thin listing is not an empty market (29 Dec, from Havells and Plantex)
+A branch that looks empty because the listings are thin may be a fact about the market rather than a gap in the search, and the maker's own catalogue is what tells you which. Havells' Moderna Plus had no usable retailer frame and a clean studio shot on its own product page; Plantex's own store sells step ladders with hand rails and nothing with a standing platform and guard rail, which turned a marketplace gap into a market fact. Both were answered without a browser.
+
+## Absent is not empty, in the renderer too (29 Dec, parent)
+A renderer that prints "Nothing worth a card yet" when a branch has no heading is worse than one that prints nothing, because it manufactures a plausible sentence that reads as a considered judgement. A branch with no emptyHead was never judged. The fallback is now the neutral true string "Not built yet", and a branch without a heading fails the shape sweep before it can be published.

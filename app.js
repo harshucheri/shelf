@@ -202,7 +202,7 @@
         return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
           <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
           ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
-          ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Nothing worth a card yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
+          ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Not built yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
         </article>`;
       }
       const cards = listPicks(b).map((p, k) => {
