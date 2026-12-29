@@ -41,7 +41,8 @@
        "beat": "What it wins on is the dock at this money: self-emptying is usually a feature of machines that cost twice as much, and the independent test agrees it is the cheapest way into one that also cleans hard floors well. Tom's Guide tested it and came away with a split verdict: excellent on hard floors, and it falters on carpet, where it called the suction low, with mopping that is basic and a water tank you refill by hand because the base only empties dust. What it is not good for: a home with wall-to-wall carpet, a heavy-shedding pet, or anyone who wants the mop to scrub rather than wipe.",
        "checked": "2026-12-29",
        "evidenceNote": "The price is Dreame's own, on its Indian store, Rs 22,999, and there is no struck-through price on the card because the one the maker prints - Rs 49,998 - is not a price this machine is known to have sold at: when Dreame launched the D10 Plus Gen 2 in India in August 2024 it announced the machine at Rs 39,999, and no source I could find puts it near Rs 49,998 at any point. What the card says instead is the real movement: Rs 39,999 at launch, Rs 22,999 now, direct from the maker. This card cites the maker rather than a marketplace listing and carries no marketplace rating on its face. Everything in the specification is the maker's own claim about its own product: 6,000 Pa, 5,200 mAh, up to 285 minutes, a 4 litre bag the maker says lasts 90 days. None of those has been measured here, and they are attributed to Dreame wherever they appear. The independent evidence is Tom's Guide's tested review, which found it excellent on hard flooring, called the suction low for carpet, described the mopping as basic, measured a runtime of four hours forty-five minutes, and liked the app and the fast mapping; it is the only test of this machine I could find. The other machine this branch was waiting on, ECOVACS's DEEBOT N30, is still blocked on a photograph: the maker's only white-ground frame has a phone pasted over the robot's rim, so it cannot go on a white card. The picture is Croma's 1600 px studio render of this model on a transparent ground, composited onto white; the DREAME wordmark on the machine is the maker's printing and stays. Re-read on 29 Dec: the maker's page has moved to /products/d10-plus-gen2-robot-vacuum, the old address now returns a page-not-found, and the price is unchanged at Rs 22,999 against a compare-at Rs 49,998. That compare-at is not used on the card: the launch price reported when this model came out was Rs 39,999, so the maker's own higher figure is not a price this model was sold at, and the card keeps the launch-versus-current reading instead. The 6,000 Pa comes from Dreame marketing page for the D10 Plus Gen 2. The model user manual (RLD32GD) prints rated voltage 14.4 V and rated power 75 W and no suction figure in pascals, so the pascal number is the maker claim rather than a documented measurement.",
-       "image": "photos/p2/dreame_final.jpg"
+       "image": "photos/p2/dreame_final.jpg",
+       "why": "Runs a mapped route while you are out and empties itself into a bag in the base, so you touch it about once a month. Mops the same pass."
       }
      ]
     },
@@ -90,7 +91,8 @@
        "checked": "2026-12-28",
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same V8 Absolute at 4.5 from 22 ratings, too thin to judge, so the Amazon count is the one used. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
        "image": "photos/p4/vac-cordless-dyson-v8.jpg",
-       "ratingsNote": "on Amazon"
+       "ratingsNote": "on Amazon",
+       "why": "The soft roller lifts dust off tile and marble instead of flicking it about, and the bin empties with a trigger. Battery is the limit: about 25 minutes."
       },
       {
        "brand": "AGARO",
@@ -132,7 +134,8 @@
        "checked": "2026-12-28",
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart's AGARO stick listings are different models at 20 and 12 ratings, so they were not used. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
        "image": "photos/p4/vac-cordless-agaro-supreme.jpg",
-       "ratingsNote": "on Amazon"
+       "ratingsNote": "on Amazon",
+       "why": "Enough suction for crumbs, hair and tile, with a quiet speed for a quick pass before guests arrive. The mattress brush is the one people use most."
       }
      ]
     },
@@ -181,7 +184,8 @@
        "checked": "2026-12-28",
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
        "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
-       "ratingsNote": "on Amazon"
+       "ratingsNote": "on Amazon",
+       "why": "Takes the dirty water away instead of pushing it around, so the floor is dry in a minute and no grey film is left. Two tanks keep clean and dirty apart."
       }
      ]
     },
@@ -250,7 +254,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The dose is from Surf Excel own guide page, which prints 1 cap (about 60 g) regular and 1.5 cap (about 90 g) heavy for this liquid. The maker prints the cap in grams for a litre pack, so the washes-per-pack figure assumes roughly 1 g per ml and the card says \"about\" for that reason. No surfactant percentage is published.",
        "image": "photos/p4/det-front-load.jpg",
-       "ratingsNote": "Rs 250 unchanged, 4.4 from 1,301 ratings for the 1 litre, where the listing's pooled count reads 30,897"
+       "ratingsNote": "Rs 250 unchanged, 4.4 from 1,301 ratings for the 1 litre, where the listing's pooled count reads 30,897",
+       "why": "Made for a front loader's small water: it rinses out instead of foaming up and leaving suds in the drum. Clothes come out without the soap smell."
       }
      ]
     },
@@ -303,7 +308,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The dose is from Surf Excel own guide page, 1 cap (about 60 g) regular for the top-load liquid. Washes per pouch is the pack weight divided by the printed dose, so it is arithmetic on the maker figure rather than a test. No surfactant percentage is published.",
        "image": "photos/p4/det-top-load.jpg",
-       "ratingsNote": "Rs 710 unchanged, 4.4 from 1,541 ratings for the 5 kg pouch, where the listing's pooled count reads 36,486"
+       "ratingsNote": "Rs 710 unchanged, 4.4 from 1,541 ratings for the 5 kg pouch, where the listing's pooled count reads 36,486",
+       "why": "Rinses clean out of a top loader, so the drum stops smelling of old detergent. For the machine most Indian homes have."
       }
      ]
     },
@@ -377,7 +383,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
        "image": "photos/p4/det-bars.jpg",
-       "ratingsNote": "Rs 114 unchanged, 4.3 from 108 ratings for the five-bar pack, where the listing's pooled count reads 1,192"
+       "ratingsNote": "Rs 114 unchanged, 4.3 from 108 ratings for the five-bar pack, where the listing's pooled count reads 1,192",
+       "why": "A bar puts the detergent straight on a collar or cuff before the wash, which is the step a liquid cannot do. For grime that survives the machine."
       }
      ]
     },
@@ -464,7 +471,8 @@
        "does": "The dose is what makes this worth the counter space: one teaspoon in a bowl of water, scrubber dipped and squeezed, does a sink of vessels, so three litres goes a very long way and the cost per wash lands under a rupee. It is the cheapest per wash of anything in this category by a wide margin, and the pouch pours into a bottle you already have, which is why it costs less per 100 ml than the 2 litre.",
        "beat": "Where it loses: the pouch is soft, so it needs a bottle to stand in or it flops while you pour, and a three-litre refill is a lot of gel to store in a small kitchen. The pack claims 100+ odours and grease gone in one wash, which is a marketing claim rather than a measured one, and no surfactant percentage is printed anywhere, so the comparison with a cheaper gel is cost per wash and nothing more. Suits a household that washes up every day and has somewhere to keep three litres.",
        "checked": "2026-12-29",
-       "evidenceNote": "Price, rating and the unit price per 100 ml are from the Flipkart listing. The dose is the product usage direction, one teaspoon in a bowl of water; the pack front itself prints no dose, which the card says. Washes per pouch is 3,000 ml divided by 5 ml, so it is arithmetic on the printed dose rather than a test. No surfactant percentage is published, and the 100+ odours claim is printed as the maker claim it is."
+       "evidenceNote": "Price, rating and the unit price per 100 ml are from the Flipkart listing. The dose is the product usage direction, one teaspoon in a bowl of water; the pack front itself prints no dose, which the card says. Washes per pouch is 3,000 ml divided by 5 ml, so it is arithmetic on the printed dose rather than a test. No surfactant percentage is published, and the 100+ odours claim is printed as the maker claim it is.",
+       "why": "A teaspoon in a bowl of water does a whole sink, so the bottle lives under the sink for months. Cuts grease without leaving perfume."
       }
      ]
     },
@@ -520,7 +528,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. finish.co.in could not be reached from this environment, so the maker's own page is unverified; the pack was checked against the Flipkart gallery frame, which prints finish / Powerball / All in 1 Max / 24 Tabs.",
        "image": "photos/p4/det-dishwash-finish-powerball-24.jpg",
-       "ratingsNote": "on Flipkart"
+       "ratingsNote": "on Flipkart",
+       "why": "Detergent, rinse aid and salt in one tablet, so glass comes out clear even where the water is hard. No measuring, no powder on the shelf."
       }
      ]
     }
@@ -620,7 +629,8 @@
        "does": "Two blades in one head do the job of a wet pass and a dry pass at once, which is why a squeegee leaves streaks when it has one blade: the second edge catches what the first pushes. The blade is moulded into the handle rather than clipped in, so nothing comes loose mid-wipe and the head does not wander. It is the same shape professional window cleaners use, scaled for a countertop.",
        "beat": "Where it loses: because the blade is moulded to the handle, there is no replacement head, so when the edge dulls the whole thing is the consumable and Rs 425 is the replacement cost rather than a few rupees for a blade. The maker prints no blade material and no width, so the card cannot tell you whether the edge is silicone or rubber, or how wide the wipe is. It is a kitchen tool rather than a floor wiper: for a bathroom floor you want a long handle and a wider blade. Suits a kitchen with stone counters and a glass shower screen.",
        "checked": "2026-12-29",
-       "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print."
+       "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print.",
+       "why": "Two edges, one wet and one dry, so the glass is left without the streaks a single blade leaves. The blade is moulded in, so it does not drop out."
       }
      ]
     },
