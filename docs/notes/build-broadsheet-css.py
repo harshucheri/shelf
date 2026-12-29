@@ -90,7 +90,7 @@ body.bs .view { padding: 0; }
    canopy off. The intent in the brief is a plate that bleeds to both edges with
    a hairline top and bottom and never crops the product, so the ratio follows
    the file and nothing is cut, contained or padded. */
-body.bs .shot { aspect-ratio: auto; }
+body.bs .shot { aspect-ratio: auto; border-left: 1px solid var(--bs-line); border-right: 1px solid var(--bs-line); }
 body.bs .shot img { width: 100%; height: auto; object-fit: fill; }
 @media (min-width: 720px) {
   body.bs .shot { aspect-ratio: auto; max-height: none; }

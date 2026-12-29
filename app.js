@@ -15,6 +15,10 @@
     const paise = Math.round(v * 100) % 100;
     return '₹' + v.toLocaleString('en-IN', paise ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : { maximumFractionDigits: 0 });
   };
+  /* A title never breaks between a number and its unit: "22 kg" on two lines
+     reads as a mistake, and it will happen on hundreds of cards without this.
+     A non-breaking space is the fix, applied at render so the data stays plain. */
+  const nb = (x) => String(x == null ? '' : x).replace(/(\d)\s+(kg|g|cm|mm|km|ml|L|l|GB|TB|MB|kW|W|V|mAh|in|inch|ft|hours?|hrs?|years?|yrs?)\b/g, '$1\u00a0$2');
   const count = (n) => Number(n).toLocaleString('en-IN');
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -346,7 +350,7 @@
   function bsCard(p, first, more) {
     const img = (p.images && p.images[0]) || '';
     const shot = img
-      ? `<div class="shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${first ? 'eager' : 'lazy'}"></div>`
+      ? `<div class="shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(nb(p.name))}" loading="${first ? 'eager' : 'lazy'}"></div>`
       : '<p class="bs-nophoto micro">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
     const cap = p.pictureNote ? `<p class="bs-cap micro">${esc(p.pictureNote)}</p>` : '';
     const buy = p.url
@@ -356,7 +360,7 @@
       <div class="bs-plate">${shot}${cap}</div>
       <div class="body">
         <span class="cbrand">${esc(p.brand)}</span>
-        <h3 class="name">${esc(p.name)}</h3>
+        <h3 class="name">${esc(nb(p.name))}</h3>
         <div class="line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
         <p class="why">${esc(shortReason(p))}</p>
         ${buy}
@@ -427,7 +431,7 @@
       ${p.pictureNote ? `<p class="pick-card-cap">${esc(p.pictureNote)}</p>` : ''}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
-        <h1 class="p-name">${esc(p.name)}</h1>
+        <h1 class="p-name">${esc(nb(p.name))}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
         ${buyRow(p)}
       </div>
