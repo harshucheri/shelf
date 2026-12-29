@@ -555,7 +555,8 @@
      "emptyHead": "Neither the listings nor the packs print a thickness"
     }
    ],
-   "blurb": "Bins and the bags that fit them, by litres and by how the lid opens, because a bin you avoid using is worse than none."
+   "blurb": "Bins and the bags that fit them, by litres and by how the lid opens, because a bin you avoid using is worse than none. Nothing is carded in this category because the two facts a buyer needs are printed by nobody: a bin bag thickness in microns, which the packs themselves omit, and a bin pedal or sensor that survives its reviews. It fills when a pack panel prints microns beside a thousand ratings, or a bin maker prints the pedal mechanism and its rating.",
+   "desc": "Nothing is carded in this category because the two facts a buyer needs are printed by nobody: a bin bag thickness in microns, which the packs themselves omit, and a bin pedal or sensor that survives its reviews. It fills when a pack panel prints microns beside a thousand ratings, or a bin maker prints the pedal mechanism and its rating."
   },
   {
    "slug": "cleaning-tools",
