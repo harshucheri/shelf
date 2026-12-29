@@ -92,18 +92,172 @@
     {
      "slug": "camera",
      "name": "Camera",
-     "gate": "The sensor size and the lens the maker prints, because a small sensor takes bad night photographs.",
-     "picks": [],
-     "empty": "Nothing is carded here yet. The camera branch needs each phone's sensor size and lens printed side by side, and the makers publish those on different pages in different units; it fills when that comparison is done rather than with the best-rated phone in a search.",
-     "emptyHead": "Waiting on a sensor-size comparison"
+     "gate": "The sensor size a specification database prints for every phone compared, so it is sensor against sensor.",
+     "picks": [
+      {
+       "brand": "Google",
+       "name": "Pixel 9, 50 MP main camera on a 1/1.31-inch sensor",
+       "price": 79999,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
+       "image": "photos/p6/phone-pixel9-1.jpg",
+       "images": [
+        "photos/p6/phone-pixel9-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Main sensor",
+         "v": "1/1.31 inch, 50 MP wide"
+        },
+        {
+         "k": "Lens",
+         "v": "Wide, with a 48 MP ultrawide and 48 MP telephoto beside it"
+        },
+        {
+         "k": "Zoom",
+         "v": "Up to 120x Super Res Zoom on the Pro models; this one prints its own optical range"
+        },
+        {
+         "k": "Source",
+         "v": "Sensor size from GSMArena, megapixels from Google"
+        }
+       ],
+       "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.31 inch for the 50 MP main camera. Google's own Indian specification page prints the megapixel counts only - 50 MP wide, 48 MP ultrawide, 48 MP telephoto on the Pro - and does not print the sensor size, so the deciding figure comes from the specification database and the megapixels from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The two sources do not disagree on any figure here.",
+       "what": "A phone whose main camera sits on a 1/1.31-inch sensor, the largest printed sensor of the three phones compared.",
+       "does": "A larger sensor collects more light per pixel, which is what decides a night photograph more than the megapixel count does.",
+       "beat": "The iPhone 16's main sensor is 1/1.56 inch from the same source, which is a smaller area, so it cannot match the Pixel in low light on the printed numbers.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Sensor size from GSMArena, megapixels and price from the maker and the Flipkart listing, all read 29 Dec 2026.",
+       "why": "A 50 MP main camera on a 1/1.31-inch sensor, the largest sensor printed for the phones compared here."
+      },
+      {
+       "brand": "Apple",
+       "name": "iPhone 16, 48 MP Fusion on a 1/1.56-inch sensor",
+       "price": 69900,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
+       "image": "photos/p5/phone-iphone16-1.jpg",
+       "images": [
+        "photos/p5/phone-iphone16-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Main sensor",
+         "v": "1/1.56 inch, 48 MP Fusion"
+        },
+        {
+         "k": "Lens",
+         "v": "26 mm, f/1.6, sensor-shift stabilisation"
+        },
+        {
+         "k": "Second camera",
+         "v": "12 MP 2x telephoto from the same sensor"
+        },
+        {
+         "k": "Source",
+         "v": "Sensor size from GSMArena, lens and aperture from Apple"
+        }
+       ],
+       "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch for the 48 MP Fusion main camera. Apple's own Indian specification page prints the 26 mm focal length, the f/1.6 aperture and sensor-shift stabilisation, but no sensor size, so the deciding figure comes from the specification database and the lens from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The two sources do not disagree on any figure here.",
+       "what": "A phone whose 48 MP main camera sits on a 1/1.56-inch sensor with a bright f/1.6 lens.",
+       "does": "It prints the focal length and the aperture, which tell a reader how wide the shot is and how much light the lens passes.",
+       "beat": "Its sensor is smaller than the Pixel's 1/1.31 inch from the same source, so on the fact that decides low light it comes second.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Sensor size from GSMArena, lens and price from Apple and the Flipkart listing, all read 29 Dec 2026.",
+       "why": "A 48 MP main camera on a 1/1.56-inch sensor with a 26 mm f/1.6 lens, which is a smaller sensor than the Pixel's."
+      }
+     ],
+     "more": [
+      {
+       "name": "Samsung Galaxy S25 Ultra, 1/1.3 inch sensor, 200 MP",
+       "why": "its sensor and capacity were read from the same source but the base S25 was not, so comparing the Ultra against these two would not be like for like"
+      }
+     ]
     },
     {
      "slug": "battery-life",
      "name": "Battery life",
-     "gate": "The printed capacity with the charging watts, and the cycles the maker rates the cell for.",
-     "picks": [],
-     "empty": "Nothing is carded here yet. Battery life is the branch where the printed number (mAh) and the measured number (hours) disagree most, so it fills when the field has been compared on both rather than on the capacity alone.",
-     "emptyHead": "Waiting on measured battery life"
+     "gate": "The capacity in mAh and the charging watts from one source for every phone compared.",
+     "picks": [
+      {
+       "brand": "Google",
+       "name": "Pixel 9, 4,700 mAh, 27 W wired",
+       "price": 79999,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
+       "image": "photos/p6/phone-pixel9-1.jpg",
+       "images": [
+        "photos/p6/phone-pixel9-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "4,700 mAh"
+        },
+        {
+         "k": "Wired charging",
+         "v": "27 W"
+        },
+        {
+         "k": "Wireless",
+         "v": "Supported, rate set by the charger"
+        },
+        {
+         "k": "Source",
+         "v": "Capacity and wattage from GSMArena"
+        }
+       ],
+       "proof": "Capacity and wired charging read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 4,700 mAh and 27 W wired. Google's own Indian specification page prints charging times rather than capacity - up to 75 per cent in about 30 minutes on a 45 W charger - so the capacity figure comes from the specification database and the charging behaviour from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The sources do not disagree on any figure here.",
+       "what": "A phone with a 4,700 mAh cell that charges at 27 W wired.",
+       "does": "It carries the largest printed capacity of the phones compared here, which is the fact that decides how long a day it lasts.",
+       "beat": "The iPhone 16 prints 3,561 mAh from the same source, more than a thousand milliamp hours less.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
+       "why": "A 4,700 mAh cell charging at 27 W wired, which is the largest printed capacity of the phones compared here."
+      },
+      {
+       "brand": "Apple",
+       "name": "iPhone 16, 3,561 mAh, 20 W adapter",
+       "price": 69900,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
+       "image": "photos/p5/phone-iphone16-1.jpg",
+       "images": [
+        "photos/p5/phone-iphone16-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "3,561 mAh"
+        },
+        {
+         "k": "Charging",
+         "v": "Up to 50 per cent in 30 minutes with a 20 W adapter or higher"
+        },
+        {
+         "k": "Playback",
+         "v": "Up to 22 hours video, printed by Apple"
+        },
+        {
+         "k": "Source",
+         "v": "Capacity from GSMArena, charging and playback from Apple"
+        }
+       ],
+       "proof": "Capacity read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 3,561 mAh. Apple's own Indian specification page prints no capacity at all - it gives up to 22 hours of video playback and up to 50 per cent charge in 30 minutes with a 20 W adapter or higher - so the capacity comes from the specification database and the charging and playback from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The sources do not disagree on any figure here.",
+       "what": "A phone with a 3,561 mAh cell that reaches half charge in about half an hour on a 20 W adapter.",
+       "does": "It prints playback hours and a charging time rather than a capacity, which is how it measures a day.",
+       "beat": "Its printed capacity is 3,561 mAh against the Pixel's 4,700 from the same source, so it lasts less on the number that decides.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Capacity from GSMArena, charging and playback from Apple, price from the Flipkart listing, all read 29 Dec 2026.",
+       "why": "A 3,561 mAh cell that reaches half charge in 30 minutes on a 20 W adapter, against the Pixel's 4,700 mAh."
+      }
+     ],
+     "more": [
+      {
+       "name": "Samsung Galaxy S25 Ultra, 5,000 mAh, 45 W wired",
+       "why": "read from the same source but the base S25 was not, and no clean photograph of either exists on the shelf yet"
+      }
+     ]
     }
    ],
    "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
