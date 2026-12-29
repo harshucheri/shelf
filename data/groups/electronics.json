@@ -68,14 +68,14 @@
      "slug": "mid-range",
      "name": "Mid-range",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Nord CE4 lite",
      "empty": "The OnePlus Nord CE4 lite is rated 4.4 from 36,107 ratings, the Nord CE4 4.4 from 28,010, and the Nord 3 4.3 from 16,030. The CE4 lite is the one worth a card; it is waiting on a clean frame of the exact variant and a same-day price."
     },
     {
      "slug": "budget",
      "name": "Budget",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Note 14 Pro 5G",
      "empty": "The Redmi Note 14 Pro 5G is rated 4.3 from 7,084 ratings and the Note 14 5G 4.2 from 4,826. Waiting on a clean frame of the exact storage variant and a price read."
     },
     {
@@ -105,7 +105,7 @@
      "slug": "laptops-gaming",
      "name": "Gaming",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Lenovo LOQ",
      "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price."
     },
     {
@@ -192,8 +192,8 @@
      "slug": "android",
      "name": "Android",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The Wi-Fi tablet worth a card here is the Galaxy Tab A9+, 4 GB / 64 GB in Mystic Silver: 4.5 from 42,203 owners at Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing that carries the price. It is the one to buy for films, video calls and reading, and it costs Rs 12,818 less than the iPad in that branch. The card is not up for one reason only: there is no clean photograph of the silver body we can reach. Flipkart's only image is a marketing composite with a 5G badge over a Wi-Fi listing, Croma stocks the exact SKU but serves no image to a fetch, and Samsung's own gallery for the silver 64 GB model is built in JavaScript and needs a browser to read. Waiting on a clean photograph, nothing else. The maker-image route was tried on Samsung and does not work: both the product page and the buy page return a JavaScript shell with no image URLs in the markup, so the hold on a clean frame for the Tab A9+ stands, and it now has a reason recorded rather than an assumption."
+     "emptyHead": "Waiting on a clean frame of the Tab A9+, 4/64 in silver",
+     "empty": "The Wi-Fi tablet worth a card here is the Galaxy Tab A9+, 4 GB / 64 GB in Mystic Silver: 4.5 from 42,203 owners at Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing that carries the price. It is the one to buy for films, video calls and reading, and it costs Rs 12,818 less than the iPad in that branch. The card is not up for one reason only: there is no clean photograph of the silver body we can reach. Flipkart's only image is a marketing composite with a 5G badge over a Wi-Fi listing, Croma stocks the exact SKU but serves no image to a fetch, and Samsung's own gallery for the silver 64 GB model is built in JavaScript and needs a browser to read. Waiting on a clean photograph, nothing else. The maker-image route was tried on Samsung and does not work: both the product page and the buy page return a JavaScript shell with no image URLs in the markup, so the hold on a clean frame for the Tab A9+ stands, and it now has a reason recorded rather than an assumption. Samsung's own product page and buy page were both read today and each returns a JavaScript shell with no image URLs in the markup, so the maker route is closed here as well and the frame has to come from a browser session or a retailer that serves a full-size image."
     },
     {
      "slug": "with-keyboard",
@@ -426,7 +426,7 @@
      "slug": "soundbars",
      "name": "Soundbars",
      "gate": "",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Waiting on a clean frame of the Aavante 1550 Plus",
      "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price."
     }
    ],
