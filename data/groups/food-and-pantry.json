@@ -107,7 +107,8 @@
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
      "gate": "One flower, one season, in a jar that names both, so you can taste the difference between litchi and mustard.",
-     "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened."
+     "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened.",
+     "emptyHead": "Single-origin honey is rated in the dozens"
     },
     {
      "slug": "everyday-blended",
