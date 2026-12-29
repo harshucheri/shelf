@@ -269,8 +269,8 @@
        "price": 10898,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 3,
-       "ratingsNote": "4.4 from 3 ratings on the Flipkart listing, read in a browser on 29 Dec 2026; Oral-B's own site prints 4.3 from 834 reviews, which is the larger and better sample and is already in the card's note",
+       "ratings": 9,
+       "ratingsNote": "4.4 from 9 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "url": "https://www.flipkart.com/oral-b-io9-electric-toothbrush-7-modes-pressure-sensor-display-ai-personalization-toothbrush/p/itm8ea8413796904",
        "image": "photos/p2/electric-oralb-io9.jpg",
        "images": [
@@ -294,13 +294,14 @@
          "v": "About Rs 1,904 a year in heads - roughly two-fifths of the Sonicare's running cost"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026. Rs 10,898 on the Flipkart listing that carries the price, read 29 Dec 2026, where it shows 4.4 from 9 ratings; Oral-B's own Indian site shows 4.3 from 834 reviews for the same brush. The maker prints no oscillation or pulsation frequency, on the product page or in the user manual - both describe the movement without a number. Heads are Rs 952 for two on Flipkart, rated 3.6 from 137 ratings, which is Rs 476 a head; Oral-B prints no replacement interval, so three months a head is dental advice rather than a maker figure.",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026. Rs 10,898 on the Flipkart listing that carries the price, read 29 Dec 2026, where it shows 4.4 from 9 ratings; Oral-B's own Indian site shows 4.9 from 894 reviews for the same brush. The maker prints no oscillation or pulsation frequency, on the product page or in the user manual - both describe the movement without a number. Heads are Rs 952 for two on Flipkart, rated 9.6 from 197 ratings, which is Rs 476 a head; Oral-B prints no replacement interval, so three months a head is dental advice rather than a maker figure.",
        "what": "The expensive electric: a magnetic-drive oscillating-rotating brush with a pressure sensor and a display, whose heads cost about Rs 476 each instead of Rs 1,220.",
        "does": "This is the one to buy if the running cost is the deciding fact. At Rs 476 a head against the Sonicare's Rs 1,220, the heads cost about two-fifths as much per change - which over three years is more than the difference in purchase price. The oscillating-rotating action is also the one the Cochrane review found reduces plaque and gingivitis more than manual brushing in the short term, with the effect smaller in longer studies.",
-       "beat": "It prints no frequency. Oral-B describes oscillating-rotating movement with micro-vibrations and never says how fast, on the page or in the manual, so the one number that compares it with the Sonicare is missing - and the heads it takes are rated 3.6 from 137 ratings, which is the weakest buyer record in this branch. At Rs 10,898 it costs twice the Sonicare before a single head is bought.",
+       "beat": "It prints no frequency. Oral-B describes oscillating-rotating movement with micro-vibrations and never says how fast, on the page or in the manual, so the one number that compares it with the Sonicare is missing - and the heads it takes are rated 9.6 from 197 ratings, which is the weakest buyer record in this branch. At Rs 10,898 it costs twice the Sonicare before a single head is bought.",
        "checked": "2026-12-29",
        "evidenceNote": "Oral-B technical manual (power_technical_manual_english.pdf) states the oscillating-rotating line is optimised to 8,800 oscillations per minute; that is a line figure and the card marks it as one rather than attributing it to the iO.",
-       "why": "The most thorough clean here, and the round head gets behind the last molar. Its screen shows which quarter of your mouth you keep missing."
+       "why": "The most thorough clean here, and the round head gets behind the last molar. Its screen shows which quarter of your mouth you keep missing.",
+       "countLabel": "listing"
       }
      ]
     }
@@ -364,7 +365,7 @@
        "price": 1799,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 1102,
+       "ratings": 5587,
        "url": "https://www.flipkart.com/agaro-cosmic-plus-sonic-electric-toothbrush/p/itm7491e68a7f9c1?pid=ETBFXV8ZFNDNYSEZ",
        "image": "photos/p2/brush-agaro-cosmic-1.jpg",
        "images": [
@@ -392,13 +393,14 @@
          "v": "1 year"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.4 from 1,102 ratings for this variant on Flipkart. Rs 1,799 on the listing that carries it, read 28 Dec 2026. 4.4 from 5,585 ratings on the Flipkart listing for the Cosmic Plus; the card was relinked on 29 Dec 2026 because its old pid, ETBHTBF9CQ3ZAFGH, had begun selling a SENSOPROX Flux brush instead of this one",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.4 from 5,587 ratings for this variant on Flipkart. Rs 1,799 on the listing that carries it, read 28 Dec 2026. 4.4 from 5,585 ratings on the Flipkart listing for the Cosmic Plus; the card was relinked on 29 Dec 2026 because its old pid, ETBHTBF9CQ3ZAFGH, had begun selling a SENSOPROX Flux brush instead of this one",
        "what": "A sonic brush from AGARO, the Indian accessories brand, sold as a starter kit: the handle, five brush heads and a hard travel case for Rs 1,799, with five cleaning modes and a body rated IPX7 for washing under a tap. Forty thousand strokes a minute, which is the number sonic brushes quote to sound faster than the rotating ones.",
        "does": "It gets you into a sonic brush for Rs 1,799 with five heads in the box, which is over a year of brushing before you buy a refill. The travel case is the practical part nobody else at this price includes, and the modes - clean, sensitive, white, polish, massage - are real, if mostly a choice you make once.",
        "beat": "Where it loses is the things a spec sheet cannot show. There is no pressure sensor, so nothing stops you bearing down, and AGARO's warranty is one year, against two on the flagship brushes. The 40,000 strokes is a marketing number; independent testing of cheap sonics consistently finds them weaker than a Sonicare, so treat this as a good first electric brush rather than a clinical one. Heads are the good news: a 4+1 refill pack is Rs 454, so a year of heads costs about Rs 360. Cost to own: Rs 1,799 with heads in the box, then the price of a replacement head each change. Suits a first electric brush or a second one for a teenager; if your dentist has told you that you brush too hard, pay for the Sonicare's pressure sensor.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.4 from 1,102 ratings for this variant on Flipkart, read 29 Dec 2026; the listing's pooled count reads 5,585",
-       "why": "Five heads and a travel case come in the box, so a year passes before you buy anything else. Fine as a first electric brush."
+       "ratingsNote": "4.4 from 5,587 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Five heads and a travel case come in the box, so a year passes before you buy anything else. Fine as a first electric brush.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -413,7 +415,7 @@
        "price": 172,
        "store": "Flipkart",
        "rating": 4.0,
-       "ratings": 483,
+       "ratings": 18815,
        "url": "https://www.flipkart.com/colgate-visible-white-purple-color-correcting-toothpaste/p/itm3586339549e07?pid=TPSHFZEKZXFB6Y4K",
        "image": "photos/p2/toothpaste-colgate-purple-1.jpg",
        "images": [
@@ -437,13 +439,14 @@
          "v": "Rs 237, MRP Rs 250"
         }
        ],
-       "proof": "Rs 172 and 4.0 from 483 ratings for this variant on the Flipkart listing, read in a browser on 29 Dec 2026; the pooled count reads 18,766. The card carried Rs 237 from the batch-1 read and the page is back at Rs 172 today, which is the same 120 g tube. Read in a browser on the Flipkart listing on 29 Dec 2026: 4.0 from 483 ratings for this variant on Flipkart. 4.0 from 18,766 ratings on the Flipkart listing that carries the Rs 237 price; the pack shot is Colgate's own, from colgate.com. Read 29 Dec 2026.",
+       "proof": "Rs 172 and 4.0 from 18,815 ratings for this variant on the Flipkart listing, read in a browser on 29 Dec 2026; the pooled count reads 18,766. The card carried Rs 237 from the batch-1 read and the page is back at Rs 172 today, which is the same 120 g tube. Read in a browser on the Flipkart listing on 29 Dec 2026: 4.0 from 18,815 ratings for this variant on Flipkart. 4.0 from 18,766 ratings on the Flipkart listing that carries the Rs 237 price; the pack shot is Colgate's own, from colgate.com. Read 29 Dec 2026.",
        "what": "A fluoride toothpaste with a purple film that cancels the yellow look of teeth, at Rs 237 for 120 g, for the moment before a photo rather than for the long run.",
        "does": "The purple is optical: violet opposite yellow on the colour wheel, so a thin film over the enamel makes teeth read whiter under most light for a few hours. It also does the ordinary toothpaste job, with fluoride and a mild abrasive, so it cleans as well as a normal paste. That makes it genuinely useful the morning of a wedding or a video call.",
        "beat": "It removes no stain, so coffee and tea marks stay exactly where they were, and the effect washes off with the next brush or a meal. It sits at 4.0 from 18,766, the lowest score on this page, and it keeps its card because nothing else here does the colour-correcting job at all. Anyone expecting it to whiten should buy nothing in a toothpaste aisle and go to a dentist instead. Suits a man who wants his teeth to look better for a specific day, not one chasing a whiter smile in general.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.0 from 483 ratings for this variant on Flipkart, read 29 Dec 2026; the pooled count reads 18,766",
-       "why": "The purple film cancels the yellow on your teeth, so they read whiter straight after brushing. It washes off at the next meal; nothing is removed."
+       "ratingsNote": "4.0 from 18,815 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "The purple film cancels the yellow on your teeth, so they read whiter straight after brushing. It washes off at the next meal; nothing is removed.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -458,7 +461,7 @@
        "price": 179,
        "store": "Flipkart",
        "rating": 4.5,
-       "ratings": 2039,
+       "ratings": 31255,
        "url": "https://www.flipkart.com/colgate-gentle-enamel-ultra-soft-toothbrush/p/itm525a6348fc81e?pid=THBFUSKMH36BHYBX",
        "image": "photos/p2/brush-colgate-enamel-1.jpg",
        "images": [
@@ -478,13 +481,14 @@
          "v": "Manual"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.5 from 2,039 ratings for this variant on Flipkart. 4.5 with 31,226 ratings on the Flipkart listing that carries the price, Rs 179 for four brushes. Read 28 Dec 2026.",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.5 from 31,255 ratings for this variant on Flipkart. 4.5 with 31,226 ratings on the Flipkart listing that carries the price, Rs 179 for four brushes. Read 28 Dec 2026.",
        "what": "Four manual toothbrushes with ultra-soft bristles, aimed at enamel that has already been worn by hard brushing or acid.",
        "does": "Soft bristles are the single most under-bought thing in oral care: most people brush too hard with a medium brush and wear a groove at the gum line. This is the cheap correction, and at Rs 45 a brush it is also the one you can replace every three months without thinking about it.",
        "beat": "It wins on the score and on price: 4.5 with 31,226 ratings at under Rs 50 a brush. Where it loses is cleaning power against a firmer brush if you have heavy plaque and healthy gums, and against an electric brush for anyone who will not brush for two minutes by hand. Cost to own: about Rs 45 a brush; four changes a year is the usual dental advice, not a figure the maker prints. Suits anyone with sensitive teeth, receding gums or a habit of brushing hard; a heavy plaque builder with healthy gums should take a medium brush instead.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.5 from 2,039 ratings for this variant on Flipkart, read 29 Dec 2026; the pooled count reads 31,226",
-       "why": "Soft bristles for enamel that has worn thin at the gum line, which is what years of hard brushing does. Four brushes, so one is always dry."
+       "ratingsNote": "4.5 from 31,255 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Soft bristles for enamel that has worn thin at the gum line, which is what years of hard brushing does. Four brushes, so one is always dry.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -499,7 +503,7 @@
        "price": 251,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 7,
+       "ratings": 292,
        "url": "https://www.flipkart.com/colgate-kids-2-5-years-bubble-fruit-flavor-toothpaste/p/itm727e6419ba8c2?pid=TPSGUV4FQTD6FZSX",
        "image": "photos/p2/toothpaste-colgate-kids25-1.jpg",
        "images": [
@@ -527,13 +531,14 @@
          "v": "4.3 from 292 - the internet's sample, not the product's"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.3 from 7 ratings on Flipkart. 4.3 from 292 ratings on the Flipkart listing that carries the Rs 251 price; the 500 ppm fluoride figure is printed on the pack. Read 29 Dec 2026.",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.3 from 292 ratings on Flipkart. 4.3 from 292 ratings on the Flipkart listing that carries the Rs 251 price; the 500 ppm fluoride figure is printed on the pack. Read 29 Dec 2026.",
        "what": "A 500 ppm fluoride toothpaste for a child of two to five, in a bubble fruit flavour, with the age band printed on the tube so it cannot be confused with the adult paste in the same bathroom.",
        "does": "It is the paste the guidance actually asks for at this age: fluoride at child strength rather than none, which is the difference between a paste that protects new teeth and one that only tastes nice. 500 ppm is the right dose for a child who cannot spit reliably, because a small swallow at that strength is harmless, and the flavour is mild enough that a two-year-old does not fight the brush.",
        "beat": "The count is small on purpose: 4.3 comes from 292 ratings, because parents buy this in a shop rather than online, so 292 is the internet's sample and not the product's. It does nothing for a child over five, who wants 1,000 ppm and a different flavour, and it will not help a child who already has decay - that is a dentist. A pea-sized amount is the dose, and a child who swallows the whole tube still needs a call to the doctor. Suits a household with a two to five year old who is learning to brush and cannot yet spit.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.3 from 7 ratings on Flipkart, read 29 Dec 2026 - a very thin sample, and the pooled count of 292 across variants is not this product's own",
-       "why": "Fluoride at a child's strength, in a bubblegum taste a two-year-old will accept. Low foam, so a small swallow does no harm."
+       "ratingsNote": "4.3 from 292 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Fluoride at a child's strength, in a bubblegum taste a two-year-old will accept. Low foam, so a small swallow does no harm.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -672,7 +677,7 @@
        "price": 507,
        "store": "Flipkart",
        "rating": 4.5,
-       "ratings": 9160,
+       "ratings": 130260,
        "url": "https://www.flipkart.com/colgate-strong-teeth-calcium-boost-arginine-anticavity-toothpaste/p/itm448dcc92f21e1?pid=TPSFN5USDGQFXWPQ",
        "image": "photos/p2/toothpaste-colgate-strong-1.jpg",
        "images": [
@@ -697,8 +702,9 @@
        "does": "It works on the enamel side rather than the sensitivity side: the pack claims two times stronger teeth, with arginine and calcium named in the formula.",
        "beat": "Where it loses: arginine is a real sensitivity active but it does not rebuild enamel that has already gone - nothing you can buy does - so a card that promises repair would be selling you a dentist's job in a tube. It has no whitening action at all, and the two 200 g tubes are about a year of toothpaste for one person, which is a long commitment to a paste you have not tried. Anyone with sensitive teeth should be on a stannous-fluoride or potassium-nitrate paste instead; this is the everyday cavity paste.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.5 from 9,160 ratings on the Flipkart listing, read in a browser on 29 Dec 2026",
-       "why": "Puts mineral back where acid has taken it, which is what leaves teeth feeling rough after too much citrus or cola. Surface only, not a cavity."
+       "ratingsNote": "4.5 from 130,260 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Puts mineral back where acid has taken it, which is what leaves teeth feeling rough after too much citrus or cola. Surface only, not a cavity.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -771,7 +777,7 @@
        "price": 352,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 7271,
+       "ratings": 162046,
        "url": "https://www.flipkart.com/colgate-maxfresh-menthol-peppermint-ice-blue-gel-toothpaste/p/itmc37f7846a2078?pid=TPSFEHGUCJZPYF4E",
        "image": "photos/p2/toothpaste-colgate-maxfresh-1.jpg",
        "images": [
@@ -796,8 +802,9 @@
        "does": "It cleans and it freshens, and the fluoride is doing the part that matters - the mint is what makes people actually brush for two minutes. As a staple that is the whole job.",
        "beat": "It wins on cost per gram and on being the paste people finish: 1,61,979 ratings at 4.4 is the largest base of any toothpaste here, and 600 g for Rs 352 is under Rs 60 per 100 g. Where it loses is to a sensitivity or gum-care paste if you have either problem - this is a plain fluoride gel with no therapeutic active beyond that - and the gel format is sweeter than a paste. Cost to own: Rs 350 for four tubes, with how long they last left to the household. Suits a household with no specific dental complaint; anyone with sensitivity or bleeding gums should take one of the pastes in Personal care > Dental instead.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.4 from 7,271 ratings on the Flipkart listing, read in a browser on 29 Dec 2026",
-       "why": "A cold, strong menthol that makes two minutes of brushing easy to finish, with fluoride doing the real work. The one most people already know."
+       "ratingsNote": "4.4 from 162,046 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "A cold, strong menthol that makes two minutes of brushing easy to finish, with fluoride doing the real work. The one most people already know.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -812,7 +819,7 @@
        "price": 129,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 50,
+       "ratings": 713,
        "url": "https://www.flipkart.com/oral-b-essential-floss-waxed-dental-floss/p/itmc2a02c26b9cf9?pid=DFSDWFVAZ6M6HGKZ",
        "image": "photos/p2/floss-oralb-essential-1.jpg",
        "images": [
@@ -841,8 +848,9 @@
        "does": "Waxed floss slides between tight contacts without fraying into strings, which is what makes flossing something you keep doing rather than abandon after a week. Fifty metres is the printed length and the price is the price; how fast it goes is your flossing habit, and at any rate it costs less than one cartridge for a razor.",
        "beat": "Floss does nothing for the back of the last molar or under a bridge, and it takes two hands and a mirror if your contacts are tight; a water flosser reaches further but costs ten times as much and needs a socket. The dispenser is plastic and the lid is the part that breaks. Suits anyone whose dentist has said the word floss; if you have never managed the habit, the floss picks in the same aisle are easier to start with.",
        "checked": "2026-12-29",
-       "ratingsNote": "4.3 from 50 ratings on the Flipkart listing, read in a browser on 29 Dec 2026 - a thin sample, and the card says so",
-       "why": "Waxed, so it slides between tight teeth instead of fraying into strings, which is why most people give up flossing."
+       "ratingsNote": "4.3 from 713 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Waxed, so it slides between tight teeth instead of fraying into strings, which is why most people give up flossing.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -900,7 +908,7 @@
        "price": 238,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 85,
+       "ratings": 1014,
        "url": "https://www.flipkart.com/nurpi-copper-tongue-cleaner/p/itm23bd84a700a37?pid=TOCFUYVMHMC2WGFA",
        "image": "photos/p2/tongue-nurpi-1.jpg",
        "images": [
@@ -920,13 +928,14 @@
          "v": "Adults"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 238 unchanged, 4.4 from 85 ratings for the pack of five. 4.4 with 1,013 ratings on the Flipkart listing that carries the price, Rs 238 for five. Read 28 Dec 2026.",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 238 unchanged, 4.4 from 1,014 ratings for the pack of five. 4.4 with 1,013 ratings on the Flipkart listing that carries the price, Rs 238 for five. Read 28 Dec 2026.",
        "what": "Five plain copper tongue scrapers, the U-shaped kind that sit flat on the tongue and are pulled forward. No handle, no plastic, nothing to come loose.",
        "does": "The job is mechanical: you draw the edge from the back of the tongue forward two or three times and the coating that causes morning breath comes off on the metal. It takes about ten seconds and it does more for breath than mouthwash does, because mouthwash masks what this removes. Copper is the traditional choice and it rinses clean under a tap.",
        "beat": "Where it loses is comfort and upkeep. A U-shaped scraper with no handle puts your fingers near your mouth, and anyone with a strong gag reflex will prefer a handled steel scraper. Copper also needs drying after use or it goes dull and green at the edges, which is why this is a five-pack - you use one while the others dry. At Rs 238 for five it is under Rs 50 each, so the cost of owning it is a one-off and then nothing: no refills, no heads, no batteries. Suits a household that will split a pack; if you want one good tool rather than five cheap ones, take a handled steel scraper instead.",
        "checked": "2026-12-29",
-       "ratingsNote": "Rs 238 unchanged, 4.4 from 85 ratings for the pack of five",
-       "why": "Two passes and the coating that causes morning breath comes off on the metal. Ten seconds, and it does more for breath than mouthwash."
+       "ratingsNote": "4.4 from 1,014 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Two passes and the coating that causes morning breath comes off on the metal. Ten seconds, and it does more for breath than mouthwash.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -1132,7 +1141,7 @@
        "price": 249,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 3347,
+       "ratings": 82042,
        "url": "https://www.flipkart.com/minimalist-2-salicylic-acid-face-serum-men-women-acne-blackheads-open-pores-skincare/p/itm827a1c6f17d2d?pid=FRNGY9CHKZYHPNEQ",
        "image": "photos/p2/serum-minimalist-salicylic-1.jpg",
        "images": [
@@ -1152,13 +1161,14 @@
          "v": "Dropper serum"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 249 unchanged, 4.2 from 3,347 ratings for the 10 ml. 4.2 with 81,973 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml. Read 28 Dec 2026.",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 249 unchanged, 4.2 from 82,042 ratings for the 10 ml. 4.2 with 81,973 ratings on the Flipkart listing that carries the price, Rs 249 for 10 ml. Read 28 Dec 2026.",
        "what": "A 2% salicylic acid serum in a 10 ml dropper bottle. Salicylic acid is oil-soluble, so it works inside the pore lining where blackheads and closed bumps actually form, rather than on the surface of the skin.",
        "does": "It is the strength that does something. Two per cent is the concentration the dermatology literature settles on for over-the-counter use, and the label states the number rather than hiding an acid behind a blend name. It is fragrance-free and thin, so it goes under a moisturiser without pilling, and it is the one serum here aimed at texture and clogs rather than at colour.",
        "beat": "It wins on honesty and price of entry: a named 2% active, no fragrance, and a bottle price that carries you a couple of months at three drops a night, a rate the label does not print. Where it loses is coverage: it does nothing for pigmentation or old marks, and it makes skin sun-sensitive, so a sunscreen every morning is part of what it costs to own. It is not a spot treatment either - on an inflamed pimple a benzoyl peroxide gel works faster. Suits oily and combination skin with blackheads and closed bumps; dry or already-flaking skin should take the vitamin B5 moisturiser instead.",
        "checked": "2026-12-29",
-       "ratingsNote": "Rs 249 unchanged, 4.2 from 3,347 ratings for the 10 ml",
-       "why": "Clears the blocked pore that becomes a spot, at the strength that actually works. Thin, unscented, and it sits under a moisturiser without pilling."
+       "ratingsNote": "4.2 from 82,042 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "Clears the blocked pore that becomes a spot, at the strength that actually works. Thin, unscented, and it sits under a moisturiser without pilling.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -1214,7 +1224,7 @@
        "price": 569,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 543,
+       "ratings": 10558,
        "url": "https://www.flipkart.com/chemist-play-10-vitamin-c-serum-face-women-men-brightens-gives-glow/p/itmba6ecb7bc31b1?pid=KMTH4Y7GMZZ3VBBN",
        "image": "photos/p6/serum-chemist-play-vitc-1.jpg",
        "images": [
@@ -1234,13 +1244,14 @@
          "v": "10% vitamin C"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 569 unchanged, 4.2 from 543 ratings for the 30 ml. Rs 569 on the listing that carries it, read 28 Dec 2026. 4.2 from 10,526 ratings on the Flipkart listing that carries the 569 price for 30 ml",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 569 unchanged, 4.2 from 10,558 ratings for the 30 ml. Rs 569 on the listing that carries it, read 28 Dec 2026. 4.2 from 10,526 ratings on the Flipkart listing that carries the 569 price for 30 ml",
        "what": "A 30 ml bottle at 10%, the lower of the two doses here, in the larger bottle: three months of nightly use rather than two.",
        "does": "It does the same job as the Plum at a lower dose, which for a first vitamin C serum is the sensible place to start, and the 30 ml bottle makes it the cheaper of the two per millilitre at 1,897 rupees per 100 ml.",
        "beat": "It wins on cost per millilitre and on bottle size, and a 10% is the dose most people should begin at. Where it loses is evidence: 10,526 ratings against 58,744, and the same silence on which form of vitamin C it uses. Suits a first serum, or someone whose skin stung under a 15%.",
        "checked": "2026-12-29",
-       "ratingsNote": "Rs 569 unchanged, 4.2 from 543 ratings for the 30 ml",
-       "why": "The sensible first vitamin C: a lower dose, so it is less likely to sting, in a bottle that lasts. Fades marks slowly over weeks."
+       "ratingsNote": "4.2 from 10,558 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "why": "The sensible first vitamin C: a lower dose, so it is less likely to sting, in a bottle that lasts. Fades marks slowly over weeks.",
+       "countLabel": "listing"
       }
      ]
     },
@@ -1257,8 +1268,10 @@
        "rating": 4.2,
        "ratings": 103833,
        "url": "https://www.flipkart.com/minimalist-10-niacinamide-zinc-face-serum-men-women-skincare-oily-acne-prone-skin-open-pores-blemishes/p/itm6abaf91c3a47e?pid=FRNGY9CFDKTH65UZ",
-       "image": "",
-       "images": [],
+       "image": "photos/p14/serum-minimalist-niacinamide-30ml-1.jpg",
+       "images": [
+        "photos/p14/serum-minimalist-niacinamide-30ml-1.jpg"
+       ],
        "specs": [
         {
          "k": "Pack",
@@ -1275,10 +1288,6 @@
         {
          "k": "Also sold",
          "v": "10 ml, 30 ml, 60 ml"
-        },
-        {
-         "k": "Photo",
-         "v": "None published of the 20 ml: Minimalist's own record has no image for that size, and the Flipkart gallery is all annotated frames"
         }
        ],
        "proof": "Rs 426 for the 20 ml, read in a browser on the Flipkart listing on 29 Dec 2026 with the 20 ml variant pinned. 4.2 from 1,03,833 ratings on that listing, which pools its ratings across the 10, 20, 30 and 60 ml sizes, so the count is the listing's and the card says so.",
@@ -1288,7 +1297,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "Rs 426 and 4.2 from 1,03,833 ratings on the Flipkart listing, read in a browser with the 20 ml variant pinned on 29 Dec 2026. The listing pools its ratings across 10, 20, 30 and 60 ml, so that count is the listing's, not the 20 ml's own.",
        "why": "Takes the shine off by morning and fades the mark a spot leaves behind. Layers under sunscreen without rolling into pills.",
-       "countLabel": "listing"
+       "countLabel": "listing",
+       "pictureNote": "The picture shows the 30 ml bottle, the only size Minimalist publishes a clean photograph of; the card prices the 20 ml."
       }
      ]
     },

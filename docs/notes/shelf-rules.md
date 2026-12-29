@@ -347,10 +347,22 @@ Worked the same day, two picks moved on the printed fact rather than on the crow
 
 ## Photographs, and where an illustration may stand (ruling, 29 Dec 2026)
 
-A card's picture must be of the product, clean, and unannotated. Where no photograph of that model exists anywhere, a
-clean unannotated product illustration may stand, and the card says so in the same block as the specs ("Shown as: the
-maker's illustration, because no photograph of this model is published"). Anything with arrows, callouts, a watermark,
-a model silhouette or a shop badge is still rejected: those are advertisement frames, not product pictures.
+A card's picture must be of the product and unannotated. Where no photograph of that model exists anywhere, a clean
+unannotated product illustration may stand, and the card says so in the same block as the specs ("Shown as: the maker's
+illustration, because no photograph of this model is published").
+
+**Artwork printed on the pack is the product; anything added over the image is not** (clarified 29 Dec 2026). A pack
+shot that carries the maker's own banners - "Voted India's Softest Diaper", a 360-degree comfort badge, a mother and
+baby on the pack, a model on the box - is the product as it sits on a shelf, and it counts. The test is who put the mark
+there: if it is printed as part of the packaging, it stays; if it was laid over the photograph afterwards - arrows,
+callouts, a price flash, a shop badge, a watermark, a comparison table - the frame is rejected. The Pampers Premium Care
+pants frame is the worked example: every banner on it is printed on the pack, so it passed.
+
+**A sibling size may stand for a size with no clean frame** (29 Dec 2026). Where the exact size has no clean photograph
+but the same product in another size does, the sibling's picture may be used, and the card says which size is pictured
+under the picture in the same voice as the rest of the card. What must never happen is a picture that implies it is the
+size in the title, or a price and why line that reads as though it is. If no size has a clean frame, the card carries no
+picture and says so.
 
 ## A ratings count comes from the page's own sentence, never from JSON-LD (29 Dec, from Harsh)
 
