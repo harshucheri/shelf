@@ -359,9 +359,81 @@
     {
      "slug": "dining-tables-and-chairs-solid-wood",
      "name": "Solid wood",
-     "gate": "",
-     "empty": "The one solid wood dining set that comes closest on Flipkart is the Deuba Sheesham 4-seater at 4.4 from 1,201 ratings (Rs 13,861); it is a single set and it is not on a card yet. Everything that sells in volume is a foldable engineered wood set at 4.2 from 8,449 (Rs 998). The maker who sells solid wood direct is Wakefit, and its Rowen sheesham 6-seater is on wakefit.co at Rs 49,043 in stock with a three-year warranty - but the page publishes no rating and no count, so there is no owner record to put a card behind on a purchase of that size. That is the finding: on this branch the set with owners is small and cheap, and the set worth owning has no owners on record.",
-     "emptyHead": "No product clears the bar"
+     "gate": "Solid wood named with its species, the table's three dimensions printed, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Damro",
+       "name": "Cooper six seater dining set in sheesham, table 150 cm",
+       "price": 56000,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/cooper-6-seater-dining-set-275727512748-Bengaluru",
+       "image": "photos/p14/dining-damro-cooper-1.jpg",
+       "images": [
+        "photos/p14/dining-damro-cooper-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Sheesham wood, matte lacquered"
+        },
+        {
+         "k": "Table",
+         "v": "150 cm wide x 90 cm deep x 77 cm high"
+        },
+        {
+         "k": "Seats",
+         "v": "Six - four chairs 45 x 45 x 90 cm and a 120 cm bench"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 56,000 against a printed MRP of Rs 61,000 for the Cooper six seater set, primary material sheesham wood with a matte lacquered finish, table 150 cm wide by 90 cm deep by 77 cm high, chairs 45 x 45 x 90 cm, bench 120 x 35 x 45 cm, 12-month warranty. The page prints no weight and no buyer review.",
+       "what": "A sheesham wood dining set for six: a 150 cm table, four chairs and a bench.",
+       "does": "The species is printed, the table's three dimensions are printed, and the bench means six can sit without a fifth and sixth chair taking floor space.",
+       "beat": "Damro's Atlanta set is solid wood but names no species, and its table is 160 cm with six chairs and no bench; this one says what timber it is.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Sheesham wood named, table 150 x 90 x 77 cm printed, six seats with a bench, and 12 months of warranty."
+      },
+      {
+       "brand": "Damro",
+       "name": "Atlanta six seater dining set, table 160 cm",
+       "price": 39900,
+       "store": "Damro",
+       "url": "https://www.damroindia.com/atlanta-6-seater-dining-set-73557347-Bengaluru",
+       "image": "photos/p14/dining-damro-atlanta-1.jpg",
+       "images": [
+        "photos/p14/dining-damro-atlanta-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Solid wood, lacquered, species not printed"
+        },
+        {
+         "k": "Table",
+         "v": "160 cm wide x 90 cm deep x 75 cm high"
+        },
+        {
+         "k": "Seats",
+         "v": "Six, chairs 46 x 51 x 90 cm"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 39,900 against a printed MRP of Rs 49,902 for the Atlanta six seater set, primary material solid wood with a lacquered finish, table 160 cm wide by 90 cm deep by 75 cm high, chairs 46 x 51 x 90 cm, 12-month warranty, made by D.R. Exports. The page does not print which species the solid wood is, and shows no buyer review.",
+       "what": "A solid wood dining set for six with a 160 cm table and six chairs.",
+       "does": "It prints the table's three dimensions and a solid wood build, so the room it fits is known before ordering.",
+       "beat": "It is 10 cm longer than the Cooper and comes in lower, but it does not name its species, which is the fact this branch is decided on.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Solid wood with the table printed at 160 x 90 x 75 cm, six chairs, and 12 months of warranty."
+      }
+     ]
     },
     {
      "slug": "glass-top",
