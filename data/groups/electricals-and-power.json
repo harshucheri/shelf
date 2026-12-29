@@ -292,9 +292,48 @@
     {
      "slug": "modular-switches",
      "name": "Modular switches",
-     "gate": "A switch module rated 6 A or 16 A as printed, from a brand whose plates you can still buy in five years.",
-     "emptyHead": "The 6 A modules have no owners to judge",
-     "empty": "What sells as a modular switch on Flipkart is a board with the switches already fitted, 131 to 599 rupees, and the pieces come from sellers with no rating count. The branded 6 A modules are sold in packs of ten and twenty by shops that publish no rating at all, so there is nothing here to judge on owners rather than on price."
+     "gate": "A switch module that prints its rating and its contact material, from a range whose plates are still sold, because a modular switch is bought once and lived with for a decade.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/switch-havells-magnus-6a.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Rating",
+         "v": "6 A, one way"
+        },
+        {
+         "k": "Width",
+         "v": "1 module"
+        },
+        {
+         "k": "Body",
+         "v": "Flame-retardant polycarbonate"
+        },
+        {
+         "k": "Contacts",
+         "v": "Silver alloy"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "brand": "Havells",
+       "name": "Magnus 6 A one-way switch module, grey",
+       "price": 53,
+       "store": "havells.com",
+       "url": "https://havells.com/switches/modular-range/magnus-modular-range/magnus-6-a-one-way-switch-grey-acgspxg061.html",
+       "image": "photos/p3/switch-havells-magnus-6a.jpg",
+       "proof": "Rs 53 (MRP Rs 85) read on Havells' own store for the Magnus 6 A one-way switch in grey on 29 Dec 2026, in stock; the 6 A input rating, the 1-module width, the flame-retardant polycarbonate body, the silver alloy contacts and the 1-year warranty are printed in that page's technical specifications. No rating is claimed - the page says there are no reviews yet",
+       "what": "One 6 A one-way switch module, 1 module wide, in grey polycarbonate, for the light circuits in a house. It clips into a Havells Magnus plate that is bought separately.",
+       "does": "The rating is the thing: 6 A is a lighting circuit, and putting a 6 A module on a socket circuit is how a switch gets warm and dies young. Silver alloy contacts are stated, which is the difference between a switch that still clicks cleanly after ten years and one that arcs and blackens; flame-retardant polycarbonate is the body, which matters more in a wall than it sounds. And it is Havells' own Magnus range, so the plates are on every hardware shelf in the country and will still be in five years - the part of a modular switch nobody thinks about until a plate cracks and the range has been discontinued.",
+       "beat": "Where it loses: Rs 53 is the module alone and the plate, the frame and the labour are all separate, so a room's worth of switches is a project rather than a purchase. There is no review record at all - Havells' own page says none yet - so nothing here is tested by owners, and this card rests entirely on the printed rating and the range staying in production. For a socket circuit you want the 16 A version of the same module, which is a different part.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This branch was closed on \"the 6 A modules have no owners to judge\". Checked at the maker: Havells prints the rating, the material, the contacts and the warranty on its own product page, and sells the module direct at Rs 53. The branch's gate asks for a printed 6 A or 16 A rating from a brand whose plates you can still buy, which is a spec question rather than a review question - so the card is built on the spec, and the absence of reviews is stated on it rather than hidden."
+      }
+     ]
     },
     {
      "slug": "wire",
