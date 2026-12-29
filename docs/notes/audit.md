@@ -1025,3 +1025,22 @@ is a fact to state, not a taste to ask about.
 
 **Both halves of the figure rule now stand together:** an absent figure is not a verdict, and a present figure is not a verdict either. A spec sheet that prints everything wins
 nothing by itself, and one that prints nothing loses nothing by itself.
+
+### The 111-category triage: three piles (29 Dec)
+
+One question per carded branch: is this the best product of its kind, or the one that cleared the gate? The triage reads the data the shelf already holds - price against the
+category's own median, entry-level words in the name, a reason line whose decisive claim is cheapness, a rating sample under a hundred - and sorts every branch into three piles.
+It is a triage, not a verdict, and `docs/notes/pick-triage.py` reproduces it.
+
+**329 carded branches: 191 clearly right, 3 clearly wrong, 135 cannot tell.**
+
+The clearly wrong three, which the signals agree on:
+
+| Category | Branch | Pick | Price | Why it fails |
+| --- | --- | --- | --- | --- |
+| Safety gear | Gloves | Karam Frontier FT406 | Rs 34 | the reason leans on price; a fifth of the category median |
+| Oral care | Toothpaste | STIM Spark Everyday Whitening | Rs 199 | entry-level word in the name; under a quarter of the median |
+| Detergents | Bars | Tide White, value pack | Rs 114 | entry-level word, price-led reason, a third of the median |
+
+The 135 that cannot be told are the honest pile and the bigger problem: 15 categories carry a single card and 25 carry two, so there is no field for a pick to be the best of, and
+the signals have nothing to compare against. That is a research gap rather than a wrong pick, and it is where the re-decides should start after the fridges.
