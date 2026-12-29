@@ -367,3 +367,16 @@ and where no active percentage is printed the card says so in one line rather th
   biodegradable surfactants", which is a biodegradability claim, not an active content figure.
 - **Bars cannot be costed per wash:** a bar is rubbed on the fabric, so there is no dose to divide. The Tide card
   says that instead of inventing one.
+
+### Cleaning tools, 29 Dec 2026: the wiper gate rewritten to what makers print
+
+- **Gate change:** the wiper gate asked for "blade material and the width". No maker prints either: 3M's own page
+  for the Dual Blade Squeegee prints two blades, that the blade is moulded to the handle, and an ergonomic handle,
+  and nothing about material or width. So the gate now asks for a doubled blade, the maker's statement of whether
+  the head can be replaced, and a handle that does not bend. That is the durability fact, and it is printed.
+- **Carded: Scotch-Brite Dual Blade kitchen squeegee, Rs 425, 4.6 from 98 ratings.** Two blades moulded into the
+  handle, Replaceable Head: No and Adjustable Handle: No on the listing spec table. Because the blade is moulded in,
+  the whole squeegee is the consumable, so Rs 425 is the replacement cost rather than a head price, and the card
+  says so. That is the same consumable logic as the electric brush heads, applied where the head cannot be swapped.
+- Brushes, gloves and brooms stay empty: none of the sellers prints the bristle material, the glove cuff and seam,
+  or a screw-on handle, and the buyer counts sit at 4.0 to 4.1.

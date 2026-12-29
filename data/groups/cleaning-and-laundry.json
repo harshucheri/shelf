@@ -523,9 +523,55 @@
     {
      "slug": "wipers",
      "name": "Wipers",
-     "gate": "The blade material and the width, with a handle that locks.",
-     "empty": "The wiper is chosen: Scotch-Brite's bathroom wiper, 4.2 from 19,200 at Rs 399, and the double lip is what stops the water running back. Only the picture is missing: the card waits on a photograph of it above the size standard, which the maker does not publish.",
-     "emptyHead": "Waiting on a clean photograph"
+     "gate": "A doubled blade, the maker own statement of whether the head can be replaced, and a handle that does not bend - because the blade is the part that wears, and whether it can be replaced is the whole cost of owning the thing.",
+     "empty": null,
+     "emptyHead": null,
+     "desc": "A wiper is a blade on a handle, and the only questions that matter are whether the blade is doubled and whether you can replace it when it dulls. No maker in this market prints the blade material or its width, so the gate asks for what they do print: the dual blade, the replaceability, and the handle. This one has two blades moulded into the handle, which means the whole squeegee is the consumable at Rs 425 rather than a head you swap.",
+     "picks": [
+      {
+       "brand": "Scotch-Brite",
+       "name": "Dual Blade kitchen squeegee",
+       "price": 425,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 98,
+       "countLabel": "ratings",
+       "ratingsNote": "on Flipkart",
+       "url": "https://www.flipkart.com/scotch-brite-dual-blade-kit-squeegee-kitchen-wiper/p/itm654b77d53f5b3",
+       "image": "photos/p2/wiper-scotchbrite-dual.jpg",
+       "images": [
+        "photos/p2/wiper-scotchbrite-dual.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Blades",
+         "v": "Two, and 3M prints that the blade is moulded to the wiper handle"
+        },
+        {
+         "k": "Replaceable head",
+         "v": "No, printed on the listing spec table"
+        },
+        {
+         "k": "Adjustable handle",
+         "v": "No, printed on the listing spec table"
+        },
+        {
+         "k": "Blade material and width",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Consumable",
+         "v": "The whole squeegee, since the blade is moulded to the handle"
+        }
+       ],
+       "proof": "Rs 425, 4.6 from 98 ratings on the Flipkart listing, read 29 Dec 2026. 3M own page for the Dual Blade Squeegee prints two blades and states that the blade is moulded to the wiper handle; the listing spec table prints Replaceable Head: No and Adjustable Handle: No. Neither the blade material nor its width is printed anywhere on the maker page.",
+       "what": "A kitchen and bathroom squeegee with two blades set in one head, at Rs 425, for pulling water off a counter, a tile wall or a shower screen in one pass.",
+       "does": "Two blades in one head do the job of a wet pass and a dry pass at once, which is why a squeegee leaves streaks when it has one blade: the second edge catches what the first pushes. The blade is moulded into the handle rather than clipped in, so nothing comes loose mid-wipe and the head does not wander. It is the same shape professional window cleaners use, scaled for a countertop.",
+       "beat": "Where it loses: because the blade is moulded to the handle, there is no replacement head, so when the edge dulls the whole thing is the consumable and Rs 425 is the replacement cost rather than a few rupees for a blade. The maker prints no blade material and no width, so the card cannot tell you whether the edge is silicone or rubber, or how wide the wipe is. It is a kitchen tool rather than a floor wiper: for a bathroom floor you want a long handle and a wider blade. Suits a kitchen with stone counters and a glass shower screen.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print."
+      }
+     ]
     },
     {
      "slug": "gloves",
