@@ -10,7 +10,7 @@
     {
      "slug": "software-support",
      "name": "Software support",
-     "gate": "The years of updates the maker prints, because a phone is kept four years or more and the updates are what keep it safe.",
+     "gate": "The years of updates the maker prints, because a phone is kept four years or more.",
      "picks": [
       {
        "brand": "Google",
@@ -44,7 +44,7 @@
     {
      "slug": "compact",
      "name": "Compact",
-     "gate": "A phone you can reach across with one hand and keep in a jeans pocket, without giving up the camera or the updates.",
+     "gate": "A phone you can reach across with one hand and keep in a jeans pocket.",
      "picks": [
       {
        "images": [
