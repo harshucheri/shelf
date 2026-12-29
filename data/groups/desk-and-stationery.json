@@ -124,7 +124,7 @@
     {
      "slug": "laptop-stands",
      "name": "Laptop stands",
-     "gate": "Something that gets the screen to eye level without a new desk.",
+     "gate": "How far it lifts the screen, and whether it stays put at that height.",
      "picks": [
       {
        "brand": "Portronics",
@@ -161,7 +161,7 @@
        "does": "Raising the screen by 15 cm takes the neck out of the posture, and that is the whole job: eight hours a day at a laptop on a desk is eight hours of looking down. It folds flat, weighs about 700 g, so it goes in a bag and works from a cafe table as well as a desk. Aluminium does not flex under a heavy laptop the way the plastic stands at Rs 250 do.",
        "beat": "It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; at Rs 448 it costs a tenth of a chair.",
        "checked": "2026-12-29",
-       "why": "The turntable lets you swing the laptop round to show someone without lifting it, then push it aside for paper. Steel base, so it does not creep."
+       "why": "Lifts the screen 15 cm, which is the difference between looking down all day and looking straight ahead. Folds flat into a bag."
       },
       {
        "brand": "Portronics",
@@ -199,6 +199,31 @@
        "beat": "It costs Rs 324 more for a feature most people use a few times a week, and 630 ratings is a much thinner record than the K's 13,894. Steel is heavier, so it stays on the desk rather than going in a bag. Suits a shared desk or someone who shows their screen often; a solo worker with a fixed desk should take the cheaper K.",
        "checked": "2026-12-29",
        "why": "The turntable lets you swing the laptop round to show someone without lifting it, then push it aside for paper. Steel base, so it does not creep."
+      },
+      {
+       "brand": "Rain Design",
+       "name": "mStand laptop stand, single-piece aluminium",
+       "price": 9710,
+       "store": "Tanotis",
+       "url": "https://www.tanotis.com/products/rain-design-mstand-laptop-stand-black",
+       "image": "photos/p6/laptop-stand-rain-mstand-1.jpg",
+       "images": [
+        "photos/p6/laptop-stand-rain-mstand-1.jpg"
+       ],
+       "why": "One piece of aluminium that lifts the screen six inches and does not wobble when you type, and the metal pulls heat out of the laptop. Buy it once for a desk.",
+       "proof": "Rain Design prints a 6 inch (15.2 cm) raise, a 1.4 kg single-piece aluminium body with a cable outlet, and fit for laptops under 10.3 inches deep. Rs 9,710 at Tanotis, an Indian importer, read 29 Dec 2026. The listing carries no customer rating, so the maker's printed specification is the evidence here.",
+       "checked": "2026-12-29"
+      }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: Portronics' own store and its Flipkart listings, Tanotis and the other Indian importers of Rain Design, the marketplaces, and the specialist desk-gear listings. Four candidates print enough to compare - the two Portronics stands, the Twister and the mStand. The rest of the field is marketplace aluminium with no printed load rating and no printed raise, which is exactly the fact this branch turns on.",
+     "more": [
+      {
+       "name": "Portronics Twister, POR 2638",
+       "why": "prints a 10 kg load and 15.6 inch compatibility, but its height and angle are called adjustable with no range and no raise figure, so it cannot answer this branch's fact"
+      },
+      {
+       "name": "Marketplace aluminium stands (Dyazo, STRIFF and the like)",
+       "why": "print no raise and no load rating at all, so there is nothing to compare; several do not name the alloy either"
       }
      ]
     },
