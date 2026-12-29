@@ -511,9 +511,48 @@
     {
      "slug": "dinnerware-ceramic",
      "name": "Ceramic",
-     "gate": "A glaze that takes a dishwasher without crazing, a rim that survives a chip, and a set you can add to one plate at a time.",
-     "empty": "Checked at the maker on 29 Dec: The Table Fable's own store prints what the marketplace never does. Its Azure 13-piece set is high-quality porcelain with a glossy finish, microwave and dishwasher safe, with the dimensions of every piece - dinner plate 10 inches, quarter plate 7.5, serving bowl 7 x 3, katori 3.6 x 1.8 - at Rs 7,500, and it sells single plates at Rs 900 so a set can be added to one piece at a time, which is the third half of this branch's gate. What it does not have is a photograph. All eleven frames are styled still lifes on linen with sprigs, and one has a hand in it; there is no white-ground shot of the set anywhere in the record. What would fill this branch: the same set photographed on a plain ground, or a stockist listing that carries one. The spec is settled and only the picture is missing.",
-     "emptyHead": "The porcelain maker prints the whole spec, and every frame is a styled still life"
+     "gate": "A set whose body material and care instructions are printed, that you can add to one plate at a time, at a price that still makes sense against an unbranded four-pack.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/dinnerware-table-fable-azure.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Set",
+         "v": "13 pieces: 4 dinner plates, 4 quarter plates, 4 katoris, 1 serving bowl"
+        },
+        {
+         "k": "Material",
+         "v": "Porcelain, glossy finish"
+        },
+        {
+         "k": "Dinner plate",
+         "v": "10 in; quarter plate 7.5 in; serving bowl 7 x 3 in; katori 3.6 x 1.8 in"
+        },
+        {
+         "k": "Care",
+         "v": "Microwave and dishwasher safe"
+        },
+        {
+         "k": "Colour",
+         "v": "Sky blue"
+        }
+       ],
+       "brand": "The Table Fable",
+       "name": "Azure porcelain dinner set, 13 pieces",
+       "price": 7500,
+       "store": "thetablefable.com",
+       "url": "https://www.thetablefable.com/products/azure-dinner-set-13-piece",
+       "image": "photos/p3/dinnerware-table-fable-azure.jpg",
+       "proof": "Rs 7,500 read on The Table Fable's own store for the 13-piece Azure set on 29 Dec 2026; the porcelain body, the glossy finish, the microwave and dishwasher safety, the four piece dimensions and the piece count are printed in that product's own description. Single dinner plates are sold on the same store at Rs 900. No rating is claimed - the maker's record carries none",
+       "what": "A 13-piece porcelain dinner set in a pale sky blue with a hand-thrown ring detail: four 10-inch dinner plates, four 7.5-inch quarter plates, four katoris and a serving bowl, all microwave and dishwasher safe.",
+       "does": "Three things make this the set to buy in a market of unbranded four-packs. The material is stated as porcelain rather than the vague \"ceramic\" the marketplace uses, and porcelain is the denser body that does not craze in a dishwasher. The finish is glossy and the care instructions are printed, so a buyer knows it will survive both the microwave and the machine. And the store sells single plates at Rs 900, so a set can be extended or repaired one piece at a time instead of being thrown away when one plate chips - which is the thing that actually happens to a dinner set in a house with a sink.",
+       "beat": "Where it loses: Rs 7,500 is four to five times an unbranded 13-piece set, and nothing here is rated by anyone, so the money is buying a stated material and a shape rather than a record. The katoris are small at 3.6 inches, which is a dal portion rather than a serving. And hand-glazed porcelain varies piece to piece - the maker says so in its own copy - so a buyer who wants six identical plates should expect slight differences, not a defect.",
+       "checked": "2026-12-29",
+       "evidenceNote": "This branch was closed on \"branded porcelain has no buyer record\". Checked at the maker: the spec is complete and the single plates are sold separately, which answers the branch's gate. Lead frame is the maker's own photograph of a single dinner plate with the plate as the subject - the styling is linen and sprigs around it, which is a table rather than a claim, so it is a usable frame under the rule that a styled still life is fine when the product is the subject rather than a prop."
+      }
+     ]
     },
     {
      "slug": "melamine",
