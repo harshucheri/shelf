@@ -729,9 +729,53 @@
     {
      "slug": "extendable",
      "name": "Extendable",
-     "gate": "",
+     "gate": "The extension named with both seating sizes, the frame wood and a warranty term.",
      "empty": "Nothing here has earned a place yet as a dining table. The listing that comes closest is a multipurpose adjustable-height table on wheels at 4.3 from 8,254 ratings (Rs 1,764), which is not a dining table; every extendable dining set is 4.1 or below.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Bymal solid wood extendable dining table, 6 to 8 seater",
+       "price": 30337,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/bymal-solid-wood-dining-table-in-natural-finish-9771939",
+       "image": "photos/p14/dining-extendable-urbanladder-bymal-1.jpg",
+       "images": [
+        "photos/p14/dining-extendable-urbanladder-bymal-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wood",
+         "v": "Solid mango wood, natural finish"
+        },
+        {
+         "k": "Size",
+         "v": "190 cm long x 88 cm wide x 75 cm high, 40 kg"
+        },
+        {
+         "k": "Seats",
+         "v": "6, extending to 8"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Read on Urban Ladder's own store on 29 Dec 2026: Rs 30,337 against a printed MRP of Rs 62,768, solid mango wood with a solid wood top, 1.90 m long by 88 cm wide by 75 cm high, 40 kg, seating six and extending to eight, 36-month warranty with free installation. The page prints no product weight beyond the 40 kg figure and no buyer rating. The photograph is the retailer's own room shot, clean and unmarked.",
+       "what": "A solid mango wood dining table that seats six and extends to eight.",
+       "does": "It prints the wood, the full size, the weight, both seating sizes and a warranty, which is the record this branch tests for.",
+       "beat": "Wooden Street's Franco also extends six to eight with 36 months, but every frame in its gallery carries the shop's plaque on a chair back.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Retailer's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Solid mango wood, 190 x 88 x 75 cm and 40 kg printed, extends six to eight, 36 months warranty."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wooden Street Franco extendable set, Rs 69,999",
+       "why": "sheesham wood, 172.7 x 90.2 x 76.2 cm and 36 months warranty, extending six to eight with chairs included - the same facts as the carded table plus the seating - but every frame in its gallery carries the shop's plaque printed on a chair back, so it could not be shown honestly. The facts were level with the pick and the photographs were the only thing against it."
+      }
+     ]
     },
     {
      "slug": "dining-tables-and-chairs-chairs",
