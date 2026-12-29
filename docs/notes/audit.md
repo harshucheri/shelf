@@ -948,3 +948,27 @@ scrolls horizontally.
 
 The rule this leaves behind: hiding a grid item is not the same as removing its track. When a layout hides a column, the grid template has to be changed in the
 same breath, and the measurement to prove it is two numbers - the container's width and the card's.
+
+### The group page had no way up, and the shell fix is now structural (29 Dec)
+
+Harsh: "going back from here is also hard" on the group page. Two things were wrong, and only one of them was still true in the build.
+
+**The column.** The screenshot he sent was the same pre-fix collapse, from a tab that had loaded before the shell fix went out: on the current build the group page measures
+shell display block, main 1264 of a 1264 viewport, wrap 940, index rows 896 wide, wordmark visible. The layout fault was already fixed for that route; what he saw was a stale tab,
+the same as the "3 picks" count on the chimneys page.
+
+**The way back was real.** The group page had no breadcrumb at all - a category page had one, a group page had nothing above the brass rule, so the only ways out were the browser
+button or the wordmark. It now carries the same component the category page uses: "The shelf", pointing at home. One component, two levels: group goes up to the shelf, category
+goes up to its group.
+
+**The shell fix is structural rather than per route.** body.bs .shell sets display:block AND grid-template-columns:none and grid-template-rows:none, so a hidden rail cannot leave
+a track behind even if a later rule re-establishes the grid. Hiding a grid item was the fault; removing the template is the fix.
+
+**The sweep now covers route shapes, not one shape.** Home, every group page, every category page, every carded branch route, and a search result set, at 1280 and at 390, with the
+same checks: the shell is not collapsed, the wrap is full width, there is a way up where there should be one, the card count on screen equals the header count, no page scrolls
+sideways, and a product route renders its name. Result per shape, identical at both widths:
+
+Home 1 checked, 0 failed. Group 19 checked, 0 failed. Category 111 checked, 0 failed. Product (one route per carded branch) 250 checked, 0 failed. Search 1 checked, 0 failed.
+
+The harness is docs/notes/layout/sweep-by-shape.html. It reports per shape rather than as one total, so a shape that was never swept shows up as a missing line instead of hiding
+inside a good number.

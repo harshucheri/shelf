@@ -319,6 +319,7 @@
         <span class="count">${dot}${answered} of ${total}</span></a>`;
     }).join('');
     view.innerHTML = `<div class="wrap fade">
+      <a class="back" href="#/">${backArrow}The shelf</a>
       <div class="rule" aria-hidden="true"></div>
       <h1 class="group">${esc(g.name)}</h1>
       <p class="stand">One pick per branch where one answer is right. A second goes in only when it does a different job.</p>

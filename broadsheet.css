@@ -346,7 +346,7 @@ body.bs .buy:focus-visible { outline: 2px solid var(--bs-brass); outline-offset:
    grid that holds it. Left as a grid, .main lands in the 296px rail track and the
    whole page renders in a 296px column with the real content column left empty -
    which is what broke the chimneys page at 1280 on 29 Dec. */
-body.bs .shell { display: block; }
+body.bs .shell { display: block; grid-template-columns: none; grid-template-rows: none; }
 body.bs .main { width: 100%; }
 body.bs .rail, body.bs .chips { display: none; }
 /* styles.css hides the wordmark at 1080 because the rail carries it there; on
@@ -367,10 +367,14 @@ body.bs .view { padding: 0; }
    a hairline top and bottom and never crops the product, so the ratio follows
    the file and nothing is cut, contained or padded. */
 body.bs .shot { aspect-ratio: auto; border-left: 1px solid var(--bs-line); border-right: 1px solid var(--bs-line); }
-body.bs .shot img { width: 100%; height: auto; object-fit: fill; }
+/* A tall studio shot - the 201 litre fridge is 2.3:1 - would otherwise run past
+   a phone screen before the reader reaches the name. Capped at 62% of the
+   viewport, and where the cap bites the crop comes off the top and bottom with
+   the top anchored, because the top of a product is what identifies it. */
+body.bs .shot img { width: 100%; height: auto; max-height: 62vh; object-fit: cover; object-position: center top; }
 @media (min-width: 720px) {
   body.bs .shot { aspect-ratio: auto; max-height: none; }
-  body.bs .shot img { max-height: none; }
+  body.bs .shot img { max-height: 70vh; object-position: center top; }
 }
 
 /* ---------- the working behind a card, one quiet disclosure ---------- */

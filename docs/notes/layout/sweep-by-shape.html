@@ -1,0 +1,83 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>sweep by shape</title>
+<body>
+<iframe id="f" src="./index.html#/" style="width:100%;height:1000px;border:0"></iframe>
+<pre id="out">waiting</pre>
+<script>
+const f = document.getElementById('f');
+const W = new URLSearchParams(location.search).get('w');
+if (W) f.style.width = W + 'px';
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  const man = await (await fetch('./data/manifest.json')).json();
+  const groups = [], cats = [], prods = [];
+  for (const g of man.groups) {
+    const slug = g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    groups.push(slug);
+    const d = await (await fetch('./' + g.file)).json();
+    for (const c of d.categories) {
+      cats.push(c.slug);
+      for (const b of c.branches) if ((b.picks || []).length) prods.push(c.slug + '--' + b.slug);
+    }
+  }
+  const routes = [['home', '#/']]
+    .concat(groups.map((s) => ['group', '#/g/' + s]))
+    .concat(cats.map((s) => ['category', '#/c/' + s]))
+    .concat(prods.map((s) => ['product', '#/p/' + s]));
+
+  const byShape = {};
+  const failures = [];
+  const w0 = f.contentWindow;
+  for (const [shape, route] of routes) {
+    w0.location.hash = route;
+    await wait(260);
+    const d = f.contentDocument, w = f.contentWindow;
+    const main = d.querySelector('.main');
+    const wrap = d.querySelector('.wrap');
+    const back = d.querySelector('.back');
+    const meta = d.querySelector('.meta');
+    const headerN = meta ? parseInt((meta.textContent.match(/^(\d+)\s+pick/) || [])[1] || '0', 10) : null;
+    const cards = d.querySelectorAll('.pick, .pick-card').length;
+    const rows = d.querySelectorAll('.row').length;
+    const rec = {
+      shape,
+      mainW: main ? Math.round(main.getBoundingClientRect().width) : 0,
+      wrapW: wrap ? Math.round(wrap.getBoundingClientRect().width) : 0,
+      hscroll: d.documentElement.scrollWidth > w.innerWidth + 1,
+      back: !!back,
+      cards, headerN, rows
+    };
+    byShape[shape] = byShape[shape] || { checked: 0, failed: 0 };
+    byShape[shape].checked++;
+    const problems = [];
+    if (rec.hscroll) problems.push('horizontal scroll');
+    if (shape === 'group' || shape === 'category') {
+      if (rec.mainW < w.innerWidth - 1) problems.push('main is ' + rec.mainW + ' of ' + w.innerWidth);
+      if (shape === 'group' && rec.wrapW > 0 && rec.wrapW < Math.min(940, w.innerWidth) - 1) problems.push('wrap ' + rec.wrapW);
+      if (shape === 'category' && rec.wrapW > 0 && rec.wrapW < Math.min(940, w.innerWidth) - 1) problems.push('wrap ' + rec.wrapW);
+      if (!rec.back) problems.push('no way up');
+    }
+    if (shape === 'category' && rec.cards !== rec.headerN) problems.push('cards ' + rec.cards + ' vs header ' + rec.headerN);
+    if (shape === 'group' && rec.rows === 0) problems.push('no index rows');
+    if (shape === 'product' && !d.querySelector('.p-name')) problems.push('no product name');
+    if (problems.length) { byShape[shape].failed++; failures.push({ route, problems }); }
+  }
+  // search: type a term that must hit, count results
+  const q = f.contentDocument.getElementById('q');
+  const box = f.contentDocument.getElementById('qres');
+  let searchHits = 0;
+  if (q) {
+    q.value = 'fridge';
+    q.dispatchEvent(new f.contentWindow.Event('input', { bubbles: true }));
+    await wait(300);
+    searchHits = f.contentDocument.querySelectorAll('.qhit').length;
+  }
+  byShape.search = { checked: 1, failed: searchHits ? 0 : 1 };
+  if (!searchHits) failures.push({ route: '#search "fridge"', problems: ['no results'] });
+  document.getElementById('out').textContent = 'RESULT ' + JSON.stringify({
+    viewport: f.contentWindow.innerWidth,
+    byShape, failures: failures.slice(0, 25), failureCount: failures.length, searchHits
+  });
+})();
+</script>

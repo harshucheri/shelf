@@ -10,9 +10,61 @@
     {
      "slug": "single-door",
      "name": "Single door",
-     "gate": "Litres and star rating printed with the annual units, in a size that fits a 600 mm gap.",
+     "gate": "Direct cool means a manual defrost, so the pick is the most litres and freezer for the fewest units a year.",
      "emptyHead": "Held on a photograph",
-     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, HED-204DS-P in Dazzle Steel, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing. The frames that exist are all callout boards: Croma's 1600 px render of this exact model prints \"ICE FORMATION IN 60 MIN\" across the door under a red \"NEW MODEL 2023\" badge, its render of the HED-203DSP prints \"TOUGHENED Glass Shelves\" across the door instead, and Flipkart's gallery is printed boards throughout. Haier's own site and Reliance Digital did not return a usable product frame. What is wanted is the same unit, plain, on white, at least 1000 px, with the BEE sticker and the Haier wordmark left where they are."
+     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, HED-204DS-P in Dazzle Steel, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing. The frames that exist are all callout boards: Croma's 1600 px render of this exact model prints \"ICE FORMATION IN 60 MIN\" across the door under a red \"NEW MODEL 2023\" badge, its render of the HED-203DSP prints \"TOUGHENED Glass Shelves\" across the door instead, and Flipkart's gallery is printed boards throughout. Haier's own site and Reliance Digital did not return a usable product frame. What is wanted is the same unit, plain, on white, at least 1000 px, with the BEE sticker and the Haier wordmark left where they are.",
+     "more": [
+      {
+       "name": "Samsung RR21H2H25S8 189 L 5 star",
+       "why": "Samsung's own sheet and the BEE register both print 189 litres at 115 units a year, which is twelve litres less than this card for four more units, and its freezer is smaller again. Read on Samsung India and in the register; not carded because it loses both numbers this branch is decided by."
+      }
+     ],
+     "picks": [
+      {
+       "brand": "LG",
+       "name": "GLD2156ZHSL 201 L single door, 5 star",
+       "price": 22590,
+       "store": "Reliance Digital",
+       "url": "https://www.reliancedigital.in/product/lg-201-l-5-star-single-door-direct-cool-refrigerator-with-smart-inverter-compressor-base-stand-drawer-scarlet-lotus-gld2156zhsl-mm0i50-9935787",
+       "images": [
+        "photos/p2/fridge-lg-201-1.jpg"
+       ],
+       "image": "photos/p2/fridge-lg-201-1.jpg",
+       "checked": "2026-12-29",
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "201 L net: 177 L fridge, 24 L freezer"
+        },
+        {
+         "k": "Star",
+         "v": "5 star, 111 units a year (LG's sheet and the BEE register)"
+        },
+        {
+         "k": "Cooling",
+         "v": "Direct cool, manual defrost"
+        },
+        {
+         "k": "Size",
+         "v": "56.5 cm wide, 69.5 cm deep, 132.2 cm tall"
+        },
+        {
+         "k": "Compressor",
+         "v": "Smart inverter, 10-year compressor warranty, one year on the product"
+        },
+        {
+         "k": "Supply",
+         "v": "Stabiliser-free operation"
+        }
+       ],
+       "proof": "Rs 22,590 on the Reliance Digital listing that names the SKU, GLD2156ZHSL, read 29 Dec 2026, against an MRP of Rs 28,190. LG's own page for the GLD215 family prints 111 kWh a year, 5 star, a smart inverter BLDC compressor and 565 x 1322 x 695 mm; the Bureau of Energy Efficiency register lists GLD215 at 201 L, 5 star, 111 kWh a year. Croma's spec table for the same SKU gives the 177 L fridge and 24 L freezer split, manual defrost, direct cool and stabiliser-free operation.",
+       "what": "A direct-cool single door with a 24 litre freezer box and a base drawer.",
+       "does": "Keeps a week of fresh food cold on about two units a week, in the smallest floor space a fridge of this capacity comes in.",
+       "why": "The lowest draw in its size: 201 litres on 111 units a year, 5 star, and a ten-year compressor warranty for Rs 22,590.",
+       "beat": "What it wins on is the bill. 111 units a year is the lowest figure in the whole 150 to 270 litre band in the BEE register, and the nearest 5 star rival, Samsung's 189 litre RR21H2, draws 115 for twelve litres less capacity. What it costs: a 24 litre freezer holds ice trays and a few packets, not a week of food - the double door branch is the answer when the freezer matters. Direct cool means a manual defrost, so the box has to be emptied and left to melt a couple of times a year, and ice build-up costs money if it is left. Not claimed, because nobody publishes it: the noise figure in dB, and the consumption actually measured through a Delhi summer rather than on the label. Spares and service: LG runs the widest service network of the fridge brands in Delhi, the compressor is the part that fails first and it carries ten years, and the one-year product warranty is the part to weigh against the price.",
+       "evidenceNote": "Source classes. The Bureau of Energy Efficiency register, read through starlabel.in, for the star rating, capacity and annual units, which is the label's own number. The maker, LG's own product page for the GLD215 family, for the same 111 kWh a year, the 5 star grade, the smart inverter BLDC compressor and the dimensions. The Indian retailer, Reliance Digital, for the price (Rs 22,590, SKU GLD2156ZHSL, MRP Rs 28,190). A second retailer, Croma, for the capacity split (177 L fridge, 24 L freezer), manual defrost, direct cool and stabiliser-free operation, read against LG's sheet. No independent measured test of this model in India was found, so the running cost is the label's figure rather than a measured one, and the card says so."
+      }
+     ]
     },
     {
      "slug": "double-door",
