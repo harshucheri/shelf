@@ -531,7 +531,7 @@
     {
      "slug": "aa-and-aaa",
      "name": "AA and AAA",
-     "gate": "An alkaline cell rather than a zinc-carbon one, in a pack whose cost per cell you can work out.",
+     "gate": "An alkaline cell rather than a zinc-carbon one, in a pack where the cell count is printed.",
      "picks": [
       {
        "brand": "Duracell",

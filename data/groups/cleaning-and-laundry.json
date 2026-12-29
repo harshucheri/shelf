@@ -203,7 +203,7 @@
    "slug": "detergents",
    "name": "Detergents",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed dose, because the dose is what turns a shelf price into a cost per wash and that is the only comparison between a 1 litre liquid and a 5 kg pouch that means anything.",
+   "gate": "The deciding fact is the printed dose, because the dose is what decides how many washes one pack actually gives.",
    "branches": [
     {
      "slug": "front-load",
@@ -416,12 +416,12 @@
    "slug": "dishwash",
    "name": "Dishwash",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed dose for a gel or liquid and the printed tablet count for a machine, so the cost per wash or per load can be worked out instead of guessed.",
+   "gate": "The deciding fact is the printed dose for a gel and the printed tablet count for a machine, so you know how many sinks or loads a pack really does.",
    "branches": [
     {
      "slug": "gel-and-liquid",
      "name": "Gel and liquid",
-     "gate": "A gel whose dose is printed so the price becomes a cost per wash, at a strength the maker states rather than implies.",
+     "gate": "A gel whose dose is printed, so you know how many sinks a bottle does, at a strength the maker states rather than implies.",
      "empty": null,
      "emptyHead": null,
      "desc": "Dish gel is bought by the bottle and used by the teaspoon, so the only number that compares two bottles is the cost per wash. Vim prints no dose on the front of the pouch, but the product directions give one teaspoon, about 5 ml, in a bowl of water, and at that dose the 3 litre pouch is about 600 washes, which is under a rupee a wash. Flipkart also prints the unit price on the listing, Rs 14 per 100 ml for the 3 litre against Rs 18 for the 2 litre, which is the same argument in the marketplace own words.",

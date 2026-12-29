@@ -216,7 +216,7 @@
     {
      "slug": "pants",
      "name": "Pants",
-     "gate": "A pull-on that holds a night and does not leave the skin red, at a cost per change you can live with.",
+     "gate": "A pull-on that holds a night and does not leave the skin red, without leaking by morning.",
      "picks": [
       {
        "brand": "Pampers",
@@ -298,7 +298,7 @@
     {
      "slug": "bottles",
      "name": "Bottles",
-     "gate": "A bottle that feeds a newborn slowly, cleans properly and does not cost more than it needs to.",
+     "gate": "A bottle that feeds a newborn slowly, comes apart to clean properly, and does not need replacing within a year.",
      "picks": [
       {
        "brand": "LuvLap",

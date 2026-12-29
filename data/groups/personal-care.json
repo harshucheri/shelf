@@ -206,7 +206,7 @@
     {
      "slug": "electric",
      "name": "Electric toothbrushes",
-     "gate": "A brush whose cleaning action and pressure feedback are worth the heads you will keep buying.",
+     "gate": "A brush whose cleaning action and pressure feedback are worth the heads it needs every three months.",
      "desc": "For anyone who wants the best clean rather than the cheapest brush. The Cochrane review of powered versus manual brushing (CD002281, 2014, 56 trials) found oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short term, with the effect smaller in longer studies. Two brushes clear the shelf: one prints its frequency, the other is far cheaper to keep in heads. The card gives the annual head cost beside the purchase price, because that is the number nobody prints.",
      "picks": [
       {
@@ -300,7 +300,7 @@
     {
      "slug": "electric-toothbrush",
      "name": "Best electric toothbrush",
-     "gate": "A rechargeable brush whose cleaning action and pressure feedback are worth the heads you will keep buying.",
+     "gate": "A rechargeable brush whose cleaning action and pressure feedback are worth the heads it needs every three months.",
      "picks": [
       {
        "brand": "Philips",

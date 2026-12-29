@@ -244,7 +244,7 @@
     {
      "slug": "alkaline",
      "name": "Alkaline",
-     "gate": "An alkaline stage whose maker states what it adds and what it costs to replace.",
+     "gate": "An alkaline stage whose maker states what it adds and when the filter needs replacing.",
      "empty": "No alkaline purifier on either marketplace has a rating base worth reading, and none of the makers publishes what the alkaline stage adds to the water or what it does to the RO membrane's life. It stays empty until one does.",
      "emptyHead": "Not built yet"
     },
@@ -290,7 +290,7 @@
     {
      "slug": "ceiling",
      "name": "Ceiling",
-     "gate": "A fan that moves the air a room needs, on a motor that does not cost a unit an hour, with a control you can live with.",
+     "gate": "A fan that moves the air a room needs, on a motor that does not run up the bill, with a control you can live with.",
      "picks": [
       {
        "images": [
