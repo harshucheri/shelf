@@ -289,8 +289,45 @@
      "slug": "accessories",
      "name": "Accessories",
      "gate": "An accessory that solves a problem the car actually has, not one the listing invented.",
-     "emptyHead": "Microfibre cloths are the accessory that matters, and none is carded",
-     "empty": "The accessories on this shelf are mitts, brushes and cloths, most of them unbranded with no counts. The one that matters is a good microfibre drying towel, because a bad one puts the swirls in that the polish then has to take out. What would earn the place is a cloth with a stated GSM and a real record."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/cloth-wavex-400gsm.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Weight",
+         "v": "400 GSM"
+        },
+        {
+         "k": "Size",
+         "v": "40 x 40 cm"
+        },
+        {
+         "k": "Edge",
+         "v": "Edgeless, no sewn border"
+        },
+        {
+         "k": "Use",
+         "v": "Drying and buffing paintwork, glass, interiors"
+        }
+       ],
+       "brand": "Wavex",
+       "name": "Edgeless microfiber towel, 400 GSM, 40 x 40 cm",
+       "price": 299,
+       "store": "Wavex",
+       "rating": 4.2,
+       "ratings": 6,
+       "url": "https://wavex.in/products/wavex-edgeless-microfiber-towel-400gsm-40x40cm",
+       "image": "photos/p3/cloth-wavex-400gsm.jpg",
+       "proof": "Rs 299 for the 40 x 40 cm towel on Wavex's own store, read 29 Dec 2026; the page states 400 GSM plush microfiber with an edgeless design for scratch-free, streak-free cleaning, safe on paintwork, glass and interiors, and prints 4.17 from 6 reviews, shown here to one decimal",
+       "what": "A 40 by 40 cm plush microfiber towel at 400 GSM with no sewn border, the weight and the edge that decide whether a towel dries a car or scratches it.",
+       "does": "It lifts water off paint in one pass and holds it, so you dry a panel with one stroke instead of rubbing the same spot, and the edgeless construction means there is no stitched hem to drag a line through the clear coat. At 400 GSM it is dense enough to buff polish off without pressure, which is where swirl marks come from.",
+       "beat": "Where it loses: one 40 cm towel is a small drying cloth, so a full car wants two or three, and at Rs 299 each that is not cheap against a pack of ten thin cloths at the same money. It also has to be washed without fabric softener, which clogs the fibers, or it stops absorbing. Six reviews is not a sample: the score is a hint, not a verdict. Suits someone who washes their own car and has already seen what a cheap cloth does to a black bonnet.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Wavex prints a per-product rating on its own store - 4.17 from 6 here, and different figures on its other cloths - so it passes the shop test, but six reviews is too small a sample to call a verdict and the card says so. The lead frame is the maker's white-ground shot of the folded towel; the gloved-hand shot on the sibling cloth page was refused."
+      }
+     ]
     }
    ],
    "blurb": "Cleaning and polish that does not dull the paint."
