@@ -294,6 +294,40 @@
        "checked": "2026-12-28",
        "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Flipkart's listing for the same SoftTouch pillow shows 4.3 from 3,220 ratings, but that total is shared across two size listings on the same page, so it is not this variant's own count either; the maker's figure is labelled rather than swapped for a number that would look more independent than it is.",
        "ratingsNote": "on SleepyCat's own store, which prints 4.75 from 1,829 reviews and is shown here to one decimal"
+      },
+      {
+       "images": [
+        "photos/p3/pillow-cooltec.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "Gel-infused memory foam"
+        },
+        {
+         "k": "Size",
+         "v": "Standard, 25 x 16 in, 4 in high"
+        },
+        {
+         "k": "Cover",
+         "v": "CoolTEC knit, machine washable"
+        }
+       ],
+       "brand": "SleepyCat",
+       "name": "CoolTEC Memory Foam Pillow, Standard 25 x 16 in",
+       "price": 2299,
+       "store": "SleepyCat",
+       "rating": 4.7,
+       "ratings": 193,
+       "url": "https://sleepycat.in/products/memory-foam-cooling-pillow",
+       "image": "photos/p3/pillow-cooltec.jpg",
+       "proof": "Rs 2,299 for the Standard 25 x 16 in, one-pillow variant on SleepyCat's own store, read 29 Dec 2026; 4.73 from 193 reviews on that same store page",
+       "what": "One standard-size memory foam pillow, 25 by 16 inches and 4 inches high, under a knitted cover made to pull heat off the surface.",
+       "does": "It holds a level neck like any memory foam pillow, with a cover that SleepyCat rates 4 degrees cooler than its plain knit, which is the part that matters in a Delhi summer without air conditioning on all night.",
+       "beat": "The foam is perforated and the cover wicks, so the pillow does not turn into a warm patch by 3 am. The 4 inch loft suits side sleepers; back sleepers who want it lower want the same maker's Slim.",
+       "checked": "2026-12-29",
+       "evidenceNote": "SleepyCat prints 4.73 from 193 reviews on its own product page; that is the store's own score, not a marketplace count, and the card shows it to one decimal. No Flipkart listing for this exact CoolTEC standard pillow was checked, so no independent count is claimed.",
+       "ratingsNote": "on SleepyCat's own store, which prints 4.73 from 193 reviews and is shown here to one decimal"
       }
      ]
     },
