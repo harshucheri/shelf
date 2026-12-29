@@ -186,6 +186,28 @@ tolerance, no band maker prints resistance in kilograms, no roller maker prints 
 carded and the rest are closed on that fact rather than on a bad product. This is the group where the shelf is
 thinnest for a real reason, and it should be said that way rather than left for a reader to discover.
 
+## Batch 6: health and wellness (21 cards) - gates set, first maker sweep
+
+Gates: the printed active with its dose per serving for supplements; the active with its percentage and pack size for
+first aid; the active with its percentage for pain relief; the printed accuracy claim with its validation for home
+diagnostics.
+
+The maker sweep found the pattern this group lives on. Twenty of the twenty-one cards rest on a marketplace, and where
+the maker has a page at all the sample is far smaller than the listing's:
+- **Omron HEM-7124**: omronhealthcare-ap.com prints a Rs 2,166 recommended retail price and 4.9 from 323 reviews of
+  its own, against Flipkart's Rs 1,670 and 4.3 from 67,625. The card keeps the larger count and now records the
+  maker's beside it; they are different groups of buyers and the card says so.
+- **MuscleBlaze MB-Vite**: the maker's own page sells the 60-tablet pack at Rs 579 against an MRP of Rs 649, with
+  1,068 customer ratings. The card is the 30-tablet pack at Rs 359 from Flipkart, and no 30-tablet record exists on
+  the maker's store, so the two cannot be compared like for like until the 30-tablet SKU is found there.
+- **Dettol**: dettol.co.in sells the 1 litre original, and the card is the 1.3 litre pack. No price is printed on the
+  maker's page for the size the card names.
+- **Tynor**: tynor.com carries only the Australian and Philippine stores for the A05 belt, no Indian store page.
+
+What this group needs next is not more listing reads but the pack facts: EPA and DHA, IU, CFU, active percentages and
+accuracy claims are printed on the pack by the manufacturer, and a maker page carries them where a listing often does
+not. Health and wellness is where the maker-first sweep pays most and it is not finished.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
