@@ -936,9 +936,63 @@
     {
      "slug": "height-adjustable",
      "name": "Height-adjustable",
-     "gate": "",
+     "gate": "The height range, the load it lifts, the drive - electric or gas - and a warranty term.",
      "empty": "Nothing here has earned a place yet as a standing desk. What sells is a multipurpose adjustable table at 4.1 from 24,711 ratings; the 4.3 from 8,254 is a wheeled utility table, not a desk you stand at.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Green Soul",
+       "name": "Imperium electric height adjustable desk",
+       "price": 15990,
+       "store": "Green Soul",
+       "url": "https://www.greensoul.online/products/green-soul-imperium-electric-height-adjustable-table",
+       "image": "photos/p14/desk-height-greensoul-imperium-1.jpg",
+       "images": [
+        "photos/p14/desk-height-greensoul-imperium-1.jpg"
+       ],
+       "rating": 4.4,
+       "ratings": 48,
+       "specs": [
+        {
+         "k": "Height",
+         "v": "72 to 117 cm, electric"
+        },
+        {
+         "k": "Lifts",
+         "v": "60 kg"
+        },
+        {
+         "k": "Controls",
+         "v": "Digital panel, 3 memory presets"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years, 1 year on the motor"
+        }
+       ],
+       "proof": "Read on Green Soul's own store on 29 Dec 2026: Rs 15,990 for the Imperium electric desk, height adjustable from 72 to 117 cm on a digital panel with three memory presets, a 60 kg load capacity, and a 3-year warranty with one year on the motor. The listing carries 48 reviews. The page prints no desk top dimensions in the copy read. The photograph is the maker's own product frame, clean and unmarked.",
+       "what": "An electric sit-stand desk that moves between 72 and 117 cm at the touch of a memory button.",
+       "does": "It prints the full height range, the load it lifts, how it is driven and what the warranty covers, which is the whole of what this branch tests.",
+       "beat": "Featherlite's Motion 2 gives 720 to 1,210 mm and a 40 kg load with no warranty term printed; its gas-lift tables lift 8 kg, which is not a desk that carries a monitor.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "72 to 117 cm electric, a 60 kg lift and 3 years warranty with a year on the motor."
+      }
+     ],
+     "more": [
+      {
+       "name": "Wakefit Notiq electric desk, Rs 18,000",
+       "why": "the better record in the field - 70 to 120 cm, an 80 kg load, and 5 years on the frame with 2 on the electrics - but the desk is sold on Amazon only, Amazon is not reachable from here, and Wakefit's own site does not list it, so no photograph of it could be read. The facts were the best and the photograph was the only thing against it."
+      },
+      {
+       "name": "Featherlite Motion 2 height adjustable table, Rs 35,999",
+       "why": "an electric table moving 720 to 1,210 mm with a 40 kg load printed, but the page carries no warranty term at all."
+      },
+      {
+       "name": "Featherlite Rise and Elevate tables, from Rs 15,859",
+       "why": "gas-lift tables that lift 8 kg - fine for a laptop riser, not for a desk that has to carry a monitor and a machine."
+      }
+     ]
     }
    ],
    "blurb": "Desks by the height a chair expects and the depth a screen needs, because a desk at the wrong height is a back complaint in six months."
