@@ -400,8 +400,50 @@
      "slug": "site-helmets",
      "name": "Site helmets",
      "gate": "",
-     "emptyHead": "Nothing certified on a card yet",
-     "empty": "Industrial helmets are a different product from a riding helmet and the two are not interchangeable: this branch is IS 2925 and EN 397, protection from a falling object on a site, and it is not legal headgear on a motorcycle. The maker to read first is Karam, which sells through its own store and names its standards on its own product pages; a reseller page states EN 397 and IS 2925 for the PN561 and PN581, and that is a lead until it is confirmed on karam.in. A certified helmet from a maker's store usually carries no rating at all, so the card will lead with the standard and say the count is absent rather than treating that as a fault."
+     "picks": [
+      {
+       "images": [
+        "photos/p6/helmet-karam-pn581-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Standard",
+         "v": "EN 397:2012+A1:2012 and IS 2925:1984"
+        },
+        {
+         "k": "Shell",
+         "v": "Polypropylene co-polymer, quadro corrugated"
+        },
+        {
+         "k": "Cradle",
+         "v": "Textile, breathable"
+        },
+        {
+         "k": "Adjustment",
+         "v": "Ratchet"
+        },
+        {
+         "k": "Chin strap",
+         "v": "Adjustable Y-type"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        }
+       ],
+       "brand": "Karam",
+       "name": "PN 581(T) Safety Helmet",
+       "price": 511,
+       "store": "Karam Online",
+       "url": "https://www.karam.in/product/safety-helmet-protective-peak-ratchet-type-adjustment-and-textile-cradle",
+       "image": "photos/p6/helmet-karam-pn581-1.jpg",
+       "proof": "The standard is the whole evidence here, because there is no owner record at all. Karam's own product page for the PN 581(T) states certification to EN 397:2012+A1:2012 and IS 2925:1984, a polypropylene co-polymer shell with quadro corrugation, a breathable textile cradle, ratchet adjustment, an adjustable Y-type chin strap and a one-year warranty. Karam's own store sells it at Rs 511 including tax. Its review block reads \"be the first to review this product\", so the count is not small, it is absent, and the card says so rather than treating that as a fault in the helmet. On the licence: unlike Studds, which publishes plant ISI licence numbers on its site, Karam's page prints no licence number for this helmet, so the only place to check the licence is the marking on the helmet or its label. Frame is Karam's own white-ground product photograph.",
+       "what": "An industrial safety helmet from Karam certified to IS 2925:1984 and EN 397:2012+A1:2012, with a polypropylene co-polymer shell, a textile cradle, ratchet adjustment and an adjustable Y-type chin strap, at Rs 511 direct from the maker.",
+       "does": "This is the helmet for a site, not for a motorcycle: IS 2925 is the Indian standard for industrial head protection and EN 397 is the European one, and the maker names both on its own page, which is the only thing in this branch that can be checked against something other than a review. The shell is polypropylene co-polymer with quadro corrugation, the ribs that give it stiffness without weight, and the clearance under them is what absorbs an impact rather than passing it to your skull. The textile cradle is breathable, which matters over a shift in Indian heat, the ratchet adjusts to the head rather than the head to it, and the chin strap is the Y-type that keeps the helmet on when you look up.",
+       "beat": "Where it loses: nobody has reviewed it. Karam's own store says be the first, so there is no record of how the ratchet holds after a year or whether the cradle sags, and on a safety product that absence is worth saying out loud rather than papering over with a spec sheet. The maker prints no licence number on the page either, so the only way to confirm this helmet is licensed rather than merely compliant on paper is the marking on the helmet itself, which is a check the buyer has to make in their hand. A polypropylene shell also has a service life, and the page does not state one, so treat it as replaceable rather than permanent - sunlight and solvent exposure are what end these helmets. Cost to own is a replacement every few years. It suits anyone buying a helmet for a site, a workshop or a home build where a certified shell matters more than a brand name.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "safety-gear-gloves",
