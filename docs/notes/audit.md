@@ -1074,3 +1074,18 @@ Three cards were rewritten to it:
 - **Gloves, Ansell HyFlex 11-840** (Rs 480, Sarvam Safety, replacing the Karam FT406 at Rs 34 which printed no EN 388 code at all). The glove is the one branch where the
   number and the product are the same thing: an EN 388 code is a measured result of what the glove did to an abrasive, a blade, a tear and a point, so 4131 is the product
   rather than a claim about it. The card says that, because it is the exception that proves the rule.
+
+### The night's standing orders (29 Dec, 23:15)
+
+Harsh: "yes keep working throuh night please put best of bthe best products on shelf", then "never compromse on anything".
+
+Three things follow, and they govern every run until he says otherwise:
+
+1. **Work through the night and card as you go.** Cards no longer wait for his review. What does not change is the bar: only what is genuinely the best of its kind, and
+   nothing that would make him ask why it is on the page. He has told us to stop waiting, not to lower the standard.
+2. **The test for every card: would it need a caveat to survive him looking at it?** If yes, it is not ready. An empty branch with a line saying what it is waiting for beats a
+   filled branch that has to be explained away.
+3. **The morning report is not a count.** It says what went up, what is still empty and why, and the branches where the field was not good enough to pick from.
+
+Order of work: fridges as the demonstration, then the three replacements (done: Curaprox, BubbleNut, Ansell), then bags and purses as a new premium category
+(`docs/notes/bags-premium.md`), then the categories where the pick is weakest, then the forty thin ones in `docs/notes/thin-categories.md`.
