@@ -901,9 +901,13 @@
         {
          "k": "Warranty",
          "v": "Not printed by the maker"
+        },
+        {
+         "k": "Closure",
+         "v": "Secure top zipper with a brass puller, per the maker"
         }
        ],
-       "proof": "Read on Carmanyaa's own store on 29 Dec 2026: Rs 8,699 for Solar Rust, vegetable-tanned full-grain leather left unsealed so it patinas, solid brass fittings, cotton lining, 40 cm at the top and 30 cm at the base x 28 cm high x 15 cm deep, 24 cm handle drop. The store prints no warranty term for this bag, and no buyer rating.",
+       "proof": "Read on Carmanyaa's own store on 29 Dec 2026: Rs 8,699 for Solar Rust, vegetable-tanned full-grain leather left unsealed so it patinas, solid brass fittings, cotton lining, 40 cm at the top and 30 cm at the base x 28 cm high x 15 cm deep, 24 cm handle drop. The store prints no warranty term for this bag, and no buyer rating. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
        "what": "A vegetable-tanned full-grain leather tote with solid brass, measured to the centimetre.",
        "does": "It prints the leather grade, the brass and the full size, and leaves the hide unsealed so it darkens with use instead of peeling.",
        "beat": "It has no warranty printed at all, which is the one thing both bags above it do state, so it cannot lead the branch however good the leather is.",
@@ -1159,9 +1163,13 @@
         {
          "k": "Warranty",
          "v": "1 year"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip across the top, per the maker"
         }
        ],
-       "proof": "Read on Jeengar's own store on 29 Dec 2026: Rs 1,785, or Rs 1,695 paying online, certified real leather with natural grain, tanned with babul bark and worked by hand, Ajrakh-print cotton lining, 18 x 13 x 6 cm, about 175 g, one-year warranty, and it holds a phone, cards, keys, earphones and lip balm. The page prints no hardware metal and no buyer rating or count.",
+       "proof": "Read on Jeengar's own store on 29 Dec 2026: Rs 1,785, or Rs 1,695 paying online, certified real leather with natural grain, tanned with babul bark and worked by hand, Ajrakh-print cotton lining, 18 x 13 x 6 cm, about 175 g, one-year warranty, and it holds a phone, cards, keys, earphones and lip balm. The page prints no hardware metal and no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
        "what": "A small embossed leather sling for a phone, cards and keys, with its size, weight and warranty printed.",
        "does": "It prints its weight to the gram, its size to the centimetre and a one-year warranty, and the leather is certified and tanned by a named method.",
        "beat": "It answers more of the four facts than any crossbody above it: only the hardware metal is missing, where Coach prints no metal and no warranty and Hidesign prints no size.",
@@ -1203,9 +1211,13 @@
         {
          "k": "Warranty",
          "v": "Not printed by the maker"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip, per the maker's closure type"
         }
        ],
-       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 34,500 inclusive of tax, style CR782 BLK, polished pebble leather, zip closure, detachable strap with a 55.2 cm drop, 19.1 x 12.7 x 5.7 cm, 440 g, made in the Philippines and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count.",
+       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 34,500 inclusive of tax, style CR782 BLK, polished pebble leather, zip closure, detachable strap with a 55.2 cm drop, 19.1 x 12.7 x 5.7 cm, 440 g, made in the Philippines and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
        "what": "A small polished pebble leather crossbody with its size and weight printed.",
        "does": "It prints the measurements, the weight to the gram and the exact strap drop, so the fit on a body is a fact.",
        "beat": "It is behind the sling above it because it prints no warranty and no hardware metal, and behind on the leather, which is named as a finish rather than a grade.",
@@ -1247,9 +1259,13 @@
         {
          "k": "Warranty",
          "v": "Not printed by the maker"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip, with an inside snap pocket"
         }
        ],
-       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, made in Vietnam and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count.",
+       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, made in Vietnam and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
        "what": "A camera-shaped crossbody in natural grain leather, with its size and weight printed.",
        "does": "It carries the same printed measurements and weight as the bag above at a larger size, in natural grain rather than pebbled leather.",
        "beat": "It prints the same three facts and the same two gaps as the Charter, so it sits beside it rather than above.",
@@ -1278,14 +1294,18 @@
         },
         {
          "k": "Size",
-         "v": "Not printed by the maker"
+         "v": "29 cm wide, 25 cm high, 14 cm deep"
         },
         {
          "k": "Warranty",
          "v": "Not printed by the maker"
+        },
+        {
+         "k": "Closure",
+         "v": "Flap closure secured with a solid brass lock and key"
         }
        ],
-       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 11,995, natural grain Soweto leather, solid brass hardware including a lock-and-key closure and a fully leather-lined bound flap. The page prints no measurements, no warranty term and no buyer rating or count.",
+       "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 11,995, natural grain Soweto leather, solid brass hardware including a lock-and-key closure and a fully leather-lined bound flap. The page prints no measurements, no warranty term and no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
        "what": "A small crossbody in natural grain leather with solid brass and a lock-and-key closure.",
        "does": "It names its metal as solid brass and lines the flap in leather, which is more than the two bags above say about their fittings.",
        "beat": "It prints no size at all, so a reader cannot tell whether it fits what they carry, and it prints no warranty.",

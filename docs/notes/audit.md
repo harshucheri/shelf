@@ -683,3 +683,19 @@ against the fact its gate asks for. That is the sweep, and it produced 19.
 - The five where the gate was wrong need no card change: "none" is a statement of alcohol content, fluoride-free is the
   product's point, a dose in teaspoons is a dose, mild surfactants with no heavy fragrance is what the licorice gate
   asks, and Cipher's bed names solid wood as its gate requires, with the species gap a note rather than a failure.
+
+### The six bags, checked on their own pages (29 Dec)
+
+A check that fails a whole class at once is usually testing the wrong thing. Six bags all "missing closure and size" was
+that smell, and it was the check: every one of the six pages prints both, and the card extraction had simply never looked
+in the place they are printed (a "Closure" line in the maker's own description, and a dimensions block further down).
+
+- Mihira tote: "Secure top zipper with Brass puller"; 40 cm at the top, 30 cm at the base, 28 cm high, 15 cm deep.
+- Nagaur sling: zip across the top; 18 x 13 x 6 cm.
+- Charter crossbody: closure type Zip; 19.1 x 12.7 x 5.7 cm.
+- Radio camera bag: Zip, with an inside snap pocket; 22.9 x 15.2 x 6.3 cm.
+- Marina crossbody: flap closure with a solid brass lock and key; 29 cm wide, 25 cm high, 14 cm deep.
+- Moon 04 tote: zip compartment stated, but no bag dimensions anywhere in the page text - only a 15-inch laptop fit and a
+  link offering "dimensions for the accurate bag or wallet size". The one genuine gap of the six.
+
+The first five cards now carry both facts with the re-read noted. Nothing was removed.
