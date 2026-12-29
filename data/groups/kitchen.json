@@ -741,6 +741,62 @@
     }
    ],
    "blurb": "Plates and bowls for the table, by the material and the glaze, because that is what decides whether they chip, stain or go in the dishwasher."
+  },
+  {
+   "slug": "wrap-and-foil",
+   "name": "Wrap and foil",
+   "kind": "mainstream",
+   "gate": "Foil and film for the tray, the fridge and the lunch box, with the thickness or the grade printed rather than implied.",
+   "desc": "The roll you reach for to line a tray or wrap a chapati, in a thickness the maker states.",
+   "branches": [
+    {
+     "slug": "foil",
+     "name": "Aluminium foil",
+     "gate": "Foil thick enough to line a tray without tearing, with the micron printed and what it is rated for stated rather than assumed.",
+     "desc": "The foil that lines a tray or wraps a chapati, in the thickness the maker prints.",
+     "picks": [
+      {
+       "brand": "ALU ALU",
+       "name": "Aluminium foil, 11 micron, 18 m roll",
+       "price": 301,
+       "store": "homefoil.com",
+       "url": "https://homefoil.com/products/alu-alu-18-meters-foil",
+       "image": "photos/p6/foil-alu-alu-18m-1.jpg",
+       "images": [
+        "photos/p6/foil-alu-alu-18m-1.jpg"
+       ],
+       "ratingsNote": "no owner count claimed - the maker's page carries no review block at all",
+       "specs": [
+        {
+         "k": "Thickness",
+         "v": "11 micron, printed on the record"
+        },
+        {
+         "k": "Length",
+         "v": "18 m"
+        },
+        {
+         "k": "Material",
+         "v": "Aluminium"
+        },
+        {
+         "k": "Microwave",
+         "v": "Not microwaveable, stated on the record"
+        },
+        {
+         "k": "Pack",
+         "v": "Single roll, 18 m"
+        }
+       ],
+       "proof": "Rs 301 for the 18 m roll on HOMEFOIL's own store, read 29 Dec 2026, where the record prints 11 micron, 18 metres, aluminium and \"Is Microwaveable: No\". No owner count is claimed: the maker's page carries no review block at all, checked on the rendered page.",
+       "what": "An 18 metre roll of 11 micron aluminium foil, at Rs 301 - about Rs 17 a metre.",
+       "does": "Eleven micron is the thickness that matters: thinner foil (9 micron and under) tears along the fold when you line a tray or wrap a chapati, and thicker catering foil is stiff enough that it will not sit into a corner. This is the kitchen weight, and it is the same 11 micron the supermarket rolls print.",
+       "beat": "It is not microwaveable and the record says so - metal in a microwave arcs, so this is for the oven, the tray and the fridge, not the microwave. No owner count anywhere, so nothing rests on other buyers, and 18 m is about three months of daily use for a family.",
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

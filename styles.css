@@ -431,3 +431,7 @@ body.is-home .foot { display: none; }
 .catindex-head a { color: inherit; }
 .catindex-head span { font: 500 10.5px/1 var(--sans); letter-spacing: .13em; text-transform: uppercase; color: var(--ink-3); }
 @media (min-width: 900px) { .catindex { columns: 2; column-gap: 56px; } }
+
+/* The chips row is the only navigation on a phone, so the back chip stays put
+   while the row scrolls: a control that scrolls out of reach is not there. */
+.chips-in .chip-back { position: sticky; left: 0; z-index: 3; background: var(--paper); }
