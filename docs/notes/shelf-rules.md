@@ -108,3 +108,9 @@ A branch that looks empty because the listings are thin may be a fact about the 
 
 ## Absent is not empty, in the renderer too (29 Dec, parent)
 A renderer that prints "Nothing worth a card yet" when a branch has no heading is worse than one that prints nothing, because it manufactures a plausible sentence that reads as a considered judgement. A branch with no emptyHead was never judged. The fallback is now the neutral true string "Not built yet", and a branch without a heading fails the shape sweep before it can be published.
+
+## A blurb carries no score (29 Dec, parent)
+A category blurb says what the category is for and what a buyer is choosing between. It never carries a rating, a buyer count or a threshold next to a verdict word - "sell at exactly 4.2 from thousands", "top out at 4.1" - because a score in a blurb goes stale the moment a listing changes and nobody re-reads a blurb. Where a number is the reason a branch is closed, it lives in the branch note, where the check that closes the branch can see it. `docs/notes/blurb-sweep.py` measures it across all nineteen groups.
+
+## The cheapest maker-image route: append .json (29 Dec, catalogue lane)
+Appending `.json` to a Shopify product URL returns the full product record with every image at full resolution, named per variant - fourteen images on one Philips light, one per wattage. One plain fetch, no browser, no lease. Use it before any stockist route.
