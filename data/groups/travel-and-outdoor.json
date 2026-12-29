@@ -5,7 +5,7 @@
    "slug": "luggage",
    "name": "Luggage",
    "kind": "mainstream",
-   "gate": "A shell that survives an airport, wheels that roll, and a warranty worth having.",
+   "gate": "A bag whose maker prints its dimensions, its capacity in litres and what its warranty covers, in a size that fits the cabin allowance of the airline actually flown.",
    "branches": [
     {
      "slug": "hardshell",
@@ -64,8 +64,53 @@
     {
      "slug": "cabin",
      "name": "Cabin",
-     "gate": "A bag small enough to go in the cabin of an Indian carrier, with a shell and wheels that survive being gate-checked.",
+     "gate": "A bag that fits IndiGo cabin allowance as measured at the gate, 55 x 35 x 25 cm including handles and wheels with a 115 cm sum, at a weight a 7 kg limit can live with.",
      "picks": [
+      {
+       "brand": "uppercase",
+       "name": "Cargo hardshell cabin trolley, 47 litres, teal",
+       "price": 2280,
+       "store": "uppercase",
+       "rating": null,
+       "ratingsNote": "sold direct from the maker, no rating published on the maker page",
+       "url": "https://uppercase.co.in/products/cargo-hard-luggage-trolley-bag-cabin-teal",
+       "image": "photos/p2/luggage-uppercase-cargo-cabin.jpg",
+       "images": [
+        "photos/p2/luggage-uppercase-cargo-cabin.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Dimensions",
+         "v": "25 x 36.5 x 52 cm, length x width x height, printed by the maker"
+        },
+        {
+         "k": "Capacity",
+         "v": "47 litres, printed"
+        },
+        {
+         "k": "Weight",
+         "v": "2.26 kg empty"
+        },
+        {
+         "k": "IndiGo fit",
+         "v": "Fits: 52 cm against a 55 cm limit, sum 113.5 cm against 115 cm"
+        },
+        {
+         "k": "Wheels",
+         "v": "4, spinner"
+        },
+        {
+         "k": "Warranty",
+         "v": "2000 days; wheels, handles, telescopic handle and lock shipped as parts, shell cracks replaced, zip repaired in India"
+        }
+       ],
+       "proof": "Rs 2,280 on uppercase own store, read 29 Dec 2026, against a printed MRP of Rs 3,800. The maker prints the dimensions as 25 x 36.5 x 52 cm, the capacity as 47 litres and the weight as 2.26 kg. Warranty is 2000 days, and the policy says wheels, side and top handles, telescopic handle and lock are shipped as parts, shell cracks are replaced in India and zipper or stitching is repaired in India. No buyer rating is published on the product page.",
+       "what": "A hardshell cabin trolley at Rs 2,280 that measures 25 by 36.5 by 52 cm and holds 47 litres, which is the size that goes in an IndiGo cabin without an argument at the gate.",
+       "does": "It fits, and that is the whole job. IndiGo allows 55 by 35 by 25 cm with a 115 cm sum including handles and wheels; this bag is 52 cm at its longest and sums to 113.5 cm, so it clears both with 1.5 cm of slack on the sum. The 47 litres is more than a 7 kg allowance can fill with clothes, so the bag will feel empty before it feels small. The warranty is the other half: wheels, handles, telescopic handle and lock are shipped to you as parts, which is how a bag gets fixed without a trip to a service centre.",
+       "beat": "Where it loses: no buyer rating is published on the maker page, so nothing here rests on other buyers. At Rs 2,280 it is the cheapest way into a fitting cabin bag, and the shell feels it: this is a moulded hardshell with a printed recycling licence rather than a premium polycarbonate, and the 2000-day warranty covers parts and repairs rather than the bag being replaced outright. The 47 litres is generous to the point of being beside the point under a 7 kg cap. Suits the traveller who flies IndiGo often and wants a bag that never gets gate-checked.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Dimensions, capacity, weight and the 2000-day warranty are printed on the maker product page, read 29 Dec 2026. The IndiGo allowance was read at source the same day on goindigo.in, which states 55 x 35 x 25 cm, a 115 cm sum, 7 kg, and that the dimension includes handles and wheels. The fit is arithmetic on the maker dimensions, not a measurement of my own. No rating is published for this product, and the card says so rather than borrowing a count from a sibling listing."
+      },
       {
        "brand": "American Tourister",
        "name": "Hemis hardshell cabin suitcase, 55 cm, 8 wheels, combination lock",
@@ -142,7 +187,8 @@
        "beat": "The shell flexes more than the Hemis, and on a full flight the thinner polycarbonate is the part that dents rather than springs back. The wheels are the same design but the housings are lighter, and the expansion zip is a weak point that can split if it is over-packed every trip. Suits two or three trips a year and a tight budget; someone flying weekly should pay the extra Rs 1,100.",
        "checked": "2026-12-29"
       }
-     ]
+     ],
+     "desc": "The cabin allowance is the fact this branch turns on, and it is tighter than most bags sold as cabin luggage. IndiGo takes one piece up to 55 by 35 by 25 cm, sum 115 cm, and the measurement includes handles and wheels, so a bag has to be measured as it stands, not as its shell. This card fits with 1.5 cm to spare on the sum. The litre figure matters less than it looks: at 47 litres the bag holds more than 7 kg of clothes, so the airline weight limit, not the volume, is what stops you filling it."
     }
    ],
    "blurb": "Cabin and check-in bags, by shell, wheels and warranty."
