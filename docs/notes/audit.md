@@ -246,6 +246,21 @@ now have one.
 The one thing to watch here when a route opens: two Samsung fridge cards share one Flipkart URL (the 256 L and the
 236 L convertible), which is the pooled-listing case. Both cards must keep saying which capacity they price.
 
+## Batch 9: travel and outdoor (14 cards) - gates set, nine maker cards re-opened
+
+Gates: overall dimensions including wheels and handles with capacity in litres for luggage; plug types with input
+voltage range and wattage rating for an adapter; hydrostatic head in mm with breathability for a jacket and canopy
+fabric with rib count for an umbrella; dilution ratio with pH, cut grade, and GSM for car care.
+
+Nine maker cards were re-opened on 29 Dec and all still sell at their carded prices: Mokobara Transit Cabin Rs 6,999
+in every colourway, Zebronics Travmate 150 Rs 799 and 650 Rs 2,499, Ambrane ATA-04 Rs 1,999, Wavex shampoo Rs 584 for
+the litre (500 ml Rs 370, 5 L Rs 2,080) and the 400 GSM towel Rs 299, and uppercase Cargo cabin Rs 2,280 against a
+Rs 3,800 list. uppercase is worth a note for the next lane: its page is live and prints the price, but its product
+record does not answer at `.json`, so the Shopify-record route that works on most of this shelf does not work there.
+
+The two Decathlon jackets were not re-read: Decathlon prints its waterproofing and breathability only inside a JSON
+spec block that a text fetch does not return, so those cards stand on their earlier browser read and say so.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
