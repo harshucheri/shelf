@@ -154,3 +154,16 @@ Each of these cost a branch before it was written down. Use the one that matches
 
 ## A claim of absence is a claim (29 Dec, parent)
 "No count is claimed" is only true if someone opened the maker's own product page and saw none. The Oracura OC450 card said the maker publishes no rating while Oracura's own page printed 4.3 from 458 reviews, so the card told a reader the opposite of the truth about a page anyone can open. Treat every "no count claimed" as unverified until the maker's page has been read in a browser - the widget is rendered by script on most Shopify stores and a text fetch shows nothing either way. When a count is found, it goes on the card with its source and the date it was read, and the note that claimed absence comes off.
+
+## Which evidence layer a card needs, 29 Dec 2026
+
+The layer a card needs is the one that can settle the claim it makes.
+
+- **Effect claims** - anti-dandruff, hair fall, anything promising a change in the scalp or the hair -
+  need an independent assessment as well as the label, because the printed formula cannot settle
+  whether it works. A named doctor, with the video and the timestamp, is that assessment.
+- **Composition claims** - sulphate-free, fragrance-free, what the surfactants are - need the printed
+  composition and nothing more. The list answers the question completely; a dermatologist saying a
+  shampoo is mild adds nothing to an INCI that shows an all-glucoside system.
+- **Both need the source named.** A brand that publishes no ingredient list anywhere has answered the
+  question by refusing to, and that is the reason it stays off the shelf.

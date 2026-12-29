@@ -1262,10 +1262,50 @@
      "slug": "sulphate-free",
      "name": "Sulphate-free",
      "gate": "The primary surfactant classed mild or strong, the fragrance's position in the list, and the pH where it is printed - because sulphate-free does not mean gentle, and a glucoside system with a heavy fragrance is not the same product as a glucoside system without one.",
-     "desc": "For treated, coloured or reactive scalps, where the whole formula matters and not the absence of one word.",
-     "picks": [],
-     "emptyHead": "Being read now",
-     "empty": "The two labels that make the point are both SoulTree's. Its Hibiscus shampoo prints lauryl glucoside, sodium coco sulphate and coco glucoside in that order - a herbal brand with a sulphate third in the list. Its Licorice shampoo prints decyl glucoside, coco glucoside, lauryl glucoside and caprylyl glucoside with no sulphate at all. The second is the card this branch is waiting on; the first is the reason the gate is not the word on the front."
+     "desc": "For treated, coloured or reactive scalps, where the whole formula matters. This card rests on the printed list alone: no dermatologist assessment of this product was found and none is claimed, because sulphate-free is a fact about the bottle rather than an effect. Just Herbs stays off the shelf for the opposite reason - it publishes no ingredient list anywhere, which is an answer in itself.",
+     "picks": [
+      {
+       "brand": "SoulTree",
+       "name": "Licorice Hair Repair Shampoo, 250 ml",
+       "price": 1400,
+       "store": "soultree.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count published on the maker's store",
+       "url": "https://soultree.in/products/natural-licorice-shampoo",
+       "image": "photos/p2/shampoo-soultree-licorice.jpg",
+       "images": [
+        "photos/p2/shampoo-soultree-licorice.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Primary surfactants",
+         "v": "Decyl glucoside, coco glucoside, lauryl glucoside, caprylyl/capryl glucoside and sodium cocoyl glutamate - every one a glucoside or a glutamate, and no sulphate anywhere in the list"
+        },
+        {
+         "k": "Fragrance",
+         "v": "Parfum, listed after the herbal extracts rather than near the top"
+        },
+        {
+         "k": "pH",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Printed actives",
+         "v": "Licorice and bhringraj, named on the front of the bottle as the active pair"
+        },
+        {
+         "k": "Size",
+         "v": "250 ml"
+        }
+       ],
+       "proof": "Rs 1,400 for 250 ml on soultree.in, read 29 Dec 2026, with the full ingredient list printed in the store's own product record: aqua, decyl glucoside, glycerine, coco glucoside, lauryl glucoside, erythritol, sodium PCA, glycerol mono oleate, betaine, caprylyl/capryl glucoside, then the herbal infusions, and parfum further down. No sulphate in the list. This is a composition claim, so the printed list settles it; no dermatologist assessment of this product was found, and the card claims none.",
+       "what": "A glucoside-washed herbal shampoo with licorice and bhringraj, 250 ml, for hair that has gone dull or brittle rather than a scalp that is misbehaving.",
+       "does": "This is what sulphate-free looks like when it is real: every surfactant in the list is a glucoside or a glutamate, which are the mildest class in the dermatology literature, and the fragrance sits well below the herbal extracts rather than at the top where a cheap formula hides it. Licorice and bhringraj are the printed actives, and henna, hibiscus and methika are in the infusions.",
+       "beat": "Rs 1,400 for 250 ml is the most expensive wash in this category by a wide margin, and the maker prints no pH, which is the one number that would tell you how kind it is to a scalp that is already irritated. A glucoside system also lathers less than people expect, so it takes a couple of washes to stop reaching for more. Suits treated, coloured or dry hair that reacts to a lauryl sulfate; a flaking scalp needs the anti-dandruff branch instead.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "everyday",
