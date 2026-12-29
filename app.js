@@ -24,7 +24,8 @@
     if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: false, text: p.ratingsNote };
     const bits = [];
     if (p.ratingsNote) bits.push(p.ratingsNote);
-    const namesStore = p.ratingsNote && /\bon\b/.test(p.ratingsNote);
+    // The source belongs next to the number: name it unless the note already does.
+    const namesStore = p.store && p.ratingsNote && p.ratingsNote.toLowerCase().includes(String(p.store).toLowerCase());
     if (p.store && !namesStore) bits.push('on ' + p.store);
     return { on: !!p.rating, text: count(p.ratings) + ' ' + (p.countLabel || 'ratings') + (bits.length ? ' ' + bits.join(' ') : '') };
   }
