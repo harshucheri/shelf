@@ -13,39 +13,75 @@
      "gate": "Triply or heavy-gauge steel that spreads heat evenly and does not warp.",
      "picks": [
       {
+       "brand": "Vinod",
+       "name": "Platinum triply kadai with lid, 26 cm, 3.2 L",
+       "price": 3244,
+       "store": "Vinod Cookware",
+       "url": "https://vinodcookware.com/products/vinod-platinum-triply-kadai",
+       "image": "photos/p6/kadhai-vinod-triply-26cm-1.jpg",
        "images": [
-        "photos/p2/kadhai-1.jpg"
+        "photos/p6/kadhai-vinod-triply-26cm-1.jpg"
        ],
+       "why": "Three bonded layers, so heat spreads across the base instead of burning a ring in the middle, and the food-grade steel inside does not react to a dal. The lid and a five-year warranty come with it.",
+       "proof": "Vinod prints the SAS build: AISI 304 food-grade steel inside, an aluminium core through the body, and AISI 430 magnetic steel outside for induction. Gas and induction, dishwasher safe, 60-month warranty, 3.2 L at Rs 3,244 on the maker's own store, read 29 Dec 2026. The store carries no customer rating, so the printed construction is the evidence here.",
        "specs": [
         {
-         "k": "Capacity",
-         "v": "3.8 litres"
+         "k": "Build",
+         "v": "Triply: AISI 304 inside, aluminium core, AISI 430 outside"
         },
         {
-         "k": "Diameter",
-         "v": "26 cm"
+         "k": "Capacity",
+         "v": "3.2 litres, 26 cm"
+        },
+        {
+         "k": "Base",
+         "v": "Gas and induction"
         },
         {
          "k": "Warranty",
-         "v": "5 years"
+         "v": "60 months"
         }
        ],
-       "brand": "Prestige",
-       "name": "Platina Popular Kadhai 26 cm, 3.8 L",
-       "price": 1463,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 11961,
-       "url": "https://www.flipkart.com/prestige-platina-popular-kadhai-26-cm-diameter-lid-3-8-l-capacity/p/itm952487410b14e?pid=PTPG6VUF4ZNQBYVX",
-       "image": "photos/p2/kadhai-1.jpg",
-       "proof": "Rs 1,463 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 3.8 L, 26 cm, impact-forged stainless base, gas and induction, toughened glass lid, 5-year warranty on the product",
-       "what": "A 3.8-litre stainless steel kadhai, 26 cm across, with a toughened glass lid and handles that stay cool.",
-       "does": "It is the one pan for a family-sized sabzi, a dal tadka or a batch of pakoras, on gas or on an induction ring, and it goes straight into the sink afterwards.",
-       "beat": "Most steel kadhais are pressed from a single sheet, so the base is as thin as the wall. This one has a forged, bonded bottom that holds heat across the whole base and takes induction, and Prestige gives five years on the product. Know that bare steel sticks until the pan is properly hot, so the first few cooks will teach you the pan.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is Flipkart's, 4.3 from 11,961, on the listing that names the 26 cm, 3.8 L Platina Popular. The impact-forged base, the induction compatibility, the glass lid and the five-year warranty are Prestige's own for the model. There is no independent test of this kadhai that I could find, so the card rests on the maker's specification and on the buyers rather than on a measured score. The red and blue Prestige PLATINA POPULAR label on the pan's body is the maker's own sticker rather than a mark laid over the picture: it sits in the same place on the pan in the maker's lifestyle photographs and in its studio frames, and Prestige's care instructions tell you to remove the sticker before first use. A mark is on the object if it holds its position across two different frames, or if the maker's instructions tell you to remove it, so it stays.",
-       "why": "The one pan for a family sabzi, a dal tadka or a batch of pakoras, on gas or induction, and straight into the sink after."
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Pradeep",
+       "name": "Triply stainless tasla with lid, 26 cm, 3.25 L",
+       "price": 2268,
+       "store": "Kitchen and Home",
+       "url": "https://www.kitchenandhome.co.in/products/pradeep-triply-stainless-steel-tasla-with-ss-lid-3-ply-tasla-kadai-wok-18-10-food-grade",
+       "image": "photos/p6/kadhai-pradeep-triply-26cm-1.jpg",
+       "images": [
+        "photos/p6/kadhai-pradeep-triply-26cm-1.jpg"
+       ],
+       "why": "Prints the thickness of the body, 2.5 mm, which is what stops a kadhai warping on a high flame, and there are no rivets inside for masala to catch under.",
+       "proof": "Pradeep prints a 2.5 mm heavy-gauge triply body: 18/10 (304) steel inside, a 99.8% aluminium core, 430 magnetic steel outside, rivet-free, all cooktops. 26 cm / 3,250 ml at Rs 2,268 at Kitchen and Home, read 29 Dec 2026; the listing carries no customer rating.",
+       "specs": [
+        {
+         "k": "Build",
+         "v": "Triply, 2.5 mm body, rivet-free"
+        },
+        {
+         "k": "Capacity",
+         "v": "3.25 litres, 26 cm"
+        },
+        {
+         "k": "Base",
+         "v": "Induction, gas, electric, ceramic"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: Vinod's, Bergner's and Pradeep's own stores, Kitchen and Home, the marketplaces and the specialist cookware retailers. Three triply kadhais print their construction - Vinod Platinum, Bergner TriPro and Pradeep - and they are the field. The disc-base steel kadhais that fill the marketplaces print a base but no body thickness, which is the fact this branch turns on.",
+     "more": [
+      {
+       "name": "Prestige Platina Popular Kadhai, 26 cm, Rs 1,463",
+       "why": "impact-forged stainless base rather than a triply body, and no body thickness printed; it was the card here before this sweep and it cannot answer the branch's fact"
+      },
+      {
+       "name": "Bergner TriPro triply kadai, 24 cm",
+       "why": "prints 18/10 steel inside and 18/0 outside with an aluminium core, but no body thickness, so it cannot be compared with the two carded pans on the number that decides warping"
       }
      ]
     },
