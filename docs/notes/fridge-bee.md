@@ -59,3 +59,13 @@ a listing that names the SKU, then the freezer and shelf facts from the maker, t
 Read the register first, not the retailer. It answers the star-and-units question for every model at once, it is the label's own number, and it turns a
 market sweep from twenty product pages into two. Then verify the finalists on the maker's sheet for capacity split, freezer litres, dimensions and warranty,
 and only then look for a price that names the SKU.
+
+## Side by side: the register does not say the type (29 Dec, open)
+
+The BEE register line gives model, star, litres and units - and nothing about the shape of the fridge. Filtering 450 to 800 litres and sorting by star puts
+Samsung RT80H51C3BHL (467 L, 3 star, 225 units a year) at the top of the band, and Samsung's own page calls it a double door top mount, not a side by side.
+So the band and the star ranking are a shortlist, not a candidate list: every model has to be typed on the maker's page before it can stand in the side-by-side
+branch, and the capacity band alone will not do it.
+
+Next pass: pull the side-by-side families from the makers directly (Samsung side-by-side ranges, LG GL-X, Bosch, Haier), take their model strings back to the
+register for the units, then the usual price on a listing that names the SKU. Do not rank the register by capacity and call the winner a side by side.
