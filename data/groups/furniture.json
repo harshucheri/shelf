@@ -650,9 +650,45 @@
     {
      "slug": "bookcases",
      "name": "Bookcases",
-     "gate": "",
-     "empty": "Nothing here has earned a place yet. The volume listings are unbranded wooden and plastic racks: the best is 4.4 from 4,007 ratings for a 4-tier open rack, and the next is 3.7 from 3,706.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The board named, all three dimensions printed, the shelf count, and a warranty term.",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Checkers 4 tier book shelf, 141.5 cm tall",
+       "price": 4290,
+       "store": "Nilkamal Furniture",
+       "url": "https://www.nilkamalfurniture.com/products/nilkamal-checkers-4-tier-book-shelf-walnut-mchk4trbkslfcwn",
+       "image": "photos/p14/bookcase-nilkamal-checkers4-1.jpg",
+       "images": [
+        "photos/p14/bookcase-nilkamal-checkers4-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Engineered wood, melamine finish"
+        },
+        {
+         "k": "Size",
+         "v": "60 cm wide x 24 cm deep x 141.5 cm high"
+        },
+        {
+         "k": "Shelves",
+         "v": "4 tiers, open on both faces"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months domestic, parts replaced or the product"
+        }
+       ],
+       "proof": "Read on Nilkamal's own store on 29 Dec 2026: Rs 4,290 for the Checkers four tier shelf in walnut, engineered wood with a melamine finish, 60 cm wide by 24 cm deep by 141.5 cm high, 22 kg, four shelves, and a warranty summary of 12 months domestic covering replacement of damaged parts or the whole product. The page shows no buyer review. Nilkamal's five tier Checkers and its Neil book case print no dimensions or warranty at all on their pages, so neither reaches this branch.",
+       "what": "An engineered wood book shelf with four open tiers, 141.5 cm tall and 60 cm wide.",
+       "does": "It prints its size, its weight and its shelf count, so the wall it stands against and the books it will hold are both known before ordering.",
+       "beat": "The other book cases in the same catalogue print no dimensions, no shelf count and no warranty, so there is nothing to check them against.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty summary, read 29 Dec 2026.",
+       "why": "Engineered wood, 60 x 24 x 141.5 cm, 22 kg and four shelves printed, with 12 months of domestic warranty."
+      }
+     ]
     },
     {
      "slug": "tv-units",
