@@ -70,9 +70,127 @@
     {
      "slug": "recliner",
      "name": "Recliner",
-     "gate": "",
-     "empty": "The Sleepyhead RX5 is 4.3 from 784 ratings at Rs 15,499 - a good rating on a thin count - and the recliners behind it are 3.9 from 326.",
-     "emptyHead": "No product clears the bar"
+     "gate": "The upholstery weight, the mechanism brand and a warranty that names the frame and mechanism.",
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Seika recliner, 540 GSM leatherette, manual R1",
+       "price": 21999,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/seika-recliner",
+       "image": "photos/p14/recliner-seika-1.jpg",
+       "images": [
+        "photos/p14/recliner-seika-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Upholstery",
+         "v": "Leatherette, 540 GSM, 50,000 rub count"
+        },
+        {
+         "k": "Mechanism",
+         "v": "Branded manual R1, no power"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months, structure and mechanism"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on SleepyCat's own store on 29 Dec 2026: Rs 21,999, leatherette at 540 GSM with a 50,000 rub count, a branded manual R1 reclining mechanism with no power cord or remote, and a 12-month warranty covering the structure and the mechanism. The page prints no overall dimensions and no buyer rating or count for this chair.",
+       "what": "A manual recliner in 540 GSM leatherette with a branded mechanism and a year of cover on the frame and mechanism.",
+       "does": "It prints the upholstery weight and its rub count, the brand of the mechanism and a warranty that names what it covers, which is everything a recliner fails on.",
+       "beat": "The Kairo prints a heavier-sounding mechanism brand and its dimensions but no warranty term; the Noa prints half the upholstery weight and no warranty either.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
+       "why": "540 GSM leatherette with a 50,000 rub count, a branded manual mechanism and a 12-month warranty on both."
+      },
+      {
+       "brand": "SleepyCat",
+       "name": "Kairo recliner, 500 GSM leatherette, OKIN mechanism",
+       "price": 19999,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/kairo-recliner",
+       "image": "photos/p14/recliner-kairo-1.jpg",
+       "images": [
+        "photos/p14/recliner-kairo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Upholstery",
+         "v": "Leatherette, 500 GSM"
+        },
+        {
+         "k": "Mechanism",
+         "v": "OKIN, branded"
+        },
+        {
+         "k": "Size",
+         "v": "40 x 31 x 37 inches, height x depth x width"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on SleepyCat's own store on 29 Dec 2026: Rs 19,999, 500 GSM leatherette upholstery, a branded OKIN reclining mechanism that moves from upright to TV mode to full recline, 40 x 31 x 37 inches (height x depth x width), and about 8 inches of clearance needed behind it when fully extended. The page prints no warranty term and no buyer rating or count.",
+       "what": "A recliner in 500 GSM leatherette on a branded OKIN mechanism, with its dimensions and the clearance it needs printed.",
+       "does": "It prints the full size and how much room the recline needs behind it, which decides whether it fits the wall in a small room.",
+       "beat": "The Seika prints a heavier upholstery and a warranty that names the structure and mechanism, so it leads; the Kairo prints its dimensions, which the Seika does not.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
+       "why": "500 GSM leatherette on a branded OKIN mechanism, 40 x 31 x 37 inches, and it prints the room the recline needs."
+      },
+      {
+       "brand": "SleepyCat",
+       "name": "Noa recliner, 250 GSM suede, manual R1",
+       "price": 17999,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/noa-recliner",
+       "image": "photos/p14/recliner-noa-1.jpg",
+       "images": [
+        "photos/p14/recliner-noa-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Upholstery",
+         "v": "Soft-touch suede, 250 GSM"
+        },
+        {
+         "k": "Mechanism",
+         "v": "Manual R1, branded"
+        },
+        {
+         "k": "Seat",
+         "v": "Extra-wide leg rest, about 8 inches beyond the armrests"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on SleepyCat's own store on 29 Dec 2026: Rs 17,999, 250 GSM soft-touch suede upholstery, a branded manual R1 reclining mechanism, and a leg rest that extends about 8 inches beyond the armrests. The page prints no overall dimensions, no warranty term and no buyer rating or count.",
+       "what": "A wide-seated manual recliner in 250 GSM suede with an extended leg rest.",
+       "does": "It prints the upholstery weight and a leg rest that gives about 8 inches more room than the armrests.",
+       "beat": "At 250 GSM its upholstery is less than half the weight of the other two, and it prints neither its dimensions nor a warranty, so it sits last.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
+       "why": "250 GSM suede with a branded manual mechanism and a leg rest that runs 8 inches past the armrests."
+      }
+     ],
+     "more": [
+      {
+       "name": "SleepyCat Enso recliner, Rs 32,999",
+       "why": "prints a motorised mechanism but no upholstery weight, no dimensions and no warranty term, so it cannot be judged on the facts that decide"
+      }
+     ]
     },
     {
      "slug": "modular",
