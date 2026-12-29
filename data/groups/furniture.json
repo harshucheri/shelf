@@ -11,36 +11,73 @@
      "slug": "three-seater-fabric",
      "name": "Three-seater fabric",
      "gate": "",
-     "empty": "The volume seller is a jute-fabric three-seater at 4.2 from 14,698 ratings (Rs 7,379), and the chenille sofa behind it is 4.1 from 3,751 at Rs 14,998.",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/sofa-wakefit-solatio-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seats",
+         "v": "Three"
+        },
+        {
+         "k": "Upholstery",
+         "v": "Fabric, navy with grey cushions"
+        },
+        {
+         "k": "Cushions",
+         "v": "Three loose back cushions"
+        },
+        {
+         "k": "Sold by",
+         "v": "Wakefit, direct"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "Solatio Fabric 3-Seater Sofa",
+       "price": 19265,
+       "store": "Wakefit",
+       "rating": 4.4,
+       "ratings": 1892,
+       "url": "https://www.wakefit.co/sofa-set/solatio-sofa/WSFASLTN3FJDS",
+       "image": "photos/p6/sofa-wakefit-solatio-1.jpg",
+       "proof": "Read on the maker's own page on 29 December 2026: Rs 19,265 in stock, rated 4.4 from 1,892 reviews, three-seater in fabric. Flipkart lists the same sofa at Rs 19,265 but reads 4.3 from 706 owners, so the larger count is the maker's own. The step-up figure is the Napper Fabric 3 Seater on Flipkart, pid SOFGFKPPFKGTBCE: 4.4 from 53 ratings at Rs 26,311 the count is the listing's own aggregate for that variant, and the Napper's other variants split what was once a larger number.",
+       "what": "A three-seater fabric sofa from Wakefit, sold direct at Rs 19,265, in navy with grey seat and back cushions.",
+       "does": "It is the sofa to buy when the room is a real living room and the budget is under twenty thousand: seven hundred owners on Flipkart and 1,892 on the maker's own page have sat on it, which is enough of a sample to say the frame does not collapse and the fabric does not shred in the first year. Wakefit sells it direct, so the price you see is the maker's price rather than a marketplace markup, and the same sofa on Flipkart costs the same Rs 19,265 - there is no cheaper route to it and no reason to pay a middleman.",
+       "beat": "Where it loses: the back cushions are loose and will need plumping every week, and the maker's page sells the sofa on the look and the price rather than on what is inside it - there is no foam density and no frame wood named, so you cannot tell from the page whether the seat will still hold its shape in five years. The fabric is the other risk: a light grey seat on a sofa that people eat on is a decision you make once. The step up is Wakefit's own Napper at Rs 26,311, which rates 4.4 from only 53 owners - nicer, and almost nobody has said so yet. Cost to own is delivery and nothing else: no consumable, no mechanism to fail, a vacuum and a damp cloth. It suits a first flat or a family living room where the sofa is furniture and not an heirloom; if you want the sofa to outlast the flat, the money goes to a solid-wood frame instead.",
+       "checked": "2026-12-29",
+       "ratingsNote": "4.4 from 1,892 reviews, the maker's own count"
+      }
+     ]
     },
     {
      "slug": "leather",
      "name": "Leather",
      "gate": "",
      "empty": "Leatherette three-seaters sell in small numbers: the best is 4.2 from 225 ratings at Rs 9,836, and everything behind it is 3.7 from about 106.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one fold-out that comes closest is a 6x3 single jute-fabric sofa bed at 4.3 from 2,550 ratings (Rs 6,549); the rest of the branch is unbranded foam fold-outs with counts in the low hundreds.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "recliner",
      "name": "Recliner",
      "gate": "",
      "empty": "The Sleepyhead RX5 is 4.3 from 784 ratings at Rs 15,499 - a good rating on a thin count - and the recliners behind it are 3.9 from 326.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "modular",
      "name": "Modular",
      "gate": "",
      "empty": "Modular and L-shaped sofas are 3.9 from 3,226 ratings (Rs 14,207) and 4.0 from 1,368 at Rs 24,623; the rest sit at 3.5 with a few hundred.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "5 branches, none answered yet. Sofas sell in volume at 4.2 or under, with the counts split across colour and size variants."
@@ -55,22 +92,22 @@
      "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
      "gate": "",
-     "empty": "Sheesham beds come from small workshops: the best carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Sheesham beds come from small workshops: the best on Flipkart carries 4.1 from 276 ratings at Rs 25,152, and no sheesham bed in the results has more than 276 ratings. The maker who sells solid wood direct is Wakefit, and it publishes no owner count on either of its sheesham beds - the Rico with storage at Rs 30,649 and the Venara without at Rs 25,154 are on wakefit.co with price and stock and nothing else, so there is no sample to put a card behind. That is the finding rather than a gap: on this branch the maker has the product and the listing has the owners, and neither has both.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
      "gate": "",
      "empty": "The only engineered wood bed that comes closest is the Wakefit Taurus box bed, which is a storage bed and is answered in that branch. The plain engineered wood beds that sell in volume are 3.9 from 33,060 ratings (Opus, Rs 13,999) and 4.0 from 13,396 (Carol, Rs 10,999).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "storage-beds",
@@ -112,7 +149,6 @@
        "does": "The storage is one six-foot cavity rather than two drawers you have to reach into, and the board is 18 mm through the top and the frame - the number that decides whether a flat-pack bed is still square after two monsoons. On record it is the strongest bed of its kind here: 4.5 from 12,278 ratings on Flipkart, against the Flipkart Perfect Homes Opus box bed that sells nearly three times as many at 3.9 from 33,060.",
        "beat": "Where it loses: the warranty is one year, not the decade you would want from a bed, and a laminate edge that takes water will swell and never go back. The buying experience is the real risk with Wakefit - delivery and after-sales complaints are easy to find, including a buyer whose upholstered-headboard variant would not take a standard 78x60 mattress and was told to buy Wakefit's own mattress instead. Cost to own is low once it is in: no consumable, a wipe-clean finish, no hydraulics to fail. It suits a rented flat or a bedroom that has to double as storage; with your own place and the budget, sheesham is the step up.",
        "checked": "2026-12-28",
-       "mrp": 21699,
        "ratingsNote": "across the sizes and finishes"
       }
      ]
@@ -121,8 +157,8 @@
      "slug": "upholstered",
      "name": "Upholstered",
      "gate": "",
-     "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and nothing in it has a thousand.",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "Upholstered beds are sold in ones and twos: the best listing in the branch carries 18 ratings, and the listings behind it are in ones and twos.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "5 branches, one answered. Storage beds carry the only bed with a card in this group."
@@ -138,28 +174,81 @@
      "name": "Sliding",
      "gate": "",
      "empty": "Sliding wardrobes come back in ones and twos: the best is 4.5 from 28 ratings at Rs 36,390, the next 3.2 from 13.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "hinged",
      "name": "Hinged",
      "gate": "",
-     "empty": "The Wakefit Twill 2-door is rated 4.4 from 2,507 ratings at Rs 9,989, and the Gingham 2-door at 4.3 from 2,651 at Rs 12,709. Every frame published for them is a furnished bedroom scene, apart from one flat front elevation on a plain background that is not a photograph of the unit in place. The frame wanted is a white-ground front-on studio shot of the Twill with its doors closed, at least 1,000 px.",
-     "emptyHead": "Waiting on a clean photograph"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/wardrobe-wakefit-twill-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Two, hinged"
+        },
+        {
+         "k": "Size",
+         "v": "60 cm wide, 47.6 cm deep, 182.4 cm tall"
+        },
+        {
+         "k": "Shelves",
+         "v": "Three adjustable and one fixed, per the maker"
+        },
+        {
+         "k": "Material",
+         "v": "18 mm particle board, laminate finish"
+        },
+        {
+         "k": "Weight",
+         "v": "65.1 kg"
+        },
+        {
+         "k": "Assembly",
+         "v": "Knock-down, installed on delivery"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        },
+        {
+         "k": "Also sold",
+         "v": "Rs 10,449 on Flipkart, the listing that states a drawer"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "Twill 2-Door Wardrobe",
+       "price": 9888,
+       "store": "Wakefit",
+       "rating": 4.4,
+       "ratings": 2507,
+       "url": "https://www.wakefit.co/wardrobes/twill-2-door-wardrobe/WWRB2TWILLCWR2",
+       "image": "photos/p6/wardrobe-wakefit-twill-1.jpg",
+       "proof": "Two SKUs, not two disagreeing descriptions, and the model codes are what told me. The maker's store sells the Twill 2-door as WWRB2TWILLCWR2 (Columbia Walnut), WWRB2TWILLDBR2 (Dark Brown) and WWRB2TWILLNOR2 (Napa Oak, described on its own page as \"without drawer & mirror, no hanging area\"), at Rs 9,888, Rs 9,799 and Rs 9,109, and the Columbia Walnut page describes three adjustable shelves and one fixed shelf, free assembly and a one-year warranty. The Flipkart listing carries WWRB2DTWILLCW - the same code with a D - states the drawer, and sells at Rs 10,449. I searched the maker's own catalogue for WWRB2DTWILLCW and it returns nothing: the D configuration is not on wakefit.co, so the maker's store cannot be its source and the listing is. That also explains the finish mismatch - the maker names Dark Brown and Maple where the listing shows Columbian Walnut - because they are not the same SKU. Dimensions come from the listing's spec block: 60 cm wide, 47.6 cm deep, 182.4 cm tall, 18 mm particle board with laminate, knock-down, 65.1 kg. The rating is the product's, not the seller's: 4.4 from 2,507 ratings, against the seller block one line below that reads 4.5 for Wakefit over eleven years. The frame is the listing's own gallery image, matched on WWRB2DTWILLCW in the file name.",
+       "what": "A two-door hinged wardrobe in 18 mm particle board with a walnut laminate, 60 cm wide, 47.6 cm deep and 182.4 cm tall, sold by Wakefit direct at Rs 9,888 without a drawer, and on Flipkart at Rs 10,449 as a drawer version that the maker's own store does not list.",
+       "does": "The number that decides this branch is 60 cm: it is the narrowest two-door wardrobe of the kind that sells in volume, so it goes into a bedroom wall where a 90 cm wardrobe will not, and 182.4 cm keeps it under a ceiling fan. Inside, the maker describes three adjustable shelves and one fixed shelf, which is more usable than the three-shelf cabinets at this price because you set the gaps to your own boxes, and the 18 mm board is the thickness that stops a shelf sagging under stacked bedding. It is also the cheapest route in the branch at Rs 9,888 bought direct, Rs 561 under the listing. 2,507 ratings at 4.4 on the Flipkart listing is a sample you can read, and the complaints in it are about delivery and assembly rather than the cabinet coming apart.",
+       "beat": "Where it loses: there is no hanging rod in anything the maker describes, so this is a cupboard for folded clothes and boxes rather than a wardrobe you hang shirts in - if hanging matters, the 90 cm wardrobes with a rod are the ones to read. The drawer is a different SKU, not a detail: the maker sells this cabinet without one at Rs 9,888 and the drawer version exists only on the Flipkart listing at Rs 10,449, so if the drawer is the reason you want it, that listing is the only place to buy it. It is particle board under a laminate, so an edge that takes water swells and never recovers, and a one-year warranty will not cover that. At 65.1 kg on a 60 cm footprint it is top-heavy enough to want the wall anchor, and it arrives knock-down, so how square it sits is down to the fitter. Cost to own is nothing beyond a dry cloth. It suits a rented bedroom or a guest room that needs storage without eating floor; the step up is a solid-wood almirah if you expect to move it three times.",
+       "checked": "2026-12-29",
+       "ratingsNote": "4.4 from 2,507 ratings, counted at Flipkart"
+      }
+     ]
     },
     {
      "slug": "walk-in",
      "name": "Walk-in",
      "gate": "",
      "empty": "What sells as a walk-in is a collapsible PP cupboard at 3.8 from 80,796 ratings (Rs 998); a built-in walk-in system does not come back with a rating and a count to point at.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
      "gate": "",
      "empty": "The almirah results are dominated by an engineered wood wardrobe at 3.7 from 16,335 ratings, and no steel almirah in them is rated well enough to recommend.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. One hinged wardrobe is waiting on a clean photograph."
@@ -174,29 +263,29 @@
      "slug": "dining-tables-and-chairs-solid-wood",
      "name": "Solid wood",
      "gate": "",
-     "empty": "The one solid wood dining set that comes closest is the Deuba Sheesham 4-seater at 4.4 from 1,201 ratings (Rs 13,861); it is a single set, and it is not on a card yet. Everything that sells in volume is a foldable engineered wood set at 4.2 from 8,449 (Rs 998).",
-     "emptyHead": "Nothing worth a card yet"
+     "empty": "The one solid wood dining set that comes closest on Flipkart is the Deuba Sheesham 4-seater at 4.4 from 1,201 ratings (Rs 13,861); it is a single set and it is not on a card yet. Everything that sells in volume is a foldable engineered wood set at 4.2 from 8,449 (Rs 998). The maker who sells solid wood direct is Wakefit, and its Rowen sheesham 6-seater is on wakefit.co at Rs 49,043 in stock with a three-year warranty - but the page publishes no rating and no count, so there is no owner record to put a card behind on a purchase of that size. That is the finding: on this branch the set with owners is small and cheap, and the set worth owning has no owners on record.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "glass-top",
      "name": "Glass top",
      "gate": "",
      "empty": "Glass-top dining sets are 4.1 from 8,104 ratings (Rs 19,999) and 4.2 from 795 at Rs 29,007.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "extendable",
      "name": "Extendable",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a dining table. The listing that comes closest is a multipurpose adjustable-height table on wheels at 4.3 from 8,254 ratings (Rs 1,764), which is not a dining table; every extendable dining set is 4.1 or below.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one listing that comes closest is a stackable plastic chair set at 4.3 from 1,371 ratings (Rs 9,390); the wooden dining chairs behind it carry 471.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. Foldable engineered wood sets are what sells here."
@@ -212,21 +301,70 @@
      "name": "Writing desks",
      "gate": "",
      "empty": "Study tables sell as Rs 300 folding laptop tables: 3.9 from 70,264 ratings (Rs 498) and 3.9 from 22,174 (Rs 298).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "computer-desks",
      "name": "Computer desks",
      "gate": "",
-     "empty": "Nothing here has earned a place yet. The volume sellers are foldable engineered wood tables at 4.2 from 13,379 (Rs 998) and 4.2 from 7,794 (Rs 1,642); the one listing that comes closest is a bare engineered wood office table at 4.4 from 5,405 (Rs 2,803).",
-     "emptyHead": "Nothing worth a card yet"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/desk-wakefit-shea-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Worktop",
+         "v": "120 x 60 cm, 18 mm engineered wood"
+        },
+        {
+         "k": "Finish",
+         "v": "Pumic grey laminate"
+        },
+        {
+         "k": "Height",
+         "v": "75 cm"
+        },
+        {
+         "k": "Frame",
+         "v": "Powder-coated steel, anti-wobble bracing"
+        },
+        {
+         "k": "Weight",
+         "v": "19.5 kg"
+        },
+        {
+         "k": "Assembly",
+         "v": "Knock-down, on delivery"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        }
+       ],
+       "brand": "Wakefit",
+       "name": "Shea Engineered Wood Study Table",
+       "price": 5849,
+       "store": "Wakefit",
+       "rating": 4.3,
+       "ratings": 2603,
+       "url": "https://www.wakefit.co/study-tables/shea-study-table/WSTSHEAPG",
+       "image": "photos/p6/desk-wakefit-shea-1.jpg",
+       "proof": "Maker's own page, read 29 December 2026: Rs 5,849 in stock, rated 4.3 from 2,603 reviews - reviews, not ratings, because the maker asks for one where a marketplace collects a star tap, and the two are not the same unit. Flipkart carries the same table twice: the Pumic Grey study listing (pid OSTGXDEVGHA39ZPT) at Rs 5,909 with 4.5 from 29 ratings, and the Columbian Walnut multipurpose listing (pid OSTGHUCBZGZYKKGH) at Rs 5,869 with 4.5 from 193 - different variants of one line, which is why neither listing carries the maker's sample. Dimensions, board thickness, warranty and frame come from the study listing's spec block: width 120 cm, height 75 cm, depth 60 cm, 18 mm engineered wood at 680-750 kg/m3, powder-coated metal frame, cable port, knock-down, one-year warranty. The frame is the Pumic Grey listing's own gallery image, matched on model WSTSHEAPG; the first frame I built was the Walnut variant's render and was replaced, because a render of the sibling is the same failure as a borrowed rating.",
+       "what": "A 120 x 60 cm desk at 75 cm - the height a normal chair expects - in 18 mm engineered wood on a powder-coated steel frame, sold by Wakefit direct at Rs 5,849.",
+       "does": "This is the first desk in this group that is furniture rather than a folding laptop table, and the two numbers that make it one are the 18 mm board and the 75 cm height. Most desks at this money are 15 mm particle board on thin legs, which is why they bow under a monitor in a year and why the height comes out at 72 or 73 cm, low enough that you sit hunched. Wakefit's own store carries 2,603 reviews at 4.3, which is a real sample rather than the twenty-nine on its Flipkart study-table listing. It also has a cable port through the top, edge banding on the board, and enough weight in the steel frame that it does not walk across the floor when you push back from it.",
+       "beat": "Where it loses: the top is particle board under a laminate, so a wet glass left overnight swells an edge and the swelling never goes back - the one-year warranty will not cover it, and one year is short for furniture you keep for a decade. It arrives knock-down, so any wobble it has is the wobble you assembled into it, and there are no drawers at all, only the open shelf underneath, which means papers live in a box on top of the desk. At 60 cm deep a 27-inch monitor sits closer than you would like; if that is the plan, the 75 cm deep desks are worth the extra. Cost to own is nothing beyond a dry cloth. It suits a rented flat or a corner of a bedroom that has to work as an office; the step up is a height-adjustable desk if standing part of the day matters.",
+       "checked": "2026-12-29",
+       "ratingsNote": "4.3 from 2,603 reviews, the maker's own count"
+      }
+     ]
     },
     {
      "slug": "height-adjustable",
      "name": "Height-adjustable",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a standing desk. What sells is a multipurpose adjustable table at 4.1 from 24,711 ratings; the 4.3 from 8,254 is a wheeled utility table, not a desk you stand at.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "3 branches, none answered yet. The weakest corner of the marketplace."
@@ -283,7 +421,6 @@
        "does": "The lumbar pad is the reason this chair keeps coming up: it slides up and down on its own track rather than being moulded into the back, so it lands in the curve of your lower back instead of digging in or floating in space. The mechanism calibrates its recline resistance to your weight with no lever to fiddle with, and the AN70 mesh stays taut enough that you sit against support rather than sinking into slack fabric. Longevity is what separates it from the Rs 5,000 chairs: an owner eight years in, ten hours a day, reports it still going, and a 2020 owner rates it above a costlier Featherlite on thigh and lumbar support.",
        "beat": "Where it loses: several owners find the headrest-version mesh slightly loose out of the box, and a few need a thin lumbar cushion because of a gap at the very bottom of the back - at 5 ft 8 the seat depth is right, at 6 ft 2 check it. Featherlite's own quality control is not perfect: one buyer was sent what looked like a returned unit, and the Astro model's lumbar has been reported arriving tilted. Cost to own is low - no consumable, three years of cover on the mechanisms, and mesh does not flatten like foam - but you are tied to Featherlite for parts after that. It suits someone who sits eight hours a day and wants one chair for a decade; if you want a chair that reclines flat and looks like a racing seat, the gaming branch above is the other answer.",
        "checked": "2026-12-28",
-       "mrp": 12999,
        "ratingsNote": "across the colour and headrest options"
       }
      ]
@@ -293,13 +430,13 @@
      "name": "Executive",
      "gate": "",
      "empty": "Executive chairs top out at 4.1 from 5,828 ratings (Green Soul Vienna, Rs 8,490) and 4.1 from 3,663 (a leatherette executive chair at Rs 7,398).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
      "gate": "",
-     "emptyHead": "Nothing worth a card yet",
+     "emptyHead": "Not built yet",
      "empty": "A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place."
     },
     {
@@ -307,7 +444,7 @@
      "name": "Stools",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a bar stool. The one that comes closest is a dual-step ladder stool at 4.3 from 1,805 ratings (Rs 746), which is a kitchen step, not a bar stool; the stools behind it are 4.0 from 1,980.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, two answered. The mesh chair and the gaming chair both carry a pick; the executive and stool branches state what the market has."
@@ -323,28 +460,28 @@
      "name": "Wood",
      "gate": "",
      "empty": "Coffee tables are 4.1 from 6,864 ratings (Rs 984) and 4.2 from 3,878 (Rs 978), and the wood ones with any build behind them are 3.9 from 2,420.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "marble-and-stone",
      "name": "Marble and stone",
      "gate": "",
      "empty": "Marble-look coffee tables are 4.1 from 3,016 ratings (Rs 2,183), 4.2 from 1,183 (Rs 869) and 4.3 from 401 (Rs 882).",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
      "gate": "",
      "empty": "The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Searched: only unnamed tables"
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
      "gate": "",
      "empty": "Nesting table sets are 4.2 from 777 ratings and 4.2 from 473.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. Coffee tables are flat-pack items at 4.2 or under."
@@ -360,28 +497,28 @@
      "name": "Bookcases",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The volume listings are unbranded wooden and plastic racks: the best is 4.4 from 4,007 ratings for a 4-tier open rack, and the next is 3.7 from 3,706.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "tv-units",
      "name": "TV units",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The one unit that comes closest is a wall-mounted engineered wood TV unit with four LED lights at 4.3 from 1,193 ratings (Rs 2,799); the rest of the branch is flat-pack units at 4.2 or under.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
      "gate": "",
      "empty": "Shoe racks sell as cheap engineered wood and bamboo stands: the best of them is 3.8 from 2,786 ratings (Rs 3,298) and the bamboo stands behind it are 3.9 from 1,908 at Rs 795.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
      "gate": "",
      "empty": "The volume seller is a plastic modular drawer system at 4.1 from 21,701 ratings (Rs 910); the wooden chests of drawers in the branch carry counts in the hundreds.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet."
