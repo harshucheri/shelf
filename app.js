@@ -331,6 +331,7 @@
         return `<div class="pick-card">
           <a class="pick-card-link" href="#/p/${esc(pickSlug(c, b, k))}">
             ${img ? `<div class="pick-card-shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">${p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}</div>` : ''}
+            ${p.pictureNote ? `<p class="pick-card-cap">${esc(p.pictureNote)}</p>` : ''}
             <div class="pick-card-body">
               <span class="pick-brand">${esc(p.brand)}</span>
               <h4 class="pick-card-name">${esc(p.name)}</h4>
@@ -391,6 +392,7 @@
       : '';
     const r = rateParts(p);
     return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
+      ${p.pictureNote ? `<p class="pick-card-cap">${esc(p.pictureNote)}</p>` : ''}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(p.name)}</h1>
