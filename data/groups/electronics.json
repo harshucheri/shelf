@@ -100,9 +100,9 @@
        "price": 79999,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
-       "image": "photos/p6/phone-pixel9-1.jpg",
+       "image": "photos/p14/phone-pixel9-2.jpg",
        "images": [
-        "photos/p6/phone-pixel9-1.jpg"
+        "photos/p14/phone-pixel9-2.jpg"
        ],
        "specs": [
         {
@@ -165,14 +165,43 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor size from GSMArena, lens and price from Apple and the Flipkart listing, all read 29 Dec 2026.",
        "why": "A 48 MP main camera on a 1/1.56-inch sensor with a 26 mm f/1.6 lens, which is a smaller sensor than the Pixel's."
+      },
+      {
+       "brand": "Samsung",
+       "name": "Galaxy S25, 50 MP main camera on a 1/1.56-inch sensor",
+       "price": 63999,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-256-gb/p/itmfa24ddc3cf130?pid=MOBHQCH6G5YNGNRG",
+       "image": "photos/p14/phone-s25-1.jpg",
+       "images": [
+        "photos/p14/phone-s25-1.jpg"
+       ],
+       "rating": 4.6,
+       "ratings": 27500,
+       "specs": [
+        {
+         "k": "Main sensor",
+         "v": "1/1.56 inch, 50 MP"
+        },
+        {
+         "k": "Lens",
+         "v": "Not printed in the source read"
+        },
+        {
+         "k": "Source",
+         "v": "Sensor size and megapixels from GSMArena"
+        }
+       ],
+       "proof": "Sensor size and megapixels read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch and 50 MP for the base Galaxy S25, from Samsung's own specification as carried there. Samsung's Indian page renders its specification table by script and returned no readable camera facts to a fetch. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
+       "what": "A phone whose 50 MP main camera sits on a 1/1.56-inch sensor, the same size as the iPhone's.",
+       "does": "It matches the iPhone on sensor area and prints more megapixels, which on the same sensor size buys resolution rather than light.",
+       "beat": "It sits below the iPhone only because the iPhone's f/1.6 lens and 26 mm focal length are printed and this one's lens is not, so the two tie on the fact that decides and the tie is stated rather than invented.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Sensor from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
+       "why": "A 50 MP main camera on a 1/1.56-inch sensor, the same sensor size as the iPhone 16's."
       }
      ],
-     "more": [
-      {
-       "name": "Samsung Galaxy S25 Ultra, 1/1.3 inch sensor, 200 MP",
-       "why": "its sensor and capacity were read from the same source but the base S25 was not, so comparing the Ultra against these two would not be like for like"
-      }
-     ]
+     "more": []
     },
     {
      "slug": "battery-life",
@@ -185,9 +214,9 @@
        "price": 79999,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
-       "image": "photos/p6/phone-pixel9-1.jpg",
+       "image": "photos/p14/phone-pixel9-3.jpg",
        "images": [
-        "photos/p6/phone-pixel9-1.jpg"
+        "photos/p14/phone-pixel9-3.jpg"
        ],
        "specs": [
         {
@@ -214,6 +243,44 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
        "why": "A 4,700 mAh cell charging at 27 W wired, which is the largest printed capacity of the phones compared here."
+      },
+      {
+       "brand": "Samsung",
+       "name": "Galaxy S25, 4,000 mAh, 25 W wired",
+       "price": 63999,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-256-gb/p/itmfa24ddc3cf130?pid=MOBHQCH6G5YNGNRG",
+       "image": "photos/p14/phone-s25-1.jpg",
+       "images": [
+        "photos/p14/phone-s25-1.jpg"
+       ],
+       "rating": 4.6,
+       "ratings": 27500,
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "4,000 mAh"
+        },
+        {
+         "k": "Wired charging",
+         "v": "25 W"
+        },
+        {
+         "k": "Wireless",
+         "v": "15 W, up to 4.5 W reverse"
+        },
+        {
+         "k": "Source",
+         "v": "Capacity and wattage from GSMArena"
+        }
+       ],
+       "proof": "Capacity and charging read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: a 4,000 mAh battery with 25 W wired, 15 W wireless and up to 4.5 W reverse. Samsung's Indian page renders by script and gave no readable battery facts to a fetch, so the figures come from the specification source. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
+       "what": "A phone with a 4,000 mAh cell charging at 25 W wired and 15 W wirelessly.",
+       "does": "It sits between the other two on capacity and beats the iPhone on charging watts.",
+       "beat": "Its 4,000 mAh is below the Pixel's 4,700 and above the iPhone's 3,561, so it is second on the fact that decides how long a day lasts.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Capacity from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
+       "why": "A 4,000 mAh cell charging at 25 W wired, between the Pixel's 4,700 and the iPhone's 3,561."
       },
       {
        "brand": "Apple",
@@ -252,12 +319,7 @@
        "why": "A 3,561 mAh cell that reaches half charge in 30 minutes on a 20 W adapter, against the Pixel's 4,700 mAh."
       }
      ],
-     "more": [
-      {
-       "name": "Samsung Galaxy S25 Ultra, 5,000 mAh, 45 W wired",
-       "why": "read from the same source but the base S25 was not, and no clean photograph of either exists on the shelf yet"
-      }
-     ]
+     "more": []
     }
    ],
    "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
