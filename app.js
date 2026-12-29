@@ -126,18 +126,24 @@
   };
   const pickSlug = (c, b, i) => c.slug + '--' + b.slug + (i ? '--' + (i + 1) : '');
 
+/* The footer is two micro lines: what the shelf holds, then how much of it is
+     answered and the oldest check behind any card. The one sentence about one
+     pick per branch now sits under the group name, where it is read. */
   function setFoot() {
-    const live = allCats().filter(isLive);
-    const picks = allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
-    // The date is the newest check any card carries, not a hand-maintained stamp:
-    // a build date in meta.json goes stale the moment someone checks a card.
-    let newest = '';
-    allCats().forEach((c) => c.branches.forEach((b) => listPicks(b).forEach((p) => {
-      if (p.checked && p.checked > newest) newest = p.checked;
-    })));
-    const checked = newest ? shortDate(newest) : DATA.built;
-    footmeta.textContent = `${DATA.groups.length} groups · ${allCats().length} categories · ${branchCount()} branches · ${picks} picks · checked ${checked}`;
+    const cats = allCats();
+    const picks = cats.reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
+    const oldest = siteOldest();
+    const counts = document.getElementById('footcounts');
+    if (counts) counts.textContent = `${DATA.groups.length} groups · ${cats.length} categories · ${branchCount()} branches`;
+    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · checked ${oldest ? prettyDate(oldest) : DATA.built}`;
   }
+
+  /* The date a branch, a category or the whole shelf was checked is the OLDEST
+     pick under it, never the newest: a branch is only as current as its stalest
+     card, and taking the newest date makes one fresh card cover a stale page. */
+  const oldestOf = (picks) => picks.reduce((d, p) => (p.checked && (!d || p.checked < d) ? p.checked : d), '');
+  const oldestUnder = (c) => oldestOf(c.branches.flatMap((b) => listPicks(b)));
+  const siteOldest = () => oldestOf(allCats().flatMap((c) => c.branches.flatMap((b) => listPicks(b))));
 
   /* ---------- navigation ---------- */
   function renderRail(activeCat) {
@@ -273,7 +279,7 @@
       const n = g.categories.length;
       const rows = g.categories.map((c) => {
         const answered = picksOf(c).length;
-        const meta = answered ? `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered` : `${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'}`;
+        const meta = `${answered} of ${c.branches.length}`;
         return `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
           <span class="catline-name">${esc(c.name)}</span>
           <span class="catline-meta">${meta}</span>${chev}
@@ -291,76 +297,101 @@
     </div>`;
   }
 
+/* ---------- group page, Broadsheet ---------- */
+  /* Rules and type do the work that borders and shadows do elsewhere: a brass
+     rule, the group name, the app's one sentence, then the index. The count is
+     always "answered of total" in numerals, so the word "branch" never reaches
+     the line and the singular fault cannot come back. */
   function group(s) {
     const g = groupBySlug(s);
     if (!g) return notFound();
-    renderRail(null); renderChips(null);
-    view.innerHTML = `<div class="page fade">
-      <header class="hero" style="--gc:${tint(g.name)}"><span class="hero-disc">${icon(g.name)}</span><h1 class="hero-title">${esc(g.name)}</h1></header>
-      ${(() => { const cs = g.categories.reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0); let nw = ''; g.categories.forEach((c) => c.branches.forEach((b) => listPicks(b).forEach((p) => { if (p.checked && p.checked > nw) nw = p.checked; }))); return `<div class="cat-meta"><span>${cs} ${cs === 1 ? 'card' : 'cards'}</span><span>${g.categories.length} ${g.categories.length === 1 ? 'category' : 'categories'}</span>${nw ? `<span>checked ${esc(shortDate(nw))}</span>` : ''}</div>`; })()}
-      <section class="treegroup">${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
-        <span class="catline-name">${esc(c.name)}</span>
-        <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches') : c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches')}</span>${chev}
-      </a>`).join('')}</section>
+    document.body.classList.add('bs');
+    const rows = g.categories.map((c) => {
+      const answered = picksOf(c).length;
+      const total = c.branches.length;
+      const dot = answered ? '<span class="dot" aria-hidden="true"></span>' : '';
+      return `<a class="row${answered ? '' : ' off'}" href="#/c/${esc(c.slug)}">
+        <span class="name">${esc(c.name)}</span><span class="lead" aria-hidden="true"></span>
+        <span class="count">${dot}${answered} of ${total}</span></a>`;
+    }).join('');
+    view.innerHTML = `<div class="wrap fade">
+      <div class="rule" aria-hidden="true"></div>
+      <h1 class="group">${esc(g.name)}</h1>
+      <p class="stand">One pick per branch where one answer is right. A second goes in only when it does a different job.</p>
+      <nav class="index" aria-label="${esc(g.name)} categories">${rows}</nav>
     </div>`;
   }
 
   /* ---------- category ---------- */
+/* ---------- branch page, Broadsheet ---------- */
+  const backArrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H6M11 6l-6 6 6 6"/></svg>';
+
+  /* The working behind a card - specs, proof, ratings, evidence note - stays on
+     the page as one quiet disclosure under the buy bar. The face is four things;
+     this is what a reader opens when they want to see how it was checked. */
+  function bsCheck(p) {
+    const bits = [];
+    if (p.specs && p.specs.length) {
+      bits.push(`<dl class="bs-specs">${p.specs.map((s) => `<dt>${esc(s.k)}</dt><dd>${esc(s.v)}</dd>`).join('')}</dl>`);
+    }
+    if (p.proof) bits.push(`<p>${esc(p.proof)}</p>`);
+    const r = rateParts(p);
+    if (r.text) bits.push(`<p>${r.on && p.rating ? esc(p.rating.toFixed(1)) + ' ' : ''}${esc(r.text)}</p>`);
+    if (p.checked) bits.push(`<p>Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>`);
+    if (p.evidenceNote) bits.push(`<p>${esc(p.evidenceNote)}</p>`);
+    if (!bits.length) return '';
+    return `<details class="bs-check"><summary class="micro">How this was checked</summary><div class="bs-check-body">${bits.join('')}</div></details>`;
+  }
+
+  function bsCard(p, first, more) {
+    const img = (p.images && p.images[0]) || '';
+    const shot = img
+      ? `<div class="shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${first ? 'eager' : 'lazy'}"></div>`
+      : '<p class="bs-nophoto micro">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
+    const cap = p.pictureNote ? `<p class="bs-cap micro">${esc(p.pictureNote)}</p>` : '';
+    const buy = p.url
+      ? `<a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>Buy at ${esc(p.store)}</span>${arrow}</a>`
+      : '';
+    return `<div class="pick">
+      <div class="bs-plate">${shot}${cap}</div>
+      <div class="body">
+        <span class="cbrand">${esc(p.brand)}</span>
+        <h3 class="name">${esc(p.name)}</h3>
+        <div class="line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
+        <p class="why">${esc(shortReason(p))}</p>
+        ${buy}
+        ${bsCheck(p)}
+        ${more && more.length ? `<details class="bs-check"><summary class="micro">Also considered \u00b7 ${more.length}</summary><div class="bs-check-body">${more.map((m) => `<p><strong>${esc(m.name)}</strong> ${esc(m.why)}</p>`).join('')}</div></details>` : ''}
+      </div>
+    </div>`;
+  }
+
   function category(s) {
     const c = catBySlug(s);
     if (!c) return notFound();
-    renderRail(c); renderChips(c);
-    const answered = picksOf(c).length;
+    document.body.classList.add('bs');
+    const g = DATA.groups.find((x) => x.categories.some((y) => y.slug === c.slug));
     const pickTotal = c.branches.reduce((n, b) => n + listPicks(b).length, 0);
+    const oldest = oldestUnder(c);
+    const meta = pickTotal
+      ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(oldest)}`
+      : 'Not checked yet';
     const rows = c.branches.map((b, i) => {
       const bg = (b.gate && b.gate !== c.gate) ? b.gate : (b.desc || '');
-      if (!listPicks(b).length) {
-        return `<article class="branch empty-branch" id="b-${esc(b.slug)}">
-          <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-          ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
-          ${b.empty ? `<div class="empty-card"><h4>${esc(b.emptyHead || 'Not built yet')}</h4><p>${esc(b.empty)}</p></div>` : ''}
-        </article>`;
+      const pl = listPicks(b);
+      const head = `<div class="branch-head"><h2>${esc(b.name)}</h2><span class="micro">${String(i + 1).padStart(2, '0')}</span></div>`;
+      const intro = bg ? `<p class="intro">${esc(bg)}</p>` : '';
+      if (!pl.length) {
+        return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}<p class="bs-wait micro">Not checked yet</p></article>`;
       }
-      const cards = listPicks(b).map((p, k) => {
-        const r = rateParts(p);
-        const img = (p.images && p.images[0]) || '';
-        /* The buy action sits under the price on the category card too, so a
-           reader never has to open a product to find the way to buy it. The card
-           itself is no longer one big anchor: a link inside a link is not a link,
-           so the photograph, brand, name and price are the link and the buy row
-           sits beside it, one per card. */
-        return `<div class="pick-card">
-          <a class="pick-card-link" href="#/p/${esc(pickSlug(c, b, k))}">
-            ${img ? `<div class="pick-card-shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(p.name)}" loading="${i === 0 && k === 0 ? 'eager' : 'lazy'}">${p.images.length > 1 ? `<span class="count-badge">${p.images.length} photos</span>` : ''}</div>` : ''}
-            ${p.pictureNote ? `<p class="pick-card-cap">${esc(p.pictureNote)}</p>` : ''}
-            <div class="pick-card-body">
-              <span class="pick-brand">${esc(p.brand)}</span>
-              <h4 class="pick-card-name">${esc(p.name)}</h4>
-              <div class="pick-card-line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
-            </div>
-          </a>
-          <div class="pick-card-tail">
-            ${buyRow(p)}
-            <p class="pick-card-why">${esc(shortReason(p))}</p>
-          </div>
-        </div>`;
-      }).join('');
-      return `<article class="branch" id="b-${esc(b.slug)}">
-        <div class="branch-head"><h3>${esc(b.name)}</h3><span class="branch-idx">${String(i + 1).padStart(2, '0')}</span></div>
-        ${bg ? `<p class="branch-intro">${esc(bg)}</p>` : ''}
-        ${cards}
-        ${b.alt ? `<a class="alt" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer"><span class="alt-label">Level with it</span><span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span><span class="alt-why">${esc(b.alt.level)}</span></a>` : ''}
-      </article>`;
+      return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${pl.map((p, k) => bsCard(p, i === 0 && k === 0, k === 0 ? b.more : null)).join('')}</article>`;
     }).join('');
-
-    view.innerHTML = `<div class="page fade">
-      <header class="cathero">
-        <a class="back" href="#/">← The shelf</a>
-        <h1>${esc(c.name)}</h1>
-        ${(() => { const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''; })()}
-        <div class="cat-meta"><span>${pickTotal} ${pickTotal === 1 ? 'card' : 'cards'}</span><span>${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered</span>${(() => { let nw = ''; c.branches.forEach((b) => listPicks(b).forEach((p) => { if (p.checked && p.checked > nw) nw = p.checked; })); return nw ? `<span>checked ${esc(shortDate(nw))}</span>` : ''; })()}<a href="#/g/${esc(slug(c.group))}">${esc(c.group)}</a></div>
-      </header>
-      <div class="branches">${rows}</div>
+    view.innerHTML = `<div class="wrap fade">
+      <a class="back" href="#/g/${esc(slug(g.name))}">${backArrow}${esc(g.name)}</a>
+      <h1 class="cat">${esc(c.name)}</h1>
+      ${c.blurb ? `<p class="blurb">${esc(c.blurb)}</p>` : ''}
+      <p class="meta micro">${esc(meta)}</p>
+      ${rows}
     </div>`;
   }
 
@@ -493,6 +524,7 @@
 
   function route() {
     document.body.classList.remove('is-home');
+    document.body.classList.remove('bs');
     const h = location.hash.replace(/^#\/?/, '');
     if (!h) return home();
     if (h === 'bar') return home();

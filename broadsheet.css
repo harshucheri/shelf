@@ -1,0 +1,390 @@
+/* Shelf - direction A, "Broadsheet", for the group page and the branch page only.
+   Every value here is the design agent's shelf-a.css, which is the source of truth;
+   every selector is scoped to body.bs so no other page in the app is touched.
+   Built by docs/notes/build-broadsheet-css.py - edit that, not this file. */
+
+@font-face{font-family:"Newsreader";src:url("./fonts/newsreader-400.woff2") format("woff2");
+  font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Inter";src:url("./fonts/inter-400.woff2") format("woff2");
+  font-weight:400 600;font-style:normal;font-display:swap;}
+
+body.bs {
+  --bs-paper: #f6f3ed;
+  --bs-ink: #15130f;
+  --bs-ink2: #5a5448;
+  --bs-ink3: #8b8475;
+  --bs-line: #e3dccd;
+  --bs-line2: #ece6da;
+  --bs-card: #fffdf9;
+  --bs-brass: #8a6a3c;
+  --bs-leader: #c6bcaa;
+  --bs-buy-hover: #000000;
+  --bs-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --bs-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --bs-gutter: 22px;
+  --bs-head: 54px;
+  --bs-radius: 8px;
+}
+@media (prefers-color-scheme: dark) {
+body.bs {
+  --bs-paper: #0f0e0c;
+  --bs-ink: #f4efe3;
+  --bs-ink2: #aaa294;
+  --bs-ink3: #7e7769;
+  --bs-line: #2b2822;
+  --bs-line2: #211f19;
+  --bs-card: #1a1813;
+  --bs-brass: #c2a172;
+  --bs-leader: #4a4437;
+  --bs-buy-hover: #ffffff;
+}
+}
+
+/* Shelf — direction A, Broadsheet.
+   Production CSS for the group page and the branch page.
+   Phone-first at 390. Desktop from 720. Light and dark.
+   Numbers here are the ones the sample screenshots were rendered from,
+   except the buy bar, which is the filled bar agreed after the sample. */
+
+
+
+
+
+/* ---------- reset ---------- */
+* { box-sizing: border-box; }
+body.bs html { -webkit-text-size-adjust: 100%; }
+body.bs body {
+  margin: 0;
+  background: var(--bs-paper);
+  color: var(--bs-ink);
+  font: 400 15px/1.5 var(--bs-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.bs img { display: block; max-width: 100%; }
+body.bs a { color: inherit; text-decoration: none; }
+body.bs h1, body.bs h2, body.bs h3, body.bs p, body.bs dl, body.bs dd, body.bs dt { margin: 0; }
+body.bs input { font: inherit; color: inherit; }
+
+/* small-caps micro label: the only place letter-spacing above .12em is allowed */
+body.bs .micro {
+  font: 500 9.5px/1 var(--bs-sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--bs-ink3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- top bar ---------- */
+body.bs .topbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: var(--bs-head);
+  padding: 0 var(--bs-gutter);
+  border-bottom: 1px solid var(--bs-line);
+}
+body.bs .brand-word {
+  font: 400 21px/1 var(--bs-serif);
+  letter-spacing: .055em;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--bs-ink);
+}
+body.bs .q {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid var(--bs-line);
+  background: transparent;
+  border-radius: 0;
+  padding: 6px 0 5px;
+  font: 400 13px/1 var(--bs-sans);
+  color: var(--bs-ink);
+  -webkit-appearance: none;
+  appearance: none;
+}
+body.bs .q::placeholder { color: var(--bs-ink3); }
+body.bs .q:focus { outline: none; border-bottom-color: var(--bs-ink3); }
+
+/* ---------- page frame ---------- */
+body.bs .wrap { padding: 0 var(--bs-gutter) 48px; }
+
+/* ---------- group page ---------- */
+body.bs .rule { width: 26px; height: 1px; background: var(--bs-brass); margin: 26px 0 18px; }
+
+body.bs h1.group {
+  font: 400 40px/1 var(--bs-serif);
+  letter-spacing: -.022em;
+}
+body.bs .stand {
+  margin-top: 14px;
+  max-width: 31ch;
+  font: 400 14px/1.55 var(--bs-sans);
+  color: var(--bs-ink2);
+}
+
+body.bs .index { margin-top: 28px; border-top: 1px solid var(--bs-ink); }
+
+/* One row per category. flex-end, not baseline: when a name wraps to two
+   lines the leader and the count follow the last line instead of hanging
+   off the first. The two margin-bottom values are optical: they put the
+   dotted rule and the count on the name's baseline. */
+body.bs .row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 15px 1px;
+  border-bottom: 1px solid var(--bs-line);
+}
+body.bs .row .name {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow-wrap: break-word;
+  font: 400 18.5px/1.2 var(--bs-serif);
+  letter-spacing: -.006em;
+  margin-bottom: 1px;
+}
+body.bs .row .lead {
+  flex: 1 1 14px;
+  min-width: 14px;
+  height: 0;
+  border-bottom: 1px dotted var(--bs-leader);
+  margin-bottom: 8px;
+}
+body.bs .row .count {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  margin-bottom: 6px;
+  font: 500 10px/1 var(--bs-sans);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--bs-ink2);
+  font-variant-numeric: tabular-nums;
+}
+/* the brass dot means "this category has its pick". It is never printed
+   on its own: a category with no pick prints no dot at all. */
+body.bs .row .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--bs-brass); }
+
+body.bs .row.off .name { color: var(--bs-ink3); }
+body.bs .row.off .count { color: var(--bs-ink3); }
+body.bs .row:active { background: rgba(21, 19, 15, .03); }
+body.bs .row:focus-visible { outline: 2px solid var(--bs-brass); outline-offset: 2px; }
+
+
+/* ---------- branch page ---------- */
+body.bs .back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--bs-line);
+  font: 500 9.5px/1 var(--bs-sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--bs-ink2);
+}
+body.bs .back svg { width: 11px; height: 11px; stroke: var(--bs-brass); flex: none; }
+body.bs .back:hover { color: var(--bs-ink); border-bottom-color: var(--bs-ink); }
+body.bs .back:focus-visible { outline: 2px solid var(--bs-brass); outline-offset: 3px; }
+
+body.bs h1.cat {
+  margin-top: 16px;
+  font: 400 44px/1 var(--bs-serif);
+  letter-spacing: -.024em;
+}
+body.bs .blurb {
+  margin-top: 12px;
+  max-width: 27ch;
+  font: 400 16px/1.5 var(--bs-sans);
+  color: var(--bs-ink2);
+}
+body.bs .meta { margin-top: 16px; }
+
+body.bs .branch { margin-top: 26px; border-top: 1px solid var(--bs-ink); padding-top: 18px; }
+body.bs .branch-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+body.bs .branch-head h2 { font: 400 25px/1.15 var(--bs-serif); letter-spacing: -.01em; }
+body.bs .intro {
+  margin-top: 8px;
+  max-width: 34ch;
+  font: 400 14.5px/1.55 var(--bs-sans);
+  color: var(--bs-ink2);
+}
+
+/* ---------- the pick ---------- */
+body.bs .pick { margin-top: 18px; }
+
+/* Phone: the photograph bleeds to both edges and carries hairlines top and
+   bottom, so it reads as a plate in a book rather than a tile. 24/25 is the
+   ratio of the cropped assets (1200x1250); object-fit:cover absorbs the
+   small variation between files. Never object-fit:contain here. */
+body.bs .shot {
+  margin: 26px calc(var(--bs-gutter) * -1) 0;
+  aspect-ratio: 24 / 25;
+  overflow: hidden;
+  border-top: 1px solid var(--bs-line);
+  border-bottom: 1px solid var(--bs-line);
+}
+body.bs .shot img { width: 100%; height: 100%; object-fit: cover; }
+
+body.bs .body { padding-top: 16px; }
+body.bs .cbrand {
+  font: 600 9.5px/1 var(--bs-sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--bs-brass);
+}
+body.bs .name {
+  margin-top: 9px;
+  font: 400 26px/1.14 var(--bs-serif);
+  letter-spacing: -.014em;
+}
+body.bs .line { display: flex; align-items: baseline; gap: 10px; margin-top: 12px; }
+body.bs .price {
+  font: 400 23px/1 var(--bs-serif);
+  letter-spacing: -.01em;
+  font-variant-numeric: tabular-nums;
+}
+body.bs .store {
+  font: 500 9.5px/1 var(--bs-sans);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--bs-ink3);
+}
+body.bs .why {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--bs-line);
+  max-width: 36ch;
+  font: 400 14.5px/1.6 var(--bs-sans);
+  color: var(--bs-ink2);
+}
+
+/* The only control on the page. Filled bar, 46 high, full width of the card
+   body on phone, inline from 720. */
+body.bs .buy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 46px;
+  margin-top: 20px;
+  border-radius: var(--bs-radius);
+  background: var(--bs-ink);
+  color: var(--bs-paper);
+  font: 500 10px/1 var(--bs-sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .15s ease;
+}
+body.bs .buy svg { width: 12px; height: 12px; stroke: var(--bs-paper); flex: none; }
+body.bs .buy:hover { background: var(--bs-buy-hover); }
+body.bs .buy:active { background: var(--bs-buy-hover); transform: translateY(1px); }
+body.bs .buy:focus-visible { outline: 2px solid var(--bs-brass); outline-offset: 2px; }
+
+/* ---------- desktop ---------- */
+@media (min-width: 720px) {
+  
+
+  /* The top bar lines up with the 940px content column, not the viewport. */
+  body.bs .topbar {
+    padding-left: max(var(--bs-gutter), calc((100% - 940px) / 2 + var(--bs-gutter)));
+    padding-right: max(var(--bs-gutter), calc((100% - 940px) / 2 + var(--bs-gutter)));
+  }
+  body.bs .wrap { max-width: 940px; margin: 0 auto; padding-bottom: 72px; }
+
+  body.bs h1.group { font-size: 54px; letter-spacing: -.026em; }
+  body.bs .stand { font-size: 16px; max-width: 42ch; margin-top: 16px; }
+
+  body.bs .row { padding: 18px 1px; }
+  body.bs .row .name { font-size: 21px; }
+  body.bs .row .count { font-size: 10px; margin-bottom: 7px; }
+  body.bs .row .lead { margin-bottom: 9px; }
+
+  body.bs h1.cat { font-size: 58px; margin-top: 20px; }
+  body.bs .blurb { font-size: 17.5px; max-width: 34ch; }
+  body.bs .branch { margin-top: 32px; }
+  body.bs .branch-head h2 { font-size: 28px; }
+  body.bs .intro { font-size: 16px; max-width: 40ch; }
+
+  /* Two columns: the plate on the left, the facts beside it. */
+  /* Two columns: the plate on the left, the facts beside it. The facts stay
+     top-aligned and the buy bar sits directly under the why line. The column
+     is allowed to be shorter than the plate: a printed page sets it that way,
+     and pinning the bar to the plate's bottom edge opens a hole under the copy. */
+  body.bs .pick {
+    display: grid;
+    grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+    margin-top: 24px;
+  }
+  body.bs .shot {
+    margin: 0;
+    aspect-ratio: 4 / 5;
+    max-height: 470px;
+    border: 1px solid var(--bs-line);
+  }
+  body.bs .body { padding-top: 2px; }
+  body.bs .name { font-size: 30px; line-height: 1.12; }
+  body.bs .price { font-size: 26px; }
+  body.bs .why { font-size: 16px; max-width: 46ch; }
+  body.bs .buy { display: inline-flex; min-width: 220px; padding: 0 26px; margin-top: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.bs .buy { transition: none; }
+  body.bs .buy:active { transform: none; }
+}
+
+/* ---------- the shell on these two pages: no rail, no chips, a two-line foot ---------- */
+body.bs .rail, body.bs .chips { display: none; }
+body.bs .topbar { justify-content: flex-start; border-bottom: 1px solid var(--bs-line); }
+body.bs .searchwrap { flex: 1 1 auto; max-width: none; margin: 0 0 0 16px; }
+body.bs .foot { padding: 0; }
+body.bs .foot-in { max-width: none; margin: 0; padding: 0 var(--bs-gutter) 48px; border-top: 0; }
+body.bs .foot .footlines { display: flex; flex-direction: column; gap: 7px; }
+body.bs .foot .micro { color: var(--bs-ink3); }
+body.bs .view { padding: 0; }
+
+/* The plate takes the photograph's own shape instead of a fixed 24/25.
+   The design's assets were cropped to that ratio; this shelf's are not - a
+   studio stroller shot is 0.73 wide, and forcing 24/25 on it with cover cut the
+   canopy off. The intent in the brief is a plate that bleeds to both edges with
+   a hairline top and bottom and never crops the product, so the ratio follows
+   the file and nothing is cut, contained or padded. */
+body.bs .shot { aspect-ratio: auto; }
+body.bs .shot img { width: 100%; height: auto; object-fit: fill; }
+@media (min-width: 720px) {
+  body.bs .shot { aspect-ratio: auto; max-height: none; }
+  body.bs .shot img { max-height: none; }
+}
+
+/* ---------- the working behind a card, one quiet disclosure ---------- */
+body.bs .bs-plate { min-width: 0; }
+body.bs .bs-cap { margin-top: 10px; color: var(--bs-ink3); letter-spacing: .1em; line-height: 1.5; }
+body.bs .bs-nophoto { margin-top: 26px; color: var(--bs-ink3); letter-spacing: .1em; line-height: 1.5; }
+body.bs .bs-wait { margin-top: 14px; color: var(--bs-ink3); }
+body.bs .bs-check { margin-top: 22px; border-top: 1px solid var(--bs-line); padding-top: 12px; }
+body.bs .bs-check summary { cursor: pointer; list-style: none; color: var(--bs-ink3); }
+body.bs .bs-check summary::-webkit-details-marker { display: none; }
+body.bs .bs-check summary::after { content: " +"; }
+body.bs .bs-check[open] summary::after { content: " 2"; }
+body.bs .bs-check-body { padding-top: 12px; }
+body.bs .bs-check-body p { font: 400 13.5px/1.65 var(--bs-sans); color: var(--bs-ink2); max-width: 46ch; margin-top: 10px; }
+body.bs .bs-specs { display: grid; grid-template-columns: minmax(0,11ch) minmax(0,1fr); gap: 6px 12px;
+  font: 400 13.5px/1.5 var(--bs-sans); color: var(--bs-ink2); }
+body.bs .bs-specs dt { font: 500 9.5px/1.7 var(--bs-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--bs-ink3); }
+body.bs .bs-specs dd { margin: 0; }
+
+/* the footer's micro lines, on every page: the shell keeps one footer */
+.foot .micro { font: 500 9.5px/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase;
+  color: var(--ink-3); font-variant-numeric: tabular-nums; }
+
+@media (min-width: 720px) {
+  body.bs .foot-in { max-width: 940px; margin: 0 auto; padding: 0 var(--bs-gutter) 72px; }
+}
