@@ -161,6 +161,17 @@ tablets and the Scotch-Brite squeegee (all Flipkart, which answers 429 to every 
 printed facts stand as dated readings until a route to those listings opens; none of them is a maker page, so the
 maker-first sweep has nothing to fall back on here. Recorded rather than guessed.
 
+## Batch 4: desk and stationery (7 cards) - deciding facts set, cards unreadable
+
+All four category gates now name their deciding printed fact: lumens with colour temperature for a desk lamp, height
+range with load rating for a stand, capacity with closure for filing, and ink type with pack size for a pen.
+
+Every card in this group is a Flipkart listing - Havells Moderna Plus, Philips Breeze, both Portronics stands, the
+Pilot Hi-Tecpoint, Reynolds Jiffy and DOMS Proxima - and Flipkart answers 429 to every fetch, so none could be
+re-read today. Two of them are worth a second look when a route opens: the Havells lamp stands on 4.0 from 6 ratings,
+which is under the door on a very thin sample, and the Philips Breeze prints no lumen figure on its listing. Both
+cards already say what they rest on.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health

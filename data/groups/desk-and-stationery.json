@@ -5,7 +5,7 @@
    "slug": "desk-lamps",
    "name": "Desk lamps",
    "kind": "mainstream",
-   "gate": "Light that does not tire your eyes at night, aimed where you need it.",
+   "gate": "The deciding fact is the printed lumen output with its colour temperature, and the CRI where the maker gives it: a study lamp that prints watts and no lumens has told you how much power it draws, not how much light lands on the page.",
    "branches": [
     {
      "slug": "desk-lamps-study-lamps",
@@ -110,7 +110,7 @@
    "slug": "chairs-and-stands",
    "name": "Chairs and stands",
    "kind": "mainstream",
-   "gate": "Something that holds the weight, at a height that saves your neck.",
+   "gate": "The deciding fact is the printed height range and the printed load rating, because a stand that fits 26 to 35 cm laptops and holds the weight is a stand, and one that prints neither is a shape.",
    "branches": [
     {
      "slug": "chairs-and-stands-chairs",
@@ -212,7 +212,7 @@
    "slug": "filing",
    "name": "Filing",
    "kind": "mainstream",
-   "gate": "Something that holds the paper you keep, that you will open again.",
+   "gate": "The deciding fact is the printed capacity in sheets or litres and the closure, since a folder that prints neither is a folder you find out about after it spills.",
    "branches": [
     {
      "slug": "label-printers",
@@ -229,7 +229,7 @@
    "slug": "writing-and-paper",
    "name": "Writing and paper",
    "kind": "mainstream",
-   "gate": "Pens and paper that state the things the aisle actually prints: ink type, pack size, refill or not, and the tip size where the maker gives it.",
+   "gate": "The deciding fact is the printed ink type with the pack size, and the tip size where the maker gives it, because those three numbers are what a pen purchase actually is.",
    "desc": "The pen in the drawer and the paper under it, bought again every term.",
    "branches": [
     {
