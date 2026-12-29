@@ -102,3 +102,25 @@ Category `adhesives` under tools-and-hardware, branch `wood-adhesive`.
   under the door. Re-check when a listing carries a real sample.
 - Araldite's own site lists product pages in its sitemap that return 404 to a fetch, so the
   brochure PDF was the route to its printed figures.
+
+## Oral care — TOOTHPASTE CARDED, 29 Dec 2026
+
+New category `oral-care` under personal care, branch `toothpaste`.
+
+- **Carded: Curaprox Be You, 60 ml, Rs 1,200 on curaprox.in.** The maker's Swiss page prints
+  fluoride value 950 and RDA 50.0, SLS-free, with sodium monofluorophosphate and a silica-led
+  abrasive system including nano hydroxyapatite and calcium carbonate. The Indian store's
+  ingredient list matches the Swiss one line for line, so the figures transfer with that check
+  and the card says where they came from.
+- **Refused transfer: Colgate Total.** The UK page prints "Contains: Stannous Fluoride and Sodium
+  Fluoride. Total Fluoride content: 1450 ppm", but the Indian product is Dual Zinc plus Arginine
+  with sodium fluoride and zinc citrate - a different formulation, so the 1450 figure belongs to a
+  different tube and was not moved onto an Indian card.
+- **Measured on the Indian shelf:** Colgate Strong Teeth prints "1000 ppm max. of available
+  fluoride when packed"; Sensodyne Repair & Protect India is listed as sodium fluoride 927 ppm.
+- **Literature:** Sebastian et al., J Clin Diagn Res 2015;9(10):ZC09-ZC12, measured total and free
+  fluoride across Indian brands and found calcium-abrasive pastes carrying 15 to 50 per cent less
+  free available fluoride, with silica-abrasive sodium fluoride pastes keeping almost all of it.
+- The branch line says what the practical answer is: what is on sale here prints 950 to 1000, the
+  band caries prevention turns on is 1350 to 1500, and the only pastes above it are the 5000 ppm
+  ones a dentist directs.

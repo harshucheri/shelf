@@ -2,6 +2,69 @@
  "name": "Personal care",
  "categories": [
   {
+   "slug": "oral-care",
+   "name": "Oral care",
+   "kind": "mainstream",
+   "gate": "A paste that prints its fluoride concentration in ppm and names its abrasive system, or a brush that prints its filament diameter in millimetres.",
+   "desc": "The two things a person uses twice a day, judged on the numbers the pack prints rather than the word on the box.",
+   "blurb": "A toothpaste is decided by two printed numbers, the fluoride in ppm and the abrasive it carries, and a brush by one, the filament diameter in millimetres. Soft is a measurement, not a word. Where a pack prints neither, it does not go up, however good the box looks.",
+   "branches": [
+    {
+     "slug": "toothpaste",
+     "name": "Toothpaste",
+     "gate": "A paste that prints its fluoride concentration in ppm, with the abrasive system named beside it, because the Indian literature found calcium-abrasive pastes locking up to half their fluoride.",
+     "desc": "Judged on the printed ppm and the printed abrasive. What is on sale in India prints 950 to 1000; the band that caries prevention turns on is 1350 to 1500, and the only pastes here above it are the 5000 ppm ones a dentist directs, which are a clinical decision rather than a shopping one.",
+     "picks": [
+      {
+       "brand": "Curaprox",
+       "name": "Be You toothpaste, 60 ml",
+       "price": 1200,
+       "store": "curaprox.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count published on the Indian store",
+       "url": "https://curaprox.in/toothpaste/daily-toothpaste/toothpaste-be-you-blackberry-p688",
+       "image": "photos/p2/toothpaste-curaprox-beyou.jpg",
+       "images": [
+        "photos/p2/toothpaste-curaprox-beyou.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fluoride",
+         "v": "950 ppm, printed as the fluoride value on the maker's Swiss page for the Be You range"
+        },
+        {
+         "k": "Abrasivity",
+         "v": "RDA 50.0, printed on the same page"
+        },
+        {
+         "k": "Fluoride salt",
+         "v": "Sodium monofluorophosphate, in the ingredient list"
+        },
+        {
+         "k": "Abrasive system",
+         "v": "Hydrated silica with calcium carbonate and nano hydroxyapatite - a silica-led system, which the Indian literature found keeps its fluoride available"
+        },
+        {
+         "k": "Free from",
+         "v": "SLS-free, as the maker prints it"
+        },
+        {
+         "k": "Size",
+         "v": "60 ml"
+        }
+       ],
+       "proof": "Rs 1,200 for 60 ml on curaprox.in, the Indian store, read 29 Dec 2026. The fluoride value of 950 and the RDA of 50.0 are printed on the maker's own Swiss page, curaprox.ch/products/be-you-toothpaste, and the ingredient list there matches the Indian listing line for line on the fluoride salt and the surfactants - so the figures are the maker's, transferred with that check rather than assumed.",
+       "what": "A Swiss everyday paste with a printed 950 ppm fluoride and a printed RDA of 50, in a 60 ml tube that costs more than a family pack of anything on the supermarket shelf.",
+       "does": "This is the paste in the branch that answers the gate completely: both numbers are printed by the maker, 950 ppm fluoride and RDA 50, and the abrasive is a silica-led system rather than a calcium carbonate one, which matters because the Indian literature found calcium-abrasive pastes carrying up to half their fluoride locked up and unavailable. It is SLS-free, which suits a mouth that reacts to foaming agents, and the flavour is the point of the range rather than an afterthought.",
+       "beat": "It is 950 ppm, which is under the 1350 to 1500 band that caries prevention in adults turns on, and no amount of packaging changes that. At Rs 1,200 for 60 ml it is roughly twenty times the price per gram of the mass-market pastes, and the honest reason to buy it is the printed RDA, the silica system and the SLS-free formula, not the fluoride figure. Anyone who needs the high band needs a dentist's 5000 ppm paste, which is a clinical decision rather than a purchase.",
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "dental",
    "name": "Dental",
    "kind": "mainstream",
