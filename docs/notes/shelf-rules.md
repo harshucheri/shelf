@@ -194,3 +194,10 @@ everything the page says, not just the claim it was attached to.
 The case that wrote the rule: Shuunnya Care's toothpaste page advertises four NABL reports and its
 only report link downloads a one-page file reading "mock 3rd-party quality report (for testing)",
 with protein, purity and moisture figures. The brand came off the candidate list on that alone.
+
+**A missing count is a fact about the page, never about the market.** The rating line for a card with no count now
+renders the card's own ratingsNote, and falls back to "sold direct from the maker, no rating published on the maker
+page". The old fallback said "no public rating count", which reads as a claim that nobody anywhere has rated the
+thing. The Oracura case is why this rule exists: the OC200 card said the brand publishes no rating, while Oracura's
+own page for the OC450 in the same store printed 4.3 from 458 reviews. A phrase the shell no longer prints must not
+survive as baked text in a card either, because the next person copies the data file, not the shell.

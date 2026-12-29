@@ -16,9 +16,10 @@
   // Rating line: names where the count comes from, and says so when there is no public count.
   function rateParts(p) {
     // A score with no count of its own is still evidence: show it, and say what the count really is.
+    // With no count at all, say what the page does, never what the market does: an unread page is not an absent rating.
     if (!p.ratings) {
       if (p.rating) return { on: true, text: p.ratingsNote || 'count shared across variants, so none is claimed' };
-      return { on: false, text: p.ratingsNote || 'no public rating count' };
+      return { on: false, text: p.ratingsNote || 'sold direct from the maker, no rating published on the maker page' };
     }
     // A note that already opens with the rating and count replaces the prefix rather than following it.
     if (p.ratingsNote && /^\d(?:\.\d)?\s+from\s/.test(p.ratingsNote)) return { on: false, text: p.ratingsNote };
