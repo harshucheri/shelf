@@ -977,6 +977,54 @@
        "why": "Vegetable-tanned leather with solid brass fittings and room for a 15-inch laptop, though Hidesign prints no grade and no warranty."
       },
       {
+       "brand": "Coach",
+       "name": "Brooklyn shoulder bag 39, natural grain leather",
+       "price": 62500,
+       "store": "Coach India",
+       "url": "https://coach.in/product/brooklyn-shoulder-bag-39-17635014",
+       "image": "photos/p14/purse-coach-brooklyn39-1.jpg",
+       "images": [
+        "photos/p14/purse-coach-brooklyn39-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Natural grain leather, grade not named"
+        },
+        {
+         "k": "Size",
+         "v": "15 1/4 x 17 x 4 3/4 inches, printed by the maker"
+        },
+        {
+         "k": "Handle drop",
+         "v": "12 1/2 inches"
+        },
+        {
+         "k": "Laptop",
+         "v": "Fits a 15-inch machine"
+        },
+        {
+         "k": "Closure",
+         "v": "Magnetic snap, inside snap pocket"
+        },
+        {
+         "k": "Hardware",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Coach's own Indian store, coach.in, on 29 Dec 2026: MRP Rs 62,500 inclusive of tax, style CU044 B4 T2, natural grain leather, inside snap pocket, magnetic snap closure, handle with a 12 1/2 inch drop, fits a 15-inch laptop, 15 1/4 x 17 x 4 3/4 inches. The page prints no hardware metal and no warranty term, and 14-day returns are the only cover it offers. It prints no buyer rating or count.",
+       "what": "A large natural grain leather shoulder bag with a printed size and room for a 15-inch laptop.",
+       "does": "It prints its measurements, its handle drop and what fits inside, which is more than most handbag pages give.",
+       "beat": "Hidesign leads it because Hidesign names the metal of its fittings as solid brass, and this page will not say what its hardware is made of, at more than six times the price.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
+       "why": "Natural grain leather measured in inches, a 12.5-inch handle drop and room for a 15-inch laptop, with no hardware metal or warranty printed."
+      },
+      {
        "brand": "Da Milano",
        "name": "Saffiano leather shopper, 32.5 cm, zip top",
        "price": 21999,
