@@ -5,7 +5,7 @@
    "slug": "vacuum-and-mops",
    "name": "Vacuum and mops",
    "kind": "mainstream",
-   "gate": "Suction or a wringing action that actually lifts dirt, with parts you can replace.",
+   "gate": "The deciding fact is the printed suction in Pa together with the printed runtime in minutes on one charge; a vacuum that prints a pascal figure and no runtime has told you half of what it does.",
    "branches": [
     {
      "slug": "robot",
@@ -199,7 +199,7 @@
    "slug": "detergents",
    "name": "Detergents",
    "kind": "mainstream",
-   "gate": "A dose that cleans a real load, in the machine you actually have.",
+   "gate": "The deciding fact is the printed dose, because the dose is what turns a shelf price into a cost per wash and that is the only comparison between a 1 litre liquid and a 5 kg pouch that means anything.",
    "branches": [
     {
      "slug": "front-load",
@@ -409,7 +409,7 @@
    "slug": "dishwash",
    "name": "Dishwash",
    "kind": "mainstream",
-   "gate": "A dose that shifts Indian grease, in a pack that lasts a month.",
+   "gate": "The deciding fact is the printed dose for a gel or liquid and the printed tablet count for a machine, so the cost per wash or per load can be worked out instead of guessed.",
    "branches": [
     {
      "slug": "gel-and-liquid",
@@ -531,7 +531,7 @@
    "slug": "bins-and-bags",
    "name": "Bins and bags",
    "kind": "mainstream",
-   "gate": "A bin that opens without fuss, and bags that fit it without splitting.",
+   "gate": "The deciding fact is the printed bag thickness in microns and the printed capacity in litres, because a bag that prints neither tears at a weight nobody can predict.",
    "branches": [
     {
      "slug": "pedal-bins",
@@ -562,7 +562,7 @@
    "slug": "cleaning-tools",
    "name": "Cleaning tools",
    "kind": "mainstream",
-   "gate": "Tools that reach the dirt, that you will actually use every week.",
+   "gate": "The deciding fact is the printed construction - a doubled blade, a replaceable head, a handle that does not bend - since a wiper or brush that prints none of those is a shape rather than a tool.",
    "branches": [
     {
      "slug": "brushes",
