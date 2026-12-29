@@ -353,8 +353,12 @@
     const rejects = (b.more || []).length;
     const cards = pl.length;
     const total = cards + rejects;
-    const note = b.fieldNote || 'the candidates recorded on this shelf, not yet an enumeration of the market';
-    return `<p class="field-line"><strong>${total}</strong> candidate${total === 1 ? '' : 's'} considered here: ${cards} carded, ${rejects} rejected with the figure that lost it. ${esc(note)}</p>`;
+    const carded = cards === 1 ? 'one carded' : cards + ' carded';
+    const rejected = rejects
+      ? (rejects === 1 ? 'one rejected with the figure that lost it' : rejects + ' rejected with the figure that lost each')
+      : 'none rejected yet';
+    const note = b.fieldNote || 'That is the field recorded on this shelf; it is not yet an enumeration of everything sold in India for this product.';
+    return `<p class="field-line"><strong>${total}</strong> candidate${total === 1 ? '' : 's'} considered here: ${carded}, ${rejected}. ${esc(note)}</p>`;
   }
 
   function branchExtras(c, b) {
