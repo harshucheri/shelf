@@ -547,6 +547,68 @@
     }
    ],
    "blurb": "Safety gear by the standard it is certified to, because a helmet or a glove is the one purchase where the claim is the product."
+  },
+  {
+   "slug": "adhesives",
+   "name": "Adhesives",
+   "kind": "mainstream",
+   "gate": "A maker's printed coverage or bond strength, with the pack size, on an adhesive sold for a named job.",
+   "desc": "The glue in the drawer, bought by the job rather than by the tube.",
+   "blurb": "An adhesive is only as good as the two things the maker prints: how far the pack goes and what it is meant to stick. The shelf starts with the wood glue whose technical sheet gives both.",
+   "branches": [
+    {
+     "slug": "wood-adhesive",
+     "name": "Wood adhesive",
+     "gate": "A wood glue whose maker prints its coverage per kilo and its press time, in a pack size you can price per square foot.",
+     "desc": "For furniture, laminate and anything with two porous faces that can be clamped.",
+     "picks": [
+      {
+       "brand": "Fevicol",
+       "name": "SH woodworking adhesive, 500 g",
+       "price": 180,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 6131,
+       "url": "https://www.flipkart.com/fevicol-sh-ultimate-woodworking-pasting-wood-laminate-mdf-particleboard-adhesive/p/itme75a68af456dd",
+       "image": "photos/p6/adhesive-fevicol-sh-500g.jpg",
+       "images": [
+        "photos/p6/adhesive-fevicol-sh-500g.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Coverage",
+         "v": "About 45 to 50 sq ft per kg at 150 g per sq m, printed in Pidilite's technical data sheet for Fevicol SH"
+        },
+        {
+         "k": "Press time",
+         "v": "Keep the joint under pressure for 24 hours; pressure can be released after 2 to 3 hours, per the same sheet"
+        },
+        {
+         "k": "pH",
+         "v": "4 to 6, printed in the sheet"
+        },
+        {
+         "k": "Viscosity",
+         "v": "200 to 300 poise at 30 C, printed in the sheet"
+        },
+        {
+         "k": "Size",
+         "v": "500 g, printed on the jar"
+        },
+        {
+         "k": "Job",
+         "v": "Wood, laminate, MDF and particleboard, as the listing and the label name them"
+        }
+       ],
+       "proof": "4.4 from 6,131 ratings at Rs 180 for the 500 g jar on the Flipkart listing that carries the price, read 29 Dec 2026; the label in the maker's own photograph prints Net Quantity 500 g and synthetic resin adhesive, and Pidilite's technical data sheet for Fevicol SH prints the coverage of 45 to 50 sq ft per kg, the pH of 4 to 6 and the 24-hour press time.",
+       "what": "The white wood glue every carpenter in the country uses, in a 500 g jar: a synthetic resin emulsion that grabs while it is wet and holds once it has dried under pressure.",
+       "does": "This is the one adhesive in the aisle whose maker prints how far a jar goes: 45 to 50 square feet per kilo at 150 grams per square metre, which makes a 500 g jar worth roughly 22 to 25 square feet of glued joint - a chair, a shelf, a repaired drawer. It is also the one that tells you what to do with it: thin coat on both faces for hardwood, press for 24 hours, and you can take the clamps off after two or three.",
+       "beat": "It is a wood glue, not a general one: it needs porous faces and pressure, so it will not fix a broken mug, a metal bracket or anything that cannot be clamped overnight. The 24-hour press is the part people skip and then blame the glue for. A 500 g jar is Rs 180 and lasts a household years if the lid is kept on; the same maker's epoxy is the one to reach for when the joint has to hold without clamps.",
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

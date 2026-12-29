@@ -87,3 +87,18 @@ one in anything a person can read:
 Parked on a market fact, not a listing fact, so it stays parked until the market changes. Retry route
 if it does: a retailer spec table that has been expanded, or a photograph of the pack printing the
 heat figure in degrees - the same route that is open for bulbs.
+
+## 6. Adhesives — CARDED (one pick), 29 Dec 2026
+
+Category `adhesives` under tools-and-hardware, branch `wood-adhesive`.
+
+- **Carded: Fevicol SH woodworking adhesive, 500 g, Rs 180, 4.4 from 6,131 ratings on Flipkart.**
+  Pidilite's own technical data sheet for Fevicol SH prints coverage of 45 to 50 sq ft per kg at
+  150 g per sq m, pH 4 to 6, viscosity 200 to 300 poise and a 24-hour press time with clamps
+  releasable after 2 to 3 hours. The label in the maker's photograph prints Net Quantity 500 g.
+- **Held out: Araldite Standard and Klear 5 epoxy.** Pidilite's Araldite brochure prints a bond
+  strength of 120 kg/sq cm for Standard and 112 kg/cm2 on metals, which is the figure this branch
+  wants, but the Flipkart listings read 4.0 from 744 ratings, 3.9 from 92 and 4.0 from 28 - all
+  under the door. Re-check when a listing carries a real sample.
+- Araldite's own site lists product pages in its sitemap that return 404 to a fetch, so the
+  brochure PDF was the route to its printed figures.
