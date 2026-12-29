@@ -93,8 +93,92 @@
      "slug": "non-stick-pfas-free",
      "name": "Non-stick, PFAS-free",
      "gate": "A non-stick surface that says what it is made of and is free of PFAS.",
-     "empty": "A pan whose coating names its chemistry and says it is free of PFAS, not just the usual PFOA line. What sells as ceramic non-stick on Flipkart today is mostly unbranded or a marketplace label, and the branded ceramic pans either do not say what the coating is or print PFOA-free and stop there. A card goes up when a maker publishes the coating and stands behind it.",
-     "emptyHead": "No pan here names its coating chemistry"
+     "picks": [
+      {
+       "brand": "Wonderchef",
+       "name": "Natura Ceramic fry pan, 20 cm, 1.2 L, soft peach",
+       "price": 899,
+       "store": "wonderchef.in",
+       "url": "https://wonderchef.in/products/natura-ceramic-fry-pan-20cm-peach-grey",
+       "image": "photos/p3/pan-wonderchef-natura-20.jpg",
+       "images": [
+        "photos/p3/pan-wonderchef-natura-20.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Coating",
+         "v": "Ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium"
+        },
+        {
+         "k": "Body",
+         "v": "99.9% virgin aluminium"
+        },
+        {
+         "k": "Size",
+         "v": "20 cm, 1.2 L"
+        },
+        {
+         "k": "Cooktops",
+         "v": "Induction, gas and electric"
+        },
+        {
+         "k": "Care",
+         "v": "Wipe clean or dishwasher"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        }
+       ],
+       "proof": "Rs 899 for the 20 cm Natura fry pan read on Wonderchef's own store on 29 Dec 2026; that product page prints the ceramic coating as free from PFAS, PFOA, PTFE, lead and cadmium, the 99.9% virgin aluminium body, induction, gas and electric compatibility, the dishwasher instruction and the 2-year warranty. No rating is claimed: Flipkart carries no listing for the Natura line at all, checked on 29 Dec 2026, only Wonderchef's Tivoli and Ebony pans.",
+       "what": "A small ceramic-coated fry pan for eggs, a tadka, a single dosa: aluminium under a ceramic non-stick layer, on a stay-cool handle.",
+       "does": "It is the only pan in this aisle whose coating chemistry is printed. Ceramic is the non-stick that skips PFAS entirely rather than being a PTFE made without PFOA, and the page names what it is free of - PFAS, PFOA, PTFE, lead, cadmium - rather than saying 'non-stick' and stopping. The aluminium body takes induction as well as gas, and at 20 cm and Rs 899 it is the cheapest way into the line.",
+       "beat": "Ceramic gives up its release sooner than PTFE: expect a year or two of daily use before eggs start sticking, where a PTFE pan lasts longer but is the thing this branch exists to avoid. It also has no owners behind it - no rating is claimed, because the maker's line is not on Flipkart at all. The 24 cm card above is the same pan with more room for Rs 250 more.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Wonderchef",
+       "name": "Natura Ceramic fry pan, 24 cm, 1.8 L, soft peach",
+       "price": 1149,
+       "store": "wonderchef.in",
+       "url": "https://wonderchef.in/products/natura-ceramic-fry-pan-24cm-peach-grey",
+       "image": "photos/p3/pan-wonderchef-natura-24.jpg",
+       "images": [
+        "photos/p3/pan-wonderchef-natura-24.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Coating",
+         "v": "Ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium"
+        },
+        {
+         "k": "Body",
+         "v": "99.9% virgin aluminium"
+        },
+        {
+         "k": "Size",
+         "v": "24 cm, 1.8 L"
+        },
+        {
+         "k": "Cooktops",
+         "v": "Induction, gas and electric"
+        },
+        {
+         "k": "Care",
+         "v": "Wipe clean or dishwasher"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        }
+       ],
+       "proof": "Rs 1,149 for the 24 cm Natura fry pan read on Wonderchef's own store on 29 Dec 2026; that product page prints the ceramic coating as free from PFAS, PFOA, PTFE, lead and cadmium, the 99.9% virgin aluminium body, induction, gas and electric compatibility, the dishwasher instruction and the 2-year warranty. No rating is claimed: Flipkart carries no listing for the Natura line at all, checked on 29 Dec 2026.",
+       "what": "The same ceramic pan one size up, for a family breakfast or a curry base that needs room to move.",
+       "does": "24 cm and 1.8 L is the size most Indian kitchens actually reach for, and it keeps the printed chemistry that earns the branch: ceramic over virgin aluminium, named free of PFAS, PFOA, PTFE, lead and cadmium, induction-capable, dishwasher-safe and covered for two years. At Rs 1,149 it is Rs 250 over the 20 cm.",
+       "beat": "Same trade as the card above - ceramic releases for a shorter life than PTFE, so it is a pan you replace rather than inherit, and the brand store publishes no rating for it. If you cook for one, the 20 cm is the better buy; if you want a lid and a deeper vessel, the Natura kadhai is Rs 1,499 on the same page.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "pressure-cookers",
