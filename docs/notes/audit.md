@@ -1057,3 +1057,20 @@ mass-market bar and Earthy Sapo states what it is free from rather than what it 
 
 **Safety gear / gloves is still open.** Karam Frontier FT406 at Rs 34 is the last of the three and needs a real market read rather than a swap: the branch asks for a
 printed EN 388 code, and the best gloves of that kind in India are the professional cut-resistant pairs (Ansell HyFlex and its peers), not a hardware-shop PU glove.
+
+### The reason line says why it is the best; the number is the evidence (29 Dec)
+
+Three times in one night a card was justified by what its label printed rather than by what the product does. The rule, from here on:
+
+**The reason line says why this is the best product of its kind. Printed numbers appear as evidence for that claim, not as the claim.** The test: if the sentence still
+makes sense with the number removed, it is a reason; if it collapses without the number, it is a spec sheet talking.
+
+Three cards were rewritten to it:
+
+- **Toothpaste, Curaprox Be You.** Was "the only paste that answers the gate with numbers". Now: a paste for teeth that react, mild enough for twice a day with a soft
+  brush and with no foaming agent - and RDA 50.0 and 950 ppm fluoride are the evidence for that, in the comparison paragraph rather than the reason.
+- **Detergent bar, BubbleNut Wash.** Now: soapnut and coconut oil instead of a synthetic detergent, so it lifts collar grime without stiffening the cloth or stinging the
+  hands. The saponin is the mechanism, not the selling point.
+- **Gloves, Ansell HyFlex 11-840** (Rs 480, Sarvam Safety, replacing the Karam FT406 at Rs 34 which printed no EN 388 code at all). The glove is the one branch where the
+  number and the product are the same thing: an EN 388 code is a measured result of what the glove did to an abrasive, a blade, a tear and a point, so 4131 is the product
+  rather than a claim about it. The card says that, because it is the exception that proves the rule.

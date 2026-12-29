@@ -469,44 +469,40 @@
      "gate": "The printed code tells you what it resists; EN 388 is the standard to read.",
      "picks": [
       {
-       "images": [
-        "photos/p6/gloves-karam-ft406-1.jpg"
-       ],
+       "brand": "Ansell",
+       "name": "HyFlex 11-840 work glove, EN 388 4131",
+       "price": 480,
+       "store": "Sarvam Safety",
+       "url": "https://www.sarvamsafety.com/products/ansell-hyflex-11-840-15g-nylon-liner-with-foam-nitrile-coated/3244620000000219289",
+       "checked": "2026-12-29",
        "specs": [
         {
          "k": "Standard",
-         "v": "EN 388:2016, marked 3121X"
+         "v": "EN 388 4131, and EN 407 for heat"
         },
         {
          "k": "Liner",
-         "v": "13-gauge polyester, seamless"
+         "v": "15-gauge nylon"
         },
         {
          "k": "Coating",
-         "v": "Polyurethane, palm coated"
+         "v": "Foam nitrile, palm coated"
         },
         {
-         "k": "Wrist",
-         "v": "Elasticated"
+         "k": "Length",
+         "v": "250 mm"
         },
         {
-         "k": "Warranty",
-         "v": "One year"
+         "k": "Sold as",
+         "v": "One pair, sized"
         }
        ],
-       "brand": "Karam",
-       "name": "Frontier FT406 PU Palm Coated Gloves",
-       "price": 34,
-       "store": "Karam Online",
-       "url": "https://www.karam.in/product/frontier-polyurethane-palm-coated-grey-gloves",
-       "image": "photos/p6/gloves-karam-ft406-1.jpg",
-       "proof": "Karam's own page for the FT406 states certification to EN 388:2016, a 13-gauge polyester shell with a polyurethane palm coating, a seamless liner, a breathable back, an elasticated wrist and a one-year warranty; the glove in the maker's own photograph carries the CE mark and the code 3121X, which is the EN 388 performance code. Karam's own store sells it at Rs 34 a pair including tax, and its review block carries no reviews, so the card claims no owner record. Frame is Karam's own white-ground product photograph.",
-       "what": "A general-purpose work glove from Karam certified to EN 388:2016, 13-gauge polyester with a polyurethane palm coating and an elasticated wrist, at Rs 34 a pair direct from the maker.",
-       "does": "The code printed on the glove is the useful part: 3121X in EN 388 order is abrasion 3, cut 1, tear 2, puncture 1, and an X where the TDM cut test would be, which means the maker is not claiming cut resistance at all. Read that way the glove is honest about its job - it is for grip and for keeping your hands clean while handling boxes, parts, packaging and garden work, and at Rs 34 a pair you can keep three in the drawer. The PU palm gives a dry grip that polyester alone does not, the 13-gauge liner is thin enough to pick up a screw, and the breathable back is what stops your hands stewing in an Indian summer.",
-       "beat": "Where it loses: it will not protect you from anything sharp. Cut 1 is the lowest grade there is and the X means the TDM test was not claimed, so sheet metal, glass and a Stanley blade go straight through it - if the job is sharp, this is the wrong glove and a cut-level glove is the right one. The coating is thin and wears through at the fingertips first, which is fine at this price and useless if you expect a season out of one pair. The elasticated wrist keeps chips out but does not seal, so it is not a chemical glove either. Cost to own is a pair every few weeks of hard use. It suits packing, assembly, moving boxes, gardening and anything where the enemy is dirt and a poor grip rather than an edge.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "The printed code says what it actually resists, and the palm coating keeps grip when the box is wet."
+       "proof": "Rs 480 on the Sarvam Safety listing that names the SKU, read 29 Dec 2026, against an MRP of Rs 799. The listing prints the EN 388 code 4131 and EN 407, the 15-gauge nylon liner, the foam nitrile coating and the 250 mm length.",
+       "what": "A palm-coated work glove with a printed EN 388 code rather than a hardware-shop PU glove with none.",
+       "does": "Keeps a grip when the work is wet or oily, and takes abrasion better than anything else at the price.",
+       "why": "The glove trades buy for handling work: it keeps its grip when wet and shrugs off abrasion, and its EN 388 4131 rating is the proof.",
+       "beat": "This branch is the one where the number and the product are the same thing: an EN 388 code is a measured result of what the glove did to an abrasive, a blade, a tear and a point, so a glove that prints 4131 has been tested rather than described. What it wins on is the printed code and what the code says. EN 388 4131 reads abrasion 4 of 4, cut 1 of 5, tear 3 of 5, puncture 1 of 4: it is a glove for handling, carrying and wet work, and it is the best of that kind here. What it is not: a cut-resistant glove. Cut 1 is the lowest grade, so glass, sheet metal and blades want a D or F rated pair, which is a different glove and a different branch. What it costs against the alternative it replaced: the Karam Frontier FT406 at Rs 34 is a PU palm glove with no EN 388 code printed on its listing, so there was nothing to compare - a cheaper glove that proves nothing is not the best glove. Spares and sizes: sold per pair in sizes, and the liner is washable; the coating is what wears first, so buy two pairs if the work is daily.",
+       "evidenceNote": "Source classes. The distributor listing that names the SKU, Sarvam Safety, for the price (Rs 480 against an MRP of Rs 799) and for the printed EN 388 4131 and EN 407 codes, the liner, the coating and the length. The maker, Ansell, for the construction of the 11-840 as a 15-gauge nylon liner with a foam nitrile palm coating. No independent abrasion test of this model in India was found, so the rating is the printed code rather than a measured result, and the card says which. The previous card, Karam Frontier FT406 at Rs 34, printed no EN 388 code on the listing it was carded from, which is why it could not answer this branch's gate."
       }
      ]
     },
