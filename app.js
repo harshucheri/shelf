@@ -72,18 +72,11 @@
   }
 
   function shortReason(p) {
-    if (p.why) return p.why;
-    const src = p.does || p.what || '';
-    const sentences = (src.match(/[^.!?]+[.!?]+/g) || [src]).map((x) => x.trim());
-    let out = '';
-    for (const sent of sentences) {
-      if (out && (out + ' ' + sent).length > 165) break;
-      out = out ? out + ' ' + sent : sent;
-    }
-    /* Never end a card mid-sentence: one long opening sentence is left whole for
-       the copy pass to tighten, rather than cut into an ellipsis. */
-    return out;
+    /* Every card carries its own written reason. `does` and `beat` are the audit
+       trail of what the pick was made on, and they are never rendered. */
+    return p.why || '';
   }
+
 
   function buyRow(p) {
     if (!p.url) return '';
