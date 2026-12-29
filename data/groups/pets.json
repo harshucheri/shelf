@@ -24,9 +24,41 @@
        "images": [
         "photos/p6/dogfood-farmina-pumpkin-chicken-2-5kg-1.jpg"
        ],
-       "why": "Chicken leads the bag, not grain. Firm small stool, less smell, and dogs that refuse other kibble eat this one.",
-       "proof": "Farmina's Indian store prints 30% crude protein and 18% crude fat, with boneless chicken at 24% and dehydrated chicken protein at 22% as the first two ingredients. The Flipkart listing behind the Rs 2,635 price carries 4.7 from 10 ratings, a thin sample, so the label is the evidence here. Read 29 Dec 2026.",
-       "checked": "2026-12-29"
+       "why": "A complete adult food where chicken is the first ingredient at 24% and another 22% is dehydrated chicken protein, so the protein is named and animal.",
+       "proof": "Farmina's own page for this recipe, read 29 Dec 2026, prints the composition (chicken 24%, dehydrated chicken protein 22%, dried pumpkin 5%), the analytical constituents (crude protein 30.00%, crude fat 18.00%, crude fibre 2.90%, moisture 9.00%, crude ash 7.00%) and the line \"complete food for adult dogs\". Rs 2,635 for 2.5 kg on the Flipkart listing that names the SKU, read the same day. Ratings are a footnote, not the reason: 4.7 from 10 ratings, a sample too small to mean anything.",
+       "checked": "2026-12-29",
+       "specs": [
+        {
+         "k": "Protein",
+         "v": "30% as fed, about 33% on a dry-matter basis (30% protein, 9% moisture)"
+        },
+        {
+         "k": "Animal protein",
+         "v": "Chicken 24% and dehydrated chicken protein 22% of the recipe"
+        },
+        {
+         "k": "Fat",
+         "v": "18% as fed"
+        },
+        {
+         "k": "Complete food",
+         "v": "Printed as complete food for adult dogs, for the medium and maxi adult the bag names"
+        },
+        {
+         "k": "Grain free",
+         "v": "No cereals in the recipe, and no artificial preservatives"
+        },
+        {
+         "k": "Fibre and ash",
+         "v": "Crude fibre 2.90%, crude ash 7.00%, calcium 0.90%, phosphorus 0.80% (maker's analytical constituents)"
+        },
+        {
+         "k": "Where it is made",
+         "v": "Not printed on the maker's page read; the brand is Italian but the country of manufacture is not stated there"
+        }
+       ],
+       "beat": "What it wins on is the recipe. Chicken is the first ingredient by weight at 24% and a further 22% is dehydrated chicken protein, so 46% of the bag is named chicken before cooking, and the protein lands at about 33% on a dry-matter basis - which is what a dog food is actually judged on, since the as-fed figure is diluted by moisture. It is a complete food for the adult life stage printed on the bag, with no cereals and no artificial preservatives, and its vitamin and mineral additions are printed rather than implied. What it is not: a food with an independent Indian test behind it, and the maker's page does not print the country of manufacture, so the card says that rather than assuming Italy. What it costs: Rs 1,054 a kilo against the Royal Canin card's Rs 820, which is a real premium for a named-protein recipe rather than a badge.",
+       "evidenceNote": "Source classes. The maker, Farmina's own page for this recipe, for the composition percentages, the analytical constituents, the complete-food statement and the absence of cereals and artificial preservatives. The retailer, Flipkart, for the price (Rs 2,635 for 2.5 kg) on a listing naming the SKU. Not found, and therefore not claimed: an AAFCO or FEDIAF statement in the text read, the country of manufacture, and any independent laboratory test of this recipe in India. The rating (4.7 from 10) is recorded as a footnote with its sample size and is not part of the reason the card gives."
       },
       {
        "brand": "Royal Canin",
