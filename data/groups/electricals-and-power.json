@@ -72,7 +72,9 @@
        "beat": "Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.",
        "checked": "2026-12-29"
       }
-     ]
+     ],
+     "emptyHead": "The one board with a record prints ten watts across four USB ports",
+     "empty": "FERVIK's six-socket board is 4.3 from 5,365 ratings at Rs 392 and it does print its ratings - 10 A, 250 V, 2500 W, four USB ports, a 2 m copper cord - which is more than any other board in this search does. Two things stop the card. Its gallery is entirely text-overlay graphics, including one that gives the USB figure away: 2.0 A total current at 5 V is ten watts shared across four ports, which will not fast-charge a modern phone and is the number the listing's own artwork is least keen for you to multiply. And it is a marketplace label rather than a brand, sold at 87% off an MRP of Rs 2,999 that nothing suggests was ever charged. A board that carries a laptop and a router is not the place to save Rs 300 on an unknown seller."
     }
    ],
    "blurb": "Boards that take the plugs you own, with the rating printed on them."
@@ -441,7 +443,9 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from the cells' own wrapper and the listing: four AA Ni-MH cells at 2800 mAh, printed charge of about 16 hours at 280 mA and 70 per cent charge retained after two years, in an ECR 11 MC SprintX charger with an LCD, two or four bays, and AA/AAA Ni-MH and Ni-Cd support. The brand is Envie, an Indian battery brand whose rechargeable line is sold through Croma as well as the marketplaces; I could not find a maker spec sheet online that prints more than the wrapper does, so nothing beyond the wrapper and the listing is claimed here. The price, rating and count are the Flipkart listing's, Rs 807 and 4.1 from 2,948 ratings, read on the rendered product page today with this product id pinned. On independent evidence: no lab test of this bundle that I could find; the case rests on the printed capacity and on 2,948 owners, and the rating is honest about the product being competent rather than excellent. The field at this money: the same charger sells body-only at Rs 299 from 4,977 at 3.8, and with the four cells at Rs 749 from 1,959 at 3.9 on a second listing; ECR 31 Rapide is Rs 649 from 780, and Envie's Ni-Cd 1000 mAh four-pack is Rs 394 from 855 at 4.1, which is the cheap route if the devices are low-drain. Panasonic's Eneloop, the usual answer elsewhere, is not sold on Flipkart India at all. Conclusion: it wins on being the rechargeable kit with the biggest owner base at a price a household recovers quickly, and it is not good for anyone who needs a cell charged in an hour, for lithium devices, or for a house that will not keep the charger somewhere visible."
       }
-     ]
+     ],
+     "emptyHead": "Every rechargeable cell here is one seller's, and the best is four stars",
+     "empty": "Envie is the whole rechargeable aisle on Flipkart. Its AA 1000 mAh pack of eight is 4.0 from 1,118 ratings at Rs 713, its 2,800 mAh cells are rated from 274 and 253, and the 4 AA plus 4 AAA kit from 67. Nothing clears 4.2, and nothing on any of them prints a charge time or a cycle count - the two numbers that decide whether rechargeable cells pay for themselves. A Ni-MH cell that loses its capacity after fifty charges costs more per use than a pack of alkalines, and no listing here will tell you. What fills this branch: a cell or a kit that prints capacity, charge time and a cycle figure, from a maker whose charger is sold separately rather than bundled with the cheapest cells."
     },
     {
      "slug": "button-cells",
