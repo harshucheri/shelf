@@ -1177,3 +1177,17 @@ the same thing: "A complete adult food: chicken is 24% of the recipe and dehydra
 
 The stamp also now prints in IST and says so: the `?v=` number is UTC, and the footer was showing it unlabelled, so a change made at 04:56 IST read as "05:00" - a time five and a half hours
 in the future to the person reading it. `?v=` is now written from the real UTC clock (202612292326 for this change) and printed as "30 Dec 2026, 04:56 IST".
+
+### Watches, branch one: mechanical dress carded (30 Dec)
+
+**Seiko Presage Classic Series SPB523J1, 36 mm, Rs 1,10,000 on Seiko's own India site.** Caliber 6R51, automatic with manual winding, 72 hours of reserve, +25 to -15
+seconds a day, 24 jewels; 36.0 mm case 12.5 mm thick, 41.4 mm lug-to-lug; dual-curved sapphire with anti-reflective coating on the inner surface; 10 bar; deployment
+clasp. The dial in the maker's own photograph prints "Automatic 3 Days", so the reserve is on the watch and not only on a web page. Seiko's India service page lists
+centres at Kochi, Ahmedabad, Delhi and Bengaluru, which is the service route the branch gate asks for.
+
+Why this one and not the obvious alternative: the Tissot Le Locle 39.3 mm (T006.407.11.033.00) is Rs 82,500 on Tissot's own India site the same day, and it is a fine watch -
+but its crystal and water resistance did not print on the page I could read, and at 39.3 mm it is a daily automatic rather than a dress watch. A dress watch is worn under a
+cuff, which is why 36 mm and 12.5 mm thick with a sapphire crystal is the shape of the answer. The Tissot is named in the card's proof rather than quietly dropped, so the
+next person can pick it up if its page ever prints the two figures.
+
+Photo: the maker's own product shot, transparency flattened onto white and cropped on ingest (1102 px square to 641x1064).

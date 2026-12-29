@@ -853,9 +853,48 @@
      "slug": "mechanical-dress",
      "name": "Mechanical dress",
      "gate": "An automatic movement named, a case size printed, and a service route in India.",
-     "picks": [],
-     "emptyHead": "Not checked yet",
-     "empty": "An automatic dress watch is the kind that lasts a lifetime and needs a service every five to seven years. This branch opens when the movement, the case and the service route are read from the maker - not before."
+     "picks": [
+      {
+       "name": "Seiko Presage Classic Series 'Fushi-iro', 36 mm",
+       "brand": "Seiko",
+       "price": 110000,
+       "store": "Seiko",
+       "url": "https://www.seikowatches.com/in-en/products/presage/spb523j1",
+       "image": "photos/p18/watch-seiko-presage-spb523j1-1.jpg",
+       "images": [
+        "photos/p18/watch-seiko-presage-spb523j1-1.jpg"
+       ],
+       "why": "A dress automatic at 36 mm with a dual-curved sapphire crystal and 72 hours of reserve: the size, the glass and the reserve a shirt cuff asks for.",
+       "proof": "Seiko's own India page for SPB523J1, read 30 Dec 2026, prints the caliber 6R51, automatic with manual winding, 72 hours of reserve, +25 to -15 seconds a day, 24 jewels, a 36.0 mm case 12.5 mm thick with a 41.4 mm lug-to-lug, a dual-curved sapphire crystal with anti-reflective coating on the inner surface, 10 bar of water resistance and a deployment clasp, at Rs 1,10,000. The dial in the maker's own photograph prints 'Automatic 3 Days', so the reserve is on the watch and not only on the web page. Named and not chosen: the Tissot Le Locle 39.3 mm (T006.407.11.033.00) at Rs 82,500 on Tissot's own India site the same day - its crystal and water resistance did not print on the page I read, so it is not compared on figures I could not read. Seiko's own India service page, read the same day, lists service centres in Kochi, Ahmedabad, Delhi and Bengaluru among others, so the service route is real in India. No rating, review count or bestseller is used as evidence.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Movement",
+         "v": "Seiko 6R51 automatic, manual winding, 24 jewels"
+        },
+        {
+         "k": "Reserve",
+         "v": "72 hours, printed on the dial as 'Automatic 3 Days'"
+        },
+        {
+         "k": "Crystal",
+         "v": "Dual-curved sapphire, anti-reflective coating inside"
+        },
+        {
+         "k": "Case",
+         "v": "36.0 mm across, 12.5 mm thick, 41.4 mm lug-to-lug, super-hard coated steel"
+        },
+        {
+         "k": "Water resistance",
+         "v": "10 bar"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,10,000 on Seiko's own India site"
+        }
+       ]
+      }
+     ]
     },
     {
      "slug": "dive-and-sports",
