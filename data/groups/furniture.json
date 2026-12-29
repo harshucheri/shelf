@@ -1114,9 +1114,57 @@
     {
      "slug": "executive",
      "name": "Executive",
-     "gate": "",
+     "gate": "The seat height and the overall height printed, a warranty term, and the gas lift described.",
      "empty": "Executive chairs top out at 4.1 from 5,828 ratings (Green Soul Vienna, Rs 8,490) and 4.1 from 3,663 (a leatherette executive chair at Rs 7,398).",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Command high back leatherette office chair",
+       "price": 29500,
+       "store": "SND Furniture",
+       "url": "https://sndfurniture.in/product/nilkamal-command-high-back-leatherette-office-chair-black",
+       "image": "photos/p14/office-executive-nilkamal-command-1.jpg",
+       "images": [
+        "photos/p14/office-executive-nilkamal-command-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "71 x 71 x 115 cm, seat height 50 cm"
+        },
+        {
+         "k": "Upholstery",
+         "v": "Leatherette over foam, leather finish"
+        },
+        {
+         "k": "Mechanism",
+         "v": "Synchro tilt with four lock settings, chrome gas lift"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months domestic warranty"
+        }
+       ],
+       "proof": "Read on SND Furniture's listing of the Nilkamal Command on 29 Dec 2026: Rs 29,500, 71 cm wide by 71 cm deep by 115 cm high with a 50 cm seating height, 21.3 kg, a high back in leatherette over foam with a leather finish, PU 3D armrests, a synchro mechanism with four lock settings on a chrome-plated gas lift and an aluminium star base with PU casters, and a 36-month domestic warranty. The listing does not print a gas-lift class and prints no buyer rating. The photograph is the seller's own room shot, clean and unmarked.",
+       "what": "A high back leatherette executive chair on a chrome gas lift, 115 cm tall with a 50 cm seat.",
+       "does": "It is the only executive chair read here that prints its size, its seat height, how the tilt works and a warranty term together.",
+       "beat": "Godrej's Thrill prints no measurements at all and leaves the warranty to a per-product note; Featherlite's Indigo describes its leather but prints no heights.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Reseller's listing of the Nilkamal chair, printed specification and warranty, read 29 Dec 2026.",
+       "why": "115 cm tall with a 50 cm seat, four tilt locks and a 36-month warranty, all printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Godrej Interio Thrill executive high back, Rs 24,728",
+       "why": "leatherette and a three-position recline lock, but the page prints no seat height, no back height and no gas-lift class, and its warranty is a per-product note rather than a term."
+      },
+      {
+       "name": "Featherlite Indigo high back in leatherette and half leather",
+       "why": "the page describes the upholstery and the synchro-tilt mechanism but prints no seat height, back height or gas-lift class, so nothing could be compared on the measurements this branch tests."
+      }
+     ]
     },
     {
      "slug": "office-chairs-gaming",
