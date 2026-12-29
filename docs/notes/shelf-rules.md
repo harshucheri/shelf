@@ -403,3 +403,22 @@ say is selected, then compare that with the size, pack or colour the card's titl
 cards checked failed it - a card titled "8 inch queen" whose link opened on Double + 6 inch, and one titled "5 inch queen"
 whose link opened on Double + 4 inch. A price read off those links would have been a wrong number carrying today's date,
 which is worse than an old number, because the date is what makes a reader trust it.
+
+## The rendered, pinned page is the only source for a price (29 Dec, from Harsh)
+
+Three fields have now looked like they could be lifted without opening the page, and all three were wrong in the same way:
+they are a different thing wearing the same name.
+- **The JSON-LD `reviewCount`** is written reviews, not ratings.
+- **The JSON-LD `price`** is not variant-safe: on 48 cards it disagreed with the card, and two of those figures were Rs 1
+  and Rs 58, which are not this product's price at all.
+- **The static HTML price** is a different element on the page. The Pampers Premium Care 70-pack carries Rs 1,451 in the
+  static HTML and shows Rs 792 rendered, for the same pid. That one case is the whole argument: the number was there,
+  looked plausible, and was the wrong number.
+
+So a price, a ratings count and a photograph all come from one reading of the rendered page with the card's variant
+pinned. Nothing is taken from the markup, from JSON-LD, or from a summary block.
+
+**And a big move is not a repricing, it is a new recommendation.** When a price moves by roughly 40 per cent or more, the
+card is not simply updated: the product is re-checked against its branch's gate to see whether it still belongs as the
+pick, and if it does not, the card says so and names what should replace it, for Harsh to decide. A lamp at Rs 298 can be
+the best buy in its branch on value; the same lamp at Rs 949 probably cannot.
