@@ -387,8 +387,46 @@
      "slug": "fluoride-free",
      "name": "Fluoride-free toothpaste",
      "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
-     "empty": "Fluoride-free adult pastes in India are mostly ayurvedic or charcoal brands: Edinora Prime at 4.2 from 1,328, Jagat Devsutra at 4.3 from 7,635, and behind them a long tail of small labels with a few hundred ratings each. None of them has the kind of evidence behind it that would make it a recommendation over a fluoride paste, and the one fluoride-free paste with a real following is Chicco's children's paste, which sits in Kids toothpaste where it belongs. This branch stays empty rather than pointing you at a charcoal paste with a marketing page.",
-     "emptyHead": "Nothing fluoride-free earns a card here"
+     "picks": [
+      {
+       "brand": "Himalaya",
+       "name": "Botanique Whitening+ Hydroxyapatite toothpaste, mint, 113 g",
+       "price": 449,
+       "store": "himalayawellness.in",
+       "url": "https://www.himalayawellness.in/products/himalaya-botanique-whitening-hydroxyapatite-toothpaste",
+       "image": "photos/p3/toothpaste-himalaya-hydroxyapatite.jpg",
+       "images": [
+        "photos/p3/toothpaste-himalaya-hydroxyapatite.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Active",
+         "v": "Hydroxyapatite (nHap), the mineral form of calcium found in enamel"
+        },
+        {
+         "k": "Also",
+         "v": "Papain and bromelain enzymes, xylitol, neem, pomegranate, triphala, vidanga, babool"
+        },
+        {
+         "k": "Free from",
+         "v": "Fluoride, SLS, triclosan, gluten, artificial colours and flavours"
+        },
+        {
+         "k": "Size",
+         "v": "113 g"
+        },
+        {
+         "k": "Claim",
+         "v": "Clinically tested, four shades whiter in two weeks"
+        }
+       ],
+       "proof": "Rs 449 for 113 g read on Himalaya's own store on 29 Dec 2026; that product page prints the hydroxyapatite, the papain and bromelain enzymes, the xylitol, the full herb list, the free-from list (fluoride, SLS, triclosan, gluten, artificial colours and flavours) and the clinically tested claim. No rating is claimed: the maker publishes none, Flipkart carries no listing for this tube, and Amazon's page for the same 113 g tube - Rs 335, in stock - showed no rating in the read this pass made.",
+       "what": "A fluoride-free toothpaste built on hydroxyapatite, the mineral enamel is made of, rather than on the usual flavoured chalk that fills this branch.",
+       "does": "It is the one fluoride-free paste here with a real remineralising agent in it: hydroxyapatite is what tooth enamel is, it is the non-fluoride route used in Japan for decades, and it is printed first on the tube rather than buried in a herb list. The enzymes do the surface-stain work, xylitol fights plaque, and the free-from list is specific - fluoride, SLS, triclosan, gluten, artificial colours and flavours - which is what someone avoiding fluoride is usually also avoiding.",
+       "beat": "Fluoride remains the only additive with decades of trial evidence against cavities, so this is a paste for someone who has decided against fluoride, not a better paste than a fluoride one. It costs Rs 449 for 113 g, roughly three times a Rs 150 fluoride tube, and it carries no owners' record, which a fluoride paste at this price would. The whitening claim is the maker's own clinical test, not an independent one.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "everyday-toothpaste",
