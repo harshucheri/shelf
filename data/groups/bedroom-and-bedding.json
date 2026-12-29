@@ -1468,6 +1468,132 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "bath-linen",
+   "name": "Bath linen",
+   "kind": "mainstream",
+   "gate": "A towel heavy enough to dry you in one pass, with the GSM printed rather than described as plush.",
+   "desc": "The towel you use every morning, in the weight the maker states.",
+   "branches": [
+    {
+     "slug": "bath-towels",
+     "name": "Bath towels",
+     "gate": "A bath towel with its weight in GSM and its size printed, in cotton, that dries between uses.",
+     "desc": "The everyday bath towel, chosen by weight and size.",
+     "picks": [
+      {
+       "brand": "Spaces",
+       "name": "Exotica bath towel, 575 GSM, 75 x 150 cm",
+       "price": 1549,
+       "store": "spaces.in",
+       "url": "https://spaces.in/products/spaces-exotica-white-solid-100-cotton-575-gsm-dobby-bath-towel-75-x150-cm",
+       "image": "photos/p6/towel-spaces-exotica-575-1.jpg",
+       "images": [
+        "photos/p6/towel-spaces-exotica-575-1.jpg"
+       ],
+       "ratingsNote": "no owner count claimed - the maker's page carries no review block at all",
+       "specs": [
+        {
+         "k": "Weight",
+         "v": "575 GSM, printed on the record"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Weave",
+         "v": "Dobby, with a ribbed band"
+        },
+        {
+         "k": "Construction",
+         "v": "Zero-twist, per the record"
+        },
+        {
+         "k": "Size",
+         "v": "75 x 150 cm (30 x 59 in)"
+        }
+       ],
+       "proof": "Rs 1,549 for the 75 x 150 cm towel on Spaces' own store, read 29 Dec 2026, where the record prints 100% cotton, 575 GSM, dobby weave, zero-twist construction and the size. No owner count is claimed: the maker's page carries no review block, checked on the rendered page.",
+       "what": "A 575 GSM cotton bath towel, 75 x 150 cm, in white with a ribbed dobby band, at Rs 1,549.",
+       "does": "575 GSM is a heavy towel: it holds enough water to dry you in one pass instead of two, and it is the weight hotels use. The zero-twist construction the record names is what makes a heavy towel feel soft rather than scratchy, and 75 x 150 cm wraps an adult without leaving a gap.",
+       "beat": "It takes longer to dry than a 450 GSM towel and wants a rail with air round it, which matters in a bathroom with no window. No owner count anywhere, so nothing here rests on other buyers.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Spaces",
+       "name": "Opulent bath towel, 550 GSM, 75 x 150 cm",
+       "price": 1249,
+       "store": "spaces.in",
+       "url": "https://spaces.in/products/spaces-opulent-dark-blue-solid-100-cotton-550-gsm-dobby-bath-towel-75-x150-cm",
+       "image": "photos/p6/towel-spaces-opulent-550-1.jpg",
+       "images": [
+        "photos/p6/towel-spaces-opulent-550-1.jpg"
+       ],
+       "ratingsNote": "no owner count claimed - the maker's page carries no review block at all",
+       "specs": [
+        {
+         "k": "Weight",
+         "v": "550 GSM, printed on the record"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Weave",
+         "v": "Dobby"
+        },
+        {
+         "k": "Size",
+         "v": "75 x 150 cm (30 x 59 in)"
+        }
+       ],
+       "proof": "Rs 1,249 for the 75 x 150 cm towel on Spaces' own store, read 29 Dec 2026, where the record prints 100% cotton, 550 GSM, dobby weave and the size. No owner count is claimed: the maker's page carries no review block, checked on the rendered page.",
+       "what": "A 550 GSM cotton bath towel, 75 x 150 cm, in dark blue, at Rs 1,249.",
+       "does": "The same weight class as the towel above at Rs 300 less: 550 GSM dries a body in one pass and still dries overnight on a rail, which is the practical middle of this ladder.",
+       "beat": "It is 25 GSM lighter than the Exotica, which nobody will feel, and the colour is a solid dark blue rather than a white that shows every mark - some will want the white. No owner count claimed.",
+       "checked": "2026-12-29"
+      },
+      {
+       "brand": "Spaces",
+       "name": "Swift Dry bath towel, 450 GSM, 75 x 150 cm",
+       "price": 1049,
+       "store": "spaces.in",
+       "url": "https://spaces.in/products/spaces-swift-dry-golden-solid-100-cotton-450-gsm-dobby-bath-towel-75-x150-cm",
+       "image": "photos/p6/towel-spaces-swiftdry-450-1.jpg",
+       "images": [
+        "photos/p6/towel-spaces-swiftdry-450-1.jpg"
+       ],
+       "ratingsNote": "no owner count claimed - the maker's page carries no review block at all",
+       "specs": [
+        {
+         "k": "Weight",
+         "v": "450 GSM, printed on the record"
+        },
+        {
+         "k": "Fibre",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Weave",
+         "v": "Dobby"
+        },
+        {
+         "k": "Size",
+         "v": "75 x 150 cm (30 x 59 in)"
+        }
+       ],
+       "proof": "Rs 1,049 for the 75 x 150 cm towel on Spaces' own store, read 29 Dec 2026, where the record prints 100% cotton, 450 GSM, dobby weave and the size. No owner count is claimed: the maker's page carries no review block, checked on the rendered page.",
+       "what": "A 450 GSM cotton bath towel, 75 x 150 cm, in a golden yellow, at Rs 1,049.",
+       "does": "450 GSM is the weight to buy for a bathroom that stays damp: it dries in a few hours on a rail, so it does not go sour between washes, and it is the weight most Indian bathrooms actually suit.",
+       "beat": "It holds less water than the two above, so it takes two passes on wet hair, and it will wear thinner sooner because there is less cotton in it. No owner count claimed.",
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
