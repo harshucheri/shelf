@@ -430,3 +430,30 @@ The branch now shows its field on the page: seven candidates, one carded, one re
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
 and wellness, kitchen, pets, travel and outdoor, tools and hardware, and the large appliances. Work them in that order,
 variant pinned on every price, and append findings here as each category closes.
+## Dog food, 29 Dec: the field, and two removals
+
+The branch's deciding fact is the printed crude protein and fat with the first named
+ingredient. Seven foods sold in India were opened at their own pages:
+
+- Farmina N&D Pumpkin chicken and pomegranate, adult medium and maxi: 30% protein,
+  18% fat, boneless chicken 24% then dehydrated chicken protein 22%. Carded as the pick.
+  Flipkart pid PFDG7RFNPDWBNYMZ, Rs 2,635 for 2.5 kg, 4.7 from 10 ratings - a thin
+  sample, stated on the card. The 12 kg bag is Rs 10,443, 3.5 from 11 ratings.
+- Royal Canin Medium Adult: protein 25.0%, fat 14.0%, dehydrated poultry protein first,
+  maize second. Carded. Flipkart pid PFDE6QF9DVP6V8ES, Rs 3,282 for 4 kg, 4.5 from 303
+  ratings - a count POOLED across that listing's pack sizes (the 1 kg and the 4 kg share
+  listing itmdcedd1383dd68 and both show 303), so it is not the 4 kg bag's own sample.
+- Pedigree Adult chicken and vegetables: REMOVED. Prints 20% protein and 10% fat with
+  "meat and meat by-products" first - no named animal - and cereals in the list. Its
+  case on this branch was cost alone, and it lost the printed fact to both cards above.
+- Purepet chicken and vegetable: REMOVED. Prints 18% protein and 6% fat, the lowest on
+  the branch; a maintenance ration, and its case was cost alone.
+- Drools Chicken and Egg: rejected, prints no protein or fat figure on its own site.
+- Kennel Kitchen Limited Ingredient chicken: rejected, prints 30/15 only in a
+  retailer's description, and the listing that carried the price was out of stock.
+- Orijen Original: rejected, prints 85% animal ingredients and a fresh-or-raw first
+  five, but its Indian page prints no protein or fat percentage.
+
+Sources read 29 Dec 2026: farmina.com/in (product 391), royalcanin.com/in (medium
+adult 3004), pedigree.in (adult chicken and vegetables), drools.com, orijen.in,
+kennelkitchen.com, pawsandpaws.com, and the Flipkart JSON-LD for both carded pids.
