@@ -699,3 +699,21 @@ in the place they are printed (a "Closure" line in the maker's own description, 
   link offering "dimensions for the accurate bag or wallet size". The one genuine gap of the six.
 
 The first five cards now carry both facts with the re-read noted. Nothing was removed.
+
+### Re-extract: what the nineteen actually gained (29 Dec, in progress)
+
+The Mokobara Coupe backpack said "warranty not printed by the maker" and its page prints twelve months, a thirty-day
+return, external dimensions of 42.5 x 37 x 18 cm and 1.32 kg. The SleepyCat microfiber topper said no warranty printed
+and its page prints one year. Those two are the real damage: a card telling a reader something false about the product.
+
+Accurate claims, checked: the American Tourister Hemis and Kamiliant Ather (both already carry the 3-year global
+warranty; their gap is overall dimensions including wheels), the Le Pliage Xtra S (closure, size and warranty all on the
+card; the gap is hardware metal), the Mihira tote, the SleepyCat latex mattress, the down pillow, and the Zakkaa ZMS-9,
+whose page prints no warranty at all.
+
+Still to read, and how: coach.in and decathlon.in return pages whose spec block is not in the body text, so they need a
+full page read rather than a text search. The Curaprox head size and the Wakefit pillow's cover zip are in accordions.
+The Saffiano shopper timed out twice.
+
+Two extraction lessons from this pass, both now in shelf-rules.md: the Mokobara card is what a false absence costs, and a
+figure whose units disagree by an order of magnitude ("54 cm (1 inch)") is a parse error, not a fact.
