@@ -512,3 +512,25 @@ one prints aperture and focal length, one prints nothing readable. Filling them 
 best-rated phone in a search, which is the failure this shelf exists to avoid. What would open them is a
 source that prints sensor size and capacity for the same model across makers - a camera database or a
 teardown-grade spec sheet - and that is a different kind of read from anything done so far.
+
+## Source map for the four big open groups (29 Dec 2026)
+
+The four groups with the most open branches are furniture (28 of 33), electronics (24 of 30), garden (22 of 23)
+and lighting (20 of 26). Before working them, every source that might serve a printed record was tested, because
+a branch is only as good as the spec behind it. What each returned to a plain fetch, so the next batch does not
+re-test them:
+
+**Refused or empty to a fetch, need the cloud browser:** Amazon India (returns a ~2 KB bot page), Philips Hue
+India (empty), Samsung India specification tables (script-rendered), Wipro and Syska store pages (no product
+feed), Ambrane, Portronics, Anker India, Wakefit, Featherlite, seed2plant (network error), Amazon-hosted
+Wildcraft listings.
+
+**Serve records to a fetch, usable without a browser:** IKEA India category pages (prices and lumen figures in
+the page text; product pages by article number do not resolve for the Indian store, so a category page plus a
+product click is the route), Ugaoo (Shopify product feed, though its first products are gifting rather than
+seeds), Longchamp, Hidesign, Carmanyaa, Craft & Glory, Eleven Theory, Mokobara, Uppercase, Bellroy, Decathlon
+(partially - the specification block renders by script), Coach India (full specs and rupee prices).
+
+So the four groups are a browser-first job. The shape that works, proven on bags and phones: one lease per group,
+maker or retailer pages read inside it, every reject recorded with the figure that lost it, and the counts script
+re-run at the end of each group.
