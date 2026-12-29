@@ -151,3 +151,16 @@ RS76CG8003S9HL returns no energy figures; Croma shows no price without a pincode
 Next, in order: Hitachi's own India sheet for the star and units; a retailer that prints the Samsung's price with the SKU (Reliance Digital or Vijay Sales, in the browser);
 then Siemens, Haier, Panasonic, Sharp and Mitsubishi, each a range page or a recorded line that the maker does not sell a side by side in India. Then the pick, with the
 arithmetic already worked out in this note.
+
+### Gross against net, which nearly made a false pick (30 Dec)
+
+Bosch's spec sheet prints **gross** capacity: 658 L total, 407 fridge, 251 freezer. LG's catalogue prints **net**: 630 L total, 416 fridge, 214 freezer. Gross includes the
+space the insulation, the compressor housing and the shelves take; net is what a person can fill. Setting 658 against 630 as though they were the same measure makes the Bosch
+look 28 litres bigger when on a like-for-like basis it is probably smaller - Bosch does not print a net figure at all.
+
+So the branch's first number cannot be settled until either Bosch publishes net capacity or a Bosch net figure is found on a source that prints it. Until then the card says
+"658 L gross, no net figure published" against the LG's "630 L net", and the comparison on capacity is explicitly not made.
+
+The freezer figure is in the same trap: 251 L gross for Bosch against 214 L net for LG is not a 37-litre win, it is an unknown. What does survive the check is the finish
+(brushed steel against matte black, both plain), the price (Rs 1,29,420 against Rs 1,90,990), the running cost (639 against 524 kWh a year, about 115 units and roughly Rs 920 a
+year in the LG's favour), and the warranty terms, which still need reading on both.
