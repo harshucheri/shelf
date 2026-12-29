@@ -299,3 +299,18 @@ Built from the few facts that are printed rather than felt:
 Not gate facts: longevity and projection (they vary by skin and batch, and a card promising eight hours is
 guessing). Worth a row where printed: reformulation date or batch code scheme, because a reformulated fragrance is
 a different product from the one the reviews describe.
+
+### Breast pumps, 29 Dec 2026: the Philips card came off, Medela replaces it
+
+Gate rewritten to the facts the market prints: a pump that prints the vacuum it pulls in mmHg and the cycles it
+runs at, and says whether it is single or double and how it is powered.
+
+- **Philips Avent SCF323/11 removed.** Its own spec sheet prints a closed expression system but no vacuum and no
+  cycle rate, and no buyer count exists for it on the maker's store, Flipkart or 1mg. Under the below-bar rule that
+  is neither a sample nor a figure, so it cannot stay on the shelf. On Flipkart the Avent electric pumps that do
+  have counts rate 4.0 from 197, 3.8 from 34 and 3.7 from 51, all under the bar.
+- **Medela Swing carded.** Rs 8,999, 4.3 from 21 ratings on Flipkart. Medela's FDA 510(k) summary **K053052**
+  prints the deciding numbers: "vacuum levels from 0 to 250 mmHg, with cycling rates up to 130 cpm". That filing is
+  where a pump's real specification lives when the marketing page prints none.
+- Neither maker prints the words closed or open. The Swing manual shows tubing, a valve head and a valve membrane,
+  and the card describes that rather than converting it into a label.

@@ -375,49 +375,57 @@
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": "A pump that states what its system is - closed or open - whether it is single or double, and how it is powered, because a rating cannot tell you any of the three.",
+     "gate": "A pump that prints the vacuum it pulls in mmHg and the cycles it runs at, and says whether it is single or double and how it is powered - because a rating cannot tell you any of the four.",
      "picks": [
       {
+       "brand": "Medela",
+       "name": "Swing single electric breast pump, 150 ml bottle",
+       "price": 8999,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 21,
+       "countLabel": "ratings",
+       "ratingsNote": "on Flipkart",
+       "url": "https://www.flipkart.com/medela-single-breast-pump-electric/p/itm1d6167be1d9cf",
+       "image": "photos/p2/pump-medela-swing.jpg",
        "images": [
-        "photos/p3/breast-pump-avent-scf323.jpg"
+        "photos/p2/pump-medela-swing.jpg"
        ],
        "specs": [
         {
-         "k": "System",
-         "v": "Closed expression system - milk stays out of the tubing"
+         "k": "Vacuum",
+         "v": "0 to 250 mmHg, printed in the maker regulatory filing"
+        },
+        {
+         "k": "Cycling",
+         "v": "Up to 130 cycles per minute, same filing"
         },
         {
          "k": "Pumping",
-         "v": "Single pump, 4 stimulation and 4 expression settings"
+         "v": "Single pump, one breast at a time"
         },
         {
          "k": "Power",
-         "v": "Rechargeable, USB-C charging"
+         "v": "Mains adapter, listed in the sales package"
         },
         {
-         "k": "Cushion",
-         "v": "Soft adaptive silicone, one size"
+         "k": "In the box",
+         "v": "Swing motor unit, mains adapter, 150 ml bottle with breast shield"
         },
         {
-         "k": "Model",
-         "v": "SCF323/11"
+         "k": "System",
+         "v": "Maker prints neither closed nor open; the manual shows tubing and a valve membrane"
         }
        ],
-       "brand": "Philips Avent",
-       "name": "Avent single electric breast pump, SCF323/11",
-       "price": 7495,
-       "store": "shop.philips.co.in",
-       "url": "https://www.shop.philips.co.in/products/electric-breast-pump-scf323-11",
-       "image": "photos/p3/breast-pump-avent-scf323.jpg",
-       "proof": "Rs 7,495 read on Philips' own Indian store for model SCF323/11 on 29 Dec 2026; the closed expression system, the 4 + 4 stimulation and expression settings, the soft adaptive silicone cushion and the USB-C charging are printed on Philips' product page for the same model. No rating is claimed: the brand store publishes none, and the marketplace ratings in this category belong to other pumps",
-       "what": "A single electric breast pump with a closed expression system: the pump body, a bottle, and a soft silicone cushion that sits on the breast. Four stimulation settings to start a let-down and four expression settings to pump, rechargeable over USB-C.",
-       "does": "The closed system is the reason to pay for this one. In an open pump the milk path runs into the tubing and the motor housing, which is why open pumps grow mould in the tube and have to be taken apart to clean; a closed system keeps milk in the bottle and the flange, and only those two parts need washing. That is the difference a mother actually lives with six times a day. The soft adaptive cushion is the second thing: it conforms rather than pressing a hard funnel, which is what makes a pump usable at 3 a.m. with a let-down that will not come.",
-       "beat": "Where it loses: it is a single pump, so expressing both sides takes two sittings or a hand on the other side - a double pump halves that time, and every working mother's complaint about pumping is the time. Rs 7,495 also buys no rating at all: the brand store publishes none, and the marketplace's own pumps are rated 3.6 to 3.9 from tens of thousands, which tells you the category is hard to make well rather than that this one is good. It is a card on the printed spec, not on a record.",
+       "proof": "Rs 8,999, 4.3 from 21 ratings on Flipkart, read 29 Dec 2026. The vacuum range and the cycling rate are printed in Medela FDA 510(k) summary K053052 for the Swing: vacuum levels from 0 to 250 mmHg with cycling rates up to 130 cycles per minute. The sales package on the listing names the Swing motor unit, the mains adapter and a 150 ml bottle.",
+       "what": "A single electric breast pump with a motor unit, a 150 ml bottle and a breast shield, at Rs 8,999, with the two numbers that decide how a pump feels printed in the maker regulatory filing.",
+       "does": "The vacuum is how hard it pulls, 0 to 250 mmHg on a dial you set with the plus and minus buttons, and the cycling rate is how fast it repeats, up to 130 a minute. Together they are what a mother actually feels: too little vacuum and nothing comes, too much and it hurts, and a slow cycle feels like a pump that is not trying. Medela builds the two-phase pattern into the motor, starting fast and shallow to trigger a let-down and then slowing once milk flows.",
+       "beat": "Where it loses: it is single, so both sides means two sittings or a hand on the other side, and a double pump halves that time. Twenty-one ratings is a small sample, enough to clear the shelf bar and not enough to call it proven. The maker does not use the words closed or open, so the card will not label it: what the manual shows is tubing, a valve head and a membrane between the milk and the pump. At Rs 8,999 it costs about Rs 1,500 more than the Philips Avent it replaced, and the extra buys the printed numbers rather than a bigger brand.",
        "checked": "2026-12-29",
-       "evidenceNote": "The maker's own store prints no rating for this pump. A Flipkart search on 29 Dec 2026 found the brand's electric pumps rated 4.0 from 197 (Comfort Electric), 3.8 from 34 (SCF395/11) and 3.7 from 51 (Comfort Single Electric), all below the shelf's 4.2 bar, which is why no rating is borrowed for this card and the position is stated instead.",
-       "ratingsNote": "no count on the maker's page; on Flipkart the Avent electric pumps rate 3.7 to 4.0 from 34 to 197 ratings, so there is no strong sample behind this model either"
+       "evidenceNote": "The vacuum and cycling figures are from Medela FDA 510(k) summary K053052, the regulatory filing for the Swing, which states vacuum levels from 0 to 250 mmHg and cycling rates up to 130 cycles per minute. The price and the 21 ratings are the Flipkart listing. The system type is not printed as closed or open by the maker; the instruction manual shows tubing, a valve head and a valve membrane, and the card describes that rather than converting it into a label. The Philips Avent SCF323/11 card was removed the same day: its own spec sheet prints a closed expression system but no vacuum and no cycle rate, and no buyer count exists for it."
       }
-     ]
+     ],
+     "desc": "A breast pump is the one baby purchase where the numbers decide the price. The two facts that matter are how hard it pulls and how fast it cycles, and almost nobody prints either. Medela prints both in the regulatory filing for the Swing, 0 to 250 mmHg and up to 130 cycles a minute, and has 21 ratings at 4.3 on Flipkart behind it. The Philips Avent SCF323/11 that used to sit here prints a closed expression system but no vacuum and no cycle rate, and no buyer count anywhere, so it came off: an honest note on a product nobody rates is still a recommendation. Neither maker uses the words closed or open on the page, so the card says what the manual shows rather than labelling the system."
     }
    ],
    "blurb": "Bottles and pumps for the first year of feeding."
