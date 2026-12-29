@@ -230,6 +230,22 @@ could not be re-opened because Flipkart answers 429.
 That is the first group where every maker card could be verified without a browser: every one of these makers is on
 Shopify and its product record returns the variant and the price in one fetch.
 
+## Batch 8: large appliances (17 cards) - gates set, every card marketplace-only
+
+Gates: printed capacity in litres with the star rating and annual units for a fridge; wash capacity in kg with spin
+speed and star rating for a washing machine; ISEER with tonnage and annual units for an air conditioner; cavity litres
+with microwave watts for a microwave; place settings with water per cycle for a dishwasher; suction in m3/hr with
+decibels for a chimney, and burner count with printed kilowatts for a hob.
+
+Every one of the seventeen cards is a Flipkart listing, and not one of these makers has a product record that carries
+a rupee price and a count together - LG and Samsung publish galleries and specs, not a sellable record. So this is the
+group where the marketplace is the only source, and the cards now carry the date each listing was read and say that
+the listing could not be re-opened on 29 Dec because Flipkart answers 429. Twelve proofs had no read date at all and
+now have one.
+
+The one thing to watch here when a route opens: two Samsung fridge cards share one Flipkart URL (the 256 L and the
+236 L convertible), which is the pooled-listing case. Both cards must keep saying which capacity they price.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
