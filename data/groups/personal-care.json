@@ -389,44 +389,55 @@
      "gate": "A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.",
      "picks": [
       {
-       "brand": "Himalaya",
-       "name": "Botanique Whitening+ Hydroxyapatite toothpaste, mint, 113 g",
-       "price": 449,
-       "store": "himalayawellness.in",
-       "url": "https://www.himalayawellness.in/products/himalaya-botanique-whitening-hydroxyapatite-toothpaste",
-       "image": "photos/p3/toothpaste-himalaya-hydroxyapatite.jpg",
+       "brand": "OraCura",
+       "name": "10% nHA toothpaste, fluoride-free, 145 g",
+       "price": 375,
+       "store": "oracura.in",
+       "url": "https://oracura.in/products/10-nha-toothpaste",
+       "image": "photos/p6/toothpaste-oracura-10nha-1.jpg",
        "images": [
-        "photos/p3/toothpaste-himalaya-hydroxyapatite.jpg"
+        "photos/p6/toothpaste-oracura-10nha-1.jpg"
        ],
+       "ratingsNote": "no owner count claimed - the maker's page prints no rating",
        "specs": [
         {
          "k": "Active",
-         "v": "Hydroxyapatite (nHap), the mineral form of calcium found in enamel"
+         "v": "10% nano-hydroxyapatite (nHA), stated as a percentage"
         },
         {
-         "k": "Also",
-         "v": "Papain and bromelain enzymes, xylitol, neem, pomegranate, triphala, vidanga, babool"
+         "k": "Abrasives",
+         "v": "Hydrated silica and calcium carbonate, both named in the ingredient list"
+        },
+        {
+         "k": "Fluoride",
+         "v": "None: fluoride-free, stated on the record"
         },
         {
          "k": "Free from",
-         "v": "Fluoride, SLS, triclosan, gluten, artificial colours and flavours"
+         "v": "SLS and parabens, no added sugar, no artificial colours"
         },
         {
          "k": "Size",
-         "v": "113 g"
+         "v": "145 g"
         },
         {
-         "k": "Claim",
-         "v": "Clinically tested, four shades whiter in two weeks"
+         "k": "Flavour",
+         "v": "Blended mint: spearmint, peppermint, wintergreen"
+        },
+        {
+         "k": "Age",
+         "v": "Adults and children over 6"
         }
        ],
-       "proof": "Rs 449 for 113 g read on Himalaya's own store on 29 Dec 2026; that product page prints the hydroxyapatite, the papain and bromelain enzymes, the xylitol, the full herb list, the free-from list (fluoride, SLS, triclosan, gluten, artificial colours and flavours) and the clinically tested claim. No rating is claimed: the maker publishes none, Flipkart carries no listing for this tube, and Amazon - which lists the same 113 g tube - is not readable through this agent's tools at present, so no count from it can be claimed.",
-       "what": "A fluoride-free toothpaste built on hydroxyapatite, the mineral enamel is made of, rather than on the usual flavoured chalk that fills this branch.",
-       "does": "It is the one fluoride-free paste here with a real remineralising agent in it: hydroxyapatite is what tooth enamel is, it is the non-fluoride route used in Japan for decades, and it is printed first on the tube rather than buried in a herb list. The enzymes do the surface-stain work, xylitol fights plaque, and the free-from list is specific - fluoride, SLS, triclosan, gluten, artificial colours and flavours - which is what someone avoiding fluoride is usually also avoiding.",
-       "beat": "Fluoride remains the only additive with decades of trial evidence against cavities, so this is a paste for someone who has decided against fluoride, not a better paste than a fluoride one. It costs Rs 449 for 113 g, roughly three times a Rs 150 fluoride tube, and it carries no owners' record, which a fluoride paste at this price would. The whitening claim is the maker's own clinical test, not an independent one.",
+       "proof": "Rs 375 for 145 g on OraCura's own store, read 29 Dec 2026. The record states 10% nano-hydroxyapatite as a percentage, names the abrasives in its full ingredient list, and says fluoride-free, SLS-free and paraben-free. No owner count is claimed - the maker's page prints no rating, so the case rests on the stated percentage rather than on owners.",
+       "what": "A fluoride-free paste with 10% nano-hydroxyapatite stated on the pack, at Rs 375 for 145 g.",
+       "does": "Ten per cent is the number that matters here: nano-hydroxyapatite is the mineral enamel is made of, and the published work on it uses roughly a tenth of the paste by weight, so a paste that prints its percentage can be compared with the studies and one that does not cannot. The abrasives are named too - hydrated silica with calcium carbonate - which is what a paste needs to clean without being chalk in a tube.",
+       "beat": "Fluoride still has the stronger evidence for preventing cavities, and OraCura says so on its own page; this is the paste for someone who has decided against fluoride, not a better cavity paste. No owner count anywhere, so nothing rests on other buyers. Rs 375 for 145 g is about Rs 2.6 a gram, roughly twice a mainstream fluoride paste.",
        "checked": "2026-12-29"
       }
-     ]
+     ],
+     "emptyHead": "No fluoride-free paste here prints its hydroxyapatite percentage",
+     "empty": "Checked on 29 Dec 2026. The Himalaya Botanique Whitening+ card came off: its own product record prints no percentage of hydroxyapatite, no fluoride figure, no abrasive and no RDA, and its \"clinically tested, four shades whiter in two weeks\" carries no study or number behind it, so there was nothing quantitative for a card with no owner count to stand on. OraCura's own store does print the figure - 10% nano-hydroxyapatite - plus its abrasives and its fluoride-free status, so the branch is carded on that. What is still missing is owners."
     },
     {
      "slug": "everyday-toothpaste",
