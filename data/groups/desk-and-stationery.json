@@ -57,44 +57,12 @@
        "checked": "2026-12-29",
        "evidenceNote": "The expensive end of the branch, and carded because the market prints the fact that matters - colour temperature - only at this price. The cheap end sits directly below: the Philips Breeze at Rs 298 with a far larger sample and no colour temperature stated at all, which is the trade this branch exists to make plain. The lead frame is Havells' own white-ground studio shot of the lamp, 1200 px square, from the product page for LHEXBZPNCN1R006; every frame on the Flipkart listing is a claim graphic, a hand on the touch sensor or a model reading.",
        "why": "A cool white light for reading and a warm one for the hour after, from the same lamp, on a battery so it keeps working in a power cut."
-      },
+      }
+     ],
+     "more": [
       {
-       "images": [
-        "photos/p3/lamp-philips-breeze.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Model",
-         "v": "Philips 61013, Breeze LED desk light"
-        },
-        {
-         "k": "Power",
-         "v": "6 W, corded"
-        },
-        {
-         "k": "Head",
-         "v": "Adjustable, tilts and turns"
-        },
-        {
-         "k": "Stated light spec",
-         "v": "None - the listing prints no colour temperature, no lumen figure and no flicker claim"
-        }
-       ],
-       "brand": "Philips",
-       "name": "Breeze LED desk light, model 61013",
-       "price": 949,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 15151,
-       "url": "https://www.flipkart.com/philips-breeze-led-desk-light-study-lamp/p/itm?pid=TLPEM4ASGPNGTHRA",
-       "image": "photos/p3/lamp-philips-breeze.jpg",
-       "proof": "Rs 949 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The price has risen since that read. The card carried Rs 298, read on 28 Dec. ",
-       "what": "A six-watt corded LED desk light on a weighted base, with a head that tilts and turns, made by a lighting brand you have heard of at a price a no-name USB lamp charges.",
-       "does": "It puts a patch of light on the page rather than on the ceiling, which is what a desk lamp is for, and the adjustable head lets you aim it away from a screen. It runs off the mains, so it is as bright at hour four as at hour one, which a rechargeable lamp is not.",
-       "beat": "Where it loses: it states nothing about the light itself. There is no colour temperature, no lumen figure and no flicker claim on the listing, so whether it is a 6500 K study light or a warm 3000 K one is not something this card can tell you, and flicker is the thing that makes a cheap LED tiring to read under. The 15,151 ratings are for the lamp being cheap and working, not for the light being good. Suits a desk where the light only has to be better than the room's, not a student reading for three hours a night.",
-       "checked": "2026-12-29",
-       "evidenceNote": "This is the cheap end of the branch and it is carded as that: a known brand at Rs 298 with a large sample, whose listing states no colour temperature and no flicker claim. The Havells Moderna Plus is the other end - it names warm, neutral and cool white in its own title at Rs 1,619 - and it is held rather than carded because every clean frame in its gallery is under the 800 px short-edge floor and the rest have a hand, a model or a heading in them. The lead frame here is Philips' black-ground studio shot of the lamp alone.",
-       "why": "Puts a patch of light on the page instead of the ceiling, and the head tilts away from a screen so you do not get glare back."
+       "name": "Philips Breeze LED desk light, model 61013 (Rs 949)",
+       "why": "The listing prints no colour temperature, no lumen figure and no flicker claim, so it fails this branch's gate on its own card's words; at Rs 949 it also no longer has the price that once justified carrying it beside the Havells."
       }
      ]
     },

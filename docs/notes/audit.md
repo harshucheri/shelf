@@ -639,3 +639,29 @@ Also settled on this pass, on Harsh's rulings: Colgate Total Advance Health pinn
 of 404, 684, 684 and 383, so it is being read twice more an hour apart before it is called settled. The Pilot Hi-Tecpoint
 listing's count has been reset to 14 from 160, so the card carries 14 and shows no rating on the face, with the old figure
 and its date kept in the proof.
+
+## Gate-conformance sweep, first cut (29 Dec, open)
+
+A card can pass every check on its own facts and still not belong in its branch: the Philips Breeze proved it. So every
+branch's gate was read against every card in it, using the card's own spec rows. A keyword pass over the gates was too
+noisy to use (251 candidates, most of them prose differences), so the cut that works is narrower: cards whose own specs
+declare a gap, matched against the fact the gate actually asks for. That gives 19 candidates, and reading them by hand
+splits them three ways.
+
+**Genuine failures, where the card's own words say the gate's fact is missing (14):**
+- Bags, nine cards across totes, backpacks, compact carry and handbags: the gate asks for leather grade, measurements,
+  hardware metal and a warranty, and these cards state that the maker prints no warranty, no hardware metal or no fabric
+  weight. The cluster is a signal about the gate as much as the cards: no bag maker in this market prints all four.
+- Jiffy gel pen, pack of 50: the gate asks for a stated tip size, and the card says the tip is not printed anywhere.
+- Supersoft microfiber pillow: the gate asks for a loft you can set, and the loft is not printed in centimetres.
+- White duck down pillow: the gate asks for the blend and the loft stated, and the loft is given in words, not a figure.
+- Silk blackout curtain: the gate asks for light blocked at the fabric, and neither a blackout percentage nor a GSM is
+  printed.
+- Decathlon MH500 22 L: fabric weight not printed in the page read.
+
+**Look like gate wording rather than card failures (5):** Cipher solid wood bed (the gate says "solid wood named" and the
+species is what is missing, which the gate does not ask for), Miswak mouthwash (alcohol "none" is the statement the gate
+wants), the fluoride-free nHA paste (no fluoride is the point of the product), the Dishwash gel (a dose is printed, in
+teaspoons), and the Licorice shampoo (pH is missing but the gate asks for mild surfactants and no heavy fragrance).
+
+Nothing has been removed. Harsh asked for the list first, because some of these will be the gate being wrong.
