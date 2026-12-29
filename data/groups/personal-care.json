@@ -1271,10 +1271,50 @@
      "slug": "everyday",
      "name": "Everyday",
      "gate": "Mildness and pH: the surfactant system classed, the fragrance's position in the list, and the pH where the maker prints it, on a formula that can be used as often as a person actually washes.",
-     "desc": "The one bottle for someone with no scalp complaint who washes several times a week.",
-     "picks": [],
-     "emptyHead": "Being read now",
-     "empty": "This is where a doctor's praise and the label part company. Dr Rithu Thiyagarajan's review of Head and Shoulders 2-in-1 calls it good at cleansing the scalp, hydrating and affordable while saying plainly it is not sulphate-free; the label carries a lauryl sulfate system, so the card would have to say both, and the gate does not let the praise carry it alone. A formula that is mild by its own ingredient list is still being read."
+     "desc": "The one bottle for someone with no scalp complaint who washes several times a week - mild surfactants, no added fragrance, a printed pH.",
+     "picks": [
+      {
+       "brand": "Minimalist",
+       "name": "Maleic Bond Repair Complex 3.5% shampoo, 100 ml",
+       "price": 198,
+       "store": "beminimalist.co",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "232 reviews on Minimalist's own store, no average score published",
+       "url": "https://beminimalist.co/products/maleic-bond-repair-complex-3-5-shampoo",
+       "image": "photos/p2/shampoo-minimalist-maleic.jpg",
+       "images": [
+        "photos/p2/shampoo-minimalist-maleic.jpg"
+       ],
+       "specs": [
+        {
+         "k": "pH",
+         "v": "5.0, printed on the maker's page"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None added, printed as fragrance free"
+        },
+        {
+         "k": "Primary surfactants",
+         "v": "Sodium lauryl sulfoacetate, sodium cocoyl isethionate, disodium laureth sulfosuccinate, sodium lauroyl sarcosinate and cocamidopropyl betaine - mild anionics throughout, no SLS or SLES"
+        },
+        {
+         "k": "What the 3.5% is",
+         "v": "The maleic bond repair complex, with amino acids, vitamin B5 and ceramide printed on the bottle"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml, also sold at 250 ml for Rs 473"
+        }
+       ],
+       "proof": "Rs 198 for 100 ml read on beminimalist.co on 29 Dec 2026, with pH 5.0, the fragrance-free claim and the full ingredient list printed on the maker's page, and 232 reviews on the store with no average score published. Doctor layer: Dr Vanita Rattan, \"BE MINIMALIST HAIR RANGE REVIEW\", 5:23 to 5:41 - she reads the list on camera, calls it fragrance free and says she loves it and would use it herself.",
+       "what": "A fragrance-free everyday shampoo with a mild anionic base at pH 5.0, built around a maleic acid bond-repair complex with amino acids, panthenol and ceramide.",
+       "does": "This is the bottle for someone with no scalp complaint who washes three or four times a week: the detergent system is mild anionics rather than a lauryl sulfate, there is no added fragrance, and the pH is printed at 5.0 rather than left to the imagination. The bond-repair part is for hair that is coloured, heat-styled or simply long enough to have worn ends - maleic acid and the amino acid blend are what the maker prints on the front of the bottle, and the doctor on the record reads that list and says she would use it herself.",
+       "beat": "It is not an anti-dandruff shampoo and it will not treat a flaking scalp - that is the branch above. At Rs 198 for 100 ml it is roughly double the cost per wash of a supermarket bottle, and the bond-repair claim is a maker's claim with no percentage attached to the repair itself, only the 3.5% name on the front. No average score is published, so the card rests on the printed formula and the doctor's read of it.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "conditioner",
