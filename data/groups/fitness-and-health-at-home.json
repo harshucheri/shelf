@@ -5,7 +5,7 @@
    "slug": "home-gym",
    "name": "Home gym",
    "kind": "mainstream",
-   "gate": "Weight that is stable under load, in a footprint you can live with.",
+   "gate": "The deciding fact is the printed weight of the load with its material - a rubber-coated hex head in cast iron, a band's printed resistance range - because a weight that is not the weight it says is the one failure that matters.",
    "branches": [
     {
      "slug": "dumbbells",
@@ -110,7 +110,7 @@
    "slug": "yoga-and-mats",
    "name": "Yoga and mats",
    "kind": "mainstream",
-   "gate": "Grip that holds a sweaty hand, thick enough for knees on a hard floor.",
+   "gate": "The deciding fact is the printed thickness in millimetres with the material, since a mat's grip and cushioning are the two things a buyer is choosing between and both are printed.",
    "branches": [
     {
      "slug": "mats",
@@ -145,7 +145,7 @@
        "store": "Boldfit",
        "url": "https://www.boldfit.com/products/boldfit-pro-align-6-mm-tpe-yoga-mat-with-strap-blue",
        "image": "photos/p3/mat-boldfit-proalign.jpg",
-       "proof": "Rs 899 for the 6 mm TPE mat on Boldfit's own store, read 29 Dec 2026; the maker states the TPE material, the 6 mm thickness and the carry strap in the product name and options, and prints no buyer rating or count anywhere on the page",
+       "proof": "Rs 899 for the 6 mm TPE mat on Boldfit's own store, read 29 Dec 2026; the maker states the TPE material, the 6 mm thickness and the carry strap in the product name and options, and prints no buyer rating or count anywhere on the page. Re-opened on Boldfit's own store on 29 Dec 2026: the page still sells the 6 mm TPE mat with strap at Rs 899, the only variant on the record.",
        "what": "A 6 mm mat in TPE with alignment lines printed on it and a strap to roll it up, light enough to carry to a park and thick enough for a knee on a hard floor.",
        "does": "TPE is the material that matters here: it grips a tiled floor when your hands are sweaty and it does not carry the rubber smell that PVC and NBR mats have for the first month. Six millimetres is the useful middle - enough under a knee and a wrist for floor work, thin enough that you do not wobble doing a balance pose, which is what 10 mm and 12 mm mats cost you.",
        "beat": "Where it loses: 6 mm is still thin for kneeling lunges on a concrete floor, and TPE tears at the edges if you drag it rather than roll it. The alignment lines are printed, not embossed, so they wear at the hand and foot spots first. Boldfit prints no buyer rating or count on its own page and its description is boilerplate, so the case rests on the material and the thickness rather than on other people's experience. Suits a home practice or a class you walk to, not a studio that supplies mats.",
@@ -207,7 +207,7 @@
    "slug": "recovery",
    "name": "Recovery",
    "kind": "mainstream",
-   "gate": "Enough force to reach a muscle, at a level you will actually use.",
+   "gate": "The deciding fact is the printed amplitude in millimetres with the stall force for a massage gun, and the printed density or hardness for a roller; a recovery tool that prints neither is a shape.",
    "branches": [
     {
      "slug": "massage-guns",
