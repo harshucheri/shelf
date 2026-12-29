@@ -150,6 +150,21 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Soft enough to brush bleeding gums without cutting them, dense enough that the plaque still lifts with light pressure. The brush dentists hand out."
       }
+     ],
+     "fieldNote": "Swept on 29 Dec 2026: Curaprox's Indian store and its whole manual range, TePE through the Indian listings, and the supermarket brushes at Colgate, Oral-B and Sensodyne. Only Curaprox prints the filament diameter at all - 0.1 mm on the CS 5460 - which is why this branch has one card and why the rest of the shelf's brushes are recorded as rejects rather than carded.",
+     "more": [
+      {
+       "name": "Curaprox CS 1560 soft, Rs 625",
+       "why": "same maker, same price, a softer and smaller head for a smaller mouth, but its Indian page prints no filament diameter, so it cannot be compared on this branch's fact"
+      },
+      {
+       "name": "TePE Select extra soft, imported",
+       "why": "names its bristles extra soft and tapered but prints no diameter, and the Indian listings are imports with no consistent route"
+      },
+      {
+       "name": "Colgate Gentle Enamel, Oral-B and Sensodyne brushes",
+       "why": "call their bristles soft or extra soft and print no measurement, which is the word this branch exists to replace with a number"
+      }
      ]
     },
     {
