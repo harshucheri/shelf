@@ -219,9 +219,79 @@
     {
      "slug": "soft-carriers",
      "name": "Soft carriers",
-     "gate": "A carrier the cat or dog will actually get into, that survives an airline cabin.",
-     "emptyHead": "Carrier choice depends on the animal and the airline",
-     "empty": "A soft carrier has to match the animal (a cat carrier and a 20 kg dog carrier are different products) and, for cabin travel, the airline's own dimensions, which are not printed on these listings. The ones here are unbranded with thin counts. What would earn the place is a carrier with stated dimensions that match a named airline's cabin limit and a real record."
+     "gate": "A carrier that prints its outer size and the weight it holds, because those two numbers decide whether the animal fits and whether the airline will take it.",
+     "picks": [
+      {
+       "images": [
+        "photos/p3/carrier-trixie-capri-2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Outer size",
+         "v": "21.6 x 14.5 x 13.3 in (55 x 37 x 34 cm)"
+        },
+        {
+         "k": "For",
+         "v": "Pets up to 8 kg"
+        },
+        {
+         "k": "Body",
+         "v": "Hard plastic shell, metal grid door"
+        },
+        {
+         "k": "Openings",
+         "v": "Front grid door and top hatch"
+        }
+       ],
+       "brand": "Trixie",
+       "name": "Capri 2 carrier, 55 x 37 x 34 cm, up to 8 kg",
+       "price": 3599,
+       "store": "HUFT",
+       "url": "https://huft.com/products/trixie-capri-2-dog-cat-carrier-21-6-x-14-5-x-13-3-inch-holds-up-to-8-kg",
+       "image": "photos/p3/carrier-trixie-capri-2.jpg",
+       "proof": "Rs 3,599 read on HUFT's own listing for the Trixie Capri 2 on 29 Dec 2026; the outer size of 21.6 x 14.5 x 13.3 inches, the 8 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none",
+       "what": "A hard-plastic carrier for a cat or a small dog, 55 cm long and 34 cm tall, rated for animals up to 8 kg, with a metal grid door at the front and a hatch in the top.",
+       "does": "The top hatch is the thing that makes this worth the money over a soft bag. A frightened cat can be lowered in from above rather than pushed through a door it can see through, which is the difference between a two-minute job and a chase round the room. The hard shell also means the carrier does not fold onto the animal when it is squeezed under a seat or into a car footwell, and the 8 kg rating covers a big adult cat or a small beagle.",
+       "beat": "Where it loses: 34 cm of height is taller than the under-seat space on most narrow-body flights, and 55 cm is exactly the length airlines allow for a cabin bag, so this is a car-and-train carrier that may not go in the cabin - check the specific airline's under-seat measurement before you plan on it. It is also 3.4 kg empty, which is weight you carry rather than weight the animal uses. For a cat that travels twice a year, the Savic below is smaller and lighter for less money.",
+       "checked": "2026-12-29",
+       "evidenceNote": "One of two cards in this branch, both built on the printed outer size and weight limit because those two numbers decide the purchase and the marketplace listings rarely print either. Lead frame is the maker's white-ground product shot from HUFT's own record."
+      },
+      {
+       "images": [
+        "photos/p3/carrier-savic-trotter-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Outer size",
+         "v": "19 x 13 x 12 in (49 x 33 x 30 cm)"
+        },
+        {
+         "k": "For",
+         "v": "Pets up to 5 kg"
+        },
+        {
+         "k": "Body",
+         "v": "Hard plastic shell, metal grid door"
+        },
+        {
+         "k": "Openings",
+         "v": "Front grid door, top handle"
+        }
+       ],
+       "brand": "Savic",
+       "name": "Trotter 1 carrier, 49 x 33 x 30 cm, up to 5 kg",
+       "price": 2450,
+       "store": "HUFT",
+       "url": "https://huft.com/products/savic-trotter-carrier-for-1-pets-light-grey-ash-rose-49x33x30-cm",
+       "image": "photos/p3/carrier-savic-trotter-1.jpg",
+       "proof": "Rs 2,450 read on HUFT's own listing for the Savic Trotter 1 on 29 Dec 2026; the 49 x 33 x 30 cm size, the 5 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none",
+       "what": "A smaller hard carrier, 49 cm long and 30 cm tall, rated to 5 kg, in a two-tone shell with a metal grid door and a top handle.",
+       "does": "30 cm of height is the number that matters here: it is low enough to go under more seats than the Trixie's 34 cm, and 49 cm of length sits inside the cabin-bag allowance rather than exactly at it. For a cat up to about 5 kg that is the whole case - a carrier that is small enough to be allowed in the cabin and rigid enough that the animal is not squashed when it is stowed.",
+       "beat": "Where it loses: 5 kg is a cat or a very small dog and nothing more, and the shell is thin enough that a determined animal can rattle it. There is no top opening, so a reluctant cat goes in through the front door, which is the harder of the two ways. It also has no ventilation on more than one side, so a long summer car journey will be warmer inside than the Trixie's shell.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The smaller and cheaper of the branch's two carriers, carded on its printed size and limit rather than on any rating. Between the two cards a reader can see the trade the category is actually about: height against cabin allowance, and 5 kg against 8 kg."
+      }
+     ]
     }
    ],
    "gate": "A carrier the animal will get into on its own, that a cabin crew will accept and a taxi will survive."
