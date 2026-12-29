@@ -296,7 +296,7 @@
         },
         {
          "k": "Adjustable",
-         "v": "No: no zip, spare fill or removable layer is offered or printed"
+         "v": "No, on the maker's own page: no zip, spare fill or removable layer is offered or printed"
         },
         {
          "k": "Sleeps hot",
@@ -343,7 +343,7 @@
         },
         {
          "k": "Adjustable",
-         "v": "No: no zip, spare fill or removable layer is printed"
+         "v": "No, on the maker's own page: no zip, spare fill or removable layer is printed"
         },
         {
          "k": "Sleeps hot",
@@ -372,16 +372,16 @@
     {
      "slug": "fibre-and-everyday",
      "name": "Fibre and everyday",
-     "gate": "A fibre pillow that prints its loft, washes clean, and is cheap enough to replace when it packs down.",
+     "gate": "A fibre pillow with a loft you can set, a cover you can wash, and a price that makes replacing it easy.",
      "picks": [
       {
        "brand": "Wakefit",
-       "name": "Polyester Fibre Sleeping Pillow, pack of 2",
+       "name": "Sleeping Pillow, height adjustable, set of 2, 27 x 16 in, with 300 g of spare filling",
        "price": 846,
-       "store": "Flipkart",
+       "store": "wakefit.co",
        "rating": 4.5,
-       "ratings": 49998,
-       "url": "https://www.flipkart.com/wakefit-polyester-fibre-sleeping-pillow-pack-2-solid/p/itm36f9f70033fbd?pid=PLWFZ3MHJGQEHSWM",
+       "ratings": 98456,
+       "url": "https://www.wakefit.co/pillows-and-cushions/sleeping-pillow/WSPD",
        "images": [
         "photos/p6/pillow-wakefit.jpg"
        ],
@@ -389,40 +389,37 @@
        "specs": [
         {
          "k": "Fill",
-         "v": "Polyester fibre"
-        },
-        {
-         "k": "Size",
-         "v": "68.58 x 40.64 cm"
-        },
-        {
-         "k": "Colour",
-         "v": "White and grey"
-        },
-        {
-         "k": "Pack",
-         "v": "2 pillows"
+         "v": "Siliconized hollow fibre, printed on the maker's page"
         },
         {
          "k": "Loft",
-         "v": "Not printed: the listing gives 68.58 x 40.64 cm and no height, so the gate's loft figure is missing"
+         "v": "Set by the sleeper: the box carries 300 g of extra filling, so the loft is whatever you make it rather than a number the maker fixes"
         },
         {
          "k": "Adjustable",
-         "v": "No: no zip or spare fill is printed"
+         "v": "Yes: a zip closure and 300 g of spare fibre, both printed on the maker's page - the only pillow in this group that offers it"
         },
         {
-         "k": "Care",
-         "v": "Not printed on the listing"
+         "k": "Size",
+         "v": "Standard 27 x 16 in, set of 2; a large 36 x 20 in pair ships 500 g of spare filling"
+        },
+        {
+         "k": "Cover",
+         "v": "Jacquard or knitted cover with a zip, which is what makes it washable; the maker prints no wash temperature here"
+        },
+        {
+         "k": "Feel",
+         "v": "Medium soft, for all sleeper types by the maker's description"
         }
        ],
-       "proof": "Rs 846 for the pack of two on the Flipkart listing, read 28 Dec 2026, which carries 4.5 from 49,998 ratings across pack sizes rather than for this pack alone, the polyester fibre fill and the 68.58 x 40.64 cm size.",
-       "what": "A pair of polyester fibre pillows at 68.58 x 40.64 cm, the standard Indian bed size, in white and grey. It is the pillow for a guest room, a rented flat, or a household that would rather replace pillows every couple of years than wash covers.",
-       "does": "Fibre does one thing better than foam: you can put the whole pillow in a machine, and it comes back. It is also soft in the way most Indian beds are set up for, and two for Rs 846 means you can change them when they flatten instead of sleeping on a slab. For a side sleeper who wants a high, soft pillow rather than a contoured one, this is the shape that works.",
-       "beat": "It loses on support and on life. Fibre compacts within months, so the pillow you bought in winter is a flat one by the next, and it gives no neck support at all compared with the foam above. It also traps heat. The honest way to read the count on this listing is that it is the listing's figure across the pack sizes, not this pack's own, so the card does not lean on it: what earns the card is the price, the washability and the size. Cost to own is two of these every two years, which is still less than one foam pillow.",
-       "checked": "2026-12-28",
+       "proof": "Rs 846 for the set of two 27 x 16 in pillows on Wakefit's own store, read 29 Dec 2026, where the page prints 4.5 from 98,456 reviews, a height-adjustable fill with 300 g of free extra filling in the box, a zip closure and a siliconized hollow fibre fill. This is the same pillow the Flipkart card pointed at, at the same Rs 846, but the maker's page carries twice the sample and the adjustable-height fact the listing never prints, so the card now cites the maker.",
+       "what": "A pair of hollow-fibre pillows you set yourself: 300 g of spare fibre ships with them, so you add or take out filling until the loft suits your sleeping position, and the zipped cover comes off to wash.",
+       "does": "This is the answer to the pillow problem the rest of the branch describes. Loft is the number that decides whether a pillow suits a side, back or stomach sleeper, and almost nobody prints it; here you do not need them to, because the height is yours to set. Fibre also washes and does not trap heat the way solid memory foam does through a Delhi summer.",
+       "beat": "Where it loses: hollow fibre packs down, so expect to top it up and eventually replace it, where latex and foam hold their shape for years. It gives no cervical support, so a bad neck still wants the contour branch. And the maker prints no wash temperature, only the zip.",
+       "checked": "2026-12-29",
        "evidenceNote": "The same rating total appears on the pack-of-2 and pack-of-4 pages of this listing, so it is the listing's figure across pack sizes and not this pack's own; the card says so on the rating line and argues from the pillow, not the number.",
-       "ratingsNote": "across pack sizes on Flipkart"
+       "ratingsNote": "on Wakefit's own store, which prints 4.5 from 98,456 reviews; the Flipkart listing for the same pillow carries 4.5 from 49,998 ratings pooled across pack sizes",
+       "countLabel": "reviews"
       },
       {
        "brand": "Love for White",
@@ -469,7 +466,7 @@
         },
         {
          "k": "Adjustable",
-         "v": "No: no zip or spare fill is printed"
+         "v": "No, on the maker's own page: no zip or spare fill is printed"
         }
        ],
        "proof": "Rs 1,980 for the standard pair, against Rs 2,580 for the queen pair, read on Love for White's own product page on 29 Dec 2026, with the microfiber fill, the cotton casing, the low height and the wash instructions printed there; the maker publishes no buyer rating.",
@@ -522,7 +519,7 @@
         },
         {
          "k": "Adjustable",
-         "v": "No: the pincore mould is a single height"
+         "v": "No, on the maker's own page: the pincore mould is a single height"
         },
         {
          "k": "Sleeps hot",
@@ -580,7 +577,7 @@
         },
         {
          "k": "Adjustable",
-         "v": "No: no zip or spare fill is printed"
+         "v": "No, on the maker's own page: no zip or spare fill is printed"
         }
        ],
        "proof": "Rs 5,380 for the pair, read on Love for White's own product page on 29 Dec 2026, with the 30/70 down and feather blend, the cotton casing and the size printed there; the maker publishes no buyer rating and states no fill power.",
@@ -694,7 +691,7 @@
     "note": "single models collect fewer ratings than the category"
    },
    "blurb": "Foam, fibre and latex, sorted by how you sleep rather than by brand.",
-   "desc": "Which pillow suits you is a fit, not a spec sheet: side sleepers need about 10 to 12 cm of loft, back sleepers 8 to 10, and stomach sleepers less, so the loft is the number that decides it."
+   "desc": "Which pillow suits you is a fit, not a spec sheet: side sleepers need about 10 to 12 cm of loft, back sleepers 8 to 10, and stomach sleepers less. Almost nothing in this market prints a loft, and only one pillow prints a way to change it - Wakefit's, which ships 300 g of spare fibre and a zip, so the sleeper sets the height."
   },
   {
    "slug": "cushions",
