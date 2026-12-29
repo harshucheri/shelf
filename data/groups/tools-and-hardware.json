@@ -449,15 +449,91 @@
      "slug": "safety-gear-gloves",
      "name": "Gloves",
      "gate": "",
-     "empty": "Nothing here has earned a place yet. The glove searches returned unbranded multi-packs and no named model carrying both a rating and a count I can point at, so there is no listing here to hold to the numbers.",
-     "emptyHead": "Searched: only unbranded multi-packs"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/gloves-karam-ft406-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Standard",
+         "v": "EN 388:2016, marked 3121X"
+        },
+        {
+         "k": "Liner",
+         "v": "13-gauge polyester, seamless"
+        },
+        {
+         "k": "Coating",
+         "v": "Polyurethane, palm coated"
+        },
+        {
+         "k": "Wrist",
+         "v": "Elasticated"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        }
+       ],
+       "brand": "Karam",
+       "name": "Frontier FT406 PU Palm Coated Gloves",
+       "price": 34,
+       "store": "Karam Online",
+       "url": "https://www.karam.in/product/frontier-polyurethane-palm-coated-grey-gloves",
+       "image": "photos/p6/gloves-karam-ft406-1.jpg",
+       "proof": "Karam's own page for the FT406 states certification to EN 388:2016, a 13-gauge polyester shell with a polyurethane palm coating, a seamless liner, a breathable back, an elasticated wrist and a one-year warranty; the glove in the maker's own photograph carries the CE mark and the code 3121X, which is the EN 388 performance code. Karam's own store sells it at Rs 34 a pair including tax, and its review block carries no reviews, so the card claims no owner record. Frame is Karam's own white-ground product photograph.",
+       "what": "A general-purpose work glove from Karam certified to EN 388:2016, 13-gauge polyester with a polyurethane palm coating and an elasticated wrist, at Rs 34 a pair direct from the maker.",
+       "does": "The code printed on the glove is the useful part: 3121X in EN 388 order is abrasion 3, cut 1, tear 2, puncture 1, and an X where the TDM cut test would be, which means the maker is not claiming cut resistance at all. Read that way the glove is honest about its job - it is for grip and for keeping your hands clean while handling boxes, parts, packaging and garden work, and at Rs 34 a pair you can keep three in the drawer. The PU palm gives a dry grip that polyester alone does not, the 13-gauge liner is thin enough to pick up a screw, and the breathable back is what stops your hands stewing in an Indian summer.",
+       "beat": "Where it loses: it will not protect you from anything sharp. Cut 1 is the lowest grade there is and the X means the TDM test was not claimed, so sheet metal, glass and a Stanley blade go straight through it - if the job is sharp, this is the wrong glove and a cut-level glove is the right one. The coating is thin and wears through at the fingertips first, which is fine at this price and useless if you expect a season out of one pair. The elasticated wrist keeps chips out but does not seal, so it is not a chemical glove either. Cost to own is a pair every few weeks of hard use. It suits packing, assembly, moving boxes, gardening and anything where the enemy is dirt and a poor grip rather than an edge.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "goggles",
      "name": "Goggles",
      "gate": "",
-     "empty": "The best-selling goggles are 3.7 from 784 ratings, and the clear-lens lab goggles behind them are 3.9 to 4.0 with a few hundred ratings each.",
-     "emptyHead": "No product clears the bar"
+     "picks": [
+      {
+       "images": [
+        "photos/p6/goggles-karam-ft161-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Standard",
+         "v": "EN 166:2001"
+        },
+        {
+         "k": "Lens",
+         "v": "Optical grade polycarbonate, clear"
+        },
+        {
+         "k": "Lens scale",
+         "v": "3-1.2"
+        },
+        {
+         "k": "Strap",
+         "v": "Fully adjustable elastic headband"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year"
+        }
+       ],
+       "brand": "Karam",
+       "name": "Frontier FT161 Chemical Splash Goggles",
+       "price": 739,
+       "store": "Karam Online",
+       "url": "https://www.karam.in/product/frontier-safety-eyewear-ft161",
+       "image": "photos/p6/goggles-karam-ft161-1.jpg",
+       "proof": "Karam's own page for the FT161 states certification to EN 166:2001, an optical grade polycarbonate lens with a clear lens scale of 3-1.2, and a one-year warranty. Karam's own store sells it at Rs 739 including tax and its review block reads \"be the first to review this product\", so there is no owner record at all and the card says that rather than implying a thin one. The marketplace goggles this branch was emptied on - 3.7 from 784 ratings - are a different product, an unbranded goggle, and their complaints are not this goggle's record. Frame is Karam's own white-ground product photograph.",
+       "what": "A chemical splash goggle from Karam certified to EN 166:2001, with an optical grade polycarbonate lens, an adjustable elastic headband and a lens scale of 3-1.2, at Rs 739 direct from the maker.",
+       "does": "EN 166 is the standard that governs protective eyewear, and the maker names it on its own page, which is what decides this branch rather than the marketplace's 3.7 from 784 on an unbranded goggle. The lens scale 3-1.2 is the part worth reading: the 3 is the impact grade and the 1.2 is the optical class, so this is a lens meant to stop a splash and still let you see straight through it, not a tinted fashion lens. The frame is a sealed goggle rather than a spectacle, which is what you want for a chemical splash because it closes the gap at the side, and the elastic headband adjusts to fit over a head rather than pinching at the temples.",
+       "beat": "Where it loses: nobody has reviewed it, so there is no record of how it fogs or how the strap holds after a season, and on goggles fogging is the thing that decides whether you wear them. The maker's page does not claim an anti-fog coating, so assume it will fog in a hot room and keep a cloth in your pocket. It is also a goggle and not a face shield: a splash that comes from above or from the side of the neck is outside what it covers, and for handling a full carboy a face shield is the right kit. The lens is clear, so it is not for grinding or welding. Cost to own is a replacement when the lens scratches. It suits a lab, a workshop or a home chemistry set where the alternative is nothing at all.",
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "slug": "dust-masks",
