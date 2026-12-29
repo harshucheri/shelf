@@ -259,3 +259,19 @@ evidence so far, all needing a review count checked before they card:
   NPOP organic, report on request.
 - Honey Twigs ginger infused, Rs 325: infusion is real ginger, but the page prints no jar weight, so the price
   cannot be turned into a per-100 g figure yet.
+
+### Honey, second half 29 Dec 2026
+
+- **Shuddhta Organic Litchi Blossom Honey carded** in single-origin floral. Monofloral litchi, region named
+  (Bihar and West Bengal), raw and cold-filtered, NMR claimed on every batch with no laboratory named and no
+  report published, moisture not printed. Rs 515 for 500 g, 4.8 from 59 reviews on the maker's own store.
+  Several of those reviews repeat the same sentence about the flavour, so the sample is small and the card says so.
+- **Indigenous Honey Raw Jamun Blossom held, not carded.** It was the best single-origin candidate on paper:
+  Maharashtra forest, harvest named as March and April, which is the only jar found that names region and season
+  both. It is held because one of its 18 published reviews is a machine-written review pasted in whole, including
+  the model's closing line offering to make the review "more specific, realistic, and impactful". A store that
+  publishes that as a customer review has not earned a rating on a shelf card. Revisit only if the reviews change
+  or a marketplace listing carries a real buyer base.
+- Honey Twigs still cannot card: its page prints no jar weight, and a price with no weight is not a price.
+- No maker in the category prints moisture. Above 18 per cent honey ferments, which is why it is the number to
+  print, and why the category line will say nobody prints it.

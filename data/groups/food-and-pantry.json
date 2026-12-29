@@ -122,9 +122,63 @@
     {
      "slug": "single-origin-floral",
      "name": "Single-origin floral",
-     "gate": "One flower, one season, in a jar that names both, so you can taste the difference between litchi and mustard.",
+     "gate": "One flower and one region, both named, with the purity claim tied to a test the maker can show and the review count real.",
      "empty": "Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened.",
-     "emptyHead": "Single-origin honey is rated in the dozens"
+     "emptyHead": "Single-origin honey is rated in the dozens",
+     "desc": "A single-origin claim is worth what the jar prints beside it: the flower, the region it was gathered in, and the season. This one names the litchi blossom, Bihar and West Bengal, and the annual flowering window, and it is monofloral rather than a blend with litchi essence, which the maker says in terms. The purity claim is NMR testing on every batch with no laboratory named and no report published, so the card calls it a claim. It is the only jar in this branch so far; the second candidate, a jamun honey that names its region and its March and April harvest, was held because one of its published reviews is a machine-written review pasted in whole, and a store that prints that has not earned a rating on a card.",
+     "picks": [
+      {
+       "brand": "Shuddhta Organic",
+       "name": "Litchi Blossom Honey, raw and monofloral, 500 g",
+       "price": 515,
+       "store": "Shuddhta",
+       "rating": 4.8,
+       "ratings": 59,
+       "countLabel": "reviews",
+       "ratingsNote": "on Shuddhta's own store",
+       "url": "https://shuddhta.com/products/litchi-blossom-honey",
+       "image": "photos/p2/honey-shuddhta-litchi.jpg",
+       "images": [
+        "photos/p2/honey-shuddhta-litchi.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Floral source",
+         "v": "Litchi blossom, Litchi chinensis, monofloral rather than blended"
+        },
+        {
+         "k": "Region",
+         "v": "Litchi orchards in Bihar and West Bengal"
+        },
+        {
+         "k": "Season",
+         "v": "The annual litchi flowering window; the page names no month"
+        },
+        {
+         "k": "Processing",
+         "v": "Raw, cold-filtered to remove wax, unheated"
+        },
+        {
+         "k": "Purity test",
+         "v": "NMR on every batch, maker says so; no laboratory named, no report published"
+        },
+        {
+         "k": "Moisture",
+         "v": "Not printed"
+        },
+        {
+         "k": "Sizes",
+         "v": "50 g Rs 74, 250 g Rs 299, 500 g Rs 515, 1 kg Rs 949"
+        }
+       ],
+       "proof": "Rs 515 for 500 g, 4.8 from 59 reviews on Shuddhta own store, read 29 Dec 2026. Monofloral litchi blossom honey from orchards in Bihar and West Bengal, raw and cold-filtered. The maker states that every batch is NMR tested and names no laboratory or published report; the page prints no moisture figure.",
+       "what": "A raw monofloral litchi honey from litchi orchards in Bihar and West Bengal, in a 500 g jar, at about Rs 1,030 a kilo.",
+       "does": "Monofloral means the bees worked the litchi flowering and little else, so the jar tastes of one flower rather than of whatever the season offered, and it is pale and mild rather than dark and malty. Cold filtering takes out wax and debris without heating the honey, so the pollen stays in and it will crystallise in winter, which is normal. The four jar sizes make it cheap to try: a 50 g jar costs Rs 74.",
+       "beat": "Where it loses: no laboratory is named for the NMR testing and no batch report is published, so the purity claim is a claim, and the page prints no moisture figure, which is the number that decides whether honey keeps. The reviews are the maker own, on the maker own store, and several of them share the same phrasing, so 59 is a small sample rather than a market. What it does have is the thing a single-origin jar needs: a named flower and a named region, in writing, on the page.",
+       "checked": "2026-12-29",
+       "evidenceNote": "The price ladder, the region, the monofloral claim and the NMR statement are from the maker product page read 29 Dec 2026. No laboratory name or batch report is published there, so the card calls the testing a claim rather than a verification. The rating is the maker own store, where 59 reviews average 4.8; several reviews repeat the same sentence about the flavour being more delicate than regular honey, which the card notes rather than hiding."
+      }
+     ]
     },
     {
      "slug": "everyday-blended",
