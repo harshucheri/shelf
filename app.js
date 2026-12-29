@@ -176,7 +176,7 @@
       : `<a class="chip chip-back" href="#/" aria-label="All categories">← Shelf</a>`;
     const row = branch
       ? cat.branches.map((b) => `<a class="chip ${b.slug === branch.slug ? 'on' : ''}" href="#/p/${esc(pickSlug(cat, b))}">${esc(b.name)}</a>`).join('')
-      : g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('');
+      : g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}</a>`).join('');
     chips.innerHTML = `<div class="chips-in">${back}${row}</div>`;
     const on = chips.querySelector('.chip.on');
     if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
@@ -273,7 +273,7 @@
       const n = g.categories.length;
       const rows = g.categories.map((c) => {
         const answered = picksOf(c).length;
-        const meta = answered ? `${answered} of ${c.branches.length} answered` : `${c.branches.length} branches`;
+        const meta = answered ? `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered` : `${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'}`;
         return `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
           <span class="catline-name">${esc(c.name)}</span>
           <span class="catline-meta">${meta}</span>${chev}
@@ -299,7 +299,7 @@
       <header class="hero" style="--gc:${tint(g.name)}"><span class="hero-disc">${icon(g.name)}</span><h1 class="hero-title">${esc(g.name)}</h1></header>
       <section class="treegroup">${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
         <span class="catline-name">${esc(c.name)}</span>
-        <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length : c.branches.length + ' branches'}</span>${chev}
+        <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches') : c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches')}</span>${chev}
       </a>`).join('')}</section>
     </div>`;
   }
@@ -357,7 +357,7 @@
         <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
         ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return `${rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''}<p class="cat-blurb">${esc(head)}</p>`; })()}
-        <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
+        <div class="cat-meta"><span>${pickTotal} ${pickTotal === 1 ? 'card' : 'cards'}</span><span>${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered</span>${(() => { let nw = ''; c.branches.forEach((b) => listPicks(b).forEach((p) => { if (p.checked && p.checked > nw) nw = p.checked; })); return nw ? `<span>checked ${esc(shortDate(nw))}</span>` : ''; })()}<a href="#/g/${esc(slug(c.group))}">${esc(c.group)}</a></div>
       </header>
       <div class="branches">${rows}</div>
     </div>`;
@@ -440,8 +440,12 @@
   function branchAll(c, b, pl) {
     const bn = branchPhotoNote(pl);
     const blocks = pl.map((p) => pickHead(p, b, bn ? 'none' : 'inline')).join('');
+    const grp = DATA.groups.find((x) => x.categories.some((y) => y.slug === c.slug));
+    let newest = '';
+    pl.forEach((p) => { if (p.checked && p.checked > newest) newest = p.checked; });
     view.innerHTML = `<div class="page fade product-page">
-      <a class="back" href="#/c/${esc(c.slug)}">← ${esc(c.name)}</a>
+      <a class="back" href="#/g/${esc(slug(grp.name))}">← ${esc(grp.name)}</a>
+      <div class="cat-meta"><span>${pl.length} ${pl.length === 1 ? 'card' : 'cards'}</span>${newest ? `<span>checked ${esc(shortDate(newest))}</span>` : ''}<a href="#/c/${esc(c.slug)}">${esc(c.name)}</a></div>
       <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
       ${blocks}
       ${judgeLine(c, b)}
