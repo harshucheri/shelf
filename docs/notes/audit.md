@@ -457,3 +457,27 @@ ingredient. Seven foods sold in India were opened at their own pages:
 Sources read 29 Dec 2026: farmina.com/in (product 391), royalcanin.com/in (medium
 adult 3004), pedigree.in (adult chicken and vegetables), drools.com, orijen.in,
 kennelkitchen.com, pawsandpaws.com, and the Flipkart JSON-LD for both carded pids.
+
+## Riding helmets, 29 Dec: the independent test decides, and Studds is off
+
+Harsh: "helmet also i hope you see better ones", and "studds no, else studds if no options".
+Studds is off the branch on his instruction; it returns only if nothing else clears the bar, and the
+card then has to say that is why.
+
+The sweep, 29 Dec 2026: SMK's and LS2's own Indian sites, the marketplaces, the specialist riding-gear
+retailers (Open Road, Route of Dreams, Throttlerz, Wroom), and SHARP's published results.
+
+The finding: the printed certification does not separate this field - Axor, LS2, MT and SMK all print
+ECE 22.06 with ISI, and the Indian domestic brands print ISI only. What separates them is SHARP, the
+UK Department for Transport's own impact test:
+- SMK Typhoon: SHARP 4 stars (sharp.dft.gov.uk/helmets/smk-typhoon). ECE 22.06 + ISI, ~1,600 g,
+  Pinlock 70 visor with the original P30 anti-fog lens in the box, liner fully removable. Rs 5,200 at
+  openroad.in. CARDED as the pick.
+- LS2 FF320 Stream II: SHARP 3 stars on the FF320 Stream. ECE 22.06 + ISI, KPA shell, ~1,450 g - the
+  lightest - but the Pinlock sheet is not supplied. Rs 7,800 at openroad.in. Rejected.
+- AXOR Apex: SHARP 1 STAR (sharp.dft.gov.uk/helmets/axor-apex) while printing ECE 22.06, DOT and ISI
+  with an ABS shell. Rs 5,498. Rejected - the clearest case on this shelf of a printed standard not
+  being the same thing as protection.
+- MT Thunder 4 SV: ECE 22.06 + DOT + ISI, HIRP shell, ~1,700 g, Rs 13,999, no SHARP listing at all.
+  Rejected for now: the one independent test in this field has not been run on it.
+- Studds Raider Street: IS 4151 + BIS licence only. REMOVED on Harsh's instruction.
