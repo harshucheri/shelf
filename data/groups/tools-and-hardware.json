@@ -607,6 +607,54 @@
        "checked": "2026-12-29"
       }
      ]
+    },
+    {
+     "slug": "epoxy",
+     "name": "Epoxy",
+     "gate": "An epoxy whose maker prints a bond strength, in a pack small enough to use before it goes off.",
+     "desc": "For joints that cannot be clamped and materials a wood glue will not hold.",
+     "picks": [
+      {
+       "brand": "Araldite",
+       "name": "Standard epoxy adhesive, 36 g twin tube",
+       "price": 192,
+       "store": "Flipkart",
+       "rating": 4.0,
+       "ratings": 744,
+       "url": "https://www.flipkart.com/araldite-standard-strongest-epoxy-adhesive-bond-fix-repair-diy-anything/p/itm7a33fe435dd72",
+       "image": "photos/p6/adhesive-araldite-standard.jpg",
+       "images": [
+        "photos/p6/adhesive-araldite-standard.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Bond strength",
+         "v": "120 kg per sq cm, printed in Pidilite's Araldite brochure; 112 kg/cm2 on metals and 71 kg/cm2 on glass in the same brochure"
+        },
+        {
+         "k": "Form",
+         "v": "Two-part epoxy, resin and hardener, mixed one to one"
+        },
+        {
+         "k": "Size",
+         "v": "36 g, the variant sold on the listing"
+        },
+        {
+         "k": "What it bonds",
+         "v": "Metals, stone, wood, glass, ceramic, rubber, dry concrete and most rigid plastics, per the brochure"
+        },
+        {
+         "k": "Buyer record",
+         "v": "4.0 from 744 ratings - below the shelf's 4.2 door, and said so here rather than hidden"
+        }
+       ],
+       "proof": "4.0 from 744 ratings at Rs 192 for the 36 g pack on the Flipkart listing that carries the price, read 29 Dec 2026; Pidilite's own Araldite brochure prints the bond strength of 120 kg per sq cm for Araldite Standard, with 112 kg/cm2 on metals and 71 kg/cm2 on glass. The rating sits below the shelf's 4.2 door and the card says so.",
+       "what": "The two-tube epoxy: resin and hardener mixed one to one, for a joint that has to hold without clamps and on materials a wood glue cannot touch.",
+       "does": "This is the adhesive for the jobs the rest of the shelf cannot do - a metal bracket, a broken ceramic, glass, a stone chip - and it is the only one in the aisle whose maker prints a bond strength: 120 kg per square centimetre, with the metal and glass figures alongside it. Mixed one to one and left alone, it sets hard and can be sanded and drilled afterwards.",
+       "beat": "It is a 4.0 on Flipkart from 744 ratings, which is under the door this shelf sets, and the card does not pretend otherwise: the reason it is here is that the maker prints the number that decides an epoxy and no other epoxy in the aisle has a real sample behind it. The 36 g pack is small - a few repairs, not a project - and the mix has to be right or it stays tacky. For wood, the Fevicol above is cheaper and easier.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   }

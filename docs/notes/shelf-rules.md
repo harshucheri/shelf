@@ -167,3 +167,19 @@ The layer a card needs is the one that can settle the claim it makes.
   shampoo is mild adds nothing to an INCI that shows an all-glucoside system.
 - **Both need the source named.** A brand that publishes no ingredient list anywhere has answered the
   question by refusing to, and that is the reason it stays off the shelf.
+
+## The rating bar for products, 29 Dec 2026
+
+The bar is 4.2 with a real sample behind it - a thousand ratings is the comfortable sample, not the
+door. It is a door and not a decision, and it is not the food bar; food and products are judged by
+different numbers and borrowing one for the other is how a shelf stops being trustworthy.
+
+- **At or above the bar:** card it if the maker prints the deciding figure.
+- **Below the bar with a real sample:** card it only where the maker prints the deciding figure and no
+  better-sampled product in the branch does, and say the score on the card. Araldite Standard at 4.0
+  from 744 ratings is that case: 120 kg per sq cm printed by Pidilite, and the card says the rating
+  is under the door.
+- **Below the bar with a thin sample** (under a few hundred): hold it, and say which of the two is
+  missing - the score or the sample - rather than calling both weak.
+- **No count at all:** a printed-spec card is allowed and says no count is published, but only when
+  the claim is compositional or the maker's figure decides the purchase on its own.
