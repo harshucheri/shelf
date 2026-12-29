@@ -69,3 +69,20 @@ branch, and the capacity band alone will not do it.
 
 Next pass: pull the side-by-side families from the makers directly (Samsung side-by-side ranges, LG GL-X, Bosch, Haier), take their model strings back to the
 register for the units, then the usual price on a listing that names the SKU. Do not rank the register by capacity and call the winner a side by side.
+
+## Side by side, 29 Dec: what is printed and what is not
+
+Two candidates, and neither has both numbers a card needs.
+
+**LG GL-X257AMC3** (630 L: 416 L fridge, 214 L freezer, 3 star). LG's own 2026 side-by-side catalogue PDF prints "Energy Consumption - 524 Units/Year",
+which is the maker's figure and the only printed annual number found for any side by side. Price: Smartprix shows Rs 1,90,990, which reads as MRP; Reliance Digital,
+Vijay Sales and Croma all name the SKU but their pages render the price in JavaScript, so no selling price came back through a plain fetch.
+
+**Samsung RS76CG8003S9HL** (653 L: 409 L fridge, 244 L freezer, 3 star, 20-year compressor warranty). Price around Rs 80,990 (Smartprix; Croma names the SKU but
+renders no price to a fetch). Energy: Samsung's page carries the 3 star mark and a marketing line about AI Energy mode, and prints no annual units; fridgetracker says
+outright that it has no annual figure for this model. So the 653 litre Samsung has thirty more litres of freezer and costs less than half, and its running cost is
+unknown from any source reached tonight.
+
+**Blocked, not decided.** The cloud browser lease limit for the day was reached (1500), which is what would have read the JavaScript prices; it resets at local
+midnight. Next pass: read the prices in the browser, get Samsung's BEE label figure from its label image or spec PDF, and only then card the branch. If Samsung's
+figure stays unpublished, the LG stands as the only side by side with a maker-printed running cost, and the card says exactly that rather than implying the LG is better.
