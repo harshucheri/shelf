@@ -934,7 +934,7 @@
        "specs": [
         {
          "k": "Variant",
-         "v": "Lite, with 2 nozzle tips, at Rs 3,949; the Pro with 8 nozzle tips is Rs 4,499. The card priced the Pro figure against the Lite's box contents before this audit and now matches its own specification"
+         "v": "Pro, with 8 nozzle tips, at Rs 4,499; the Lite with 2 nozzle tips is Rs 3,949. Same unit, same 450 ml tank, same modes and pressures - the only difference is six more tips for Rs 550"
         },
         {
          "k": "Tank",
@@ -954,16 +954,16 @@
         },
         {
          "k": "In the box",
-         "v": "Unit, 2 nozzle tips, carry pouch"
+         "v": "Unit, 8 nozzle tips, carry pouch"
         }
        ],
        "brand": "Oracura",
-       "name": "FamilyCare OC450 Lite water flosser, 450 ml, with two nozzle tips",
-       "price": 3949,
+       "name": "FamilyCare OC450 Pro water flosser, 450 ml, with eight nozzle tips",
+       "price": 4499,
        "store": "oracura.in",
        "url": "https://www.oracura.in/products/oc450-lite-countertop-smart-water-flosser",
        "image": "photos/p3/flosser-oracura-oc450.jpg",
-       "proof": "Rs 3,949 for the Lite with two nozzle tips on Oracura's own store, read 29 Dec 2026, against Rs 4,499 for the Pro with eight. The card carried Rs 4,499 while describing the two-tip box, so its price belonged to the other variant; it now prices the variant it describes. The 450 ml tank, the 2 modes, the 5 pressure settings, the 6 mm jet and the carry pouch are printed in that product's own description on the same store.",
+       "proof": "Rs 4,499 for the Pro with eight nozzle tips on Oracura's own store, read 29 Dec 2026, against Rs 3,949 for the Lite with two. Oracura's record carries both as variants of one product, OC450LITE and OC450PRO, on the same 450 ml body with the same 2 modes, 5 pressure settings and 0.6 mm jet, so the only difference is six extra tips for Rs 550 and the Pro is the card. The card carried Rs 4,499 while describing the two-tip box before this audit; it now describes the eight-tip box it prices.",
        "what": "A larger water flosser with a 450 ml tank, two modes, five pressure settings, a 6 mm jet and a carry pouch, sized for a household rather than a handbag.",
        "does": "450 ml is the whole point: it is more than two full mouths at a moderate setting, so two people can floss one after the other without refilling, which is what makes a shared unit actually get used. The 6 mm jet is stated, which is the number that decides whether the stream reaches under a bridge rather than splashing the gum.",
        "beat": "Where it loses: fewer settings than the OC200 - two modes and five pressures against four and eight - so a person with sensitive gums has less room to start low and climb. It is also the household unit rather than the travel one: bigger tank, bigger body, and the pouch is for storage rather than for a suitcase. If one person is the only user, the OC200 does the same job for Rs 2,200 less and with finer control.",

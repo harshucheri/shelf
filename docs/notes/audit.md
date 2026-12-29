@@ -334,6 +334,13 @@ Ten maker cards in this group were re-opened: STIM toothpaste Rs 199 and the int
 (the 30 g is Rs 269) and its maleic bond shampoo at Rs 198 for 100 ml, Arata's strong-hold gel Rs 449, NEESH's
 discovery set Rs 2,950.
 
+**The variant pattern, written down because it happened three times in one day.** A card, its price and its variant
+description have to come from one record of one SKU. The SleepyCat topper counter, the SwitchBot motor and this OC450
+were all cards that had been read before - and a card that has been read before is not evidence it was read against the
+right variant. The OC450 is the clean case: Oracura's record carries OC450LITE at Rs 3,949 and OC450PRO at Rs 4,499 as
+two variants of one product on the same 450 ml body, and the card had taken the Pro's price with the Lite's box. It now
+cards the Pro, since six extra tips for Rs 550 is the better buy, and names the Lite and its price.
+
 **And one card was pricing the wrong variant.** The Oracura OC450 card carried Rs 4,499 while describing a box with two
 nozzle tips. Oracura's own record has two variants: Lite with 2 tips at Rs 3,949 and Pro with 8 tips at Rs 4,499. So the
 price belonged to the Pro and the box description to the Lite, and the card was a hybrid of the two. It now prices the
