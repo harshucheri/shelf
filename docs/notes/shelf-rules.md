@@ -183,3 +183,14 @@ different numbers and borrowing one for the other is how a shelf stops being tru
   missing - the score or the sample - rather than calling both weak.
 - **No count at all:** a printed-spec card is allowed and says no count is published, but only when
   the claim is compositional or the maker's figure decides the purchase on its own.
+
+## A claimed third-party test must be opened, 29 Dec 2026
+
+Where a card rests on a claimed third-party test - a lab report, a NABL certificate, a government
+test result - the report is opened and read before the card is written. A placeholder, a sample
+file, a report for a different product or a report whose figures do not match the page disqualifies
+everything the page says, not just the claim it was attached to.
+
+The case that wrote the rule: Shuunnya Care's toothpaste page advertises four NABL reports and its
+only report link downloads a one-page file reading "mock 3rd-party quality report (for testing)",
+with protein, purity and moisture figures. The brand came off the candidate list on that alone.

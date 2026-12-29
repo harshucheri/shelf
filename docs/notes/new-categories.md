@@ -124,3 +124,25 @@ New category `oral-care` under personal care, branch `toothpaste`.
 - The branch line says what the practical answer is: what is on sale here prints 950 to 1000, the
   band caries prevention turns on is 1350 to 1500, and the only pastes above it are the 5000 ppm
   ones a dentist directs.
+
+### Oral care: the fluoride band, corrected 29 Dec 2026
+
+- The band is not 1350 to 1500 as a universal bar. Delivering Better Oral Health, chapter 9 (updated
+  September 2025): 1,000 ppm or above prevents caries on moderate-to-high-certainty evidence, and
+  1,350 to 1,500 is advocated for higher-risk patients and from age 7. UK over-the-counter ceiling is
+  1,500; higher strengths are prescription.
+- India caps it by law: Cosmetics Rules 2020, rule 38(i), G.S.R. 763(E), 15 December 2020 - fluoride
+  in toothpaste shall not be more than 1000 ppm. So the higher tier is not absent by accident.
+- Safety, once: EFSA's 2025 tolerable daily intake is 3.3 mg for adults and children over 8 (2 mg for
+  4-8, 1.6 mg for 1-3, 1 mg under 1), carried by the NHS Specialist Pharmacy Service. A gram of
+  1450 ppm paste carries 1.45 mg, most of it spat out.
+- **Shuunnya Care, held out and disqualified.** Its page advertises four NABL reports; the only report
+  link downloads a one-page file reading "mock 3rd-party quality report (for testing)". The 995.4 ppm
+  and RDA 68 claims have nothing behind them. See the third-party-test rule in shelf-rules.md.
+- **Carded: STIM Spark Everyday Whitening, 100 g, Rs 199 on stim.in.** Carton prints "Contains maximum
+  1000ppm of available Fluoride when packed", sodium fluoride with hydrated silica and tetrasodium
+  pyrophosphate, no RDA printed. Brand is Global Dent Aids Pvt Ltd, Delhi, in oral care since 1965.
+  Buyer base is thin and the card says so.
+- **Carded as the gentle option: Curaprox Be You, 60 ml, Rs 1,200 on curaprox.in.** 950 ppm, RDA 50.0,
+  SLS-free, silica-led base; figures from the maker's Swiss page with the Indian ingredient list
+  matched to it.

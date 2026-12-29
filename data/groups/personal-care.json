@@ -12,9 +12,46 @@
     {
      "slug": "toothpaste",
      "name": "Toothpaste",
-     "gate": "A paste that prints its fluoride concentration in ppm, with the abrasive system named beside it, because the Indian literature found calcium-abrasive pastes locking up to half their fluoride.",
-     "desc": "Judged on the printed ppm and the printed abrasive. What is on sale in India prints 950 to 1000; the band that caries prevention turns on is 1350 to 1500, and the only pastes here above it are the 5000 ppm ones a dentist directs, which are a clinical decision rather than a shopping one.",
+     "gate": "A paste that prints its fluoride concentration in ppm, with the abrasive system named beside it. 1000 ppm is the line that matters; 1350 to 1500 is the higher-risk tier, and in India that tier is not on sale because the law caps cosmetic toothpaste at 1000.",
+     "desc": "Judged on the printed ppm and the printed abrasive. 1000 ppm or above prevents caries on moderate-to-high-certainty evidence (Delivering Better Oral Health, chapter 9, updated September 2025); 1350 to 1500 is advocated for higher-risk patients and from age 7. In India that tier cannot be bought: Cosmetics Rules 2020, rule 38(i), G.S.R. 763(E) of 15 December 2020, caps fluoride in toothpaste at 1000 ppm, so the only thing above it is a dentist-directed 5000 ppm paste. Safety, once: EFSA's 2025 tolerable daily intake is 3.3 mg of fluoride for adults and children over 8, and a gram of 1450 ppm paste carries 1.45 mg of which most is spat out - normal use is nowhere near the ceiling.",
      "picks": [
+      {
+       "brand": "STIM",
+       "name": "Spark Everyday Whitening toothpaste, 100 g",
+       "price": 199,
+       "store": "stim.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count on the maker's store for this size; the nearest sibling listing, the Instant variant, carries 4.2 from 112 ratings on Flipkart",
+       "url": "https://stim.in/products/everyday-whitening-toothpaste",
+       "image": "photos/p2/toothpaste-stim-spark-everyday.jpg",
+       "images": [
+        "photos/p2/toothpaste-stim-spark-everyday.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fluoride",
+         "v": "Sodium fluoride, carton prints \"Contains maximum 1000ppm of available Fluoride when packed\" - a maximum, so a tube may hold less"
+        },
+        {
+         "k": "Abrasive",
+         "v": "Hydrated silica, which polishes surface stain, with tetrasodium pyrophosphate as the second half of the brand's \"dual whitening tech\""
+        },
+        {
+         "k": "Abrasivity",
+         "v": "No RDA figure is printed, so the whitening claim is unquantified beyond the silica"
+        },
+        {
+         "k": "Size",
+         "v": "100 g"
+        }
+       ],
+       "proof": "Rs 199 for 100 g on stim.in, the maker's own store, read 29 Dec 2026. The fluoride line is the carton's own wording - \"Contains maximum 1000ppm of available Fluoride when packed\" - read off the pack and recorded by ChosenWell on 10 Dec 2026, together with sodium fluoride and hydrated silica in the ingredient panel; the maker's own page prints no ppm. The brand is Global Dent Aids Pvt Ltd of Delhi, an oral care manufacturer since 1965 and the world's largest interdental brush maker. The buyer base is thin: no count on the maker's store for this size, and the nearest sibling listing, the Instant variant, carries 4.2 from 112 ratings on Flipkart.",
+       "what": "A 100 g everyday paste that sits at the legal Indian ceiling: sodium fluoride at a printed maximum of 1000 ppm on a hydrated silica base, with tetrasodium pyrophosphate alongside it and a forest-mint flavour.",
+       "does": "It is the pick because it prints the number at all and prints it honestly as a maximum, on a silica base that the literature found keeps its fluoride available rather than locking it up in calcium. 1000 ppm is the line the evidence turns on - the UK toolkit puts 1,000 ppm and above as caries-preventive on moderate to high certainty - and it is also the most Indian law allows in a cosmetic paste, so a paste that prints 1000 maximum is at the top of what is legally sold here.",
+       "beat": "The buyer base is thin, and the card says so: 112 ratings on the nearest sibling listing, none on the maker's store for this size, so it rests on the printed carton rather than on owners. The whitening claim is unquantified - no RDA figure is printed anywhere, so \"whiter from day 5\" is the brand's wording and nothing more, and at Rs 199 for 100 g it costs about three times a supermarket tube for a number that is legally capped anyway.",
+       "checked": "2026-12-29"
+      },
       {
        "brand": "Curaprox",
        "name": "Be You toothpaste, 60 ml",
@@ -54,10 +91,59 @@
          "v": "60 ml"
         }
        ],
-       "proof": "Rs 1,200 for 60 ml on curaprox.in, the Indian store, read 29 Dec 2026. The fluoride value of 950 and the RDA of 50.0 are printed on the maker's own Swiss page, curaprox.ch/products/be-you-toothpaste, and the ingredient list there matches the Indian listing line for line on the fluoride salt and the surfactants - so the figures are the maker's, transferred with that check rather than assumed.",
-       "what": "A Swiss everyday paste with a printed 950 ppm fluoride and a printed RDA of 50, in a 60 ml tube that costs more than a family pack of anything on the supermarket shelf.",
-       "does": "This is the paste in the branch that answers the gate completely: both numbers are printed by the maker, 950 ppm fluoride and RDA 50, and the abrasive is a silica-led system rather than a calcium carbonate one, which matters because the Indian literature found calcium-abrasive pastes carrying up to half their fluoride locked up and unavailable. It is SLS-free, which suits a mouth that reacts to foaming agents, and the flavour is the point of the range rather than an afterthought.",
-       "beat": "It is 950 ppm, which is under the 1350 to 1500 band that caries prevention in adults turns on, and no amount of packaging changes that. At Rs 1,200 for 60 ml it is roughly twenty times the price per gram of the mass-market pastes, and the honest reason to buy it is the printed RDA, the silica system and the SLS-free formula, not the fluoride figure. Anyone who needs the high band needs a dentist's 5000 ppm paste, which is a clinical decision rather than a purchase.",
+       "proof": "Rs 1,200 for 60 ml on curaprox.in, the Indian store, read 29 Dec 2026. The fluoride value of 950 and the RDA of 50.0 are printed on the maker's own Swiss page, curaprox.ch/products/be-you-toothpaste, and the ingredient list there matches the Indian listing line for line on the fluoride salt and the surfactants - so the figures are the maker's, transferred with that check rather than assumed. It sits below the 1000 ppm line the branch turns on, and the card says so: it is here for the job its printed RDA and SLS-free formula suit, not as the strongest paste.",
+       "what": "The gentle option in this branch: 950 ppm fluoride with a printed RDA of 50 and no SLS, in a 60 ml tube, for a mouth that reacts rather than a mouth that needs more fluoride.",
+       "does": "This is the paste for sensitive gums, enamel erosion or a reaction to foaming agents - the printed RDA of 50 is low enough for twice-daily use on worn enamel, the abrasive is silica-led rather than calcium carbonate so the fluoride it does carry stays available, and it is SLS-free. It is the only paste in the branch that prints its abrasivity at all, which is the figure a person with erosion actually needs.",
+       "beat": "At 950 ppm it sits under the 1000 ppm line that caries prevention turns on, so it is not the paste to choose for decay risk; that is the lead card's job. At Rs 1,200 for 60 ml it is roughly twenty times the price per gram of a supermarket paste, and the reasons to pay it are the printed RDA, the silica system and the SLS-free formula rather than the fluoride figure. Anyone who needs the high band needs a dentist's 5000 ppm paste, which is a clinical decision rather than a purchase.",
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "slug": "toothbrush",
+     "name": "Toothbrush",
+     "gate": "A brush that prints its filament diameter in millimetres, because soft is a measurement and not a word on the box.",
+     "desc": "Judged on the printed filament diameter. 0.09 to 0.12 mm is what extra soft means; a brush that prints no diameter rests on nothing.",
+     "picks": [
+      {
+       "brand": "Curaprox",
+       "name": "CS 5460 ultra soft toothbrush",
+       "price": 625,
+       "store": "curaprox.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count published on the Indian store",
+       "url": "https://curaprox.in/toothbrushes/manual-toothbrushes/toothbrush-cs-5460-p116",
+       "image": "photos/p2/brush-curaprox-cs5460.jpg",
+       "images": [
+        "photos/p2/brush-curaprox-cs5460.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Filament diameter",
+         "v": "0.1 mm, printed on the maker's Swiss page for this brush"
+        },
+        {
+         "k": "Filament count",
+         "v": "5,460 Curen filaments, printed by the maker and on the brush's own handle"
+        },
+        {
+         "k": "Filament material",
+         "v": "Curen, which the maker says stays stable when wet rather than softening like nylon"
+        },
+        {
+         "k": "Head",
+         "v": "Compact head with an octagonal handle, per the maker's description; no head measurement is printed"
+        },
+        {
+         "k": "Replace",
+         "v": "Every two to three months, or after illness"
+        }
+       ],
+       "proof": "Rs 625 on curaprox.in, the Indian store, read 29 Dec 2026, where the brush is sold as the CS 5460 with 5,460 bristles. The filament diameter of 0.1 mm and the Curen filament specification are printed on the maker's own Swiss page for the same brush, curaprox.ch/products/cs-5460-ultra-soft - the same product and the same filament count, so the figures are the maker's, transferred with that check rather than assumed.",
+       "what": "The ultra-soft brush that the word soft is actually a measurement for: 5,460 Curen filaments, each 0.1 mm across, packed densely enough that the pressure comes down without the cleaning going with it.",
+       "does": "This is the brush for gums that bleed or a mouth that has been brushed too hard for years: 0.1 mm filaments sit in the range that makes a brush genuinely soft, the density means plaque still comes off with light pressure, and Curen holds its stiffness when wet instead of going floppy the way nylon does after a few weeks. The compact head reaches the back molars without forcing the jaw open.",
+       "beat": "It is Rs 625 for one brush, against roughly Rs 50 for a supermarket brush, and it lasts the same two to three months - so the cost is the point of the card, not a detail. The maker prints no head measurement, so head size is a judgement from the photographs rather than a figure. Anyone who wants a brush they can replace without thinking about the price is better served by the mass-market ones, as long as they print a diameter.",
        "checked": "2026-12-29"
       }
      ]
