@@ -599,7 +599,7 @@
      "slug": "blends",
      "name": "Blends",
      "gate": "A masala whose ingredient list is printed in order, so you know what you are mostly buying.",
-     "empty": "The blends on Flipkart are sold in small packs and rated in small numbers: the most-rated garam masala is MDH at 4.2 with 345 ratings and Catch at 4.1 with 244, both with thin rating counts. A blend is also the wrong thing to buy on a thin rating base anyway - the spice mix is the one place where a bad batch hides behind a brand name.",
+     "empty": "Checked at Flipkart on 29 Dec 2026. No blend in this aisle has a thousand ratings: the best is Tata Sampann's Kitchen King, 100 g at Rs 90, 4.3 from 547 ratings, and MDH's Kitchen King is 4.3 from 375. Everest's garam masala shows why a grid tile cannot be trusted here - the tile read 4.5 from 914 and the listing it opens reads 4.3 from 58, because the same product is sold by several sellers and the tile's number belongs to whichever one it showed. A blend is the wrong thing to buy on a thin base anyway: the spice mix is the one place where a bad batch hides behind a brand name.",
      "emptyHead": "No blend is rated in real numbers"
     },
     {
