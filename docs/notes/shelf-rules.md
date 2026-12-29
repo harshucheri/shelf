@@ -70,4 +70,5 @@ Collect every category slug across all of `data/groups/*.json` into one list.
 
 - A Flipkart page shows two ratings in one block: the product's under the title and the seller's under Sold By, one line apart. Any number read from a marketplace page has to be checked for which of the two it belongs to.
 - Read the product page, not the search grid. The grid mixes neighbouring products, parent variants and the seller's score into one card.
+- Select the variant the card names before reading any number off a listing. The listing opens on a different size by default, so a price or count read from the default belongs to another variant. A card that names its size is only checkable if that size is actually on screen.
 - A listing's pid can be reassigned to a different product. Before a card ships, confirm the page still sells the thing the card describes, matched on brand and model.
