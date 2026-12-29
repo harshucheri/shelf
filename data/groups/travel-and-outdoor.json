@@ -752,6 +752,182 @@
     }
    ],
    "blurb": "Cleaning and polish that does not dull the paint."
+  },
+  {
+   "slug": "bags",
+   "name": "Bags",
+   "kind": "mainstream",
+   "gate": "The deciding fact is what the maker prints about the leather and the fittings: the grade of the hide, the metal of the hardware, and a warranty that covers stitching and zips, because those are the three things that fail first on a bag.",
+   "blurb": "Leather totes and bags, by the printed leather grade, the hardware metal and the warranty.",
+   "branches": [
+    {
+     "slug": "everyday-tote",
+     "name": "Everyday tote",
+     "gate": "Full-grain leather, the hardware metal named, and a warranty that covers stitching and zips.",
+     "picks": [
+      {
+       "brand": "Craft & Glory",
+       "name": "Alyssa tote, full-grain leather, 13-inch laptop",
+       "price": 10990,
+       "store": "Craft & Glory",
+       "url": "https://craftandglory.in/products/alyssa-tote-bag-vintage-brown",
+       "image": "photos/p14/bag-craftglory-alyssa-1.jpg",
+       "images": [
+        "photos/p14/bag-craftglory-alyssa-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Full-grain pull-up, from an LWG gold-rated tannery"
+        },
+        {
+         "k": "Hardware",
+         "v": "100% solid brass, hand-set copper rivets"
+        },
+        {
+         "k": "Zips",
+         "v": "YKK"
+        },
+        {
+         "k": "Size",
+         "v": "13.5 x 12 x 6 inches, printed by the maker"
+        },
+        {
+         "k": "Laptop",
+         "v": "Padded sleeve for a 13-inch machine"
+        },
+        {
+         "k": "Warranty",
+         "v": "24 months, covering leather structure, hardware and stitching"
+        },
+        {
+         "k": "Rating",
+         "v": "No buyer rating printed by the maker"
+        }
+       ],
+       "proof": "Read on Craft & Glory's own store on 29 Dec 2026: Rs 10,990 for the saddle tan, printed full-grain pull-up leather from an LWG gold-rated tannery, 100% solid brass hardware, YKK zips, hand-set copper rivets, 13.5 x 12 x 6 inches with a padded 13-inch laptop sleeve. The warranty page prints 24 months and names what it covers: leather structural failure, hardware defects (rivets, buckles, eyelets, zippers) and stitching failures. The store prints no buyer rating or count for this bag.",
+       "what": "A full-grain leather tote that takes a 13-inch laptop and a working day, with the leather, the brass and the warranty all printed by the maker.",
+       "does": "It names the tannery's certification, the metal of its fittings and a two-year warranty that covers the stitching, which is where a cheap tote opens up first.",
+       "beat": "Outback Dublin states full-grain leather and solid metal but warrants for one year, and does not name the metal. Carmanyaa states vegetable-tanned full grain and solid brass but prints no warranty at all.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed product record and warranty policy, read 29 Dec 2026.",
+       "why": "Full-grain leather from a gold-rated tannery, solid brass, and a two-year warranty that names stitching and zips."
+      },
+      {
+       "brand": "Outback",
+       "name": "Dublin leather tote, zip top, 21 litres",
+       "price": 11999,
+       "store": "Outback",
+       "url": "https://outback.life/products/dublin-leather-tote-black",
+       "image": "photos/p14/bag-outback-dublin-1.jpg",
+       "images": [
+        "photos/p14/bag-outback-dublin-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Full-grain leather, exterior"
+        },
+        {
+         "k": "Lining",
+         "v": "Organic cotton"
+        },
+        {
+         "k": "Hardware",
+         "v": "Solid metal, metal not named"
+        },
+        {
+         "k": "Zips",
+         "v": "YKK"
+        },
+        {
+         "k": "Size",
+         "v": "41 x 34 x 15 cm, 0.78 kg"
+        },
+        {
+         "k": "Capacity",
+         "v": "21 litres"
+        },
+        {
+         "k": "Laptop",
+         "v": "Fits a 13-inch MacBook Air"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Read on Outback's own store on 29 Dec 2026: Rs 11,999 for the black, full-grain leather exterior, organic cotton lining, solid metal hardware, YKK zips, 21 litres, 41 x 34 x 15 cm, 0.78 kg, fits a 13-inch MacBook Air, one-year warranty, 30-day returns. The 4.9 from 126 reviews shown on the page is the store's own rating, not this bag's sample, so it is not used as evidence here.",
+       "what": "A full-grain leather tote with a zip top, a measured 21 litres and a 780 g empty weight.",
+       "does": "It is the only bag found that prints litres, centimetres and weight together, so the size is a fact rather than a photograph.",
+       "beat": "Craft & Glory wins on the warranty: 24 months covering stitching and hardware against one year here, and it names its metal as solid brass where Outback says only solid metal.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
+       "why": "Full-grain leather with a zip top, 21 litres inside, and a one-year warranty on a bag that weighs 780 g."
+      },
+      {
+       "brand": "Carmanyaa",
+       "name": "Mihira tote, vegetable-tanned full grain",
+       "price": 8699,
+       "store": "Carmanyaa",
+       "url": "https://www.carmanya.in/products/the-mihira-tote-2",
+       "image": "photos/p14/bag-carmanyaa-mihira-1.jpg",
+       "images": [
+        "photos/p14/bag-carmanyaa-mihira-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Vegetable-tanned full grain, unsealed"
+        },
+        {
+         "k": "Hardware",
+         "v": "Solid brass"
+        },
+        {
+         "k": "Lining",
+         "v": "Cotton"
+        },
+        {
+         "k": "Size",
+         "v": "40 cm at the top, 30 cm at the base, 28 cm high, 15 cm deep"
+        },
+        {
+         "k": "Handle drop",
+         "v": "24 cm"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Carmanyaa's own store on 29 Dec 2026: Rs 8,699 for Solar Rust, vegetable-tanned full-grain leather left unsealed so it patinas, solid brass fittings, cotton lining, 40 cm at the top and 30 cm at the base x 28 cm high x 15 cm deep, 24 cm handle drop. The store prints no warranty term for this bag, and no buyer rating.",
+       "what": "A vegetable-tanned full-grain leather tote with solid brass, measured to the centimetre.",
+       "does": "It prints the leather grade, the brass and the full size, and leaves the hide unsealed so it darkens with use instead of peeling.",
+       "beat": "It has no warranty printed at all, which is the one thing both bags above it do state, so it cannot lead the branch however good the leather is.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification, read 29 Dec 2026.",
+       "why": "Vegetable-tanned full grain with solid brass fittings, in a size printed to the centimetre."
+      }
+     ]
+    },
+    {
+     "slug": "work-backpack",
+     "name": "Work backpack",
+     "gate": "Fabric weight and zipper brand printed, litres measured, and a warranty that covers the seams.",
+     "emptyHead": "Waiting on the technical field",
+     "empty": "Eleven Theory's Daily Dash is the one complete record read so far: 1680D Cordura, YKK zips, 24 litres measured, 1.28 kg, and a lifetime warranty that registers itself. One maker's page is not a comparison, so the branch stays open until the rest of the field is read.",
+     "picks": []
+    },
+    {
+     "slug": "compact-carry",
+     "name": "Compact carry",
+     "gate": "A bag for a phone, cards and keys that prints its own size, weight and warranty.",
+     "emptyHead": "Waiting on the crossbody field",
+     "empty": "Jeengar's Nagaur sling prints 18 x 13 x 6 cm, about 175 g and a one-year warranty, which is a complete record. A complete record is not a comparison, so the branch stays open until the other makers in the field are read.",
+     "picks": []
+    }
+   ]
   }
  ]
 }
