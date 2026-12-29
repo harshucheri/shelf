@@ -230,3 +230,10 @@ composition printed by the house (which fragrances, what volume each, what conce
 millilitre, and an authorised Indian channel. The buyer score is reported on the card and is not the door, because
 twenty-seven people rating a nine-millilitre set tells you almost nothing about the fragrances inside it. This is
 not the below-bar exception being widened: it is a different question, and the card says which question it answers.
+
+**Authenticity is checkable when the retailer publishes its certificate list.** Nykaa keeps a page of brand
+authenticity certificates at `nykaa.com/authenticity-nykaa-guarantee`, naming the brands it holds letters for
+(Glamglow, Laneige, Bioderma, Wella, Huda Beauty, L'Oreal, Smashbox, HUL as of 29 Dec 2026). A brand absent from
+that list is a brand whose authenticity rests on the retailer's word alone, so the test is checkable by a reader and
+belongs on the branch, not only in a note. Tom Ford is absent from the list, which is why its discovery set is not
+carded. A retailer promising authenticity is not a house authorisation.
