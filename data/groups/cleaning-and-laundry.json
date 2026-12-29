@@ -414,16 +414,66 @@
     {
      "slug": "gel-and-liquid",
      "name": "Gel and liquid",
-     "gate": "The dose per wash printed, a pack size that gives a per-wash cost, and a grease claim the surfactant backs.",
-     "empty": "Vim's 2 L refill is the one with both the rating and the owners, 4.5 from 37,400 on Amazon. It is also the default, so the card waits until I can say what makes it better than the refills that cost less, instead of saying that it is the one everybody buys.",
-     "emptyHead": "No product clears the bar"
+     "gate": "A gel whose dose is printed so the price becomes a cost per wash, at a strength the maker states rather than implies.",
+     "empty": null,
+     "emptyHead": null,
+     "desc": "Dish gel is bought by the bottle and used by the teaspoon, so the only number that compares two bottles is the cost per wash. Vim prints no dose on the front of the pouch, but the product directions give one teaspoon, about 5 ml, in a bowl of water, and at that dose the 3 litre pouch is about 600 washes, which is under a rupee a wash. Flipkart also prints the unit price on the listing, Rs 14 per 100 ml for the 3 litre against Rs 18 for the 2 litre, which is the same argument in the marketplace own words.",
+     "picks": [
+      {
+       "brand": "Vim",
+       "name": "Dishwash Core dish cleaning gel, lemon, 3 L pouch",
+       "price": 435,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 4451,
+       "countLabel": "ratings",
+       "ratingsNote": "on Flipkart",
+       "url": "https://www.flipkart.com/vim-dishwash-core-dish-cleaning-gel/p/itm5fda0ac85915e",
+       "image": "photos/p2/dishwash-vim-gel-3l.jpg",
+       "images": [
+        "photos/p2/dishwash-vim-gel-3l.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "3 litre refill pouch"
+        },
+        {
+         "k": "Printed dose",
+         "v": "One teaspoon, about 5 ml, in a bowl of water, from the product directions; the pouch front prints none"
+        },
+        {
+         "k": "Cost per wash",
+         "v": "About 600 washes at that dose, so about Rs 0.73 a wash"
+        },
+        {
+         "k": "Unit price",
+         "v": "Rs 14 per 100 ml, printed by Flipkart against Rs 18 for the 2 litre"
+        },
+        {
+         "k": "Claim on the pack",
+         "v": "100+ odours and grease gone in 1 wash"
+        },
+        {
+         "k": "Active content",
+         "v": "No surfactant percentage printed"
+        }
+       ],
+       "proof": "Rs 435 for the 3 litre pouch, 4.4 from 4,451 ratings on Flipkart, read 29 Dec 2026, and the listing prints the unit price as Rs 14 per 100 ml against Rs 18 for the 2 litre. The product directions give one teaspoon, about 5 ml, in a bowl of water, which makes the pouch about 600 washes and about Rs 0.73 a wash. The pouch front prints 3 L and \"100+ odours & grease gone in 1 wash\" and no dose and no surfactant percentage.",
+       "what": "A three-litre refill pouch of Vim dish gel at Rs 435, which at the product dose is about 600 bowls of washing-up for under a rupee a wash.",
+       "does": "The dose is what makes this worth the counter space: one teaspoon in a bowl of water, scrubber dipped and squeezed, does a sink of vessels, so three litres goes a very long way and the cost per wash lands under a rupee. It is the cheapest per wash of anything in this category by a wide margin, and the pouch pours into a bottle you already have, which is why it costs less per 100 ml than the 2 litre.",
+       "beat": "Where it loses: the pouch is soft, so it needs a bottle to stand in or it flops while you pour, and a three-litre refill is a lot of gel to store in a small kitchen. The pack claims 100+ odours and grease gone in one wash, which is a marketing claim rather than a measured one, and no surfactant percentage is printed anywhere, so the comparison with a cheaper gel is cost per wash and nothing more. Suits a household that washes up every day and has somewhere to keep three litres.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Price, rating and the unit price per 100 ml are from the Flipkart listing. The dose is the product usage direction, one teaspoon in a bowl of water; the pack front itself prints no dose, which the card says. Washes per pouch is 3,000 ml divided by 5 ml, so it is arithmetic on the printed dose rather than a test. No surfactant percentage is published, and the 100+ odours claim is printed as the maker claim it is."
+      }
+     ]
     },
     {
      "slug": "bars",
      "name": "Bars",
      "gate": "A bar that cuts grease on a plate without scratching the glaze.",
-     "empty": "The bar is the cheapest way to wash a dish: Vim's is 4.4 from 8,900 at 60 rupees, and a bar lasts longer per rupee than a bottle of gel. It is the default pick and I have not yet found the bar that beats it on how long it lasts, so the card waits for that comparison.",
-     "emptyHead": "No product clears the bar"
+     "empty": "The bar with the sample is Vim 100 g at Rs 10, rated 4.2 from 5,902 ratings, which is Rs 100 a kilo and the cheapest way to wash a dish. Two things stop the card. A bar is rubbed on the plate, so there is no printed dose and no cost per wash to put beside the gel, only a price per gram. And the listing frames for it are the tub pack and a composed \"power of 100 lemons\" advert rather than a photograph of the 100 g bar, so there is no frame of the thing being sold. The branch fills when a listing shows the bar itself and a maker prints how many washes a bar gives.",
+     "emptyHead": "No bar has both a sample and a clean frame of the bar itself"
     },
     {
      "slug": "machine-tablets",

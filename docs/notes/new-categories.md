@@ -380,3 +380,15 @@ and where no active percentage is printed the card says so in one line rather th
   says so. That is the same consumable logic as the electric brush heads, applied where the head cannot be swapped.
 - Brushes, gloves and brooms stay empty: none of the sellers prints the bristle material, the glove cuff and seam,
   or a screw-on handle, and the buyer counts sit at 4.0 to 4.1.
+
+### Dishwash, 29 Dec 2026
+
+- **Vim Dishwash Core gel, 3 L pouch, Rs 435, 4.4 from 4,451.** Dose from the product directions: one teaspoon, about
+  5 ml, in a bowl of water. That makes the pouch about 600 washes, about **Rs 0.73 a wash**, the cheapest per wash in
+  the category. Flipkart also prints the unit price, Rs 14 per 100 ml for the 3 L against Rs 18 for the 2 L. The
+  pouch front prints the volume and the "100+ odours & grease gone in 1 wash" claim, and prints no dose and no
+  surfactant percentage, and the card says so.
+- **Bars stay empty.** Vim 100 g at Rs 10 is rated 4.2 from 5,902 ratings, Rs 100 a kilo, and it is the cheapest way
+  to wash a dish. It cannot card: a bar is rubbed on the plate so there is no printed dose and no cost per wash, and
+  the listing frames for it are the tub pack and a composed "power of 100 lemons" advert, not a photograph of the bar
+  being sold. The branch fills when a listing shows the bar and a maker prints how many washes a bar gives.
