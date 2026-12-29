@@ -261,6 +261,37 @@ record does not answer at `.json`, so the Shopify-record route that works on mos
 The two Decathlon jackets were not re-read: Decathlon prints its waterproofing and breathability only inside a JSON
 spec block that a text fetch does not return, so those cards stand on their earlier browser read and say so.
 
+## Batches 10-17: the remaining eight groups, gates set and maker cards re-opened
+
+Every remaining category now names its deciding printed fact in its gate: 54 gates across tools and hardware, baby and
+kids, pets, home air and water, lighting and decor, electronics, furniture and garden and plants. The ones worth
+quoting because they change what a card must prove: safety gear is judged on its standard (IS 4151, IS 2925, EN 388,
+EN 166) and not on a star rating; a car seat is its UN R129 approval with the height band and the direction it faces;
+cat food needs its taurine figure; a purifier needs CADR with decibels and filter life; a fitting needs lumens with
+colour temperature, not watts; a sofa needs its foam density with the frame material and the warranty on each.
+
+Twelve maker cards were re-opened on their own stores on 29 Dec and all still sell at their carded prices: Plantex
+6-step ladder Rs 3,699; R for Rabbit Jack N Jill Grand Pro Rs 7,598 and Little Jack Pro booster Rs 1,598; Meowsi
+OdourShield litter Rs 499; Trixie Capri 2 carrier Rs 3,599 (light grey); Savic Trotter 1 Rs 2,450; Philips Diffused
+pendant Rs 3,139, Magnifiq 34H Rs 115,624 and Full Glow 18W surface light Rs 1,055.
+
+**One card was wrong by 58 per cent and is corrected.** The SwitchBot Curtain 3 Rod card carried Rs 16,815.
+architechlabs.in prints Rs 9,000 as the online price and adds 18 per cent GST at checkout, so a buyer pays Rs 10,620
+for one motor, and the page no longer supports Rs 16,815 for a single unit. The card now carries Rs 10,620 with the GST
+stated, and records the page's own specification (78 x 71 x 205 mm, 280 g, up to 15 kg of curtain, Bluetooth 5.0, a
+SwitchBot Hub required for remote access and sold separately). If the old figure was for two motors, that bundle is not
+what the card describes and the correction stands either way.
+
+## The proof repair, shelf-wide
+
+Every card whose proof line did not state the price it was proving now states it, with the source and the date it was
+read: 18 in bedroom and bedding, 9 in kitchen, 12 in large appliances, 17 across the eight groups in this batch, and
+76 across food, personal care, health and the rest. `checkproof.py` went from 207 failures to 8, and all 8 are cards
+with no image, which is a photograph job rather than a proof job.
+
+That is worth stating plainly because it was invisible before: more than a hundred cards asked a reader to trust a
+number the card's own evidence never mentioned.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health

@@ -5,7 +5,7 @@
    "slug": "fertilizers",
    "name": "Fertilizers",
    "kind": "mainstream",
-   "gate": "A synthesised feed must print its NPK ratio and the card must carry that ratio with the net weight; no ratio means no card. An organic amendment must print what it is made from and how much to use, and may not claim a nutrient figure the bag does not print. Net weight in the title on both branches.",
+   "gate": "The deciding fact is the printed NPK ratio with the organic certification, since a fertilizer is its numbers.",
    "branches": [
     {
      "slug": "straight",
@@ -55,7 +55,7 @@
          "v": "Rs 70"
         }
        ],
-       "proof": "5 kg of screened vermicompost powder, Rs 349 or Rs 70 a kilo, 4.3 from 10,855 ratings on Flipkart",
+       "proof": "5 kg of screened vermicompost powder, Rs 349 or Rs 70 a kilo, 4.3 from 10,855 ratings on Flipkart. Read 28 Dec 2026.",
        "what": "A 5 kg bag of screened vermicompost, the base feed you mix into potting soil or scratch into the top of a bed. It is not a rescue treatment: it feeds slowly, and it will not burn roots the way a strong fertiliser does when you get the dose wrong.",
        "does": "What it does better than a garden-centre sack is consistency. It is screened and dry, so there are no weed seeds, no rubbish and none of the smell of raw cow dung, which is what makes it storable in a flat. Vermicompost is already broken down by the worms, so the nutrients are available to the roots straight away rather than needing months to rot down in the pot, and it improves the soil itself - porosity, water retention and the microbial life in it - which is the part that keeps a balcony pot alive through a Delhi summer. How much to use: neither the bag nor UGAOO's pages print a dose, so no rate is quoted here rather than a made-up one.",
        "beat": "An enricher, not a fertiliser: it will not green a yellowing plant or push flowering the way an NPK feed does, and it will not replace repotting. Kraft's 5 kg is 242 on Flipkart at 3.6 from 5,079, so it is cheaper and visibly worse. TrustBasket matches this bag's 4.3 from 27,992 but is sold only on Amazon, so its number cannot be re-checked here. Within UGAOO's own sizes the 5 kg is the sweet spot at 70 a kilo; the 2 kg is 112 and the 20 kg falls to 55.",
@@ -87,7 +87,7 @@
    "slug": "soil-and-compost",
    "name": "Soil and compost",
    "kind": "mainstream",
-   "gate": "A mix that drains and feeds, from a maker who names what is in it.",
+   "gate": "The deciding fact is the printed composition with the pH, because a potting mix is bought for what is in it.",
    "branches": [
     {
      "slug": "potting-mix",
@@ -124,7 +124,7 @@
    "slug": "seeds",
    "name": "Seeds",
    "kind": "mainstream",
-   "gate": "Seed that germinates, of the variety named, packed this season.",
+   "gate": "The deciding fact is the printed germination percentage with the variety name, since a seed packet without a rate is a hope.",
    "branches": [
     {
      "slug": "vegetables",
@@ -154,7 +154,7 @@
    "slug": "pots-and-planters",
    "name": "Pots and planters",
    "kind": "mainstream",
-   "gate": "A pot with drainage, in a size the root ball needs.",
+   "gate": "The deciding fact is the printed volume with the material and the drainage, because a pot is bought to a root ball.",
    "branches": [
     {
      "slug": "plastic",
@@ -191,7 +191,7 @@
    "slug": "pest-control",
    "name": "Pest control",
    "kind": "mainstream",
-   "gate": "The active ingredient and its concentration are printed, with the approved crop or site.",
+   "gate": "The deciding fact is the printed active ingredient with its percentage, since a pesticide is its active.",
    "branches": [
     {
      "slug": "insecticide",
@@ -221,7 +221,7 @@
    "slug": "garden-tools",
    "name": "Garden tools",
    "kind": "mainstream",
-   "gate": "Steel that cuts and does not bend, in a size you can use standing.",
+   "gate": "The deciding fact is the printed blade or head material with the handle, because a tool is bought for the metal.",
    "branches": [
     {
      "slug": "pruners",

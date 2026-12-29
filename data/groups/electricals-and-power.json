@@ -197,7 +197,7 @@
          "v": "4.5 from 133 - a new SKU, small sample"
         }
        ],
-       "proof": "4.5 from 133 ratings on the Flipkart listing that carries the Rs 1,364 price",
+       "proof": "4.5 from 133 ratings on the Flipkart listing that carries the Rs 1,364 price. Read 29 Dec 2026.",
        "what": "A five-socket strip where every socket has its own switch, with a charger block on the end carrying one 20 W USB-C port and two USB-A, on a three metre cord.",
        "does": "The per-socket switches are what make it work on a desk: you turn the printer or the lamp off without pulling a plug, and the router stays on. The 20 W USB-C port charges a phone or a pair of earbuds as fast as their own charger, so that charger can stay in a bag. Three metres reaches from a floor socket to a desk without an extension on an extension, and the body is ABS with the shutters in the sockets so a child cannot push something in.",
        "beat": "Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.",
@@ -251,7 +251,7 @@
          "v": "3 years"
         }
        ],
-       "proof": "170-270 V working range for an AC up to 1.5 ton, low and high voltage cut-off, 3-year warranty, Rs 2,162 on Flipkart, 4.2 from 11,763 ratings",
+       "proof": "170-270 V working range for an AC up to 1.5 ton, low and high voltage cut-off, 3-year warranty, Rs 2,162 on Flipkart, 4.2 from 11,763 ratings. Read 28 Dec 2026.",
        "what": "A wall-mounted stabiliser for one split air conditioner up to 1.5 ton. It holds the AC's supply inside a 170 to 270 volt window and cuts the supply when the mains goes outside it, so the compressor never runs on the voltage that kills it.",
        "does": "The job is narrow and it does it: Delhi mains swing from about 180 volts at night to 250 in the afternoon, and the compressor is the part that dies of it. The cut-off is the safety layer, not the boost - when the line falls below 170 or climbs past 270 the unit drops the load instead of straining to correct it, which is what protects the winding. Three years of warranty is the other half of the case, because a stabiliser is a part you buy once per AC and then forget.",
        "beat": "Before you buy it, check your AC: most inverter splits sold now run from about 100 to 290 volts and the maker often does not require a stabiliser at all, so a new inverter AC owner does not need this box. It earns its place for a non-inverter AC, or a grid that dips hard enough to trip the compressor. It corrects a window, not the grid: below 170 volts it cuts the AC off rather than running it, so in a deep brownout the room still gets hot, and no stabiliser this size will hold a compressor at 140 volts. It is also single-purpose, one AC up to 1.5 tons.",
@@ -296,7 +296,7 @@
          "v": "5 years"
         }
        ],
-       "proof": "135-280 V working range for a fridge up to 300 litres, low and high cut-off, 5-year V-Guard warranty, Rs 1,878 on Flipkart, 4.3 from 15,764 ratings",
+       "proof": "135-280 V working range for a fridge up to 300 litres, low and high cut-off, 5-year V-Guard warranty, Rs 1,878 on Flipkart, 4.3 from 15,764 ratings. Read 28 Dec 2026.",
        "what": "A small stabiliser that sits behind a fridge of up to 300 litres. Its working range is the widest of the three branches here, 135 to 280 volts, because a fridge draws far less than an air conditioner and can be held through a much deeper sag.",
        "does": "The fridge is the appliance that suffers most quietly: a compressor that starts on 150 volts heats up, trips its overload, and does it again an hour later until the winding gives out. This holds the supply inside 135 to 280 volts, so the fridge keeps running through the evening sag that takes an AC offline. Five years of warranty is the other half of the argument, twice what the AC unit gets, which matches how a fridge is used - plugged in, never switched off, for a decade.",
        "beat": "Check the fridge first: an inverter-compressor fridge usually runs wide voltage on its own and does not need this, so the case for buying it is an older fridge or a line that drops hard. It does not run your fridge through a power cut; that is an inverter's job and a different branch. Below 135 volts it cuts the fridge off rather than holding it, and it is rated for a fridge up to 300 litres, so a 400-litre double-door with an inverter compressor wants the bigger unit.",
@@ -401,7 +401,7 @@
          "v": "Your router must be 12 V and 2 A or less; Jio and Airtel AirFiber are not supported"
         }
        ],
-       "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price",
+       "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price. Read 29 Dec 2026.",
        "what": "A small box that sits between the router's power adapter and the router. It keeps a 12 V router and its ONT running when the mains goes, and it is on the DC side, so the router never sees the switch at all.",
        "does": "This is the answer to the failure that actually happens in Delhi, which is not a four-hour outage but the two-second dip that reboots the router and drops the call, the download and the video. Because it feeds 12 V continuously and tops itself up from the mains, there is no transfer time and nothing to notice: the lights flicker, the router does not. It holds up to six hours at a router's draw, which is what makes it different from a desk UPS that gives a desktop five minutes. Installation is plug and play, about thirty seconds.",
        "beat": "Check your router first, because this decides whether it works at all: it needs a router whose power adapter outputs 12 V at 2 A or less and ends in a barrel plug, which is most standalone Wi-Fi routers and most fibre ONTs. It does not work with Jio AirFiber or Airtel AirFiber, the 5G home boxes, which have no 12 V barrel input - and in a Delhi flat those are common enough that this is the first thing to check, not the last. It powers the router, not the desk: there is no AC socket on it, so a laptop, a monitor or a lamp still dies with the mains, and if the broadband line is powered from the building's own supply the internet goes regardless. The battery is sealed inside the case and the listing offers no replacement cell, so the whole box is the wear item at Rs 4,491. For the desk you need an AC UPS, and the standard one, APC's BX600C-IN at Rs 4,299, sits at 4.1 from 32,990 ratings, under this shelf's door; a 600 VA line-interactive box gives a desktop five to ten minutes, enough to save and shut down and not enough to keep working. Suits a flat with a 12 V router whose problem is the dip, where keeping the router alive is worth more than keeping the desk alive.",
@@ -558,7 +558,7 @@
          "v": "Alkaline, 1.5 V"
         }
        ],
-       "proof": "4.4 from 16,459 ratings on the Flipkart listing for the 10-cell pack, Rs 248",
+       "proof": "4.4 from 16,459 ratings on the Flipkart listing for the 10-cell pack, Rs 248. Read 29 Dec 2026.",
        "what": "Ten alkaline AA cells for Rs 248, about Rs 25 a cell, for the remotes, the clock and the toys that eat them.",
        "does": "Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.",
        "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
@@ -607,7 +607,7 @@
          "v": "70% after two years (printed on the cell)"
         }
        ],
-       "proof": "Charger plus four 2800 mAh Ni-MH AA cells, LCD display, Rs 807 on Flipkart, 4.1 from 2,948 ratings",
+       "proof": "Charger plus four 2800 mAh Ni-MH AA cells, LCD display, Rs 807 on Flipkart, 4.1 from 2,948 ratings. Read 29 Dec 2026.",
        "what": "A four-bay charger with four 2800 mAh AA cells in the box. The cells carry their own numbers on the wrapper: 2800 mAh, a 16-hour charge at 280 mA, and 70 per cent of the charge still there after two years on the shelf.",
        "does": "It ends the cycle of buying alkaline cells. Four 2800 mAh cells, recharged, replace a few hundred disposable AAs over their life, which is the whole point: the remote, the wall clock, the toys and the trimmer stop being a shopping item. The charger holds two or four cells, shows each bay on an LCD, and takes AA and AAA Ni-MH or Ni-Cd, so the AAAs in the house use the same box.",
        "beat": "It is not a fast charger, whatever the SprintX name says: the cell itself prints about sixteen hours at 280 mA, so cells go in overnight rather than in an hour, and anyone who wants a battery back in the remote tonight should keep a pack of alkalines as well. Ni-MH also self-discharges - the 70 per cent figure is over two years, not zero loss - and the charger will not touch lithium cells or non-rechargeables. At 4.1 from 2,948 ratings it is a well-used product rather than a loved one, and the weak ratings are worth reading before you buy.",

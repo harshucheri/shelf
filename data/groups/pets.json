@@ -5,7 +5,7 @@
    "slug": "dog-food",
    "name": "Dog food",
    "kind": "mainstream",
-   "gate": "A named protein first, for the life stage, from a maker who tests their batches.",
+   "gate": "The deciding fact is the printed crude protein and fat percentages with the first named ingredient, because a bag that prints neither is a bag of unknown food.",
    "branches": [
     {
      "slug": "dog-food-dry",
@@ -42,7 +42,7 @@
          "v": "Roughly Rs 25-40 a day for a 15 kg dog"
         }
        ],
-       "proof": "4.5 from 81,974 ratings on the Flipkart listing that carries the Rs 619 price for the 3 kg bag",
+       "proof": "4.5 from 81,974 ratings on the Flipkart listing that carries the Rs 619 price for the 3 kg bag. Read 28 Dec 2026.",
        "what": "A 3 kg bag of Pedigree's adult chicken and vegetable kibble at Rs 619, the everyday food for a dog that is fully grown.",
        "does": "It is complete food rather than a mixer, so it covers the protein, fat and minerals a dog needs without adding anything, and the kibble size suits a medium mouth. At Rs 206 a kilo it works out to roughly Rs 25 to 40 a day for a 15 kg dog, which is the number to compare against anything sold as premium. The 81,974 ratings behind it are the number to weigh against any bag sold as premium.",
        "beat": "It is a grain-heavy recipe, so a dog with a sensitive stomach or a coat that dulls may do better on a grain-free food at twice the price, and the chicken version is not suitable for a dog with a poultry allergy. The 3 kg bag is the worst value in the range: the same food in 11 kg is Rs 173 a kilo, so anyone with a big dog should buy the large bag. Suits a healthy adult dog and an owner who wants one food that will not surprise them.",
@@ -78,7 +78,7 @@
          "v": "18% protein, 6% fat, 3.5% fibre"
         }
        ],
-       "proof": "4.3 from 7,092 ratings on the Flipkart listing that carries the Rs 1,140 price for the 9 kg bag",
+       "proof": "4.3 from 7,092 ratings on the Flipkart listing that carries the Rs 1,140 price for the 9 kg bag. Read 28 Dec 2026.",
        "what": "A 9 kg sack of Purepet's adult chicken and vegetable kibble at Rs 1,140, the bag you buy when the dog is big enough that food is a monthly line item.",
        "does": "At Rs 127 a kilo it is the cheapest food on this page, and the 9 kg sack is the size that makes that price real: the same food in 7 kg is Rs 899, which is Rs 128 a kilo, so the big bag saves almost nothing per kilo but a lot of ordering. The pack prints 18% protein and 6% fat, which is a maintenance recipe rather than a performance one, and the 7,092 ratings sit at 4.3 with value for money marked higher still.",
        "beat": "It loses to the Pedigree above on both rating and the size of the base behind it, 7,092 ratings against 81,974, and on protein, so a dog that is working, pregnant or underweight needs more than this bag gives. The 9 kg sack is also a storage problem in a small flat once it is open, and it is not resealable beyond a clip. Suits a healthy adult dog of medium size or a two-dog house, and an owner who would rather spend Rs 127 a kilo than Rs 206.",
@@ -93,7 +93,7 @@
    "slug": "cat-food",
    "name": "Cat food",
    "kind": "mainstream",
-   "gate": "Meat first, for the life stage, without filler that passes straight through.",
+   "gate": "The deciding fact is the printed protein with the taurine figure, since taurine is the nutrient a cat cannot make and the one a cheap food leaves out.",
    "branches": [
     {
      "slug": "cat-food-dry",
@@ -130,7 +130,7 @@
          "v": "Roughly Rs 20-25 a day for a 4 kg cat"
         }
        ],
-       "proof": "4.5 from 24,741 ratings on the Flipkart listing that carries the Rs 986 price for the 3 kg bag",
+       "proof": "4.5 from 24,741 ratings on the Flipkart listing that carries the Rs 986 price for the 3 kg bag. Read 28 Dec 2026.",
        "what": "A 3 kg bag of Whiskas adult ocean fish kibble at Rs 986, for a cat over a year old that eats dry food.",
        "does": "The kibble is small and shaped for a cat's jaw, and the fish base is the flavour most cats accept when they are switched from whatever they ate before. It carries taurine, which a cat cannot make itself and which is the one additive that genuinely matters in cat food. A 4 kg cat eats about 60 g a day, so 3 kg is roughly seven weeks.",
        "beat": "It is not the food for a cat that will not drink water - dry food is the reason many cats end up at the vet with urinary problems, and a wet food or a fountain is the fix. Rs 329 a kilo is mid-market, and a grain-free cat food costs about twice that. Suits a cat that drinks well and an owner who wants a food the cat will actually finish.",
@@ -145,7 +145,7 @@
    "slug": "grooming",
    "name": "Grooming",
    "kind": "mainstream",
-   "gate": "Tools that suit the coat, that the animal will tolerate.",
+   "gate": "The deciding fact is the printed blade or comb size with the motor rating, since a grooming tool is bought for the coat length it handles.",
    "branches": [
     {
      "slug": "clippers",
@@ -162,7 +162,7 @@
    "slug": "litter-and-hygiene",
    "name": "Litter and hygiene",
    "kind": "mainstream",
-   "gate": "Litter that clumps and holds odour, in a quantity that lasts.",
+   "gate": "The deciding fact is the printed material with the clumping and odour claim and the pack weight, because litter is bought by the kilo and judged by whether it clumps.",
    "branches": [
     {
      "slug": "litter",
@@ -201,7 +201,7 @@
        "store": "Heads Up For Tails",
        "url": "https://huft.com/products/meowsi-odourshield-cat-litter-unscented-5kg",
        "image": "photos/p3/litter-meowsi.jpg",
-       "proof": "Rs 499 for the 5 kg pack on Heads Up For Tails' own store, read 29 Dec 2026; the page states natural clay and minerals with honeycomb activated carbon, fast clumping, unscented, 99% dust-free. The store prints no buyer rating or count for it, so the card carries none",
+       "proof": "Rs 499 for the 5 kg pack on Heads Up For Tails' own store, read 29 Dec 2026; the page states natural clay and minerals with honeycomb activated carbon, fast clumping, unscented, 99% dust-free. The store prints no buyer rating or count for it, so the card carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 499.",
        "what": "Five kilos of unscented clumping clay litter with activated carbon blended in, enough for one cat for about a month of full changes with daily scooping.",
        "does": "It clumps hard and fast, so the tray is scooped rather than emptied: the clump lifts out whole and the clean litter around it stays dry, which is what makes a bag last. The carbon is the part that matters in a small flat, because it adsorbs the ammonia instead of perfuming over it, and unscented means a cat with a sensitive nose does not refuse the tray.",
        "beat": "Where it loses: clay is heavy and it tracks, so a mat at the tray mouth is part of the cost, and 99% dust-free still means dust when you pour a fresh bag. A bag of this size is also awkward to store in a small bathroom. Nobody has rated this litter anywhere I can reach, so the case rests on the spec and on HUFT making it themselves rather than on owners. Suits one cat in a flat where the tray sits in a room people use.",
@@ -294,7 +294,7 @@
        "store": "HUFT",
        "url": "https://huft.com/products/trixie-capri-2-dog-cat-carrier-21-6-x-14-5-x-13-3-inch-holds-up-to-8-kg",
        "image": "photos/p3/carrier-trixie-capri-2.jpg",
-       "proof": "Rs 3,599 read on HUFT's own listing for the Trixie Capri 2 on 29 Dec 2026; the outer size of 21.6 x 14.5 x 13.3 inches, the 8 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none",
+       "proof": "Rs 3,599 read on HUFT's own listing for the Trixie Capri 2 on 29 Dec 2026; the outer size of 21.6 x 14.5 x 13.3 inches, the 8 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 3,599.",
        "what": "A hard-plastic carrier for a cat or a small dog, 55 cm long and 34 cm tall, rated for animals up to 8 kg, with a metal grid door at the front and a hatch in the top.",
        "does": "The top hatch is the thing that makes this worth the money over a soft bag. A frightened cat can be lowered in from above rather than pushed through a door it can see through, which is the difference between a two-minute job and a chase round the room. The hard shell also means the carrier does not fold onto the animal when it is squeezed under a seat or into a car footwell, and the 8 kg rating covers a big adult cat or a small beagle.",
        "beat": "Where it loses: 34 cm of height is taller than the under-seat space on most narrow-body flights, and 55 cm is exactly the length airlines allow for a cabin bag, so this is a car-and-train carrier that may not go in the cabin - check the specific airline's under-seat measurement before you plan on it. It is also 3.4 kg empty, which is weight you carry rather than weight the animal uses. For a cat that travels twice a year, the Savic below is smaller and lighter for less money.",
@@ -329,7 +329,7 @@
        "store": "HUFT",
        "url": "https://huft.com/products/savic-trotter-carrier-for-1-pets-light-grey-ash-rose-49x33x30-cm",
        "image": "photos/p3/carrier-savic-trotter-1.jpg",
-       "proof": "Rs 2,450 read on HUFT's own listing for the Savic Trotter 1 on 29 Dec 2026; the 49 x 33 x 30 cm size, the 5 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none",
+       "proof": "Rs 2,450 read on HUFT's own listing for the Savic Trotter 1 on 29 Dec 2026; the 49 x 33 x 30 cm size, the 5 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 2,450.",
        "what": "A smaller hard carrier, 49 cm long and 30 cm tall, rated to 5 kg, in a two-tone shell with a metal grid door and a top handle.",
        "does": "30 cm of height is the number that matters here: it is low enough to go under more seats than the Trixie's 34 cm, and 49 cm of length sits inside the cabin-bag allowance rather than exactly at it. For a cat up to about 5 kg that is the whole case - a carrier that is small enough to be allowed in the cabin and rigid enough that the animal is not squashed when it is stowed.",
        "beat": "Where it loses: 5 kg is a cat or a very small dog and nothing more, and the shell is thin enough that a determined animal can rattle it. There is no top opening, so a reluctant cat goes in through the front door, which is the harder of the two ways. It also has no ventilation on more than one side, so a long summer car journey will be warmer inside than the Trixie's shell.",
@@ -339,7 +339,7 @@
      ]
     }
    ],
-   "gate": "A carrier the animal will get into on its own, that a cabin crew will accept and a taxi will survive."
+   "gate": "The deciding fact is the printed dimensions with the weight it holds, since a carrier is bought against an airline's or a car's limit."
   }
  ]
 }
