@@ -224,23 +224,31 @@
         },
         {
          "k": "For",
-         "v": "Front-load machines"
+         "v": "Front-load machines only"
         },
         {
          "k": "Pack",
          "v": "1 litre"
         },
         {
-         "k": "Dose",
-         "v": "Cap measure"
+         "k": "Printed dose",
+         "v": "1 cap, about 60 g, for a regular load; 1.5 cap, about 90 g, for a large or heavily soiled load"
+        },
+        {
+         "k": "Cost per wash",
+         "v": "About 16 washes at the regular dose, so about Rs 15 a wash"
+        },
+        {
+         "k": "Active content",
+         "v": "No surfactant percentage printed by the maker"
         }
        ],
-       "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price",
+       "proof": "4.4 from 30,878 ratings on the Flipkart listing that carries the Rs 250 price for 1 litre, read 29 Dec 2026. Surf Excel own dose guide prints 1 cap, about 60 g, for a regular load and 1.5 cap, about 90 g, for a large or heavily soiled load, for the front-load liquid. At 60 g a wash a litre gives about 16 washes, which is about Rs 15 a wash. No surfactant percentage is printed anywhere on the maker pages.",
        "what": "A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.",
        "does": "The job a front-load liquid has to do first is stay low-foam. A front loader washes in a fraction of the water a top loader uses, so a high-foam detergent leaves suds in the drum and in the weave, the rinse cannot carry them out, and clothes come back stiff and grey after a few months of that. Matic is built for the machine: the cap dose is small, the lather collapses early in the cycle, and the rinse clears it. It also dissolves in a cold wash, which is where most front-load cycles run in an Indian flat.",
-       "beat": "It loses on control and on what is doing the cleaning: the cap is a fixed dose, so a lightly soiled load gets the same detergent as a school uniform, and the formula is scent-led rather than enzyme-led, which shows on stains that have already dried in. Beco Matic Front Load is the plant-based alternative and costs more per wash. Take it if you want a low-foam liquid at a low price per wash that you can rebuy in any shop - the count behind it is the widest of any front-load liquid sold here, which is why it is the safe default rather than a bold pick.",
+       "beat": "The dose is what makes this comparable: 60 g a wash means a litre is about 16 loads, so the Rs 250 pack is Rs 15 a wash, and the bigger pack is only a saving if you use the same cap. It is formulated low-foam for a front loader, which is not a marketing line: high-foam liquid in a front loader triggers extra rinses and strains the pump. What it does not tell you is how much active surfactant is in it, because HUL prints no percentage, so the only honest comparison between brands here is cost per printed dose.",
        "checked": "2026-12-29",
-       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
+       "evidenceNote": "The dose is from Surf Excel own guide page, which prints 1 cap (about 60 g) regular and 1.5 cap (about 90 g) heavy for this liquid. The maker prints the cap in grams for a litre pack, so the washes-per-pack figure assumes roughly 1 g per ml and the card says \"about\" for that reason. No surfactant percentage is published.",
        "image": "photos/p4/det-front-load.jpg",
        "ratingsNote": "on Flipkart"
       }
@@ -276,16 +284,24 @@
          "v": "5 kg pouch"
         },
         {
-         "k": "Dose",
-         "v": "Cap measure"
+         "k": "Printed dose",
+         "v": "1 cap, about 60 g, for a regular load; 1.5 cap, about 90 g, for a large or heavily soiled load"
+        },
+        {
+         "k": "Cost per wash",
+         "v": "About 83 washes at the regular dose, so about Rs 9 a wash"
+        },
+        {
+         "k": "Active content",
+         "v": "No surfactant percentage printed by the maker"
         }
        ],
-       "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price",
+       "proof": "4.4 from 36,454 ratings on the Flipkart listing that carries the Rs 710 price for the 5 kg pouch, read 29 Dec 2026. Surf Excel own dose guide prints 1 cap, about 60 g, for a regular load for the top-load liquid. At 60 g a wash the pouch gives about 83 washes, which is about Rs 9 a wash, against about Rs 15 for the front-load litre.",
        "what": "A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.",
        "does": "It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.",
-       "beat": "Godrej Genteel Matic for top load sits at the same numbers at 4.4 from 23,922 ratings and is the gentler wash for woollens and dark colours; Surf is the stronger stain remover, which is the job in a top loader. The pouch is the cheapest way to buy it per wash, but it needs a bottle to pour from, so buy one 1 litre bottle first and refill it.",
+       "beat": "The pouch is where the cost per wash collapses: about Rs 9 a load against Rs 15 for the front-load litre, because you buy five kilos at once. That is the whole argument for a top loader in an Indian home, and it is also the trap, since a 5 kg pouch absorbs moisture in a humid kitchen and sets. It prints no surfactant percentage either, so the honest comparison with the front-load liquid is cost per printed dose, not strength. Suits a top loader doing several loads a week, with the pouch kept sealed and dry.",
        "checked": "2026-12-29",
-       "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. Amazon could not be read from this environment, so this row rests on the Flipkart count alone.",
+       "evidenceNote": "The dose is from Surf Excel own guide page, 1 cap (about 60 g) regular for the top-load liquid. Washes per pouch is the pack weight divided by the printed dose, so it is arithmetic on the maker figure rather than a test. No surfactant percentage is published.",
        "image": "photos/p4/det-top-load.jpg",
        "ratingsNote": "on Flipkart"
       }
@@ -335,17 +351,29 @@
         },
         {
          "k": "Pack",
-         "v": "5 x 200 g"
+         "v": "5 bars of 200 g"
         },
         {
          "k": "For",
          "v": "Hand wash and pre-treat"
+        },
+        {
+         "k": "Printed dose",
+         "v": "No dose printed: a bar is rubbed on the fabric, so there is no per-wash figure to divide"
+        },
+        {
+         "k": "Cost per wash",
+         "v": "Cannot be worked from the page"
+        },
+        {
+         "k": "Active content",
+         "v": "No surfactant percentage printed by the maker"
         }
        ],
-       "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price",
+       "proof": "4.3 from 1,192 ratings on the Flipkart listing that carries the Rs 114 price for five 200 g bars, read 29 Dec 2026. Tide prints no per-wash dose for a bar, because a bar is rubbed on the fabric rather than measured, so the card cannot turn the price into a cost per wash and does not try.",
        "what": "Five 200 gram bars of Tide White, wrapped.",
        "does": "A bar puts detergent exactly where the grime is, on a collar, a cuff or an underarm, before the wash goes in. That is the step a machine liquid cannot do for you.",
-       "beat": "It wins on price per wash and on being everywhere: Tide scores as well as the rival at 4.3 and costs less each time, and every kirana keeps it, so you can always rebuy the same bar. Know what a bar cannot do: it does not go in a machine, so this is for hand-washing only. It leaves residue on dark fabrics if it is not rinsed properly, which shows as a dull grey film on blacks and navies. And in hard water it goes soft and wastes away between washes, so it wants a dish that drains rather than a wet soap tray. The rival to know about is Raj Super White at 4.3 from 912 ratings, which is a thinner record than this one.",
+       "beat": "Where it loses: a bar has no dose, so there is no cost per wash to compare with the liquids, only a price per kilo of soap. It is the right tool for a collar or a cuff before the machine, and for hand washing where there is no machine at all, and it is the cheapest way to pre-treat. It prints no surfactant percentage, like the liquids. Suits a household that pre-treats stains and hand washes small loads rather than one that runs a machine every day.",
        "checked": "2026-12-29",
        "evidenceNote": "Rating and count read from the Flipkart listing on 28 Dec 2026. The pack is a sealed wrapper; the photograph shows the pack as it arrives, which is the product for a bar.",
        "image": "photos/p4/det-bars.jpg",

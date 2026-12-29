@@ -351,3 +351,19 @@ New category in personal-care.json with two branches: discovery-sets (carded) an
   authenticity is not a house authorisation.
 - Full bottles stay empty until a house either sells here itself or names the retailer it authorises, because
   grey-market and counterfeit fragrance is the norm in this market rather than the exception.
+
+### Clothes care: detergents to the printed dose, 29 Dec 2026
+
+The gate was written weeks ago and is now answered: a detergent that prints a dose so price becomes cost per wash,
+and where no active percentage is printed the card says so in one line rather than guessing.
+
+- **Surf Excel's own dose guide** prints the numbers: front-load liquid and top-load liquid both take 1 cap, about
+  60 g, for a regular load, and 1.5 cap, about 90 g, for a large or heavily soiled load. The Express liquid takes
+  1 cap, about 40 ml. Note the maker prints a *liquid* cap in grams, so washes per pack assumes roughly 1 g per ml
+  and the cards say "about".
+- **Cost per wash:** the front-load 1 litre at Rs 250 is about 16 washes, so about Rs 15 a wash. The top-load 5 kg
+  pouch at Rs 710 is about 83 washes, so about Rs 9 a wash. That ratio, not the shelf price, is the argument.
+- **No surfactant percentage is printed** for any of them, and every card says so in one line. HUL prints "98%
+  biodegradable surfactants", which is a biodegradability claim, not an active content figure.
+- **Bars cannot be costed per wash:** a bar is rubbed on the fabric, so there is no dose to divide. The Tide card
+  says that instead of inventing one.
