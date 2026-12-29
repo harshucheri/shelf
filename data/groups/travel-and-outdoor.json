@@ -965,6 +965,50 @@
        "why": "1680D Cordura with YKK zips, 24 litres measured rather than claimed, and a lifetime warranty that registers itself."
       },
       {
+       "brand": "Bellroy",
+       "name": "Venture Ready Pack 26L, Baida nylon",
+       "price": 23995,
+       "store": "Tata CLiQ Luxury",
+       "url": "https://luxury.tatacliq.com/bellroy-bronze-venture-ready-medium-backpack/p-mp000000019257209",
+       "image": "photos/p14/bag-bellroy-venture-1.jpg",
+       "images": [
+        "photos/p14/bag-bellroy-venture-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "Baida nylon, 70% recycled nylon and 20% recycled polyester"
+        },
+        {
+         "k": "Zips",
+         "v": "Water-resistant coated, maker not named"
+        },
+        {
+         "k": "Capacity",
+         "v": "26 litres, measured by filling the bag"
+        },
+        {
+         "k": "Size",
+         "v": "21.7 x 13.8 x 6.3 inches, 33.7 oz"
+        },
+        {
+         "k": "Laptop",
+         "v": "Laptop sleeve with a padded false bottom"
+        },
+        {
+         "k": "Warranty",
+         "v": "6 years, faults in materials and workmanship"
+        }
+       ],
+       "proof": "Specification read on Bellroy's own store on 29 Dec 2026: 26 litres measured by filling the bag and measuring the filling, 33.7 oz, external 21.7 x 13.8 x 6.3 inches, strap length 18.1 to 31.5 inches, main material Baida nylon with a composition of 70% recycled nylon, 20% recycled polyester and 5% other, water-resistant coated zippers, AirTag slip pocket, and a 6-year warranty covering faults in materials and workmanship. The Indian price was read the same day on Tata CLiQ Luxury: Rs 23,995 against an MRP of Rs 25,500, inclusive of tax, sold by Quests Creative, listed there as the Bronze Venture Ready Medium Backpack. The maker does not name the zipper brand and prints no buyer rating or count for this bag.",
+       "what": "A 26-litre commuter backpack in recycled Baida nylon with a measured capacity and a six-year warranty.",
+       "does": "It prints the capacity by the filling method, the full composition percentages, the external dimensions and the strap range, so both the fit and the fabric are facts.",
+       "beat": "It is behind the Cordura bag only because it does not name its zipper maker, and its warranty runs six years against a lifetime.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's specification from bellroy.com and Indian price from Tata CLiQ Luxury, both read 29 Dec 2026.",
+       "why": "26 litres measured by filling, recycled Baida nylon with its percentages printed, and a six-year warranty on the maker's own spec."
+      },
+      {
        "brand": "Quechua",
        "name": "MH500 Light 22 L hiking backpack",
        "price": 4999,
@@ -1056,10 +1100,6 @@
       }
      ],
      "more": [
-      {
-       "name": "Bellroy Transit backpack, 26 litres",
-       "why": "prints the fullest record of any bag here - 26 litres measured by filling, dimensions, weight, strap range, a six-year warranty - but the maker's page prices in dollars and no Indian store or rupee price could be established, so it cannot be carded until that is checked"
-      },
       {
        "name": "Mokobara Transit 20L, Rs 5,499",
        "why": "prints 20 litres and a 15-inch laptop compartment but names its materials only as durable water-resistant, names no zipper maker and no warranty"
