@@ -239,8 +239,45 @@
      "slug": "cleaning",
      "name": "Cleaning",
      "gate": "Something that lifts road film without dulling the clear coat, with the dilution stated.",
-     "emptyHead": "Car shampoo is a commodity, and the shelf knows it",
-     "empty": "The car cleaning listings are Rs 100 to Rs 400 liquids with ratings in the 3.5 to 3.9 range, which is what a commodity looks like. A wash shampoo that is pH neutral and does not strip wax is worth buying, but nothing here has the record to prove it. What would earn the place is a named shampoo with a thousand ratings and a stated pH."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/shampoo-wavex-1l.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "1 L"
+        },
+        {
+         "k": "Dilution",
+         "v": "20 ml per 3 to 4 L of water for a bucket wash; 100 ml per 900 ml for a foam wash"
+        },
+        {
+         "k": "pH",
+         "v": "Balanced"
+        },
+        {
+         "k": "Contains",
+         "v": "Brazilian wax polymers"
+        }
+       ],
+       "brand": "Wavex",
+       "name": "Wash and Wax car shampoo, 1 L",
+       "price": 584,
+       "store": "Wavex",
+       "rating": 4.7,
+       "ratings": 45,
+       "url": "https://wavex.in/products/wavex-wash-and-wax-car-shampoo",
+       "image": "photos/p3/shampoo-wavex-1l.jpg",
+       "proof": "Rs 584 for the 1 L bottle on Wavex's own store, read 29 Dec 2026; the page states pH balanced, Brazilian wax polymers, and the dilution - 20 ml per 3 to 4 L for a bucket wash, 100 ml per 900 ml for a foam wash - and prints 4.69 from 45 reviews, shown here to one decimal",
+       "what": "A pH-balanced wash shampoo with wax polymers in it, one litre, dosed at 20 ml a bucket.",
+       "does": "At 20 ml a bucket a litre is about fifty washes, so the cost per wash is nearer eleven rupees than the price on the bottle suggests, and the wax polymers leave a slick surface that water beads off until the next wash. Being pH balanced matters on a car because a harsh alkaline shampoo strips whatever wax or sealant is already on the paint, and then you are re-waxing every month instead of every third.",
+       "beat": "Where it loses: it is not a cleaner for heavy mud or tar, and it will not remove old wax - that needs a strip wash. A 1 L bottle is also a lot to store if you wash once a month, and the 500 ml at Rs 370 is the smaller commitment. 45 reviews is a real sample but a small one, so treat 4.7 as encouraging rather than settled. Suits someone who washes their own car every few weeks and wants the wax to last between washes.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Wavex prints per-product ratings on its own store and they differ across its shampoos, so this passes the shop test; 4.69 from 45 is a small sample and the card says so. The lead frame is the maker's white-ground bottle shot of the 1 L, matching the variant priced here."
+      }
+     ]
     },
     {
      "slug": "polish",
