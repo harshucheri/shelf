@@ -74,3 +74,14 @@ Maker paths that actually work, so the next run does not guess again:
   that kind here.
 
 Nothing in this pass is a candidate yet - a model string without its capacity split, star, units and street price is a lead, not a fridge.
+
+## First street prices, read in the browser (30 Dec, 00:49)
+
+- **LG GL-X257AMC3, 630 L, matte black.** Vijay Sales, read in the browser: **Rs 1,90,990**, against an MRP of Rs 2,69,990. So the Smartprix figure was the
+  street price rather than the MRP - the opposite of what it looked like. Its maker-printed running cost is 524 units a year, and the finish is a plain matte black panel.
+- **Samsung RS76CG8003S9HL, 653 L, refined inox.** Croma loaded and named the SKU but shows no price until a pincode is set, and its spec block gives 1 year on the
+  product with 10 years on the compressor. The Rs 80,990 Smartprix figure is still unverified, so it cannot be used in a comparison yet.
+- Nothing was read for Bosch KAN92VI35I or the two Hitachi models. Their prices are the next browser pass.
+
+The lesson for the rest of the field: a price needs a retailer page that prints it without a pincode, or the pincode set first. Croma will not show one until then, and
+Smartprix is a lead in either direction - it was right about the LG and unverified about the Samsung.
