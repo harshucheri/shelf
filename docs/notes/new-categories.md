@@ -551,3 +551,14 @@ the rest of the houses sold in India. What each returned:
 
 So the branch stands at two carded and five houses examined, three of them with a recorded reason and two waiting
 on a slower read. It is not yet the whole field and the disclosure line says so.
+
+### Purse field, second browser pass 29 Dec 2026
+
+- **michaelkors.in is a parked domain.** The page reads "Buy this domain", so there is no Michael Kors store at that
+  address. Any Michael Kors bag bought in India comes through a multi-brand marketplace, which does not print the
+  maker's specification, so the maker's own record is only available on michaelkors.com. That means the two facts
+  (spec, and can it be bought in India) would come from two different sources for this house.
+- **katespade.in is unreachable**, tunnel failure, the same class of failure as lavie.in.
+- **Longchamp India** (longchamp.com/in/en) loads and prints material, so it is worth a product-level read next.
+- Coach India remains the only international house found so far with a live Indian store that prints the full
+  specification in rupees.
