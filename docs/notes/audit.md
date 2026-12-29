@@ -830,3 +830,21 @@ The queue for the next passes, one category at a time, asking each gate what the
 sold in this category is and whether it is on the shelf. A category that passes unchanged gets recorded as passing.
 Where the strongest thing is not on the shelf, that is its own finding: the shelf is missing a product, which is a
 different fault from a wrong pick.
+
+### Travel adapters: three cards off the universal branch (29 Dec)
+
+The branch carried four cards, which breaks the one-pick rule, and three of them failed the branch's own gate: **it must state that it earths**,
+because "half a socket will not run a hair dryer" is what the gate is about, and an unearthed travel adapter is the safety question in a foreign
+socket. What went, and why each one went:
+
+- **Zebronics Travmate 150, 2500 W, Rs 799.** Its spec table prints the input range, the 2500 W at 10 A output, the pin set, the replaceable 10 A
+  fuse and the weight. It does not state that the adapter earths, and a nine-hole universal socket with a two-pin wall plug does not.
+- **Zebronics Travmate 650, 65 W USB-C, Rs 2,499.** Same: full USB and AC figures, no earthing statement.
+- **Ambrane ATA-04, 45 W USB-C, Rs 1,999.** Same, and its reason line was the one card on the shelf still arguing value - "the same job as the 650
+  for less" - which the owner's new rule strikes out.
+
+What stayed: **UGREEN 55001, 65 W GaN with AC outlet, Rs 6,449**, the only one of the four that prints a grounded plug, alongside a 10 A outlet with a
+10 A fuse, 65 W over two USB-C and one USB-A, retractable pins and four plug types. It is the dearest of the four and it is the only one that answers
+the gate, which is the rule working as the owner set it: quality decides, and price does not veto.
+
+Recorded this way rather than as "removed for the one-pick rule" on purpose. A removal recorded as a rule is a removal the next reader undoes.

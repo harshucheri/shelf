@@ -297,6 +297,7 @@
     renderRail(null); renderChips(null);
     view.innerHTML = `<div class="page fade">
       <header class="hero" style="--gc:${tint(g.name)}"><span class="hero-disc">${icon(g.name)}</span><h1 class="hero-title">${esc(g.name)}</h1></header>
+      ${(() => { const cs = g.categories.reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0); let nw = ''; g.categories.forEach((c) => c.branches.forEach((b) => listPicks(b).forEach((p) => { if (p.checked && p.checked > nw) nw = p.checked; }))); return `<div class="cat-meta"><span>${cs} ${cs === 1 ? 'card' : 'cards'}</span><span>${g.categories.length} ${g.categories.length === 1 ? 'category' : 'categories'}</span>${nw ? `<span>checked ${esc(shortDate(nw))}</span>` : ''}</div>`; })()}
       <section class="treegroup">${g.categories.map((c) => `<a class="catline ${isLive(c) ? 'live' : ''}" href="#/c/${esc(c.slug)}">
         <span class="catline-name">${esc(c.name)}</span>
         <span class="catline-meta">${isLive(c) ? picksOf(c).length + ' of ' + c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches') : c.branches.length + (c.branches.length === 1 ? ' branch' : ' branches')}</span>${chev}
@@ -356,7 +357,7 @@
       <header class="cathero">
         <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
-        ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return `${rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''}<p class="cat-blurb">${esc(head)}</p>`; })()}
+        ${(() => { const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''; })()}
         <div class="cat-meta"><span>${pickTotal} ${pickTotal === 1 ? 'card' : 'cards'}</span><span>${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered</span>${(() => { let nw = ''; c.branches.forEach((b) => listPicks(b).forEach((p) => { if (p.checked && p.checked > nw) nw = p.checked; })); return nw ? `<span>checked ${esc(shortDate(nw))}</span>` : ''; })()}<a href="#/g/${esc(slug(c.group))}">${esc(c.group)}</a></div>
       </header>
       <div class="branches">${rows}</div>
