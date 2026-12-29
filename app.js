@@ -47,7 +47,12 @@
   function checkDisclosure(p, photoNote) {
     const r = rateParts(p);
     const bits = [];
-    if (r.on || r.text) bits.push(`<p class="d-rate">${r.on ? star : ''}<b>${r.on ? esc(p.rating.toFixed(1)) : ''}</b> ${esc(r.text)}</p>`);
+    /* A count in the tens is not a rating, it is a handful of people. Below 100 the
+       line says so plainly; below 20 it never appears on the card face at all, which
+       is why the rating lives here in the disclosure and nowhere else. */
+    const n = p.ratings || 0;
+    const thin = n && n < 100 ? (n < 20 ? ' - too few to weigh, the printed fact is the evidence' : ' - a thin sample, so the printed fact is the evidence') : '';
+    if (r.on || r.text) bits.push(`<p class="d-rate">${r.on ? star : ''}<b>${r.on ? esc(p.rating.toFixed(1)) : ''}</b> ${esc(r.text)}${esc(thin)}</p>`);
     if (p.proof) bits.push(`<p class="d-proof">${esc(p.proof)}</p>`);
     if (p.checked) bits.push(`<p class="d-line">Price and ratings last checked ${esc(prettyDate(p.checked))}.</p>`);
     if (p.evidenceNote) bits.push(`<p class="d-line">${esc(p.evidenceNote)}</p>`);
