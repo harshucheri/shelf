@@ -390,3 +390,16 @@ Where a pinned variant shows no price at all, the card keeps its dated price and
 And one visit per card carries everything: the price, the ratings count and today's date come from the same reading of the
 same pinned variant, so no card mixes a price read today with a count read yesterday. When a figure has moved, the old one
 stays in the proof with the date it was read, so the change is visible rather than silent.
+
+## A card inherits whatever the page opened on (29 Dec, from Harsh)
+
+The count defect and the wrong-variant link are one family: a card that was built from a page without pinning the
+selection inherits whatever variant the page happened to open on, and every field taken from that page inherits it too -
+price, count, rating, photograph and the spec rows. So the fields are either all taken from one pinned selection or none
+of them is taken at all.
+
+The test is cheap and it must run before any price is read: open the card's link and read what the page's own selectors
+say is selected, then compare that with the size, pack or colour the card's title names. Two of the first three mattress
+cards checked failed it - a card titled "8 inch queen" whose link opened on Double + 6 inch, and one titled "5 inch queen"
+whose link opened on Double + 4 inch. A price read off those links would have been a wrong number carrying today's date,
+which is worse than an old number, because the date is what makes a reader trust it.

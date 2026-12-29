@@ -630,10 +630,10 @@
       {
        "brand": "Colgate",
        "name": "Total Advance Health Toothpaste (pack of 4 x 120 g)",
-       "price": 684,
+       "price": 383,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 33581,
+       "ratings": 33611,
        "url": "https://www.flipkart.com/colgate-total-advance-health-toothpaste/p/itmf4p9rgkxxqyxy?pid=TPSGZQTTV4WUSZJS",
        "image": "photos/p2/toothpaste-colgate-total-1.jpg",
        "images": [
@@ -657,12 +657,14 @@
          "v": "Rs 684 for the four-tube pack; the listing flickers between about Rs 684 and Rs 404 depending on which offer is live"
         }
        ],
-       "proof": "4.4 with 33,581 ratings on the Flipkart listing that carries the price, Rs 751 for four 120 g tubes. The price on the card is Rs 684; three reads of the same page at the same pincode returned Rs 404, Rs 684 and Rs 684 with different MRPs behind each, so treat the number as the usual price rather than a snapshot of a live offer. Read 28 Dec 2026.",
+       "proof": "Rs 383 for four 120 g tubes, read on the Flipkart page with the 4x120 g option selected on 29 Dec 2026, with 4.4 from 33,611 ratings for that pack. The card carried Rs 684 and 33,581 ratings read on 28 Dec; three reads of the same page that day returned Rs 404, Rs 684 and Rs 684 at one pincode, so this price moves between reads and the card carries today's with its date. ",
        "what": "Colgate's antibacterial fluoride paste in four 120 g tubes for Rs 684, the buy that puts one in every bathroom and leaves you nothing to think about for most of a year.",
        "does": "It is the one paste that goes after the whole mouth: the pack lists germs, gum problems, plaque, tartar, stains, sensitivity and bad breath, and the seller answers that it contains fluoride.",
        "beat": "Where it loses: it is a strong mint paste and that is all the flavour there is, so anyone who finds mint harsh, or who reacts to sodium lauryl sulphate, should take a sensitive or an SLS-free paste instead. The gum claim is stannous-fluoride territory and Total's own line has moved between formulations, so buy it for a plain effective fluoride paste and not for a gum cure. Cost to own is about Rs 170 a tube; how many tubes a year is brushing habit, which no pack prints.",
        "checked": "2026-12-28",
-       "why": "One paste for the whole mouth: plaque along the gum line, tartar, stains, breath. Strong mint, so not for anyone who finds mint harsh."
+       "why": "One paste for the whole mouth: plaque along the gum line, tartar, stains, breath. Strong mint, so not for anyone who finds mint harsh.",
+       "countLabel": "variant",
+       "ratingsNote": "4.4 from 33,611 ratings on the 4 x 120 g selection of the Flipkart page, read 29 Dec 2026; that is the count for this pack, not the listing's default 150 g."
       }
      ]
     },
