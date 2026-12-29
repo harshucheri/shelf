@@ -527,3 +527,27 @@ Purses are not a branch yet, and the reason is evidence rather than taste: the t
 sold in India print measurements but not the hardware metal or a warranty, so nothing in that field can be
 carded under the rule that a bag is judged on printed facts. What would change it is one purse page that
 prints its fittings and a warranty term.
+
+### Purse field, first pass with the browser 29 Dec 2026
+
+Main's rule for this branch: a purse card states in its own line what the maker does not publish. Two cards are up
+on that rule (Hidesign Moon 04, Da Milano Saffiano shopper). Two cards are not a field, so this pass went after
+the rest of the houses sold in India. What each returned:
+
+- **Esbeda** (Intouch Leather House India): reachable, and it is the only mid-market house found that prints a
+  warranty on the product page - "6-Months Warranty included with purchase". Its product pages print no material
+  composition and no measurements in the text a reader sees, so it cannot be judged on leather grade or size.
+  Recorded as partial: warranty yes, leather and size no.
+- **Charles & Keith India** (charleskeith.in): reachable; charleskeith.co.in is dead (tunnel failure) and the real
+  store redirects to /in. The bags listing renders its products through scripted tiles that expose no product links
+  to a plain read, so no product record was captured this pass. Needs a slower read with clicks.
+- **Lavie** (lavie.in): unreachable. SSL error, unrecognised name, both with and without www, in the browser as well
+  as a plain fetch. Recorded as unreachable rather than unjudgeable - the site itself is down for us.
+- **Coach India** (coach.com/in): 404 from the fetch; Coach's Indian retail runs through marketplaces rather than its
+  own store, so there is no maker page to read.
+- **Michael Kors, Kate Spade, Furla, Longchamp**: not attempted this pass. The international houses retail in India
+  mostly through multi-brand stores, which do not print maker specifications, so the test may be unanswerable there
+  by construction. That needs checking rather than assuming.
+
+So the branch stands at two carded and five houses examined, three of them with a recorded reason and two waiting
+on a slower read. It is not yet the whole field and the disclosure line says so.
