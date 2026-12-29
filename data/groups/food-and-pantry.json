@@ -256,9 +256,53 @@
      "slug": "extra-virgin-olive",
      "name": "Extra-virgin olive",
      "gate": "First-press olive oil, unrefined, bought to use raw rather than to fry in.",
-     "picks": [],
-     "emptyHead": "No olive oil maker here prints a harvest date",
-     "empty": "Checked at the makers on 29 Dec: borgesindia.com does not resolve and colavita.in does not resolve, so the two brands whose tins carry a harvest date in other markets have no readable Indian record to check one against. On the marketplace side the tins print a best-before date, which is two years out and tells you nothing about when the fruit was pressed - and freshness is the whole difference between an extra virgin at Rs 900 a litre and one at Rs 2,400. What would fill this branch: a tin whose own label prints the harvest date, not just the best-before."
+     "picks": [
+      {
+       "brand": "Jaypore Olives",
+       "name": "Extra virgin olive oil, first press, 500 ml",
+       "price": 1000,
+       "store": "jayporeolives.com",
+       "url": "https://jayporeolives.com/products/extra-virgin-olive-oil",
+       "image": "photos/p6/olive-jaypore-evoo-1.jpg",
+       "images": [
+        "photos/p6/olive-jaypore-evoo-1.jpg"
+       ],
+       "ratingsNote": "no owner count claimed - the maker's own page prints no rating",
+       "specs": [
+        {
+         "k": "Harvest",
+         "v": "September 2026, printed for the current batch"
+        },
+        {
+         "k": "Extraction",
+         "v": "Cold extracted, first press"
+        },
+        {
+         "k": "Acidity",
+         "v": "Free fatty acid 0.28% as oleic acid, the maker's tested figure"
+        },
+        {
+         "k": "Olives",
+         "v": "Polycultivar, grown and pressed in Rajasthan"
+        },
+        {
+         "k": "Additives",
+         "v": "None: no added flavours or fragrances"
+        },
+        {
+         "k": "Sizes",
+         "v": "250 ml Rs 500, 500 ml Rs 1,000, 1 L Rs 2,000"
+        }
+       ],
+       "proof": "Rs 1,000 for 500 ml on Jaypore Olives' own store, read 29 Dec 2026, with the cold extraction, the Rajasthan pressing, the 0.28 free fatty acid figure and the harvest date all printed in that product's own record: \"The current batch is the produce of HARVEST-SEPTEMBER 2026\". That harvest date is the fact this branch was closed for the absence of. No owner count is claimed - the maker's page prints no rating, and the bottle is sold nowhere with a count behind it.",
+       "what": "A first-press extra virgin from olives grown in Rajasthan, with the month it was picked printed on the record, at Rs 1,000 for 500 ml.",
+       "does": "A harvest date is the one fact that tells you whether an extra virgin is this season's or last year's, and it is what the price difference between a Rs 900 litre and a Rs 2,400 litre actually buys. September 2026 is the current batch, so the fruit is months old rather than a year, and 0.28% free fatty acid is a fresh-oil number - under 0.8% is the legal ceiling for extra virgin and good oils run 0.2 to 0.3.",
+       "beat": "No rating count anywhere, so nothing here rests on other buyers. It is a single-estate Indian oil rather than a Mediterranean one, which means the flavour is its own thing and not the reference point a Tuscan or a Greek oil would be. Buy the 250 ml first if you have not tasted it.",
+       "checked": "2026-12-29"
+      }
+     ],
+     "emptyHead": "The harvest date is printed at one maker; the owners are not",
+     "empty": "Re-read on 29 Dec 2026, this time at a maker rather than the two that were dead. borgesindia.com and colavita.in still do not resolve, but Jaypore Olives' own store prints what this branch said nobody prints: the current batch is the produce of HARVEST-SEPTEMBER 2026, with cold extraction, Rajasthan-grown polycultivar olives and 0.28% free fatty acid as oleic acid, at Rs 500 for 250 ml, Rs 1,000 for 500 ml and Rs 2,000 for a litre. The branch is carded on that. What is still missing is owners: the store prints no rating at all."
     },
     {
      "slug": "a2-ghee",

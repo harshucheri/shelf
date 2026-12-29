@@ -218,8 +218,8 @@
      "slug": "label-printers",
      "name": "Label printers",
      "gate": "A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.",
-     "emptyHead": "The label printer makers have no readable store either",
-     "empty": "Checked at the makers on 29 Dec: niimbot.in, niimbotindia.com and supvanindia.com do not resolve, and Portronics' catalogue - 250 products, the largest Indian accessories store that publishes one - carries no label printer. What the marketplace sells is either a shipping-label printer for a warehouse or a price gun for a shop, and neither is the desk label maker this branch is about. What would fill it: a label printer whose own page prints its resolution in dpi, its maximum label width and whether it needs a phone or works standalone."
+     "emptyHead": "One maker store is readable; it prints no resolution",
+     "empty": "Re-read on 29 Dec 2026. niimbot.in, niimbotindia.com and supvanindia.com still do not resolve, and Portronics' catalogue still carries no label printer. HPRT's own store (shop.hprt.com) does sell a desk label maker rather than a warehouse printer - the T260LR, Bluetooth, tape-based, driven by a phone app - but its record prints no resolution in dpi and no maximum label width, and it is priced in dollars from the US store rather than sold here. The gate asks for the dpi and the label width, so the branch stays closed on the record rather than on the route. What would fill it: a label maker sold in India whose own page prints its dpi, its maximum label width and whether it works without a phone."
     }
    ],
    "blurb": "Label printers and the paper you keep, kept findable."
