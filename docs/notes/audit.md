@@ -863,3 +863,11 @@ What the crop removed, at the extremes: a Curaprox brush lost 47% of its canvas,
 content, with 2% of white kept around it so the crop does not look sheared.
 
 The rule for new cards: an asset is cropped to its content before it is committed. A photograph with a band in it is not a photograph ready for a card.
+
+The method, so the number is reproducible rather than a claim: the background is the median of the four corner pixels, a pixel is content when any
+channel is more than 10 levels off that colour, the crop is that mask's bounding box plus a 2% margin, and a file that would lose less than 2% on every
+side is left alone. The same rule now lives in `docs/notes/crop-photos.py`, which runs on ingest for every new asset - `--check` reports without writing.
+It is idempotent: run over the 279 already cropped it finds nothing left to do.
+
+One file class to know about: the Voltaren tube is a palette PNG saved with a .jpg name. It cannot be written back as JPEG without converting to RGB
+first, and a batch of new assets will contain more of them. The script converts rather than skips, which is the only reason that file was cropped at all.
