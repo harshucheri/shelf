@@ -432,62 +432,12 @@
        "ratingsNote": "on Wakefit's own store, which prints 4.5 from 98,456 reviews; the Flipkart listing for the same pillow carries 4.5 from 49,998 ratings pooled across pack sizes",
        "countLabel": "reviews",
        "why": "Loft decides whether a pillow suits you, so this one adjusts: add or take out fill until your neck sits straight."
-      },
+      }
+     ],
+     "more": [
       {
-       "brand": "Love for White",
-       "name": "Supersoft microfiber pillow, standard 45 x 67.5 cm, pair",
-       "price": 1980,
-       "store": "Love for White",
-       "url": "https://loveforwhite.com/products/pillow-supersoft-microfiber-set-of-2-pillows",
-       "image": "photos/p6/pillow-loveforwhite-microfiber-1.jpg",
-       "images": [
-        "photos/p6/pillow-loveforwhite-microfiber-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Fill",
-         "v": "100% polyester microfiber, printed on the maker's page"
-        },
-        {
-         "k": "Casing",
-         "v": "100% fine cotton"
-        },
-        {
-         "k": "Height",
-         "v": "Low"
-        },
-        {
-         "k": "Feel",
-         "v": "Very soft"
-        },
-        {
-         "k": "Sizes",
-         "v": "Standard 45 x 67.5 cm, queen 50 x 75 cm"
-        },
-        {
-         "k": "Care",
-         "v": "Machine wash warm at 40 C, tumble dry cool"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 1,980 the pair standard, Rs 2,580 queen"
-        },
-        {
-         "k": "Loft",
-         "v": "Not printed in centimetres: the maker describes it as low, which is the soft-sleeper end"
-        },
-        {
-         "k": "Adjustable",
-         "v": "No, on the maker's own page: no zip or spare fill is printed"
-        }
-       ],
-       "proof": "Rs 1,980 for the standard pair, against Rs 2,580 for the queen pair, read on Love for White's own product page on 29 Dec 2026, with the microfiber fill, the cotton casing, the low height and the wash instructions printed there; the maker publishes no buyer rating. Re-opened on Love for White's own store on 29 Dec 2026: still Rs 1,980 for the variant the card names.",
-       "what": "A pair of low, very soft pillows from Love for White filled with polyester microfiber and covered in cotton, at Rs 1,980 for two standards.",
-       "does": "This is the pillow for someone who sleeps on their front or wants almost nothing under their head: the height is low and the fill is soft enough to flatten to a hand's thickness. Microfiber rather than solid foam means it can be machine washed at 40 degrees, which matters because a pillow you cannot wash is a pillow you throw away.",
-       "beat": "Where it loses: a low soft pillow gives no support to a back or side sleeper, and microfiber compacts within a year, so the pair is a two-year purchase rather than a ten-year one. The maker publishes no fill weight, so how much fill is in the standard size is unknown. Suits a front sleeper, a child, or a guest room; anyone with neck pain wants the contour or latex card instead.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "For a front sleeper or anyone who wants almost nothing under the head: low, soft, and it does not push the neck up."
+       "name": "Love for White Supersoft microfiber pillow, standard 45 x 67.5 cm, pair (Rs 1,980)",
+       "why": "The loft is the product and it is not printed in centimetres; the maker describes it as low, which is not a figure a buyer can check."
       }
      ]
     },
@@ -589,7 +539,7 @@
         },
         {
          "k": "Loft",
-         "v": "Not printed: the maker gives the size and a medium height in words, not a figure"
+         "v": "Medium loft, stated in words by the maker rather than as a figure; 30% down with feather for the rest."
         },
         {
          "k": "Adjustable",
@@ -1676,51 +1626,15 @@
      "slug": "curtains-blackout",
      "name": "Blackout",
      "gate": "Light blocked at the fabric, not by a lining that peels after a wash.",
-     "picks": [
+     "picks": [],
+     "more": [
       {
-       "brand": "COMFY HOME",
-       "name": "Silk Blackout Window Curtain, 5 ft, pack of 2",
-       "price": 695,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 3685,
-       "url": "https://www.flipkart.com/comfy-home-152-4-cm-5-ft-window-silk-blackout-curtain-pack-2/p/itm47f79e7d7207d?pid=CRNFMY4SHDF27J9K",
-       "images": [
-        "photos/p6/curtain-blackout-comfyhome.jpg"
-       ],
-       "image": "photos/p6/curtain-blackout-comfyhome.jpg",
-       "specs": [
-        {
-         "k": "Fabric",
-         "v": "Polyester satin weave, coated back"
-        },
-        {
-         "k": "Drop",
-         "v": "5 ft window, 152.4 cm"
-        },
-        {
-         "k": "Header",
-         "v": "Eyelet"
-        },
-        {
-         "k": "Pack",
-         "v": "2 panels"
-        },
-        {
-         "k": "Blackout",
-         "v": "No blackout percentage and no fabric GSM are printed on this listing. The card rests on the 4.4 from 3,685 ratings and on the 152.4 cm size, and says here what the listing does not print, rather than dressing the word blackout up as a measurement"
-        }
-       ],
-       "proof": "Rs 695 for the pack of two 5 ft panels on the Flipkart listing, read 28 Dec 2026, which carries 4.4 from 3,685 ratings, the 152.4 cm window size and the eyelet header; the listing's fabric claim is 'silk', which at this price is polyester and is stated as such on the card.",
-       "what": "Two eyelet blackout panels for a 5 ft window, sold as 'silk blackout' at Rs 695 the pair. Flipkart publishes no composition for this listing, so the card does not pretend to know one: what the price, the satin weave in the listing's own photographs and the coated reverse point to is polyester with a blackout coating, and at Rs 695 for two panels it is not silk.",
-       "does": "It does the one thing a bedroom curtain has to do: it keeps the 5 am Delhi summer light out, and the coated back is what does it, not the colour. Eyelets mean it slides on a rod in a minute with no stitching, and two panels at 152 cm cover a standard window with a bit of gather rather than stretched flat. For a rented flat or a guest room, this is the cheapest honest way to get a dark bedroom.",
-       "beat": "It loses on the fabric and on the drape. Polyester with a satin weave looks shiny in daylight and hangs stiffly, so it reads cheap in a room you care about, and the coating is what fails first: wash it and the blackout layer starts to crack. Buy it where the job is darkness and the room is not the one you show people; spend more if the curtain is part of the room.",
-       "checked": "2026-12-28",
-       "evidenceNote": "Flipkart publishes no fabric composition for this listing. The read is from the price, the satin weave in the listing's photographs and the coated reverse, and the card states it as a read rather than as a published spec.",
-       "ratingsNote": "on Flipkart",
-       "why": "Keeps the 5 am summer light out, which is the one thing a bedroom curtain has to do."
+       "name": "COMFY HOME Silk Blackout Window Curtain, 5 ft, pack of 2 (Rs 695)",
+       "why": "Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence."
       }
-     ]
+     ],
+     "emptyHead": "No product clears the bar",
+     "empty": "Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence."
     }
    ]
   },

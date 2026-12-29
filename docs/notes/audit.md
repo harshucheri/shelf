@@ -665,3 +665,21 @@ wants), the fluoride-free nHA paste (no fluoride is the point of the product), t
 teaspoons), and the Licorice shampoo (pH is missing but the gate asks for mild surfactants and no heavy fragrance).
 
 Nothing has been removed. Harsh asked for the list first, because some of these will be the gate being wrong.
+
+**The method, so nobody rebuilds the 251.** A keyword comparison of every gate against every card is worthless: gates
+and cards use different words for the same thing, and it returned 251 candidates of which almost all were prose
+differences. The useful test is a card whose own spec rows declare a gap ("Not printed", "None", "prints no"), matched
+against the fact its gate asks for. That is the sweep, and it produced 19.
+
+**Rulings taken on the 19 (29 Dec, from Harsh):**
+- The bag gate changed to what the market prints: leather grade named, measurements given, closure named, and the
+  warranty only where the maker gives one, with the card saying plainly when none is given. Applied to the four bag
+  branches; the Decathlon MH500 keeps its card on the same terms.
+- Three cards came off: the Jiffy gel pen (no tip size printed anywhere), the Supersoft microfiber pillow (loft not
+  printed in centimetres), and the Silk blackout curtain (no blackout percentage and no GSM behind the claim). Each is
+  recorded as a drop with the fact that lost it, and the curtain's branch is now empty with that reason.
+- The white duck down pillow stays and its card now says "medium loft" in words, since a stated loft in words is a
+  stated loft.
+- The five where the gate was wrong need no card change: "none" is a statement of alcohol content, fluoride-free is the
+  product's point, a dose in teaspoons is a dose, mild surfactants with no heavy fragrance is what the licorice gate
+  asks, and Cipher's bed names solid wood as its gate requires, with the species gap a note rather than a failure.

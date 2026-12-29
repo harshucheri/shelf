@@ -271,43 +271,12 @@
        "beat": "It is not a gel pen, so anyone wanting the thicker, slower gel line is not served here. Liquid ink runs out faster than gel in a fine tip, the barrel is not refillable, and Rs 60 a pen is a lot beside the four-rupee pens in any stationery shop - you are paying for the point and the ink, not for volume.",
        "checked": "2026-12-29",
        "why": "Liquid ink through a needle point: the line goes down wet and dark and stays 0.5 mm, which is what makes a signature look like one."
-      },
+      }
+     ],
+     "more": [
       {
-       "brand": "Reynolds",
-       "name": "Jiffy gel pen (blue), pack of 50",
-       "price": 369,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 6473,
-       "url": "https://www.flipkart.com/reynolds-jiffy-gel-pen-blue/p/itmbcf5dd9489160",
-       "image": "photos/p6/pen-reynolds-jiffy-50.jpg",
-       "images": [
-        "photos/p6/pen-reynolds-jiffy-50.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Ink",
-         "v": "Gel, blue, Reynolds' Japanese-ink claim on the pack"
-        },
-        {
-         "k": "Pack",
-         "v": "50 pens in a jar"
-        },
-        {
-         "k": "Price per pen",
-         "v": "Rs 7.4"
-        },
-        {
-         "k": "Tip",
-         "v": "Not printed by the maker, on the listing or on the jar"
-        }
-       ],
-       "proof": "4.2 from 6,473 ratings at Rs 369 for the pack of 50, on the Flipkart listing that carries the price, read 29 Dec 2026. The listing and the maker's own jar photograph print no tip size, so the card claims none.",
-       "what": "Fifty blue gel pens in a jar for Rs 369, about seven rupees a pen.",
-       "does": "This is the pack you buy for a house, an office drawer or a school bag: a gel tip that writes a clean line, fifty of them, at a price where losing one does not matter. The jar keeps them upright and countable, which is the difference between a pen pot and a drawer full of dead pens.",
-       "beat": "A seven-rupee pen is not a fine instrument. The line is heavier than the Pilot's, the ink takes a moment to dry and will smudge under a left hand, and the body is thin plastic that cracks at the clip. Reynolds prints no tip size anywhere, so buy this as a supply, not as a pen you choose for its point.",
-       "checked": "2026-12-29",
-       "why": "Fifty gel pens in a jar, for a house or an office drawer, so one going missing is not a loss. Writes a clean blue line."
+       "name": "Reynolds Jiffy gel pen (blue), pack of 50 (Rs 369)",
+       "why": "The listing prints no tip size anywhere, and the tip is the whole of a pen recommendation - without it the card cannot tell a reader what they are buying."
       }
      ]
     },

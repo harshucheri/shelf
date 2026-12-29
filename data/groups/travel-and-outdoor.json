@@ -765,7 +765,7 @@
     {
      "slug": "everyday-tote",
      "name": "Everyday tote",
-     "gate": "Four facts decide a bag: leather grade, measurements, hardware metal, warranty.",
+     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Craft & Glory",
@@ -916,7 +916,7 @@
     {
      "slug": "work-backpack",
      "name": "Work backpack",
-     "gate": "Fabric weight and zipper brand printed, litres measured, and a warranty that covers the seams.",
+     "gate": "Material and its grade named, measurements given, closure named, warranty where given.",
      "picks": [
       {
        "brand": "Eleven Theory",
@@ -1123,7 +1123,7 @@
     {
      "slug": "compact-carry",
      "name": "Compact carry",
-     "gate": "A bag for a phone, cards and keys that prints its own size, weight and warranty.",
+     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Jeengar",
@@ -1308,7 +1308,7 @@
     {
      "slug": "handbag",
      "name": "Handbag",
-     "gate": "Four facts decide a bag: leather grade, measurements, hardware metal, warranty.",
+     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Coach",
