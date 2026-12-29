@@ -109,8 +109,43 @@
      "slug": "booster",
      "name": "Booster",
      "gate": "A seat that puts the adult belt on a child's shoulder, not their neck.",
-     "emptyHead": "A booster needs a child at 125 cm and a seat that was tested",
-     "empty": "What sits under this heading is a backless cushion at Rs 1,400 to Rs 2,700, rated 3.6 to 3.9, and a booster only does its job once a child is about 125 cm tall and the adult belt lands on the shoulder rather than the neck. Selling one of these as a safety seat would be worse than leaving the branch empty. What would earn the place is an R129 booster with a back and a belt guide, a stated height range, and a real count behind it."
+     "picks": [
+      {
+       "images": [
+        "photos/p3/booster-rfr-littlejack.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Certification",
+         "v": "UN R129 i-Size"
+        },
+        {
+         "k": "Height band",
+         "v": "125 to 150 cm, about 7 to 12 years"
+        },
+        {
+         "k": "Type",
+         "v": "Backless booster with belt guides"
+        },
+        {
+         "k": "Size",
+         "v": "42 cm deep, 40 cm wide, 19 cm high"
+        }
+       ],
+       "brand": "R for Rabbit",
+       "name": "Little Jack Pro booster seat, UN R129 i-Size, 125-150 cm",
+       "price": 1598,
+       "store": "R for Rabbit",
+       "url": "https://rforrabbit.com/products/little-jack-pro-booster-seat-black-grey",
+       "image": "photos/p3/booster-rfr-littlejack.jpg",
+       "proof": "Rs 1,598 on R for Rabbit's own store, read 29 Dec 2026; the page states UN R129 i-Size certification tested with Q-series dummies, the 125 to 150 cm height band for about 7 to 12 years, and green belt guides for correct routing. The maker prints no buyer rating or count",
+       "what": "A backless booster cushion, 19 cm high, with armrests and green guides that hold the car's own three-point belt in the right place across a child's shoulder and hips.",
+       "does": "It does the one thing a booster is for: it lifts a child so the adult belt crosses the shoulder and the hip bone instead of the neck and the stomach, and the green guides show where the belt goes so it is not left to guesswork. R129 is the standard that tests side impact as well as front, which the old R44 booster never did, and it is height-rated rather than weight-rated, which is the more honest measure of whether a child fits.",
+       "beat": "Where it loses: it has no back and no head support, so a child who still falls asleep in the car slumps sideways with nothing holding them, and there is no side-impact protection above the hip. It also only starts at 125 cm, so it is not the seat for a six-year-old who has outgrown a harness. The maker's own graphic prints a 12 kg weight limit beside a 7 to 12 year age band, which cannot both be right for a height-rated booster, so the card quotes the height band and not the weight. Suits a tall child in the back seat of a car with headrests, for short school runs.",
+       "checked": "2026-12-29",
+       "evidenceNote": "No buyer rating or count: R for Rabbit prints none. The lead frame is the maker's product-only dimension drawing with the heading cropped and the three technical badges kept - age band, weight, certification - because whether the seat fits the child and the car is the decision; every other frame in the gallery shows a child in the seat. The 12 kg badge is reproduced in the frame but not quoted in the card, because it contradicts the 7 to 12 year band and a height-rated booster has no weight limit at all."
+      }
+     ]
     }
    ],
    "blurb": "Seats that are certified, rear-facing long enough, and fitted properly."
