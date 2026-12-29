@@ -83,6 +83,7 @@ A maker's product page is an image source as well as a spec source, and it is pe
 - LG: yes. The 43UT73006LA page carries its gallery in the markup, clean white-ground front view at 2010 x 1334.
 - Samsung: no. The Tab A9+ page returns a 433 KB JavaScript shell with no image URLs anywhere.
 - boAt: no. Shopify `products.json` returns 18 bytes rather than a catalogue, so the Shopify route is not universal either.
+- SleepyCat: data yes, photographs no. `products.json` returns 96 products with prices and image URLs, but the pillow galleries are model shots and claim graphics - the natural latex pillow has seven images and not one is the pillow on a plain ground.
 A lane that reads "Samsung does not work" saves the next person a lease; "the maker route does not work" would stop them trying LG.
 
 ## A hold says what it is holding
