@@ -11,28 +11,28 @@
      "slug": "single-door",
      "name": "Single door",
      "gate": "Litres and star rating printed with the annual units, in a size that fits a 600 mm gap.",
-     "emptyHead": "Waiting on a clean photograph",
-     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing, and no clean one is published anywhere I can read: every Flipkart frame is a printed board, Haier's own image host refuses requests from this environment, and Croma returns nothing for the model. The frame wanted is the maker's plain white-ground front-on studio shot of the whole unit, at least 1000 px on the long edge, no board and no badge."
+     "emptyHead": "Held on a photograph",
+     "empty": "The fridge is chosen: the Haier 190 L direct cool 4 star, HED-204DS-P in Dazzle Steel, 4.4 from 30,322 ratings on the Flipkart listing that carries the Rs 16,790 price. Only the picture is missing. The frames that exist are all callout boards: Croma's 1600 px render of this exact model prints \"ICE FORMATION IN 60 MIN\" across the door under a red \"NEW MODEL 2023\" badge, its render of the HED-203DSP prints \"TOUGHENED Glass Shelves\" across the door instead, and Flipkart's gallery is printed boards throughout. Haier's own site and Reliance Digital did not return a usable product frame. What is wanted is the same unit, plain, on white, at least 1000 px, with the BEE sticker and the Haier wordmark left where they are."
     },
     {
      "slug": "double-door",
      "name": "Double door",
      "gate": "Frost-free or direct cool named, litres and star rating printed, and a freezer that holds a week of food.",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Held on a photograph",
      "empty": "The fridge is chosen: the Samsung 256 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 33,490 price. Only the picture is missing. Samsung's own gallery for this model is rendered on a black ground, which cannot go on a white card without painting the background out, and every Flipkart frame is a printed board. Know that the 256 L and the 236 L convertible share the same 4.4 / 47,619: so 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px, from Samsung's page or Croma's studio set."
     },
     {
      "slug": "side-by-side",
      "name": "Side-by-side",
      "gate": "Litres, star rating and an inverter compressor named, with a width and depth that fit a real Indian kitchen.",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Held on a photograph",
      "empty": "The fridge is chosen: the Voltas Beko 472 L INOX side-by-side, 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Only the picture is missing, and it is one model code away. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
     {
      "slug": "refrigerators-convertible",
      "name": "Convertible",
      "gate": "The conversion modes named with the temperature range of each, and the litre figure that holds in every mode.",
-     "emptyHead": "Waiting on a clean photograph",
+     "emptyHead": "Held on a photograph",
      "empty": "The fridge is chosen: the Samsung 236 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price. Only the picture is missing: Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
     }
    ],
@@ -243,7 +243,8 @@
        "why": "4.3 from 1,198 ratings: a washer, not a washer dryer"
       }
      ],
-     "empty": "Washer dryers do not have the buyer base that plain washers do: the best count in the category is LG's 11 kg at 387 ratings, and nothing comes near 1,000. The branch stays empty rather than being filled with a washer that has no dryer in it."
+     "empty": "Washer dryers do not have the buyer base that plain washers do: the best count in the category is LG's 11 kg at 387 ratings, and nothing in the branch has the record behind it that would let a card stand. A washer dryer is two machines in one body, and the ones on sale here are mostly washers with a drying cycle bolted on, so the branch stays empty rather than being filled with a machine whose dry half nobody has vouched for.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, none answered yet. The front loader is named, with what is missing."
@@ -352,13 +353,15 @@
      "slug": "cassette",
      "name": "Cassette",
      "gate": "Capacity in tonnes with the ceiling cut-out dimensions and the airflow pattern printed.",
-     "empty": "No cassette unit on any marketplace carries a rating and a count I can point at, so this branch is empty. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines."
+     "empty": "No cassette unit on any marketplace carries a rating and a count I can point at, so this branch is empty. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "portable",
      "name": "Portable",
      "gate": "Cooling capacity in watts or BTU with the exhaust kit included, and a drain route for the condensate.",
-     "empty": "What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each."
+     "empty": "What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "4 branches, two answered. Split inverter leads, because it is the machine most people actually buy."
@@ -524,7 +527,8 @@
      "slug": "built-in-ovens",
      "name": "Built-in ovens",
      "gate": "Cavity litres, the cabinet cut-out dimensions and the total wattage, plus the ventilation gap the cabinet needs.",
-     "empty": "The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend."
+     "empty": "The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "Microwaves and ovens by the cavity and the heating element, because a solo is not a convection oven with a different badge."
@@ -592,13 +596,15 @@
      "slug": "built-in",
      "name": "Built-in",
      "gate": "Place settings with the cut-out width, height and depth, and the water and energy per cycle.",
-     "empty": "The dishwasher to buy is the Bosch 13-place freestanding at 4.3 from 5,384, and it is in the freestanding branch. The built-in units here carry a few hundred ratings at 4.2 or lower."
+     "empty": "The dishwasher to buy is the Bosch 13-place freestanding at 4.3 from 5,384, and it is in the freestanding branch. The built-in units here carry a few hundred ratings at 4.2 or lower.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "tabletop",
      "name": "Tabletop",
      "gate": "Place settings and litres per cycle, with the footprint and whether it needs a tap connection or carries its own tank.",
-     "empty": "The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings. Nothing here is worth a card yet."
+     "empty": "The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "Dishwashers by how they fit and how they dry, because an Indian kitchen has vessels a European place setting does not describe."
@@ -827,7 +833,8 @@
      "slug": "hobs-and-chimney-sets",
      "name": "Hobs and chimney sets",
      "gate": "Both halves specified to the standard of the single cards, with the suction and the burner kW printed.",
-     "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to."
+     "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "Chimneys and hobs by suction and by burner control, the two numbers that decide whether a kitchen clears and a pan behaves."

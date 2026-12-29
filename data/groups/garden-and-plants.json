@@ -12,13 +12,14 @@
      "name": "Straight",
      "gate": "One nutrient on its own - urea, DAP, potash - with its analysis printed on the bag and a net weight a home garden can finish.",
      "empty": "A straight feed is a farm input. Urea, DAP and potash are sold in 45 and 50 kg sacks through agri dealers, and the marketplace listings that come up under those words are vermicompost and manure with the word fertiliser in the title. A card here needs a consumer pack that prints its own analysis and a weight a balcony can finish. Until one appears, the branch stays empty rather than quoting a farm sack nobody will buy for a few pots.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Not built yet"
     },
     {
      "slug": "complex-npk",
      "name": "Complex NPK",
      "gate": "A complete NPK with the ratio printed on the pack and a dose written for pots rather than for a field.",
-     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19, 4.2 from about 3,300 ratings, Rs 138 for 400 g, which is a dated reading I cannot re-check now that Amazon is closed to me. What keeps the branch without a card is not that number: it is that everything else in it is the same pouch from a different printer, with no test behind it and only packaging photographs to go on. A brand that publishes its analysis and a dose for pots would fill this branch."
+     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19, 4.2 from about 3,300 ratings, Rs 138 for 400 g, which is a dated reading I cannot re-check now that Amazon is closed to me. What keeps the branch without a card is not that number: it is that everything else in it is the same pouch from a different printer, with no test behind it and only packaging photographs to go on. A brand that publishes its analysis and a dose for pots would fill this branch.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "organic-manure",
@@ -107,7 +108,7 @@
      "name": "Compost",
      "gate": "A compost that says what it was made from, is finished and screened rather than half rotted, and gives a dose.",
      "empty": "This branch is a brand name rather than a specification: UGAOO's cow dung manure and vermicompost take most of the shelf, with VERMIQORA and a dozen small sellers behind them, and the bags say what they are made from but not what is in them or how much to use. The vermicompost card in the organic manure branch already covers the best of what this shelf holds, so this branch stays empty until a compost appears that is a different product rather than the same product in a different bag.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Not built yet"
     },
     {
      "slug": "perlite-and-vermiculite",
@@ -197,14 +198,14 @@
      "name": "Insecticide",
      "gate": "The active ingredient, its concentration and the approved site printed on the label, with the waiting period before harvest.",
      "empty": "The shelf under this word is botanical sprays with brand names - MealyMagic, Pest Guard, pest control spray - and the active ingredient is not in the listing. A card needs the active, its concentration and the approved site printed in text. This branch stays empty rather than card a bottle whose contents cannot be read from the page.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "Not built yet"
     },
     {
      "slug": "sticky-traps",
      "name": "Sticky traps",
      "gate": "A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs.",
      "empty": "Every sticky trap with real buyers behind it on Flipkart carries a rating its reviews explain. Green Revolution's 150 x 200 mm trap, 25 to a pack, is 3.7 from 550 ratings at Rs 219, with adhesive strength 3.5 and effectiveness 3.4; its mixed pack is 3.8 from 456 at Rs 197, adhesive 3.6; HEDO's 25-pack is 4.0 from 61 at Rs 142 and its longest review complains of weak gum; Garden Genie's 25 is 3.5 from 11 at Rs 289; Luxmi's 25-pack at Rs 209 carries no product rating at all; the 4.3 on that page is the seller's, a reseller seven months on the marketplace. What the buyers describe is the trap not holding the insect, which is the product failing rather than a category that rates hard, so the rating is the reason this branch has no card. What would fill it: a trap that prints its adhesive and its size and a pack count you can compare, from a maker whose buyers say it holds through a Delhi summer.",
-     "emptyHead": "Nothing worth a card yet"
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "neem-based",
