@@ -562,8 +562,8 @@
        "price": 139,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 77211,
-       "url": "https://www.flipkart.com/farmley-premium-chia-seeds/p/itmf9c08ba8e1b0f?pid=EDSGHCTCSFPUVXYD",
+       "ratings": 77234,
+       "url": "https://www.flipkart.com/farmley-premium-chia-seeds/p/itmf9c08ba8e1b0f?pid=EDSFSYD2VAYXUFZH",
        "image": "photos/p2/chia-farmley-1.jpg",
        "images": [
         "photos/p2/chia-farmley-1.jpg"
@@ -580,15 +580,20 @@
         {
          "k": "Use",
          "v": "Soaked, in curd or water"
+        },
+        {
+         "k": "Order",
+         "v": "Minimum two units, so the cheapest first order is Rs 278"
         }
        ],
-       "proof": "4.4 with 77,211 ratings on the Flipkart listing that carries the price, Rs 139 for 200 g. Read 28 Dec 2026.",
+       "proof": "Rs 139 for the 200 g pack, read on the Flipkart page with the 200 g option selected on 29 Dec 2026, 4.4 from 77,234 ratings. The listing sets a minimum order quantity of two units, so a first order is Rs 278. The link used to open on the 400 g pack at Rs 290.",
        "what": "Raw chia seeds in a 200 g pouch. Chia is the seed that gels: soaked in water or curd it swells into a soft pudding, which is why it works as a fibre supplement people will actually swallow.",
        "does": "Two tablespoons carry around 8 g of fibre and 4 g of omega-3 plant fat, and the gel keeps you full - the useful part for anyone trying to eat less at the next meal. It needs no cooking.",
        "beat": "It wins on what is in the bag and on price per gram: whole chia seed, nothing else in it, about Rs 70 per 100 g (4.4 from 77,211 ratings). Where it loses is to a mixed-seed blend if you want variety, and to flax if you want lignans - chia's fibre is mostly insoluble, which some stomachs handle badly at first. Cost to own: the 200 g price, with two tablespoons a day a habit rather than a serving the pack prints. Suits anyone adding fibre to a diet; start with one tablespoon and build up, or it will bloat you.",
        "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "why": "Two tablespoons carry the fibre and plant fat that keep you full until lunch, and the gel makes a drink of it."
+       "ratingsNote": "4.4 from 77,234 ratings on the Flipkart listing for the 200 g pack, read 29 Dec 2026.",
+       "why": "Two tablespoons carry the fibre and plant fat that keep you full until lunch, and the gel makes a drink of it.",
+       "countLabel": "listing"
       }
      ]
     },
