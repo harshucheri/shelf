@@ -936,6 +936,10 @@
         {
          "k": "Warranty",
          "v": "10 years on the foam only; sagging over 1 in covered; replacement only in year 1, pro-rated refund after"
+        },
+        {
+         "k": "What it is not",
+         "v": "Not latex: this is polyurethane foam, and the one printed density is the base foam's 72 kg/m3. A latex mattress is a different material, judged on the material, its thickness and the warranty rather than on a density figure"
         }
        ],
        "brand": "Wakefit",
@@ -962,6 +966,56 @@
      "name": "Latex",
      "gate": "Real latex, springy and cool, with the trial and return terms printed on the card - because a mattress you cannot send back is a guess, and SleepyCat does not run its trial on marketplace orders.",
      "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Ultima Natural Latex Mattress, queen 72 x 60 in, 8 inch",
+       "price": 30999,
+       "store": "sleepycat.in",
+       "url": "https://sleepycat.in/products/ultima-natural-latex-mattress",
+       "image": "photos/p6/mattress-sleepycat-ultima-latex-2.jpg",
+       "images": [
+        "photos/p6/mattress-sleepycat-ultima-latex-2.jpg"
+       ],
+       "rating": 4.18,
+       "ratings": 131,
+       "countLabel": "reviews",
+       "ratingsNote": "on SleepyCat's own store, which prints 4.18 from 131 reviews - under the 4.2 door, and the card says so",
+       "specs": [
+        {
+         "k": "Latex",
+         "v": "GOLS-certified 100% natural latex with pinhole tech, 3.81 cm (1.5 in) - the top layer, not the whole mattress"
+        },
+        {
+         "k": "Construction",
+         "v": "Under the latex: Aeroflow transition foam 1 in, high density foam with DeepTouch pressure tech 4 to 6 in, and a super high density foam base 1.5 in; 8 in (20.32 cm) in total, and the 10 in adds to the foam rather than the latex"
+        },
+        {
+         "k": "Density",
+         "v": "No density figure is printed, and for latex it is the wrong test: latex is a single material rather than a layered polyurethane foam, so its durability comes from the material, the thickness and the warranty, not from kg/m3"
+        },
+        {
+         "k": "Cover",
+         "v": "CoolTEC fabric, washable, with the maker's claim that it sleeps up to 4 degrees cooler"
+        },
+        {
+         "k": "Trial",
+         "v": "100 nights free, on the maker's own store"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Price by size",
+         "v": "Queen 8 in Rs 30,999; queen 10 in Rs 33,899; the range starts at Rs 18,399 for the smallest single"
+        }
+       ],
+       "proof": "Rs 30,999 for the queen 72 x 60 in in the 8 inch height on SleepyCat's own store, read 29 Dec 2026, against Rs 33,899 for the 10 inch and a range that starts at Rs 18,399. The page prints the layers with their thicknesses (1.5 in GOLS-certified natural latex over a 1 in transition foam, 4 to 6 in of high density foam and a 1.5 in super high density base), a washable CoolTEC cover, 100 nights free trial and a 10 year warranty, and no density figure anywhere. It also prints 4.18 from 131 reviews, which is under the 4.2 door, and the card says so.",
+       "what": "A latex-topped mattress: 1.5 inches of GOLS-certified natural latex over a foam core, 8 inches deep, with a washable CoolTEC cover, a 100-night trial buying direct and a 10-year warranty.",
+       "does": "Latex is the material that answers the thing foam cannot: it springs back instead of packing down, it sleeps cooler than memory foam, and it holds its shape for years. The 7-zone foam underneath gives the pressure relief, so this is a latex hybrid rather than a solid latex block - which is worth knowing, because the natural latex is the top inch and a half and the rest is foam.",
+       "beat": "Where it loses: 4.18 from 131 reviews is under the door, the thinnest sample of any mattress in this group, and the price is two and a half times the Wakefit foam card. The latex layer is 1.5 inches, so a buyer wanting a solid latex mattress is looking at a different product and a different price.",
+       "checked": "2026-12-29"
+      },
       {
        "images": [
         "photos/p2/mattress-latex-1.jpg"
