@@ -772,3 +772,61 @@ Rs 383 for the 4 x 120 g pack, from two reads an hour apart that agreed: 19:10 a
 33,611 ratings for that pack. The three reads on 28 Dec that returned 404, 684 and 684 are recorded on the card as the
 reason it once carried Rs 684. The page also shows a bank-offer price of Rs 324, which is not the listed price and is not
 what the card carries.
+
+## Pain relief re-decided: the gate was asking the weaker question (29 Dec)
+
+The user asked whether the shelf's picks are the best or only the best known, and pain relief was where he asked. The
+answer was that the pick was justified by a fact, but by the wrong one. The topical-gels branch gate asked whether a
+gel's label states what is in it - which a well-labelled 1.16% gel passes - and never asked what strength would be best.
+That is a gate fault, not a card fault, and it is the fault to look for across the rest of the shelf.
+
+What the shelf carried before tonight:
+
+| Card | Deciding fact it rested on | What it actually is |
+|---|---|---|
+| Moov 3 x 50 g, Rs 512 | Type, pack, use; the label's actives named in the prose only | A counterirritant rub. No diclofenac at all |
+| Volini 75 g, Rs 258 | Diclofenac sodium 1.16% w/w | The right drug at the weakest strength sold here |
+
+What changed, all pushed together:
+
+- **New pick: Voltaren Relief Gel, 30 g, diclofenac 2%.** Rs 87.20 on 1mg, MRP Rs 140.62, read 29 Dec 2026. The pack
+  prints diclofenac diethylamine gel I.P. 2.32% w/w, equivalent to diclofenac sodium I.P. 2% w/w. The card states the
+  composition as the deciding fact and cost per gram of the drug as the supporting number: 0.6 g of diclofenac in the
+  30 g tube at Rs 145 a gram, against Volini's 0.87 g in 75 g at Rs 297 a gram.
+- **The two Voltarens are separated by percentage, not brand.** Voltaren Emulgel is diclofenac 1% w/w at Rs 140.50 for
+  30 g on Apollo (apollopharmacy.in/otc/voltaren-emulgel-30gm, read 29 Dec). The 2% is the Relief Gel. A reader who
+  searches the brand lands on the weaker, dearer one, so the card says so in its beat.
+- **Volini stays, said plainly as the weaker option** in the same branch: diclofenac 1.16%, Rs 297 a gram of the drug.
+- **Moov leaves the gels branch for a rubs branch of its own**, with its actives named in the spec rows - methyl
+  salicylate from oil of wintergreen, menthol, eucalyptus, turpentine at 11% w/w - and "Diclofenac: none" as the row
+  that makes the point. Its card had no active named in any spec row while sitting in a branch whose gate was about
+  actives; that gate miss was the writer's, not the product's.
+- **Branch gate rewritten** to "A gel that prints its active and its percentage, so the strength can be compared before
+  you buy." **Category gate corrected**: it said a local anaesthetic gel, and diclofenac is an NSAID, so it now says a
+  counterirritant rub and an anti-inflammatory gel.
+
+The card claims concentration and cost and nothing more. It does not say the 2% relieves pain better for him than the
+1.16% would; the evidence read here supports strength and price per gram of the drug, not comparative relief.
+
+Left open for the next pass: a 2% diclofenac patch, and diclofenac 1.16% plus a second NSAID in one gel, both sold here.
+Neither was priced tonight. The patch is the one worth checking first, because a patch holds a dose for 12 hours without
+reapplication, which is a different job from a rub.
+
+### The shelf-wide question
+
+All 330 cards were scanned for a pick decided by popularity. None is: no card's why line is a rating, a review count, a
+bestseller claim or a brand name. Ratings appear on 91 cards in the beat line only, as supporting evidence beside the
+fact, which the pick rule allows. The three keyword hits in a why line were two false positives ("rated for the full
+load" is an electrical rating, "gold-rated tannery" is a certification) and the Decathlon MH500, which leads on capacity
+and warranty and closes on its count.
+
+The fault is one level down: **gates that ask whether a fact is printed rather than whether it is the strongest fact.**
+By keyword, 18 categories lean that way - refrigerators, pillows, writing and paper, tea, coffee, pain relief, bedsheets,
+cushions, desk lamps, batteries, recovery, honey, oils and ghee, dry fruits, spices, pots, first aid, water purifiers.
+Furniture and lighting are the opposite: their gates name thickness, density, species and standard, which is why those
+branches hold.
+
+The queue for the next passes, one category at a time, asking each gate what the strongest formulation or construction
+sold in this category is and whether it is on the shelf. A category that passes unchanged gets recorded as passing.
+Where the strongest thing is not on the shelf, that is its own finding: the shelf is missing a product, which is a
+different fault from a wrong pick.

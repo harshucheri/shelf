@@ -445,3 +445,14 @@ at double is the surprise that makes a recommendation feel dishonest.
 The three-line fields are hard limits, and checkproof names the one that breaks. The `why` line truncates at three lines:
 141 characters fits, 187 does not. The branch gate truncates at two: 91 characters fits, 149 does not. Write to the
 limit rather than trimming after the check fires.
+
+## The gate must ask the strongest question, not merely a printed one (29 Dec)
+
+A gate that asks whether a fact is printed selects for informative listings, not for the best product. "A gel whose
+label states what is in it" is passed by a 1.16% gel in a category where 2% is sold at a lower cost per gram of the
+drug. Every gate is read back as the question it should have asked: what is the strongest formulation or construction
+sold in this category, and is it on the shelf. A gate that cannot tell the best from the merely well-labelled is a gate
+to rewrite, whatever the cards under it say.
+
+Where the strongest thing sold is not on the shelf, that is its own finding, kept on a separate list: the shelf is
+missing a product, which is a different fault from a wrong pick.

@@ -365,47 +365,48 @@
    "slug": "pain-relief",
    "name": "Pain relief",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed active ingredient with its percentage, because a counterirritant rub and a local anaesthetic gel are different medicines in the same aisle.",
+   "gate": "The deciding fact is the printed active with its percentage, because a counterirritant rub and an anti-inflammatory gel are different medicines in the same aisle.",
    "branches": [
     {
      "slug": "topical-gels",
      "name": "Topical gels",
-     "gate": "A gel whose label states what is in it, so you can tell a rub from an anti-inflammatory before you buy.",
+     "gate": "A gel that prints its active and its percentage, so the strength can be compared before you buy.",
      "picks": [
       {
-       "brand": "Moov",
-       "name": "Fast Pain Relief Cream, 3 x 50 g",
-       "price": 512,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 5078,
-       "url": "https://www.flipkart.com/moov-fast-pain-relief-body-joints-ortho-like-medicine-ointment-balm-men-women-cream/p/itmddf564b50f045?pid=BPRFZJA2PX3T83ZN",
+       "brand": "Voltaren",
+       "name": "Relief Gel, 30 g, 2% diclofenac",
+       "price": 87.2,
+       "store": "1mg",
+       "url": "https://www.1mg.com/otc/voltaren-relief-gel-for-joint-back-body-pains-otc1141701",
        "specs": [
         {
-         "k": "Type",
-         "v": "Topical rub"
+         "k": "Diclofenac diethylamine",
+         "v": "2.32% w/w"
+        },
+        {
+         "k": "Equivalent diclofenac sodium",
+         "v": "2% w/w"
         },
         {
          "k": "Pack",
-         "v": "3 x 50 g tubes"
+         "v": "30 g tube"
         },
         {
-         "k": "Use",
-         "v": "Back, joints, muscle"
+         "k": "Diclofenac in the tube",
+         "v": "0.6 g"
         }
        ],
-       "proof": "Counterirritant rub for backs and muscles, 3 x 50 g tubes, Rs 512 the pack, 4.5 from 5,078 on the Flipkart listing that carries the price. Read 28 Dec 2026.",
-       "what": "A rub for backs, joints and muscles, sold in tubes. The composition as listed where it is sold is oil of wintergreen, which is methyl salicylate, mint extract, eucalyptus oil and turpentine oil at 11% w/w; only the turpentine carries a percentage, so no full numbers are claimed here. What it does is the counterirritant job: it works on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes.",
-       "does": "For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.",
-       "beat": "It wins on price per tube and on having the owners: 5,076 ratings at 4.5 on the listing that carries the price, Rs 512 for the pack. The other side of this branch is Volini's gel, which carries diclofenac at 1.16% with methyl salicylate at 10% and menthol at 5% and costs about half as much; that one is for a joint that is hot and swollen, because it treats the inflammation rather than the feeling. Moov is the right buy for a muscle, and the wrong buy for a joint that has been sore for a week. And the limit worth stating plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is as listed by the pharmacy that sells it, oil of wintergreen, mint extract, eucalyptus oil and turpentine oil at 11% w/w, and the pack does not print a percentage for the rest. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w.",
+       "proof": "Rs 87.2 for the 30 g tube on 1mg, MRP Rs 140.62, read 29 Dec 2026. The pack prints diclofenac diethylamine gel I.P. 2.32% w/w, equivalent to diclofenac sodium I.P. 2% w/w, on the carton flap and in the listing.",
+       "what": "A topical anti-inflammatory gel: diclofenac diethylamine at 2.32% w/w, equivalent to diclofenac sodium 2% w/w, which is the strongest diclofenac sold over the counter here. The diethylamine is the salt the gel is built on; the 2% is the figure to compare with, because Volini and the 1% Emulgel are both quoted as diclofenac sodium.",
+       "does": "For a joint that is hot and swollen, or a shoulder that has been sore for days. A thin layer on the joint, not a handful worked into a muscle: this is a medicine, not a rub. Twice a day is the maker's interval, which is where the 12 hours on the carton comes from.",
+       "beat": "There are two Voltaren gels sold here and the brand does not tell them apart, the percentage does. This is the 2.32% one at Rs 87.2 for 30 g. The other, Voltaren Emulgel, is diclofenac 1% w/w at Rs 140.50 for the same 30 g on Apollo, so the weaker one costs more. Against Volini: this tube carries 0.6 g of diclofenac for Rs 145 a gram of the drug, Volini's 75 g carries 0.87 g at Rs 297 a gram. What the numbers say is strength and cost, and that is all they say; they do not say it will relieve your pain better than the 1.16% gel would. The cautions are the ones for any topical NSAID: not if you are allergic to aspirin or any NSAID, not on broken or infected skin, not under a bandage or a heat pad, not alongside oral ibuprofen or diclofenac without a doctor, and not in the third trimester of pregnancy.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Composition read off the pack and the 1mg listing on 29 Dec 2026: diclofenac diethylamine gel I.P. 2.32% w/w equivalent to diclofenac sodium I.P. 2% w/w, 30 g tube. The price is 1mg's displayed price for the 30 g pack on the rendered page that day, MRP Rs 140.62. The photograph is 1mg's product image of the Indian pack, the 30 g tube. No rating is claimed because no count was read, and none was needed: this card earns its place on the percentage. The card replaced Moov as this branch's pick on 29 Dec 2026, because Moov is a counterirritant rub with no diclofenac in it and the branch had no 2% option. Volini stays as the weaker option in the same family.",
        "images": [
-        "photos/p14/gel-moov-3x50g-1.jpg"
+        "photos/p15/gel-voltaren-30g-1.jpg"
        ],
-       "image": "photos/p14/gel-moov-3x50g-1.jpg",
-       "why": "For the ordinary stiff back after a day of lifting: it warms and settles it. It does nothing for a joint that is hot and swollen."
+       "image": "photos/p15/gel-voltaren-30g-1.jpg",
+       "why": "Twice the diclofenac of Volini's gel: 2% against 1.16%, and Rs 145 a gram of the drug against Rs 297."
       },
       {
        "images": [
@@ -444,7 +445,57 @@
        "checked": "2026-12-28",
        "evidenceNote": "The composition is read off the pack label as sold in India, not from a marketplace title. The rating is Amazon's, 115 at 4.5, and it is stated plainly on the card because it is thin: this one earns its place on the label, not on the count. The photograph is the maker's pack shot. The price and the count were read on Amazon on 28 Dec 2026 and cannot be re-checked from here, because Amazon will not load for the reader; treat them as a dated reading rather than a live figure. Flipkart sells Volini as a gel and spray set at 110 g with 644 ratings, which is a different pack, so the card stays on the single 75 g gel.",
        "ratingsNote": "on Amazon",
-       "why": "Something working under the pain rather than on top of it, for a joint that has been sore for days."
+       "why": "The weaker one in this family: diclofenac 1.16% against the 2% gel, at Rs 297 a gram of the drug."
+      }
+     ]
+    },
+    {
+     "slug": "rubs",
+     "name": "Rubs",
+     "gate": "A rub whose label names every active it carries, so you know what is going on your skin.",
+     "picks": [
+      {
+       "brand": "Moov",
+       "name": "Fast Pain Relief Cream, 3 x 50 g",
+       "price": 512,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 5078,
+       "url": "https://www.flipkart.com/moov-fast-pain-relief-body-joints-ortho-like-medicine-ointment-balm-men-women-cream/p/itmddf564b50f045?pid=BPRFZJA2PX3T83ZN",
+       "specs": [
+        {
+         "k": "Methyl salicylate (oil of wintergreen)",
+         "v": "present, % not printed"
+        },
+        {
+         "k": "Menthol (mint extract)",
+         "v": "present, % not printed"
+        },
+        {
+         "k": "Eucalyptus oil",
+         "v": "present, % not printed"
+        },
+        {
+         "k": "Turpentine oil",
+         "v": "11% w/w"
+        },
+        {
+         "k": "Diclofenac",
+         "v": "none"
+        }
+       ],
+       "proof": "Counterirritant rub for backs and muscles, 3 x 50 g tubes, Rs 512 the pack, 4.5 from 5,078 on the Flipkart listing that carries the price. Read 28 Dec 2026.",
+       "what": "A counterirritant rub, not an anti-inflammatory: oil of wintergreen, which is methyl salicylate, mint extract, eucalyptus oil and turpentine oil at 11% w/w, with no diclofenac in it at all. What it does is the counterirritant job, working on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes.",
+       "does": "For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.",
+       "beat": "Its place is the muscle. A joint that is hot and swollen needs the gels branch, which carries diclofenac at 2% and at 1.16%; this has none. The price is Rs 512 for three 50 g tubes, Rs 3.41 a gram of rub. What the label does not print is a percentage for anything except the turpentine, so what you are getting per gram of the actives is not stated. The limit worth saying plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
+       "checked": "2026-12-28",
+       "ratingsNote": "on Flipkart",
+       "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is as listed by the pharmacy that sells it, oil of wintergreen, mint extract, eucalyptus oil and turpentine oil at 11% w/w, and the pack does not print a percentage for the rest. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w.",
+       "images": [
+        "photos/p14/gel-moov-3x50g-1.jpg"
+       ],
+       "image": "photos/p14/gel-moov-3x50g-1.jpg",
+       "why": "For the ordinary stiff back after a day of lifting: it warms and settles it. It does nothing for a joint that is hot and swollen."
       }
      ]
     },
