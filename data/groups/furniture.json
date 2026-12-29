@@ -363,10 +363,10 @@
      "picks": [
       {
        "brand": "Wooden Street",
-       "name": "Wertex six seater dining table in sheesham, 170 cm",
+       "name": "Wertex six seater dining table in walnut finish, 170 cm",
        "price": 29999,
        "store": "Wooden Street",
-       "url": "https://www.woodenstreet.com/product/wertex-6-seater-dining-table",
+       "url": "https://www.woodenstreet.com/product/wertex-6-seater-dining-table-walnut",
        "image": "photos/p14/dining-woodenstreet-wertex-1.jpg",
        "images": [
         "photos/p14/dining-woodenstreet-wertex-1.jpg"
@@ -374,7 +374,7 @@
        "specs": [
         {
          "k": "Material",
-         "v": "Sheesham wood, honey finish"
+         "v": "Sheesham wood, walnut finish"
         },
         {
          "k": "Size",
@@ -389,13 +389,15 @@
          "v": "36 months"
         }
        ],
-       "proof": "Read on Wooden Street's own store on 29 Dec 2026: Rs 29,999 against a printed MRP of Rs 56,999 for the Wertex six seater table, sheesham wood throughout including the top, honey finish, 170.2 cm long by 91.4 cm wide by 76.2 cm high, 63 kg, no storage, with a 36-month warranty and free installation. The page prints no buyer rating on this listing. The photograph is a customer's own picture from the listing's review gallery, which is the only unmarked frame in the gallery: the studio frames carry a Wooden Street label printed on the table top and the rest are dimension diagrams.",
+       "proof": "Read on Wooden Street's own store on 29 Dec 2026: Rs 29,999 against a printed MRP of Rs 56,999 for the Wertex six seater in walnut finish, sheesham wood throughout including the top, 170.2 cm long by 91.4 cm wide by 76.2 cm high, 63 kg, no storage, 36-month warranty with free installation, 4.8 from 457 ratings. The photograph is a customer's own picture from the listing's review gallery and shows the walnut finish; the studio frames in the gallery all carry a Wooden Street label printed on the table top, and the rest are dimension diagrams.",
        "what": "A sheesham wood dining table for six, 170 cm long, with its weight and full size printed.",
        "does": "It prints the species, all three dimensions, the weight and three years of warranty, which is the fullest record of any dining table read for this branch.",
        "beat": "Damro's Cooper names sheesham and gives a year of warranty, and Wooden Street's own Janet stops at 149.9 cm; this one is longer, heavier and covered for three years.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026; photograph is the listing's customer picture.",
-       "why": "Sheesham named, 170.2 x 91.4 x 76.2 cm and 63 kg printed, and 36 months of warranty with free installation."
+       "why": "Sheesham named, 170.2 x 91.4 x 76.2 cm and 63 kg printed, 36 months warranty with free installation, and 4.8 from 457 ratings.",
+       "rating": 4.8,
+       "ratings": 457
       },
       {
        "brand": "Damro",
@@ -456,8 +458,8 @@
        "why": "engineered wood or marble-top tables, no species named anywhere in the catalogue"
       },
       {
-       "name": "Wooden Street Wertex in walnut finish, Rs 29,999",
-       "why": "same table and facts in the other finish; the honey finish is carded because its review gallery carries a customer photograph of the actual table"
+       "name": "Wooden Street Wertex in honey finish, Rs 29,999",
+       "why": "same table and the same facts in the lighter finish; the walnut is carded because the only clean customer photograph on the listing shows the walnut, and a picture of one finish must not sell the other."
       }
      ]
     },
@@ -609,6 +611,44 @@
      "gate": "Seat height range, back height, gas-lift class and a warranty term printed by the maker.",
      "picks": [
       {
+       "brand": "Green Soul",
+       "name": "Zodiac Superb high back mesh chair",
+       "price": 11990,
+       "store": "Green Soul",
+       "url": "https://www.greensoul.online/products/green-soul-zodiac-superb-high-back-mesh-office-chair-copy",
+       "image": "photos/p14/office-greensoul-zodiac-1.jpg",
+       "images": [
+        "photos/p14/office-greensoul-zodiac-1.jpg"
+       ],
+       "rating": 4.5,
+       "specs": [
+        {
+         "k": "Seat height",
+         "v": "40 to 50 cm, adjustable"
+        },
+        {
+         "k": "Back height",
+         "v": "71 cm, mesh with headrest"
+        },
+        {
+         "k": "Gas lift",
+         "v": "Class 4"
+        },
+        {
+         "k": "Warranty",
+         "v": "5 years"
+        }
+       ],
+       "proof": "Read on Green Soul's own store on 29 Dec 2026: Rs 11,990 against a printed MRP of Rs 29,990, seat height 40 to 50 cm, backrest 71 cm, Class 4 gas lift, 125 kg maximum weight, 5-year warranty, 30-day return. 38 reviews on the listing, so the sample is thin. The photograph is the maker's own gallery frame, clean and unmarked.",
+       "what": "A high back mesh chair with a headrest, seat slider and 3D armrests, Class 4 gas lift.",
+       "does": "It prints all four facts this branch tests - seat height range, back height, gas-lift class and warranty - which no other chair read for this branch does.",
+       "beat": "Damro's Velfire prints overall height only and 24 months with no gas-lift class; this one names the lift class and covers five years.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "Seat height 40 to 50 cm, a 71 cm back, Class 4 gas lift and 5 years warranty, all printed.",
+       "ratings": 38
+      },
+      {
        "brand": "Damro",
        "name": "Velfire mid back chair, mesh seat and back",
        "price": 15720,
@@ -639,52 +679,16 @@
        "proof": "Read on Damro's own store on 29 Dec 2026: Rs 15,720 against a printed MRP of Rs 17,000 for the Velfire mid back chair, PU foam, castors, nylon base, gas lifter, chair arms and chair control, mesh for both the backrest and the seat, 71 cm wide by 71 cm deep by 105 cm high, 24-month warranty. The page prints no weight limit and no buyer review.",
        "what": "A mid back office chair with mesh on the seat as well as the back, on a gas lift and castors.",
        "does": "Mesh under the seat as well as behind it lets air through both, which is the point of a mesh chair in a warm room.",
-       "beat": "Damro's Quartz next to it prints the same three dimensions and only a mesh back, where this one is mesh on the seat too.",
+       "beat": "It is the other job in this branch: mesh on the seat as well as the back, for a room where a fabric seat turns warm, and it is the only chair read that prints a mesh seat.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
-       "why": "Mesh on the seat and back, 71 x 71 x 105 cm printed, 24 months warranty; no separate seat or back height is printed."
-      },
-      {
-       "brand": "Damro",
-       "name": "Quartz mid back mesh chair, 106 cm high",
-       "price": 7400,
-       "store": "Damro",
-       "url": "https://www.damroindia.com/lmbocm012-quartz-with-netted-chair-mb-black-14458-Bengaluru",
-       "image": "photos/p14/chair-damro-quartz-1.jpg",
-       "images": [
-        "photos/p14/chair-damro-quartz-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Back",
-         "v": "Mesh, with a fabric seat over PU foam"
-        },
-        {
-         "k": "Build",
-         "v": "Nylon base, castors, gas lifter, arms"
-        },
-        {
-         "k": "Size",
-         "v": "71 cm wide x 71 cm deep x 106 cm high"
-        },
-        {
-         "k": "Warranty",
-         "v": "24 months"
-        }
-       ],
-       "proof": "Read on Damro's own store on 29 Dec 2026: Rs 7,400 against a printed MRP of Rs 8,000 for the Quartz mid back chair, PU foam, castors, gas lifter, chair arms and chair control, mesh fabric for the backrest with fabric upholstery on the seat, 71 cm wide by 71 cm deep by 106 cm high, 24-month warranty. The page prints no weight limit and no buyer review.",
-       "what": "A mid back mesh chair with a padded fabric seat, on a gas lift and castors.",
-       "does": "It prints its full size and two years of warranty, and the mesh back keeps a desk chair from going damp against the spine.",
-       "beat": "It does the other job in this branch: mesh behind you for air, but a padded fabric seat under you rather than mesh, and it stands 1 cm taller at 106 cm.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
-       "why": "A mesh back with a fabric seat, 71 x 71 x 106 cm, and 24 months of warranty; no separate seat height, back height or gas-lift class is printed."
+       "why": "Mesh on the seat and back, 71 x 71 x 105 cm, 24 months warranty; no seat height or gas-lift class printed."
       }
      ],
      "more": [
       {
-       "name": "Green Soul Zodiac Superb, Rs 11,990",
-       "why": "prints all four facts and the longest cover in the field - seat height 40 to 50 cm, 71 cm backrest, Class 4 gas lift, 5 years warranty, 125 kg - but its store served no usable product photograph, only transparent banners that flatten onto white, and every marketplace frame for the same model carried a shop badge. The facts were the best read and the photographs were the only thing against it."
+       "name": "Green Soul Zodiac Pro, Rs 15,990",
+       "why": "4D armrests and a 3-year warranty, but the listing prints no seat height range, no back height and no gas-lift class, so it fails the gate the Superb clears."
       },
       {
        "name": "The Sleep Company Ultron, Rs 37,999",
