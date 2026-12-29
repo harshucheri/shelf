@@ -1253,9 +1253,65 @@
     {
      "slug": "stools",
      "name": "Stools",
-     "gate": "",
+     "gate": "The seat height printed, the weight it holds, the wood or frame named and a warranty term.",
      "empty": "Nothing here has earned a place yet as a bar stool. The one that comes closest is a dual-step ladder stool at 4.3 from 1,805 ratings (Rs 746), which is a kitchen step, not a bar stool; the stools behind it are 4.0 from 1,980.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Ikiriya",
+       "name": "Osian sheesham bar stools, set of two",
+       "price": 14700,
+       "store": "Ikiriya",
+       "url": "https://ikiriya.com/shop/allproducts/osian-sheesham-wood-accent-set-of-2-bar-chairs-stool-in-teak-finish",
+       "image": "photos/p14/office-stools-ikiriya-osian-1.jpg",
+       "images": [
+        "photos/p14/office-stools-ikiriya-osian-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wood",
+         "v": "Solid seasoned sheesham, teak finish"
+        },
+        {
+         "k": "Seat height",
+         "v": "76.2 cm"
+        },
+        {
+         "k": "Holds",
+         "v": "120 kg per stool"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Read on Ikiriya's own store on 29 Dec 2026: Rs 14,700 for the set of two in solid seasoned sheesham with a teak finish, 43.2 x 40.6 x 101.6 cm overall with a 76.2 cm seating height, 9.4 kg each, 40 density foam in a 2.75-inch seat pad, built to hold 120 kg per chair, no assembly, and a 1-year warranty against manufacturing defects. The page prints no buyer rating. The photograph is the maker's own room shot, clean and unmarked.",
+       "what": "A pair of solid sheesham bar stools with a 76.2 cm seat and a padded seat.",
+       "does": "It prints the seat height, the weight each holds, the wood and a warranty, which is the whole of what this branch tests and more than any other stool read here prints.",
+       "beat": "Wooden Street's Rapid prints a metal frame and a height but no warranty and no load; Nilkamal's Bling prints 12 months and a seat height but no frame or capacity.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
+       "why": "A 76.2 cm seat height, 120 kg per stool and a 1-year warranty, all printed, in solid sheesham."
+      }
+     ],
+     "more": [
+      {
+       "name": "Nilkamal Essilor bar stool",
+       "why": "an adjustable 24 to 34 inch height, a metal frame and a 90 kg capacity printed, but no listing carried a working price, so it could not be compared."
+      },
+      {
+       "name": "Wooden Street Rapid bar stool, Rs 2,999",
+       "why": "a metal frame and a 32-inch height printed, but no warranty term and no weight capacity anywhere, so it fails the two facts this branch tests."
+      },
+      {
+       "name": "Nilkamal Bling bar stool, Rs 5,500",
+       "why": "12-month warranty and a seating height printed, but no frame material and no capacity, so it cannot be compared on what decides a stool."
+      },
+      {
+       "name": "Umark sheesham bar stools, set of two",
+       "why": "solid sheesham and full dimensions printed, but no seating height and no warranty, which are the facts that decide whether a stool works at a counter."
+      }
+     ]
     }
    ],
    "blurb": "Chairs by the support they give over eight hours and the mesh that stays taut, because a chair is bought for posture and not for styling."
