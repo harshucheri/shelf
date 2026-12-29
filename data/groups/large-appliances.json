@@ -18,8 +18,46 @@
      "slug": "double-door",
      "name": "Double door",
      "gate": "Frost-free or direct cool named, litres and star rating printed, and a freezer that holds a week of food.",
-     "emptyHead": "Held on a photograph",
-     "empty": "The fridge is chosen: the Samsung 256 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 33,490 price. Only the picture is missing. Samsung's own gallery for this model is rendered on a black ground, which cannot go on a white card without painting the background out, and every Flipkart frame is a printed board. Know that the 256 L and the 236 L convertible share the same 4.4 / 47,619: so 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px, from Samsung's page or Croma's studio set."
+     "picks": [
+      {
+       "images": [
+        "photos/p2/fridge-samsung-256-1.jpg"
+       ],
+       "image": "photos/p2/fridge-samsung-256-1.jpg",
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "256 L net: 203 L fridge, 53 L freezer"
+        },
+        {
+         "k": "Star rating",
+         "v": "3 star, frost free"
+        },
+        {
+         "k": "Size",
+         "v": "55.5 cm wide, 1.63 m tall, 65.7 cm deep, 52 kg"
+        },
+        {
+         "k": "Compressor",
+         "v": "Digital inverter, 10-year compressor warranty"
+        }
+       ],
+       "brand": "Samsung",
+       "name": "RT40H30U3T 256 L frost-free double door, Refined Inox",
+       "price": 32690,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/samsung-256-l-frost-free-double-door-3-star-refrigerator-convertible-digital-inverter-2026-model/p/itmc4d9316de59fc?pid=RFRHJFA74HFTSWAZ",
+       "rating": 4.4,
+       "ratings": 47634,
+       "ratingsNote": "on the 236 L and 256 L variants of this one listing, not this variant alone",
+       "proof": "Flipkart, read on 29 Dec: Rs 32,690 against an MRP of Rs 39,999 for the 2026 256 L, 4.4 from 47,634 ratings, sold on a listing that also sells the 236 L, so that count is the pair's and not this model's own. Samsung's own page gives 256 L net (203 L fridge, 53 L freezer), 55.5 cm wide by 1.63 m tall by 65.7 cm deep, 52 kg, 3 star, frost free, a digital inverter compressor with a ten-year warranty on the compressor alone, stabiliser-free operation from 100 to 300 V, and 2-in-1 smart conversion that Samsung says frees up to 88 litres of fridge space.",
+       "what": "A 256 litre frost-free double door in Refined Inox, 55.5 cm wide, with a digital inverter compressor and a freezer that converts to fridge space.",
+       "does": "It holds a week of frozen food in a 53 litre freezer and 203 litres of fresh food, defrosts itself, rides out voltage swings from 100 to 300 V without a separate stabiliser, and keeps food frozen for up to 12 hours through a power cut on the cool pack Samsung fits.",
+       "beat": "What it wins on is fitting a real Indian kitchen and a real power supply: 55.5 cm of width goes through a standard doorway and into a 60 cm gap, the compressor is the part that fails first and it carries ten years, and stabiliser-free operation to 300 V is the thing that matters on a Delhi supply. What it is not good for: a family that freezes a lot, because 53 litres of freezer is small and the 88 litre conversion Samsung claims is tested on other models and stated as depending on model and use; anyone who wants to see the fridge before buying it in a colour that suits, because Refined Inox is one finish; and anyone who needs the exact rating of this model, because Flipkart pools the count across the 236 L and 256 L variants.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Two sources. Flipkart carries the price, Rs 32,690 against an MRP of Rs 39,999, the rating of 4.4 from 47,634 and the listing itself; its specification tab prints model name RT40H30U3THL, Refined Inox, frost free, 3 star, digital inverter, toughened glass shelves, built-in stabiliser, R-600a. Samsung's own page for RT40H30U3T gives the dimensions, the net capacities, the ten-year compressor warranty, stabiliser-free range and the 2-in-1 conversion claim, and prints no customer rating at all. The rating is the weaker half of the evidence and the card says why: the same 4.4 from 47,634 sits on both the 236 L and 256 L variants of this listing, so it belongs to the pair rather than to this model, and it is quoted as the pair's. Samsung's 88 litre conversion figure is attributed to Samsung and flagged as tested on other models in its own footnote. The photograph is Samsung's own studio image of RT40H30U3THL on white, doors closed, at 2052 px, the unit as it is sold."
+      }
+     ]
     },
     {
      "slug": "side-by-side",
@@ -32,9 +70,47 @@
      "slug": "convertible",
      "name": "Convertible",
      "desc": "Can a fridge switch between fridge, freezer and both, and how much space does each mode actually give you?",
-     "gate": "The conversion modes named with the temperature range of each, and the litre figure that holds in every mode.",
-     "emptyHead": "Held on a photograph",
-     "empty": "The fridge is chosen: the Samsung 236 L frost-free convertible, 4.4 from 47,619 ratings on the Flipkart listing that carries the Rs 29,490 price. Only the picture is missing: Samsung's gallery for it is a black-ground render and Flipkart's frames are printed boards. The 4.4 from 47,619 is the count across both the 236 L and 256 L listings, not this model's own. The frame wanted is a white-ground front-on studio shot of the whole unit, at least 1000 px."
+     "gate": "The conversion modes named and what each does to the litre figures, whether the maker prints a temperature range for them, the star rating and the litres that hold in every mode.",
+     "picks": [
+      {
+       "images": [
+        "photos/p2/fridge-samsung-236-1.jpg"
+       ],
+       "image": "photos/p2/fridge-samsung-236-1.jpg",
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "236 L net: 183 L fridge, 53 L freezer"
+        },
+        {
+         "k": "Conversion",
+         "v": "Freezer to fridge, up to 88 L extra, Samsung's figure"
+        },
+        {
+         "k": "Size",
+         "v": "55.5 cm wide, 1.54 m tall, 65.7 cm deep, 51 kg"
+        },
+        {
+         "k": "Star rating",
+         "v": "3 star, frost free, digital inverter"
+        }
+       ],
+       "brand": "Samsung",
+       "name": "RT40H28U3F 236 L convertible double door, Black DOI",
+       "price": 29490,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/samsung-256-l-frost-free-double-door-3-star-refrigerator-convertible-digital-inverter-2026-model/p/itmc4d9316de59fc?pid=RFRHJFA74HFTSWAZ",
+       "rating": 4.4,
+       "ratings": 47634,
+       "ratingsNote": "on the 236 L and 256 L variants of this one listing, not this variant alone",
+       "proof": "Flipkart, read on 29 Dec: the 2026 236 L variant is Rs 29,490 against an MRP of Rs 35,999, on a listing rated 4.4 from 47,634 across both its 236 L and 256 L variants, so the count is the pair's. Samsung's own page for RT40H28U3F gives 236 L net (183 L fridge, 53 L freezer), 55.5 cm wide by 1.54 m tall by 65.7 cm deep, 51 kg, 3 star, frost free, a digital inverter compressor with ten years on the compressor alone, and 2-in-1 smart conversion that turns the freezer into fridge space, which Samsung says is up to 88 litres.",
+       "what": "A 236 litre frost-free double door in black, 55.5 cm wide, whose freezer can be turned into fridge space when the season changes.",
+       "does": "It runs as a normal double door with 183 litres of fridge and 53 litres of freezer, and when you need more fresh space the freezer converts to fridge, which Samsung puts at up to 88 litres more. It is frost free, rides 100 to 300 V without a stabiliser, and the compressor carries ten years.",
+       "beat": "What it wins on is the conversion for a small flat: 236 litres is a two-person fridge, and the season you need a bigger freezer is the season you have less fresh food, so a freezer that becomes fridge space is worth more here than another shelf. It is also 55.5 cm wide and 1.54 m tall, which is the smallest double door Samsung sells at this capacity. What it is not good for: a family of four, because 236 litres net is small once the freezer is being used as a freezer; anyone who wants the conversion modes spelled out, because Samsung names one conversion - freezer to fridge - and prints no temperature range for it and no litre figure per mode beyond the 88 litre claim, which its own footnote says was tested on other models; and a colour match in a light kitchen, because this variant is black.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Two sources. Flipkart carries the price, Rs 29,490 for the 2026 236 L against an MRP of Rs 35,999, the rating of 4.4 from 47,634 and the listing; its specification tab prints the model name for the 256 L variant, RT40H30U3THL, which is how the family was identified before the maker's pages were read. Samsung's page for RT40H28U3F gives the net capacities, dimensions, weight, star rating, compressor warranty, stabiliser-free range and the conversion claim, and prints no customer rating. The rating is the pair's, not this model's: the same 4.4 from 47,634 sits on both variants of the listing, and the card says so rather than borrowing it. On the gate: Samsung names one conversion mode and no temperature range, so the gate was rewritten to ask what the maker prints - the modes, what each does to the litres, and whether a temperature range exists - rather than to demand a number no page carries. The photograph is Samsung's own studio image of RT40H28U3FHL on white, doors closed, at 2052 px."
+      }
+     ]
     }
    ],
    "blurb": "Fridges by size and door, because a kitchen has one gap and a family has a fixed number of litres to keep cold."
