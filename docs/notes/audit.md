@@ -481,3 +481,34 @@ UK Department for Transport's own impact test:
 - MT Thunder 4 SV: ECE 22.06 + DOT + ISI, HIRP shell, ~1,700 g, Rs 13,999, no SHARP listing at all.
   Rejected for now: the one independent test in this field has not been run on it.
 - Studds Raider Street: IS 4151 + BIS licence only. REMOVED on Harsh's instruction.
+
+## The shelf's counts, and what is still open (29 Dec 2026)
+
+`docs/notes/shelf-counts.py` prints this from the data, so it can be re-run after every batch instead of being
+recounted by hand.
+
+- **111 categories in 19 groups, 386 branches.** 218 branches answered, 168 open.
+- **295 cards, 54 products culled with a recorded reason.** 349 products examined in total.
+- The open branches are not spread evenly. Furniture has 28 open of 33, electronics 24 of 30, garden 22 of 23,
+  lighting 20 of 26. Those four groups are the shelf's real remaining work, and they are large.
+- Cleaning and laundry has 10 open of 19 and tools and hardware 14 of 24, which is where the maker-spec
+  sweep was left.
+
+### Phones camera and battery: what the maker pages actually print (29 Dec 2026)
+
+Both branches stay open, and this is why rather than a shrug:
+
+- **Google's Indian Pixel specifications page has moved on to the Pixel 11 line** and prints megapixel counts
+  only - no sensor size and no battery capacity in mAh anywhere in the text. The branch's deciding fact, the
+  printed sensor size, is not on it.
+- **Apple's iPhone 16 specifications page** prints the 48MP Fusion main camera at 26 mm and f/1.6 with
+  sensor-shift stabilisation, but no sensor size, and for power it prints hours of playback and 50% charge in
+  30 minutes with a 20W adapter - no capacity in mAh at all.
+- **Samsung's Indian Galaxy S25 specifications page** renders its specification table by script and returned
+  no readable camera or battery facts to a fetch.
+
+So the two branches cannot be filled honestly from maker pages as they stand: one maker prints megapixels,
+one prints aperture and focal length, one prints nothing readable. Filling them would mean leading with the
+best-rated phone in a search, which is the failure this shelf exists to avoid. What would open them is a
+source that prints sensor size and capacity for the same model across makers - a camera database or a
+teardown-grade spec sheet - and that is a different kind of read from anything done so far.
