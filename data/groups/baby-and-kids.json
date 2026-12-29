@@ -8,9 +8,64 @@
    "gate": "The deciding fact is the printed weight limit with the folded dimensions, because a stroller is bought for the child it holds and the boot it fits in.",
    "branches": [
     {
+     "slug": "best-overall",
+     "name": "Best overall",
+     "gate": "Suspension on all four wheels, a flat recline, and a fold that works with the canopy and basket on.",
+     "picks": [
+      {
+       "brand": "Joie",
+       "name": "Muze LX stroller, birth to 15 kg",
+       "price": 14599,
+       "store": "Mothercare",
+       "url": "https://mothercare.in/en/product/joie-stroller-muze-lx-cobble-stone-birth-to-15-kg-96728551",
+       "specs": [
+        {
+         "k": "Suspension",
+         "v": "All four wheels"
+        },
+        {
+         "k": "Recline",
+         "v": "Multi-position, flat"
+        },
+        {
+         "k": "Canopy",
+         "v": "UPF 50+, with a viewing window"
+        },
+        {
+         "k": "Carries",
+         "v": "Birth to 15 kg"
+        },
+        {
+         "k": "Weight",
+         "v": "9.36 kg"
+        },
+        {
+         "k": "Certified",
+         "v": "EN 1888-1:2018"
+        },
+        {
+         "k": "Basket",
+         "v": "Oversized, under the seat"
+        }
+       ],
+       "proof": "Rs 14,599 on the Mothercare listing for the Muze LX in Cobble Stone, read 29 Dec 2026, which prints 9.36 kg, all-wheel suspension, a multi-position flat reclining seat, a UPF 50+ canopy with a viewing window, an oversized basket and birth to 15 kg, tested to EN 1888-1:2018.",
+       "what": "A full stroller rather than a buggy: a steel-and-alloy frame on four suspended wheels, a seat that reclines flat and stays usable to 15 kg, a UPF 50+ canopy with a window, an oversized basket and a five-point harness. 9.36 kg with everything on it.",
+       "does": "The suspension is the part that matters on a Delhi footpath: it takes the joints and the paving instead of passing them to a sleeping child. The flat recline is not a newborn-only feature here - it keeps the seat usable for naps at two and three years, which is where cheap strollers have already been outgrown. It folds with the canopy and basket fitted, stands on its own when folded, and fits a small boot.",
+       "beat": "What it costs is weight and money: 9.36 kg is a car stroller, not one you carry up three flights or take onto a plane, and the lightweight branch is the honest answer for that job. Two things the listing does not settle. It prints the folded size twice and the two disagree - 81.7 x 54 x 81 cm in one line, 81.7 x 54 x 40 cm in another - so the card claims the weight and not the folded figure until one is confirmed. And it prints no spares list: Joie is sold and serviced in India through Mothercare and FirstCry and carries a two-year warranty from Joie India, but a stroller whose wheels cannot be bought is a stroller for two years, so ask the seller before buying. Owner reports are the other caution: across 17 parent reviews collected on Strollberry the average is 3.6 out of 5, and the recurring complaint is the wheels - squeaking or stiffening after a few months - rather than the frame.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Source classes, and which fact came from which. The retailer's product page, Mothercare, for every number on the card - 9.36 kg, all-wheel suspension, the multi-position flat reclining seat, the UPF 50+ canopy with a viewing window, the oversized basket, birth to 15 kg and the EN 1888-1:2018 certification line - because Joie India publishes no spec sheet for this model that is reachable, and this category is full of round-ups that rank by commission. The maker, Joie Baby India, for the warranty: two years from the date of purchase. Owner reports, not one review: 17 parent reviews aggregated on Strollberry give 3.6 out of 5 and a recurring wheel complaint - squeaking, stiffness in the swivel - with the folding mechanism and the harness buckle not raised as common failures. That is a European sample and the card says so by naming the source rather than implying an Indian one. No rating is claimed on the card because the listing carries no count. The folded size is printed twice on the same page and the two do not agree, which is recorded rather than averaged. Spares: no published list found, which is stated on the card as a question to ask the seller rather than as a fact about the product.",
+       "images": [
+        "photos/p17/stroller-joie-muze-lx-1.jpg"
+       ],
+       "image": "photos/p17/stroller-joie-muze-lx-1.jpg",
+       "why": "All-wheel suspension and a flat recline that still carries a three-year-old, tested to EN 1888, at 9.36 kg."
+      }
+     ]
+    },
+    {
      "slug": "lightweight",
      "name": "Lightweight",
-     "gate": "A stroller that lies flat for a newborn, folds small enough for a boot and survives a footpath.",
+     "gate": "Small and cheap: light enough to lift into a boot one-handed, and honest about what it leaves out.",
      "picks": [
       {
        "brand": "LuvLap",
@@ -44,11 +99,11 @@
        ],
        "proof": "Rs 4,499 and 4.2 from 13,687 ratings on the Flipkart listing, read in a browser on 29 Dec 2026, which is the listing's count pooled across its variants. The reversible handlebar, the three-position recline, the five-point harness, the fold and the storage basket are printed on that listing and sit in the card's spec rows.",
        "what": "A stroller that lies flat for a newborn and folds for a car boot, at Rs 4,673, for the years when a baby goes where the family goes.",
-       "does": "The flat recline is the part that matters in the first months: a newborn cannot sit up, so a stroller that only sits is useless until about six months. The reversible handlebar lets you pull it with the baby facing you, the five-point harness keeps a wriggling toddler in, and the canopy extends far enough to shade a sleeping face. It folds to roughly a boot-sized bundle and the basket takes a changing bag.",
-       "beat": "At about 9 kg it is not a cabin stroller and it will not fit an overhead bin, so this is the one that lives in the car rather than the one you carry onto a flight. The wheels are small plastic ones, which is fine on a mall floor and unpleasant on a Delhi footpath. 4.2 from 13,687 is good but not the top of the category, and the StarAndDaisy at Rs 10,999 is rated 4.3 from 28 ratings, which is not a record to pay double for. Suits a family with a car doing everyday trips; anyone who mostly walks rough pavements should spend more on bigger wheels.",
+       "does": "The flat recline is the part that matters in the first months: a newborn cannot sit up, so a stroller that only sits is useless until about six months. The reversible handlebar lets you pull it with the baby facing you, the five-point harness keeps a wiggling toddler in, and the canopy shades a sleeping face. It folds to a boot-sized bundle and the basket takes a change bag. What it does not do is absorb a bad pavement.",
+       "beat": "This is the small-and-cheap answer, not the best stroller on the shelf - the best overall branch is one class above it, with all-wheel suspension, a recline that carries to 15 kg and a certification to EN 1888, and it costs about three times as much. What this one gives for Rs 4,499: a flat recline for a newborn, a reversible handlebar, a five-point harness and a fold. What it leaves out: suspension of any kind, so a Delhi footpath comes straight up through small plastic wheels; a printed weight limit and a printed folded size, neither of which the listing states; and any certification mark. Its 4.2 from 13,687 is the listing's count pooled across its variants, not this variant's own.",
        "checked": "2026-12-29",
        "ratingsNote": "4.2 from 13,687 ratings on the Flipkart listing, read 29 Dec 2026. That is the listing's count pooled across its variants, not this variant's own.",
-       "why": "A newborn cannot sit up, so a stroller that lies flat is the only kind that works in the first months. It folds one-handed.",
+       "why": "The cheap one that still lies flat for a newborn: light, folds small, and none of the suspension the branch above pays for.",
        "countLabel": "ratings"
       }
      ]
