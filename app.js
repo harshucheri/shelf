@@ -77,6 +77,17 @@
     return `<details class="judge"><summary>How we judge this<span class="more-x" aria-hidden="true"></span></summary><p>${esc(standard)}</p></details>`;
   }
 
+  /* The rating belongs on the card face when there is a real count behind it:
+     a count in the tens is a handful of people, so the line says so. Below twenty
+     the number never appears on the face, and the disclosure carries the working. */
+  function faceRate(p) {
+    const n = p.ratings || 0;
+    if (!n || n < 20) return '';
+    const head = p.rating ? p.rating.toFixed(1) + ' · ' : '';
+    const label = count(n) + ' ' + (p.countLabel || 'ratings');
+    return `<p class="p-rate">${esc(head + label + (n < 100 ? ' - a thin sample' : ''))}</p>`;
+  }
+
   function shortReason(p) {
     /* Every card carries its own written reason. `does` and `beat` are the audit
        trail of what the pick was made on, and they are never rendered. */
@@ -387,6 +398,7 @@
         ${buyRow(p)}
       </div>
       <p class="p-why">${esc(shortReason(p))}</p>
+      ${faceRate(p)}
       ${checkDisclosure(p, photoNote)}`;
   }
 

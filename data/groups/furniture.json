@@ -395,7 +395,7 @@
        "beat": "Damro's Cooper names sheesham and gives a year of warranty, and Wooden Street's own Janet stops at 149.9 cm; this one is longer, heavier and covered for three years.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026; photograph is the listing's customer picture.",
-       "why": "Sheesham named, 170.2 x 91.4 x 76.2 cm and 63 kg printed, 36 months warranty with free installation, and 4.8 from 457 ratings.",
+       "why": "Sheesham named, 170.2 x 91.4 x 76.2 cm and 63 kg printed, and 36 months warranty with free installation.",
        "rating": 4.8,
        "ratings": 457
       },
@@ -646,7 +646,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
        "why": "Seat height 40 to 50 cm, a 71 cm back, Class 4 gas lift and 5 years warranty, all printed.",
-       "ratings": 38
+       "ratings": 38,
+       "countLabel": "reviews"
       },
       {
        "brand": "Damro",
