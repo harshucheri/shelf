@@ -56,7 +56,14 @@
   function setFoot() {
     const live = allCats().filter(isLive);
     const picks = allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).length, 0), 0);
-    footmeta.textContent = `${DATA.groups.length} groups · ${allCats().length} categories · ${branchCount()} branches · ${picks} picks · checked ${DATA.built}`;
+    // The date is the newest check any card carries, not a hand-maintained stamp:
+    // a build date in meta.json goes stale the moment someone checks a card.
+    let newest = '';
+    allCats().forEach((c) => c.branches.forEach((b) => listPicks(b).forEach((p) => {
+      if (p.checked && p.checked > newest) newest = p.checked;
+    })));
+    const checked = newest ? shortDate(newest) : DATA.built;
+    footmeta.textContent = `${DATA.groups.length} groups · ${allCats().length} categories · ${branchCount()} branches · ${picks} picks · checked ${checked}`;
   }
 
   /* ---------- navigation ---------- */
