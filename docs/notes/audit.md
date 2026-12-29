@@ -1089,3 +1089,24 @@ Three things follow, and they govern every run until he says otherwise:
 
 Order of work: fridges as the demonstration, then the three replacements (done: Curaprox, BubbleNut, Ansell), then bags and purses as a new premium category
 (`docs/notes/bags-premium.md`), then the categories where the pick is weakest, then the forty thin ones in `docs/notes/thin-categories.md`.
+
+### Fourth standing order: no card is justified by popularity (29 Dec)
+
+Harsh, on the dog food card: "just 10 review are you srue this is better dogfood han anything" and "you should have best reasons for yourself".
+
+**The order: no card is justified by a rating, a review count, a bestseller badge or any popularity signal. A rating may appear as evidence of satisfaction, with its sample
+size, and never as the reason a product is the best.**
+
+The sweep of every card already up, for a reason line leaning on popularity, found five keyword hits and one real fault:
+
+- **Quechua MH500 work backpack - the real one.** Its reason read "22 litres with a ten-year warranty and 4.8 from 921 reviews". Rewritten to lead with the ten-year warranty
+  and to put the rating in the comparison as a footnote with its sample size. The pack stays: the warranty is the product claim, the rating was decoration.
+- Google Pixel, phones - "the longest commitment sold here": "sold" as in offered, not a sales figure. No change.
+- SMK helmet - "four stars from SHARP": that is an independent crash-test score, a measured result, not popularity. No change.
+- Ansell gloves - "its EN 388 4131 rating is the proof": a standard's measured grade. No change.
+- Craft & Glory tote - "full-grain leather from a gold-rated tannery": LWG gold is a certification of the tannery. No change.
+
+**The dog food card itself.** Its reason line was already product-led ("Chicken leads the bag, not grain"), so the fault main caught was in the evidence, not the sentence: the
+card carries no proof of what the food is. It needs the named protein and its proportion on a dry-matter basis, whether it is complete for the life stage printed on the bag, the
+nutritional standard it is made to and who formulates it, where it is manufactured, and what is absent given the grain-free claim - with the ten ratings as a footnote and never
+as the reason. If the Farmina does not survive that read against the other food in the branch, it comes off.
