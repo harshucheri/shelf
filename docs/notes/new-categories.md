@@ -47,3 +47,23 @@ Gate: a pen with its tip size printed by the maker, in a stated pack size, with 
   refill or not, and tip size where the maker gives it, with a real sample behind it.
   Reynolds Jiffy (Blue) pack of 50, Rs 369, 4.2 from 6,473 ratings, carded under the new gate with
   the tip size stated as not printed.
+
+### Ball-point branch added, 29 Dec 2026
+
+`ball-points` under `writing-and-paper`. A gel pen and a ball pen are different jobs, and the pen
+aisle is sold on composite listings, which is why the same makers have no honest gel-pen photograph.
+
+- **DOMS Proxima Ball Pen (Blue), jar of 50, Rs 267, 4.2 from 4,335 ratings** on
+  `flipkart.com/doms-proxima-ball-pen-blue/p/itm5878dbf135b59`. Frame is the maker's own jar
+  photograph on white: label prints 50 N, blue ticked as the ink colour, MRP Rs 250 at Rs 5 a pen.
+  No tip size printed. A second DOMS listing of the same jar reads 4.2 from 94 ratings at Rs 261 -
+  the two listings disagree, so the card uses the 4,335 one and claims nothing about the other.
+
+### Classmate Octane: counts that disagree, 29 Dec 2026
+
+Two live listings for the same 25-pack of blue Classmate Octane pens read **21,302 ratings** and
+**7,310 ratings**. A reader comparing them would conclude one is three times more popular. Neither
+is this pen's own count. If a Classmate is ever carded, the card says the two listings disagree and
+neither count is claimed. Held for now on the photograph: every frame on both listings is a
+composed advert, and two of the three show pens the listing does not sell (blue and black in one,
+the neon jar in another).

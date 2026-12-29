@@ -310,6 +310,50 @@
        "checked": "2026-12-29"
       }
      ]
+    },
+    {
+     "slug": "ball-points",
+     "name": "Ball-point pens",
+     "gate": "A ball pen that states its ink colour and its pack size, at a price per pen a drawer can absorb.",
+     "desc": "The pen that always writes, bought by the jar.",
+     "picks": [
+      {
+       "brand": "DOMS",
+       "name": "Proxima ball pen (blue), jar of 50",
+       "price": 267,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 4335,
+       "url": "https://www.flipkart.com/doms-proxima-ball-pen-blue/p/itm5878dbf135b59",
+       "image": "photos/p6/pen-doms-proxima-50.jpg",
+       "images": [
+        "photos/p6/pen-doms-proxima-50.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Ink",
+         "v": "Ball point, blue, as ticked on the jar label"
+        },
+        {
+         "k": "Pack",
+         "v": "50 pens in a jar, printed on the label as 50 N"
+        },
+        {
+         "k": "Price per pen",
+         "v": "Rs 5.3 at Rs 267; the label's own MRP is Rs 5 a pen"
+        },
+        {
+         "k": "Tip",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "4.2 from 4,335 ratings at Rs 267 for the jar of 50, on the Flipkart listing that carries the price, read 29 Dec 2026; the jar's own label prints 50 N, the ink colour as blue and a per-pen MRP of Rs 5.",
+       "what": "Fifty blue ball pens in a jar for Rs 267, about Rs 5 a pen.",
+       "does": "A ball pen is the pen that always writes: no gel to dry out in the tip, no smudging under a hand, and a line that survives being left uncapped for a week. Fifty of them in a jar at five rupees each is the drawer supply for a house, a shop counter or a school - the pen you hand to someone who needs one and never expect back.",
+       "beat": "A five-rupee ball pen writes a thinner, drier line than any gel, needs more pressure, and will not make a signature look like anything. The jar label also prints no tip size, so there is no point width to choose; if the point matters, the gel pens in the branch above are the ones to read.",
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   }
