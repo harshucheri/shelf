@@ -88,18 +88,28 @@
         <div class="rail-cats">${cats}</div>
       </div>`;
     }).join('');
-    rail.innerHTML = `<a class="rail-home" href="#/categories">Shelf</a>${groups}`;
+    rail.innerHTML = `<a class="rail-home" href="#/">Shelf</a>${groups}`;
     rail.querySelectorAll('.rail-group-name').forEach((btn) => btn.addEventListener('click', () => btn.parentElement.classList.toggle('open')));
     const on = rail.querySelector('.rail-cat.on');
     if (on) on.scrollIntoView({ block: 'center' });
   }
 
-  function renderChips(cat) {
+  /* The chips row is the only navigation on a phone, where the rail is hidden.
+     On a category page it lists that group's categories. On a product page it
+     lists the subcategories of the category you are in, so a reader can move
+     between them without going back to the shelf first. */
+  function renderChips(cat, branch) {
     if (!chips) return;
     if (!cat) { chips.innerHTML = ''; chips.hidden = true; return; }
     const g = DATA.groups.find((x) => x.categories.some((c) => c.slug === cat.slug));
     chips.hidden = false;
-    chips.innerHTML = `<div class="chips-in"><a class="chip chip-back" href="#/" aria-label="All categories">← Shelf</a>${g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('')}</div>`;
+    const back = branch
+      ? `<a class="chip chip-back" href="#/c/${esc(cat.slug)}" aria-label="Back to ${esc(cat.name)}">← ${esc(cat.name)}</a>`
+      : `<a class="chip chip-back" href="#/" aria-label="All categories">← Shelf</a>`;
+    const row = branch
+      ? cat.branches.map((b) => `<a class="chip ${b.slug === branch.slug ? 'on' : ''}" href="#/p/${esc(pickSlug(cat, b))}">${esc(b.name)}</a>`).join('')
+      : g.categories.map((c) => `<a class="chip ${c.slug === cat.slug ? 'on' : ''}" href="#/c/${esc(c.slug)}">${esc(c.name)}${isLive(c) ? '<i></i>' : ''}</a>`).join('');
+    chips.innerHTML = `<div class="chips-in">${back}${row}</div>`;
     const on = chips.querySelector('.chip.on');
     if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
   }
@@ -268,7 +278,7 @@
 
     view.innerHTML = `<div class="page fade">
       <header class="cathero">
-        <a class="back" href="#/categories">← All categories</a>
+        <a class="back" href="#/">← The shelf</a>
         <h1>${esc(c.name)}</h1>
         ${(() => { const head = `${answered} of ${c.branches.length} ${c.branches.length === 1 ? 'branch' : 'branches'} answered.`; const rest = (c.blurb || '').replace(/^\s*(?=[^.]*\d[^.]*\bbranches?\b)[^.]*\.\s*/i, '').trim(); return `${rest ? `<p class="cat-blurb">${esc(rest)}</p>` : ''}<p class="cat-blurb">${esc(head)}</p>`; })()}
         <div class="cat-meta"><span>${c.branches.length} branches</span><span>${answered} answered</span>${pickTotal > answered ? `<span>${pickTotal} picks</span>` : ''}<span>${esc(c.group)}</span></div>
@@ -369,7 +379,7 @@
     const b = c.branches.find((x) => x.slug === bs);
     const pl = b ? listPicks(b) : [];
     if (!pl.length) return notFound();
-    renderRail(c); renderChips(c);
+    renderRail(c); renderChips(c, b);
     if (pi === undefined) return branchAll(c, b, pl);
     const idx = Math.max(0, Math.min(pl.length - 1, (parseInt(pi, 10) || 1) - 1));
     const p = pl[idx];
@@ -400,7 +410,7 @@
   }
 
   function notFound() {
-    view.innerHTML = `<div class="page fade"><h1 class="hero-title">Not here</h1><p class="hero-lede">That page does not exist. <a href="#/categories" style="text-decoration:underline">Back to all categories</a>.</p></div>`;
+    view.innerHTML = `<div class="page fade"><h1 class="hero-title">Not here</h1><p class="hero-lede">That page does not exist. <a href="#/" style="text-decoration:underline">Back to the shelf</a>.</p></div>`;
   }
 
   function route() {
