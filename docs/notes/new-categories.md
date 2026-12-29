@@ -420,3 +420,38 @@ yet, and the branch must not pretend otherwise. Two routes left, in this order: 
 Caarabi - whose product record 404s and needs a browser - and Roastery Coffee House are unchecked properly), or the
 branch says plainly that none of the twelve does, with the pick resting on process, varietal and altitude, and says
 which of those it used instead. Grey Soul is the current leader on printed facts, at Rs 399.50 a 100 g.
+
+### Bags and purses, opened 29 Dec 2026 (field research only, nothing carded)
+
+Harsh asked for this by name and put it ahead of the rest. Started on the same bar as every other
+category: establish what the category is for and what decides a good one, then sweep, then card.
+
+The field, from the printed records read so far: **the leather grade the maker prints** (full grain,
+vegetable tanned and unsealed, versus corrected grain or bonded, which is the same word "leather" over a
+split), **the hardware metal** (solid brass against plated), **the stitching and fittings warranty in
+months**, and **the measurements in centimetres**. Where a bag is not leather, the fabric weight and the
+zipper brand are the equivalent printed facts.
+
+What the records print, read 29 Dec 2026 (every store below is Shopify, so `<product url>.json` returns
+the whole record - no browser needed):
+
+- **Craft & Glory Alyssa tote, Rs 10,990:** full-grain pull-up leather from an LWG gold-rated tannery, 100%
+  solid brass hardware, YKK zippers, hand-set copper rivets, 13.5 x 12 x 6 inches with a 13-inch laptop
+  sleeve. Warranty is 24 months and it names what it covers: leather structural failure, hardware (rivets,
+  buckles, eyelets, zippers) and stitching failures. That is the most complete printed record found today.
+- **Carmanyaa Mihira tote, Rs 8,699:** vegetable-tanned full-grain leather, deliberately unsealed so it
+  patinas, solid brass fittings and zipper puller, cotton lining, 40 cm at the top and 30 cm at the base x
+  28 cm high x 15 cm deep, 24 cm handle drop. No warranty printed on the store page read.
+- **Hidesign Moon 04 tote, Rs 9,796.50:** vegetable-tanned leather "tanned with natural seeds and barks",
+  solid brass fitting on the leather tab, fits a 15-inch laptop, back slip pocket. The store page does not
+  print full grain as a grade, and no warranty is printed on the product page or the refund policy read.
+  Hidesign is the oldest leather house of the three, which is why it is on the list at all.
+- **Eleven Theory Daily Dash, Rs 9,990:** not leather, and it is here as the control. 1680D Cordura
+  ballistic nylon, YKK Racquet Coil zippers, 24 litres measured usable, 48 x 32 x 20 cm, 1.28 kg, a
+  suspended laptop sleeve with a one-inch raised false bottom, lifetime warranty that registers itself when
+  the bag is bought. Every fact printed, nothing left to a photograph.
+
+What is still to do before anything is carded: a wider sweep (the premium end of the leather houses sold in
+India, plus the specialist luggage makers), a recorded reason for every reject, the branch structure decided
+from what the sweep finds rather than guessed now, and the count reads on whichever product finally leads.
+Nothing in the app changes until that sweep is written down.
