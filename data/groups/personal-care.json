@@ -98,7 +98,6 @@
      "slug": "purple-toothpaste",
      "name": "Purple toothpaste",
      "gate": "A paste that makes teeth look whiter for a day that matters, without pretending it changes the enamel.",
-     "emptyHead": "Waiting on a clean photograph",
      "picks": [
       {
        "brand": "Colgate",
@@ -471,9 +470,7 @@
        "beat": "Floss does nothing for the back of the last molar or under a bridge, and it takes two hands and a mirror if your contacts are tight; a water flosser reaches further but costs ten times as much and needs a socket. The dispenser is plastic and the lid is the part that breaks. Suits anyone whose dentist has said the word floss; if you have never managed the habit, the floss picks in the same aisle are easier to start with.",
        "checked": "2026-12-29"
       }
-     ],
-     "head": "Nothing worth a card yet",
-     "note": "The ICPA listing gives no readable rating count - Flipkart's product and reviews pages both fail to render the star breakdown - so it cannot be checked against the line and the card is down as of 28 Dec 2026."
+     ]
     },
     {
      "slug": "mouthwash",
