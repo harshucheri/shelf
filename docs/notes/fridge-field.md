@@ -56,3 +56,7 @@ Maker pages reached and the models they list for India:
   from their home pages first, which is the next step.
 
 The field table (`fridge-field.csv`) is not started, because a table with two makers in it invites the same fault as a card built from the first two pages that loaded.
+
+Correction from reading the LG catalogue itself (29 Dec): it carries the full spec line - BEE rating, units a year, capacity split - for **GL-X257AMC3 only**. The other two
+models LG lists on its India range page, GL-X257AMCX and GL-X257ABSX, are not in it, and they must not be given the AMC3's 524 units by assumption. Each needs its own
+figure from the register or its own page, or a line saying the figure was not found.
