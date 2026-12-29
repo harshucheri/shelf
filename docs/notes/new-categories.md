@@ -455,3 +455,23 @@ What is still to do before anything is carded: a wider sweep (the premium end of
 India, plus the specialist luggage makers), a recorded reason for every reject, the branch structure decided
 from what the sweep finds rather than guessed now, and the count reads on whichever product finally leads.
 Nothing in the app changes until that sweep is written down.
+
+Second pass on the bags sweep, same day. What was tried and what it returned, so the next run does not
+repeat the dead ends:
+
+- **Knights & Walker Westminster messenger, Rs 11,200:** full-grain leather stated, top zipper closure,
+  internal zipped pocket, exterior pocket, adjustable strap. No measurements, no leather weight, no hardware
+  metal and no warranty printed in the product record, so it cannot be judged on this field yet. Kept as a
+  candidate, not a pick.
+- **Outback Dublin leather tote:** product record not served (404 on the product JSON). Needs the page read
+  in a browser rather than the record.
+- **Jeengar (Nagaur sling):** store refused the fetch (403). Browser only.
+- **Foal:** product record not served. The store's listing did not resolve either.
+- **Da Milano:** the store's product feed returned empty content to the fetch. Browser only, or its own site
+  search.
+- **Craft & Glory and Carmanyaa and Eleven Theory** remain the three whose records are complete enough to
+  compare (first pass above).
+
+Lesson recorded: the Shopify record trick works on Hidesign, Carmanyaa, Craft & Glory and Eleven Theory and
+fails on the custom-built stores (Outback, Jeengar, Foal, Da Milano). Those four need the cloud browser, so
+the rest of the sweep costs a lease rather than fetches.
