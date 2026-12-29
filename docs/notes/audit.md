@@ -737,3 +737,24 @@ The Saffiano shopper timed out twice.
 
 Two extraction lessons from this pass, both now in shelf-rules.md: the Mokobara card is what a false absence costs, and a
 figure whose units disagree by an order of magnitude ("54 cm (1 inch)") is a parse error, not a fact.
+
+## The two-field variant check, running tally (29 Dec)
+
+Re-run with both labels a Flipkart page uses - the "Size:" block and the "Selected Quantity:" line - because the Plum
+card's link was wrong in a way the size-only check could not see. 147 of the 174 checked so far.
+
+Wrong links found by the second pass, both new:
+- **Farmley Premium Chia Seeds**: the card is the 200 g pack and the link opened on the 400 g at Rs 290. Corrected to the
+  200 g pid, where the price is Rs 139 and 4.4 from 77,234 ratings - and where the listing sets a minimum order quantity
+  of two units, so the card now states the Rs 278 first order. That minimum is the more important find of the two.
+- **Plum 15% vitamin C 20 ml**: link opened on the 10 ml. Corrected earlier in the evening.
+
+Resolved as not a mismatch: **Moov 3 x 50 g**, whose page reads "Selected Pack of: 3" beside "Selected Quantity: 150 g
+Tube" - the pack count and the total quantity, not a single tube.
+
+Still to check: the last 27 of the 174. Flags raised and awaiting a look: the Oral-B iO9 page reads "Pack of 4" against a
+card for one brush, Colgate Strong Teeth reads a 10 ml quantity, Colgate Gentle Enamel reads "1 Units" against a card
+that names a pack, and the Colgate Kids page reads "Pack of 5".
+
+The lesson for the extractor: the label a page uses for the pack is not standard. Size, Selected Quantity, Quantity,
+Capacity, Pack of and Net Quantity all appear, and a check that looks for one of them misses the others.
