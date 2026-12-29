@@ -752,9 +752,16 @@ Wrong links found by the second pass, both new:
 Resolved as not a mismatch: **Moov 3 x 50 g**, whose page reads "Selected Pack of: 3" beside "Selected Quantity: 150 g
 Tube" - the pack count and the total quantity, not a single tube.
 
-Still to check: the last 27 of the 174. Flags raised and awaiting a look: the Oral-B iO9 page reads "Pack of 4" against a
-card for one brush, Colgate Strong Teeth reads a 10 ml quantity, Colgate Gentle Enamel reads "1 Units" against a card
-that names a pack, and the Colgate Kids page reads "Pack of 5".
+All 174 are now checked. The four flags raised in the first run of the second pass all came back clean on a scoped read,
+and all four were artifacts of the check rather than facts about the cards: the Oral-B iO9 "Pack of 4", the Colgate Strong
+Teeth "10 ml", the Colgate Gentle Enamel "1 Units" and the Colgate Kids "Pack of 5" were picked out of recommendation
+strips and offer blocks elsewhere on the page. Read against the product block, each page shows the pack the card names,
+at the card's price: iO9 Rs 10,898, Gentle Enamel Rs 179 with "Pack of 4", Kids Rs 251, Strong Teeth Rs 507.
 
-The lesson for the extractor: the label a page uses for the pack is not standard. Size, Selected Quantity, Quantity,
-Capacity, Pack of and Net Quantity all appear, and a check that looks for one of them misses the others.
+So the second pass ends with two genuine wrong links, Plum and Farmley chia, and nothing else.
+
+The lesson for the extractor, in two parts. The label a page uses for the pack is not standard - Size, Selected Quantity,
+Quantity, Capacity, Pack of and Net Quantity all appear, and a check that looks for one of them misses the others. And the
+label must be read inside the product block, not anywhere in the body text: searching the whole page found "Pack of 4",
+"10 ml" and "1 Units" in recommendation strips and offer blocks, and all four of those flags were false. A check that
+cannot say which part of the page it read is not a check.
