@@ -429,8 +429,50 @@
      "slug": "android",
      "name": "Android",
      "gate": "",
-     "emptyHead": "Waiting on a clean frame of the Tab A9+, 4/64 in silver",
-     "empty": "The Wi-Fi tablet worth a card here is the Galaxy Tab A9+, 4 GB / 64 GB in Mystic Silver: 4.5 from 42,203 owners at Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing that carries the price. It is the one to buy for films, video calls and reading, and it costs Rs 12,818 less than the iPad in that branch. The card is not up for one reason only: there is no clean photograph of the silver body we can reach. Flipkart's only image is a marketing composite with a 5G badge over a Wi-Fi listing, Croma stocks the exact SKU but serves no image to a fetch, and Samsung's own gallery for the silver 64 GB model is built in JavaScript and needs a browser to read. Waiting on a clean photograph, nothing else. The maker-image route was tried on Samsung and does not work: both the product page and the buy page return a JavaScript shell with no image URLs in the markup, so the hold on a clean frame for the Tab A9+ stands, and it now has a reason recorded rather than an assumption. Samsung's own product page and buy page were both read today and each returns a JavaScript shell with no image URLs in the markup, so the maker route is closed here as well and the frame has to come from a browser session or a retailer that serves a full-size image."
+     "picks": [
+      {
+       "brand": "Samsung",
+       "name": "Galaxy Tab A9+, 4 GB / 64 GB, Wi-Fi",
+       "price": 15950,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 42203,
+       "countLabel": "listing",
+       "ratingsNote": "4.5 from 42,203 ratings on the Flipkart listing, read 29 Dec 2026.",
+       "url": "https://www.flipkart.com/samsung-galaxy-tab-a9-4-gb-ram-64-rom-11-0-inch-wi-fi-only-tablet-silver/p/itm864897d1cd2d6",
+       "specs": [
+        {
+         "k": "Screen",
+         "v": "11.0 in (27.8 cm), up to 90 Hz"
+        },
+        {
+         "k": "Chip",
+         "v": "Qualcomm SM6375 (Snapdragon 695)"
+        },
+        {
+         "k": "Memory",
+         "v": "4 GB RAM, 64 GB storage, microSD to 1 TB"
+        },
+        {
+         "k": "Battery",
+         "v": "7,040 mAh"
+        },
+        {
+         "k": "Speakers",
+         "v": "Four, 1.2 W, Dolby Atmos"
+        }
+       ],
+       "proof": "Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing for the silver Wi-Fi 4 GB / 64 GB, 4.5 from 42,203 ratings, read 29 Dec 2026. The page also shows Rs 14,950 once a bank offer is applied, which is not the listed price and is not what this card carries.",
+       "what": "An Android tablet: an 11.0-inch screen at up to 90 Hz, a Qualcomm SM6375 (Snapdragon 695), 4 GB of memory, 64 GB of storage that takes a microSD card to 1 TB, four speakers with Dolby Atmos and a 7,040 mAh battery. Wi-Fi only, with no SIM slot, in Mystic Silver.",
+       "does": "Films, video calls and reading, with up to three apps on screen at once. The card slot is what makes 64 GB workable: photos, video and music can live on the card, apps cannot, so the storage figure that matters for apps stays 64 GB.",
+       "beat": "It is the one to buy here against the iPad above at Rs 12,818 more, and the case for it is the screen and the card slot rather than the chip. What it is not: an OLED or a laminated panel, so the blacks are grey next to a good phone and the screen sits a little further under the glass; 4 GB of memory, which is enough for the three-app split and not enough for heavy editing; no stylus in the box and no support for Samsung's S Pen on this model; and a mid-range chip that is fine for video and browsing and slow for games at high settings. Two traps on the listing: the same page sells 5G variants whose photos carry a 5G badge, so the frame and the badge are not this Wi-Fi tablet, and the buy price drops by Rs 1,000 with a bank offer that not every card gets.",
+       "checked": "2026-12-29",
+       "evidenceNote": "Facts from two sources, both read 29 Dec 2026. Samsung's own page for SM-X210NZSAINU gives the 11.0-inch screen at up to 90 Hz, the 4 GB memory and 64 GB storage, the microSD slot to 1 TB, four 1.2 W speakers with Dolby Atmos, the three-app multi-window and the 7,040 mAh battery. The Flipkart listing gives the price, Rs 15,950 against an MRP of Rs 22,999, the rating of 4.5 from 42,203 ratings, and the chip name, Qualcomm SM6375. The card carries no photograph, and the reason is on the card: Flipkart's frames for this listing are composites carrying a 5G badge, and Samsung's own gallery for the silver 64 GB model serves the graphite frame instead of the silver one, so the only images reachable are of a different body. A photograph of another colour or another variant standing in for this one would be worse than none.",
+       "images": [],
+       "image": "",
+       "why": "An 11-inch 90 Hz screen for films and calls at Rs 15,950, with a card slot that lifts 64 GB to 1 TB."
+      }
+     ]
     },
     {
      "slug": "with-keyboard",

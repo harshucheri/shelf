@@ -456,3 +456,30 @@ to rewrite, whatever the cards under it say.
 
 Where the strongest thing sold is not on the shelf, that is its own finding, kept on a separate list: the shelf is
 missing a product, which is a different fault from a wrong pick.
+
+## A photo gap never blocks a card (29 Dec)
+
+A card that states the facts on a plain tile is worth more to a reader than a note saying we are waiting for a photograph,
+because the note gives him nothing to buy and hides the recommendation entirely. A missing photograph is now a fact
+recorded on the card - the page prints one plain line saying no clean frame of this exact product exists - and never a
+reason the card does not exist. Only a missing price or a missing composition can hold a card back, because those are the
+two things a reader cannot look up for himself in the shop.
+
+The corollary is strict: a photograph of a different colour, a different variant or a different SKU standing in for the
+product is worse than no photograph. Flipkart's composite with a 5G badge over a Wi-Fi listing, and Samsung's gallery
+serving the graphite frame for the silver model, are both that error.
+
+## Declaring a category's parameters before searching it (29 Dec)
+
+The owner's instruction: research every product to the best possible standard, and replace any pick where something better
+is found. "Better" is not open-ended, so each category declares its parameter set before the search - five to eight facts a
+buyer would actually judge that product on, specific to the category - and that list is written into this file before any
+candidate is compared. A category that cannot be reduced to five to eight parameters says what it reduces to instead.
+
+The replacement rule: a challenger replaces the incumbent when it wins on a majority of those parameters and does not lose
+on any of the ones the owner has said he cares about - price fairness for what the thing is, safety, and how long it lasts.
+Losing on one of those means it does not replace, however well it does elsewhere. This is what stops the sweep becoming a
+hunt for the most expensive thing in the category.
+
+Where the incumbent stays and a challenger is better on a minority of parameters, that is not a replacement, but the card
+carries it as the stronger or better-value alternative in one line.

@@ -17,6 +17,12 @@ Four failures, each one a card that tells a reader something its evidence does n
      a number the proof disowns. Found on both SleepyCat topper cards, 29 Dec.
   4. no read date in the proof - a proof line that does not say when it was read
      cannot go stale visibly.
+
+A card with no photograph is not a failure. Since 29 Dec 2026 a photo gap is a fact
+recorded on the card - the page prints one plain line saying no clean frame exists -
+and never a reason the card does not exist. Only a missing price or a missing
+composition can hold a card back. Photo-less cards are listed at the end so the
+number stays visible.
 """
 import json, glob, os, re, sys
 
@@ -36,16 +42,20 @@ for f in sorted(glob.glob('data/groups/*.json')):
                 rows.append((f, c['slug'], b['slug'], p))
 
 fails = []
+photo_less = []
 for f, cslug, bslug, p in rows:
     where = '%s %s/%s %s' % (f.split('/')[-1], cslug, bslug, (p.get('name') or '')[:40])
     proof = p.get('proof') or ''
     if not p.get('url'):
         fails.append((where, 'no url'))
-    img = p.get('image') or ''
-    if not img:
-        fails.append((where, 'no image'))
-    elif not os.path.exists(img):
-        fails.append((where, 'image file missing: %s' % img))
+    imgs = list(p.get('images') or [])
+    if p.get('image') and p['image'] not in imgs:
+        imgs.append(p['image'])
+    if not imgs:
+        photo_less.append(where)
+    for one in imgs:
+        if not os.path.exists(one):
+            fails.append((where, 'image file missing: %s' % one))
     if not proof:
         fails.append((where, 'no proof line'))
         continue
@@ -77,5 +87,9 @@ for f in sorted(set(r[0] for r in rows)):
 
 for w, why in fails:
     print('FAIL %-95s %s' % (w, why))
-print('\n%d cards, %d failures' % (len(rows), len(fails)))
+if photo_less:
+    print('\nNo photograph (allowed, the card says so on the page): %d' % len(photo_less))
+    for w in photo_less:
+        print('  photo-less  %s' % w)
+print('\n%d cards, %d failures, %d photo-less' % (len(rows), len(fails), len(photo_less)))
 sys.exit(1 if fails else 0)
