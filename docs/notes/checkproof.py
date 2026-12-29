@@ -60,6 +60,10 @@ for f, cslug, bslug, p in rows:
         fails.append((where, 'rating claimed but the proof says no count is claimed'))
     if not DATE.search(proof):
         fails.append((where, 'no read date in the proof'))
+    # The card face holds three lines at phone width; a longer reason ends in an
+    # ellipsis, which is the defect a reader notices first.
+    if len(p.get('why') or '') > 150:
+        fails.append((where, 'reason is %d characters and will truncate at three lines' % len(p['why'])))
 
 for w, why in fails:
     print('FAIL %-95s %s' % (w, why))
