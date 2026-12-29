@@ -582,3 +582,20 @@ full-grain bags already carded at a third of the price. The brand is not the rea
 
 Worth carrying forward: for a fashion house, the maker's page often prints composition percentages rather than a
 grade word. Read the percentages before believing the word "leather" anywhere on the page.
+
+### Purse field, third browser pass 29 Dec 2026 (Longchamp carded, two more judged)
+
+- **Longchamp Le Pliage Xtra S, Rs 71,000 (longchamp.com/in, reference L1512987P55), carded.** Cowhide leather,
+  25 cm at the base x 23 cm high x 16 cm wide, zip and snap closure, detachable adjustable strap, recycled jacquard
+  lining, available in India, 30-day returns. It prints no leather grade, names its hardware only as "dark silver
+  colour" and prints no warranty term, so it answers fewer of the four facts than anything above it and sits last.
+- **Charles & Keith (charleskeith.in), unjudgeable.** The product page for the Ivette Woven Shoulder Bag prints a
+  price (Rs 10,999 on the page read) and "Product Details & Care Instructions" as an accordion, and no material,
+  measurement or hardware anywhere in the text - the accordion did not open to any specification content either.
+  A bag whose page will not say what it is made of or how big it is cannot be judged on this field.
+- **Esbeda, partial.** Its product pages print a 6-month warranty, which no other mid-market house here does, and no
+  material and no measurements in the page text or in any specification table in the DOM. Warranty yes, leather and
+  size no, so it stays unjudgeable on the two facts that decide grade and fit.
+
+The branch now reads Coach (3 of 4), Hidesign (2), Da Milano (2), Longchamp (1). Four houses examined and not carded
+so far: Charles & Keith, Esbeda, Michael Kors (bonded leather), Kate Spade (unreachable).

@@ -1067,6 +1067,50 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product details and refund policy, read 29 Dec 2026.",
        "why": "Saffiano leather measured at 32.5 x 11.5 x 25 cm with a zip top, and Da Milano prints no hardware metal and no warranty."
+      },
+      {
+       "brand": "Longchamp",
+       "name": "Le Pliage Xtra S handbag, cowhide leather",
+       "price": 71000,
+       "store": "Longchamp India",
+       "url": "https://www.longchamp.com/in/en/products/handbag-s-L1512987P55.html",
+       "image": "photos/p14/purse-longchamp-lepliage-1.jpg",
+       "images": [
+        "photos/p14/purse-longchamp-lepliage-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Leather",
+         "v": "Cowhide leather, grade not named"
+        },
+        {
+         "k": "Size",
+         "v": "25 cm at the base x 23 cm high x 16 cm deep"
+        },
+        {
+         "k": "Hardware",
+         "v": "Named only as dark silver colour, metal not stated"
+        },
+        {
+         "k": "Lining",
+         "v": "Recycled jacquard, polyamide and polyester"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip and snap, detachable adjustable strap"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Read on Longchamp's own Indian store, longchamp.com/in, on 29 Dec 2026: Rs 71,000, reference L1512987P55, cowhide leather, 25 cm at the base x 23 cm high x 16 cm wide, dark silver colour metallic hardware, recycled jacquard lining in polyamide and polyester, zip and snap closure, detachable adjustable strap, one zipped and one flat pocket inside, available, 30-day returns. The page prints no leather grade, no metal for its hardware and no warranty term - its care section gives advice rather than cover. It prints no buyer rating or count.",
+       "what": "A small cowhide leather handbag with its measurements printed and a zip-and-snap closure.",
+       "does": "It prints its size in centimetres and what the lining is made of, and leaves the hide unnamed beyond cowhide.",
+       "beat": "It answers fewer of the four facts than any bag above it: no grade, no metal and no warranty, where Coach prints its size and fit and Hidesign prints its metal.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
+       "why": "Cowhide leather measured at 25 x 23 x 16 cm with a zip and snap closure, and the metal named only by its colour."
       }
      ]
     }
