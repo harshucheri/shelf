@@ -606,7 +606,7 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": "Mesh named for the back, a gas lift, the three dimensions printed, and a warranty term.",
+     "gate": "Seat height range, back height, gas-lift class and a warranty term printed by the maker.",
      "picks": [
       {
        "brand": "Damro",
@@ -639,10 +639,10 @@
        "proof": "Read on Damro's own store on 29 Dec 2026: Rs 15,720 against a printed MRP of Rs 17,000 for the Velfire mid back chair, PU foam, castors, nylon base, gas lifter, chair arms and chair control, mesh for both the backrest and the seat, 71 cm wide by 71 cm deep by 105 cm high, 24-month warranty. The page prints no weight limit and no buyer review.",
        "what": "A mid back office chair with mesh on the seat as well as the back, on a gas lift and castors.",
        "does": "Mesh under the seat as well as behind it lets air through both, which is the point of a mesh chair in a warm room.",
-       "beat": "Damro's Quartz and Jazz put mesh on the back only, with a fabric seat, so they are half a mesh chair.",
+       "beat": "Damro's Quartz next to it prints the same three dimensions and only a mesh back, where this one is mesh on the seat too.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
-       "why": "Mesh seat and back, gas lift and adjustable arms, 71 x 71 x 105 cm printed, 24 months of warranty."
+       "why": "Mesh on the seat and back, 71 x 71 x 105 cm printed, 24 months warranty; no separate seat or back height is printed."
       },
       {
        "brand": "Damro",
@@ -678,7 +678,33 @@
        "beat": "It does the other job in this branch: mesh behind you for air, but a padded fabric seat under you rather than mesh, and it stands 1 cm taller at 106 cm.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification and warranty, read 29 Dec 2026.",
-       "why": "Mesh back, gas lift and arms, 71 x 71 x 106 cm printed, with 24 months of warranty."
+       "why": "A mesh back with a fabric seat, 71 x 71 x 106 cm, and 24 months of warranty; no separate seat height, back height or gas-lift class is printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Green Soul Zodiac Superb, Rs 11,990",
+       "why": "prints all four facts and the longest cover in the field - seat height 40 to 50 cm, 71 cm backrest, Class 4 gas lift, 5 years warranty, 125 kg - but its store served no usable product photograph, only transparent banners that flatten onto white, and every marketplace frame for the same model carried a shop badge. The facts were the best read and the photographs were the only thing against it."
+      },
+      {
+       "name": "The Sleep Company Ultron, Rs 37,999",
+       "why": "Class IV Samhongsa gas lift, seat height 44.4 to 53.3 cm and 3 years warranty printed, but no back height figure, and the rest of the page is a footrest and recline pitch."
+      },
+      {
+       "name": "Featherlite Astro, Rs 4,990",
+       "why": "seat height 435 to 535 mm and a 520 mm backrest printed, but no gas-lift class and no warranty term anywhere on the page."
+      },
+      {
+       "name": "Godrej Interio Motion, Rs 15,090",
+       "why": "a 1-year warranty and a mesh back, and the page prints no seat height, back height or gas-lift class at all."
+      },
+      {
+       "name": "Nilkamal ergonomic mesh chairs",
+       "why": "the newer listings print a spec block without seat or back height, and the older ones print nothing - the same split as its furniture."
+      },
+      {
+       "name": "Wakefit Gravita high back",
+       "why": "the listing title names a Class 4 gas lift but the product page would not serve, so no seat height, back height or warranty term could be read."
       }
      ]
     },
