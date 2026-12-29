@@ -85,3 +85,19 @@ Nothing in this pass is a candidate yet - a model string without its capacity sp
 
 The lesson for the rest of the field: a price needs a retailer page that prints it without a pincode, or the pincode set first. Croma will not show one until then, and
 Smartprix is a lead in either direction - it was right about the LG and unverified about the Samsung.
+
+## The field table so far (30 Dec, 00:50)
+
+| Model | Maker | Capacity | Star | Units/yr | Street price | Finish | Source of price |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GL-X257AMC3 | LG | 630 L (416/214) | 3 | 524 | Rs 1,90,990 | Matte black, plain | Vijay Sales, browser |
+| RS76CG8003S9HL | Samsung | 653 L (409/244) | 3 | not found | unverified (lead Rs 80,990) | Refined inox | Croma shows no price without a pincode |
+| R-W720FPND1X | Hitachi | 638 L | not read | not read | Rs 1,52,900 | Glass black | Reliance Digital, fetch |
+| KAN92VI35I | Bosch | not read ("American side by side") | not read | not read | Rs 1,29,420 | not read | Bosch's own product page |
+
+Still to read before any pick: Bosch's capacity, star and units; Hitachi's star, units and freezer split; Samsung's units and a real price; Siemens, Haier, Panasonic, Sharp,
+Mitsubishi either a range page or a recorded line saying the maker does not sell this kind in India.
+
+**The shape of the field is already visible:** the LG is the dearest at Rs 1,90,990 and the only one with a maker-printed running cost; the Bosch is the cheapest at
+Rs 1,29,420 on its own maker page; the Hitachi sits between at Rs 1,52,900. Price alone decides nothing here - the LG has to earn a Rs 60,000 gap on running cost, build and
+finish, and the Bosch has to be shown to be weaker on something other than price before it loses.
