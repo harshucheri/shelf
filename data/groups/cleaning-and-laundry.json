@@ -92,7 +92,7 @@
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same V8 Absolute at 4.5 from 22 ratings, too thin to judge, so the Amazon count is the one used. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
        "image": "photos/p4/vac-cordless-dyson-v8.jpg",
        "ratingsNote": "on Amazon",
-       "why": "The soft roller lifts dust off tile and marble instead of flicking it about, and the bin empties with a trigger. Battery is the limit: about 25 minutes."
+       "why": "The soft roller lifts dust off tile instead of flicking it about, and the bin empties with a trigger. Battery is the limit: about 25 minutes."
       },
       {
        "brand": "AGARO",
@@ -185,7 +185,7 @@
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
        "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
        "ratingsNote": "on Amazon",
-       "why": "Takes the dirty water away instead of pushing it around, so the floor is dry in a minute and no grey film is left. Two tanks keep clean and dirty apart."
+       "why": "Takes the dirty water away instead of pushing it around, so the floor is dry in a minute and no grey film is left."
       }
      ]
     },
