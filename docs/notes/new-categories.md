@@ -475,3 +475,55 @@ repeat the dead ends:
 Lesson recorded: the Shopify record trick works on Hidesign, Carmanyaa, Craft & Glory and Eleven Theory and
 fails on the custom-built stores (Outback, Jeengar, Foal, Da Milano). Those four need the cloud browser, so
 the rest of the sweep costs a lease rather than fetches.
+
+### Bags and purses, sweep closed 29 Dec 2026 (structure proposed, still nothing carded)
+
+Browser pass over the four stores whose records would not serve, plus Da Milano's real domain. One
+finding first: **damilano.in is a GoDaddy parked lander.** Da Milano's store is damilano.com. A sweep that
+started from the old domain would have concluded the house had no printed specs.
+
+Nine records now read. Printed facts only, and the gaps named rather than filled:
+
+| Bag | Price | Leather / fabric | Hardware | Size and weight | Warranty |
+|---|---|---|---|---|---|
+| Craft & Glory Alyssa tote | Rs 10,990 | full-grain pull-up, LWG gold tannery | 100% solid brass, YKK, copper rivets | 13.5 x 12 x 6 in, 13-inch laptop | 24 months, names stitching and hardware |
+| Outback Dublin tote | Rs 11,999 | full-grain leather, organic cotton lining | solid metal, YKK zips | 21 L, 41 x 34 x 15 cm, 0.78 kg, 13-inch laptop | 1 year |
+| Carmanyaa Mihira tote | Rs 8,699 | vegetable-tanned full grain | solid brass | 40/30 x 28 x 15 cm, 24 cm drop | not printed |
+| Hidesign Moon 04 | Rs 9,796.50 | vegetable-tanned, grade word absent | solid brass fitting | 15-inch laptop | not printed |
+| Da Milano Saffiano shopper | Rs 21,999 | saffiano (a textured finish, grade not printed) | not printed | 32.5 x 11.5 x 25 cm | not printed, exchange only |
+| Da Milano Noir shopper L | Rs 25,999 | croco-textured leather | not printed | not printed, 15-inch laptop compartment | not printed |
+| Knights & Walker Westminster messenger | Rs 11,200 | full-grain stated | not printed | not printed | not printed |
+| Jeengar Nagaur sling | Rs 1,785 (Rs 1,695 online) | certified real leather, natural grain, babul-bark tanned, Ajrakh cotton lining | not printed | 18 x 13 x 6 cm, about 175 g | 1 year |
+| Foal Mercury duffel | Rs 13,950 | not printed | not printed | 23 x 47 x 27 cm | not printed |
+| Foal Dale | Rs 8,950, sold at Rs 3,000 | Napa (a finish, not a grade) | not printed | 28 x 30 x 8 cm | not printed |
+
+Rejects, with the reason each lost on this field:
+
+- **Da Milano, both shoppers:** unjudgeable, not beaten. The house prints measurements and a leather name
+  but no hardware metal and no warranty term. A Rs 25,999 bag that will not say what its fittings are made
+  of does not get a card on the strength of its photographs.
+- **Knights & Walker Westminster:** unjudgeable. Full grain is stated; nothing else is.
+- **Foal Mercury and Dale:** incomplete. Napa is a finish and no grade is printed, no hardware metal, no
+  warranty term; the site's own Warranty page was not read, so this is "not printed in the record", not
+  "refused".
+- **Hidesign Moon 04:** behind, not out. It names the tanning and the brass but never says full grain and
+  prints no warranty, so it cannot beat Craft & Glory on the facts that decide.
+- **Jeengar Nagaur sling:** complete record, but it is a phone sling, a different job from a tote. It leads
+  the compact branch if that branch is made.
+
+Structure the sweep supports, three branches:
+
+1. **Everyday tote** - a bag that takes a 13 to 15 inch laptop and a working day, carried by hand or on the
+   shoulder. Gate: full-grain leather (or a stated technical fabric), the hardware metal named, litres or
+   centimetres printed with the weight, and a warranty term that covers stitching and fittings. Leader on
+   those facts is Craft & Glory Alyssa, the only bag found whose warranty names stitching and hardware;
+   Outback Dublin is second with a stronger measured record and a weaker warranty.
+2. **Work backpack** - the technical side of the same job, decided on fabric weight, zipper brand, measured
+   litres and a lifetime warranty. Eleven Theory Daily Dash is the complete record: 1680D Cordura, YKK,
+   24 L measured, 48 x 32 x 20 cm, 1.28 kg, lifetime warranty that registers itself.
+3. **Compact carry** - phone, cards, keys. Jeengar Nagaur is the only complete record at 175 g and Rs 1,785.
+
+Purses are not a branch yet, and the reason is evidence rather than taste: the two premium purse houses
+sold in India print measurements but not the hardware metal or a warranty, so nothing in that field can be
+carded under the rule that a bag is judged on printed facts. What would change it is one purse page that
+prints its fittings and a warranty term.
