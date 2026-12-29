@@ -271,3 +271,14 @@ catch before we do.
 A maker's advice is not a printed interval. Xiaomi advises a filter change every six to twelve months and prints
 no interval, so its card carries Rs 2,999 a filter and the advice, and no per-year figure. Where the interval is
 missing, the card says the interval is not published rather than deriving one.
+
+## A patch is verified by reading the cards, not the shape (29 Dec, parent)
+
+Another lane's patch usually carries whole card bodies rather than diffs, so an apply can silently put back text that
+was fixed here an hour earlier - twice on 29 Dec it restored a duplicated noise row, an "Air moved" row that repeated
+the CADR, and a derived Rs 100-a-month running cost that had already come off. Structural checks pass either way.
+
+So after every patch application, before reporting: run `tmp/checkproof.py`, `docs/notes/shelf-sweep.py`,
+`docs/notes/blurb-sweep.py` and `docs/notes/rate-sweep.py`, then render the affected category pages and read them.
+Re-apply whatever the patch undid, and say in the report that the patch carried older card bodies - that tells the
+parent the source is sending whole cards and which fields are at risk on the next one.
