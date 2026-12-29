@@ -825,7 +825,7 @@
     {
      "slug": "whole-bean",
      "name": "Whole bean coffee",
-     "gate": "A single estate or single lot, sold as beans, with the roast named on the bag.",
+     "gate": "A single estate or single lot, sold as beans, with the freshness stated in whatever form the roaster prints it - a roast date, a roast-to-order statement, or a dispatch window - and the process named.",
      "picks": [
       {
        "brand": "Blue Tokai",
@@ -956,48 +956,8 @@
     {
      "slug": "ground-coffee",
      "name": "Ground coffee",
-     "gate": "Ground to the method you brew with, at a setting the roaster names.",
+     "gate": "Ground to the method you brew with, at a setting the roaster names, with the freshness stated in whatever form the roaster prints it.",
      "picks": [
-      {
-       "brand": "Araku",
-       "name": "Signature, medium roast, ground to your method, 250 g",
-       "price": 670,
-       "store": "Araku",
-       "rating": 4.0,
-       "ratings": 231,
-       "url": "https://www.arakucoffee.in/products/signature",
-       "image": "photos/p9/coffee-araku-signature.jpg",
-       "images": [
-        "photos/p9/coffee-araku-signature.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Roast",
-         "v": "Medium"
-        },
-        {
-         "k": "Process",
-         "v": "Washed and natural blend"
-        },
-        {
-         "k": "Region",
-         "v": "Araku valley, Andhra Pradesh"
-        },
-        {
-         "k": "Format",
-         "v": "Ground to five settings, 250 g to 1 kg"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 670 for 250 g in a pouch, Rs 760 in a tin"
-        }
-       ],
-       "proof": "4.0 from 231 ratings on the Amazon listing for the 250 g whole-bean pack; roast, blend and grind options read on Araku's own product page",
-       "what": "Araku's house blend, part washed and part natural, roasted medium and sold ground to five settings, from very fine for South Indian filter to coarse for a French press. This is the branch for anyone without a grinder.",
-       "does": "Its flavour opens with chocolate, green pepper and cherry, then a fine-tea aroma in the finish, which is a more interesting cup than any supermarket ground coffee at the price. Buying it pre-ground is the compromise: it stales faster than beans, so buy the 250 g and finish it in a month.",
-       "beat": "The 4.0 is the honest number, and the complaints are about bitterness when it is brewed too strong or in a machine set for a milder coffee; ground fine and used in a filter it is fine. Suits a filter or French press drinker who wants one bag that tastes of somewhere. If you own a grinder, the whole-bean Attikan above is the better buy.",
-       "checked": "2026-12-28"
-      },
       {
        "brand": "Third Wave",
        "name": "Speciality Single Origin, Chikmagalur, ground or whole bean, 250 g",
@@ -1041,6 +1001,46 @@
        "does": "Brighter and more citric than the Attikan, with the sweetness that Chikmagalur beans are known for. It is the pick if you already know you like a lighter roast, or if you drink your coffee black and want to taste the fruit instead of the roast.",
        "beat": "Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
        "checked": "2026-12-29"
+      },
+      {
+       "brand": "Araku",
+       "name": "Signature, medium roast, ground to your method, 250 g",
+       "price": 670,
+       "store": "Araku",
+       "rating": 4.0,
+       "ratings": 231,
+       "url": "https://www.arakucoffee.in/products/signature",
+       "image": "photos/p9/coffee-araku-signature.jpg",
+       "images": [
+        "photos/p9/coffee-araku-signature.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Roast",
+         "v": "Medium"
+        },
+        {
+         "k": "Process",
+         "v": "Washed and natural blend"
+        },
+        {
+         "k": "Region",
+         "v": "Araku valley, Andhra Pradesh"
+        },
+        {
+         "k": "Format",
+         "v": "Ground to five settings, 250 g to 1 kg"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 670 for 250 g in a pouch, Rs 760 in a tin"
+        }
+       ],
+       "proof": "4.0 from 231 ratings on the Amazon listing for the 250 g whole-bean pack; roast, blend and grind options read on Araku's own product page",
+       "what": "Araku's house blend, part washed and part natural, roasted medium and sold ground to five settings, from very fine for South Indian filter to coarse for a French press. This is the branch for anyone without a grinder.",
+       "does": "Its flavour opens with chocolate, green pepper and cherry, then a fine-tea aroma in the finish, which is a more interesting cup than any supermarket ground coffee at the price. Buying it pre-ground is the compromise: it stales faster than beans, so buy the 250 g and finish it in a month.",
+       "beat": "The 4.0 is the honest number, and the complaints are about bitterness when it is brewed too strong or in a machine set for a milder coffee; ground fine and used in a filter it is fine. Suits a filter or French press drinker who wants one bag that tastes of somewhere. If you own a grinder, the whole-bean Attikan above is the better buy.",
+       "checked": "2026-12-28"
       }
      ]
     },
