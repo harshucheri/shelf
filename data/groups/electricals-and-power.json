@@ -5,7 +5,7 @@
    "slug": "extension-boards",
    "name": "Extension boards",
    "kind": "mainstream",
-   "gate": "A board that takes the load you plug in, with a switch that actually cuts power.",
+   "gate": "The deciding fact is the printed current rating in amps with the total load in watts, and a switch that cuts every socket: a board that prints neither is a plastic strip with sockets in it.",
    "branches": [
     {
      "slug": "with-surge-protection",
@@ -214,7 +214,7 @@
    "slug": "stabilisers-and-inverters",
    "name": "Stabilisers and inverters",
    "kind": "mainstream",
-   "gate": "Enough load for what you run, holding voltage through an Indian supply.",
+   "gate": "The deciding fact is the printed capacity in VA or watts with the input voltage window it holds, because a stabiliser is bought for the range of supply it corrects, not for its box.",
    "branches": [
     {
      "slug": "for-ac",
@@ -418,7 +418,7 @@
    "slug": "switches-and-wiring",
    "name": "Switches and wiring",
    "kind": "mainstream",
-   "gate": "Copper that carries the current, rated for the circuit.",
+   "gate": "The deciding fact is the printed conductor size in square millimetres with the current rating, since copper that is thinner than the circuit needs is the failure that starts fires.",
    "branches": [
     {
      "slug": "modular-switches",
@@ -455,9 +455,9 @@
        "name": "Magnus 6 A one-way switch module, grey",
        "price": 53,
        "store": "havells.com",
-       "url": "https://havells.com/switches/modular-range/magnus-modular-range/magnus-6-a-one-way-switch-grey-acgspxg061.html",
+       "url": "https://havells.com/magnus-6-a-one-way-switch-grey-acgspxg061.html",
        "image": "photos/p3/switch-havells-magnus-6a.jpg",
-       "proof": "Rs 53 (MRP Rs 85) read on Havells' own store for the Magnus 6 A one-way switch in grey on 29 Dec 2026, in stock; the 6 A input rating, the 1-module width, the flame-retardant polycarbonate body, the silver alloy contacts and the 1-year warranty are printed in that page's technical specifications. No rating is claimed - the page says there are no reviews yet",
+       "proof": "Rs 53 (MRP Rs 85) read on Havells' own store for the Magnus 6 A one-way switch in grey on 29 Dec 2026, in stock; the 6 A input rating, the 1-module width, the flame-retardant polycarbonate body, the silver alloy contacts and the 1-year warranty are printed in that page's technical specifications. No rating is claimed - the page says there are no reviews yet. The URL the card carried before this audit returned not-found on Havells' own site on 29 Dec 2026; this one resolves and shows the same Rs 53 against an MRP of Rs 85, in stock, with the silver alloy contacts and flame-retardant construction in its key features.",
        "what": "One 6 A one-way switch module, 1 module wide, in grey polycarbonate, for the light circuits in a house. It clips into a Havells Magnus plate that is bought separately.",
        "does": "The rating is the thing: 6 A is a lighting circuit, and putting a 6 A module on a socket circuit is how a switch gets warm and dies young. Silver alloy contacts are stated, which is the difference between a switch that still clicks cleanly after ten years and one that arcs and blackens; flame-retardant polycarbonate is the body, which matters more in a wall than it sounds. And it is Havells' own Magnus range, so the plates are on every hardware shelf in the country and will still be in five years - the part of a modular switch nobody thinks about until a plate cracks and the range has been discontinued.",
        "beat": "Where it loses: Rs 53 is the module alone and the plate, the frame and the labour are all separate, so a room's worth of switches is a project rather than a purchase. There is no review record at all - Havells' own page says none yet - so nothing here is tested by owners, and this card rests entirely on the printed rating and the range staying in production. For a socket circuit you want the 16 A version of the same module, which is a different part.",
@@ -525,7 +525,7 @@
    "slug": "batteries",
    "name": "Batteries",
    "kind": "mainstream",
-   "gate": "Capacity that holds after a year, from a brand that rates it honestly.",
+   "gate": "The deciding fact is the printed capacity in mAh with the chemistry and the cycle claim, because a battery card without a capacity is a card about a colour.",
    "branches": [
     {
      "slug": "aa-and-aaa",
