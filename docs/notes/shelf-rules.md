@@ -241,3 +241,33 @@ authenticity certificates at `nykaa.com/authenticity-nykaa-guarantee`, naming th
 that list is a brand whose authenticity rests on the retailer's word alone, so the test is checkable by a reader and
 belongs on the branch, not only in a note. Tom Ford is absent from the list, which is why its discovery set is not
 carded. A retailer promising authenticity is not a house authorisation.
+
+## Every rupee rate must say which of three things it is (29 Dec, parent, from the derived-figure sweep)
+
+A figure like "about Rs 4,300 a year" is only honest if a reader can trace it to something the maker prints.
+The sweep on 29 Dec found 66 of them across 50 card fields and 33 were a habit the card had assumed and then
+turned into money, which nobody had decided to do. So a card that states a rate names which of the three it is:
+
+1. **Printed dose.** The maker prints the dose or the interval, so arithmetic on it is allowed and the card names
+   the input. Vim's directions print one teaspoon, about 5 ml, against a 3 litre pouch, which is Rs 0.73 a wash.
+   Surf Excel's own guide prints one cap, about 60 g, so washes per pack is pack weight over printed dose, Rs 15
+   a wash for the litre and Rs 9 for the five-kilo pouch. Finish prints one tablet per load, Rs 28 a tablet.
+   Philips prints a three-month interval for its brush heads, so Rs 4,880 a year stands. Urban Company prints
+   Rs 5,500 every two years for the Native purifier's service, so Rs 2,750 a year stands.
+2. **Printed pack size.** Price over a printed pack size needs no assumption about use and is always allowed:
+   Rs 90 and Rs 183 per 100 ml, Rs 178 and Rs 1,780 a litre, Rs 9 a diaper from an 86-pack, Rs 34 a pair. Coffee
+   sits here too, at Rs 280, Rs 220, Rs 358 and Rs 591 per 100 g, because a per-cup figure rests on grams a cup
+   that no roaster prints.
+3. **Assumed habit.** The rate is the card's own: a spoon a day, a handful a day, twice a day, one load a day,
+   five touch-ups, ten nappies a day, three drops nightly. Then there is no money total. The card gives the pack
+   price and the pack size and says the running cost follows use. A printed one-a-day dose on a supplement label
+   is a printed dose and belongs in the first category, not this one; check the label before assuming.
+
+**Standing check before every push:** `python3 docs/notes/rate-sweep.py` lists every rate figure in every card and
+branch; `--habit` narrows to the ones with no printed denominator. Classify each hit before pushing. The failure
+this prevents is the same one the ratings rule prevents: a number that nobody can trace, which the owner will
+catch before we do.
+
+A maker's advice is not a printed interval. Xiaomi advises a filter change every six to twelve months and prints
+no interval, so its card carries Rs 2,999 a filter and the advice, and no per-year figure. Where the interval is
+missing, the card says the interval is not published rather than deriving one.
