@@ -483,3 +483,17 @@ hunt for the most expensive thing in the category.
 
 Where the incumbent stays and a challenger is better on a minority of parameters, that is not a replacement, but the card
 carries it as the stronger or better-value alternative in one line.
+
+### Refrigerators: the parameter set (declared 29 Dec, before the search)
+
+1. Capacity in litres, net, with the fridge and freezer split.
+2. BEE star band and the year of the band, with the annual consumption in kWh where the maker or the label prints it.
+3. Cooling type: frost free or direct cool.
+4. Compressor: inverter or reciprocatory, and the warranty on the compressor alone.
+5. Refrigerant.
+6. Stabiliser-free voltage range.
+7. Physical size: width first, because it has to go through a door and into a 60 cm gap.
+8. Price.
+
+The three that cannot be lost: price fairness for the capacity, safety (electrical rating, stabiliser range, refrigerant), and
+how long it lasts (compressor warranty). A challenger that loses on any of those does not replace the pick.
