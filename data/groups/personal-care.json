@@ -256,7 +256,7 @@
        "specs": [
         {
          "k": "Frequency",
-         "v": "Not printed by the maker - Oral-B describes oscillating-rotating movement with micro-vibrations and publishes no strokes or oscillations per minute"
+         "v": "Not printed for the iO. Oral-B's own technical manual gives 8,800 oscillations per minute for its oscillating-rotating brushes as a line, not for this model"
         },
         {
          "k": "Heads",
@@ -275,7 +275,8 @@
        "what": "The expensive electric: a magnetic-drive oscillating-rotating brush with a pressure sensor and a display, whose heads cost about Rs 476 each instead of Rs 1,220.",
        "does": "This is the one to buy if the running cost is the deciding fact. At Rs 476 a head against the Sonicare's Rs 1,220, the annual head bill is about Rs 1,904 instead of Rs 4,880 - which over three years is more than the difference in purchase price. The oscillating-rotating action is also the one the Cochrane review found reduces plaque and gingivitis more than manual brushing in the short term, with the effect smaller in longer studies.",
        "beat": "It prints no frequency. Oral-B describes oscillating-rotating movement with micro-vibrations and never says how fast, on the page or in the manual, so the one number that compares it with the Sonicare is missing - and the heads it takes are rated 3.6 from 137 ratings, which is the weakest buyer record in this branch. At Rs 10,898 it costs twice the Sonicare before a single head is bought.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "evidenceNote": "Oral-B technical manual (power_technical_manual_english.pdf) states the oscillating-rotating line is optimised to 8,800 oscillations per minute; that is a line figure and the card marks it as one rather than attributing it to the iO."
       }
      ]
     }

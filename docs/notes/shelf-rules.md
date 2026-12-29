@@ -201,3 +201,17 @@ page". The old fallback said "no public rating count", which reads as a claim th
 thing. The Oracura case is why this rule exists: the OC200 card said the brand publishes no rating, while Oracura's
 own page for the OC450 in the same store printed 4.3 from 458 reviews. A phrase the shell no longer prints must not
 survive as baked text in a card either, because the next person copies the data file, not the shell.
+
+**Three places a number hides, in order of how often they pay.**
+1. **The regulator's filing.** For anything with a motor, a sensor or a measuring function, the maker's FDA 510(k)
+   summary or equivalent regulatory document states performance rather than marketing. Medela's Swing vacuum and
+   cycle rate (0 to 250 mmHg, up to 130 cpm) exist nowhere on its Indian pages and are printed in K053052.
+   `accessdata.fda.gov/cdrh_docs/pdf<YY>/K<number>.pdf` is the URL shape; search the device name plus "510(k)".
+2. **The body that owns the mark.** UMF grades are only real if the UMF Honey Association lists the brand as a
+   licensee: `https://www.umf.org.nz/certified-brands/?s=<brand>#brands` returns brands with licence numbers.
+3. **The manual or spec-sheet PDF.** Philips' HX6807 frequency (31,000 brush-head vibrations per minute) is in the
+   specification sheet, not the product page. Search the model number plus "pdf" on documents.philips.com.
+
+Where a filing gives a figure for a line rather than a model, it does not transfer. Oral-B's technical manual prints
+8,800 oscillations per minute for its oscillating-rotating brushes as a line; no figure is published for the iO
+specifically, so the iO card says the line figure and says it is the line's, not the model's.
