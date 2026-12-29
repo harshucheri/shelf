@@ -392,3 +392,31 @@ and where no active percentage is printed the card says so in one line rather th
   to wash a dish. It cannot card: a bar is rubbed on the plate so there is no printed dose and no cost per wash, and
   the listing frames for it are the tub pack and a composed "power of 100 lemons" advert, not a photograph of the bar
   being sold. The branch fills when a listing shows the bar and a maker prints how many washes a bar gives.
+
+### Coffee, opened properly 29 Dec 2026: the deciding fact is the roast date
+
+Gate for every coffee branch: **a roast date printed by the roaster**, with the estate or farm, the process, the
+varietal where printed, the roast level against the brew method, and a price per 100 g so a 200 g and a 250 g bag
+compare. The roast date decides because freshness is the largest single factor and it is a printed fact, not a claim.
+
+What the product records print, read 29 Dec 2026 (no browser needed - every roaster here is Shopify, so `<url>.json`
+returns the full record):
+
+- **Blue Tokai, Attikan Estate, 250 g Rs 700** (Rs 280 a 100 g): estate named, no process or varietal in the record.
+- **Devan's, Monsooned Malabar Arabica AA, 250 g Rs 550** (Rs 220): grade named, grind options per method, no estate.
+- **Subko, VLGE Paderu Lot SV09, 250 g Rs 895** (Rs 358): process (Gurram hand washed), varietal (SLN 9), altitude
+  935 MASL, Agtron 60 - the roast-level instrument figure rather than a word.
+- **Third Wave, Chikmagalur, 250 g Rs 665** (Rs 266): region only, no process, no varietal.
+- **Araku Signature**, Rs 2,680 as four 250 g pouches (Rs 268 a 100 g): blend, grind options.
+- **Grey Soul, Shevaroys Washed, 200 g Rs 799** (Rs 399.50): the most complete printed record found - roast level
+  with a 9 minute roast time and controlled airflow, mechanically washed with stream water and a 48 h soak,
+  varietal SLN 9 and Catimor, altitude 1400 MSL, estate named (PKC Kudiraipanjan, Shevaroys hills), tasting notes
+  and a BRIX figure.
+- **Kapikottai, Kilpauk Standard, 250 g Rs 650** (Rs 260): grinder named at checkout, no process in the record.
+- **Bombay Island, Bynemara Estate, 250 g Rs 600** (Rs 240; 500 g Rs 1,140): estate named, no process in the record.
+
+**Not one of them prints a roast date in its product record.** So no card can lead the branch on the deciding fact
+yet, and the branch must not pretend otherwise. Two routes left, in this order: a roaster that prints one (Siolim,
+Caarabi - whose product record 404s and needs a browser - and Roastery Coffee House are unchecked properly), or the
+branch says plainly that none of the twelve does, with the pick resting on process, varietal and altitude, and says
+which of those it used instead. Grey Soul is the current leader on printed facts, at Rs 399.50 a 100 g.
