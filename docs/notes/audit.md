@@ -292,6 +292,21 @@ with no image, which is a photograph job rather than a proof job.
 That is worth stating plainly because it was invisible before: more than a hundred cards asked a reader to trust a
 number the card's own evidence never mentioned.
 
+## Eight cards carry no photograph (29 Dec, open)
+
+Eight cards are carded with no image at all: Pampers Premium Care pants, Strauss resistance bands, Moov cream,
+Plum 15% Vitamin C 20 ml, Minimalist 10% niacinamide 20 ml, Pilgrim rosemary hair oil, Gillette shave gel and
+Be Bodywise 10% urea lotion. All eight cite Flipkart, which answers 429, so no frame can be pulled from the listing.
+
+Two maker frames were fetched and both were refused on inspection, which is why they are not in the repo:
+- Minimalist's own niacinamide bottle photograph is the 30 ml bottle, and the card is the 20 ml SKU. A pack shot of a
+  different size in the same range fails the photo rule.
+- Plum's own vitamin C image is also the 30 ml bottle and carries a "glow boosting serum" callout over the frame, which
+  is a marketing overlay and banned on its own.
+
+So the honest state is that these eight cards wait on a photograph of the size they name. They should not publish
+without one, and none of them should be padded with a stand-in from a sibling size.
+
 ## What remains
 
 Bedroom and bedding is closed. About 106 cards left: desk and stationery, electricals and power, fitness, health
