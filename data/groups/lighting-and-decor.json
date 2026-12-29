@@ -278,7 +278,7 @@
     {
      "slug": "smart-bulbs",
      "name": "Smart bulbs",
-     "gate": "The protocol named, lumens and colour temperature range printed, and whether it works when the internet does not.",
+     "gate": "The protocol named, lumens and colour temperature printed, and it works when the internet does not.",
      "empty": "Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings at Rs 703 and TP-Link's Tapo is 4.0 from 642 at Rs 970 - both below the standard this shelf holds bulbs to, which for a device you fit once and forget is unforgiving. Checked again on 29 December: Wipro's smart bulbs show out of stock on both of their listings, and Philips' WiZ is 3.7 from 24 ratings on the E27 and 3.9 from 345 on the B22. Nothing here has earned a place yet, and a smart bulb that needs an app, an account and a working router had better be excellent before it goes on a shelf like this.",
      "emptyHead": "No product clears the bar"
     },
@@ -391,14 +391,14 @@
     {
      "slug": "curtains-and-blinds-blackout",
      "name": "Blackout",
-     "gate": "The blackout percentage or the lining named, the fabric weight, and the size in centimetres with the header type.",
+     "gate": "The blackout percentage or the lining named, and the size in centimetres with the header type.",
      "empty": "Nothing here has earned a place yet. The room-darkening curtain that sells in volume is 4.3 from 49,051 ratings, but it is an unbranded polyester panel and the velvet ones behind it carry 344 to 712 ratings.",
      "emptyHead": "No product clears the bar"
     },
     {
      "slug": "sheer",
      "name": "Sheer",
-     "gate": "The fabric and how much light it passes, with the width and header type in a size that gathers to twice the window.",
+     "gate": "The fabric and how much light it passes, in a width that gathers to twice the window.",
      "empty": "Nothing here has earned a place yet as a sheer curtain. The one listing that comes closest is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer.",
      "emptyHead": "No product clears the bar"
     },
@@ -463,7 +463,7 @@
        "why": "Opens the curtains from bed without a renovation: no new track, no electrician, no channel in the ceiling."
       }
      ],
-     "gate": "The motor's protocol and whether it runs without a hub, with the width it can carry and how it is powered."
+     "gate": "The motor's protocol and whether it runs without a hub, with the width it can carry."
     }
    ],
    "blurb": "Curtains and blinds by how much light they stop and how they hang, in the size the window actually is."

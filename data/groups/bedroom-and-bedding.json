@@ -215,7 +215,7 @@
     {
      "slug": "hotel-weight",
      "name": "Hotel weight",
-     "gate": "100% cotton at 300 thread count or more, crisp and dense like hotel linen, deep enough for a thick mattress.",
+     "gate": "100% cotton at 300 thread count or more, crisp and dense, deep enough for a thick mattress.",
      "picks": [
       {
        "brand": "Love for White",
@@ -276,7 +276,7 @@
     {
      "slug": "pillows-memory-foam",
      "name": "Memory foam",
-     "gate": "A foam whose fill and loft are both printed, with a cover you can wash and a core that does not trap heat.",
+     "gate": "Foam whose fill and loft are printed, with a washable cover and a core that does not trap heat.",
      "picks": [
       {
        "images": [
@@ -775,7 +775,7 @@
     {
      "slug": "reading-wedge",
      "name": "Reading wedge",
-     "gate": "A wedge that holds its angle on a bed, with foam dense enough not to bottom out and a cover that comes off.",
+     "gate": "A wedge that holds its angle on a bed, with foam dense enough not to bottom out.",
      "picks": [
       {
        "images": [
@@ -821,7 +821,7 @@
     {
      "slug": "seat-and-chair",
      "name": "Seat and chair",
-     "gate": "A cushion that takes pressure off a tailbone or a hip on a hard chair, with foam that does not flatten in a month.",
+     "gate": "A cushion that takes pressure off a tailbone or a hip, with foam that does not flatten in a month.",
      "picks": [
       {
        "brand": "Sleepsia",
@@ -885,7 +885,7 @@
     {
      "slug": "mattresses-memory-foam",
      "name": "Memory foam",
-     "gate": "Foam that takes the shape of your hips and shoulders over a base firm enough that you do not sink to the bottom.",
+     "gate": "Foam that takes the shape of your hips and shoulders over a base firm enough not to sink through.",
      "more": [
       {
        "name": "SleepyCat Ultima memory foam",

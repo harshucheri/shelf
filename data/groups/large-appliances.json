@@ -63,7 +63,7 @@
     {
      "slug": "side-by-side",
      "name": "Side-by-side",
-     "gate": "Litres, star rating and an inverter compressor named, with a width and depth that fit a real Indian kitchen.",
+     "gate": "Litres, star rating and an inverter compressor named, in a width that fits an Indian kitchen.",
      "emptyHead": "Held on a photograph",
      "empty": "The fridge is chosen: the Voltas Beko 472 L INOX side-by-side, 4.4 from 4,008 ratings on the Flipkart listing that carries the Rs 50,643 price. Only the picture is missing, and it is one model code away. Voltas Beko does publish a clean white-ground 1000 px studio shot, but of the RSB495XPE, and this listing is RSB495/FPV300RXID, so that frame is not proven to be this exact unit and is not used. The frame wanted is the same white-ground studio shot for RSB495/FPV300RXID, which the maker's own product page should carry once the code is matched."
     },
@@ -311,7 +311,7 @@
     {
      "slug": "washer-dryer",
      "name": "Washer dryer",
-     "gate": "Wash kg and dry kg printed separately, because they are never the same number, with the dry cycle's water use.",
+     "gate": "Wash kg and dry kg printed separately, because they are never the same number.",
      "more": [
       {
        "name": "LG 11 kg washer dryer",
@@ -614,7 +614,7 @@
     {
      "slug": "built-in-ovens",
      "name": "Built-in ovens",
-     "gate": "Cavity litres, the cabinet cut-out dimensions and the total wattage, plus the ventilation gap the cabinet needs.",
+     "gate": "Cavity litres, the cabinet cut-out and the total wattage, plus the ventilation gap needed.",
      "empty": "The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend.",
      "emptyHead": "No product clears the bar"
     }
@@ -792,7 +792,7 @@
     {
      "slug": "gas-hobs",
      "name": "Gas hobs",
-     "gate": "Burner count with the kW of each, the body material, and whether it has auto-ignition with a thermocouple.",
+     "gate": "Burner count with the kW of each, the body material, and auto-ignition with a thermocouple.",
      "picks": [
       {
        "brand": "Elica",

@@ -10,7 +10,7 @@
     {
      "slug": "dumbbells",
      "name": "Dumbbells",
-     "gate": "Hex heads that will not roll or mark the floor, on a knurled handle, at a weight you will still lift in five years.",
+     "gate": "Hex heads that will not roll or mark the floor, on a knurled handle, at a weight you keep lifting.",
      "picks": [
       {
        "images": [
@@ -94,7 +94,7 @@
     {
      "slug": "benches",
      "name": "Benches",
-     "gate": "A bench that holds its angle under load, with a pad that does not bottom out and a frame that does not walk.",
+     "gate": "A bench that holds its angle under load, with a pad that does not bottom out.",
      "empty": "The benches with four-figure samples are both rated 3.8 - SLOVIC's seven-position bench from 4,563 ratings and Sporto's S-102 from 1,163 - and the ones that clear four stars are rated by a few hundred people at most (Lifelong 4.4 from 429, Sparnod 4.1 from 56). Boldfit's ProLift prints the two things a bench ought to print, a 250 kg capacity and eight backrest positions on a triangular steel frame, at Rs 4,899, but prints no pad density and carries no rating count anywhere. Pad density is printed by no bench sold in India at any price, so the gate here is answerable and the door is what closes the branch: the market's benches are either cheap and rated low by thousands or decent and rated by hundreds.",
      "emptyHead": "No bench here clears four stars on a real sample"
     },
@@ -266,7 +266,7 @@
     {
      "slug": "massage-chairs",
      "name": "Massage chairs",
-     "gate": "A chair that can be serviced where you live, because 60 kg of chair cannot be carried to a service centre.",
+     "gate": "A chair that can be serviced where you live, because 60 kg cannot be carried to a service centre.",
      "emptyHead": "No chair has owners and service in Delhi",
      "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here."
     },
@@ -314,7 +314,7 @@
     {
      "slug": "compression",
      "name": "Compression",
-     "gate": "Compression that states the pressure it applies in millimetres of mercury, worn for a reason rather than a feeling.",
+     "gate": "Compression that states its pressure in millimetres of mercury, worn for a reason rather than a feeling.",
      "emptyHead": "Compression is a pharmacy purchase, not a shelf pick",
      "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg."
     }

@@ -234,7 +234,7 @@
     {
      "slug": "uv-and-uf",
      "name": "UV and UF",
-     "gate": "UV kills what is alive and leaves dissolved solids alone, so it only works where the water is already low in them.",
+     "gate": "UV kills what is alive and leaves dissolved solids alone, so it only works on low-TDS water.",
      "emptyHead": "No product clears the bar",
      "empty": "UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it."
     },
@@ -271,7 +271,7 @@
     {
      "slug": "humidifiers",
      "name": "Humidifiers",
-     "gate": "A humidifier that holds a set humidity instead of running until the tank empties, with a plate you can clean.",
+     "gate": "A humidifier that holds a set humidity instead of running until the tank empties.",
      "empty": "Room humidifiers sit at 3.9 from 1,900 and 4.1 from 2,000 on Amazon, and the cheap ones at 3.9 from 4,100. Not one of them pairs a real ultrasonic plate with a hygrometer that cuts it off, which is the thing that stops a Delhi bedroom going from dry to damp overnight.",
      "emptyHead": "No product clears the bar"
     },
@@ -294,7 +294,7 @@
     {
      "slug": "ceiling",
      "name": "Ceiling",
-     "gate": "A fan that moves the air a room needs, on a motor that does not run up the bill, with a control you can live with.",
+     "gate": "A fan that moves the air a room needs, on a motor that does not run up the bill.",
      "picks": [
       {
        "images": [
@@ -363,7 +363,7 @@
     {
      "slug": "storage",
      "name": "Storage",
-     "gate": "Tank litres, the wattage and the standing heat loss, with the inner tank's material and its warranty in years.",
+     "gate": "Tank litres, the wattage and the standing heat loss, with the inner tank's material.",
      "picks": [
       {
        "images": [
@@ -450,7 +450,7 @@
     {
      "slug": "instant",
      "name": "Instant",
-     "gate": "A small tank that heats in minutes for a kitchen or a basin, with the inner container and the warranty stated.",
+     "gate": "A small tank that heats in minutes for a kitchen or a basin, with the warranty stated.",
      "empty": "Havells' Instanio 3 L is the one with owners, 4.2 from 14,600 at 3,549, but the same name is sold in several wattages and builds: the first listing I opened for it turned out to be an 11-rating variant at 4,550. The card waits until the exact variant is pinned, which is the variant trap doing its job rather than a gap in the market.",
      "emptyHead": "No product clears the bar"
     }

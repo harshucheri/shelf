@@ -10,7 +10,7 @@
     {
      "slug": "multivitamins",
      "name": "Multivitamins",
-     "gate": "A label that lists every vitamin and mineral with its %RDA per tablet, and a dose that is one tablet, not six.",
+     "gate": "A label that lists every vitamin and mineral with its %RDA, at a dose of one tablet.",
      "picks": [
       {
        "brand": "MuscleBlaze",
@@ -485,7 +485,7 @@
     {
      "slug": "heat-and-cold-packs",
      "name": "Heat and cold packs",
-     "gate": "Steady heat that does not need boiling water, with a thermostat you can trust and a cover between it and your skin.",
+     "gate": "Steady heat that needs no boiling water, with a thermostat and a cover against the skin.",
      "picks": [
       {
        "brand": "CRETO",
@@ -687,7 +687,7 @@
     {
      "slug": "glucometers",
      "name": "Glucometers",
-     "gate": "A meter whose strips are in date and easy to keep buying, with the strip code and the haematocrit range printed.",
+     "gate": "A meter whose strips are in date and easy to keep buying, with the strip code printed.",
      "picks": [
       {
        "brand": "Dr. Morepen",

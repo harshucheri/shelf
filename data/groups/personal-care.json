@@ -12,7 +12,7 @@
     {
      "slug": "toothpaste",
      "name": "Toothpaste",
-     "gate": "A paste that prints its fluoride and names its abrasive. A thousand parts per million is the line that protects teeth.",
+     "gate": "A paste that prints its fluoride and names its abrasive; a thousand ppm is the line that protects teeth.",
      "desc": "Judged on the printed ppm and the printed abrasive. 1000 ppm or above prevents caries on moderate-to-high-certainty evidence (Delivering Better Oral Health, chapter 9, updated September 2025); 1350 to 1500 is advocated for higher-risk patients and from age 7. In India that tier cannot be bought: Cosmetics Rules 2020, rule 38(i), G.S.R. 763(E) of 15 December 2020, caps fluoride in toothpaste at 1000 ppm, so the only thing above it is a dentist-directed 5000 ppm paste. Safety, once: EFSA's 2025 tolerable daily intake is 3.3 mg of fluoride for adults and children over 8, and a gram of 1450 ppm paste carries 1.45 mg of which most is spat out - normal use is nowhere near the ceiling.",
      "picks": [
       {
@@ -315,7 +315,7 @@
     {
      "slug": "electric-toothbrush",
      "name": "Best electric toothbrush",
-     "gate": "A rechargeable brush whose cleaning action and pressure feedback are worth the heads it needs every three months.",
+     "gate": "A rechargeable brush whose cleaning and pressure feedback are worth the heads it needs.",
      "picks": [
       {
        "brand": "Philips",
@@ -1920,7 +1920,7 @@
     {
      "slug": "colour",
      "name": "Hair colour",
-     "gate": "A colour you can apply yourself at home, that covers grey or holds a shade without wrecking the hair you have.",
+     "gate": "A colour you apply at home that covers grey without wrecking the hair you have.",
      "picks": [
       {
        "brand": "Bigen",
@@ -2017,7 +2017,7 @@
     {
      "slug": "styling",
      "name": "Hair styling",
-     "gate": "A product that holds a short cut in shape through a working day and still looks like hair at six, not like product.",
+     "gate": "A product that holds a short cut in shape through a working day and still looks like hair.",
      "picks": [
       {
        "brand": "Arata",
@@ -2104,7 +2104,7 @@
     {
      "slug": "tools",
      "name": "Tools",
-     "gate": "Something that gets short hair dry and pointed the right way before product goes in, without a salon bill.",
+     "gate": "Something that gets short hair dry and pointed the right way before product goes in.",
      "picks": [
       {
        "brand": "Nova",
@@ -2425,7 +2425,7 @@
     {
      "slug": "deodorant",
      "name": "Deodorant",
-     "gate": "Something that keeps the underarm from smelling through a working day, without stinging freshly shaved skin.",
+     "gate": "Something that keeps the underarm from smelling through a working day, without stinging.",
      "picks": [
       {
        "brand": "Nivea Men",
@@ -2695,7 +2695,7 @@
     {
      "slug": "intimate-wash",
      "name": "Intimate wash",
-     "gate": "A wash for that skin that does not sting, and is pH balanced rather than a scented shower gel with a new label.",
+     "gate": "A wash for that skin that does not sting, pH balanced rather than a scented shower gel.",
      "picks": [
       {
        "brand": "i-feel",

@@ -304,7 +304,7 @@
     {
      "slug": "bottles",
      "name": "Bottles",
-     "gate": "A bottle that feeds a newborn slowly, comes apart to clean properly, and does not need replacing within a year.",
+     "gate": "A bottle that feeds a newborn slowly, comes apart to clean, and lasts more than a year.",
      "picks": [
       {
        "brand": "LuvLap",

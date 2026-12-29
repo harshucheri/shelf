@@ -92,7 +92,7 @@
     {
      "slug": "camera",
      "name": "Camera",
-     "gate": "The sensor size and the lens the maker prints, because a small sensor in a big body still takes night photographs badly.",
+     "gate": "The sensor size and the lens the maker prints, because a small sensor takes bad night photographs.",
      "picks": [],
      "empty": "Nothing is carded here yet. The camera branch needs each phone's sensor size and lens printed side by side, and the makers publish those on different pages in different units; it fills when that comparison is done rather than with the best-rated phone in a search.",
      "emptyHead": "Waiting on a sensor-size comparison"
@@ -100,7 +100,7 @@
     {
      "slug": "battery-life",
      "name": "Battery life",
-     "gate": "The printed battery capacity with the charging watts, and whether the maker states the cycles it is rated for.",
+     "gate": "The printed capacity with the charging watts, and the cycles the maker rates the cell for.",
      "picks": [],
      "empty": "Nothing is carded here yet. Battery life is the branch where the printed number (mAh) and the measured number (hours) disagree most, so it fills when the field has been compared on both rather than on the capacity alone.",
      "emptyHead": "Waiting on measured battery life"

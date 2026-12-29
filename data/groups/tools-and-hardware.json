@@ -348,7 +348,7 @@
     {
      "slug": "riding-helmets",
      "name": "Riding helmets",
-     "gate": "The certification printed on the helmet and the shell it is built from: ISI is the legal floor, ECE 22.06 sits above it. Where an independent impact test exists, that decides.",
+     "gate": "The certification printed on the shell: ISI is the floor, ECE 22.06 above it, an independent test decides.",
      "picks": [
       {
        "brand": "SMK",

@@ -65,6 +65,16 @@ for f, cslug, bslug, p in rows:
     if len(p.get('why') or '') > 150:
         fails.append((where, 'reason is %d characters and will truncate at three lines' % len(p['why'])))
 
+# The branch intro is held to two lines at phone width, so a gate longer than that
+# truncates on the category page and the branch page alike.
+for f in sorted(set(r[0] for r in rows)):
+    d = json.load(open(f))
+    for c in d['categories']:
+        for b in c['branches']:
+            g = (b.get('gate') or '').strip()
+            if len(g) > 110:
+                fails.append(('%s %s/%s' % (f.split('/')[-1], c['slug'], b['slug']), 'branch gate is %d characters and will truncate at two lines' % len(g)))
+
 for w, why in fails:
     print('FAIL %-95s %s' % (w, why))
 print('\n%d cards, %d failures' % (len(rows), len(fails)))

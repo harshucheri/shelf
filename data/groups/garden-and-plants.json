@@ -107,14 +107,14 @@
     {
      "slug": "compost",
      "name": "Compost",
-     "gate": "A compost that says what it was made from, is finished and screened rather than half rotted, and gives a dose.",
+     "gate": "A compost that says what it was made from, is finished and screened, and gives a dose.",
      "emptyHead": "Not built yet",
      "empty": "This branch is a brand name rather than a specification: UGAOO's cow dung manure and vermicompost take most of the shelf, with VERMIQORA and a dozen small sellers behind them, and the bags say what they are made from but not what is in them or how much to use. The vermicompost card in the organic manure branch already covers the best of what this shelf holds, so this branch stays empty until a compost appears that is a different product rather than the same product in a different bag."
     },
     {
      "slug": "perlite-and-vermiculite",
      "name": "Perlite and vermiculite",
-     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight, and clean enough to handle indoors.",
+     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight.",
      "emptyHead": "Waiting on the grade",
      "empty": "Perlite is sold by small weight - 850 g, 1 kg - which is the wrong unit for something measured by the handful into a mix, and the grade and grain size are what a card needs. UGAOO, RGDECOR and KSC all sell a bag of it and none of the listings I can see prints a grade. A card goes up when one names the grain size and the volume the bag fills."
     }
@@ -137,7 +137,7 @@
     {
      "slug": "flowers",
      "name": "Flowers",
-     "gate": "A named variety with a germination percentage and a date on the pack, not mixed flower seed with no name on it.",
+     "gate": "A named variety with a germination percentage and a date, not mixed seed with no name.",
      "emptyHead": "Waiting on a named variety",
      "empty": "The same shape as the vegetables and worse: moss rose double mix, climbing rose mix, 20-variety combo packs. A named variety with a germination percentage and a date is what a card needs, and mixed seed cannot supply it. This branch waits for a seed house that sells a flower the way it sells a named vegetable."
     },
@@ -211,7 +211,7 @@
     {
      "slug": "neem-based",
      "name": "Neem-based",
-     "gate": "The azadirachtin percentage printed with the carrier and the dose, rather than neem oil with no number on it.",
+     "gate": "The azadirachtin percentage printed with the carrier and the dose, not neem oil with no number.",
      "emptyHead": "Waiting on the numbers",
      "empty": "Neem oil is sold by volume - 200 ml, 500 ml, 1 litre, 5 litres - and the azadirachtin percentage, the only number that says whether it will work, is not in any listing title I can see. A card needs that percentage with the carrier and a dose. Garden Genie, Loveleaf and Greenoasis all sell a bottle and none of them prints the number on the listing."
     }
@@ -234,7 +234,7 @@
     {
      "slug": "trowels",
      "name": "Trowels",
-     "gate": "A one-piece or welded stainless head with a measured width, and a handle that does not part from it in wet soil.",
+     "gate": "A one-piece or welded stainless head with a measured width, and a handle that stays on in wet soil.",
      "emptyHead": "Waiting on the numbers",
      "empty": "The trowel shelf mixes khurpi and fawda with hand shovels, and the material is the only specification offered: stainless steel in the better listings, mild steel in the rest. A card needs a measured width and a head that will not part from the handle in wet soil. Verilux and SAFURE both sell a stainless trowel and neither prints the width or the join."
     },
@@ -248,7 +248,7 @@
     {
      "slug": "sprayers",
      "name": "Sprayers",
-     "gate": "A pump sprayer with a stated capacity, a pressure rating and an adjustable nozzle, in parts that can be replaced.",
+     "gate": "x",
      "emptyHead": "Waiting on the numbers",
      "empty": "Pressure sprayers are sold at 2 litres by Alwayscare, omkar and NEXXA, and the number that decides whether one works is the pressure it holds, which none of the listings prints. A card needs the capacity, the pressure rating and an adjustable nozzle, in parts that can be replaced."
     }
