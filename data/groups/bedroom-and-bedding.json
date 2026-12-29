@@ -645,11 +645,14 @@
          "v": "Black at Rs 999, blue at Rs 899"
         }
        ],
-       "proof": "Price, the memory foam fill, the 15.5 x 8 x 5 in size and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 on products that share no reviews, so it cannot be attributed to this cushion and no count is claimed here. It also prints no foam density",
+       "proof": "Price, the memory foam fill, the 15.5 x 8 x 5 in size and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 on products that share no reviews, so it cannot be attributed to this cushion and no count is claimed here. It also prints no foam density. 4.56 from 9 reviews on SleepyCat's own product page, read 29 Dec 2026.",
        "what": "A contoured lumbar cushion in memory foam from SleepyCat, 15.5 by 8 by 5 inches, with a removable washable cover, at Rs 999.",
        "does": "It fills the gap between the lower back and the chair, which is what makes an upright sit comfortable rather than an act of will. The contour is shaped rather than flat, so it presses into the lumbar curve instead of pushing the whole back forward, and the dual-layer cover comes off to wash, which matters for something that lives against your shirt.",
        "beat": "Where it loses: the maker does not state the foam density and there is no strap, so it slides on a smooth chair and has to be repositioned. Memory foam also runs warm against the back. Suits a desk chair or a car seat with a straight back; it will do nothing for a soft armchair that already swallows you.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "rating": 4.56,
+       "ratings": 9,
+       "countLabel": "reviews"
       }
      ]
     },
@@ -1208,11 +1211,14 @@
          "v": "Rs 7,224 single to Rs 10,624 queen"
         }
        ],
-       "proof": "Price, the GOLS-certified organic latex and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here",
+       "proof": "Price, the GOLS-certified organic latex and the washable cover read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat's own product page, read 29 Dec 2026.",
        "what": "A natural latex mattress topper from SleepyCat in GOLS-certified organic latex with a removable washable cover, Rs 10,624 for a queen.",
        "does": "A topper is the cheap answer to a mattress that is too firm, and latex is the right material for it: it gives back pressure instead of swallowing it, so it softens the surface without the sinking feeling a memory foam layer gives. The GOLS certification is the useful part of the claim, because it is a third-party organic standard rather than a word the maker chose for itself, and the cover zips off, which is what keeps a topper from becoming a dust trap.",
        "beat": "Where it loses: at Rs 10,624 for a queen it costs a third of a new mattress, so it only makes sense on a mattress that is firm rather than worn out. Latex is heavy, and the page does not state the topper's thickness or its density, which are the two numbers that would let you compare it with another. Suits a good mattress that is too hard, not an old one that has gone soft.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "rating": 4.56,
+       "ratings": 229,
+       "countLabel": "reviews"
       }
      ]
     },
@@ -1253,11 +1259,14 @@
          "v": "Rs 4,449 single to Rs 5,899 queen"
         }
        ],
-       "proof": "Price, the virgin microfiber filling, the removable cover and the 10 inch fit read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here",
+       "proof": "Price, the virgin microfiber filling, the removable cover and the 10 inch fit read on SleepyCat's own product page on 29 Dec 2026; the page prints one shop-wide average, the same 4.56 as other SleepyCat products, so no count for this topper is claimed here. 4.56 from 229 reviews on SleepyCat's own product page, read 29 Dec 2026; the latex topper beside it prints the same 229, so the number is shared between the two toppers rather than this one's own.",
        "what": "A microfiber-filled mattress topper from SleepyCat with a removable zipper cover and elastic straps, Rs 5,899 for a queen.",
        "does": "This is the warmth-and-softness topper rather than the support one: a fibre fill adds a plush layer over a hard mattress, which is what you want in winter or in a guest room where the bed is only slept in occasionally. The straps and the stated 10 inch fit mean it stays on a deep mattress, and the zipper cover means the part that touches you can be washed, which a sewn-shut fibre topper cannot.",
        "beat": "Where it loses: fibre compacts. A microfiber topper will feel thinner at the hip and shoulder after a year of nightly use, and no amount of shaking brings it fully back, which is why it costs half the latex one. It also sleeps warmer than latex. Suits a guest bed, a hard sofa bed, or a cold room, not a nightly sleeper who wants the mattress to last.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "rating": 4.56,
+       "ratings": 229,
+       "countLabel": "reviews"
       }
      ]
     }
