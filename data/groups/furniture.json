@@ -666,9 +666,65 @@
     {
      "slug": "glass-top",
      "name": "Glass top",
-     "gate": "",
+     "gate": "The glass thickness printed, the frame metal named and a warranty term.",
      "empty": "Glass-top dining sets are 4.1 from 8,104 ratings (Rs 19,999) and 4.2 from 795 at Rs 29,007.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "picks": [
+      {
+       "brand": "Nilkamal",
+       "name": "Chrysanta six seater dining table in 15 mm glass",
+       "price": 26990,
+       "store": "Timbuktu80",
+       "url": "https://www.timbuktu80.com/product-details/nilkamal-chrysanta-16-seater-dining-table-15-JHDDTN220027",
+       "image": "photos/p14/dining-glass-nilkamal-chrysanta-1.jpg",
+       "images": [
+        "photos/p14/dining-glass-nilkamal-chrysanta-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Top",
+         "v": "Glass, 15 mm thick"
+        },
+        {
+         "k": "Frame",
+         "v": "MS chrome-plated legs, chairs in MS with PU foam seats"
+        },
+        {
+         "k": "Size",
+         "v": "Table 150 x 90 x 75 cm, chairs 40 x 50 x 89 cm"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months against manufacturing defects"
+        }
+       ],
+       "proof": "Read on Timbuktu80's listing of the Nilkamal Chrysanta set on 29 Dec 2026: Rs 26,990 against a printed MRP of Rs 39,700, table top in 15 mm glass on MS chrome-plated legs, dining chairs on MS chrome-plated frames with PVC upholstery over PU foam, table 1500 x 900 x 750 mm and chairs 400 x 500 x 890 mm, with a 12-month warranty against manufacturing defects. The listing prints no buyer rating. The photograph is the seller's own product shot, clean and unmarked.",
+       "what": "A six seater dining table with a 15 mm glass top on chrome-plated MS legs, with chairs.",
+       "does": "It is the only glass dining set read here that prints the glass thickness at all, and it prints the frame metal and a warranty beside it.",
+       "beat": "Royaloak's Penang says tempered glass and powder-coated steel but no thickness and no warranty; Home Centre's Helios says tempered glass and mild steel with neither figure.",
+       "checked": "29 Dec 2026",
+       "evidenceNote": "Reseller's listing of the Nilkamal set, printed specification and warranty, read 29 Dec 2026.",
+       "why": "15 mm glass top, MS chrome-plated frame and a 12-month warranty, all printed."
+      }
+     ],
+     "more": [
+      {
+       "name": "Hamza Tech metal dining set, Rs 34,500",
+       "why": "12 mm toughened glass and a powder-coated steel frame printed, but no warranty term anywhere on the listing, so the last fact this branch tests is missing."
+      },
+      {
+       "name": "Royaloak Penang glass top six seater, Rs 22,900",
+       "why": "tempered glass and powder-coated textured steel named, but no glass thickness and no warranty printed, so it cannot be compared on what decides a glass top."
+      },
+      {
+       "name": "Home Centre Helios glass top six seater, Rs 22,998",
+       "why": "tempered glass and a high-gauge mild steel frame named, but no thickness figure and no warranty printed."
+      },
+      {
+       "name": "Nilkamal Merlin glass top table",
+       "why": "the maker's own page would not serve, so no thickness or warranty could be read for it."
+      }
+     ]
     },
     {
      "slug": "extendable",
