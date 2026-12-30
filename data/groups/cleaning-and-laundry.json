@@ -42,7 +42,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The price is Dreame's own, on its Indian store, Rs 22,999, and there is no struck-through price on the card because the one the maker prints - Rs 49,998 - is not a price this machine is known to have sold at: when Dreame launched the D10 Plus Gen 2 in India in August 2024 it announced the machine at Rs 39,999, and no source I could find puts it near Rs 49,998 at any point. What the card says instead is the real movement: Rs 39,999 at launch, Rs 22,999 now, direct from the maker. This card cites the maker rather than a marketplace listing and carries no marketplace rating on its face. Everything in the specification is the maker's own claim about its own product: 6,000 Pa, 5,200 mAh, up to 285 minutes, a 4 litre bag the maker says lasts 90 days. None of those has been measured here, and they are attributed to Dreame wherever they appear. The independent evidence is Tom's Guide's tested review, which found it excellent on hard flooring, called the suction low for carpet, described the mopping as basic, measured a runtime of four hours forty-five minutes, and liked the app and the fast mapping; it is the only test of this machine I could find. The other machine this branch was waiting on, ECOVACS's DEEBOT N30, is still blocked on a photograph: the maker's only white-ground frame has a phone pasted over the robot's rim, so it cannot go on a white card. The picture is Croma's 1600 px studio render of this model on a transparent ground, composited onto white; the DREAME wordmark on the machine is the maker's printing and stays. Re-read on 29 Dec: the maker's page has moved to /products/d10-plus-gen2-robot-vacuum, the old address now returns a page-not-found, and the price is unchanged at Rs 22,999 against a compare-at Rs 49,998. That compare-at is not used on the card: the launch price reported when this model came out was Rs 39,999, so the maker's own higher figure is not a price this model was sold at, and the card keeps the launch-versus-current reading instead. The 6,000 Pa comes from Dreame marketing page for the D10 Plus Gen 2. The model user manual (RLD32GD) prints rated voltage 14.4 V and rated power 75 W and no suction figure in pascals, so the pascal number is the maker claim rather than a documented measurement.",
        "image": "photos/p2/dreame_final.jpg",
-       "why": "Runs a mapped route while you are out and empties itself into a bag in the base, so you touch it about once a month. Mops the same pass."
+       "why": "Runs a mapped route while you are out and empties itself into a bag in the base, so you touch it about once a month. Mops the same pass.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -185,7 +186,8 @@
        "evidenceNote": "Rating, count and price read from the Amazon listing on 28 Dec 2026. Flipkart lists the same FW080500IN model at 4.6 from 24 ratings, too thin to judge. Tineco's India site publishes only an 800 px cut-out, so the photo is the retailer's frame of the same model, which shows the bottle, brush and filter that come in the box.",
        "image": "photos/p4/vac-wetdry-tineco-floor-one-i5.jpg",
        "ratingsNote": "on Amazon",
-       "why": "Takes the dirty water away instead of pushing it around, so the floor is dry in a minute and no grey film is left."
+       "why": "Takes the dirty water away instead of pushing it around, so the floor is dry in a minute and no grey film is left.",
+       "bar": "2026-12-30"
       }
      ]
     },

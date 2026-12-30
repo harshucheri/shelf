@@ -26,7 +26,8 @@
        ],
        "why": "Seven years of updates, printed by Google, the longest commitment sold here. A screen that stays readable in sunlight, and the Pro's main camera.",
        "proof": "Google's own India announcement prints seven years of OS, Pixel Drops and security updates for the Pixel 9, and a 6.3 inch Actua display with a 48 MP ultrawide and the same main camera as the Pixel 9 Pro. Rs 79,999 for the 256 GB at Flipkart, 4.6 from 18,564 ratings on that listing, read 29 Dec 2026; the Pixel 9's colour and storage variants sit on separate pids under one listing, so the count is the listing's.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "bar": "2026-12-30"
       }
      ],
      "fieldNote": "Swept on 29 Dec 2026: Samsung's Indian newsroom and store, Google's India blog and the Flipkart listing, and Apple's own pages. Two makers print a seven-year commitment - Samsung for the S25 series (seven generations of OS upgrades and seven years of security updates) and Google for the Pixel 9 - and Apple prints no number at all for the iPhone. The Pixel is carded because its seven years covers OS, feature drops and security in one printed sentence and it has 18,564 ratings behind the listing.",
@@ -85,7 +86,8 @@
        "what": "Apple's 2024 phone: the A18 chip, a 6.1-inch OLED, a 48 MP main camera and the Camera Control button, in the same body and at the same money the 2023 model was still asking.",
        "does": "It is the current iPhone at the price the previous one was charging, which is the whole reason it is here: Rs 69,900 against the iPhone 15's Rs 69,999, a generation newer for a rupee less. What the money buys that Android at this price still does not match is the resale - Cashify pays Rs 43,800 for a used 128 GB iPhone 15 and will pay more for this - plus day-one iOS updates for five to six years, service in every city, and video that is steadier and better exposed than anything Android makes near this price. The A18 also runs Apple's on-device AI features, which the 15 does not.",
        "beat": "Where it loses: the screen is still 60 Hz in 2026, and next to a Rs 50,000 Android it looks a generation behind every time you scroll. It costs Rs 20,000 more than Samsung's S24, which is the better phone on paper and was this branch's pick until it went out of stock - at the Delhi pin it shows only Notify Me at Rs 49,999 - and the Pixel 8 in the alternative slot is Rs 17,000 less if you want Android now. There is no charger in the box, charging is 20 W, 128 GB fills quickly if you shoot video, and the A18 is not the fastest chip at this money. It suits someone inside Apple's ecosystem, or someone who upgrades every two or three years and would rather lose less at the end than pay less at the start.",
-       "why": "The current iPhone, with years of updates ahead of it, in a size that still fits a hand."
+       "why": "The current iPhone, with years of updates ahead of it, in a size that still fits a hand.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -128,7 +130,8 @@
        "beat": "The iPhone 16's main sensor is 1/1.56 inch from the same source, which is a smaller area, so it cannot match the Pixel in low light on the printed numbers.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor size from GSMArena, megapixels and price from the maker and the Flipkart listing, all read 29 Dec 2026.",
-       "why": "A 50 MP main camera on a 1/1.31-inch sensor, the largest sensor printed for the phones compared here."
+       "why": "A 50 MP main camera on a 1/1.31-inch sensor, the largest sensor printed for the phones compared here.",
+       "bar": "2026-12-30"
       },
       {
        "brand": "Apple",
@@ -242,7 +245,8 @@
        "beat": "The iPhone 16 prints 3,561 mAh from the same source, more than a thousand milliamp hours less.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
-       "why": "A 4,700 mAh cell charging at 27 W wired, which is the largest printed capacity of the phones compared here."
+       "why": "A 4,700 mAh cell charging at 27 W wired, which is the largest printed capacity of the phones compared here.",
+       "bar": "2026-12-30"
       },
       {
        "brand": "Samsung",
@@ -591,7 +595,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Sony India's own product specifications page, read 30 Dec 2026.",
        "why": "The highest-resolution full-frame body sold here, with a stacked sensor that makes 66.8 MP usable handheld.",
-       "buyLabel": "Sony India price and specs"
+       "buyLabel": "Sony India price and specs",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -654,7 +659,8 @@
        "beat": "The Osmo Action 4 that stood here was the previous model, and its reason leaned on what cheaper cameras get wrong. GoPro's HERO13 Black, the other serious action camera, uses a smaller 1/1.9-inch sensor, so it loses the light this one keeps.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own specifications page plus the authorised India store listing, both read 30 Dec 2026.",
-       "why": "The largest sensor on any action camera sold here, and 240 minutes of recording on one charge."
+       "why": "The largest sensor on any action camera sold here, and 240 minutes of recording on one charge.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -907,7 +913,8 @@
        "beat": "The Seiko Prospex that stood here was the best diver at its price, which is the frame that has gone. Above this sit finer watches - the Lange 1 with its 368-part hand-finished calibre, the Patek 5811 in white gold, the Reverso Tribute - and not one of the three publishes an Indian price: JLC prints price on request, Lange and Patek print nothing here. A card cannot quote a number nobody can check, so they are named rather than carded. What the Submariner has is a house price and a boutique you can walk into.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Rolex's own India product and collection pages, cross-checked against an authorised retailer's listing of the same reference, read 30 Dec 2026.",
-       "why": "The best mechanical watch sold here at a price the house publishes: 300 m, calibre 3235, 70 hours."
+       "why": "The best mechanical watch sold here at a price the house publishes: 300 m, calibre 3235, 70 hours.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -954,7 +961,8 @@
          "k": "Price",
          "v": "Rs 2,60,000 on Grand Seiko's India site"
         }
-       ]
+       ],
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -1002,7 +1010,8 @@
         }
        ],
        "image": "photos/p18/watch-apple-ultra4-1.jpg",
-       "imageBg": "dark"
+       "imageBg": "dark",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -1057,7 +1066,8 @@
          "k": "Price",
          "v": "Rs 46,999 on Samsung's India buy page (MRP Rs 54,999)"
         }
-       ]
+       ],
+       "bar": "2026-12-30"
       }
      ]
     }

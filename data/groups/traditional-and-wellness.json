@@ -1,0 +1,200 @@
+{
+ "name": "Traditional and wellness",
+ "stand": "A brand store is not a category: each product here is judged against the best maker of that thing, and most of the food side will empty honestly because a kilo of flour or a block of jaggery is sourcing and packing. No maker's health story is evidence.",
+ "categories": [
+  {
+   "slug": "dosa-batter",
+   "name": "Dosa batter",
+   "kind": "premium",
+   "gate": "The deciding facts are what is in the batter, how it is preserved, and the date it was made.",
+   "blurb": "Batter by what is in it and when it was made, because a fermented batter is a fresh food wearing a packet.",
+   "branches": [
+    {
+     "slug": "fresh-batter",
+     "name": "Fresh batter",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the grain mix, the fermentation and a use-by date that a reader can act on, at a price sold here."
+    }
+   ]
+  },
+  {
+   "slug": "hing",
+   "name": "Hing",
+   "kind": "premium",
+   "gate": "The deciding facts are the resin's share of the compound and whether the compounding flour is named.",
+   "blurb": "Hing by how much resin is in the tin, because most of what is sold is wheat flour and colouring.",
+   "branches": [
+    {
+     "slug": "compounded-hing",
+     "name": "Compounded hing",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the percentage of asafoetida resin in the compound and the flour it is cut with."
+    },
+    {
+     "slug": "pure-hing",
+     "name": "Pure resin",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a pure resin sold here with its origin and grade printed."
+    }
+   ]
+  },
+  {
+   "slug": "jaggery",
+   "name": "Jaggery",
+   "kind": "premium",
+   "gate": "The deciding facts are the cane source, the processing and whether anything is added.",
+   "blurb": "Jaggery by how it was made, because the block in the shop is usually cane boiled with a clarifier nobody names.",
+   "branches": [
+    {
+     "slug": "block-jaggery",
+     "name": "Block jaggery",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the cane, the clarifier and the boiling, which is the difference between jaggery and a sweetened block."
+    }
+   ]
+  },
+  {
+   "slug": "millets-and-flours",
+   "name": "Millets and flours",
+   "kind": "premium",
+   "gate": "The deciding facts are the grain, the milling and the date, because flour is a perishable.",
+   "blurb": "Flours by the grain and the milling date, because a kilo of bajra is sourcing and packing and the label rarely says more.",
+   "branches": [
+    {
+     "slug": "millet-flour",
+     "name": "Millet flours",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. Most of this aisle is sourcing and packing; what would card it is a miller who prints the grain's origin, the milling date and the extraction."
+    },
+    {
+     "slug": "atta",
+     "name": "Atta and wheat flour",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a miller who prints the wheat variety, the extraction rate and the milling date."
+    }
+   ]
+  },
+  {
+   "slug": "copper-and-brass-ware",
+   "name": "Copper and brass ware",
+   "kind": "premium",
+   "gate": "The deciding facts are the metal's purity, the weight and how it was formed.",
+   "blurb": "Copper and brass by the metal and the making, because the object is the material and nothing else.",
+   "branches": [
+    {
+     "slug": "copper-bottle",
+     "name": "Copper water bottle",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the copper's purity, the wall thickness or weight, and whether it is seamless or welded."
+    },
+    {
+     "slug": "brass-utensils",
+     "name": "Brass utensils",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the alloy, the weight and the forming."
+    }
+   ]
+  },
+  {
+   "slug": "camphor",
+   "name": "Camphor",
+   "kind": "premium",
+   "gate": "The deciding facts are the camphor's purity and what it is cut with.",
+   "blurb": "Camphor by what is actually in the tablet, because most of the aisle is paraffin with a camphor smell.",
+   "branches": [
+    {
+     "slug": "camphor-tablets",
+     "name": "Tablets",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the camphor content against the filler, and the burn time."
+    }
+   ]
+  },
+  {
+   "slug": "cotton-clothing",
+   "name": "Cotton clothing",
+   "kind": "premium",
+   "gate": "The deciding facts are the cotton, the count and the making.",
+   "blurb": "Cotton by the yarn and the weave, because handloom is a claim before it is a fabric.",
+   "branches": [
+    {
+     "slug": "handloom-cotton",
+     "name": "Handloom cotton",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a maker who prints the cotton count, the weave and where it was woven."
+    }
+   ]
+  },
+  {
+   "slug": "protein-powders",
+   "name": "Protein powders",
+   "kind": "premium",
+   "gate": "The deciding facts are the measured protein per scoop, the amino profile and what an accredited lab found, not the label's claim.",
+   "blurb": "Protein by what a lab measured in the tub, because the label is written by the seller.",
+   "branches": [
+    {
+     "slug": "whey",
+     "name": "Whey protein",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is an accredited lab result on protein content per scoop and heavy-metal screening for a brand sold here."
+    }
+   ]
+  },
+  {
+   "slug": "makhana-and-roasted-snacks",
+   "name": "Makhana and roasted snacks",
+   "kind": "premium",
+   "gate": "The deciding facts are the grade of the foxnut, how it was roasted, and what the pack weighs against its price.",
+   "blurb": "Makhana by grade and roast, because the aisle sells five sizes as one word.",
+   "branches": [
+    {
+     "slug": "makhana",
+     "name": "Makhana",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a packer who prints the grade (the count per kilo) and the roast, at a price that makes the grade comparable."
+    }
+   ]
+  },
+  {
+   "slug": "kombucha-and-fermented-drinks",
+   "name": "Kombucha and fermented drinks",
+   "kind": "premium",
+   "gate": "The deciding facts are the culture, the sugar left after fermentation, and whether it is live.",
+   "blurb": "Fermented drinks by what is left in the bottle, because sweet tea is not kombucha.",
+   "branches": [
+    {
+     "slug": "kombucha",
+     "name": "Kombucha",
+     "gate": "",
+     "state": "unread",
+     "emptyHead": "Not read yet",
+     "empty": "Not read yet. What would card this is a brewer who prints the sugar at bottling and whether the bottle is live, unpasteurised and cold-chain."
+    }
+   ]
+  }
+ ]
+}

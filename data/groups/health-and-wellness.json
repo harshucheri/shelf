@@ -242,7 +242,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.2 from 91,236 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Protein per gram that real food struggles to match in India, from a label that has been independently assayed for years.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "bar": "2026-12-30"
       }
      ]
     }
@@ -371,7 +372,8 @@
         "photos/p15/gel-voltaren-30g-1.jpg"
        ],
        "image": "photos/p15/gel-voltaren-30g-1.jpg",
-       "why": "Twice the diclofenac of Volini's gel: 2% against 1.16%, and Rs 145 a gram of the drug against Rs 297."
+       "why": "Twice the diclofenac of Volini's gel: 2% against 1.16%, and Rs 145 a gram of the drug against Rs 297.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -547,7 +549,8 @@
        "checked": "2026-12-28",
        "evidenceNote": "The rating is Flipkart's, 4.2 from 7,961. Tynor's own store sells the same belt at 930.40 in every size, so the marketplace price is not a premium. The photograph is Tynor's own, showing the belt worn with the wordmark on it, cropped to 4:5.",
        "ratingsNote": "on Flipkart",
-       "why": "Holds the lower back still while the muscles settle, which is what a belt can do. It does not strengthen anything, so the exercises still matter."
+       "why": "Holds the lower back still while the muscles settle, which is what a belt can do. It does not strengthen anything, so the exercises still matter.",
+       "bar": "2026-12-30"
       }
      ]
     }
@@ -597,7 +600,8 @@
        "beat": "It wins on the two things that decide whether a home monitor is any use - a big review base behind its accuracy, 67,625 ratings at 4.3, and the lowest price of the three here at Rs 1,670 against a Rs 2,166 maker list. Where it loses is memory: it holds the reading on screen but not a history, so if you need a month of readings to show a doctor, the Bluetooth model is the one above. Cost to own is close to nothing: four AA cells about once a year, no strips, no filters, and the cuff is the only part that wears. Suits one person taking a reading a few times a week; a household tracking two people, or anyone whose doctor wants a log, should take the 7140T1.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
-       "why": "Inflates only as far as the reading needs instead of squeezing to a fixed point, so it is easier to sit through and less likely to read high."
+       "why": "Inflates only as far as the reading needs instead of squeezing to a fixed point, so it is easier to sit through and less likely to read high.",
+       "bar": "2026-12-30"
       },
       {
        "brand": "Omron",
@@ -631,7 +635,8 @@
        "beat": "It wins on guidance: the cuff guide and movement detection catch the two mistakes that produce a wrong number at home. Where it loses is price against the 7124, roughly Rs 230 more for those guides and no more accuracy, and it still keeps no history. Cost to own is the same as the 7124 - batteries once a year, nothing consumable. Suits a first-time user or an older parent; if you already know how to sit and wrap a cuff, the 7124 does the same job for less.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Tells you when the cuff is sitting badly or you moved, which is what stops you believing a wrong number."
+       "why": "Tells you when the cuff is sitting badly or you moved, which is what stops you believing a wrong number.",
+       "bar": "2026-12-30"
       },
       {
        "brand": "Omron",
@@ -665,7 +670,8 @@
        "beat": "It wins on the one thing the cheaper two cannot do: a record. Where it loses is price and simplicity - it is the most expensive of the three and it depends on an app that has to keep working, so a phone-averse user gets nothing from it. Cost to own is the same batteries plus a phone that stays paired; nothing expires. Suits anyone whose doctor asked for a log, or a household where two people both need tracking; a single occasional reading is better served by the 7124.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Keeps a month of morning and evening readings on your phone and tracks two people separately, which is what a doctor asks to see."
+       "why": "Keeps a month of morning and evening readings on your phone and tracks two people separately, which is what a doctor asks to see.",
+       "bar": "2026-12-30"
       }
      ]
     },
@@ -909,7 +915,8 @@
          "k": "Price",
          "v": "Rs 345.51 for any of the three sizes"
         }
-       ]
+       ],
+       "bar": "2026-12-30"
       }
      ]
     },

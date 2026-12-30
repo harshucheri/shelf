@@ -163,7 +163,11 @@
     const oldest = siteOldest();
     const counts = document.getElementById('footcounts');
     if (counts) counts.textContent = `${DATA.groups.length} groups · ${cats.length} categories · ${branchCount()} branches`;
-    footmeta.textContent = `${picks} ${picks === 1 ? 'pick' : 'picks'} · oldest check ${oldest ? prettyDate(oldest) : DATA.built}${BUILD ? ' · build ' + BUILD : ''}${DATAHASH ? ' · data ' + DATAHASH : ''}`;
+    /* Cards, then how many of them have been judged against the current bar.
+       The raw card count is the biggest number on the page and the one a reader
+       trusts most, so it cannot stand alone while most cards predate the bar. */
+    const barred = allCats().reduce((n, c) => n + c.branches.reduce((m, b) => m + listPicks(b).filter((p) => p.bar).length, 0), 0);
+    footmeta.textContent = `${picks} ${picks === 1 ? 'card' : 'cards'} · ${barred} checked to this bar · oldest check ${oldest ? prettyDate(oldest) : DATA.built}${BUILD ? ' · build ' + BUILD : ''}${DATAHASH ? ' · data ' + DATAHASH : ''}`;
   }
 
   /* The date a branch, a category or the whole shelf was checked is the OLDEST
