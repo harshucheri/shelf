@@ -1723,3 +1723,7 @@ Main's evening instruction: every empty branch ends with the same full reason as
 **Philips WiZ 9 W smart bulb.** Philips' own India page prints 9 W, low dimming, the WiZ app and an MRP of Rs 1,999 - and no lumens, no colour temperature and no protocol beyond the word Wi-Fi in the title. The smart-bulbs gate asks for lumens, colour temperature, the protocol and a local control path, so it fails on three of four.
 **Wipro Garnet 9 W B22 RGB smart bulb, NS9400.** The Moglix listing prints 16 million colours and voice assistants, no lumens, and is out of stock. Fails the same gate.
 That is the pattern in this group: the Indian listings sell smart lighting on colour counts rather than on lumens, which is the one figure that says how much light comes out.
+
+## Carded: lighting-and-decor / wall-clocks / metal-case, Titan W0007MA03, 30 Dec 2026
+
+**Titan metallic wall clock, 30 x 30 cm, Rs 2,895.** A metal frame with a glass front and silent sweep movement, both named by Titan, at the 30 cm dial the gate asks for. This is the branch the Seiko read could not fill: Seiko's India store sells ten wall clocks and every quiet-sweep one has a plastic case. No marketplace score is attached - Flipkart lists several 30 cm Titan clocks between Rs 1,595 and Rs 3,095 and none could be matched to model W0007MA03 on the day, so a look-alike's score was not borrowed. The specific alloy and the warranty term are not printed by either source and the card says so.

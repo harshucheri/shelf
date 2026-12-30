@@ -572,10 +572,56 @@
      "slug": "metal-case",
      "name": "Metal case",
      "gate": "A metal case named, a quiet sweep movement named, and a dial at least 30 cm across.",
-     "picks": [],
-     "emptyHead": "Not checked yet",
-     "empty": "Nothing has been read for a metal-cased wall clock in India yet. What it needs: a maker page naming the case metal, naming the movement as quiet or sweeping, and printing a price for a model sold here.",
-     "state": "unread"
+     "picks": [
+      {
+       "brand": "Titan",
+       "name": "Metallic wall clock, 30 x 30 cm, silent sweep",
+       "price": 2895,
+       "store": "Titan",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate is attached: Flipkart carries several 30 cm Titan clocks but none could be matched to this model number (W0007MA03) on the day, and a look-alike listing's score is not this clock's score.",
+       "url": "https://www.titan.co.in/product/titan-metallic-wall-clock-rose-gold-color-metal-frame-wall-clock-with-silent-sweep-technology-w0007ma03.html",
+       "image": "photos/p23/clock-titan-w0007ma03-1.jpg",
+       "images": [
+        "photos/p23/clock-titan-w0007ma03-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Case",
+         "v": "a metal frame in rose gold, with a glass front over the dial"
+        },
+        {
+         "k": "Movement",
+         "v": "silent sweep, named by Titan - the second hand moves continuously instead of ticking"
+        },
+        {
+         "k": "Size",
+         "v": "30 cm by 30 cm, the dial size the gate asks for"
+        },
+        {
+         "k": "Dial",
+         "v": "white with black numerals and hands"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 2,895 on Titan's own store"
+        },
+        {
+         "k": "What is not printed",
+         "v": "the specific alloy behind the metal frame and the clock's warranty term; both are named as absent rather than guessed"
+        }
+       ],
+       "proof": "Rs 2,895 on Titan's own store, read 30 Dec 2026. The specification is Titan's own from the same page: a metal-framed wall clock with a glass front, silent sweep movement, 30 x 30 cm, white dial. Flipkart lists several 30 cm Titan wall clocks between Rs 1,595 and Rs 3,095, but none could be matched to model W0007MA03 on the day, so no marketplace score is attached rather than a look-alike's.",
+       "what": "A 30 cm metal-framed wall clock whose maker names the movement as a silent sweep.",
+       "does": "It runs without the tick that makes a wall clock audible in a quiet room, and at 30 cm the dial is readable across a room rather than from a metre away. The frame is metal, which is the point at this price: the plastic-cased clocks that dominate the market yellow and crack, and the quiet ones are almost all plastic.",
+       "beat": "Wall clocks are where the two facts that matter - a case that is not plastic and a movement that does not tick - are almost never printed together. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep has a plastic case; this is the metal-cased one that names its movement. It is carded on the maker's page, with no marketplace score because the model could not be matched to a listing, and with the alloy and the warranty named as unprinted rather than guessed.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (titan.co.in) read 30 Dec 2026 for the case, movement, size and price. Flipkart's Titan 30 cm listings were checked the same day and could not be matched to the model number, so no marketplace aggregate is attached. The alloy and warranty are not printed by either source.",
+       "why": "A metal case, a silent sweep movement, and a 30 cm dial.",
+       "bar": "2026-12-30"
+      }
+     ]
     }
    ]
   }
