@@ -846,48 +846,10 @@
      "slug": "mechanical-dress",
      "name": "Mechanical dress",
      "gate": "An automatic movement named, a case size printed, and a service route in India.",
-     "picks": [
-      {
-       "name": "Seiko Presage Classic Series 'Fushi-iro', 36 mm",
-       "brand": "Seiko",
-       "price": 110000,
-       "store": "Seiko",
-       "url": "https://www.seikowatches.com/in-en/products/presage/spb523j1",
-       "image": "photos/p18/watch-seiko-presage-spb523j1-1.jpg",
-       "images": [
-        "photos/p18/watch-seiko-presage-spb523j1-1.jpg"
-       ],
-       "why": "A dress automatic at 36 mm with a dual-curved sapphire crystal and 72 hours of reserve: the size, the glass and the reserve a shirt cuff asks for.",
-       "proof": "Seiko's own India page for SPB523J1, read 30 Dec 2026, prints the caliber 6R51, automatic with manual winding, 72 hours of reserve, +25 to -15 seconds a day, 24 jewels, a 36.0 mm case 12.5 mm thick with a 41.4 mm lug-to-lug, a dual-curved sapphire crystal with anti-reflective coating on the inner surface, 10 bar of water resistance and a deployment clasp, at Rs 1,10,000. The dial in the maker's own photograph prints 'Automatic 3 Days', so the reserve is on the watch and not only on the web page. Named and not chosen: the Tissot Le Locle 39.3 mm (T006.407.11.033.00) at Rs 82,500 on Tissot's own India site the same day - its crystal and water resistance did not print on the page I read, so it is not compared on figures I could not read. Seiko's own India service page, read the same day, lists service centres in Kochi, Ahmedabad, Delhi and Bengaluru among others, so the service route is real in India. No rating, review count or bestseller is used as evidence.",
-       "checked": "2026-12-30",
-       "specs": [
-        {
-         "k": "Movement",
-         "v": "Seiko 6R51 automatic, manual winding, 24 jewels"
-        },
-        {
-         "k": "Reserve",
-         "v": "72 hours, printed on the dial as 'Automatic 3 Days'"
-        },
-        {
-         "k": "Crystal",
-         "v": "Dual-curved sapphire, anti-reflective coating inside"
-        },
-        {
-         "k": "Case",
-         "v": "36.0 mm across, 12.5 mm thick, 41.4 mm lug-to-lug, super-hard coated steel"
-        },
-        {
-         "k": "Water resistance",
-         "v": "10 bar"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 1,10,000 on Seiko's own India site"
-        }
-       ]
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "No product clears the bar",
+     "empty": "Read on 30 Dec 2026. The Seiko Presage that stood here was the best dress watch at its price, which is the frame that has gone. A dress watch that beats the Submariner in the branch beside it on merit, at a price a reader can check, has not been found: the Reverso Tribute, the Lange 1 and the Patek 5811 are all finer watches, and none of the three publishes an Indian price - JLC prints price on request, Lange and Patek print nothing here. What would open this is a dress watch with a house or authorised-retailer Indian price that beats the Submariner on movement and finishing."
     },
     {
      "slug": "dive-and-sports",
@@ -895,48 +857,57 @@
      "gate": "A depth rating, a bezel that turns one way, and a crystal named.",
      "picks": [
       {
-       "name": "Seiko Prospex 1965 Heritage Diver's, 40 mm",
-       "brand": "Seiko",
-       "price": 125000,
-       "store": "Seiko",
-       "url": "https://www.seikowatches.com/in-en/products/prospex/spb451j1",
-       "image": "photos/p18/watch-seiko-prospex-spb451j1-1.jpg",
+       "brand": "Rolex",
+       "name": "Submariner Date 126610LN, Oystersteel, 41 mm",
+       "price": 1104000,
+       "store": "Rolex",
+       "buyLabel": "Rolex India price",
+       "url": "https://www.rolex.com/en-in/watches/submariner/m126610ln-0001",
+       "image": "photos/p20/watch-rolex-submariner-1.jpg",
        "images": [
-        "photos/p18/watch-seiko-prospex-spb451j1-1.jpg"
+        "photos/p20/watch-rolex-submariner-1.jpg"
        ],
-       "why": "A 300 m diver's watch: curved sapphire, a one-way bezel and 72 hours of movement in a 40 mm case that wears thin.",
-       "proof": "Seiko's own India page for SPB451J1, read 30 Dec 2026, prints the caliber 6R55, automatic with manual winding, 72 hours of reserve, +25 to -15 seconds a day, 24 jewels; a 40.0 mm case 13.0 mm thick with a 46.4 mm lug-to-lug and 168 g on the bracelet; a curved sapphire crystal with anti-reflective coating on the inner surface; LumiBrite on the hands, indices and bezel; a unidirectional rotating bezel, a screw-down crown and a screw case back; and the rating printed as 300m / 1000ft diver's. The dial in the maker's own photograph prints 'DIVER'S 300m' and 'AUTOMATIC 3 DAYS', so both the rating and the reserve are on the watch. Rs 1,25,000 on Seiko's India Prospex lineup page the same day. Seiko's India service page lists service centres in Kochi, Ahmedabad, Delhi and Bengaluru. Named and not chosen: the Tissot Seastar 1000 43 mm (T1204071704100) at Rs 90,500 on Tissot's own India site the same day - its spec table did not render to a page I could read, so its crystal, bezel insert and depth rating are not compared here, and 43 mm is a bigger watch than this one. No rating or review count is used as evidence.",
-       "checked": "2026-12-30",
        "specs": [
         {
-         "k": "Movement",
-         "v": "Seiko 6R55 automatic, manual winding, 24 jewels"
+         "k": "Case",
+         "v": "41 mm Oyster case, Oystersteel"
         },
         {
-         "k": "Reserve",
-         "v": "72 hours, printed on the dial as 'Automatic 3 Days'"
-        },
-        {
-         "k": "Crystal",
-         "v": "Curved sapphire, anti-reflective coating inside"
-        },
-        {
-         "k": "Depth rating",
-         "v": "300 m diver's, printed on the dial"
+         "k": "Water resistance",
+         "v": "300 m, Triplock winding crown"
         },
         {
          "k": "Bezel",
-         "v": "Unidirectional rotating, LumiBrite pip"
+         "v": "Unidirectional 60-minute, black Cerachrom insert, platinum-coated numerals"
         },
         {
-         "k": "Case",
-         "v": "40.0 mm across, 13.0 mm thick, 46.4 mm lug-to-lug, 168 g"
+         "k": "Movement",
+         "v": "Calibre 3235, Chronergy escapement, self-winding"
         },
         {
-         "k": "Price",
-         "v": "Rs 1,25,000 on Seiko's India site"
+         "k": "Reserve",
+         "v": "About 70 hours"
+        },
+        {
+         "k": "Rate",
+         "v": "-2 to +2 seconds a day after casing, Superlative Chronometer"
+        },
+        {
+         "k": "Bracelet",
+         "v": "Oyster, three-piece solid links, Oystersteel"
+        },
+        {
+         "k": "Guarantee",
+         "v": "Five years"
         }
-       ]
+       ],
+       "proof": "Read on Rolex's own India pages and at Ethos, an authorised Rolex retailer, on 30 Dec 2026. Rolex prints Rs 11,04,000 for ref 126610LN on its India page, and Ethos prints the same figure as MRP inclusive of GST, so the number is the house price rather than a shop's discount. Rolex prints a 41 mm Oyster case and Oyster bracelet in Oystersteel, a unidirectional 60-minute bezel with a black Cerachrom insert and platinum-coated numerals, waterproofness to 300 m through a Triplock crown, and calibres 3230 and 3235 with the Chronergy escapement, about 70 hours of reserve, the Superlative Chronometer rate of -2 to +2 seconds a day after casing, and a five-year guarantee.",
+       "what": "The reference mechanical watch: a 300 m diver in steel that is also the one you wear to dinner.",
+       "does": "It is the whole of what a mechanical watch has to do in one object - in-house movement held to -2/+2 seconds a day, 70 hours of reserve, 300 m, and a bracelet that takes a desk and a sea wall without being a special-occasion watch.",
+       "beat": "The Seiko Prospex that stood here was the best diver at its price, which is the frame that has gone. Above this sit finer watches - the Lange 1 with its 368-part hand-finished calibre, the Patek 5811 in white gold, the Reverso Tribute - and not one of the three publishes an Indian price: JLC prints price on request, Lange and Patek print nothing here. A card cannot quote a number nobody can check, so they are named rather than carded. What the Submariner has is a house price and a boutique you can walk into.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Rolex's own India product and collection pages, cross-checked against an authorised retailer's listing of the same reference, read 30 Dec 2026.",
+       "why": "The best mechanical watch sold here at a price the house publishes: 300 m, calibre 3235, 70 hours."
       }
      ]
     },
