@@ -5563,3 +5563,22 @@ Both were held on 30 Dec with a pull date of 1 Jan 2027: a card whose only marke
 **What the branches look like now.** pillows/cervical-contour keeps Organic Sleep's natural latex contour pillow, sold direct from the maker with no count. mattress-toppers/mattress-toppers-latex is empty, which the shelf allows: the only other topper in that branch is SleepyCat's own latex topper, and nothing in the Indian market I have read prints a GOLS certification on a listing with a count behind it.
 
 **For main:** these are removals under the 1 Jan deadline, not under the quality bar. The GOLS topper may well be a good product; nothing readable ties it to a crowd, and the rule does not allow a card to stand on an unmatched listing.
+
+## Two branches are unfilled, and what they are waiting for (31 Dec 2026)
+
+Main's instruction after the two pulls: an empty branch is a to-do, not a state the shelf allows to stand, and a placeholder in a branch is what the bar exists to prevent. Recording both branches as unfilled, with what is being looked for.
+
+**mattress-toppers/mattress-toppers-latex - unfilled.** The requirement: a latex topper whose certification is printed, whose maker prints a model or variant name, and whose marketplace listing carries that name with a real count above the 4.0 floor. What was checked today and why each failed:
+
+- **Coirfit Biolife 7-Zone Latex with Talalay Tech** - it is a 4-inch latex mattress, not a topper, and its Flipkart page prints 4.1 from 11 against the tile's 4.1 from 259, so the count is not readable as one figure. Out on both counts.
+- **Aeronix 2-inch latex topper** - 3.1 from 34, below the floor.
+- **DozeIQ and NITYAM latex toppers** - no count at all, and no certification printed.
+- **Dreamzee** - the maker sells a GOTS-fabric latex topper direct, but on Flipkart the brand only has a baby crib mattress. Unmatchable at a marketplace count.
+- **Organa** - sells a latex topper on its own store; no Flipkart presence surfaced.
+- **SleepyCat** - see the maker fact below.
+
+**pillows/cervical-contour - a placeholder, not a pick.** Organic Sleep's latex contour pillow is sold direct with no count and nothing to match. The branch needs a cervical pillow whose maker prints the model and whose listing carries it with a count above the floor. Seen on Flipkart today but not yet read for parts: MY ARMOR Cool Gel memory foam cervical pillow at 4.1 from 3,983, FOVERA cervical pillow at 4.0 from 1,086, HOMBOX Cervical Pillow Pro at 4.0 from 660. The Sleep Company's own SmartGrid listing sits at 3.7 from 64, below the floor.
+
+**A fact about a maker, recorded as main asked:** SleepyCat prints no model or variant name anywhere on its product pages - its latex topper page is headed "Natural Latex Mattress Topper" and sells by size and thickness only. That makes every SleepyCat product unmatchable against a marketplace listing that is titled by anything other than the product family, which is why its topper could not be confirmed and why its Flipkart listings will keep failing the same test.
+
+**Also fixed today:** the SleepyCat Original Ortho mattress card read 12,339 ratings; the listing reads 12,341 today, so the card now says 12,341. The Wakefit EcoLatex (4.3 from 8,175) and Elevate (4.4 from 5,709) cards were re-read and are correct.
