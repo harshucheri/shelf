@@ -171,6 +171,8 @@
      card, and taking the newest date makes one fresh card cover a stale page. */
   const oldestOf = (picks) => picks.reduce((d, p) => (p.checked && (!d || p.checked < d) ? p.checked : d), '');
   const oldestUnder = (c) => oldestOf(c.branches.flatMap((b) => listPicks(b)));
+  const newestOf = (picks) => picks.reduce((d, p) => (p.checked && (!d || p.checked > d) ? p.checked : d), '');
+  const newestUnder = (c) => newestOf(c.branches.flatMap((b) => listPicks(b)));
   const siteOldest = () => oldestOf(allCats().flatMap((c) => c.branches.flatMap((b) => listPicks(b))));
 
   /* ---------- navigation ---------- */
@@ -421,9 +423,15 @@
     document.body.classList.add('bs');
     const g = DATA.groups.find((x) => x.categories.some((y) => y.slug === c.slug));
     const pickTotal = c.branches.reduce((n, b) => n + listPicks(b).length, 0);
-    const oldest = oldestUnder(c);
+    /* The header date is the newest check inside the category, not the oldest:
+       a category rebuilt this morning read "Checked 28 December" because one
+       card in it had not been re-read yet, and a stale stamp over fresh work is
+       what makes a reader distrust the page. The count of older cards is kept
+       beside it, so the staleness is stated rather than hidden. */
+    const newest = newestUnder(c);
+    const stale = c.branches.flatMap((b) => listPicks(b)).filter((p) => p.checked && p.checked < newest).length;
     const meta = pickTotal
-      ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(oldest)}`
+      ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(newest)}${stale ? ` · ${stale} older` : ''}`
       : statusOf(c.branches);
     const rows = c.branches.map((b, i) => {
       const bg = (b.gate && b.gate !== c.gate) ? b.gate : (b.desc || '');
