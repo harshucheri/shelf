@@ -1625,3 +1625,11 @@ Main's addition, applied to every chair card: where a chair prints no load ratin
 **Godrej Interio Neolite 2-door steel almirah (Flipkart).** No ratings on the listing at all, so it fails the floor before the gate.
 
 **Wakefit Twill 2-door wardrobe.** Engineered wood, three adjustable shelves and one fixed, 1-year warranty, Rs 9,900. "Engineered wood" is not a board grade, so the hinged gate fails on the first clause.
+
+## Read but not carded: dining tables, two reads, 30 Dec 2026
+
+**IKEA SKOGSTA dining table, 235 x 100 cm, Rs 42,990.** The best documentation in the branch on the wood: solid acacia with a clear acrylic lacquer, and all three dimensions printed. It prints no warranty term, and the solid-wood dining gate asks for one, so it does not pass. That is a maker choosing not to state a term rather than an impossible fact, so the gate stays.
+
+**IKEA TONSTAD extendable table, 140/196 x 85 cm, Rs 39,990.** Extends from four to six seats and prints both sizes, which is the extension fact the branch wanted, but the frame is particleboard with acrylic paint and melamine foil, not wood, so the extendable gate fails on the frame.
+
+**What would open both:** a solid-wood table from a maker who prints species, dimensions and a warranty together - the Indian sheesham sellers print a warranty and rarely a species with a moisture figure; IKEA does the reverse.
