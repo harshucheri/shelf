@@ -585,3 +585,13 @@ A maker's own store rating is a self-selected sample: the people who bought dire
 Worked on the two SleepyCat cards: the pillow now carries 4.3 from 3,220 on Flipkart as its rating, with the direct-store 4.75 from 1,827 labelled as secondary; the Hybrid Latex carries 4.2 from 6,181 on Flipkart against 4.77 from 3,076 direct. Omron the other way: 4.3 from 67,625 on Flipkart governs, and the maker's 4.9 from 323 does not.
 
 **The typo check that found the one real error**: the same count printed twice with two different scores means one of the two is wrong. Wakefit's 4.3 against 4.4 on 8,173 was that, and the card now shows the lower pending a browser read.
+
+## Amazon is unavailable to this account (30 Dec 2026)
+
+The browser refuses amazon.in outright - "temporarily unavailable in Instinct while the team works with Amazon" - so an Amazon link cannot be verified in the browser, and the text fetch returns review counts without the star score. That means:
+
+- **Where a card's only marketplace is Amazon**, the score cannot be read today. The card says that in the open: what was readable, and that the marketplace aggregate could not be read.
+- **Where Flipkart also lists the product, Flipkart governs** and is read in the browser (its page carries "Ratings and reviews / 4.3 / based on 8,175 ratings by Verified Buyers").
+- **Do not treat an Amazon count without a score as a rating.** It is half a fact and it does not clear anything.
+
+Flipkart reading recipe, working: navigate in the cloud browser, then evaluate `document.body.innerText`, search for "Ratings and reviews", and take the score and the count that follows. The text fetch of a Flipkart page returns no rating at all, so the browser is the only route there.

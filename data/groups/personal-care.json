@@ -427,7 +427,7 @@
        "price": 251,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 292,
+       "ratings": 294,
        "url": "https://www.flipkart.com/colgate-kids-2-5-years-bubble-fruit-flavor-toothpaste/p/itm727e6419ba8c2?pid=TPSGUV4FQTD6FZSX",
        "image": "photos/p2/toothpaste-colgate-kids25-1.jpg",
        "images": [
@@ -650,7 +650,7 @@
        "images": [
         "photos/p6/toothpaste-oracura-10nha-1.jpg"
        ],
-       "ratingsNote": "no owner count claimed - the maker's page prints no rating",
+       "ratingsNote": "no marketplace aggregate readable: Amazon.in is unavailable to this account, and the maker's own store shows no review count on the product page, read 30 Dec 2026",
        "specs": [
         {
          "k": "Active",
@@ -713,7 +713,7 @@
        "price": 129,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 713,
+       "ratings": 714,
        "url": "https://www.flipkart.com/oral-b-essential-floss-waxed-dental-floss/p/itmc2a02c26b9cf9?pid=DFSDWFVAZ6M6HGKZ",
        "image": "photos/p2/floss-oralb-essential-1.jpg",
        "images": [
@@ -787,7 +787,8 @@
        "beat": "Where it loses: it is not a medicated rinse. Chlorhexidine, the one mouthwash ingredient with a clinical claim behind it, is a prescription-strength product sold through dentists, and it stains teeth with long use - which is why this branch's gate rules it in only when a rinse does something beyond mint without staining. Miswak extract is a botanical, so the evidence behind it is traditional rather than trial-based, and the brand store publishes no rating at all, so this card rests on the printed ingredients and the label rather than on owners.",
        "checked": "2026-12-29",
        "evidenceNote": "The branch was closed on the marketplace's thin record - Listerine Coolmint at 4.2 from 164 ratings was the largest base in the aisle. Checked at the maker: Himalaya's own store prints the active, the alcohol-free claim and the directions, so the branch's gate - a rinse that does something beyond mint without staining - is answered by the spec rather than by a count.",
-       "why": "Alcohol-free, so it does not burn, and it slows plaque rather than flavouring water."
+       "why": "Alcohol-free, so it does not burn, and it slows plaque rather than flavouring water.",
+       "ratingsNote": "no marketplace aggregate readable: Amazon.in is unavailable to this account, and Himalaya's own store shows 5.0 from 3 reviews, which is not a crowd"
       }
      ]
     },
