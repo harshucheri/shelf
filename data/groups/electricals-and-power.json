@@ -527,7 +527,8 @@
      "name": "MCBs",
      "gate": "A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.",
      "emptyHead": "Every breaker here prints its breaking capacity, and none has a thousand owners",
-     "empty": "The heading on this branch was wrong and is now corrected: Polycab's Polyshield C16 does print 10 kA in its own name, Dewon's prints 10 kA, and Havells' X7 is a 16 A single pole at Rs 448. What none of them has is owners - the Polycab carries 34 ratings, the Dewon 13, the Havells 4, and a 16 A breaker runs Rs 173 to Rs 300 with the counts thin across the whole aisle. A breaker is the one thing in a house that is never looked at again until it saves you, so a branch closed on a missing sample is the right answer here rather than a card built on thirteen opinions."
+     "empty": "The heading on this branch was wrong and is now corrected: Polycab's Polyshield C16 does print 10 kA in its own name, Dewon's prints 10 kA, and Havells' X7 is a 16 A single pole at Rs 448. What none of them has is owners - the Polycab carries 34 ratings, the Dewon 13, the Havells 4, and a 16 A breaker runs Rs 173 to Rs 300 with the counts thin across the whole aisle. A breaker is the one thing in a house that is never looked at again until it saves you, so a branch closed on a missing sample is the right answer here rather than a card built on thirteen opinions.",
+     "state": "read"
     }
    ],
    "blurb": "Switches, breakers and wire, by the rating printed on them."
@@ -637,7 +638,8 @@
      "name": "Button cells",
      "gate": "A coin cell that names its chemistry and its date code, in a pack small enough to use before it drains.",
      "emptyHead": "Nothing separates one CR2032 from another",
-     "empty": "A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between."
+     "empty": "A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between.",
+     "state": "read"
     }
    ],
    "blurb": "AA, AAA and coin cells, by chemistry and cost per cell."

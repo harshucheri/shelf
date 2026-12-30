@@ -98,14 +98,17 @@
      "name": "Benches",
      "gate": "A bench that holds its angle under load, with a pad that does not bottom out.",
      "empty": "The benches with four-figure samples are both rated 3.8 - SLOVIC's seven-position bench from 4,563 ratings and Sporto's S-102 from 1,163 - and the ones that clear four stars are rated by a few hundred people at most (Lifelong 4.4 from 429, Sparnod 4.1 from 56). Boldfit's ProLift prints the two things a bench ought to print, a 250 kg capacity and eight backrest positions on a triangular steel frame, at Rs 4,899, but prints no pad density and carries no rating count anywhere. Pad density is printed by no bench sold in India at any price, so the gate here is answerable and the door is what closes the branch: the market's benches are either cheap and rated low by thousands or decent and rated by hundreds.",
-     "emptyHead": "No bench here clears four stars on a real sample"
+     "emptyHead": "No bench here clears four stars on a real sample",
+     "state": "read"
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
      "gate": "A bar with a stated tensile strength and plates whose weight is what the label says.",
      "empty": "Re-read at the makers on 29 Dec 2026. Kore's own store lists a 26 mm weight-lifting bar at Rs 3,000 and its product record carries no description at all - no tensile strength, no shaft diameter tolerance, no bearing type - so the maker route that was missing is now tried and still empty. YMD's 7 ft bar is 4.3 from 164 ratings, LCARNO's 5 ft 4.5 from 89, Konark's 4.1 from 23, and none of them states bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is a broken wrist, so the branch stays closed with both halves of the reason named.",
-     "emptyHead": "No bar prints its tensile strength, and no set is rated by a thousand"
+     "emptyHead": "No bar prints its tensile strength, and no set is rated by a thousand",
+     "state": "read",
+     "stateDate": "2026-12-29"
     }
    ],
    "blurb": "The four things a home gym is actually built from, in the order most people buy them."
@@ -164,7 +167,8 @@
      "name": "Blocks",
      "gate": "A block that holds your weight on one hand without flexing, in a pair you can stack.",
      "emptyHead": "No block here is rated by a thousand people",
-     "empty": "The yoga blocks in this market are Rs 250 to Rs 550 accessories, and the best samples are HOMEGALLEY's pair with a belt at 674 ratings, Strauss at 379 and GOCART at 285. Nothing reaches four figures, so the branch is closed by the door rather than by the gate: a block either holds your weight on one hand or it does not, and no listing that sells enough of them to be worth trusting has been found."
+     "empty": "The yoga blocks in this market are Rs 250 to Rs 550 accessories, and the best samples are HOMEGALLEY's pair with a belt at 674 ratings, Strauss at 379 and GOCART at 285. Nothing reaches four figures, so the branch is closed by the door rather than by the gate: a block either holds your weight on one hand or it does not, and no listing that sells enough of them to be worth trusting has been found.",
+     "state": "read"
     },
     {
      "slug": "straps",
@@ -270,7 +274,8 @@
      "name": "Massage chairs",
      "gate": "A chair that can be serviced where you live, because 60 kg cannot be carried to a service centre.",
      "emptyHead": "No chair has owners and service in Delhi",
-     "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here."
+     "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here.",
+     "state": "read"
     },
     {
      "slug": "foam-rollers",
@@ -318,7 +323,8 @@
      "name": "Compression",
      "gate": "Compression that states its pressure in millimetres of mercury, worn for a reason rather than a feeling.",
      "emptyHead": "Compression is a pharmacy purchase, not a shelf pick",
-     "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg."
+     "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg.",
+     "state": "read"
     }
    ],
    "blurb": "What you use after the workout: a roller for a tight quad, a gun for a knot, and a strap that holds a stretch."

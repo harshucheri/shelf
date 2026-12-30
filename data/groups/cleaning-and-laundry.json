@@ -194,7 +194,8 @@
      "name": "Manual mops",
      "gate": "A wringer that works, a handle long enough to save your back, and refills you can buy.",
      "empty": "The spin mops that sell most sit at 4.1 from 63,300 and 4.1 from 55,100 on Amazon, and 3.9 from 49,900 on Flipkart. The biggest sellers here are not the best-liked ones, which is the whole warning about this category. A mop is a wringer and a handle, and this stays open until one is better made rather than better advertised.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Vacuuming and mopping, from a robot that runs while you are out to a stick you pull out for crumbs and hair."
@@ -334,7 +335,8 @@
       }
      ],
      "empty": "Nothing sold here as a general hand-wash or bucket-wash liquid has enough of a buyer record to put on the page. The liquids with the deep counts are all machine liquids, and they sit in the front-load and top-load branches above. The branch stays empty rather than filled with a stand-in.",
-     "emptyHead": "Not built yet"
+     "emptyHead": "Not built yet",
+     "state": "unread"
     },
     {
      "slug": "bars",
@@ -388,7 +390,8 @@
       }
      ],
      "empty": "Fabric conditioner is where the marketplace counts are thinnest: Comfort's own listings top out at 4.0 from 303 ratings, Ezee at 4.1 from 74, and the only listing with a deep count is a Higard bottle at 4.1.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "What washes the clothes: liquid for the machine you have, a bar for the collar, and the care that keeps them lasting."
@@ -462,7 +465,8 @@
      "name": "Bars",
      "gate": "A bar that cuts grease on a plate without scratching the glaze.",
      "empty": "The bar with the sample is Vim 100 g at Rs 10, rated 4.2 from 5,902 ratings, which is Rs 100 a kilo and the cheapest way to wash a dish. Two things stop the card. A bar is rubbed on the plate, so there is no printed dose and no cost per wash to put beside the gel, only a price per gram. And the listing frames for it are the tub pack and a composed \"power of 100 lemons\" advert rather than a photograph of the 100 g bar, so there is no frame of the thing being sold. The branch fills when a listing shows the bar itself and a maker prints how many washes a bar gives.",
-     "emptyHead": "No bar has both a sample and a clean frame of the bar itself"
+     "emptyHead": "No bar has both a sample and a clean frame of the bar itself",
+     "state": "read"
     },
     {
      "slug": "machine-tablets",
@@ -528,21 +532,24 @@
      "name": "Pedal bins",
      "gate": "Litres, the pedal's mechanism and the bag size it takes, in a body that will not dent.",
      "empty": "Pedal bins top out at 4.0 from 888 on Amazon and 4.6 from 39 on Flipkart. A pedal bin's whole life is the pedal, and the models with thousands of owners behind them are the ones where the pedal has failed.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "sensor-bins",
      "name": "Sensor bins",
      "gate": "Litres, the sensor's range and the power source, with a manual override for when the battery dies.",
      "empty": "Sensor bins sit at 4.1 from 223 and 4.1 from 20. The category is small, and a bin whose lid stops sensing is a bin you throw away rather than repair.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "garbage-bags",
      "name": "Garbage bags",
      "gate": "A bag thick enough not to split on the way out, in the litre size your bin actually is.",
      "empty": "The split is clean and it survives reading the packaging. The listings that print a thickness in the title (51 micron) rate 3.7 from 19 ratings. The ones with a buyer base print none, and their pack panels do not either: I read the pack art on three of the best-sampled bags and every one prints the size, the count and a certification badge, and no micron figure. ELLA 19x21 compostable reads 120 bags and ISO 17088; CHIKMA reads 30 bags x 10 packs and ISO 9001:2015; BH Homes reads 120 bags and ISO 17088. The one bag with a large sample behind it, Presto medium at 4.4 from 56,171 on Amazon at about Rs 1.83 a bag, prints no thickness either and Amazon is not reachable from this shelf. So the answer is not that the listings hide it, it is that the category does not print it: a bin bag is bought on thickness and on whether the roll tears at the perforation, and no pack here states either. The branch fills when a pack panel prints microns beside a thousand ratings.",
-     "emptyHead": "Neither the listings nor the packs print a thickness"
+     "emptyHead": "Neither the listings nor the packs print a thickness",
+     "state": "read"
     }
    ],
    "blurb": "Bins and the bags that fit them, by litres and by how the lid opens, because a bin you avoid using is worse than none. Nothing is carded in this category because the two facts a buyer needs are printed by nobody: a bin bag thickness in microns, which the packs themselves omit, and a bin pedal or sensor that survives its reviews. It fills when a pack panel prints microns beside a thousand ratings, or a bin maker prints the pedal mechanism and its rating.",
@@ -559,7 +566,8 @@
      "name": "Brushes",
      "gate": "The bristle material and stiffness named, with the head shape and a handle that reaches without bending.",
      "empty": "Cleaning brushes reach 4.1 from 1,600 on Amazon and 4.1 from 873 on Flipkart. A brush is bristles and a handle, and the ones that sell are the ones with a wiper bolted on; none of them says what the bristles are.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "wipers",
@@ -620,14 +628,16 @@
      "name": "Gloves",
      "gate": "The material with its thickness in mil and the size, and whether they are flock-lined.",
      "empty": "Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "brooms",
      "name": "Brooms",
      "gate": "The bristle material and head width, with a handle that screws on rather than pushes on.",
      "empty": "The brooms that sell are 4.0 to 4.1. Gala's no-dust broom is the default at 4.1 from 35,700 on Flipkart, and the best-rated result for a floor broom on Amazon is a mop, which tells you how little anyone is engineering this.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Brushes, wipers and brooms by the material and the reach, because the tool you do not take out is the one that does not work."

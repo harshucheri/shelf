@@ -1281,3 +1281,15 @@ has all three yet.
 rendered its heading and the words "Not checked yet" and nothing else, so a branch closed on a real finding looked exactly like one nobody had opened. 144 branches are
 closed. The category page now prints the branch's own heading and the note under it - see the fridges side-by-side note, the cribs note and the clocks note, all of which
 were invisible until now. Checked at 390 px on the clocks page: heading, gate, note, nothing clipped; overflow 510 routes 0 clipped.
+
+### A closed branch now says which of three things it is (30 Dec, parent's instruction)
+
+The clocks page carried a contradiction: "Not checked yet" sat directly above a note beginning "Checked at the makers on 30 Dec 2026". The header is what a reader sees first, so
+it was the header that was wrong. Every closed branch now carries a state - **unread**, **read and empty**, or **read and still being worked** - and the category page prints it:
+"Not checked yet", "Checked 30 Dec 2026 · No wooden quiet-sweep clock sold in India", or "Checked · still being worked".
+
+The sweep of the 144 closed branches: **104 read and empty**, **26 read and still being worked**, **14 unread**. The read-and-empty ones are the most informative thing on the site -
+they name what was looked at and what was missing - and until today none of that was visible.
+
+Ten of the read branches carry a date in their note and print it. The other 120 do not: the notes were written in the 29 Dec triage pass and no per-branch date was recorded, so
+the header prints "Checked · ..." without inventing one. The rule from here: whenever a branch is closed, set `state` and `stateDate` in the same edit.

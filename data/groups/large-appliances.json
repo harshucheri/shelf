@@ -12,7 +12,9 @@
      "name": "Side-by-side",
      "gate": "The biggest fridge a normal kitchen takes, so the freezer litres and the build decide it.",
      "emptyHead": "Not decided yet",
-     "empty": "Four side by sides are read and none is picked yet: LG GL-X257AMC3 (630 L net, 3 star BEE, 524 units a year, Rs 1,90,990), Bosch KAN92VI35I (658 L gross, listed 5 star, no net figure published, Rs 1,29,420), Hitachi R-W720FPND1X (638 L, listed 5 star, Rs 1,52,900) and Samsung RS76CG8003S9HL (653 L net, 3 star, no price verified). The BEE label figures for the Bosch and the Hitachi are not yet read, and without them the running cost - the number this branch turns on - cannot be compared. Nothing is carded until it can."
+     "empty": "Four side by sides are read and none is picked yet: LG GL-X257AMC3 (630 L net, 3 star BEE, 524 units a year, Rs 1,90,990), Bosch KAN92VI35I (658 L gross, listed 5 star, no net figure published, Rs 1,29,420), Hitachi R-W720FPND1X (638 L, listed 5 star, Rs 1,52,900) and Samsung RS76CG8003S9HL (653 L net, 3 star, no price verified). The BEE label figures for the Bosch and the Hitachi are not yet read, and without them the running cost - the number this branch turns on - cannot be compared. Nothing is carded until it can.",
+     "state": "working",
+     "stateDate": "2026-12-30"
     },
     {
      "slug": "french-door",
@@ -20,7 +22,8 @@
      "gate": "Two doors and wide shelves: only worth it if the kitchen has the width for it.",
      "picks": [],
      "emptyHead": "Not checked yet",
-     "empty": "A French door is the widest fridge most kitchens can take. This branch opens when a French door has been read against the side by sides it competes with, not before."
+     "empty": "A French door is the widest fridge most kitchens can take. This branch opens when a French door has been read against the side by sides it competes with, not before.",
+     "state": "unread"
     },
     {
      "slug": "convertible",
@@ -29,7 +32,8 @@
      "gate": "The conversion modes named, with what each one does to the litres.",
      "picks": [],
      "emptyHead": "Not checked yet",
-     "empty": "The convertible branch reopens when a convertible has been compared against the side by sides and double doors at the same money, on freezer litres, build and finish."
+     "empty": "The convertible branch reopens when a convertible has been compared against the side by sides and double doors at the same money, on freezer litres, build and finish.",
+     "state": "unread"
     },
     {
      "slug": "double-door",
@@ -43,7 +47,8 @@
       }
      ],
      "emptyHead": "Not checked yet",
-     "empty": "The double door cards were pulled on 29 Dec: at 236 to 256 litres they were entry-level appliances answering a question this category is not asking. The branch reopens with a double door that would be the best of its kind."
+     "empty": "The double door cards were pulled on 29 Dec: at 236 to 256 litres they were entry-level appliances answering a question this category is not asking. The branch reopens with a double door that would be the best of its kind.",
+     "state": "unread"
     },
     {
      "slug": "single-door",
@@ -57,7 +62,8 @@
        "why": "Samsung's own sheet and the BEE register both print 189 litres at 115 units a year, which is twelve litres less than this card for four more units, and its freezer is smaller again. Read on Samsung India and in the register; not carded because it loses both numbers this branch is decided by."
       }
      ],
-     "picks": []
+     "picks": [],
+     "state": "unread"
     }
    ],
    "blurb": "Fridges by size and door, because a kitchen has one gap and a family has a fixed number of litres to keep cold."
@@ -272,7 +278,8 @@
       }
      ],
      "empty": "Washer dryers do not have the buyer base that plain washers do: the best count in the category is LG's 11 kg at 387 ratings, and nothing in the branch has the record behind it that would let a card stand. A washer dryer is two machines in one body, and the ones on sale here are mostly washers with a drying cycle bolted on, so the branch stays empty rather than being filled with a machine whose dry half nobody has vouched for.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Front load, top load and semi-automatic, and what each does to your clothes and to the water they use."
@@ -384,14 +391,16 @@
      "name": "Cassette",
      "gate": "Capacity in tonnes with the ceiling cut-out dimensions and the airflow pattern printed.",
      "empty": "No cassette unit on any marketplace carries a rating and a count I can point at, so this branch is empty. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "portable",
      "name": "Portable",
      "gate": "Cooling capacity in watts or BTU with the exhaust kit included, and a drain route for the condensate.",
      "empty": "What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Cooling a bedroom in a Delhi summer, split or window, without the compressor stopping and starting all night."
@@ -561,7 +570,8 @@
      "name": "Built-in ovens",
      "gate": "Cavity litres, the cabinet cut-out and the total wattage, plus the ventilation gap needed.",
      "empty": "The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Microwaves and ovens by the cavity and the heating element, because a solo is not a convection oven with a different badge."
@@ -631,14 +641,16 @@
      "name": "Built-in",
      "gate": "Place settings with the cut-out width, height and depth, and the water and energy per cycle.",
      "empty": "The dishwasher to buy is the Bosch 13-place freestanding at 4.3 from 5,384, and it is in the freestanding branch. The built-in units here carry a few hundred ratings at 4.2 or lower.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "tabletop",
      "name": "Tabletop",
      "gate": "Place settings and litres per cycle, and whether it needs a tap or carries its own tank.",
      "empty": "The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Dishwashers by how they fit and how they dry, because an Indian kitchen has vessels a European place setting does not describe."
@@ -875,7 +887,8 @@
      "desc": "When the hob and the chimney are sold as one set, is the set better than the two parts bought separately?",
      "gate": "Both halves specified to the standard of the single cards, with the suction and the burner kW printed.",
      "empty": "Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Chimneys and hobs by suction and by burner control, the two numbers that decide whether a kitchen clears and a pan behaves."

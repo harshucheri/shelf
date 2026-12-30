@@ -71,7 +71,8 @@
      "name": "Monitor light bars",
      "gate": "A bar that lights the desk and not the screen, in a colour temperature you can set.",
      "emptyHead": "Light bars here have no record at all",
-     "empty": "The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record."
+     "empty": "The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record.",
+     "state": "read"
     }
    ],
    "blurb": "Light for a desk at night, aimed at the page rather than at the room."
@@ -87,7 +88,8 @@
      "name": "Chairs",
      "gate": "A chair whose seat height, depth and back all adjust, because a fixed chair fits nobody for long.",
      "emptyHead": "Chairs are the furniture lane's card",
-     "empty": "A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture."
+     "empty": "A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture.",
+     "state": "read"
     },
     {
      "slug": "laptop-stands",
@@ -200,7 +202,9 @@
      "name": "Monitor arms",
      "gate": "An arm rated for the weight of your monitor, that holds the height you set without sagging.",
      "emptyHead": "The maker prints the spec and the owners number 79",
-     "empty": "Checked at the maker and on the marketplace on 29 Dec 2026. Zebronics publishes the full sheet for its desk mounts - VESA 75 x 75 and 100 x 100, up to 9 kg, gas spring on the 1500 and mechanical arms on the 700, 55 cm and 40 cm of reach, C-clamp, cable channel - which is exactly what this branch said was missing. What is still missing is owners: the best-sampled arm on Flipkart is the Zeb-DMS200 at 4.4 from 79 ratings and Rs 1,699, then the Acer Ergo at 4.5 from 69, the DMS500 at 4.1 from 75, and the DMS 700 and 1500 carry no count at all. Nothing here is within an order of magnitude of a thousand. What would fill it: any arm that reaches four figures of ratings, or a maker whose own store carries a rating, at which point the Zebronics sheet above is enough to card it."
+     "empty": "Checked at the maker and on the marketplace on 29 Dec 2026. Zebronics publishes the full sheet for its desk mounts - VESA 75 x 75 and 100 x 100, up to 9 kg, gas spring on the 1500 and mechanical arms on the 700, 55 cm and 40 cm of reach, C-clamp, cable channel - which is exactly what this branch said was missing. What is still missing is owners: the best-sampled arm on Flipkart is the Zeb-DMS200 at 4.4 from 79 ratings and Rs 1,699, then the Acer Ergo at 4.5 from 69, the DMS500 at 4.1 from 75, and the DMS 700 and 1500 carry no count at all. Nothing here is within an order of magnitude of a thousand. What would fill it: any arm that reaches four figures of ratings, or a maker whose own store carries a rating, at which point the Zebronics sheet above is enough to card it.",
+     "state": "read",
+     "stateDate": "2026-12-29"
     }
    ],
    "blurb": "Stands, arms and chairs that fix the height a laptop gets wrong."
@@ -216,7 +220,9 @@
      "name": "Label printers",
      "gate": "A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.",
      "emptyHead": "One maker store is readable; it prints no resolution",
-     "empty": "Re-read on 29 Dec 2026. niimbot.in, niimbotindia.com and supvanindia.com still do not resolve, and Portronics' catalogue still carries no label printer. HPRT's own store (shop.hprt.com) does sell a desk label maker rather than a warehouse printer - the T260LR, Bluetooth, tape-based, driven by a phone app - but its record prints no resolution in dpi and no maximum label width, and it is priced in dollars from the US store rather than sold here. The gate asks for the dpi and the label width, so the branch stays closed on the record rather than on the route. What would fill it: a label maker sold in India whose own page prints its dpi, its maximum label width and whether it works without a phone."
+     "empty": "Re-read on 29 Dec 2026. niimbot.in, niimbotindia.com and supvanindia.com still do not resolve, and Portronics' catalogue still carries no label printer. HPRT's own store (shop.hprt.com) does sell a desk label maker rather than a warehouse printer - the T260LR, Bluetooth, tape-based, driven by a phone app - but its record prints no resolution in dpi and no maximum label width, and it is priced in dollars from the US store rather than sold here. The gate asks for the dpi and the label width, so the branch stays closed on the record rather than on the route. What would fill it: a label maker sold in India whose own page prints its dpi, its maximum label width and whether it works without a phone.",
+     "state": "read",
+     "stateDate": "2026-12-29"
     }
    ],
    "blurb": "Label printers and the paper you keep, kept findable. Nothing is carded here yet: the label printers sold in India publish no resolution, which is the number that decides whether a label reads at arm length. A maker who prints dots per inch and the label width it takes would fill it.",

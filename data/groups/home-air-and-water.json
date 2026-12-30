@@ -118,21 +118,24 @@
      "name": "Smoke and Delhi winter",
      "gate": "A carbon bed for smoke, not only a particle filter, with the noise at each speed.",
      "emptyHead": "No product clears the bar",
-     "empty": "What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not."
+     "empty": "What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
+     "state": "read"
     },
     {
      "slug": "car-purifiers",
      "name": "Car purifiers",
      "gate": "A published clean-air figure for a cabin, and a size that fits between the seats.",
      "empty": "Car purifiers have almost no owners on either marketplace: the best is 4.0 from 18 ratings, and the Qubo is 3.8 from 27. A car cabin is about three cubic metres and a purifier in it is a small HEPA fan, so the honest answer is that the category has not been bought enough for anyone to know which one works. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
      "gate": "The model numbers it fits printed, and the grade stated rather than implied.",
      "empty": "What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Air purifiers by the air they move and the noise they make moving it, because a purifier you turn off is not cleaning anything."
@@ -239,28 +242,32 @@
      "name": "UV and UF",
      "gate": "UV kills what is alive and leaves dissolved solids alone, so it only works on low-TDS water.",
      "emptyHead": "No product clears the bar",
-     "empty": "UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it."
+     "empty": "UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it.",
+     "state": "read"
     },
     {
      "slug": "gravity-non-electric",
      "name": "Gravity, non-electric",
      "gate": "No pump and no electricity, for a supply already low in dissolved solids.",
      "emptyHead": "No product clears the bar",
-     "empty": "A gravity purifier is the honest answer where the power is unreliable and the water is soft: nothing to plug in, nothing to break, and a filter you change yourself. KENT's Gold 20 L is the one that sells in volume, at 4.0 from 13,244 ratings, and that is a thin score for a device whose only job is to be trusted. It goes here when one earns it."
+     "empty": "A gravity purifier is the honest answer where the power is unreliable and the water is soft: nothing to plug in, nothing to break, and a filter you change yourself. KENT's Gold 20 L is the one that sells in volume, at 4.0 from 13,244 ratings, and that is a thin score for a device whose only job is to be trusted. It goes here when one earns it.",
+     "state": "read"
     },
     {
      "slug": "alkaline",
      "name": "Alkaline",
      "gate": "An alkaline stage whose maker states what it adds and when the filter needs replacing.",
      "empty": "No alkaline purifier on either marketplace has a rating base worth reading, and none of the makers publishes what the alkaline stage adds to the water or what it does to the RO membrane's life. It stays empty until one does.",
-     "emptyHead": "Not built yet"
+     "emptyHead": "Not built yet",
+     "state": "unread"
     },
     {
      "slug": "cartridges",
      "name": "Cartridges",
      "gate": "The purifier models it fits, the stage it is, and a change interval in litres rather than in months.",
      "empty": "RO membranes sell at 3.9 from 2,600 ratings, and the rest of the shelf sits between 3.2 and 3.8. A membrane is the one part where a bad one fails silently, so this waits for a maker that publishes the GPD and the salt rejection rate on the same page.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Getting Delhi water to taste of nothing: what each stage removes and what it leaves behind."
@@ -276,14 +283,16 @@
      "name": "Humidifiers",
      "gate": "A humidifier that holds a set humidity instead of running until the tank empties.",
      "empty": "Room humidifiers sit at 3.9 from 1,900 and 4.1 from 2,000 on Amazon, and the cheap ones at 3.9 from 4,100. Not one of them pairs a real ultrasonic plate with a hygrometer that cuts it off, which is the thing that stops a Delhi bedroom going from dry to damp overnight.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "dehumidifiers",
      "name": "Dehumidifiers",
      "gate": "A compressor dehumidifier that pulls enough water to matter, with a refrigerant and a pull rate stated.",
      "empty": "The only compressor dehumidifiers with owners behind them are the HINISO pair at 4.6 from 607, at 15,990 and up. That is the best in the market and just short of the owners I want, so the card is one spec sheet away: a dehumidifier that cannot pull ten litres a day is a fan with a tank, and I want the pull rate and the refrigerant named before it goes up.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Humidifiers and dehumidifiers, by the litres of water they add or pull out a day, because that number decides the room they can serve."
@@ -345,14 +354,16 @@
      "name": "Table and pedestal",
      "gate": "A fan that moves air at head height without rattling, on a stand that does not walk across the floor.",
      "empty": "Pedestal fans sit at 4.0 from 19,300 and 3.9 from 9,800: nobody loves a pedestal fan, and the ones that sell are the cheapest. A pedestal fan is a motor on a stand, and the pick would be the one that does not rattle at speed three, which none of the listings lets you judge.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "air-coolers",
      "name": "Air coolers",
      "gate": "Air delivery in m³/h, tank litres and the power draw in watts, with a honeycomb pad rather than straw.",
      "empty": "Air coolers sit at 4.0 from 9,300 and 4.0 from 2,600. A cooler's life is the pump and the honeycomb pad, and the listings that sell best describe neither, so there is nothing to argue from but the tank size.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Fans and coolers by the air they move and the power they draw, because comfort you cannot afford to run is not comfort."
@@ -455,7 +466,8 @@
      "name": "Instant",
      "gate": "A small tank that heats in minutes for a kitchen or a basin, with the warranty stated.",
      "empty": "Havells' Instanio 3 L is the one with owners, 4.2 from 14,600 at 3,549, but the same name is sold in several wattages and builds: the first listing I opened for it turned out to be an 11-rating variant at 4,550. The card waits until the exact variant is pinned, which is the variant trap doing its job rather than a gap in the market.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Hot water on demand: a tank that holds two showers back to back, or an instant heater at the tap."

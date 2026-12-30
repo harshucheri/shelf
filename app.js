@@ -415,7 +415,16 @@
            every closed branch from the start and never rendered: the page said
            "Not checked yet" and nothing else, so a branch closed on a real
            finding read the same as one nobody had opened. */
-        const head2 = b.emptyHead ? `<p class="bs-wait micro">${esc(b.emptyHead)}</p>` : '<p class="bs-wait micro">Not checked yet</p>';
+        /* Three states, because "Not checked yet" over a note that says "Checked at
+           the makers on 30 Dec" is a contradiction the reader sees first. A closed
+           branch is unread, read and empty, or read and still being worked. */
+        const when = b.stateDate ? 'Checked ' + prettyDate(b.stateDate) : '';
+        const label = b.state === 'unread'
+          ? 'Not checked yet'
+          : (b.state === 'working'
+            ? [when || 'Checked', 'still being worked'].join(' · ')
+            : [when || 'Checked', b.emptyHead || 'nothing to card'].join(' · '));
+        const head2 = `<p class="bs-wait micro">${esc(label)}</p>`;
         const note = b.empty ? `<p class="bs-empty">${esc(b.empty)}</p>` : '';
         return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${head2}${note}</article>`;
       }

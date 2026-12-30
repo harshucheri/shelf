@@ -12,28 +12,32 @@
      "name": "Cordless drills",
      "gate": "",
      "emptyHead": "No product clears the bar",
-     "empty": "The Bosch GSR 120-Li is the 12 V drill to start from, but the Flipkart kits price and rate differently. The one-battery kit with charger and case is Rs 4,290 and carries only 4.0 from 46 ratings; the kit with the GL 1220 charger is 4.1 from 338 at Rs 3,829; the two-battery 21-piece kit is 4.3 from 1,162 at Rs 6,602. The best-rated kit costs half as much again as the cheapest, and none of them has the volume of owners behind it that a recommendation needs. Nothing here has earned a place yet."
+     "empty": "The Bosch GSR 120-Li is the 12 V drill to start from, but the Flipkart kits price and rate differently. The one-battery kit with charger and case is Rs 4,290 and carries only 4.0 from 46 ratings; the kit with the GL 1220 charger is 4.1 from 338 at Rs 3,829; the two-battery 21-piece kit is 4.3 from 1,162 at Rs 6,602. The best-rated kit costs half as much again as the cheapest, and none of them has the volume of owners behind it that a recommendation needs. Nothing here has earned a place yet.",
+     "state": "read"
     },
     {
      "slug": "impact-drivers",
      "name": "Impact drivers",
      "gate": "",
      "empty": "Searched as impact drivers, the listings that come back are cordless drill-drivers and corded impact drills: Bosch's GSB 500 RE kit is 4.4 from 93,781 ratings but it is a drill, and the 4 V cordless screwdrivers top out at 4.3 from 5,365. No true impact driver in the results has a rating worth pointing at.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "hammer-drills",
      "name": "Hammer drills",
      "gate": "",
      "empty": "Nothing here has earned a place yet. The Bosch GBH 220 is 4.2 from 4,206 ratings at Rs 4,999 and the Hillgrove 26 mm is 4.1 from 6,656 at Rs 2,899. A 4.2 sits, so the branch stays empty.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "rotary-hammers",
      "name": "Rotary hammers",
      "gate": "",
      "empty": "The volume seller is the Foster FHD 2-26DRE at 4.1 from 16,022 ratings at Rs 3,015; the Bosch GBH 220 and the INGCO 1500 W are both 4.2, from 4,206 and 1,998. None of them does better.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Drills by the chuck, the clutch and the battery platform, because the kit you buy decides every tool you add later."
@@ -49,14 +53,16 @@
      "name": "Screwdriver sets",
      "gate": "",
      "empty": "The sets that sell in volume are precision bit kits at 4.1 from 16,639 ratings (Rs 350) and 4.2 from 814 for an 8-in-1; the 8-piece cabinet sets in the results carry a few hundred ratings each and sit at 4.0 or below.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "spanners",
      "name": "Spanners",
      "gate": "",
      "emptyHead": "No product clears the bar",
-     "empty": "A spanner set has come off this shelf, and it was the Taparia CSS12 that used to be here: 4.4 from 2,911 owners at Rs 845, drop-forged chrome vanadium, the right sizes for Indian fittings. None of that is in question. What is in question is whether it earns a card. A set that does not age is not the same as a set that makes a day better, and when you need one you need it that afternoon from the hardware shop on the corner, not delivered from a marketplace. The trade price is the only thing worth knowing and it is worth knowing here: Toolbuy sells the same CSS12 set at Rs 544 including tax against an MRP of Rs 678, which is a third less than the marketplace price. Buy it there if you need it. Nothing here has earned a place."
+     "empty": "A spanner set has come off this shelf, and it was the Taparia CSS12 that used to be here: 4.4 from 2,911 owners at Rs 845, drop-forged chrome vanadium, the right sizes for Indian fittings. None of that is in question. What is in question is whether it earns a card. A set that does not age is not the same as a set that makes a day better, and when you need one you need it that afternoon from the hardware shop on the corner, not delivered from a marketplace. The trade price is the only thing worth knowing and it is worth knowing here: Toolbuy sells the same CSS12 set at Rs 544 including tax against an MRP of Rs 678, which is a third less than the marketplace price. Buy it there if you need it. Nothing here has earned a place.",
+     "state": "read"
     },
     {
      "slug": "pliers",
@@ -117,14 +123,16 @@
      "name": "Claw hammers",
      "gate": "",
      "empty": "The claw hammers that sell in volume are 4.2 from 3,127 ratings and 4.2 from 2,863, with a 300 gm mallet at 4.1 from 1,979. None of them is a hammer you would hand someone and expect to hear nothing more about it. Nothing here has earned a place yet.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "club-hammers",
      "name": "Club hammers",
      "gate": "",
      "empty": "Club and sledge hammers are thin on the ground here. The best reviewed is a 2 lb sledge with a fibre glass handle at 4.4 from 150 ratings, and a mason's hammer at 4.3 from 251. That is too few owners to judge a tool that takes a beating every time it is used. Nothing here has earned a place yet.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Hand tools by the steel and the handle, because a spanner that rounds a nut costs more than the spanner."
@@ -193,14 +201,16 @@
      "name": "Extension ladders",
      "gate": "",
      "empty": "The telescopic ladders that sell in volume are 4.2 from 2,967 ratings (Smarty, 13 ft, Rs 7,953) and the better-rated Aardwolf is 4.3 from 617, on a thin count.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "platform-ladders",
      "name": "Platform ladders",
      "gate": "",
      "empty": "Nothing here has earned a place yet as a platform ladder. The listings that hold up in this search are household folding step ladders - ProHome at 4.3 from 54,870 and Plantex at 4.4 from 12,536 - and they are answered in step ladders. A ladder with a standing platform and a guard rail does not come back with a rating and a count to point at. The maker was read as well: Plantex's own store sells the Secura 4, 5, 6, 7 and 8 step folding ladders with hand rails, which are step ladders again, and no model with a standing platform and a guard rail appeared in its listings. So this is not a marketplace gap - at these prices the Indian market sells step ladders and calls the hand rail the safety feature, and a true platform ladder starts where this branch's price range ends.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Ladders by the platform height and the footprint they need, because the wrong ladder is the one you end up standing on the top step of."
@@ -216,7 +226,8 @@
      "name": "Fasteners and fittings",
      "gate": "",
      "emptyHead": "Not built yet",
-     "empty": "Nothing here is a decision worth researching. Buy a branded box from a hardware shop: the steel and the thread are what fail, and an unbranded bulk pack off a marketplace is where the soft screws come from. Match the screw to the material and the load - a wood screw for timber, a bugle-head drywall screw for plasterboard over a stud, a masonry anchor for brick or concrete - and pick the length so it reaches the stud rather than sitting in the plaster. Hinges and drawer channels follow the same rule: a named brand, a weight rating that covers the door or the drawer, and soft-close only if you will keep adjusting it. The money saved on a cheap box gets spent on stripped heads and a screw extractor."
+     "empty": "Nothing here is a decision worth researching. Buy a branded box from a hardware shop: the steel and the thread are what fail, and an unbranded bulk pack off a marketplace is where the soft screws come from. Match the screw to the material and the load - a wood screw for timber, a bugle-head drywall screw for plasterboard over a stud, a masonry anchor for brick or concrete - and pick the length so it reaches the stud rather than sitting in the plaster. Hinges and drawer channels follow the same rule: a named brand, a weight rating that covers the door or the drawer, and soft-close only if you will keep adjusting it. The money saved on a cheap box gets spent on stripped heads and a screw extractor.",
+     "state": "unread"
     }
    ],
    "blurb": "Fasteners by the material they go into, because the screw is the cheapest part of the job and the first to fail."
@@ -334,7 +345,8 @@
      "name": "Spirit levels",
      "gate": "",
      "empty": "The levels that sell in volume are 4.0 from 2,123 ratings (a 12-inch magnetic level at Rs 189) and Taparia's SL 1012 is 4.1 from 436.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Measuring tools by the accuracy they hold and the way they read in daylight, because a measurement you cannot trust is worse than none."
@@ -554,14 +566,16 @@
      "name": "Dust masks",
      "gate": "The standard and the filter class printed, with the valve, the size and the spare part number.",
      "empty": "Reusable half-mask respirators are the only dust masks here with real owners behind them: 4.2 from 1,390 ratings for a general sanding and spraying mask, and 4.3 from 967 for one sold with A1P2 filters. Both are unbranded imports, and the cartridges are the part you keep buying, so the cost of owning one depends on a filter supply that may not exist in a year. Not good enough to recommend yet. What a card in this branch turns on is the standard rather than the count: a half mask that prints its certification and the filter class is a respirator, and one that prints neither is a dust cloth with straps, however many owners it has.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "surgical-masks",
      "name": "Surgical masks",
      "gate": "",
      "empty": "Disposable 3-ply masks sell in enormous numbers, 4.2 from 29,840 ratings and 4.1 from 76,229, but these are commodity boxes where the listing changes hands and the mask inside is not the one that was reviewed. Nothing here has earned a place yet.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Safety gear by the standard it is certified to, because a helmet or a glove is the one purchase where the claim is the product."

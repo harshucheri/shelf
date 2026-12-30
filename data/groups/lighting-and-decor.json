@@ -104,7 +104,8 @@
      "desc": "What fits into a false ceiling, and how much light does it put into the room?",
      "gate": "Lumens and colour temperature printed, with the cut-out size for a false ceiling.",
      "empty": "The maker's own page is the better source here, and it is where this branch should be judged. Havells sells the LED Trim NXT 10 W round panel at 4000 K direct: 950 lumens from 10 W, 220-240 V, a two-year warranty, non-dimmable, Rs 311 against an MRP of 729, and no reviews on its own page at all - Havells prints \"be the first to review\" under the price. The marketplace panels the branch was judged on before are MVL's 10 W at 4.1 from 2,440 ratings and Orient's 12 W at 4.1 from 2,152, neither of which is a record that settles a lighting decision. What holds this branch is the photograph: Havells' page does not expose a usable product image to a reader, and the marketplace frames are claim graphics. It also needs one more check before a card: a 10 W panel at 950 lumens is a bathroom, corridor or kitchen-task light, not a room light, so the larger panels in the same range have to be read the same way on Havells' page and the lumens put in the title.",
-     "emptyHead": "Held on a photograph"
+     "emptyHead": "Held on a photograph",
+     "state": "working"
     },
     {
      "slug": "surface-mounted",
@@ -150,7 +151,8 @@
      "name": "Track lights",
      "gate": "Lumens per head, the track standard, and a CRI figure, with the number of heads per metre.",
      "empty": "Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp behind them carries 928.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Ceiling lights, by the lumens they put out and the colour they put them out at, because a fitting that is the wrong size for the room is the wrong fitting however it looks."
@@ -210,7 +212,8 @@
      "name": "Floor lamps",
      "gate": "Lumens and colour temperature, the height, and a base heavy enough to survive a knock.",
      "empty": "The tripod floor lamps all come from the same handful of sellers under different names, and the counts behind them have thinned: the Perfect Homes tripod reads 4.6 from 696 ratings at Rs 1,699, a Feixe at 4.5 from 64, a Crosscut at 4.6 from 49, a Trinkets at 4.3 from 4. The lamp is a fair buy at that price - a three-legged metal stand, a fabric drum shade, a warm bulb - but with a few hundred owners at most there is not enough to stand behind it, and the frames published for them are living-room scenes with a printed callout over the shade rather than the lamp alone. Nothing here has earned a place yet.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "lamps-study-lamps",
@@ -264,7 +267,8 @@
      "name": "Monitor light bars",
      "gate": "Lumens, colour temperature range and CRI, with the monitor thickness it clamps to and how it is powered.",
      "empty": "What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a rating and a count to point at appears.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Lamps for a corner, a desk or a screen, by the light they throw where you need it and the switch you can find in the dark."
@@ -280,21 +284,24 @@
      "name": "Smart bulbs",
      "gate": "The protocol named, lumens and colour temperature printed, and it works when the internet does not.",
      "empty": "Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings at Rs 703 and TP-Link's Tapo is 4.0 from 642 at Rs 970 - both below the standard this shelf holds bulbs to, which for a device you fit once and forget is unforgiving. Checked again on 29 December: Wipro's smart bulbs show out of stock on both of their listings, and Philips' WiZ is 3.7 from 24 ratings on the E27 and 3.9 from 345 on the B22. Nothing here has earned a place yet, and a smart bulb that needs an app, an account and a working router had better be excellent before it goes on a shelf like this.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "strips",
      "name": "Strips",
      "gate": "Lumens per metre, the LED density and the colour range, with the driver and the adhesive included.",
      "empty": "What sells as an LED strip is a rice-light string: 4.1 from 11,517 ratings (Rs 298) and 4.1 from 6,498 (Rs 187).",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "panels",
      "name": "Panels",
      "gate": "Lumens and colour range with the protocol, and a local control path that survives an outage.",
      "empty": "Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Bulbs, strips and panels that answer to an app, by whether they keep working when the internet does not."
@@ -310,28 +317,32 @@
      "name": "Wall mirrors",
      "gate": "Glass thickness and the mounting hardware, with the size in centimetres rather than a guess.",
      "empty": "Wall mirrors are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "full-length",
      "name": "Full length",
      "gate": "Height and width in centimetres, the mounting type, and glass that does not distort at the edge.",
      "empty": "The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349, and nothing else in the branch is close.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "bathroom",
      "name": "Bathroom",
      "gate": "A demister or fog resistance named, an IP rating, and mounting that holds on a wet wall.",
      "empty": "Bathroom mirrors are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "with-storage",
      "name": "With storage",
      "gate": "The shelf depth or litres printed, the mirror's thickness, and hinges that carry the door's weight.",
      "empty": "Nothing here has earned a place yet. The mirror cabinets that sell are plastic wall units: 4.3 from 8,890 ratings at Rs 863, and 4.3 from 15,174 for the shelf version behind it.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Mirrors by the glass and the mounting, because a mirror that distorts or a fitting that lets go is worse than a bare wall."
@@ -347,7 +358,8 @@
      "name": "Wall art and frames",
      "gate": "The print size in inches, the paper or canvas named, and a frame with glass or acrylic stated.",
      "emptyHead": "Not built yet",
-     "empty": "Sizing is where most walls go wrong. A single frame wants to be about two thirds the width of the furniture under it, hung so its centre sits at eye level, roughly 145 to 155 cm off the floor. A gallery wall gets laid out on the floor first, 5 to 8 cm between frames, before anything goes on a nail. Print quality shows at size: a 3,000 px image is sharp at A3 and soft at A1, so ask for the pixel size before ordering a canvas. A mount makes a cheap print look considered, and glass over a canvas is a waste of money."
+     "empty": "Sizing is where most walls go wrong. A single frame wants to be about two thirds the width of the furniture under it, hung so its centre sits at eye level, roughly 145 to 155 cm off the floor. A gallery wall gets laid out on the floor first, 5 to 8 cm between frames, before anything goes on a nail. Print quality shows at size: a 3,000 px image is sharp at A3 and soft at A1, so ask for the pixel size before ordering a canvas. A mount makes a cheap print look considered, and glass over a canvas is a waste of money.",
+     "state": "unread"
     }
    ],
    "blurb": "What goes on the wall, by the size that suits the wall and the frame that stays flat."
@@ -363,21 +375,24 @@
      "name": "Hand-knotted",
      "gate": "Knots per square inch, the wool or silk content, and the size in feet.",
      "empty": "Nothing here has earned a place yet as a hand-knotted rug. The one listing that comes closest is a 3x3 ft jute area rug at 4.4 from 1,323 ratings (Rs 485), which is a machine-finished jute mat, not a hand-knotted carpet.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "machine-made",
      "name": "Machine-made",
      "gate": "Pile height and material, the size in feet, and whether it is tufted or woven.",
      "empty": "Machine-made carpets are 4.0 from 28,977 ratings (Rs 338 for a 5x7) and 3.8 from 25,748.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "dhurries",
      "name": "Dhurries",
      "gate": "The material and weave named, the size in feet, and a care route that survives a wash.",
      "empty": "Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Rugs and dhurries by the pile, the material and the size in feet, because a rug that sheds or slides is a rug you roll up."
@@ -393,28 +408,32 @@
      "name": "Blackout",
      "gate": "The blackout percentage or the lining named, and the size in centimetres with the header type.",
      "empty": "Nothing here has earned a place yet. The room-darkening curtain that sells in volume is 4.3 from 49,051 ratings, but it is an unbranded polyester panel and the velvet ones behind it carry 344 to 712 ratings.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "sheer",
      "name": "Sheer",
      "gate": "The fabric and how much light it passes, in a width that gathers to twice the window.",
      "empty": "Nothing here has earned a place yet as a sheer curtain. The one listing that comes closest is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "roller-blinds",
      "name": "Roller blinds",
      "gate": "The fabric's opacity, the width and drop in centimetres, and the mounting brackets included.",
      "empty": "Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1, and the next is 4.6 from 23.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "roman-blinds",
      "name": "Roman blinds",
      "gate": "The fabric weight, the fold type, and the exact width and drop with the mounting.",
      "empty": "Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "motorised",
@@ -479,7 +498,8 @@
      "name": "Home fragrance",
      "gate": "The format with its burn or life hours and the notes named, not a mood word.",
      "emptyHead": "Not built yet",
-     "empty": "What lasts and what does not. A candle burns for the hours on its label only if the wax is soy or a soy blend and the wick is trimmed to about 5 mm before each burn; a cheap paraffin candle smells of soot once it is half down. Reed diffusers run two to three months and are the safest thing to leave out in a room. Incense and room sprays are the ones that read synthetic, because they hit hard for a minute and then vanish. Anything with an open flame goes on something that will not burn, away from a curtain, and never stays lit in a room nobody is in."
+     "empty": "What lasts and what does not. A candle burns for the hours on its label only if the wax is soy or a soy blend and the wick is trimmed to about 5 mm before each burn; a cheap paraffin candle smells of soot once it is half down. Reed diffusers run two to three months and are the safest thing to leave out in a room. Incense and room sprays are the ones that read synthetic, because they hit hard for a minute and then vanish. Anything with an open flame goes on something that will not burn, away from a curtain, and never stays lit in a room nobody is in.",
+     "state": "unread"
     }
    ],
    "blurb": "Scent for a room, by how long it lasts and what it actually smells of."
@@ -496,7 +516,9 @@
      "gate": "A wooden case named by species, a quiet sweep movement named, and a dial at least 30 cm across.",
      "picks": [],
      "emptyHead": "No wooden quiet-sweep clock sold in India",
-     "empty": "Checked at the makers on 30 Dec 2026. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep movement has a plastic case: QXA791A, QXA812K and QXA815K all read 'Plastic case' with 'Quiet sweep second hand' in Seiko's clocks catalogue, and the one wooden model on the store, QXA800B at Rs 15,500, is a 49.6 cm wooden case with 3D numerals and no quiet sweep named at all. The wooden quiet-sweep models do exist in the catalogue - QXA432BN in oak at 30 cm with MRP Rs 9,200, and QXA389BN in alder at 38 x 31.2 cm with a glass dial at MRP Rs 7,800 - but neither is on Seiko's India store, and the one Indian retailer naming QXA389BN shows it out of stock at Rs 6,200. What would open this: a maker or an authorised distributor selling a wooden-case clock with a named quiet sweep movement in India, with a price on a page that names the model."
+     "empty": "Checked at the makers on 30 Dec 2026. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep movement has a plastic case: QXA791A, QXA812K and QXA815K all read 'Plastic case' with 'Quiet sweep second hand' in Seiko's clocks catalogue, and the one wooden model on the store, QXA800B at Rs 15,500, is a 49.6 cm wooden case with 3D numerals and no quiet sweep named at all. The wooden quiet-sweep models do exist in the catalogue - QXA432BN in oak at 30 cm with MRP Rs 9,200, and QXA389BN in alder at 38 x 31.2 cm with a glass dial at MRP Rs 7,800 - but neither is on Seiko's India store, and the one Indian retailer naming QXA389BN shows it out of stock at Rs 6,200. What would open this: a maker or an authorised distributor selling a wooden-case clock with a named quiet sweep movement in India, with a price on a page that names the model.",
+     "state": "read",
+     "stateDate": "2026-12-30"
     },
     {
      "slug": "metal-case",
@@ -504,7 +526,8 @@
      "gate": "A metal case named, a quiet sweep movement named, and a dial at least 30 cm across.",
      "picks": [],
      "emptyHead": "Not checked yet",
-     "empty": "Nothing has been read for a metal-cased wall clock in India yet. What it needs: a maker page naming the case metal, naming the movement as quiet or sweeping, and printing a price for a model sold here."
+     "empty": "Nothing has been read for a metal-cased wall clock in India yet. What it needs: a maker page naming the case metal, naming the movement as quiet or sweeping, and printing a price for a model sold here.",
+     "state": "unread"
     }
    ]
   }

@@ -596,7 +596,8 @@
      "name": "Plastic bottles",
      "gate": "Food-grade plastic that does not hold a smell, with a lid that seals.",
      "empty": "Cello's Venice bottle is the obvious candidate: a branded BPA-free bottle with a large and steady buyer record, and it is the next card I take in this branch. What I still want first is Cello's own statement of the plastic grade and whether the body is dishwasher safe, because the marketplace title carries neither.",
-     "emptyHead": "Waiting on Cello's own statement of the plastic grade"
+     "emptyHead": "Waiting on Cello's own statement of the plastic grade",
+     "state": "working"
     },
     {
      "slug": "glass-containers",
@@ -748,7 +749,9 @@
      "name": "Melamine",
      "gate": "A melamine that is food-grade and rated for hot food, with a print that does not lift.",
      "empty": "Read again on 29 Dec 2026, this time looking for a name behind the volume. Flipkart's own brand is now the biggest seller in the aisle: the SmartBuy Emerald Bloom 40-piece at Rs 1,498 carries 4.2 from 16,693 ratings, and its specification table prints dishwasher safe, freezer safe and stain resistant - and microwave safe: no. It prints no food-grade claim and no hot-food claim. Sigri-wala's 40-piece at Rs 1,410 carries 4.3 from 5,731 and the same gap. The branded sets are still the other way round: Cello's Flavia Grace, 31 pieces at Rs 1,899, reads 4.2 from 38 ratings, and its Magneta Onex, 40 pieces at Rs 2,399, reads 4.3 from 15. So the choice is still a name with no sample or a sample with no food-grade claim, and this branch's gate asks for exactly that claim.",
-     "emptyHead": "The big samples still print no food-grade claim"
+     "emptyHead": "The big samples still print no food-grade claim",
+     "state": "read",
+     "stateDate": "2026-12-29"
     },
     {
      "slug": "steel",

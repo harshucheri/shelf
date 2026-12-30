@@ -335,28 +335,32 @@
      "name": "Thin and light",
      "gate": "",
      "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "laptops-gaming",
      "name": "Gaming",
      "gate": "",
      "emptyHead": "Waiting on a clean frame of the Lenovo LOQ",
-     "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price."
+     "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price.",
+     "state": "working"
     },
     {
      "slug": "business",
      "name": "Business",
      "gate": "",
      "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "laptops-refurbished",
      "name": "Refurbished",
      "gate": "",
      "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Laptops by the keyboard, the screen and the ports, because the chip on the box is the part you stop noticing first."
@@ -479,7 +483,8 @@
      "name": "With keyboard",
      "gate": "",
      "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Tablets by the app you actually need and the screen you read on, because a tablet is bought for one job and judged on the rest."
@@ -495,14 +500,16 @@
      "name": "OLED",
      "gate": "",
      "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "qled",
      "name": "QLED",
      "gate": "",
      "empty": "The QLED sets that sell are 4.2 from 21,256 (a T6D 43-inch) and 4.1 from 25,441 (a 75-inch X Pro). Neither is a panel I would spend my own money on.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "led",
@@ -556,7 +563,8 @@
      "name": "Projectors",
      "gate": "",
      "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Televisions by the panel, the brightness where you sit and the software that keeps getting updates, because the spec sheet sells the set the shop shows you."
@@ -616,7 +624,8 @@
      "name": "DSLR",
      "gate": "",
      "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "action",
@@ -681,7 +690,8 @@
      "name": "Lenses",
      "gate": "",
      "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Cameras by the lens mount and the autofocus that finds a face, because the body is replaced and the glass is kept."
@@ -697,21 +707,24 @@
      "name": "Smartwatches",
      "gate": "",
      "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
      "gate": "",
      "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "rings",
      "name": "Rings",
      "gate": "",
      "empty": "Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196. Nothing in the branch has earned a place.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Wearables by the sensor that reads honestly and the battery that lasts a week, because a tracker you charge daily stops being worn."
@@ -727,28 +740,32 @@
      "name": "Earbuds",
      "gate": "",
      "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "headphones",
      "name": "Headphones",
      "gate": "",
      "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "speakers",
      "name": "Speakers",
      "gate": "",
      "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "soundbars",
      "name": "Soundbars",
      "gate": "",
      "emptyHead": "Waiting on a clean frame of the Aavante 1550 Plus",
-     "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price."
+     "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price.",
+     "state": "working"
     }
    ],
    "blurb": "Audio by the fit in your ear and the codec your phone supports, because the driver on the box is the last thing you hear."
@@ -764,7 +781,8 @@
      "name": "Charging",
      "gate": "",
      "emptyHead": "Not built yet",
-     "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done."
+     "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done.",
+     "state": "unread"
     }
    ],
    "blurb": "Chargers and cables by the standard they name and the wattage they carry, because two cables that look identical can differ by a factor of ten in what they pass."
@@ -780,7 +798,8 @@
      "name": "Portable SSD",
      "gate": "",
      "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.",
-     "emptyHead": "Searched: only hard disks sold here"
+     "emptyHead": "Searched: only hard disks sold here",
+     "state": "working"
     },
     {
      "slug": "hard-drives",
@@ -838,7 +857,8 @@
      "name": "NAS",
      "gate": "",
      "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.",
-     "emptyHead": "Searched: only external drives, no NAS units"
+     "emptyHead": "Searched: only external drives, no NAS units",
+     "state": "working"
     }
    ],
    "blurb": "Drives by whether the disk spins and the backup you keep, because a drive is only worth the second copy."

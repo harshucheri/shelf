@@ -67,7 +67,8 @@
      "name": "Soft",
      "gate": "A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.",
      "emptyHead": "No soft bag has both a buyer base and a printed denier",
-     "empty": "The soft bags in this market fail on different facts. The makers print dimensions, litres and weight but not denier: VIP Adept medium prints 69 x 43 x 29 cm, 69 litres, 4 kg and a 5-year international warranty on the page, and its own warranty terms then say soft luggage is covered for 3 years, not 5. On the marketplace the same bag is Rs 1,849 and rated 2.7 from three ratings, which is neither a sample nor a good score. Safari and Skybags soft listings show no rating count at all across the first forty results of a Flipkart search. A soft bag life is its zip and its fabric, and denier is the number that says what the fabric is; with no maker printing it and no listing carrying a buyer base, the branch stays empty rather than carding a bag on a photograph."
+     "empty": "The soft bags in this market fail on different facts. The makers print dimensions, litres and weight but not denier: VIP Adept medium prints 69 x 43 x 29 cm, 69 litres, 4 kg and a 5-year international warranty on the page, and its own warranty terms then say soft luggage is covered for 3 years, not 5. On the marketplace the same bag is Rs 1,849 and rated 2.7 from three ratings, which is neither a sample nor a good score. Safari and Skybags soft listings show no rating count at all across the first forty results of a Flipkart search. A soft bag life is its zip and its fabric, and denier is the number that says what the fabric is; with no maker printing it and no listing carrying a buyer base, the branch stays empty rather than carding a bag on a photograph.",
+     "state": "read"
     },
     {
      "slug": "cabin",
@@ -469,7 +470,8 @@
      "name": "Shoe covers",
      "gate": "Covers that stay on through a puddle and grip on a wet floor, not plastic bags for one walk.",
      "emptyHead": "Shoe covers are a disposable, and nothing here is more",
-     "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them."
+     "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them.",
+     "state": "read"
     }
    ],
    "blurb": "Umbrellas, raincoats and shoe covers for a real monsoon."

@@ -1431,7 +1431,8 @@
      "name": "Acne treatment",
      "gate": "Something that treats the spot, not just the skin around it.",
      "empty": "The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with rating counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the ratings to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.",
-     "emptyHead": "Acne treatment is a pharmacy product, not a shelf pick"
+     "emptyHead": "Acne treatment is a pharmacy product, not a shelf pick",
+     "state": "read"
     },
     {
      "slug": "fragrance-free-moisturiser",
@@ -1603,7 +1604,8 @@
      "desc": "For shedding and breakage, where the shelf has to say plainly that no shampoo on the market carries evidence for it.",
      "picks": [],
      "emptyHead": "No shampoo carries evidence for this",
-     "empty": "Hair fall is not a shampoo job. D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) describe a shampoo's role as cleaning, conditioning and acting as an adjunct in scalp disorders; neither that paper nor the 2025 multicentre review (Int J Trichology 2025;17(6):450-457) supports a shampoo changing shedding, and the patients in that review were on minoxidil or antifungal treatment, not on a shampoo alone. So this branch stays empty on purpose rather than filled with bottles whose front label names onion, biotin or caffeine and whose ingredient list starts with a lauryl sulfate. What to do instead: treat the scalp if it is flaking or itching - that is the anti-dandruff branch, and it is the one case where a shampoo does something measurable - and if the shedding is real, diffuse or lasting more than a few weeks, that is a doctor's question, not a shelf's."
+     "empty": "Hair fall is not a shampoo job. D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) describe a shampoo's role as cleaning, conditioning and acting as an adjunct in scalp disorders; neither that paper nor the 2025 multicentre review (Int J Trichology 2025;17(6):450-457) supports a shampoo changing shedding, and the patients in that review were on minoxidil or antifungal treatment, not on a shampoo alone. So this branch stays empty on purpose rather than filled with bottles whose front label names onion, biotin or caffeine and whose ingredient list starts with a lauryl sulfate. What to do instead: treat the scalp if it is flaking or itching - that is the anti-dandruff branch, and it is the one case where a shampoo does something measurable - and if the shedding is real, diffuse or lasting more than a few weeks, that is a doctor's question, not a shelf's.",
+     "state": "read"
     },
     {
      "slug": "sulphate-free",
@@ -2799,7 +2801,8 @@
      "gate": "A house that prints its strength and its notes, sold through a shop it authorises here.",
      "picks": [],
      "emptyHead": "No full bottle clears the channel test yet",
-     "empty": "A full bottle cards only when the house sells it in India itself or names the retailer it authorises. The test a reader can run: Nykaa publishes the list of brands it holds authenticity certificates for, at nykaa.com/authenticity-nykaa-guarantee, and a brand absent from that list rests on the retailer word alone. Tom Ford is absent from it, which is why the Signature Discovery Set is not on this shelf. Two routes remain open and untried: houses that run their own India store, and Indian perfume houses whose own store is the channel. Until one of them yields a bottle that also prints its concentration and notes, the branch stays empty, and an empty branch with this reason is a better page than a bottle bought on trust."
+     "empty": "A full bottle cards only when the house sells it in India itself or names the retailer it authorises. The test a reader can run: Nykaa publishes the list of brands it holds authenticity certificates for, at nykaa.com/authenticity-nykaa-guarantee, and a brand absent from that list rests on the retailer word alone. Tom Ford is absent from it, which is why the Signature Discovery Set is not on this shelf. Two routes remain open and untried: houses that run their own India store, and Indian perfume houses whose own store is the channel. Until one of them yields a bottle that also prints its concentration and notes, the branch stays empty, and an empty branch with this reason is a better page than a bottle bought on trust.",
+     "state": "read"
     }
    ]
   }

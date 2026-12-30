@@ -545,7 +545,8 @@
      "name": "Upholstered",
      "gate": "The fabric named with its composition, and the frame under it described.",
      "empty": "Every upholstered bed read prints the covering as \"Fabric\" and stops there: no composition, no weight, no rub count. The frame under it is \"premium solid wood\" with no species. Wooden Street's Nuvo (Rs 41,999) and Adhiraj (Rs 78,999) both print exactly that much. The branch's test is the fabric named with its composition, and no listing in the field passes it.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     }
    ],
    "blurb": "Beds by the frame that stays square and the storage you will actually lift, because a bed is bought once and slept on for a decade."
@@ -704,7 +705,8 @@
      "name": "Walk-in",
      "gate": "The carcass material, the internal dimensions and a warranty printed for the same system.",
      "empty": "Two things carry the word walk-in here: a collapsible PP cupboard at Rs 998, and made-to-measure systems a modular studio or carpenter builds per foot. Neither prints the carcass material, the internal dimensions and a warranty on the same listing, which is the branch's test. No ready-made walk-in that prints all three came back in the sweep.",
-     "emptyHead": "No product clears the bar"
+     "emptyHead": "No product clears the bar",
+     "state": "read"
     },
     {
      "slug": "steel-almirah",

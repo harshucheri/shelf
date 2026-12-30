@@ -229,7 +229,8 @@
      "name": "Infused",
      "gate": "Honey with something steeped in it that you can taste, not a flavour name printed on a label.",
      "empty": "Infused honey fails the same way soft luggage does, on two facts at once. The listings that carry a real buyer count on Flipkart are tulsi and ginger jars rated 4.1 from 76, 4.1 from 57 and 3.4 from 5, all under the shelf bar, and none of them prints how much of the infusion is in the jar, which is the number that would tell you whether you are buying honey with ginger in it or honey with a flavour name on the label. The house stores that do print their ingredients have no review base at all, and the one that prints composition and a count together, Indigenous Honey, publishes a machine-written review in its own list. So the branch stays empty. It fills the day a maker prints the grams of infusion per jar beside a real sample.",
-     "emptyHead": "No infused jar has both a printed infusion and a buyer base"
+     "emptyHead": "No infused jar has both a printed infusion and a buyer base",
+     "state": "read"
     }
    ],
    "floor": {
@@ -687,7 +688,9 @@
      "gate": "Whole spice, one spice and not a blend, in a jar that seals against the air.",
      "picks": [],
      "emptyHead": "Only pouches clear the door",
-     "empty": "Checked at Flipkart on 29 Dec 2026. The gate wants a whole spice in a jar that seals against the air, and the aisle splits against it: whole cumin in a pouch clears the door - KESARCO 500 g at Rs 245, 4.3 from 1,967 ratings, sold by NutsDelish, FSSAI 10021061000023 - but the listing's own Container Type is Pouch. zoff's 500 g at 4.3 from 1,403 is a pouch too, and its gallery is the 100 g pack plus another seller's hing pouch, so there is no frame of it either. The one jar pack in this aisle is Avlokan's jeera jar at 4.2 from 103 ratings. Cloves peak at 629 ratings (Eatoriyumm) and green cardamom at 256 and under four stars. Granic Farms' cumin, the card that stood here, is still out of stock at Delhi on both sizes."
+     "empty": "Checked at Flipkart on 29 Dec 2026. The gate wants a whole spice in a jar that seals against the air, and the aisle splits against it: whole cumin in a pouch clears the door - KESARCO 500 g at Rs 245, 4.3 from 1,967 ratings, sold by NutsDelish, FSSAI 10021061000023 - but the listing's own Container Type is Pouch. zoff's 500 g at 4.3 from 1,403 is a pouch too, and its gallery is the 100 g pack plus another seller's hing pouch, so there is no frame of it either. The one jar pack in this aisle is Avlokan's jeera jar at 4.2 from 103 ratings. Cloves peak at 629 ratings (Eatoriyumm) and green cardamom at 256 and under four stars. Granic Farms' cumin, the card that stood here, is still out of stock at Delhi on both sizes.",
+     "state": "read",
+     "stateDate": "2026-12-29"
     },
     {
      "slug": "ground",
@@ -735,14 +738,17 @@
      "name": "Blends",
      "gate": "A masala whose ingredient list is printed in order, so you know what you are mostly buying.",
      "empty": "Checked at Flipkart on 29 Dec 2026. No blend in this aisle has a thousand ratings: the best is Tata Sampann's Kitchen King, 100 g at Rs 90, 4.3 from 547 ratings, and MDH's Kitchen King is 4.3 from 375. Everest's garam masala shows why a grid tile cannot be trusted here - the tile read 4.5 from 914 and the listing it opens reads 4.3 from 58, because the same product is sold by several sellers and the tile's number belongs to whichever one it showed. A blend is the wrong thing to buy on a thin base anyway: the spice mix is the one place where a bad batch hides behind a brand name.",
-     "emptyHead": "No blend is rated in real numbers"
+     "emptyHead": "No blend is rated in real numbers",
+     "state": "read",
+     "stateDate": "2026-12-29"
     },
     {
      "slug": "organic",
      "name": "Organic",
      "gate": "Organic spice that carries the certification number, not just the word on the front of the pack.",
      "empty": "Checked at the makers on 29 Dec. Conscious Food's own store, 98 products, sells haldi and jeera and dhania with descriptions that say \"our turmeric is organic and iron-pounded\" and nothing else - no certification body, no licence number, no Jaivik Bharat mark in the record. This branch's gate asks for the certification number precisely because \"organic\" on a pack is a claim and a number is a fact. The marketplace counts are thin as well - Two Brothers Lakadong turmeric is 4.4 from 764 - but the gate is what closes it, and now it closes at the source rather than at the listing. What would fill it: a spice whose own product record prints its NPOP or Jaivik Bharat certification number and the body that issued it.",
-     "emptyHead": "The makers print the word organic and not the certification number"
+     "emptyHead": "The makers print the word organic and not the certification number",
+     "state": "read"
     }
    ],
    "blurb": "Whole, ground and blended, and how much freshness you can actually check."

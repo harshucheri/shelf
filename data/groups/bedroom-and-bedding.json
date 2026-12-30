@@ -720,7 +720,8 @@
      "name": "Neck and travel",
      "gate": "The shape is given with dimensions, and the cover is removable and washable.",
      "empty": "Every travel neck pillow sold by a maker in India is sold on adjectives rather than measurements. Sleepsia's memory foam pillow at Rs 899 states a removable velvet cover and a moulded shape, and then no dimensions at all, which is the one fact a buyer needs to know whether it fits in a bag; the marketplace versions are the same. SleepyCat's own product record for its Travel Neck Pillow, read straight off the store's JSON on 29 Dec, carries 1,716 characters of copy and not one measurement in it - the same absence at the maker's own page rather than only on the marketplace. What would fill the branch: a travel pillow that prints its size and its weight, with a cover that comes off to wash.",
-     "emptyHead": "Waiting on a stated size"
+     "emptyHead": "Waiting on a stated size",
+     "state": "working"
     },
     {
      "slug": "reading-wedge",
@@ -1518,7 +1519,9 @@
      "gate": "100% cotton in a weave that breathes, cut to the mattress size.",
      "picks": [],
      "emptyHead": "Held on a sample: Love for White 300 TC duvet cover",
-     "empty": "The only duvet cover that cleared the price and spec read - 300 TC fine cotton, Rs 3,390 for the queen, Rs 2,590 single and Rs 3,790 king on the maker's own page - stands on 5.0 from three reviews. Three reviews cannot carry a card: they show nobody has complained, not that the cover is good. Held on 29 Dec 2026 by the parent's ruling; it comes back when a real sample exists, on that store or on a listing for the same cover."
+     "empty": "The only duvet cover that cleared the price and spec read - 300 TC fine cotton, Rs 3,390 for the queen, Rs 2,590 single and Rs 3,790 king on the maker's own page - stands on 5.0 from three reviews. Three reviews cannot carry a card: they show nobody has complained, not that the cover is good. Held on 29 Dec 2026 by the parent's ruling; it comes back when a real sample exists, on that store or on a listing for the same cover.",
+     "state": "working",
+     "stateDate": "2026-12-29"
     },
     {
      "slug": "quilts-and-comforters",
@@ -1634,7 +1637,8 @@
       }
      ],
      "emptyHead": "No product clears the bar",
-     "empty": "Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence."
+     "empty": "Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence.",
+     "state": "read"
     }
    ]
   },

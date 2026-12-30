@@ -239,7 +239,9 @@
      "name": "Wooden cribs",
      "gate": "A cot that meets a safety standard and holds a mattress without gaps.",
      "emptyHead": "No maker's cot states a standard",
-     "empty": "Checked at the makers on 29 Dec 2026. Mee Mee's own store carries one wooden cot - a rocking cot with a mosquito net at Rs 10,999 - and its description promises a rocking motion, wood composites and the net, and states no safety standard, no bar spacing and no mattress size. R for Rabbit's catalogue has no cot in its first 250 products at all. The marketplace cribs are the same house brands as the car seats, with counts in the single digits or none: baybee's 3-in-1 at Rs 8,861 has no count. A cot has to meet a standard - bar spacing, a firm base, no drop side - and no listing here states one. What would earn the place: a wooden cot with a stated standard (IS 11607, EN 716 or ASTM F1169), a mattress that fits without gaps, and a thousand real ratings."
+     "empty": "Checked at the makers on 29 Dec 2026. Mee Mee's own store carries one wooden cot - a rocking cot with a mosquito net at Rs 10,999 - and its description promises a rocking motion, wood composites and the net, and states no safety standard, no bar spacing and no mattress size. R for Rabbit's catalogue has no cot in its first 250 products at all. The marketplace cribs are the same house brands as the car seats, with counts in the single digits or none: baybee's 3-in-1 at Rs 8,861 has no count. A cot has to meet a standard - bar spacing, a firm base, no drop side - and no listing here states one. What would earn the place: a wooden cot with a stated standard (IS 11607, EN 716 or ASTM F1169), a mattress that fits without gaps, and a thousand real ratings.",
+     "state": "read",
+     "stateDate": "2026-12-29"
     }
    ],
    "blurb": "Cots for the first year, with the gaps that matter. Nothing is carded here because no cot sold in India prints the bar spacing, which is the one measurement a cot is judged on and the one a parent cannot check from a photograph. The category fills when a maker prints the spacing in millimetres and the standard it is built to, beside a buyer count big enough to mean something.",
@@ -528,7 +530,8 @@
      "name": "Study tables",
      "gate": "A desk that grows with the child and puts their feet flat on the floor.",
      "emptyHead": "Study tables belong in furniture, not here",
-     "empty": "What sits under this heading is a Rs 400 folding laptop table, rated 3.7 to 4.2, not a desk a child grows into. A study table is furniture: it needs a height that adjusts as the child grows, a top deep enough for books and a chair that puts the feet flat. That is the furniture lane's job on this site, and duplicating it here with laptop tables would put a worse product in front of the same question. What would earn the place is an adjustable-height desk with a real count, carded once, in furniture."
+     "empty": "What sits under this heading is a Rs 400 folding laptop table, rated 3.7 to 4.2, not a desk a child grows into. A study table is furniture: it needs a height that adjusts as the child grows, a top deep enough for books and a chair that puts the feet flat. That is the furniture lane's job on this site, and duplicating it here with laptop tables would put a worse product in front of the same question. What would earn the place is an adjustable-height desk with a real count, carded once, in furniture.",
+     "state": "read"
     }
    ],
    "blurb": "A desk and a chair that grow with the child. Nothing is carded here yet: what Indian listings call kids furniture is a folding laptop table, not a desk that grows with a child. A maker who prints an adjustable height range and a load rating on a child-sized desk would fill it.",
