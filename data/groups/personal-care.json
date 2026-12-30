@@ -67,12 +67,11 @@
       {
        "brand": "Curaprox",
        "name": "CS 5460 ultra soft toothbrush",
-       "price": 625,
-       "store": "curaprox.in",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "no buyer count published on the Indian store",
-       "url": "https://curaprox.in/toothbrushes/manual-toothbrushes/toothbrush-cs-5460-p116",
+       "price": 563,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 150,
+       "url": "https://www.flipkart.com/curaprox-cs-5460-toothbrush-extra-gentle-bristles-swiss-oral-care-pack-1-soft/p/itm58737db99c781",
        "image": "photos/p2/brush-curaprox-cs5460.jpg",
        "images": [
         "photos/p2/brush-curaprox-cs5460.jpg"
@@ -99,11 +98,12 @@
          "v": "Every two to three months, or after illness"
         }
        ],
-       "proof": "Rs 625 on curaprox.in, the Indian store, read 29 Dec 2026, where the brush is sold as the CS 5460 with 5,460 bristles. The filament diameter of 0.1 mm and the Curen filament specification are printed on the maker's own Swiss page for the same brush, curaprox.ch/products/cs-5460-ultra-soft - the same product and the same filament count, so the figures are the maker's, transferred with that check rather than assumed.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "bar": "2026-12-30",
-       "distinct": "0.1 mm, printed on the maker's Swiss page for this brush"
+       "proof": "4.3 from 150 ratings on the Flipkart listing that carries the Rs 563 price against an MRP of Rs 625, read 31 Dec 2026. The filament diameter of 0.1 mm and the Curen filament specification are printed on the maker's own Swiss page for the same brush, curaprox.ch/products/cs-5460-ultra-soft - the same product and the same filament count, so the figure is the maker's, transferred with that check rather than assumed. The card used to price the maker's Indian store at Rs 625 with no count; it now prices and rates the one listing that carries both.",
+       "checked": "2026-12-31",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both, read 31 Dec 2026; the filament figures from Curaprox's own Swiss page for the same brush.",
+       "bar": "2026-12-31",
+       "distinct": "0.1 mm, printed on the maker's Swiss page for this brush",
+       "countLabel": "ratings"
       }
      ]
     },
