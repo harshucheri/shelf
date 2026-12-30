@@ -125,7 +125,8 @@
        "evidenceNote": "The motor type, the 6 Motion cycles and the ten-year motor warranty are LG's own for this model on lg.com; the card says plainly that the ten years covers the motor and not the machine. The rating is Flipkart's, 4.4 from 22,826.",
        "checked": "2026-12-29",
        "why": "Nine kilos is a week of clothes for four, balanced without the thump of a belt drive.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "6 Motion, steam cycles"
       },
       {
        "brand": "Bosch",
@@ -164,7 +165,8 @@
        "evidenceNote": "Model code taken from Bosch's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-bosch-front.jpg",
        "ratingsNote": "on Flipkart",
-       "why": "Tumbles rather than agitates, so a shirt lasts longer and the water bill is small."
+       "why": "Tumbles rather than agitates, so a shirt lasts longer and the water bill is small.",
+       "distinct": "2 years on the machine"
       }
      ]
     },
@@ -210,7 +212,8 @@
        "evidenceNote": "Model code taken from LG's own product page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-lg-top.jpg",
        "ratingsNote": "on Flipkart",
-       "why": "A motor with no brushes to wear out, which is why it should still run in ten years."
+       "why": "A motor with no brushes to wear out, which is why it should still run in ten years.",
+       "distinct": "Top load, fully automatic"
       }
      ]
     },
@@ -256,7 +259,8 @@
        "evidenceNote": "Model code taken from Samsung's own semi automatic range page, then matched to the Flipkart listing that carries that code. Rating, count and price read on that listing on 28 Dec 2026.",
        "image": "photos/p6/wm-samsung-semi.jpg",
        "ratingsNote": "on Flipkart",
-       "why": "Two tubs, two jobs: one washes, the other spins harder than any top loader."
+       "why": "Two tubs, two jobs: one washes, the other spins harder than any top loader.",
+       "distinct": "Semi automatic, top load"
       }
      ]
     },
@@ -334,7 +338,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 24,861. The tested figures are from The Consumer Review's five-week test of the Panasonic CS/CU-NU18BKY5WX, which scored it 7.4 out of 10: that review is evidence for that model, and the Flipkart listing on this card prints no model code, so this card does not claim the listing is the same machine. The filtration and condenser are as the listing describes them.",
        "why": "Holds a bedroom at temperature without the on-off swing, with a finer filter for Delhi.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "PM0.1 filter"
       }
      ]
     },
@@ -384,7 +389,8 @@
        "evidenceNote": "The rating is Flipkart's, 4.3 from 1,619, on the listing that names the model CIW19EC5R36F0. Amazon sells the same model at about 33,299 but has only 10 ratings there, so Flipkart is the count worth reading. ISEER, noise, the filter list, R32 and the 52 degree figure are all from Carrier Midea India's own specification page, not from the marketplace. There is no independent test of this model that I could find, and I have not borrowed a score from a different Carrier window model to fill the gap.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
-       "why": "Cools a bedroom and holds it by slowing the compressor instead of stopping."
+       "why": "Cools a bedroom and holds it by slowing the compressor instead of stopping.",
+       "distinct": "ISEER 3.8 on R32 refrigerant, 5 star"
       }
      ]
     },
@@ -461,7 +467,8 @@
        "evidenceNote": "The rating is Flipkart's, 4.4 from 9,706, on the listing that names the model. Amazon lists the same model at the same 7,390 with 4.3 from 7,798, and Panasonic's own store prices it at 7,390 as well, so there is no maker-versus-marketplace gap to report. The 800 W, the 51 menus and the one-year warranty are Panasonic's own; the 80 out of 100 score and the placing on bestappliance's microwave index are that index's, and it scores this four points above the LG.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
-       "why": "Reheats, defrosts and boils, with auto menus for dal, rice and sabzi."
+       "why": "Reheats, defrosts and boils, with auto menus for dal, rice and sabzi.",
+       "distinct": "20 L, 800 W, solo"
       }
      ]
     },
@@ -517,7 +524,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 2,754. The 7.7/10, the four-week test, the single-element grill, the 54 dB and the sticker-versus-listing wattage discrepancy are from The Consumer Review's test, which borrowed the unit from Samsung India and says the brand had no say in the review. The 800 W, the 1,100 W grill, the ceramic enamel cavity and the ten-year cavity warranty are Samsung's own.",
        "checked": "2026-12-29",
-       "why": "A ceramic cavity that does not scratch or discolour the way painted steel does."
+       "why": "A ceramic cavity that does not scratch or discolour the way painted steel does.",
+       "distinct": "1100 W sheath"
       }
      ]
     },
@@ -563,7 +571,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.4 from 4,255. The 84/100 score, the placing and the comparison with the non-rotisserie 28 L are from bestappliance's microwave index, read today; the capacity and the rotisserie are LG's own for the model.",
        "checked": "2026-12-29",
-       "why": "Moves hot air, so it bakes a cake or a chicken, which a solo microwave cannot."
+       "why": "Moves hot air, so it bakes a cake or a chicken, which a solo microwave cannot.",
+       "distinct": "Stainless steel"
       }
      ]
     },
@@ -635,7 +644,8 @@
        "evidenceNote": "The rating is Flipkart's, 4.3 from 5,384. The running-cost figure and the service note are from a long-form owner review of the same 13-place Bosch (masalamonk, SMS66GW01I vs SMS66GI01I), and the machine's own spec is Bosch's.",
        "checked": "2026-12-29",
        "why": "Kadhai and intensive programs run hotter for longer, which lifts burnt-on masala.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "14 on Bosch's sheet (Flipkart lists 13)"
       }
      ]
     },
@@ -707,7 +717,8 @@
        "evidenceNote": "The rating is Flipkart's, 4.5 from 2,023. The 86/100 score and the Elica comparison are from bestappliance's chimney index, read today, and the suction figure is Faber's own for the model.",
        "checked": "2026-12-29",
        "why": "The top of the domestic range: the difference between clearing a tadka and looking.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Auto clean, filterless"
       },
       {
        "brand": "Faber",
@@ -746,7 +757,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.5 from 7,905, on the listing that names the Sydney 60 cm 1,200 m3/hr model. The 58 to 65 dB noise range, the installation charge and the note that published noise figures disagree are from kitchenchimney.in's review of this model. The 1,200 m3/hr, the filterless auto-clean and the touch and gesture controls are Faber's own.",
        "checked": "2026-12-29",
-       "why": "Enough to pull smoke off two or three burners, so frying does not smoke you out."
+       "why": "Enough to pull smoke off two or three burners, so frying does not smoke you out.",
+       "distinct": "Touch and gesture"
       }
      ]
     },
@@ -796,7 +808,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 25,319, on the listing that names the 703 CT VETRO BLK with three burners, so the count is this model's own. The 86 out of 100 and the second-of-twelve placing are bestappliance's gas stove index, which also warns that Amazon pools the Vetro rating across the 2-, 3- and 4-burner models - that pooling is not present on the Flipkart count used here. The brass burners, the burner sizes and the two-year warranty are Elica's own.",
        "checked": "2026-12-29",
-       "why": "Brass caps hold their flame pattern for years where plated ones flake."
+       "why": "Brass caps hold their flame pattern for years where plated ones flake.",
+       "distinct": "3 brass: 2 medium, 1 small"
       }
      ]
     },
@@ -842,7 +855,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 17,924. The 86 out of 100, the placing, the 2,100 W draw of about 2.1 units an hour, the one-year warranty and the comparison with the cheaper Philips HD4928 are from bestappliance's induction index. The 2,100 W, the ten Indian presets, the three-hour timer and the 24-hour preset are Philips' own; Philips' own store page for the model showed no price and marked it out of stock when re-read today, so no maker price is quoted here.",
        "checked": "2026-12-29",
-       "why": "The top of the domestic range: a cooker reaches full whistle, a dosa browns."
+       "why": "The top of the domestic range: a cooker reaches full whistle, a dosa browns.",
+       "distinct": "Full glass, sensor touch"
       },
       {
        "brand": "Prestige",
@@ -881,7 +895,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.2 from 11,492, on the listing that names the Atlas Touch. No independent test of this model exists in the indexes I use, and I have not borrowed a score from Prestige's PIC models to stand in for one. The 2000 W, the touch panel and the labelled Indian presets are Prestige's own.",
        "checked": "2026-12-29",
-       "why": "Boils a litre in six minutes, then holds a simmer without hunting up and down."
+       "why": "Boils a litre in six minutes, then holds a simmer without hunting up and down.",
+       "distinct": "Full glass, touch"
       }
      ]
     },

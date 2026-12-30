@@ -61,7 +61,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Mild enough to use twice a day, with no foaming agent to sting a sensitive mouth.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "950 ppm, printed as the fluoride value on the maker's Swiss page for the Be You range"
       }
      ]
     },
@@ -113,7 +114,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Soft enough for bleeding gums, dense enough that plaque lifts with light pressure.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "0.1 mm, printed on the maker's Swiss page for this brush"
       }
      ],
      "fieldNote": "Swept on 29 Dec 2026: Curaprox's Indian store and its whole manual range, TePE through the Indian listings, and the supermarket brushes at Colgate, Oral-B and Sensodyne. Only Curaprox prints the filament diameter at all - 0.1 mm on the CS 5460 - which is why this branch has one card and why the rest of the shelf's brushes are recorded as rejects rather than carded.",
@@ -180,7 +182,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Cleans the gap under the gum line, where bleeding starts and a brush cannot reach.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "ISO 2, printed on the pack as \"ISO 2 NARROW GAP\" in the maker's own photograph"
       }
      ]
     },
@@ -227,7 +230,8 @@
        "beat": "The heads decide it: Rs 1,220 for one, replaced every three months, is about Rs 4,880 a year - within a few hundred rupees of the brush itself, every year, for as long as you own it. That is the cost nobody prints on the box. The handle is the cheaper of the two electrics here and the only one that publishes its frequency; it is not the one with the cheaper running cost.",
        "checked": "2026-12-29",
        "evidenceNote": "The 1mg listing behind the price carries no customer rating, so there is no count to show.",
-       "why": "Buzzes when you press too hard, which is the habit that wears the gum away."
+       "why": "Buzzes when you press too hard, which is the habit that wears the gum away.",
+       "distinct": "C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"
       },
       {
        "brand": "Oral-B",
@@ -268,7 +272,8 @@
        "evidenceNote": "Oral-B technical manual (power_technical_manual_english.pdf) states the oscillating-rotating line is optimised to 8,800 oscillations per minute; that is a line figure and the card marks it as one rather than attributing it to the iO.",
        "why": "Shows on screen which quarter of your mouth you keep missing.",
        "countLabel": "ratings",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "iO Ultimate Clean, Rs 952 for a pack of two on Flipkart, about Rs 476 a head"
       }
      ]
     }
@@ -324,7 +329,8 @@
        "does": "The pressure sensor is the part that earns the money. Almost everyone who switches to an electric brush presses harder than they did with a manual one, and this is the model in the range that tells you when you are doing it. The two intensities matter for the first fortnight, when the vibration feels like too much. Brushing with it is quiet and the head is small enough to get behind the last molar without gagging.",
        "beat": "It is the best-cleaning brush here and the most expensive to keep. Where it loses is India: the handle is easy to buy, the genuine C1 heads are not. Philips' own 4-pack is listed on Amazon but has been out of stock when I checked, and what is actually in stock on Flipkart is third-party compatible heads at Rs 328 to Rs 483 for a pack, which is not the same bristle. Cost to own: Rs 4,751 up front with a head in the box, then the head price each time you change one, and Philips prints the interval for its own heads rather than for these. Suits someone who will hunt the heads down and wants the most forgiving brush for gums that bleed; if you want a brush you can feed without thinking, take the AGARO below.",
        "checked": "2026-12-28",
-       "why": "One button, one mode, and a timer that stops you quitting at forty seconds."
+       "why": "One button, one mode, and a timer that stops you quitting at forty seconds.",
+       "distinct": "Sonic, 31,000 strokes/min"
       }
      ]
     },
@@ -370,7 +376,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.0 from 18,815 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "The purple film cancels yellow so teeth read whiter. It washes off at the next meal.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Fluoride paste with a purple colour-correcting film"
       }
      ]
     },
@@ -412,7 +419,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.5 from 31,255 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Soft bristles for enamel worn thin at the gum line, and four, so one is always dry.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Ultra soft bristles, pack of 4"
       }
      ]
     },
@@ -462,7 +470,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 292 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Fluoride at a child's strength, in a taste a two-year-old will accept.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "2 to 5 years, printed on the tube"
       }
      ]
     },
@@ -502,7 +511,8 @@
        "does": "The head is the point. A five-year-old has a mouth roughly two-thirds the size of an adult's, and an adult brush misses the back molars and makes them gag. This one fits, and the soft bristles matter because children brush hard and fast rather than gently.",
        "beat": "Where it loses is longevity and grip. Soft bristles splay within about three months of a child chewing on them, so the two-pack is really a six-month supply, and the handle is fat enough that a seven- or eight-year-old will find it babyish and start asking for an adult brush. There is also nothing here for a child who refuses to brush: no timer, no light, no character they care about. Cost to own: Rs 225 for two brushes, about Rs 112 each, with the change interval a matter of dental advice rather than a printed one. Suits a five- or six-year-old brushing on their own; under five, take a smaller head, and past eight, move to an adult soft brush.",
        "checked": "2026-12-28",
-       "why": "A small head that fits a child's mouth, so the back teeth get brushed."
+       "why": "A small head that fits a child's mouth, so the back teeth get brushed.",
+       "distinct": "Ultra soft bristles, ages 5 and up, pack of 2"
       }
      ]
     },
@@ -543,7 +553,8 @@
        "beat": "It has the deepest rating base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.",
        "checked": "2026-12-28",
        "why": "For the wince on cold water: twice a day and the patches settle in a fortnight.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Fluoride toothpaste for sensitivity"
       }
      ]
     },
@@ -589,7 +600,8 @@
        "checked": "2026-12-28",
        "why": "One paste for plaque, tartar, stains and breath. Strong mint, so not for everyone.",
        "countLabel": "ratings",
-       "ratingsNote": "4.4 from 33,611 ratings on the 4 x 120 g selection of the Flipkart page, read 29 Dec 2026; that is the count for this pack, not the listing's default 150 g."
+       "ratingsNote": "4.4 from 33,611 ratings on the 4 x 120 g selection of the Flipkart page, read 29 Dec 2026; that is the count for this pack, not the listing's default 150 g.",
+       "distinct": "Antibacterial fluoride paste"
       }
      ]
     },
@@ -631,7 +643,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.5 from 130,260 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Puts mineral back where acid has taken it. Surface only, not a cavity.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Calcium boost, arginine, fluoride"
       }
      ]
     },
@@ -687,7 +700,8 @@
        "beat": "Fluoride still has the stronger evidence for preventing cavities, and OraCura says so on its own page; this is the paste for someone who has decided against fluoride, not a better cavity paste. No owner count anywhere, so nothing rests on other buyers. Rs 375 for 145 g is about Rs 2.6 a gram, roughly twice a mainstream fluoride paste.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Hydroxyapatite instead of fluoride, at the strength the studies use."
+       "why": "Hydroxyapatite instead of fluoride, at the strength the studies use.",
+       "distinct": "10% nano-hydroxyapatite (nHA), stated as a percentage"
       }
      ],
      "emptyHead": "No fluoride-free paste here prints its hydroxyapatite percentage",
@@ -744,7 +758,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 713 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Waxed, so it slides between tight teeth instead of fraying into strings.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Waxed, shred resistant"
       }
      ]
     },
@@ -788,7 +803,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The branch was closed on the marketplace's thin record - Listerine Coolmint at 4.2 from 164 ratings was the largest base in the aisle. Checked at the maker: Himalaya's own store prints the active, the alcohol-free claim and the directions, so the branch's gate - a rinse that does something beyond mint without staining - is answered by the spec rather than by a count.",
        "why": "Alcohol-free, so it does not burn, and it slows plaque rather than flavouring water.",
-       "ratingsNote": "no marketplace aggregate readable: Amazon.in is unavailable to this account, and Himalaya's own store shows 5.0 from 3 reviews, which is not a crowd"
+       "ratingsNote": "no marketplace aggregate readable: Amazon.in is unavailable to this account, and Himalaya's own store shows 5.0 from 3 reviews, which is not a crowd",
+       "distinct": "Miswak, stated to inhibit plaque build-up"
       }
      ]
     },
@@ -830,7 +846,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 1,014 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Two passes and the morning coating comes off on the metal. Ten seconds.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Copper, pack of 5"
       }
      ]
     },
@@ -885,7 +902,8 @@
        "ratings": 458,
        "countLabel": "reviews",
        "why": "450 ml is two full mouths, with eight tips so each person keeps their own.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "2 (Clean and Pulse)"
       },
       {
        "images": [
@@ -925,7 +943,8 @@
        "beat": "Where it loses: 200 ml is small for two people, and the tank is not the 450 ml the family model carries, so a household sharing one unit refills between users. The brand store publishes no rating at all, so this card rests on the printed spec rather than on anyone's experience of the motor lasting. And a flosser is not a substitute for floss where teeth touch - it cleans under a bridge and around a brace, which is the job in the gate, not the job between two tight molars.",
        "checked": "2026-12-29",
        "evidenceNote": "This branch was held because the listing under its old card had changed hands and now sold a different flosser. It is carded again from the maker's own store, which prints the tank, the modes and the pressure settings - the three facts the gate asks for - and publishes no rating, so none is claimed.",
-       "why": "Eight pressure steps, so you can start where your gums do not bleed."
+       "why": "Eight pressure steps, so you can start where your gums do not bleed.",
+       "distinct": "4 (Clean, Shoot, Pulse, Custom)"
       }
      ]
     }
@@ -979,10 +998,6 @@
         {
          "k": "Fragrance",
          "v": "None"
-        },
-        {
-         "k": "Ingredients",
-         "v": "24 in the printed list"
         }
        ],
        "proof": "Rs 1,169 for the 236 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,299). 4.4 from 2,978 ratings and 179 reviews on that listing. INCI and the 0.5% salicylic from the INCIDecoder transcription of the pack and CeraVe's own product description, 24 ingredients.",
@@ -992,7 +1007,8 @@
        "why": "0.5% salicylic with ceramides: clears pores without stripping dry skin.",
        "ratingsNote": "on Nykaa",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Cocamidopropyl hydroxysultaine and sodium lauroyl sarcosinate, no SLS"
       },
       {
        "brand": "Minimalist",
@@ -1026,10 +1042,6 @@
         {
          "k": "Fragrance",
          "v": "None"
-        },
-        {
-         "k": "Ingredients",
-         "v": "34 in the printed list"
         }
        ],
        "proof": "Rs 299 for the 100 ml on Nykaa, read 30 Dec 2026. 4.4 from 157,665 ratings and 8,326 reviews on that listing. INCI read from beminimalist.co, 34 ingredients, which is the brand's own full list.",
@@ -1039,7 +1051,8 @@
        "why": "2% salicylic and LHA for Rs 299, fragrance-free: the stronger pore wash.",
        "ratingsNote": "on Nykaa",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Salicylic acid, capryloyl salicylic acid (LHA) and lactic acid, 2% combined"
       }
      ],
      "desc": "A wash that keeps pores clear on a face that is dry rather than oily, so the acid has to come with something that puts moisture back.",
@@ -1083,10 +1096,6 @@
         {
          "k": "Fragrance",
          "v": "None: no parfum, no essential oil"
-        },
-        {
-         "k": "Ingredients",
-         "v": "24 in the printed list"
         }
        ],
        "proof": "Rs 1,019 for the 473 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,199). 4.4 from 58,260 ratings and 3,458 reviews on that listing. INCI from the INCIDecoder transcription of the pack, 24 ingredients; CeraVe's own site prints a wrong shared block on its product pages, the same defect found on its body cream.",
@@ -1096,7 +1105,8 @@
        "why": "Ceramides and no fragrance in a non-foaming wash that leaves dry skin un-stripped.",
        "ratingsNote": "on Nykaa",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Non-foaming: PEG-40 stearate, polysorbate 20, cetyl and stearyl alcohol"
       },
       {
        "brand": "Cetaphil",
@@ -1130,10 +1140,6 @@
         {
          "k": "Fragrance",
          "v": "None"
-        },
-        {
-         "k": "Ingredients",
-         "v": "10 in the printed list"
         }
        ],
        "proof": "Rs 376 for the 118 ml on Nykaa, read 30 Dec 2026 (MRP Rs 459). 4.5 from 459,889 ratings and 17,841 reviews on that listing, which pools its sizes - the largest buyer record of any product read for this shelf so far, and not this size's own count. INCI from cetaphil.in: 10 ingredients.",
@@ -1143,7 +1149,8 @@
        "why": "Ten ingredients, no fragrance, no sulphate: the mildest wash on the shelf.",
        "ratingsNote": "on Nykaa, pooled across sizes",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Sodium cocoyl isethionate as its only surfactant"
       }
      ],
      "desc": "A wash for a dry face that takes off sunscreen and the day's oil without leaving it tight.",
@@ -1188,7 +1195,8 @@
        "ratingsNote": "4.2 from 82,042 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Clears the blocked pore that becomes a spot, at a strength that works.",
        "countLabel": "ratings",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Dropper serum"
       }
      ]
     },
@@ -1236,7 +1244,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "Rs 449 for the 20 ml and 4.2 from 58,750 ratings on the Flipkart listing, read in a browser with the 20 ml variant pinned on 29 Dec 2026. The listing pools its ratings across the 10, 20 and 30 ml sizes, so the count is the listing's.",
        "why": "Fades the brown mark a pimple leaves and evens the tone a Delhi summer worsens.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "10 ml and 30 ml"
       },
       {
        "brand": "Chemist at Play",
@@ -1271,7 +1280,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.2 from 10,558 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "The sensible first vitamin C: a lower dose that is less likely to sting.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Stated 10% vitamin C in a 30 ml dropper bottle"
       }
      ]
     },
@@ -1319,7 +1329,8 @@
        "why": "Takes the shine off by morning and fades the mark a spot leaves behind.",
        "countLabel": "ratings",
        "pictureNote": "The picture shows the 30 ml bottle, the only size Minimalist publishes a clean photograph of; the card prices the 20 ml.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "10 ml, 30 ml, 60 ml"
       }
      ]
     },
@@ -1360,7 +1371,8 @@
        "beat": "The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.",
        "checked": "2026-12-28",
        "why": "Dries down matte, stays through a sweaty day, and makeup goes over it.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "SPF 50 with PA++++, 50 g"
       },
       {
        "images": [
@@ -1399,7 +1411,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from the Flipkart listing and the tube in the photograph: SPF 50+, PA+++, 40 g, gel, non-comedogenic printed on the tube, and the listing's own title claims lightweight and no white cast. The brand is Fixderma, which sells through dermatologists and pharmacies as well as marketplaces. The price is Flipkart's, Rs 404 against an MRP of Rs 425, read on the pid today. On independent evidence: no lab test of this sunscreen that I could find, so the card rests on the maker's labels and on the listing's buyer record, 4.3 from 26,528 ratings; the PA+++ against the Re'equil's PA++++ is a comparison of what the two packs print, not of measured UVA protection, and the card says so. The photograph is the listing's own frame showing the tube and its carton. Conclusion: it earns the second card in this branch as the cheaper, lighter gel with one grade less UVA cover, and it is not good for anyone who needs the top UVA grade or a matte finish.",
-       "why": "Goes on clear with no white cast, one UVA grade under the Re'equil."
+       "why": "Goes on clear with no white cast, one UVA grade under the Re'equil.",
+       "distinct": "SPF 50+ with PA+++, in a gel base"
       }
      ]
     },
@@ -1449,7 +1462,8 @@
        "beat": "It wins on evidence and on label honesty: a named 2% active with no fragrance or essential oils, at a bottle price that runs a few months at three drops a night. Where it loses is speed and scope: alpha arbutin takes eight to twelve weeks to show, it will not touch active acne, and it is not in the same league as prescription tretinoin or hydroquinone for melasma. It also only works if a sunscreen goes on every morning - without that the pigment comes straight back. Suits melasma and post-acne marks on settled skin; if the marks are actually blocked pores, the salicylic serum is the right one.",
        "checked": "2026-12-28",
        "why": "The slow, gentle way to fade old marks: no acid, no sting.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Dropper serum"
       }
      ]
     },
@@ -1498,10 +1512,6 @@
         {
          "k": "Fragrance",
          "v": "None"
-        },
-        {
-         "k": "Ingredients",
-         "v": "24 in the printed list"
         }
        ],
        "proof": "Rs 1,105 for the 50 g on Nykaa, read 30 Dec 2026 (MRP Rs 1,300). 4.4 from 1,567 ratings and 216 reviews on that listing. INCI from the INCIDecoder transcription of the pack, 24 ingredients; CeraVe's own site prints a wrong shared block, so the pack list is the source.",
@@ -1511,7 +1521,8 @@
        "why": "Niacinamide and three ceramides, unscented: the night cream for dry, spotty skin.",
        "ratingsNote": "on Nykaa",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Fourth in the list"
       }
      ],
      "state": "read",
@@ -1585,7 +1596,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "392 reviews on Minimalist's own store, no average score published",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Clears ordinary flaking without wrecking the hair, so it can be everyday."
+       "why": "Clears ordinary flaking without wrecking the hair, so it can be everyday.",
+       "distinct": "Piroctone olamine, climbazole and salicylic acid, printed on the label and on the maker's page"
       },
       {
        "brand": "Nizral",
@@ -1628,7 +1640,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "A prescription-only medicine: the pharmacy's listing carries no customer rating, and the price is the pharmacy's own.",
        "why": "The treatment strength for flaking that has not budged: weeks, then back to normal.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Ketoconazole IP 2% w/v, printed on the carton"
       }
      ]
     },
@@ -1697,7 +1710,8 @@
        "beat": "Rs 1,400 for 250 ml is the most expensive wash in this category by a wide margin, and that is what the formula costs to make: an all-glucoside surfactant system is dearer than a lauryl sulfate one, so the price is the formula rather than the label. The maker prints no pH, which is the one number that would tell you how kind it is to a scalp that is already irritated, and a glucoside system lathers less than people expect, so it takes a couple of washes to stop reaching for more. Suits treated, coloured or dry hair that reacts to a lauryl sulfate; a flaking scalp needs the anti-dandruff branch instead.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Washes without the stripping feeling, for hair gone dry on ordinary shampoo."
+       "why": "Washes without the stripping feeling, for hair gone dry on ordinary shampoo.",
+       "distinct": "Parfum, listed after the herbal extracts"
       }
      ]
     },
@@ -1752,7 +1766,8 @@
        "beat": "It is not an anti-dandruff shampoo and it will not treat a flaking scalp - that is the branch above. At Rs 198 for 100 ml it is roughly double the cost per wash of a supermarket bottle, and the bond-repair claim is a maker's claim with no percentage attached to the repair itself, only the 3.5% name on the front. No average score is published, so the card rests on the printed formula and the doctor's read of it.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "For hair with no complaint that just needs washing three or four times a week."
+       "why": "For hair with no complaint that just needs washing three or four times a week.",
+       "distinct": "5.0, printed on the maker's page"
       }
      ]
     },
@@ -1800,7 +1815,8 @@
        "does": "It is the conditioner that makes the most difference for the least money on hair that frizzes in Delhi air: a small amount through the mid-lengths and ends, a minute, rinse, and combing stops being a fight. It does not weigh fine hair down the way a keratin conditioner can.",
        "beat": "It is silicone-based, so it coats the hair shaft and smooths it rather than repairing it; stop using it and the frizz comes back. Cost to own is the sachet or bottle price against what you use a wash; the maker prints no dose, so a per-wash figure would be this card's guess. Suits fine to medium hair that frizzes; coarse hair needs something heavier.",
        "checked": "2026-12-28",
-       "why": "Turns combing after a wash into a minute's work. Ends only, rinse."
+       "why": "Turns combing after a wash into a minute's work. Ends only, rinse.",
+       "distinct": "Hyaluronic acid"
       }
      ]
     },
@@ -1852,7 +1868,8 @@
        "checked": "2026-12-29",
        "why": "A comb nozzle puts oil on the scalp, not the palm, so it takes seconds.",
        "countLabel": "ratings",
-       "ratingsNote": "4.2 from 17,781 ratings on the Flipkart listing, read in a browser on 29 Dec 2026; its own hair-growth sub-rating is 3.9."
+       "ratingsNote": "4.2 from 17,781 ratings on the Flipkart listing, read in a browser on 29 Dec 2026; its own hair-growth sub-rating is 3.9.",
+       "distinct": "Spanish rosemary, biotin, triple-oil base"
       }
      ]
     },
@@ -1900,7 +1917,8 @@
        "does": "The first four ingredients are silicones - cyclopentasiloxane, dimethiconol, C10-11 isoparaffin and dimethicone - and that is exactly what a leave-in serum is for: a light film over the shaft so a humid morning cannot swell the hair and lift the cuticle. Two pumps through damp hair before you comb it, and the flyaways lie down and stay down. Argan oil and vitamin E are in the formula, but they sit behind three silicones, so treat them as label company rather than treatment.",
        "beat": "It is a coating, not a repair: wash it out and the hair is exactly as it was, and over-applied it builds up and drags fine hair flat. Silicone belongs on the hair, not the scalp, so keep it below the ears if your scalp is oily or flaky. Cost to own is the price per millilitre; how many uses a bottle gives is your own rate, and the twin pack means buying two bottles whether you want them or not. The listing files it under women's products, though the label says all hair types.",
        "checked": "2026-12-28",
-       "why": "A light film so a humid morning cannot swell the hair into frizz."
+       "why": "A light film so a humid morning cannot swell the hair into frizz.",
+       "distinct": "Cyclopentasiloxane and dimethiconol, argan oil, vitamin E"
       },
       {
        "brand": "Beardo",
@@ -1941,7 +1959,8 @@
        "does": "The small bottle is the point: 50 ml fits a wash bag, and one pump covers short hair, so it is the bottle you finish before it turns. It takes the frizz out of a grown-out cut and puts a little shine on short hair without the wet look a pomade leaves.",
        "beat": "Its own buyers rate hair growth 3.6 out of 5 against 4.2 for the serum overall, so the growth line on the box is the weakest claim it makes - buy it for frizz and finish, not for regrowth. At 50 ml it is the dearest per millilitre here, several times the Livon's price for the same volume, though short hair uses less, so the two even out over a few months. Suits someone who wants one small bottle in a bag rather than a twin pack in the bathroom.",
        "checked": "2026-12-28",
-       "why": "A small bottle for a wash bag, one pump for short hair, so it finishes before it turns."
+       "why": "A small bottle for a wash bag, one pump for short hair, so it finishes before it turns.",
+       "distinct": "Parabens and sulphates, per the listing"
       }
      ]
     },
@@ -1994,7 +2013,8 @@
        "beat": "The pack is small for the money: reviewers on the listing say the quantity is less and call it over-priced for what arrives, so a full beard needs a second pack on the shelf. At Rs 459 a pack it is the dearer way to cover grey than a Garnier box, and it is slower to apply because you work it in with the comb rather than brushing a cream on. If you want to shift your shade rather than cover grey, this is the wrong product. Suits someone touching up a beard or sideburns every few weeks and willing to pay for no drip, no ammonia and a shade that does not look dyed.",
        "checked": "2026-12-28",
        "why": "A thick cream that does not run, for a beard you are colouring in a mirror.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Non-drip cream, mix the two tubes"
       },
       {
        "brand": "Garnier",
@@ -2039,7 +2059,8 @@
        "does": "This is the shade that does the job a man with a fixed routine actually has: grey at the temples and in the beard shadow, covered without a colour that announces itself. Darkest Brown lands close to natural Indian hair rather than the flat black most men's dyes give, and with no ammonia the smell and the sting on the scalp are both milder, which is what makes doing it at home on a Sunday tolerable. Mixes one to one, thirty minutes, rinse.",
        "beat": "It is still a permanent dye with a developer, so the grey comes back in four to five weeks and the root line is the thing you keep paying for: about Rs 240 a box, and five touch-ups a year is the habit this assumes rather than anything Garnier prints. It will not lift your hair lighter - going up in lightness needs bleach and a salon - and one box covers short hair only. Suits covering grey or even-ing out the beard shadow at home, not a visible shade change.",
        "checked": "2026-12-29",
-       "why": "Covers grey at the temples without the flat, inky look that says dyed."
+       "why": "Covers grey at the temples without the flat, inky look that says dyed.",
+       "distinct": "30 minutes, mix equal parts"
       }
      ]
     },
@@ -2086,7 +2107,8 @@
        "beat": "It will not hold a slicked wet look or a spike that has to survive a helmet - that is the gel below. No rating is claimed, because the brand store publishes none, so this rests on printed claims rather than on owners. At a fingertip a day, 100 ml is roughly two months of use, which is the cost to own.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Holds the shape through a working day and the hair still moves. For flop by lunchtime."
+       "why": "Holds the shape through a working day and the hair still moves. For flop by lunchtime.",
+       "distinct": "Medium, up to 48 hours by the maker's claim"
       },
       {
        "brand": "Arata",
@@ -2126,7 +2148,8 @@
        "beat": "The glossy wet look is the trade: at six in the evening the hair reads as product, which is exactly what this branch's gate asks a card not to do. Take the cream above when the hair has to look like hair; take this when the shape matters more than the finish. No rating is claimed, because the brand store publishes none.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "A firmer hold than the cream, still not stiff: for hair that falls flat by noon."
+       "why": "A firmer hold than the cream, still not stiff: for hair that falls flat by noon.",
+       "distinct": "Strong, up to 72 hours by the maker's claim"
       }
      ]
     },
@@ -2174,7 +2197,8 @@
        "does": "The concentrator is the part that matters: it aims the air at the roots and along the direction you want the hair to lie, which is how you get volume at the front and a flat side without a brush and ten minutes. Two thousand watts dries short hair in under two minutes, and the cool shot sets the shape so it holds longer than it would after hot air alone. The comb attachment is useful for longer hair, the diffuser for anyone with any curl.",
        "beat": "It is a salon-shaped dryer, so it is bulky and it wants a 15 A socket at full power; on a shared extension it will trip a 6 A circuit. The same brand's NHP 8215 is Rs 1,398 with 1800 W and 1,02,451 ratings, and for short hair it does nearly the same job for Rs 400 less. There is no ionic or brushless claim here, so it is a plain hot-air dryer, not the fast modern kind. Suits someone who blow-dries most days and wants attachments and a cool shot rather than the cheapest thing that blows hot air.",
        "checked": "2026-12-29",
-       "why": "The concentrator aims air where you want it, for volume at the front without a brush."
+       "why": "The concentrator aims air where you want it, for volume at the front without a brush.",
+       "distinct": "Dryer, concentrator, comb attachment, diffuser"
       },
       {
        "brand": "Winston",
@@ -2215,7 +2239,8 @@
        "does": "It folds into roughly the size of a paperback, which is the whole reason to own it: it goes in a cabin bag and does not need shelf space. The snap-on concentrator gives enough direction for short hair, the cool shot sets the shape, and the ionic claim is meant to cut frizz on hair that goes fluffy in Delhi humidity.",
        "beat": "At 1400 W it is slower: thick or long hair takes a few minutes more than the Nova, and the motor is a small one, so it will not last as long as a salon dryer under daily use. The plastic body and the hinge are the parts that fail first, and the ionic label on a Rs 949 dryer is a claim rather than something you will feel. Suits short hair, a shared bathroom, or a dryer that lives in a bag; anyone drying daily should spend the extra on the Nova.",
        "checked": "2026-12-29",
-       "why": "Folds to the size of a paperback, with enough power for short hair."
+       "why": "Folds to the size of a paperback, with enough power for short hair.",
+       "distinct": "Yes, hinge folds the handle into the body"
       }
      ]
     }
@@ -2273,7 +2298,8 @@
        "beat": "The handle is cheap and the cartridges are not: a ten-pack is Rs 1,709, about Rs 171 a cartridge, and at two to three weeks a cartridge that is roughly Rs 250 to 350 a month for as long as you shave. A Mach3 costs less per cartridge and shaves nearly as well; a double-edge safety razor costs almost nothing per blade and takes a month to learn. It is also the wrong tool for anyone who shaves once a week, because five blades and a strip clog on long stubble. Suits a daily or every-other-day shave with a beard to edge, where the back blade saves a second tool.",
        "checked": "2026-12-29",
        "why": "The back blade edges a beard line and gets under the nose without a second tool.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Handle, one cartridge, stand"
       }
      ]
     },
@@ -2326,7 +2352,8 @@
        "beat": "Charging is the weak point and the buyers say so: about sixteen hours on the plug, so it is a charge-overnight tool and a flat battery is a day, not an hour. The sub-ratings are the honest read: battery backup 3.9 and precision 3.9 against 4.2 overall, which means it trims a beard well and does not cut a sharp fade line the way a barber's clipper does. It is not a shaver - it will not take you to bare skin - and the heads are small, so a full body groom takes a while. Suits one tool for beard, body and nose on a budget, not someone chasing a fade.",
        "checked": "2026-12-29",
        "why": "One tool for beard, stubble and body, so the shelf stops filling with gadgets.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "7: beard, body, nose and ear, detailer, plus combs"
       }
      ]
     },
@@ -2370,7 +2397,8 @@
        "does": "Gel rather than foam is the point: it goes on thin, stays where you put it and lets the blade run over the jaw and neck without the cushion collapsing, which is where most razor burn comes from. Aloe does the soothing rather than the shaving, and the tube means no aerosol and no can to throw away. At Rs 99 a tube it costs less than one Fusion cartridge, which is Rs 171 in a ten-pack.",
        "beat": "Sixty grams is small: at Rs 165 per 100 g it is dearer by weight than a shaving cream in a bigger tube, so a daily shaver will be buying it often, roughly a tube a month. It does not lather like a soap or a cream, which some people miss, and it will not fix a blade that is past its life - most razor burn is a blunt blade, not the gel. Suits a sensitive neck and a cheap trial of whether gel suits you at all; anyone shaving daily should price the larger tube or a cream before settling on this one.",
        "checked": "2026-12-29",
-       "why": "Goes on thin and stays put, so the blade runs over the jaw without the cushion collapsing."
+       "why": "Goes on thin and stays put, so the blade runs over the jaw without the cushion collapsing.",
+       "distinct": "Sensitive skin with aloe, 60 g tube"
       }
      ]
     },
@@ -2427,7 +2455,8 @@
        "does": "It goes on dry from a roll-on, so nothing lands on a shirt, and the antibacterial part works on the smell rather than covering it with a stronger smell. No alcohol means it does not sting freshly shaved skin, which matters if you shave your underarms or your neck. Fifty ml sits in a bag without leaking, and one pass under each arm is enough.",
        "beat": "It is a deodorant, so it will not stop you sweating - nothing without aluminium does, and this has none. The 72-hour claim is a lab number; in a Delhi summer you will want it again the next morning. The ocean smell is pleasant and forgettable, which is the point, but it is not a fragrance anyone will notice in a good way. Suits daily wear under a shirt, hot commutes and a man who wants the cheapest thing that reliably works.",
        "checked": "2026-12-29",
-       "why": "Goes on dry, so nothing lands on a shirt, and it works on the smell itself."
+       "why": "Goes on dry, so nothing lands on a shirt, and it works on the smell itself.",
+       "distinct": "Deodorant, not an antiperspirant"
       },
       {
        "brand": "Chemist at Play",
@@ -2468,7 +2497,8 @@
        "does": "This is the modern answer in the branch: an AHA exfoliates the dead skin and the bacteria that turn sweat into smell, so the odour is reduced at the source rather than masked for a few hours. No alcohol, so no sting, and the aqua smell is light. Used daily it also fades the darkened skin that years of shaving and old deodorants leave behind.",
        "beat": "It costs nearly double the Nivea per millilitre - Rs 897 per 100 ml against Rs 322 - and 40 ml goes quickly at daily use. The pigmentation results come from a consumer study, not a dermatology trial, and an AHA can sting if you have just shaved or have broken skin, so it is not a post-shave product. Like every deodorant here it does not stop sweat. Suits a man who has tried ordinary roll-ons and still smells by evening, or who wants the dark patches under his arms to fade.",
        "checked": "2026-12-29",
-       "why": "Exfoliates where the smell starts, so it lasts into the evening rather than hours."
+       "why": "Exfoliates where the smell starts, so it lasts into the evening rather than hours.",
+       "distinct": "96% odour-free, 98% less pigmentation in 4 weeks, from a consumer study"
       }
      ]
     }
@@ -2528,7 +2558,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (cerave.com) read 30 Dec 2026 for the full ingredient list, the actives, the surfactant class and the fragrance-free and non-comedogenic statements; price and rating read live on Nykaa the same day. The card replaces Be Bodywise 1% Salicylic Acid Body Wash under the 30 Dec standing bar on best ingredients.",
        "why": "Salicylic acid with three ceramides and niacinamide, in a fragrance-free mild base.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Cocamidopropyl hydroxysultaine and sodium lauroyl sarcosinate, no SLS"
       }
      ]
     },
@@ -2570,10 +2601,6 @@
         {
          "k": "Fragrance",
          "v": "None: no parfum, no essential oil, no alcohol"
-        },
-        {
-         "k": "Ingredients",
-         "v": "24 in the printed list"
         }
        ],
        "proof": "Rs 1,784 for the 454 g tub on Nykaa, read 30 Dec 2026 with 454 g selected (MRP Rs 2,099); the 340 g is Rs 1,529. 4.5 from 12,116 ratings and 894 reviews on the same listing, which pools its 340 g and 454 g sizes. INCI from two independent transcriptions of the pack that agree item for item (1mg and INCIDecoder): 24 ingredients. CeraVe's own site prints a different block, the AM SPF 50 lotion's, on both its India cream page and its UK SA page, so the pack list is the source.",
@@ -2583,7 +2610,8 @@
        "why": "Ceramides, cholesterol and petrolatum in one unscented cream, at Rs 393 per 100 g.",
        "ratingsNote": "on Nykaa, pooled across the 340 g and 454 g sizes",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Ceramide NP, AP and EOP with cholesterol and phytosphingosine"
       },
       {
        "brand": "Cetaphil",
@@ -2617,10 +2645,6 @@
         {
          "k": "Fragrance",
          "v": "None: no parfum, no essential oil"
-        },
-        {
-         "k": "Ingredients",
-         "v": "25 in the printed list"
         }
        ],
        "proof": "Rs 1,819 for the 453 g tub on Nykaa, read 30 Dec 2026 with 453 g selected (MRP Rs 1,999); the 100 g is Rs 719 and the 250 g sits between. 4.5 from 175,707 ratings and 7,973 reviews on the same listing, which pools all three sizes - the largest buyer record in this branch and not this size's own count. INCI read from cetaphil.in: 25 ingredients.",
@@ -2630,7 +2654,8 @@
        "why": "The unscented workhorse: petrolatum, glycerin and panthenol, and the largest buyer record here.",
        "ratingsNote": "on Nykaa, pooled across the 100 g, 250 g and 453 g sizes",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Petrolatum 3rd, glycerin 2nd, dimethicone"
       }
      ]
     },
@@ -2685,7 +2710,8 @@
        "why": "Ceramides plus PEA for the itch, unscented: the one for skin that scratches at night.",
        "ratingsNote": "on Nykaa",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Ceramides NP, AP and EOP with cholesterol and phytosphingosine"
       },
       {
        "brand": "Aveeno",
@@ -2719,10 +2745,6 @@
         {
          "k": "Fragrance",
          "v": "None"
-        },
-        {
-         "k": "Ingredients",
-         "v": "18 in the printed list, the shortest here"
         }
        ],
        "proof": "Rs 1,674 for the 200 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,800). 4.5 from 857 ratings and 165 reviews on that listing - a thin sample, and the only one in this branch. INCI read off the back of the 200 ml tube itself: 18 ingredients.",
@@ -2732,7 +2754,8 @@
        "why": "Colloidal oatmeal and one ceramide in 19 ingredients, unscented, for flaky atopic skin.",
        "ratingsNote": "on Nykaa, a thin sample",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Colloidal oatmeal: kernel flour, oil and extract"
       }
      ]
     },
@@ -2787,7 +2810,8 @@
        "why": "10% urea and salicylic acid with ceramides: the one that smooths bumpy arms.",
        "ratingsNote": "on Nykaa, a thin sample",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Urea 10% (second in the list), salicylic acid, capryloyl salicylic acid, lactic acid"
       },
       {
        "brand": "Be Bodywise",
@@ -2830,7 +2854,8 @@
        "why": "10% urea for Rs 183 per 100 ml: the cheap way to try urea on flaky shins.",
        "ratingsNote": "on Nykaa; the brand's own store shows 4.7 from 1,112 and does not govern",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "10% urea, claimed on the label and the listing title"
       }
      ]
     },
@@ -2868,10 +2893,6 @@
         {
          "k": "No",
          "v": "No ceramide, no urea, no petrolatum, no niacinamide"
-        },
-        {
-         "k": "Ingredients",
-         "v": "40 in the printed list"
         }
        ],
        "proof": "Rs 5,600 for the 200 ml on L'Occitane's own India store, read 30 Dec 2026, the same price on Nykaa. 4.7 from 234 ratings there; MakeupAlley's independent record is 4.0 from 83 reviews. INCI read in full from in.loccitane.com: 40 ingredients, with parfum at 32 and eight named fragrance components after it.",
@@ -2881,7 +2902,8 @@
        "why": "A scent, not a treatment: nine fragrance components, no barrier lipid, Rs 2,800 per 100 ml.",
        "ratingsNote": "on L'Occitane's own store; MakeupAlley 4.0 from 83",
        "checked": "2026-12-30",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "No ceramide, no urea, no petrolatum, no niacinamide"
       }
      ]
     },
@@ -2923,14 +2945,6 @@
         {
          "k": "Fragrance",
          "v": "no parfum, but tea tree leaf oil seventh and camphor sixteenth are both aromatic"
-        },
-        {
-         "k": "Ingredients",
-         "v": "17 in the printed list"
-        },
-        {
-         "k": "Reviews",
-         "v": "38 reviews behind the 251 ratings"
         }
        ],
        "proof": "Rs 374 for the 60 ml on Nykaa, read on a rendered page on 30 Dec 2026 (MRP Rs 440, 15 per cent off). 4.3 from 251 ratings and 38 reviews on that listing. The 17-item list read on INCIDecoder's transcription of the pack, uploaded 5 May 2025, and it matches the maker's own order on fixderma.com, where the same roll-on is Rs 339.",
@@ -2940,7 +2954,8 @@
        "why": "20% urea claimed, 5% lactic, no parfum: treatment strength, not maintenance.",
        "ratingsNote": "on Nykaa",
        "bar": "2026-12-30",
-       "checked": "2026-12-30"
+       "checked": "2026-12-30",
+       "distinct": "5 per cent claimed; second in the printed list"
       }
      ],
      "fieldNote": "Swept on 30 Dec 2026 against the new bar, which is printed strength rather than a scent. The reference product for a split heel is Flexitol Heel Balm at 25% urea, and in India it is an import: Rs 1,919 for 56 g from one reseller and Rs 2,099 from another, no Indian marketplace listing and no local buyer count, so there is no price or crowd to read. The Indian 25% and 40% products all print a defensible strength and none of them has a crowd: Clensta 25% urea roll-on Rs 249 on Amazon at 4.5 from 23 reviews, smartdrops 25% roll-on Rs 158 on Flipkart with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. A 40% urea cream is the right answer for a cracked heel and none of those is a product a person can buy on a stranger's say-so, so the branch keeps the one card that has both a printed strength and 1,985 ratings, and the note says what would open a second card: any of those brands reaching a four-figure rating count.",
@@ -2991,7 +3006,8 @@
        "beat": "Where it loses is the fragrance: parfum sits twelfth of sixteen and the tea tree oil perfumes as well, so it is not the wash for skin that has already reacted. What it beats is the shelf's default, a scented shower gel on a soap base with no pH printed at all. Cost to own is about 700 rupees a year at daily use, Rs 94 per 100 ml in the 300 ml.",
        "checked": "2026-12-30",
        "ratingsNote": "on Flipkart",
-       "why": "A 3.5 wash on sugar surfactants, with lactic acid and the fragrance named at 12 of 16."
+       "why": "A 3.5 wash on sugar surfactants, with lactic acid and the fragrance named at 12 of 16.",
+       "distinct": "3.5, printed in the product's own name"
       }
      ]
     }
@@ -3053,7 +3069,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The composition, the concentration, the volumes and the price are printed on the house own product page and on the box itself, which reads \"13 fragrances, net contents 0.067 fl oz / 2 ml each, total net volume 0.88 fl oz / 26 ml\". The rating is the store review widget, 115 reviews with 79 five-star and 36 four-star, which averages 4.7; it is reported rather than used as the gate, because a buyer score on a sampling set says little about the fragrances in it. No longevity or projection claim is made on the card: the house prints 10+ hours, and that is the house talking about skin it has never met.",
        "why": "Each vial is about twenty sprays: two or three days of wearing, not a paper strip.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Extrait de parfum, over 20 per cent oil, aged six months, printed by the house"
       }
      ]
     },
@@ -3106,7 +3123,8 @@
         }
        ],
        "priceNote": "Converted from $395 at Rs 93.6424 to the dollar, the RBI reference rate from 29 Dec 2026. Shipping from Oman is $25 and duty is at the border.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Eau de parfum, 25% oil, printed by the house"
       }
      ]
     },
@@ -3154,7 +3172,8 @@
          "v": "Rs 4,000 for 100 ml on the house's own store"
         }
        ],
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Jacques Chabert (Chanel, Naarden Quest/Givaudan, Firmenich)"
       }
      ]
     }

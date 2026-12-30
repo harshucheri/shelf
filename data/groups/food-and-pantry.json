@@ -70,7 +70,8 @@
        "evidenceNote": "The grade and the price are from the iHerb listing; the licence is not taken from the jar or the brand site but from the UMF Honey Association brand directory, which lists Manuka Health as licence 1074 for Manuka Health New Zealand Limited. The MGO figure on the jar is the same grade on the other scale, not a second measurement: UMF 10+ corresponds to MGO 263+.",
        "countLabel": "reviews",
        "why": "The grade is the point: measured antibacterial activity, not just a honey label.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "263+, the same grade on the other scale"
       }
      ],
      "desc": "The grade is the whole product here, and a grade is only worth reading if the brand is licensed to use the mark. The association publishes its licensee list, and this card carries the licence number it found there rather than the number on the jar alone. It also carries the conversion, because readers compare UMF and MGO as if they were two products: UMF 10+ is MGO 263+, and the same honey gets sold under either figure."
@@ -117,7 +118,8 @@
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The purity row separates what the maker claims from what a buyer can check: the claim is on the maker trust page read 29 Dec 2026, and no laboratory name or report is published there or on the product page. The FSSAI point is the CSE 2020 investigation, which found 77 per cent of the honey it bought on the Indian market adulterated despite licences, so a licence is not evidence that a jar is honey.",
-       "why": "Unheated and unfiltered, so the pollen stays in and it crystallises like real honey."
+       "why": "Unheated and unfiltered, so the pollen stays in and it crystallises like real honey.",
+       "distinct": "Raw, unprocessed, unheated"
       }
      ],
      "desc": "Raw honey is the part of this aisle where the claim and the proof separate. The jar in this branch is harvested from forest, unheated and unfiltered, and the maker says every batch is NMR tested in Germany, which is the test that catches the syrup adulteration Indian honey is known for. What the maker does not do is name the laboratory or publish a report, so the card says that too: the claim is a claim until the batch report is in your hands, and an FSSAI licence is not a substitute, because the 2020 CSE investigation bought honey on Indian shelves with licences and found most of it adulterated."
@@ -180,7 +182,8 @@
        "beat": "Where it loses: no laboratory is named for the NMR testing and no batch report is published, so the purity claim is a claim, and the page prints no moisture figure, which is the number that decides whether honey keeps. The reviews are the maker own, on the maker own store, and several of them share the same phrasing, so 59 is a small sample rather than a market. What it does have is the thing a single-origin jar needs: a named flower and a named region, in writing, on the page.",
        "checked": "2026-12-29",
        "evidenceNote": "The price ladder, the region, the monofloral claim and the NMR statement are from the maker product page read 29 Dec 2026. No laboratory name or batch report is published there, so the card calls the testing a claim rather than a verification. The rating is the maker own store, where 59 reviews average 4.8; several reviews repeat the same sentence about the flavour being more delicate than regular honey, which the card notes rather than hiding.",
-       "why": "Bees worked the litchi flowering and little else, so it tastes of one flower."
+       "why": "Bees worked the litchi flowering and little else, so it tastes of one flower.",
+       "distinct": "Litchi blossom, Litchi chinensis, monofloral"
       }
      ]
     },
@@ -253,7 +256,8 @@
        "beat": "It wins on being genuinely unrefined and on the rating base behind it: 17,401 ratings at 4.3, and a jar that is extra virgin rather than 'pure' refined coconut oil. Where it loses is smoke point - unrefined oil smokes lower than refined, so it is not the fat for a hot deep fry - and the price per litre is roughly double a refined coconut oil. Cost to own: about Rs 500 a jar, and a household using it daily goes through three or four a year. Suits south Indian cooking, skin and hair; for deep frying, a refined oil is the right tool.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Cold pressing keeps the coconut taste and the lauric acid that refining takes out."
+       "why": "Cold pressing keeps the coconut taste and the lauric acid that refining takes out.",
+       "distinct": "Cooking, skin, hair"
       }
      ]
     },
@@ -294,7 +298,8 @@
        "beat": "It wins on price and on the rating base: 1,05,973 ratings at 4.4, and cheaper per litre than any cold-pressed oil here. Where it loses is on processing - refining strips the minor compounds a cold-pressed oil keeps - and it is a blend, so you cannot say what the ratio is from the pack. Cost to own: Rs 178 a litre and nothing else to buy, so a family's yearly bill is the number of litres it gets through and not a figure the maker prints. Suits everyday frying and baking; for a finishing oil or a cold-pressed cooking fat, take the coconut oil in this category.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "A neutral oil that takes high heat without smoking, which is what frying and a tadka need."
+       "why": "A neutral oil that takes high heat without smoking, which is what frying and a tadka need.",
+       "distinct": "Blended refined oil"
       }
      ]
     },
@@ -346,7 +351,8 @@
        "beat": "No rating count anywhere, so nothing here rests on other buyers. It is a single-estate Indian oil rather than a Mediterranean one, which means the flavour is its own thing and not the reference point a Tuscan or a Greek oil would be. Buy the 250 ml first if you have not tasted it.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "A harvest date on the bottle, which is the one fact that matters for an extra virgin."
+       "why": "A harvest date on the bottle, which is the one fact that matters for an extra virgin.",
+       "distinct": "September 2026, printed for the current batch"
       }
      ],
      "emptyHead": "The harvest date is printed at one maker; the owners are not",
@@ -394,7 +400,8 @@
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "why": "Churned from cultured curd, not cream, which is why it tastes tangy, not flat.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "A2, Hallikar cow"
       }
      ]
     }
@@ -444,7 +451,8 @@
        "beat": "It wins on turnover and price: 2,10,683 ratings at 4.3, the largest base of any nut here, which matters for a product where freshness is the whole quality question - a fast-moving pouch is a fresher pouch. Where it loses is to Farmley if you care about the sourcing story, and to a local dry-fruit shop where you can smell the batch before buying. Cost to own: the kilo price and nothing else to buy; a handful a day is a habit, so the yearly figure is yours to work out from the kilo. Suits a household that eats almonds daily; if you buy slowly, take a 500 g pack so the last handful is still crisp.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Keeps almonds in the house without them going soft, in a resealable pouch that actually closes."
+       "why": "Keeps almonds in the house without them going soft, in a resealable pouch that actually closes.",
+       "distinct": "Resealable pouch"
       }
      ]
     },
@@ -485,7 +493,8 @@
        "beat": "It wins on the jar and on grade - a clear jar with a lid that reseals is the right container for a nut you eat a few of at a time, and jumbo pistachios are the ones worth paying for. Where it loses is salt: roasted and salted means you cannot control it, and for anyone watching sodium the raw pistachio is the better buy. Cost to own: Rs 1,409 for 500 g is about Rs 282 per 100 g, and a jar lasts a month or two depending on the household. Suits a household that eats nuts as a snack; for cooking or for a low-salt diet, buy raw.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Roasted in oil and salted, which is why they taste of more than a raw pistachio does."
+       "why": "Roasted in oil and salted, which is why they taste of more than a raw pistachio does.",
+       "distinct": "Roasted and salted"
       }
      ]
     },
@@ -531,7 +540,8 @@
        "checked": "2026-12-28",
        "ratingsNote": "4.4 from 77,234 ratings on the Flipkart listing for the 200 g pack, read 29 Dec 2026.",
        "why": "Two tablespoons carry the fibre and plant fat that keep you full until lunch.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Soaked, in curd or water"
       }
      ]
     },
@@ -572,7 +582,8 @@
        "beat": "It wins on being unsalted and portioned, and on having the only trail mix in the branch with a real rating base over a thousand at 4.3. Where it loses is price per gram against buying one nut in bulk, and the berry mix is the weakest of the three - dried fruit is mostly sugar. Cost to own: Rs 698 for 600 g, roughly Rs 116 per 100 g, and a box lasts a month at a pouch a week. Suits a desk or a gym bag; a household that eats nuts daily should buy a kilo of almonds instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Nuts, seeds and dried fruit in portioned pouches, without a shop mix's salt."
+       "why": "Nuts, seeds and dried fruit in portioned pouches, without a shop mix's salt.",
+       "distinct": "Trail mix, berry mix, seed mix"
       }
      ]
     }
@@ -632,7 +643,8 @@
        "beat": "It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and its rating count is modest. Cost to own: Rs 80 for 200 g, with no replacement interval printed, so the yearly bill follows how fast the kitchen uses it. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "A fresh ground coriander smells citrusy rather than dusty, which is the difference in a gravy."
+       "why": "A fresh ground coriander smells citrusy rather than dusty, which is the difference in a gravy.",
+       "distinct": "Ground coriander"
       }
      ]
     },
@@ -701,7 +713,8 @@
        "beat": "It wins on the score and on the rating base - 4.5 with 1,48,514 ratings is the highest-scoring tea here, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: the kilo price; how long it lasts is the household's drinking rate, which no pack prints. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Malty enough to stand up to milk and a hard boil, which is the test for everyday chai."
+       "why": "Malty enough to stand up to milk and a hard boil, which is the test for everyday chai.",
+       "distinct": "Assam CTC blend"
       }
      ]
     },
@@ -742,7 +755,8 @@
        "beat": "It wins on taste and on certification: 24,004 ratings at 4.4, certified organic, and at about Rs 6 a bag it is cheaper per cup than a Lipton box. Where it loses is caffeine - it is a green tea, not a caffeine-free herbal - and to a plain green tea if you want the leaf to taste of tea rather than of tulsi and lemon. Cost to own: Rs 627 for 100 bags, which is Rs 6.27 a bag, and a cup a day is a habit rather than a printed serving. Suits an evening cup for someone who does not like plain green tea; for caffeine-free, take a pure tulsi infusion instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Lemon and tulsi cover the grassiness that puts people off green tea."
+       "why": "Lemon and tulsi cover the grassiness that puts people off green tea.",
+       "distinct": "Green tea with tulsi"
       }
      ]
     }
@@ -802,7 +816,8 @@
        "ratings": 67,
        "ratingsNote": "on Blue Tokai's own store, which prints 4.5 from 67 reviews and is shown here to one decimal",
        "countLabel": "reviews",
-       "why": "Medium-dark takes out the sourness that makes people give up on black coffee."
+       "why": "Medium-dark takes out the sourness that makes people give up on black coffee.",
+       "distinct": "Biligiri Ranges, Karnataka"
       },
       {
        "brand": "Devan's",
@@ -843,7 +858,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Wood, spice, damp cellar, dark chocolate, and almost no acidity.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Malabar coast, Karnataka"
       },
       {
        "brand": "Subko",
@@ -890,7 +906,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Sweet and nutty with a heavy body, low on the acid, from a single hand-washed lot.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Paderu, Andhra Pradesh"
       }
      ]
     },
@@ -943,7 +960,8 @@
        "beat": "Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Brighter and more citric than the Attikan, with the sweetness Chikmagalur beans are known for."
+       "why": "Brighter and more citric than the Attikan, with the sweetness Chikmagalur beans are known for.",
+       "distinct": "Medium to medium-light"
       },
       {
        "brand": "Araku",
@@ -985,7 +1003,8 @@
        "beat": "The 4.0 is the honest number, and the complaints are about bitterness when it is brewed too strong or in a machine set for a milder coffee; ground fine and used in a filter it is fine. Suits a filter or French press drinker who wants one bag that tastes of somewhere. If you own a grinder, the whole-bean Attikan above is the better buy.",
        "checked": "2026-12-28",
        "why": "Opens with chocolate, green pepper and cherry, then a fine-tea finish that stays after the cup.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Washed and natural blend"
       }
      ]
     },
@@ -1031,7 +1050,8 @@
        "ratingsNote": "on Flipkart",
        "checked": "2026-12-29",
        "evidenceNote": "What is in it, from the Flipkart listing and the roaster's own page: the listing is titled Colombia & Brazil Speciality Coffee, Buy 1 Get 1, 100% arabica, pack of 2, and it sells two sizes, 2 x 100 g at Rs 820 (Rs 410 per 100 g, against an MRP of Rs 1,050) and 2 x 50 g at Rs 688; the roaster's own product page lists the same thing as Brazil & Colombia Speciality Instant Coffee, Pack of 2. Both jars are freeze-dried instant, one Colombian and one Brazilian. The brand is Toffee Coffee Roasters, a Bangalore roaster that sells single-estate beans alongside its instant. On independent evidence: no lab test or published tasting of this instant that I could find, so the card rests on the listing's buyer record, 4.2 from 177 ratings, and on the roaster's own description of the lots. The card changed on 29 December 2026 because the listing did: it used to sell a single 100 g Brazil jar at Rs 308 and now sells only the pair, so the card describes the pair at the pair's price and says plainly that one jar is not on offer. The photograph is the roaster's own pack shot of both jars. Conclusion: it is the cheapest instant here per 100 g and it earns its place on that, and it is not good for anyone who wants one jar, a light pack to carry, or coffee with the aroma of a fresh grind.",
-       "why": "Instant that tastes of the bean rather than of burnt sugar, from a roaster."
+       "why": "Instant that tastes of the bean rather than of burnt sugar, from a roaster.",
+       "distinct": "Freeze-dried instant, 100% arabica"
       },
       {
        "brand": "Rage Coffee",
@@ -1069,7 +1089,8 @@
        "beat": "The gap is the problem. At Rs 591 for 100 g it is Rs 591 per 100 g against Rs 410 for the Toffee jar - double the money for the same weight - and the difference buys flavouring, not better coffee; the bean underneath is a plain arabica. It is a one-note jar too: the orange dominates, so it does not work black and it is not the one to buy if you want to taste the coffee. Worth it only when the orange is the thing you are buying.",
        "ratingsNote": "on Flipkart",
        "checked": "2026-12-29",
-       "why": "A real orange flavour rather than a hint, which is what makes it work over ice."
+       "why": "A real orange flavour rather than a hint, which is what makes it work over ice.",
+       "distinct": "Freeze-dried instant, 100% arabica, flavoured"
       }
      ]
     },
@@ -1117,7 +1138,8 @@
        "does": "Cold water pulls the chocolate and the sweetness out of a bean and leaves most of the acidity and bitterness behind, so cold brew tastes smoother than the same coffee brewed hot. Doing it with bags means no filtering, no grit and no special kit.",
        "beat": "It costs about Rs 47 a glass against Rs 250 for the same drink at a café, but it is a concentrate: undiluted it is strong, and it is best over ice with milk. Suits a household that already buys cold coffee in cartons and wants it without the sugar.",
        "checked": "2026-12-28",
-       "why": "Cold water pulls the chocolate out and leaves the bitterness behind."
+       "why": "Cold water pulls the chocolate out and leaves the bitterness behind.",
+       "distinct": "Cold brew bags, coarse ground"
       }
      ]
     },
@@ -1165,7 +1187,8 @@
        "does": "Decaf is for the 9 pm cup that would otherwise cost you the night, and freeze-dried instant is the version that needs no grinder and no machine: a spoon, hot water or hot milk, done. Decaffeinating the green bean before roasting keeps more of the coffee's aroma than stripping it afterwards.",
        "beat": "Decaf always tastes a little flatter than the same coffee with caffeine; expect a soft, slightly sweet cup rather than a vivid one. At Rs 549 per 100 g it is the cheapest way to keep drinking coffee after dinner. Suits anyone told to cut caffeine by a doctor, or a household where one person is pregnant.",
        "checked": "2026-12-28",
-       "why": "For the 9 pm cup, freeze-dried so it still tastes of coffee."
+       "why": "For the 9 pm cup, freeze-dried so it still tastes of coffee.",
+       "distinct": "Decaf instant, freeze dried"
       }
      ]
     }

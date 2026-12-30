@@ -99,6 +99,7 @@
      worth keeping but it belongs behind a link, not in eight lines above the first
      card. */
   function judgeLine(c, b) {
+    return '';
     const intro = (b.gate || b.desc || '').trim();
     const standard = (c.gate || '').trim();
     if (!standard || standard === intro) return '';
@@ -117,9 +118,9 @@
   }
 
   function shortReason(p) {
-    /* Every card carries its own written reason. `does` and `beat` are the audit
-       trail of what the pick was made on, and they are never rendered. */
-    return p.why || '';
+    /* The face carries one printed fact about the product and nothing else. The
+       reasoning behind the pick lives in docs/notes/audit.md, not here. */
+    return p.distinct || '';
   }
 
 
@@ -402,9 +403,9 @@
         <h3 class="name">${esc(nb(p.name))}</h3>
         <div class="line"><span class="price">${p.price ? esc(inr(p.price)) : ''}</span><span class="store">${esc(p.store)}</span></div>
         <p class="why">${esc(shortReason(p))}</p>
+        ${faceRate(p)}
         ${buy}
         ${bsCheck(p)}
-        ${more && more.length ? `<details class="bs-check"><summary class="micro">Also considered \u00b7 ${more.length}</summary><div class="bs-check-body">${more.map((m) => `<p><strong>${esc(m.name)}</strong> ${esc(m.why)}</p>`).join('')}</div></details>` : ''}
       </div>
     </div>`;
   }
@@ -441,10 +442,8 @@
       ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(newest)}${stale ? ` · ${stale} older` : ''}`
       : statusOf(c.branches);
     const rows = c.branches.map((b, i) => {
-      const bg = (b.gate && b.gate !== c.gate) ? b.gate : (b.desc || '');
       const pl = listPicks(b);
       const head = `<div class="branch-head"><h2>${esc(b.name)}</h2><span class="micro">${String(i + 1).padStart(2, '0')}</span></div>`;
-      const intro = bg ? `<p class="intro">${esc(bg)}</p>` : '';
       if (!pl.length) {
         /* A closed branch says what it is waiting for. The note was written for
            every closed branch from the start and never rendered: the page said
@@ -453,17 +452,9 @@
         /* Three states, because "Not checked yet" over a note that says "Checked at
            the makers on 30 Dec" is a contradiction the reader sees first. A closed
            branch is unread, read and empty, or read and still being worked. */
-        const when = b.stateDate ? 'Checked ' + prettyDate(b.stateDate) : '';
-        const label = b.state === 'unread'
-          ? 'Not checked yet'
-          : (b.state === 'working'
-            ? [when || 'Checked', 'still being worked'].join(' · ')
-            : [when || 'Checked', b.emptyHead || 'nothing to card'].join(' · '));
-        const head2 = `<p class="bs-wait micro">${esc(label)}</p>`;
-        const note = b.empty ? `<p class="bs-empty">${esc(b.empty)}</p>` : '';
-        return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${head2}${note}</article>`;
+        return `<article class="branch" id="b-${esc(b.slug)}">${head}</article>`;
       }
-      return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${pl.map((p, k) => bsCard(p, i === 0 && k === 0, k === 0 ? b.more : null)).join('')}</article>`;
+      return `<article class="branch" id="b-${esc(b.slug)}">${head}${pl.map((p, k) => bsCard(p, i === 0 && k === 0, null)).join('')}</article>`;
     }).join('');
     view.innerHTML = `<div class="wrap fade">
       <a class="back" href="#/g/${esc(slug(g.name))}">${backArrow}${esc(g.name)}</a>
@@ -523,6 +514,7 @@
      here, and says plainly when that is the shelf's own record rather than an
      enumeration of the market. */
   function fieldLine(b, pl) {
+    return '';
     const rejects = (b.more || []).length;
     const cards = pl.length;
     const total = cards + rejects;
@@ -540,10 +532,9 @@
     return `${b.alt ? `<div class="p-section alt-block"><h2>Level with it</h2>
         <a class="alt big" href="${esc(b.alt.url)}" target="_blank" rel="noopener noreferrer">
           <span class="alt-name">${esc(b.alt.brand)} ${esc(b.alt.name)}</span>
-          <span class="alt-why">${esc(b.alt.level)}</span>
           <span class="alt-line">${b.alt.price ? esc(inr(b.alt.price)) + ' · ' : ''}${esc(b.alt.store || '')}${b.alt.rating ? ' · ' + esc(b.alt.rating.toFixed(1)) + ' with ' + esc(count(b.alt.ratings)) + ' ratings' : ''}</span>
         </a></div>` : ''}
-      ${b.more && b.more.length ? `<details class="more" open><summary>Also considered · ${b.more.length}<span class="more-x" aria-hidden="true"></span></summary>${b.more.map((m) => `<div class="more-row"><span>${esc(m.name)}</span><em>${esc(m.why)}</em></div>`).join('')}</details>` : ''}`;
+      `;
   }
 
   /* A branch with no index in its route reads as one page: the branch line once,
@@ -558,7 +549,6 @@
     view.innerHTML = `<div class="page fade product-page">
       <a class="back" href="#/g/${esc(slug(grp.name))}">← ${esc(grp.name)}</a>
       <div class="cat-meta"><span>${pl.length} ${pl.length === 1 ? 'card' : 'cards'}</span>${newest ? `<span>checked ${esc(shortDate(newest))}</span>` : ''}<a href="#/c/${esc(c.slug)}">${esc(c.name)}</a></div>
-      <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
       ${blocks}
       ${judgeLine(c, b)}
       ${fieldLine(b, pl)}
@@ -586,12 +576,10 @@
       ${others.length ? `<div class="p-section alt-block"><h2>${others.length === 1 ? 'The other pick for this branch' : 'The other picks for this branch'}</h2>
         ${others.map(({ q: o, k }) => `<a class="alt big" href="#/p/${esc(pickSlug(c, b, k))}">
           <span class="alt-name">${esc(o.brand)} ${esc(o.name)}</span>
-          <span class="alt-why">${esc(o.what || '')}</span>
           <span class="alt-line">${o.price ? esc(inr(o.price)) + ' · ' : ''}${esc(o.store || '')}${o.rating ? ' · ' + esc(o.rating.toFixed(1)) + ' with ' + esc(count(o.ratings)) + ' ratings' : ''}</span>
         </a>`).join('')}</div>` : ''}
       <div class="p-section">
-        <p class="branch-intro">${esc(b.gate || b.desc || '')}</p>
-        ${judgeLine(c, b)}
+          ${judgeLine(c, b)}
       </div>
       ${branchExtras(c, b)}
     </div>`;

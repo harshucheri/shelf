@@ -29,6 +29,8 @@ import json, glob, os, re, sys
 PRICE = re.compile(r'Rs\.?\s?([\d,]+(?:\.\d+)?)')
 DATE = re.compile(r'\b(?:19|20)\d\d\b')
 DISOWN = re.compile(r'no count[^.]{0,80}claimed|no count is claimed', re.I)
+# A face fact states what is in the thing; it does not sell it.
+VERDICT = re.compile(r'\b(best|worst|wins?|beats?|worth|avoid|superior|excellent|great|perfect|ideal)\b', re.I)
 
 def rs(v):
     return int(round(float(str(v).replace(',', ''))))
@@ -70,30 +72,30 @@ for f, cslug, bslug, p in rows:
         fails.append((where, 'rating claimed but the proof says no count is claimed'))
     if not DATE.search(proof):
         fails.append((where, 'no read date in the proof'))
-    # The card face holds three lines at phone width; a longer reason ends in an
-    # ellipsis, which is the defect a reader notices first.
-    if len(p.get('why') or '') > 150:
-        fails.append((where, 'reason is %d characters and will truncate at three lines' % len(p['why'])))
+    # The face carries one printed fact about the product and nothing else
+    # (Harsh, 30 Dec 2026: "don't write reason just list product"). A card with no
+    # such fact, a fact long enough to truncate, or a fact that argues a verdict
+    # instead of stating one is a failure.
+    d = (p.get('distinct') or '').strip()
+    if not d:
+        fails.append((where, 'no distinguishing spec on the face'))
+    elif len(d) > 95:
+        fails.append((where, 'face spec is %d characters and will truncate at three lines' % len(d)))
+    elif VERDICT.search(d):
+        fails.append((where, 'face spec argues a verdict: %s' % d[:60]))
 
-# The branch intro is held to two lines at phone width, so a gate longer than that
-# truncates on the category page and the branch page alike.
-for f in sorted(set(r[0] for r in rows)):
-    d = json.load(open(f))
-    for c in d['categories']:
-        for b in c['branches']:
-            g = (b.get('gate') or '').strip()
-            if len(g) > 110:
-                fails.append(('%s %s/%s' % (f.split('/')[-1], c['slug'], b['slug']), 'branch gate is %d characters and will truncate at two lines' % len(g)))
+# The branch gate is no longer printed on the shelf: it stays in the data as the
+# working criterion and is not held to a rendered length any more.
 
 # The card face holds three plain lines at phone width (Harsh, 30 Dec 2026: two or
 # three sentences, what the thing is and what it does, no essay). 150 characters is
 # where a line truncates; about 95 is where a fourth line starts. This is a report,
 # not a failure, so the count stays visible while the pass runs.
-LONG = [r for r in rows if len(r[3].get('why') or '') > 95]
+LONG = [r for r in rows if len(r[3].get('distinct') or '') > 95]
 if LONG:
     print('\nReason runs past three lines (target 95 characters): %d' % len(LONG))
     for f, cslug, bslug, p in LONG[:12]:
-        print('  %-70s %d chars' % ((p.get('brand') or '') + ' ' + (p.get('name') or '')[:34], len(p['why'])))
+        print('  %-70s %d chars' % ((p.get('brand') or '') + ' ' + (p.get('name') or '')[:34], len(p['distinct'])))
 
 for w, why in fails:
     print('FAIL %-95s %s' % (w, why))

@@ -58,7 +58,8 @@
        "evidenceNote": "Dimensions and weight are from the maker product page read 29 Dec 2026; the maker prints no litre capacity for this bag, so the card does not invent one from the box volume. Warranty wording is the maker policy, not the retailer badge: defects only, repair or replace at their discretion, capped at the product value.",
        "ratingsNote": "4.4 from 989 ratings on the Flipkart listing for the medium check-in, read 29 Dec 2026.",
        "why": "A week of clothes in a size airlines still call a check-in, on wheels that roll straight.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "45 x 68 x 27 cm, printed by the maker"
       }
      ]
     },
@@ -120,7 +121,8 @@
        "beat": "Where it loses: no buyer rating is published on the maker page, so nothing here rests on other buyers. At Rs 2,280 it is the cheapest way into a fitting cabin bag, and the shell feels it: this is a moulded hardshell with a printed recycling licence rather than a premium polycarbonate, and the 2000-day warranty covers parts and repairs rather than the bag being replaced outright. The 47 litres is generous to the point of being beside the point under a 7 kg cap. Suits the traveller who flies IndiGo often and wants a bag that never gets gate-checked.",
        "checked": "2026-12-29",
        "evidenceNote": "Dimensions, capacity, weight and the 2000-day warranty are printed on the maker product page, read 29 Dec 2026. The IndiGo allowance was read at source the same day on goindigo.in, which states 55 x 35 x 25 cm, a 115 cm sum, 7 kg, and that the dimension includes handles and wheels. The fit is arithmetic on the maker dimensions, not a measurement of my own. No rating is published for this product, and the card says so rather than borrowing a count from a sibling listing.",
-       "why": "Fits the cabin rules with the handles and wheels counted in, so it never goes in the hold."
+       "why": "Fits the cabin rules with the handles and wheels counted in, so it never goes in the hold.",
+       "distinct": "25 x 36.5 x 52 cm, length x width x height, printed by the maker"
       },
       {
        "brand": "American Tourister",
@@ -167,7 +169,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 6,861 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Clears the cabin limits of IndiGo, Air India and Vistara, so it flies with you.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "Hardshell polypropylene"
       },
       {
        "brand": "Mokobara",
@@ -213,7 +216,8 @@
        "beat": "Where it loses: it sits exactly on the IndiGo limit, so it is the bag most likely to be measured and the one with no slack if it is. The warranty is 3 years on the Transit series, while Mokobara gives 6 years on its main luggage line, so this is the shorter cover of the same brand. At Rs 6,999 it costs three times the uppercase card, which fits with 1.5 cm to spare; the money buys the polycarbonate shell and the part-shipping warranty, not more room. No rating is published, so nothing here rests on other buyers.",
        "checked": "2026-12-29",
        "evidenceNote": "Dimensions, capacity, weight, the Makrolon shell and the 3-year Transit warranty are from the maker product page and warranty page read 29 Dec 2026. The IndiGo allowance was read at source on goindigo.in: 55 x 35 x 25 cm, 115 cm sum, 7 kg, measured including handles and wheels. The fit is arithmetic on the printed dimensions. No rating is published for this product.",
-       "why": "Every cabin limit printed and measured, so you know it boards before you buy."
+       "why": "Every cabin limit printed and measured, so you know it boards before you buy.",
+       "distinct": "54 x 37.5 x 23.5 cm, printed by the maker"
       }
      ],
      "desc": "The cabin allowance is the fact this branch turns on, and it is tighter than most bags sold as cabin luggage. IndiGo takes one piece up to 55 by 35 by 25 cm, sum 115 cm, and the measurement includes handles and wheels, so a bag has to be measured as it stands, not as its shell. The first card fits with 1.5 cm to spare; the Mokobara Transit lands on exactly 115 cm, which is a fit with no margin at all. The trap to know about: Mokobara best-known bag, sold simply as The Cabin, measures 57.8 cm and 41 litres, which is 2.8 cm over IndiGo maximum and 2.6 cm over the sum. A bag sold as cabin luggage can still be a bag that gets checked, and the litre figure will not tell you. The litre figure matters less than it looks anyway: at 47 litres a cabin bag holds more than the 7 kg allowance lets you carry, so the weight, not the volume, is what stops you filling it."
@@ -263,7 +267,8 @@
         }
        ],
        "checked": "2026-12-29",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "10 A maximum, 10 A fuse"
       }
      ],
      "fieldNote": "Swept on 29 Dec 2026: Ugreen's and Zebronics' Indian stores, Ambrane's store, Tanotis for the Swiss Skross, the marketplaces and the specialist travel-gear listings. Three candidates print the full mains rating this branch turns on - Zebronics' 150 and 650 and UGREEN's 55001 all carry 10 A / 2,500 W with a 10 A fuse. What separates them is the earth: only the UGREEN's plug is grounded, so only it passes an earth through to a three-pin appliance. Skross, the premium name here, is rated 5 A, which is half a socket.",
@@ -335,7 +340,8 @@
        "does": "The silver coating is the part that earns it: it reflects the sun instead of soaking it, so the inside of the umbrella is measurably cooler to stand under than a plain black one, and it does not fade the canopy in one season. Three folds means it goes in a bag, the steel ribs hold shape in wind that turns cheap umbrellas inside out, and it opens with one hand.",
        "beat": "It is not a storm umbrella - a three-fold canopy is small, so shoulders get wet in heavy rain, and the silver coating scuffs off the folds after a year or two of daily use. 481 ratings is a thin record next to a mass-market umbrella, because this category is still bought in shops. Suits a commute bag; anyone walking a distance in monsoon rain wants a large two-fold instead.",
        "checked": "2026-12-29",
-       "why": "The silver coating reflects the sun, so the inside stays cooler on a Delhi May afternoon."
+       "why": "The silver coating reflects the sun, so the inside stays cooler on a Delhi May afternoon.",
+       "distinct": "3-fold, compact"
       }
      ]
     },
@@ -389,7 +395,8 @@
        "checked": "2026-12-29",
        "countLabel": "reviews",
        "why": "Twenty thousand millimetres of waterproofing: monsoon-proof, not shower-proof.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "20,000 mm H2O, measured to JIS 1092"
       },
       {
        "brand": "Decathlon",
@@ -423,7 +430,8 @@
        "beat": "It wins on price and on the sample: 4,182 reviews is the largest owner base of any raincoat here, and at Rs 2,499 it costs less than half the MH500. Where it loses is the build - a coating rather than a membrane, no breathability figure printed, so a fast walk in warm rain gets clammy, and 5,000 mm is a commute number, not a hill number. Cost to own: the jacket, and a re-proofing wash every season or two. Suits a daily two-wheeler or pedestrian commute in a city monsoon.",
        "checked": "2026-12-29",
        "countLabel": "reviews",
-       "why": "Five thousand millimetres is enough for a scooter commute, and it folds under the seat."
+       "why": "Five thousand millimetres is enough for a scooter commute, and it folds under the seat.",
+       "distinct": "5,000 mm H2O, coating"
       }
      ]
     },
@@ -488,7 +496,8 @@
        "evidenceNote": "Marketplace figure governing: Flipkart 4.2 from 81 ratings and 7 written reviews, read 30 Dec 2026, with the maker store's 4.69 from 45 shown as secondary. The dilution figures are the maker's own page. The complaint theme is from the written reviews, not from a test.",
        "countLabel": "reviews",
        "why": "Twenty millilitres a bucket, so a litre does about fifty washes.",
-       "ratingsNote": "4.2 from 81 ratings on Flipkart, read 30 Dec 2026, the marketplace figure that governs; the maker's own store shows 4.69 from 45, a self-selected sample"
+       "ratingsNote": "4.2 from 81 ratings on Flipkart, read 30 Dec 2026, the marketplace figure that governs; the maker's own store shows 4.69 from 45, a self-selected sample",
+       "distinct": "20 ml per 3 to 4 L of water for a bucket wash; 100 ml per 900 ml for a foam wash"
       }
      ]
     },
@@ -531,7 +540,8 @@
        "why": "A cream wax that fills fine swirls and leaves a slick barrier against mud and tar.",
        "bar": "2026-12-30",
        "ratingsNote": "4.4 from 565 ratings on Flipkart, read 30 Dec 2026; it was 560 when the card was written on 28 Dec and the score has not moved",
-       "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565)."
+       "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565).",
+       "distinct": "Clear-coat safe synthetic wax, no carnauba content printed"
       }
      ]
     },
@@ -578,7 +588,8 @@
        "evidenceNote": "Maker's own page for the GSM and the edgeless construction, read 29 Dec 2026. No marketplace aggregate exists for this exact towel, which the card states; the six reviews on the maker's store establish no pattern.",
        "countLabel": "reviews",
        "why": "Lifts water off paint in one pass, and the edgeless edge cannot scratch.",
-       "ratingsNote": "no Flipkart listing for this exact towel was found on 30 Dec 2026; the maker's store carries six reviews, which is not a sample"
+       "ratingsNote": "no Flipkart listing for this exact towel was found on 30 Dec 2026; the maker's store carries six reviews, which is not a sample",
+       "distinct": "Edgeless, no sewn border"
       }
      ]
     }
@@ -644,7 +655,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record and warranty policy, read 29 Dec 2026.",
        "why": "Full-grain leather from a gold-rated tannery, solid brass, two-year warranty on stitching.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Full-grain pull-up, from an LWG gold-rated tannery"
       },
       {
        "brand": "Outback",
@@ -697,7 +709,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
        "why": "Full-grain Dublin leather with a zip across the top of 21 litres.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Full-grain leather, exterior"
       },
       {
        "brand": "Carmanyaa",
@@ -745,7 +758,8 @@
        "beat": "It has no warranty printed at all, which is the one thing both bags above it do state, so it cannot lead the branch however good the leather is.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification, read 29 Dec 2026.",
-       "why": "Vegetable-tanned full grain with solid brass, sized to the centimetre, no warranty printed."
+       "why": "Vegetable-tanned full grain with solid brass, sized to the centimetre, no warranty printed.",
+       "distinct": "Vegetable-tanned full grain, unsealed"
       }
      ]
     },
@@ -801,7 +815,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
        "why": "1680D Cordura, YKK zips, 24 litres measured, and a lifetime warranty.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "1680D Cordura ballistic nylon"
       },
       {
        "brand": "Bellroy",
@@ -846,7 +861,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's specification from bellroy.com and Indian price from Tata CLiQ Luxury, both read 29 Dec 2026.",
        "why": "26 litres measured by filling, recycled Baida nylon, six-year warranty on the maker's spec.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Baida nylon, 70% recycled nylon and 20% recycled polyester"
       },
       {
        "brand": "Quechua",
@@ -893,7 +909,8 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store listing, read 29 Dec 2026; specification block script-rendered and not readable.",
        "why": "A ten-year warranty on a 22 litre pack: a decade behind the seams, not a season.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Not printed in the page text read"
       }
      ],
      "more": [
@@ -967,7 +984,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store read in a browser, plus the maker's own leather guide, both 30 Dec 2026.",
        "why": "Natural grain leather that shows its own texture, in a shape that keeps phone and camera apart.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
       },
       {
        "brand": "Hidesign",
@@ -1007,7 +1025,8 @@
        "beat": "It prints no size at all, so a reader cannot tell whether it fits what they carry, and it prints no warranty.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
-       "why": "Natural grain leather with solid brass and a lock: a small bag built like a case."
+       "why": "Natural grain leather with solid brass and a lock: a small bag built like a case.",
+       "distinct": "Natural grain Soweto leather, grade not named"
       }
      ],
      "more": [
@@ -1077,7 +1096,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
        "why": "Takes a 15-inch laptop in natural grain leather, on a drop that sits under the arm.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
       },
       {
        "brand": "Hidesign",
@@ -1121,7 +1141,8 @@
        "beat": "It names the metal, which neither bag above it does, but it prints no measurements in centimetres and no warranty, so it answers two of the four facts.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record and refund policy, read 29 Dec 2026.",
-       "why": "Vegetable-tanned leather, solid brass, room for a 15-inch laptop: ages rather than wears."
+       "why": "Vegetable-tanned leather, solid brass, room for a 15-inch laptop: ages rather than wears.",
+       "distinct": "Vegetable-tanned with natural seeds and barks, grade not named"
       },
       {
        "brand": "Da Milano",
@@ -1165,7 +1186,8 @@
        "beat": "It prints its measurements but not its metal and not a warranty, so it answers two of the four facts, the same two as the Hidesign above it.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product details and refund policy, read 29 Dec 2026.",
-       "why": "Saffiano resists scuffs and rain, in a shopper wide enough for a laptop and zipped."
+       "why": "Saffiano resists scuffs and rain, in a shopper wide enough for a laptop and zipped.",
+       "distinct": "Saffiano, a textured finish, grade not named"
       },
       {
        "brand": "Longchamp",
@@ -1209,7 +1231,8 @@
        "beat": "It answers fewer of the four facts than any bag above it: no grade, no metal and no warranty, where Coach prints its size and fit and Hidesign prints its metal.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
-       "why": "Cowhide that softens with use, in a shape that folds flat but still zips shut."
+       "why": "Cowhide that softens with use, in a shape that folds flat but still zips shut.",
+       "distinct": "Cowhide leather, grade not named"
       }
      ],
      "more": [
@@ -1297,7 +1320,8 @@
        "evidenceNote": "Maker's own specification page plus the brand's India store for the price and stock, both read 30 Dec 2026.",
        "why": "Prints the load it carries, 8-15 kg, and the back it fits, 42-62 cm.",
        "buyLabel": "Deuter India price and stock",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "8-15 kg recommended, printed by the maker"
       }
      ]
     },
@@ -1352,7 +1376,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page read 30 Dec 2026 for every figure; the price is Flipkart's, read the same day. No buyer record exists on the Indian listing and no warranty term is printed, both stated on the card rather than left blank.",
        "why": "Prints its load, 3-6 kg, and the back it fits, 44-54 cm, at 930 g.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "930 g for 24 litres, 57 x 30 x 23 cm"
       }
      ]
     },

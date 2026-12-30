@@ -51,7 +51,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own product page for the energy rating, and the retail listing naming the model for the price and the warranty terms, both read 30 Dec 2026.",
        "why": "Prints what it absorbs: 700 joules, 13,000 A, Rs 20,000 cover.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "700 joules, printed by Belkin"
       },
       {
        "brand": "Havells",
@@ -92,7 +93,8 @@
        "does": "Two metres of cord is the difference that matters in a bedroom, where the wall socket is never where the desk is. It keeps the MOV and adds a glass fuse that shows when it has blown rather than hiding the failure, and it carries 4.3 from 6,755 owners.",
        "beat": "It costs Rs 223 more than the four-way for the same 6 A ceiling and the same lack of a joule figure, and the 'spike guard' name promises more than its spec sheet proves. Take the four-way when 1.5 m reaches; take this when it does not.",
        "checked": "2026-12-29",
-       "why": "Two metres of cord, so the board reaches the desk, with a fuse and a spike guard."
+       "why": "Two metres of cord, so the board reaches the desk, with a fuse and a spike guard.",
+       "distinct": "Four universal"
       }
      ]
     },
@@ -148,7 +150,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "no owner count claimed - Ambrane's page carries none, and no Flipkart count ties to this model",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "One switch for everything, so the router and charger draw nothing overnight."
+       "why": "One switch for everything, so the router and charger draw nothing overnight.",
+       "distinct": "7 universal AC, 2500 W across the board"
       }
      ],
      "emptyHead": "The board is printed; the owners are not",
@@ -202,7 +205,8 @@
        "does": "The per-socket switches are what make it work on a desk: you turn the printer or the lamp off without pulling a plug, and the router stays on. The 20 W USB-C port charges a phone or a pair of earbuds as fast as their own charger, so that charger can stay in a bag. Three metres reaches from a floor socket to a desk without an extension on an extension, and the body is ABS with the shutters in the sockets so a child cannot push something in.",
        "beat": "Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.",
        "checked": "2026-12-29",
-       "why": "A switch per socket, so the printer goes off and the router stays on."
+       "why": "A switch per socket, so the printer goes off and the router stays on.",
+       "distinct": "5 universal, each with its own switch"
       }
      ],
      "emptyHead": "The one board with a record prints ten watts across four USB ports",
@@ -260,7 +264,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from V-Guard's own page for the VG 400: one air conditioner up to 1.5 ton or 18,000 BTU, working range 170 to 270 VAC, low and high voltage cut-off protection, 3-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 2,162 and 4.2 from 11,763 ratings, read on the rendered page today with this product id pinned; the page also carries a Rs 2,053 special price, so the figure here is the plain one rather than the offer. The brand is V-Guard, an Indian electricals maker from Kochi whose business is stabilisers, inverters, pumps and wiring, and whose service network is the reason people in smaller towns buy it. On independent evidence: I found no lab test of this model, and the case rests on the maker's specification and on 11,763 owners rather than on a measured score. The field at the same money, read on the same search page today: V-Guard's own bestseller listing of the same VG 400 is Rs 1,976 with 70,790 ratings but was marked not deliverable, the grey version is Rs 2,217, and an 18,000 BTU version is Rs 2,371 from just 15 ratings, which is not enough owners to carry a card. Conclusion: it wins on a printed range, a real cut-off and a three-year warranty at a price that is small next to the AC it protects, and it is not good for a brownout below 170 volts, for a 2-ton unit, or for a fridge.",
        "why": "Holds the compressor steady when the mains fall to 180 at night.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "AC up to 1.5 ton"
       }
      ]
     },
@@ -307,7 +312,8 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from V-Guard's own page for the VG 50: working range 135 to 280 VAC, low and high voltage cut-off protection, 5-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 1,878 and 4.3 from 15,764 ratings, read on the rendered product page today with this product id pinned; the page also offers it at Rs 1,784 with a bank offer, so the figure here is the plain price. The listing's own spec line puts it at a fridge of 251 to 300 litres. The brand is V-Guard, an Indian electricals maker whose stabilisers and inverters are its oldest line. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's range and on 15,764 owners. The field at the same money, read on the same page today: V-Guard's own other VG 50 listings sit at Rs 1,863 to Rs 1,873 from 13,982 ratings, which is the same product sold by other sellers, and the VGSD 50 for a 300-litre fridge is Rs 2,341 from 4,956 at 4.4, which is the step up if you want the newer model. Conclusion: it wins on the widest range in the branch, a five-year warranty and a price that is a rounding error next to the fridge, and it is not good for a 400-litre fridge, for a power cut, or as a substitute for the AC unit.",
        "why": "Stops the fridge compressor starting on 150 volts and tripping all night.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Fridge up to 300 L"
       }
      ]
     },
@@ -361,7 +367,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "First card in the electricals lane, and the branch it fills is the one where the printed number decides everything: a VA rating and a sine wave claim are on the box, and a buyer who cannot see them is buying a red metal case. Lead frame is the listing's white-ground product shot with the marketing heading cropped off the top.",
        "why": "Pure sine wave, so a fan runs at speed and a fridge motor does not hum.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "900 VA, 12 V"
       }
      ]
     },
@@ -414,7 +421,8 @@
        "beat": "Check your router first, because this decides whether it works at all: it needs a router whose power adapter outputs 12 V at 2 A or less and ends in a barrel plug, which is most standalone Wi-Fi routers and most fibre ONTs. It does not work with Jio AirFiber or Airtel AirFiber, the 5G home boxes, which have no 12 V barrel input - and in a Delhi flat those are common enough that this is the first thing to check, not the last. It powers the router, not the desk: there is no AC socket on it, so a laptop, a monitor or a lamp still dies with the mains, and if the broadband line is powered from the building's own supply the internet goes regardless. The battery is sealed inside the case and the listing offers no replacement cell, so the whole box is the wear item at Rs 4,491. For the desk you need an AC UPS, and the standard one, APC's BX600C-IN at Rs 4,299, sits at 4.1 from 32,990 ratings, under this shelf's door; a 600 VA line-interactive box gives a desktop five to ten minutes, enough to save and shut down and not enough to keep working. Suits a flat with a 12 V router whose problem is the dip, where keeping the router alive is worth more than keeping the desk alive.",
        "checked": "2026-12-29",
        "why": "For the two-second dip that reboots the router, not a four-hour outage.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "A 12 V router and its ONT, nothing else"
       }
      ],
      "emptyHead": "The whole small-UPS aisle sits at four stars",
@@ -472,7 +480,8 @@
        "beat": "Where it loses: Rs 53 is the module alone and the plate, the frame and the labour are all separate, so a room's worth of switches is a project rather than a purchase. There is no review record at all - Havells' own page says none yet - so nothing here is tested by owners, and this card rests entirely on the printed rating and the range staying in production. For a socket circuit you want the 16 A version of the same module, which is a different part.",
        "checked": "2026-12-29",
        "evidenceNote": "This branch was closed on \"the 6 A modules have no owners to judge\". Checked at the maker: Havells prints the rating, the material, the contacts and the warranty on its own product page, and sells the module direct at Rs 53. The branch's gate asks for a printed 6 A or 16 A rating from a brand whose plates you can still buy, which is a spec question rather than a review question - so the card is built on the spec, and the absence of reviews is stated on it rather than hidden.",
-       "why": "Six amps for lighting, silver alloy contacts, and a click you can feel."
+       "why": "Six amps for lighting, silver alloy contacts, and a click you can feel.",
+       "distinct": "6 A, one way"
       }
      ]
     },
@@ -519,7 +528,8 @@
        "ratingsNote": "count shared across colours",
        "ratings": 20079,
        "why": "Cross-section and fire behaviour both printed on the box for the electrician.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Stranded copper, 99.97% pure per the maker"
       }
      ]
     },
@@ -570,7 +580,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's consumer switchgear catalogue (havells.com) read 30 Dec 2026 for the standard, breaking capacity, current range and trip characteristics. The individual catalogue row for this exact code was not isolated - the family is documented and the code falls inside it, which is what the card says. Price and rating read live on the Flipkart listing.",
        "why": "10 kA breaking capacity and a printed 5-10x trip curve, from a real catalogue.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "IS/IEC 60898-1 for the range, the Indian standard for household circuit breakers"
       }
      ]
     }
@@ -619,7 +630,8 @@
        "does": "Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.",
        "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
        "checked": "2026-12-29",
-       "why": "Alkaline holds charge for years and does not leak like a zinc cell."
+       "why": "Alkaline holds charge for years and does not leak like a zinc cell.",
+       "distinct": "Alkaline 1.5 V cells, pack of 10"
       }
      ],
      "emptyHead": "Every AA listing here is an advert, or a listing that disagrees with itself",
@@ -671,7 +683,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from the cells' own wrapper and the listing: four AA Ni-MH cells at 2800 mAh, printed charge of about 16 hours at 280 mA and 70 per cent charge retained after two years, in an ECR 11 MC SprintX charger with an LCD, two or four bays, and AA/AAA Ni-MH and Ni-Cd support. The brand is Envie, an Indian battery brand whose rechargeable line is sold through Croma as well as the marketplaces; I could not find a maker spec sheet online that prints more than the wrapper does, so nothing beyond the wrapper and the listing is claimed here. The price, rating and count are the Flipkart listing's, Rs 807 and 4.1 from 2,948 ratings, read on the rendered product page today with this product id pinned. On independent evidence: no lab test of this bundle that I could find; the case rests on the printed capacity and on 2,948 owners, and the rating is honest about the product being competent rather than excellent. The field at this money: the same charger sells body-only at Rs 299 from 4,977 at 3.8, and with the four cells at Rs 749 from 1,959 at 3.9 on a second listing; ECR 31 Rapide is Rs 649 from 780, and Envie's Ni-Cd 1000 mAh four-pack is Rs 394 from 855 at 4.1, which is the cheap route if the devices are low-drain. Panasonic's Eneloop, the usual answer elsewhere, is not sold on Flipkart India at all. Conclusion: it wins on being the rechargeable kit with the biggest owner base at a price a household recovers quickly, and it is not good for anyone who needs a cell charged in an hour, for lithium devices, or for a house that will not keep the charger somewhere visible.",
-       "why": "Four 2,800 mAh cells and a charger, replacing hundreds of disposables."
+       "why": "Four 2,800 mAh cells and a charger, replacing hundreds of disposables.",
+       "distinct": "LCD, 2 or 4 cells"
       }
      ],
      "emptyHead": "Every rechargeable cell here is one seller's, and the best is four stars",

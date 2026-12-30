@@ -55,7 +55,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 84,353 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "A standard daily dose of EPA and DHA at the strength the evidence is for.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "180 mg EPA and 120 mg DHA in a 1,000 mg fish oil capsule"
       },
       {
        "brand": "Tata 1mg",
@@ -90,7 +91,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 23,634 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "The same daily omega-3 dose, from a company that dispenses medicines.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "1,000 mg fish oil per softgel, 60 softgels"
       }
      ]
     },
@@ -132,7 +134,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 12,006 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Vitamin D topped up with K2, which steers the calcium into bone, not artery.",
-       "countLabel": "ratings"
+       "countLabel": "ratings",
+       "distinct": "600 IU of D3 with K2 as MK-7"
       }
      ]
     },
@@ -175,7 +178,8 @@
        "ratingsNote": "4.2 from 91,236 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "24 g of protein a scoop, from a label independently assayed for years.",
        "countLabel": "ratings",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "24 g per scoop"
       }
      ]
     }
@@ -243,7 +247,8 @@
        "beat": "It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "One bottle for a graze, the bathroom floor and the laundry. Diluted, it does all three jobs."
+       "why": "One bottle for a graze, the bathroom floor and the laundry. Diluted, it does all three jobs.",
+       "distinct": "Chloroxylenol antiseptic"
       }
      ]
     },
@@ -305,7 +310,8 @@
        ],
        "image": "photos/p15/gel-voltaren-30g-1.jpg",
        "why": "Twice the diclofenac of Volini's gel, 2% against 1.16%.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "2.32% diclofenac diethylamine, equal to 2% diclofenac sodium"
       }
      ]
     },
@@ -355,7 +361,8 @@
         "photos/p14/gel-moov-3x50g-1.jpg"
        ],
        "image": "photos/p14/gel-moov-3x50g-1.jpg",
-       "why": "Warms and settles an ordinary stiff back. Nothing for a hot, swollen joint."
+       "why": "Warms and settles an ordinary stiff back. Nothing for a hot, swollen joint.",
+       "distinct": "present, % not printed"
       }
      ]
     },
@@ -397,7 +404,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The composition is read off the pack label as sold in India: diclofenac diethylamine, methyl salicylate 10% w/w, menthol 5% w/w, virgin linseed oil 3% w/w. The price, rating and count are the Flipkart listing's - Rs 395 for two 60 g cans, 4.4 from 5,083 - re-read on the rendered product page today with this pack's product id pinned; the page also shows Rs 375 with a bank offer, so the figure here is the plain price. The heat caution is on the label and repeated by the pharmacy that sells it.",
-       "why": "Reaches a shoulder you cannot twist to rub, and puts the gel on without touching the skin."
+       "why": "Reaches a shoulder you cannot twist to rub, and puts the gel on without touching the skin.",
+       "distinct": "Topical spray"
       }
      ]
     },
@@ -439,7 +447,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating and price are the Flipkart listing's, 4.3 from 39,735 at Rs 216, re-read on the rendered search page today. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices. On the modern shape: CRETO also sells a cordless rechargeable version of this pad at Rs 225, and it has 18 ratings, while a second cordless model has 13. The cordless idea is the better one - you are not tethered to a socket - but with eighteen owners behind it there is nothing to judge, so the corded pad with 39,735 owners carries the card and the beat says the cord is the trade.",
-       "why": "Stays warm far longer than a hot-water bottle, with no boiling water to carry."
+       "why": "Stays warm far longer than a hot-water bottle, with no boiling water to carry.",
+       "distinct": "Mains, with cord"
       }
      ]
     },
@@ -490,7 +499,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "The maker's own document, not a retailer's copy of it: indications, the centimetre size chart and the friction-pad mechanism are read on Bauerfeind's own site, bauerfeind.ie/products/lumbotrain-back-support, 30 Dec 2026, and the Indian price is the distributor Maxwell India's own page, same day. No buyer count is published on the Indian page, and the Amazon.in listings for the same size carry an import price, which is why the card does not use them.",
        "why": "Seven size bands in centimetres, with the indications it is made for printed by the maker.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Seven sizes by waist, 70-80 to 130-145 cm, friction pad over the spine"
       }
      ]
     }
@@ -541,7 +551,8 @@
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 67,625 on Flipkart, the platform the link goes to; the maker's own site shows 4.9 from 323 reviews of its own",
        "why": "Inflates only as far as the reading needs, so it is easier to sit through.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Upper arm, automatic"
       },
       {
        "brand": "Omron",
@@ -576,7 +587,8 @@
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "why": "Tells you when the cuff sits badly or you moved, so you can trust the number.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Upper arm, automatic"
       },
       {
        "brand": "Omron",
@@ -611,7 +623,8 @@
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "why": "Keeps a month of readings on your phone, two people tracked separately.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Upper arm, automatic"
       }
      ]
     },
@@ -652,7 +665,8 @@
        "beat": "It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 779, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Needs a small drop and codes itself, so there is no matching step to get wrong."
+       "why": "Needs a small drop and codes itself, so there is no matching step to get wrong.",
+       "distinct": "Meter, 50 strips, lancing device"
       }
      ]
     },
@@ -693,7 +707,8 @@
        "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Reads in seconds and beeps when settled. A flexible tip for a child who will not sit still."
+       "why": "Reads in seconds and beeps when settled. A flexible tip for a child who will not sit still.",
+       "distinct": "DT-025 (604)"
       }
      ]
     },
@@ -743,7 +758,8 @@
        "beat": "Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Prints its accuracy, including the worse figure for cold hands."
+       "why": "Prints its accuracy, including the worse figure for cold hands.",
+       "distinct": "±2 per cent from 70 to 100 per cent saturation, printed by Contec"
       },
       {
        "brand": "Dr Trust",
@@ -784,7 +800,8 @@
        "does": "Respiratory rate is the addition that earns it: breaths per minute is the number a doctor asks for first in a fever, and it is what a home oximeter usually cannot give. The audio-visual alarm is what you want on a night when someone is ill and everyone else is asleep, and the IP22 rating means a splash will not end it. It costs Rs 100 more than the Signature.",
        "beat": "The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.",
        "checked": "2026-12-29",
-       "why": "Adds breathing rate, which a home oximeter usually cannot give you."
+       "why": "Adds breathing rate, which a home oximeter usually cannot give you.",
+       "distinct": "SpO2, pulse rate, respiratory rate and perfusion index"
       }
      ],
      "more": [
@@ -856,7 +873,8 @@
          "v": "Rs 345.51 for any of the three sizes"
         }
        ],
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "100% medical-grade silicone, printed by the maker"
       }
      ]
     },

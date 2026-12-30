@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List every card whose reason runs past three lines, grouped by category.
+"""List every card whose face spec runs past three lines, grouped by category.
 
     python3 docs/notes/face-pass.py            # counts by category
     python3 docs/notes/face-pass.py personal-care   # the cards in one group file
@@ -22,7 +22,7 @@ for f in sorted(glob.glob('data/groups/*.json')):
     for c in d['categories']:
         for b in c['branches']:
             for p in b.get('picks') or []:
-                w = p.get('why') or ''
+                w = p.get('distinct') or ''
                 if len(w) > LIM:
                     rows.append((c['slug'], b['slug'], p, len(w)))
     if not rows:
@@ -52,7 +52,7 @@ if '--one-fact' in sys.argv:
         for c in d['categories']:
             for b in c['branches']:
                 for p in b.get('picks') or []:
-                    w = p.get('why') or ''
+                    w = p.get('distinct') or ''
                     if len(w) <= 85 and not CMP.search(w):
                         per[f.split('/')[-1][:-5]] += 1
                         rows.append((f.split('/')[-1][:-5], c['slug'], p['brand'], w))

@@ -59,7 +59,8 @@
        ],
        "beat": "What it wins on is the recipe. Chicken is the first ingredient by weight at 24% and a further 22% is dehydrated chicken protein, so 46% of the bag is named chicken before cooking, and the protein lands at about 33% on a dry-matter basis - which is what a dog food is actually judged on, since the as-fed figure is diluted by moisture. It is a complete food for the adult life stage printed on the bag, with no cereals and no artificial preservatives, and its vitamin and mineral additions are printed rather than implied. What it is not: a food with an independent Indian test behind it, and the maker's page does not print the country of manufacture, so the card says that rather than assuming Italy. What it costs: Rs 1,054 a kilo against the Royal Canin card's Rs 820, which is a real premium for a named-protein recipe rather than a badge.",
        "evidenceNote": "Source classes. The maker, Farmina's own page for this recipe, for the composition percentages, the analytical constituents, the complete-food statement and the absence of cereals and artificial preservatives. The retailer, Flipkart, for the price (Rs 2,635 for 2.5 kg) on a listing naming the SKU. Not found, and therefore not claimed: an AAFCO or FEDIAF statement in the text read, the country of manufacture, and any independent laboratory test of this recipe in India. The rating (4.7 from 10) is recorded as a footnote with its sample size and is not part of the reason the card gives.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "30% as fed, about 33% on a dry-matter basis (30% protein, 9% moisture)"
       },
       {
        "brand": "Royal Canin",
@@ -75,7 +76,9 @@
        ],
        "why": "Sized for a dog of 11 to 25 kg; dogs loose on grain food often settle on it.",
        "proof": "Royal Canin's Indian site prints protein 25.0% and fat 14.0%, with dehydrated poultry protein as the first ingredient and maize second. The Flipkart listing behind the Rs 3,282 price shows 4.5 from 303 ratings, a count pooled across the pack sizes on that one listing, so it is not the 4 kg bag's own sample. Read 29 Dec 2026.",
-       "checked": "2026-12-29"
+       "checked": "2026-12-29",
+       "specs": [],
+       "distinct": "Protein 25.0 per cent, fat 14.0 per cent, dehydrated poultry protein first"
       }
      ],
      "fieldNote": "Seven dog foods sold in India were opened at their own pages for a printed protein and fat figure with a named first ingredient. Four print one and are carded or recorded here; Pedigree and Purepet were carded before this pass and come off because each loses the printed fact to the two cards above, and their only case was cost. Drools prints no figure on its own page at all, Kennel Kitchen prints its analysis only in a retailer's description, and Orijen's Indian page prints its ingredient split but no percentage.",
@@ -124,10 +127,6 @@
          "v": "None - cereal and grain free, printed by the maker"
         },
         {
-         "k": "Ingredients",
-         "v": "Boneless chicken 30%, dehydrated chicken protein 28%"
-        },
-        {
          "k": "Sizes",
          "v": "300 g, 1.5 kg, 3 kg, 5 kg, 10 kg"
         },
@@ -143,7 +142,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own India product page plus the retailer listing that names the SKU, both read 30 Dec 2026.",
        "why": "98% of its protein is animal and there is no grain in the bag.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "98% of protein is animal protein, printed on the pack"
       }
      ]
     }
@@ -218,7 +218,8 @@
        "beat": "Where it loses: clay is heavy and it tracks, so a mat at the tray mouth is part of the cost, and 99% dust-free still means dust when you pour a fresh bag. A bag of this size is also awkward to store in a small bathroom. Nobody has rated this litter anywhere I can reach, so the case rests on the spec and on HUFT making it themselves rather than on owners. Suits one cat in a flat where the tray sits in a room people use.",
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: Heads Up For Tails prints none on its own product page, and the marketplace listings for clumping litter churn between sellers, which is why this branch had been held. The lead frame is the maker's pack shot of the 5 kg bag, which is the product itself rather than a composed scene; the claim graphics on the same page were left out.",
-       "why": "The clump lifts out whole, so you scoop the tray instead of emptying it."
+       "why": "The clump lifts out whole, so you scoop the tray instead of emptying it.",
+       "distinct": "Natural clay and minerals with honeycomb activated carbon"
       },
       {
        "brand": "Drools",
@@ -263,7 +264,8 @@
        "does": "Clumping bentonite is the type that holds a clump together on the scoop, which is what decides whether a tray lasts a fortnight or a week, and this is the cheapest per kilo of the litters with a real sample behind them. The lavender is doing work in a small flat: the reviews that complain about it are the ones that wanted it to cover more smell, not the ones that found it too strong.",
        "beat": "Scented, so a cat that avoids a perfumed tray will avoid this one - take the unscented Meowsi if that is your cat. The listing's own reviews run back three years, which says the product is established rather than fresh, and one of the visible reviews asks for more quantity at the price, so a 5 kg pack is about a month for one cat. Dust-free is the bag's claim, not a tested figure.",
        "checked": "2026-12-29",
-       "why": "Clumps hold on the scoop, so the tray lasts longer. Lavender takes the edge off."
+       "why": "Clumps hold on the scoop, so the tray lasts longer. Lavender takes the edge off.",
+       "distinct": "Lavender fragrance"
       }
      ]
     }
@@ -314,7 +316,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "One of two cards in this branch, both built on the printed outer size and weight limit because those two numbers decide the purchase and the marketplace listings rarely print either. Lead frame is the maker's white-ground product shot from HUFT's own record.",
        "why": "The top opens, so a frightened cat goes in from above, not through the door.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "21.6 x 14.5 x 13.3 in (55 x 37 x 34 cm)"
       },
       {
        "images": [
@@ -350,7 +353,8 @@
        "beat": "Where it loses: 5 kg is a cat or a very small dog and nothing more, and the shell is thin enough that a determined animal can rattle it. There is no top opening, so a reluctant cat goes in through the front door, which is the harder of the two ways. It also has no ventilation on more than one side, so a long summer car journey will be warmer inside than the Trixie's shell.",
        "checked": "2026-12-29",
        "evidenceNote": "The smaller and cheaper of the branch's two carriers, carded on its printed size and limit rather than on any rating. Between the two cards a reader can see the trade the category is actually about: height against cabin allowance, and 5 kg against 8 kg.",
-       "why": "Low enough for an airline seat, light enough to carry one-handed."
+       "why": "Low enough for an airline seat, light enough to carry one-handed.",
+       "distinct": "19 x 13 x 12 in (49 x 33 x 30 cm)"
       }
      ]
     }

@@ -150,7 +150,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's printed spec plus an accredited lab report the maker links: NABL-accredited laboratory TC-6683, working to ISO/IEC 17025:2017, report RTCL-41715 with ULR TC668326000001859F, read 30 Dec 2026. That report is composition and heavy-metal screening of a finished bottle sample, not a food-contact migration test, and the maker states that on the page. No FSSAI licence number is printed.",
        "why": "Bare copper inside, and a metal figure backed by a lab report with a number on it.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "22 gauge copper sheet, hand hammered and buffed in Moradabad, 25 cm tall"
       }
      ]
     },

@@ -71,7 +71,8 @@
        "why": "Certified to EN 1888-2, 6.3 kg, and folds 24 cm deep with the canopy on.",
        "beat": "It costs more than the Muze: Rs 26,999 against Rs 14,599, and that is the one number where it loses. On the two that decide a stroller in Delhi it wins plainly. Weight: 6.3 kg against 10.8 kg on Joie's own sheet for the Muze, which is the difference between lifting it into a boot with one hand and using both. Fold: 24.3 cm deep against 40 cm, with the canopy and basket still on. Carry limit: 22 kg, about four years, printed in the manual - where the Muze's Indian listing prints 15 kg against the maker's 22 kg, and nobody says which is right. Suspension: all four wheels, on Joie's own product page for this model. The brake is a single step-on lever on the rear axle; the front wheels swivel and lock for a footpath. Not printed anywhere and so not claimed: the wheel material and whether the tyres are puncture-proof. Spares: no published parts list in India; Joie is sold and serviced here through Mothercare and FirstCry, with a two-year warranty from Joie India, so ask the seller before buying.",
        "evidenceNote": "Source classes. The maker's instruction manual, the PDF on Joie's own download server, for the certification (EN 1888-2:2018+A1:2022), the 22 kg or four year carry limit, and the brake and front swivel lock procedure. The maker's own product page for this model for all-wheel suspension. A UK retailer, Cocun, which enumerates the same model as four-wheel all-wheel suspension - used because the maker states it in prose rather than as a specification line. The Indian retailer, Mothercare, for the price (Rs 26,999 MRP, item 96728519), the 6.3 kg weight and the folded size. Joie's own global sheet for the same figures: 6.3 kg and a fold of 66.1 x 47.1 x 24.3 cm. The maker again, Joie Baby India, for the two-year warranty. No independent measured test of this model in India was found; the suspension claim rests on the maker plus a retailer, and the card says which. The wheel material and puncture-proofing are printed on none of these and are not claimed.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "EN 1888-2:2018 +A1:2022 (printed in Joie's instruction manual)"
       }
      ],
      "more": [
@@ -143,7 +144,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: R for Rabbit prints none on its own product page. The lead frame is the maker's dimension drawing from the gallery with the heading cropped off, kept because whether the seat fits the car and the child's height is the decision; every other frame in that gallery shows a child strapped into the seat, which is a model shot and stays out.",
        "why": "Keeps a child rear-facing to 105 cm: one seat bought once, not three.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "40 to 105 cm, birth to about 4 years"
       }
      ]
     },
@@ -186,7 +188,8 @@
        "beat": "Where it loses: it has no back and no head support, so a child who still falls asleep in the car slumps sideways with nothing holding them, and there is no side-impact protection above the hip. It also only starts at 125 cm, so it is not the seat for a six-year-old who has outgrown a harness. The maker's own graphic prints a 12 kg weight limit beside a 7 to 12 year age band, which cannot both be right for a height-rated booster, so the card quotes the height band and not the weight. Suits a tall child in the back seat of a car with headrests, for short school runs.",
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: R for Rabbit prints none. The lead frame is the maker's product-only dimension drawing with the heading cropped and the three technical badges kept - age band, weight, certification - because whether the seat fits the child and the car is the decision; every other frame in the gallery shows a child in the seat. The 12 kg badge is reproduced in the frame but not quoted in the card, because it contradicts the 7 to 12 year band and a height-rated booster has no weight limit at all.",
-       "why": "Lifts a child so the adult belt crosses the shoulder and hip bone, not the neck."
+       "why": "Lifts a child so the adult belt crosses the shoulder and hip bone, not the neck.",
+       "distinct": "125 to 150 cm, about 7 to 12 years"
       }
      ]
     }
@@ -255,7 +258,8 @@
        "beat": "At Rs 18 a diaper this is twice the cost per change of the pant packs, and once a baby rolls and kicks, tape becomes a wrestling match - that is when everyone moves to pants. 22 pieces is a small pack, so the per-diaper price is the worst in the size. Suits the first two or three weeks, night changes on a very small baby, and anyone who has been handed taped diapers by a hospital and wants the same thing at home.",
        "checked": "2026-12-29",
        "why": "Tape lets you lay the baby on an open diaper and fasten to the exact waist.",
-       "ratingsNote": "4.4 from 13,215 on Flipkart, read 30 Dec 2026; Pampers publishes no technical spec sheet for this diaper, so the card rests on the pack's claims and this aggregate"
+       "ratingsNote": "4.4 from 13,215 on Flipkart, read 30 Dec 2026; Pampers publishes no technical spec sheet for this diaper, so the card rests on the pack's claims and this aggregate",
+       "distinct": "Adjustable tabs, re-fastenable"
       }
      ]
     },
@@ -300,7 +304,8 @@
        "beat": "New Born size is outgrown in weeks - most babies leave it by 4-5 kg - so a large pack can outlast the size, and the 54-piece pack on the same listing costs Rs 16 a diaper if you only want to try them. Premium Care below is softer and dearer; the difference shows on a rash-prone baby, not on every baby. Suits the first month, and anyone who wants the cheapest diaper that is still a good one.",
        "checked": "2026-12-29",
        "why": "Pants at 3 am: you pull them up instead of lining up two tabs on a wriggling baby.",
-       "ratingsNote": "4.4 from 1,15,215 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself"
+       "ratingsNote": "4.4 from 1,15,215 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself",
+       "distinct": "Aloe vera and vitamin E, printed on the pack"
       },
       {
        "brand": "Pampers",
@@ -334,7 +339,8 @@
        "beat": "It costs a quarter more per diaper than the Complete pack above for the same absorbency, and the difference is comfort rather than performance, so most families will not notice it. 70 pieces is also a shorter runway than 86 in the size that gets outgrown fastest. Suits a rash-prone newborn or a second baby after the first one reacted.",
        "checked": "2026-12-29",
        "why": "A softer top sheet and a closer leg fit, which is what stops leaks up the back.",
-       "ratingsNote": "4.4 from 26,767 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself"
+       "ratingsNote": "4.4 from 26,767 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself",
+       "distinct": "Softer top sheet and a wetness indicator than the Complete range"
       }
      ]
     }
@@ -388,7 +394,8 @@
        "beat": "Glass is heavy and it breaks, so it is not the bottle for a bag or a toddler, and 150 ml is outgrown by about four months. The teat is the consumable - replace it every two to three months, roughly Rs 100 each time - and the bottle itself lasts years if it is not dropped. Suits a newborn at home, combination feeding, and anyone who wants one bottle they can boil rather than replace.",
        "checked": "2026-12-29",
        "why": "Glass holds no smell, does not stain, and can be boiled.",
-       "ratingsNote": "4.4 from 5,794 on Flipkart, read 30 Dec 2026; the maker's own page prints the same Rs 265, borosilicate-grade glass and a BPA-free anti-colic nipple"
+       "ratingsNote": "4.4 from 5,794 on Flipkart, read 30 Dec 2026; the maker's own page prints the same Rs 265, borosilicate-grade glass and a BPA-free anti-colic nipple",
+       "distinct": "Borosilicate glass with a silicone teat"
       },
       {
        "brand": "Philips Avent",
@@ -427,7 +434,8 @@
        "checked": "2026-12-29",
        "why": "A teat wide and shaped like a breast, so a breastfed baby takes it.",
        "bar": "2026-12-30",
-       "ratingsNote": "4.4 from 1,772 on Flipkart, read 30 Dec 2026; the maker's own datasheet (documents.philips.com, SCF010/17) describes the wide breast-shaped nipple and natural latch-on"
+       "ratingsNote": "4.4 from 1,772 on Flipkart, read 30 Dec 2026; the maker's own datasheet (documents.philips.com, SCF010/17) describes the wide breast-shaped nipple and natural latch-on",
+       "distinct": "BPA-free plastic, silicone Natural teat"
       }
      ]
     },
@@ -483,7 +491,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "The vacuum and cycling figures are from Medela FDA 510(k) summary K053052, the regulatory filing for the Swing, which states vacuum levels from 0 to 250 mmHg and cycling rates up to 130 cycles per minute. The price and the 21 ratings are the Flipkart listing. The system type is not printed as closed or open by the maker; the instruction manual shows tubing, a valve head and a valve membrane, and the card describes that rather than converting it into a label. The Philips Avent SCF323/11 card was removed the same day: its own spec sheet prints a closed expression system but no vacuum and no cycle rate, and no buyer count exists for it.",
        "why": "A vacuum dial you control, so you start gentle and build.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "0 to 250 mmHg, printed in the maker regulatory filing"
       }
      ],
      "desc": "A breast pump is the one baby purchase where the numbers decide the price. The two facts that matter are how hard it pulls and how fast it cycles, and almost nobody prints either. Medela prints both in the regulatory filing for the Swing, 0 to 250 mmHg and up to 130 cycles a minute, and has 21 ratings at 4.3 on Flipkart behind it. The Philips Avent SCF323/11 that used to sit here prints a closed expression system but no vacuum and no cycle rate, and no buyer count anywhere, so it came off: an honest note on a product nobody rates is still a recommendation. Neither maker uses the words closed or open on the page, so the card says what the manual shows rather than labelling the system."

@@ -51,7 +51,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store, product and material pages read 30 Dec 2026.",
        "why": "Ten years of frame warranty, 35 kg foam and a cover that washes.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Solid wood, particleboard, plywood, fibreboard and laminated veneer lumber"
       }
      ]
     },
@@ -157,7 +158,8 @@
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own store, product page read 30 Dec 2026.",
        "why": "It prints the part that fails: a branded R1 mechanism, 50,000 rub count and a 125 kg frame.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Branded manual R1, no power"
       }
      ],
      "more": [
@@ -343,7 +345,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, warranty, interior and assembly height. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open. For comparison, Wakefit's Twill 2-door wardrobe prints engineered wood, one year and no board grade, and Godrej Interio's Slimline almirah prints neither a steel gauge nor a lock description - both reads are in audit.md.",
        "why": "Particleboard named, 150 x 58 x 201 cm, and a printed ten-year warranty.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "10 years, printed by IKEA"
       }
      ]
     },
@@ -443,7 +446,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the species, finish, dimensions and price; the page carries no warranty term for this table, checked on the same read. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
        "why": "Solid acacia, 235 x 100 cm, and the species named rather than a board word.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "solid acacia, with a clear acrylic lacquer on the top and a painted frame"
       }
      ],
      "more": [
@@ -599,7 +603,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the top's construction, the steel frame, dimensions, height range, load and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
        "why": "Ash veneer over board, a printed 70 kg load, and a ten-year warranty.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "steel tubes and rails with a pigmented epoxy/polyester powder coating, on a triangular leg"
       }
      ],
      "more": [
@@ -668,7 +673,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the height range, load, drive, top material and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
        "why": "70 to 120 cm on a hand crank, 50 kg load, ten-year warranty - not electric.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "70 to 120 cm by hand crank, printed; the measurement drawing gives 72 to 122 cm overall"
       }
      ],
      "more": [
@@ -746,7 +752,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (featherlitefurniture.com) read 30 Dec 2026 for the seat range, back height, geometry and mechanism; price read on Featherlite's own store the same day. No marketplace listing carries this chair, so there is no buyer aggregate and the card says so. The warranty and load gaps were checked on both Featherlite pages and are absent from both.",
        "why": "A printed 100 mm seat range, a 520 mm back and a named synchro mechanism.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "435 to 535 mm, a 100 mm range, printed by Featherlite"
       }
      ],
      "more": [
@@ -888,7 +895,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the veneer, the board under it, the birch legs, dimensions and price. No warranty term appears on the page, checked on the same read.",
        "why": "Ash veneer over board, solid birch legs, and no warranty term printed.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "ash veneer over particleboard and birch plywood, with a tinted clear acrylic lacquer"
       }
      ]
     },
@@ -1012,7 +1020,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, per-shelf load, shelf count and price. IKEA is both maker and retailer here, so there is no marketplace aggregate and the card says so in the open instead of borrowing IKEA's own review stars.",
        "why": "Particleboard, 80 x 28 x 202 cm, and a printed 30 kg on every shelf.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "particleboard with paper foil and plastic edging for the frame and shelves; fibreboard back"
       }
      ]
     },
@@ -1067,7 +1076,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the frame material, dimensions, warranty and what is sold separately. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
        "why": "Board named, 180 x 40 x 64 cm, and a printed ten-year warranty.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "Particleboard and fibreboard over honeycomb paper fill, 10-year warranty"
       }
      ]
     },
@@ -1127,7 +1137,8 @@
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, drawer depth and warranty. No warranty term appears anywhere on the page, checked on the same read; the card states the absence rather than treating it as a reason to exclude the product.",
        "why": "Board and dimensions named, six drawers, and no warranty term printed at all.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "distinct": "particleboard with acrylic paint, and fibreboard for the drawer bases"
       }
      ]
     }
