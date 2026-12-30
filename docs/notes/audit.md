@@ -1775,3 +1775,11 @@ The deep-research task reported and the branch is carded again, in four parts. B
 **La Roche-Posay Lipikar AP+M is uncardable in India** on the same rule as the Farpoint 40: Flipkart shows Notify Me and Nykaa does not carry it, so there is no price to read.
 
 **Photo fix, same day.** The CeraVe cream frame first went up as the maker's 700 px US packshot upscaled to clear the 800 px floor, which is the floor gamed rather than met and printed 16 OZ (453 g) against an Indian 454 g card. Replaced with the Indian packshot from 1mg's own image server at native 1121 x 1208, which prints 16 OZ/454 g and matches the spec. No upscaling anywhere on this batch now.
+
+## Re-audit against the new bar: body-and-bath / foot care, 30 Dec 2026
+
+**Kept: Chemist at Play 10% Urea Foot Cream, 50 g, Rs 319 on Flipkart, 4.3 from 1,985 ratings.** It publishes its full ingredient list - 10% urea with fruit AHAs, amino acids and shea - so the active is checkable, and it is the only foot cream in the market with both a printed strength and a four-figure buyer count.
+
+**Gate rewritten** from "something that softens a cracked heel rather than perfuming it" to "a cream that prints its urea strength and a keratolytic, with no parfum, and a price per 100 g", because the old one could be cleared by a perfumed balm.
+
+**Nothing higher-strength could be carded, and the branch note says so.** Flexitol Heel Balm at 25% urea is the reference product and in India it is an import at Rs 1,919 to Rs 2,099 for 56 g from resellers, with no Indian listing and no local buyer count. The Indian 25% and 40% products print a defensible strength and have no crowd: Clensta 25% roll-on Rs 249 at 4.5 from 23 reviews, smartdrops 25% Rs 158 with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. What would open a second card is any of those reaching a four-figure rating count.
