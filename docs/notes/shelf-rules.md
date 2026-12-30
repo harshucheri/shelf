@@ -565,3 +565,11 @@ The 72 silent cards are the ones that would catch the shelf again, because silen
 - **Every stored figure is re-verified on the platform the link goes to**, on the same read as the maker's document. Live beats stored, and the card changes.
 
 **Method, because a page that shows no rating is not the same as a page with none.** A text fetch of a Shopify store returns the price and variants and often no reviews at all, and that silence can be the extractor rather than the page. So: fetch the page, then open it in the cloud browser and look for the reviews widget (Judge.me, Loox, Stamped, or the marketplace's own block). Two independent reads that both show no aggregate justify the line "no rating aggregate on the product page, read 30 Dec 2026". One read justifies nothing, and a marketplace listing (Amazon, Flipkart, BigBasket, Blinkit, Zepto) almost always has one, so silence there means the read failed, not that the rating is absent.
+
+## Which read surfaces a rating, tested 30 Dec 2026
+
+The re-read batches by category, so the cost is the fetching. What each route actually returns, tested on the dental category's own links:
+
+- **Marketplace listing pages** (Amazon.in, Flipkart, BigBasket, Zepto): the text fetch returns the price and, on BigBasket and Zepto, the rating and count. Flipkart's fetch has so far come back without the rating text even where the page carries one, and Amazon's is hit and miss, so a rating that must be verified is read in the browser when the fetch is silent.
+- **Shopify maker stores** (oracura.in, himalayawellness.in, hyggelife.in, rforrabbit.com, mothercare.in): the fetch returns "Pricing & Reviews", the price and the variants, and no rating at all - even where a reviews widget is on the page. A silent fetch here is not evidence of no rating; the page has to be opened.
+- **So the rule for the batch**: fetch every URL in the category in one pass, take the ratings the fetch gives, and put only the still-silent ones through the browser in a second pass. Record which platform needed the browser, because the same platform will need it every time.
