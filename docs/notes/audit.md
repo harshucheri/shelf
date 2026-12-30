@@ -1727,3 +1727,11 @@ That is the pattern in this group: the Indian listings sell smart lighting on co
 ## Carded: lighting-and-decor / wall-clocks / metal-case, Titan W0007MA03, 30 Dec 2026
 
 **Titan metallic wall clock, 30 x 30 cm, Rs 2,895.** A metal frame with a glass front and silent sweep movement, both named by Titan, at the 30 cm dial the gate asks for. This is the branch the Seiko read could not fill: Seiko's India store sells ten wall clocks and every quiet-sweep one has a plastic case. No marketplace score is attached - Flipkart lists several 30 cm Titan clocks between Rs 1,595 and Rs 3,095 and none could be matched to model W0007MA03 on the day, so a look-alike's score was not borrowed. The specific alloy and the warranty term are not printed by either source and the card says so.
+
+## Carded: electronics / laptops / thin-and-light, MacBook Air M5, 30 Dec 2026
+
+The laptops branches carried no gate at all, which means nothing in them could be judged. Three reads first - the two HP machines already in the note with live Flipkart figures, and Apple's own specification page for the M5 Air - then the gate:
+
+"Chip and memory printed, battery hours and weight printed, and a screen figure in nits and pixels."
+
+**Apple MacBook Air 13in, M5, 16 GB / 512 GB, Rs 1,36,990 on Flipkart** against a list price of Rs 1,49,900. Apple prints the M5's 10-core CPU and GPU, 16 GB unified at 153 GB/s, 18 hours of video on a 53.8 Wh battery, a 13.6-inch 2560 x 1664 screen at 500 nits and 1.23 kg. The Flipkart listing carries no rating yet - the 2026 model is new - so the card says that rather than borrowing the M4's crowd.

@@ -337,10 +337,61 @@
     {
      "slug": "thin-and-light",
      "name": "Thin and light",
-     "gate": "",
-     "empty": "The thin-and-light machines that sell are 4.2 from 3,523 (an HP 13th-gen i3 at 8 GB) and 4.2 from 1,443 (an HP 15 on a 14th-gen i5). Nothing in the branch has a record that would make me spend my own money on it over the alternatives outside it.",
-     "emptyHead": "No product clears the bar",
-     "state": "read"
+     "gate": "Chip and memory printed, battery hours and weight printed, and a screen figure in nits and pixels.",
+     "picks": [
+      {
+       "brand": "Apple",
+       "name": "MacBook Air 13in, M5, 16 GB / 512 GB",
+       "price": 136990,
+       "store": "Flipkart",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No buyer aggregate on this listing yet - the 2026 M5 Air is new enough that the Flipkart page carries no rating, so the card carries none rather than borrowing the M4's crowd.",
+       "url": "https://www.flipkart.com/apple-macbook-air-m5-2026-m5-16-gb-512-gb-ssd-tahoe-mdhh4hn-a/p/itm5a19d35343c46",
+       "image": "photos/p23/laptop-macbookair-m5-1.jpg",
+       "images": [
+        "photos/p23/laptop-macbookair-m5-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Chip",
+         "v": "Apple M5, 10-core CPU with four performance and six efficiency cores, 10-core GPU, 16-core Neural Engine"
+        },
+        {
+         "k": "Memory",
+         "v": "16 GB unified, with 153 GB/s of memory bandwidth"
+        },
+        {
+         "k": "Battery",
+         "v": "up to 18 hours of video streaming and 15 hours of wireless web, on a 53.8 Wh battery"
+        },
+        {
+         "k": "Display",
+         "v": "13.6 inch Liquid Retina, 2560 x 1664 at 224 pixels per inch, 500 nits, P3"
+        },
+        {
+         "k": "Weight",
+         "v": "1.23 kg, 1.13 cm thick"
+        },
+        {
+         "k": "Ports",
+         "v": "two Thunderbolt 4, MagSafe 3 charging, a headphone jack, and up to two external displays"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,36,990 on Flipkart against a list price of Rs 1,49,900"
+        }
+       ],
+       "proof": "Rs 1,36,990 on Flipkart, read 30 Dec 2026, against a list price of Rs 1,49,900. Every figure is Apple's own from its MacBook Air specification page read the same day: an M5 chip with a 10-core CPU and 10-core GPU, 16 GB unified memory at 153 GB/s, up to 18 hours of video playback on a 53.8 Wh battery, a 13.6 inch 2560 x 1664 display at 500 nits, and 1.23 kg. The Flipkart listing carries no buyer rating yet, which the card states.",
+       "what": "The fanless 13-inch laptop that prints its chip, its battery hours and its screen brightness, and weighs 1.23 kg.",
+       "does": "It runs a full working day on a charge, has no fan to clog or whine, wakes instantly, and drives two external displays over one Thunderbolt port. The screen is 500 nits, which is bright enough for a train seat and not for direct sun. What it does not do is upgrade: memory and storage are fixed at purchase.",
+       "beat": "Thin-and-light laptops are sold here on the processor generation and the RAM figure, and the two facts that decide daily use - battery hours at a stated workload and screen brightness in nits - are usually missing. This is the machine that prints both, plus a weight, and it is the newest of its line rather than the discounted previous one. What it is not: repairable or upgradable, and not the cheapest way to get 16 GB. No buyer aggregate exists for this model yet, and the card says so instead of borrowing the M4's score.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's specification page (apple.com/in/macbook-air/specs) read 30 Dec 2026 for the chip, memory bandwidth, battery hours, display and weight; price read live on the Flipkart listing the same day. No rating on that listing at the time of the read, stated on the card.",
+       "why": "18 hours of video on a charge, a 500-nit screen, and 1.23 kg.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "laptops-gaming",
