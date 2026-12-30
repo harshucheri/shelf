@@ -1229,3 +1229,18 @@ with the photo in place; the black frame reads as product photography, not as a 
 
 Watches is now four branches, three carded. Dive and sports and smartwatch both had their first reason lines clipped by the overflow check at 144 and 138 characters
 respectively and were shortened; character count is the gate, not proof of fit.
+
+### The smartwatch branch splits by phone, and a dark hero gets a dark plate (30 Dec, parent's instruction)
+
+**Split.** A watch that cannot work with an Android phone is not the same kind of thing as one that can, so "Smartwatch" is now two branches: **Smartwatch for iPhone**
+(carded, the Apple Watch Ultra 4, its iPhone 11 / iOS 27 requirement still on the face) and **Smartwatch for Android** (closed, with a note saying what would open it: a
+maker page that prints which sensors measure what, the battery in days, and the Android version required). The shelf does not know which phone he carries, so it has to
+answer for both.
+
+**Dark hero.** The Ultra 4 photo is Apple's own press hero, shot on black, and dropped into a white card it read as a grey box with a black stripe in it - a rendering
+fault rather than a dark product shot. Two changes, both narrow: a pick can now carry `imageBg: "dark"`, and the card and gallery both take a dark stage when it does
+(`.gal.dark .slide { background:#000; padding:0 }` in styles.css, `.shot.dark` in the broadsheet build). Only that one card carries the flag; every other card keeps the
+white plate it was designed on. Checked at 390 px: the photograph now fills the frame edge to edge as a black plate, no grey band.
+
+Note for the next person: the branch page renders through `gallery()` and the card through `bsCard()`, which is why the first attempt at the class did nothing - the class
+was added to the card path only, and the screenshot was of the branch page.

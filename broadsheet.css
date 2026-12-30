@@ -353,6 +353,15 @@ body.bs .rail, body.bs .chips { display: none; }
    these pages the top bar carries it, so it comes back. */
 body.bs .brand { display: inline-flex; }
 body.bs .topbar { justify-content: flex-start; border-bottom: 1px solid var(--bs-line); }
+
+/* A maker's hero shot on black: the frame has to be black too, and the picture
+   has to fill it. Left on white the shot reads as a grey box with a black
+   stripe in it - a rendering fault, not a dark product photograph - which is
+   what the Ultra 4 card looked like at 390 on 30 Dec. Only cards whose source
+   photograph is a dark hero get the class; every other card keeps the white
+   plate it was designed on. */
+body.bs .shot.dark { background: #000; }
+body.bs .shot.dark img { height: 100%; max-height: none; object-fit: cover; object-position: center; }
 body.bs .searchwrap { flex: 1 1 auto; max-width: none; margin: 0 0 0 16px; }
 body.bs .foot { padding: 0; }
 body.bs .foot-in { max-width: none; margin: 0; padding: 0 var(--bs-gutter) 48px; border-top: 0; }

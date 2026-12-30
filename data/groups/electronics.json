@@ -995,9 +995,9 @@
      ]
     },
     {
-     "slug": "smartwatch",
-     "name": "Smartwatch",
-     "gate": "Health sensors named with what they actually measure, battery life in days, and the phone it works with.",
+     "slug": "smartwatch-iphone",
+     "name": "Smartwatch for iPhone",
+     "gate": "Sensors named with what they measure, battery life in days, and the iPhone it needs.",
      "picks": [
       {
        "name": "Apple Watch Ultra 4, 49 mm titanium",
@@ -1037,9 +1037,18 @@
          "v": "Rs 1,09,900 on Apple's India store"
         }
        ],
-       "image": "photos/p18/watch-apple-ultra4-1.jpg"
+       "image": "photos/p18/watch-apple-ultra4-1.jpg",
+       "imageBg": "dark"
       }
      ]
+    },
+    {
+     "slug": "smartwatch-android",
+     "name": "Smartwatch for Android",
+     "gate": "Sensors named with what they measure, battery life in days, and the Android phone it works with.",
+     "picks": [],
+     "emptyHead": "No Android watch read yet",
+     "empty": "A smartwatch is bought with the phone in the pocket, so an Android watch is a different thing from an iPhone one and gets its own branch. What this needs before anything is carded: a maker page that prints which sensors measure what, the battery in days, and the Android version it requires - read from the maker, not from a shop listing. Nothing has been read yet, so the branch is closed rather than filled with a guess."
     }
    ]
   }

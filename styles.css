@@ -257,6 +257,11 @@ ul { margin: 0; padding-left: 18px; }
 .gal-track::-webkit-scrollbar { display: none; }
 .slide { margin: 0; scroll-snap-align: center; aspect-ratio: 1/1; max-height: 360px; background: var(--stage); overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 10px; }
 .slide img { width: 100%; height: 100%; object-fit: contain; }
+/* A maker's hero shot on black: the stage behind it goes black too, so the
+   photograph reads as a dark plate rather than a black stripe inside a grey
+   box. Only cards that carry imageBg: dark get the class. */
+.gal.dark .slide { background: #000; padding: 0; }
+.gal.dark .slide img { object-fit: contain; }
 .dots { position: absolute; left: 0; right: 0; bottom: 12px; display: flex; justify-content: center; gap: 6px; }
 .dots span { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.55); box-shadow: 0 0 0 1px rgba(0,0,0,.12); transition: width .25s var(--ease), background .25s; }
 .dots span.on { width: 18px; border-radius: 3px; background: #fff; }

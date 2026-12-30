@@ -217,12 +217,12 @@
   }
 
   /* ---------- gallery ---------- */
-  function gallery(images, alt) {
+  function gallery(images, alt, dark) {
     if (!images || !images.length) return '<p class="no-photo">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
     const slides = images.map((src, i) => `<figure class="slide"><img src="${esc(src)}" alt="${esc(alt)}${i ? ' (view ' + (i + 1) + ')' : ''}" loading="${i ? 'lazy' : 'eager'}"></figure>`).join('');
     const dots = images.length > 1 ? `<div class="dots">${images.map((_, i) => `<span class="${i === 0 ? 'on' : ''}"></span>`).join('')}</div>` : '';
     const thumbs = images.length > 1 ? `<div class="thumbs">${images.map((src, i) => `<button type="button" class="thumb ${i === 0 ? 'on' : ''}" data-i="${i}" aria-label="Photo ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
-    return `<div class="gal" data-n="${images.length}"><div class="gal-track">${slides}</div>${dots}${thumbs}</div>`;
+    return `<div class="gal${dark ? ' dark' : ''}" data-n="${images.length}"><div class="gal-track">${slides}</div>${dots}${thumbs}</div>`;
   }
 
   function wireGallery(root) {
@@ -375,7 +375,7 @@
   function bsCard(p, first, more) {
     const img = (p.images && p.images[0]) || '';
     const shot = img
-      ? `<div class="shot"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(nb(p.name))}" loading="${first ? 'eager' : 'lazy'}"></div>`
+      ? `<div class="shot${p.imageBg === 'dark' ? ' dark' : ''}"><img src="${esc(img)}" alt="${esc(p.brand)} ${esc(nb(p.name))}" loading="${first ? 'eager' : 'lazy'}"></div>`
       : '<p class="bs-nophoto micro">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
     const cap = p.pictureNote ? `<p class="bs-cap micro">${esc(p.pictureNote)}</p>` : '';
     const buy = p.url
@@ -452,7 +452,7 @@
       ? `<p class="photo-note">${esc(photoNoteText(p))}</p>`
       : '';
     const r = rateParts(p);
-    return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name))}
+    return `${gallery(p.images, esc(p.brand) + ' ' + esc(p.name), p.imageBg === 'dark')}
       ${p.pictureNote ? `<p class="pick-card-cap">${esc(p.pictureNote)}</p>` : ''}
       <div class="p-head">
         <span class="pick-brand">${esc(p.brand)}</span>
