@@ -559,6 +559,7 @@
   }
 
   function product(id) {
+    document.body.classList.add('bs');
     const [cs, bs, pi] = id.split('--');
     const c = catBySlug(cs);
     if (!c) return notFound();
