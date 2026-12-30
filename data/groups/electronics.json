@@ -112,7 +112,7 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor size from GSMArena, megapixels and price from the maker and the Flipkart listing, all read 29 Dec 2026.",
        "bar": "2026-12-30",
-       "distinct": "Seven years of OS and security updates, printed by Google"
+       "distinct": "1/1.31-inch 50 MP main sensor"
       },
       {
        "brand": "Apple",
@@ -176,7 +176,7 @@
        "proof": "Sensor size and megapixels read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch and 50 MP for the base Galaxy S25, from Samsung's own specification as carried there. Samsung's Indian page renders its specification table by script and returned no readable camera facts to a fetch. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
        "checked": "2026-12-31",
        "evidenceNote": "Sensor from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
-       "distinct": "Not printed in the source read"
+       "distinct": "1/1.56-inch 50 MP main sensor"
       }
      ]
     },
@@ -216,7 +216,7 @@
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
        "bar": "2026-12-30",
-       "distinct": "Seven years of OS and security updates, printed by Google"
+       "distinct": "4,700 mAh, 27 W wired"
       },
       {
        "brand": "Samsung",
@@ -1068,7 +1068,7 @@
        "image": "photos/p5/hdd-wd-elements-1.jpg",
        "checked": "2026-12-29",
        "proof": "The listing's own title reads WD Elements 3 TB External Hard Disk Drive, model STKM3000400-class portable drive in the Elements line, USB 3.0. Compared at Flipkart on the listing that carries the price: 4.4 from 838 ratings at Rs 8,667 - a real sample for this category, and the capacity and price are what decide the branch. The Seagate Expansion 2 TB is Rs 11,999, 4.4 from 11,900. The rating and count on this card are Flipkart's, read on 29 December 2026.",
-       "distinct": "Portable external hard drive"
+       "distinct": "3 TB, USB 3.0"
       }
      ],
      "alt": {

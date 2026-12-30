@@ -5648,3 +5648,11 @@ Read on Flipkart today, 31 Dec 2026:
 - **Diapers and bottles** already carry real counts (Pampers 13,218, 1,15,215 and 26,767; LuvLap 5,794; Philips Avent 1,772) and need no note.
 
 **Flipkart is throwing E002 tonight.** Three product pages - Pampers Complete Skin Comfort, LuvLap's glass bottle and Bosch's GLM 400 - returned "Something went wrong! Please try again later. E002" on load, twice in a row across two runs. They are recorded as unread rather than assumed, and the three-day sweep will pick them up. A page that errors is not a block and not a verdict on the product; it is a page that has to be opened again later.
+
+## Electronics, first pass: four faces fixed, and one evidence question for main (31 Dec 2026)
+
+**Four distincts that named the wrong thing.** The Pixel 9 appears three times on the shelf - software support, camera, battery - and two of those cards carried the software-support spec on their face, so the camera card's one distinguishing fact was "seven years of OS and security updates". Samsung's camera card carried "Not printed in the source read", which is a placeholder and not a fact. WD's Elements drive said "Portable external hard drive", which is the category.
+
+Now: Pixel 9 camera "1/1.31-inch 50 MP main sensor", Galaxy S25 camera "1/1.56-inch 50 MP main sensor", Pixel 9 battery "4,700 mAh, 27 W wired", WD Elements "3 TB, USB 3.0". The software-support card keeps the seven-year figure, which is the right fact in the right place.
+
+**The question for main: the phone cards' source is GSMArena, not the maker.** Every phone spec on the shelf - sensor size, megapixels, battery capacity, charging wattage - is credited to GSMArena, which is a spec aggregator and not one of the three evidence classes the shelf allows: an accredited lab with a date, a third-party label read with a reader and date, or the maker's printed spec. The figures are probably right; that is not the point. Either the phone cards are re-read against Apple's, Google's and Samsung's own pages, or the shelf accepts an aggregator as a named fourth class and says so. I have not changed the source line on any card, because choosing between those two is main's call and it sets the standard for every phone card on the shelf.
