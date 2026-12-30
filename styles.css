@@ -486,3 +486,5 @@ body.is-home .foot { display: none; }
 .more > summary, .judge > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .more-x::after { content: '+'; font: 500 15px/1 var(--sans); color: var(--ink-3); }
 details[open] > summary .more-x::after { content: '\2212'; }
+
+.row .count .sub { color: var(--ink-3); font-weight: 400; margin-left: 10px; letter-spacing: .02em; }

@@ -344,7 +344,10 @@
          row says how many branches were read, so a group page cannot report
          "0 of 3" over three branches that each carry a finding. */
       const read = c.branches.filter((b) => b.state && b.state !== 'unread').length;
-      const count = answered ? `${answered} of ${total}` : (read ? `${read} of ${total} read` : `0 of ${total}`);
+      /* One shape, one denominator: cards first, because that is the number a
+         reader needs. The read count follows in a lighter weight, so a branch
+         that was read and left empty can never be misread as a card. */
+      const count = `${answered} carded of ${total}` + (read > answered ? `<span class="sub">${read} read</span>` : '');
       return `<a class="row${answered ? '' : ' off'}" href="#/c/${esc(c.slug)}">
         <span class="name">${esc(c.name)}</span><span class="lead" aria-hidden="true"></span>
         <span class="count">${dot}${count}</span></a>`;
