@@ -342,6 +342,9 @@ ul { margin: 0; padding-left: 18px; }
 .more-row em { font-style: normal; color: var(--ink-3); text-align: right; max-width: 58%; }
 
 .buy-row { padding-top: 12px; }
+/* Counts read as one number, not a run of digits: tabular figures stop a lakh
+   grouping from looking like a different number at small sizes. */
+.meta, .p-rate, .alt-line, .cat-meta { font-variant-numeric: tabular-nums; }
 .buy {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   width: 100%; min-height: 52px; padding: 0 18px;

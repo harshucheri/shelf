@@ -439,7 +439,7 @@
     const newest = newestUnder(c);
     const stale = c.branches.flatMap((b) => listPicks(b)).filter((p) => p.checked && p.checked < newest).length;
     const meta = pickTotal
-      ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(newest)}${stale ? ` · ${stale} older` : ''}`
+      ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(newest)}${stale ? ` · ${stale} older checks` : ''}`
       : statusOf(c.branches);
     const rows = c.branches.map((b, i) => {
       const pl = listPicks(b);
@@ -541,6 +541,7 @@
      then every pick in order, the recommendation first. A route with an index
      still renders that one pick on its own, so links already shared keep working. */
   function branchAll(c, b, pl) {
+    document.body.classList.add('bs');
     const bn = branchPhotoNote(pl);
     const blocks = pl.map((p) => pickHead(p, b, bn ? 'none' : 'inline')).join('');
     const grp = DATA.groups.find((x) => x.categories.some((y) => y.slug === c.slug));
