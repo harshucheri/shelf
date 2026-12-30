@@ -138,16 +138,68 @@
    "slug": "copper-and-brass-ware",
    "name": "Copper and brass ware",
    "kind": "premium",
-   "gate": "The deciding facts are the metal's purity, the weight and how it was formed.",
+   "gate": "Decided by what the water touches and what the maker can prove: bare metal, not lacquer, and a tested metal figure.",
    "blurb": "Copper and brass by the metal and the making, because the object is the material and nothing else.",
    "branches": [
     {
      "slug": "copper-bottle",
      "name": "Copper water bottle",
-     "gate": "",
-     "state": "unread",
-     "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the copper's purity, the wall thickness or weight, and whether it is seamless or welded."
+     "gate": "A bottle whose inside is bare copper and whose metal figure arrives with a lab report, not a seller's claim.",
+     "desc": "Judged on two things a reader can compare without a metallurgy degree: whether the water touches bare copper or a lacquer coat, and whether the maker prints a metal figure with a test behind it rather than a reseller printing 99.7% in a product title. Weight per capacity is the third - grams per 100 ml - because for the same volume a lighter vessel is a thinner wall, and the spread in this market is wide. Most of what sells online is lacquered inside, which makes it a copper-coloured bottle rather than a copper one. A food-contact claim with an FSSAI number would be better evidence than any percentage; nobody in this set prints one.",
+     "picks": [
+      {
+       "brand": "Copper Master",
+       "name": "Pure Copper Water Bottle, hammered cylindrical, 1 litre",
+       "price": 1239,
+       "store": "coppermaster.in",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer count on the maker's page; it says seven years on Amazon without printing a count",
+       "url": "https://www.coppermaster.in/product/1l-pure-copper-water-bottle-hammered-cylindrical-1000ml/",
+       "image": "photos/p22/bottle-coppermaster-1l-1.jpg",
+       "images": [
+        "photos/p22/bottle-coppermaster-1l-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Metal",
+         "v": "99.20% Cu on a finished bottle sample at a NABL lab (TC-6683, report RTCL-41715, ULR TC668326000001859F); raw circle 99.51% per mill test certificate #24126"
+        },
+        {
+         "k": "Heavy metals",
+         "v": "Lead and cadmium below detection at under 0.005% on the finished sample; 0.00012% lead in the raw circle"
+        },
+        {
+         "k": "Inside",
+         "v": "Bare copper with an interior golden polish to remove manufacturing grease - no interior lacquer; the lacquer is on the outside only, to stop the hand-side tarnishing"
+        },
+        {
+         "k": "Weight",
+         "v": "270 g for 1,000 ml, which is 27 g per 100 ml - the thin-wall end of this market, against 34 g per 100 ml on the Isha Life bottle"
+        },
+        {
+         "k": "Body",
+         "v": "22 gauge copper sheet, hand hammered and buffed in Moradabad, 25 cm tall"
+        },
+        {
+         "k": "Closure",
+         "v": "Threaded lid with a food-grade silicone gasket"
+        },
+        {
+         "k": "What is not printed",
+         "v": "No FSSAI licence number. What the page does print is ISO 9001:2015 and the NABL report, and it states itself that the test is composition, not food-contact migration"
+        }
+       ],
+       "proof": "Rs 1,239 for 1 litre on coppermaster.in, the maker's own store, read 30 Dec 2026 - the page also strikes through Rs 1,481 and shows Rs 1,115.10 beside it, and the card uses the Rs 1,239 headline rather than the deepest number on the page. The metal figures are the maker's own, taken from the NABL report it links (RTCL-41715, ULR TC668326000001859F): 99.20% Cu on a finished bottle sample, lead and cadmium below detection at under 0.005%. Weight 270 g, 22 gauge sheet and the exterior-only lacquer are printed in the same spec table on that page.",
+       "what": "A one-litre hand-hammered copper bottle, bare copper inside, with the metal figure backed by a NABL lab report the maker links on the page.",
+       "does": "It is the bottle for the copper-water habit done properly: fill it at night, drink it in the morning, keep it to plain room-temperature water, and rinse the inside with lemon and salt when it darkens. The lacquer keeps the outside from tarnishing in the hand while the inside stays bare, which is the whole point of buying copper.",
+       "beat": "Against Isha Life's hammered bottle, the other real one in this set: Rs 1,290 for 950 ml at 325 g, which is 34 g per 100 ml against this one's 27 - a thicker wall for less water - and Isha prints no purity figure and links no test. Against the rest of the market, which is unbranded handicraft on Amazon and Flipkart, the difference is the two facts that decide a copper bottle: the inside is bare rather than lacquer-coated, and the metal figure has a lab report with a ULR number behind it rather than a reseller's product title. The honest limit: no FSSAI licence number is printed anywhere on the page, and the NABL report is a composition and heavy-metal screen, not a food-contact migration test - the maker says so itself rather than letting a reader assume more.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's printed spec plus an accredited lab report the maker links: NABL-accredited laboratory TC-6683, working to ISO/IEC 17025:2017, report RTCL-41715 with ULR TC668326000001859F, read 30 Dec 2026. That report is composition and heavy-metal screening of a finished bottle sample, not a food-contact migration test, and the maker states that on the page. No FSSAI licence number is printed.",
+       "why": "Bare copper inside, and the only bottle here whose metal figure comes with a lab report and a ULR number.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "brass-utensils",

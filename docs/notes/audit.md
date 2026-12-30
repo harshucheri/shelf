@@ -1495,3 +1495,9 @@ A card that says "lab-tested" when it means somebody read the label is the bluff
 Kept because a branch note is archived before it is overwritten, even when a card takes its place. The text below was the branch's empty state until the Rishta card went on.
 
 > Read on 30 Dec 2026 through CleanPlate, which reads labels and scores them rather than testing in a lab, and through iD's own page. iD Fresh Protein-Rich Idli Dosa Batter scores C B 1: 15.2 g protein per 100 g, a short additive-free list, no added sugar. Rishta Fresh & Tasty scores E A 1: 4 g protein, five ingredients, no additives. iD's own page says no added preservatives and names urad dal and rice rava. What is missing before a card: the pack size and a price at a named seller, the shelf life and storage condition, and whether the protein is added plant protein rather than dal - the iD name says it is. A batter with added protein and a long shelf life is a formulated product, not a better dosa, and the card will say so in those words.
+
+## Archived branch note: copper-and-brass-ware / copper-bottle, before carding, 30 Dec 2026
+
+Archived before the card went on, per the branch-note rule.
+
+> Not read yet. What would card this is a maker who prints the copper's purity, the wall thickness or weight, and whether it is seamless or welded.

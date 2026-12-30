@@ -53,3 +53,19 @@ Read before the gate, per the rule added today. Two products read properly, one 
 **What the gate will probably become, pending the third and fourth reads.** Not "the metal's purity, the weight and how it was formed" as written from expectation: purity is almost never printed by the maker, so a gate resting on it would empty the branch for a reason no reader can check. The facts a reader can actually compare are whether the inside is bare copper or lacquered, whether the maker prints a capacity and a weight, and whether the price is on a seller's page. Brass is a separate question and has not been read at all.
 
 **Next for this category:** read the Copper Master page and one bare-copper bottle from a maker who prints a purity figure with a test behind it; then rewrite the gate and card the best bare-copper bottle. If no maker prints purity, the card says so and rests on bare versus lacquered plus printed weight, which is honest and checkable.
+
+## Copper bottle - carded, 30 Dec 2026
+
+**Copper Master 1 litre hammered cylindrical, Rs 1,239, is the pick**, and it is the only bottle in the set that answers both questions a copper bottle turns on.
+
+- **Bare inside, stated as such.** "Interior golden polish (removes manufacturing grease)"; "Exterior Lacquer: Yes - applied outside only". The lacquer is on the hand side, not the water side. Isha Life's coated bottle prints "Coating Type: Lacquer" with no such separation, and much of the market sells the lacquer coat as a feature.
+- **A metal figure with a test behind it.** 99.20% Cu on a finished bottle sample at a NABL lab (TC-6683, report RTCL-41715, ULR TC668326000001859F), 99.51% on the raw circle per mill test certificate #24126, lead and cadmium below detection at under 0.005%. The maker states on the page that this is composition and heavy-metal screening, not food-contact migration, which is the honest way to print it.
+- **The two comparable numbers.** 270 g for 1,000 ml is 27 g per 100 ml. Isha Life's hammered 950 ml at 325 g is 34 g per 100 ml - a thicker wall for less water. Grams per 100 ml is the measure that works across makers when nobody prints a purity figure, and it is now the second fact the branch gate rests on.
+
+**Rules that came out of this category, for the rest of the group.**
+
+- A purity percentage printed by a reseller with no test behind it is marketing. A figure counts when a maker names the lab, the report and a number a reader could ask for; otherwise the card says the figure is the seller's claim and rests on what can be checked.
+- For a drinking vessel, an FSSAI licence number would be better evidence than any percentage, because it is a legal claim with a number behind it. Neither Isha Life nor Copper Master prints one. That is a finding about the market, not a gap in the read, and the card says so in the open.
+- The gate was rewritten after the reads, as the rule requires: from "the metal's purity, the weight and how it was formed" to "what the water touches and what the maker can prove: bare metal, not lacquer, and a tested metal figure".
+
+**Brass utensils: not read.** The branch's empty note says what would card it - a maker who prints the alloy, the weight and the forming - and that note is provisional until three brass reads land.
