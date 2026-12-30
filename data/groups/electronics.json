@@ -951,17 +951,95 @@
      "slug": "daily-quartz",
      "name": "Daily quartz",
      "gate": "A movement named, a sapphire or mineral crystal stated, and a battery or solar line.",
-     "picks": [],
-     "emptyHead": "Not checked yet",
-     "empty": "The watch worn every day and rarely thought about: a quartz movement, a crystal that does not scratch in a week, and a maker who says which of the two it is."
+     "picks": [
+      {
+       "name": "Grand Seiko Heritage Quartz SBGX265, 37 mm",
+       "brand": "Grand Seiko",
+       "price": 260000,
+       "store": "Grand Seiko",
+       "url": "https://www.grand-seiko.com/in-en/collections/sbgx265g",
+       "image": "photos/p18/watch-grand-seiko-sbgx265-1.jpg",
+       "images": [
+        "photos/p18/watch-grand-seiko-sbgx265-1.jpg"
+       ],
+       "why": "The best quartz movement in general production: 9F62 at plus or minus 10 seconds a year, in a 37 mm case with sapphire and 10 bar.",
+       "proof": "Grand Seiko's own India page for SBGX265, read 30 Dec 2026, prints caliber 9F62, quartz, accuracy plus or minus 10 seconds a year; a 37.0 mm stainless case 10.0 mm thick with a 44.6 mm lug-to-lug and a 19 mm band; sapphire crystal with anti-reflective coating on the inner surface; a screw case back; 10 bar; magnetic resistance 4,800 A/m; a folding clasp with push button release; at Rs 2,60,000. The same price is printed by the Grand Seiko boutique in India, which lists the reference in stock. Why a quartz at this money: 9F is the movement the quartz question ends at - the instant date change and backlash auto-adjust are the two things every cheap quartz gets wrong, and the case is finished by hand. Named and not chosen: the Citizen Eco-Drive Super Titanium Zenshin chronograph at Rs 63,900 on Citizen's own India site the same day - it is solar, so it never needs a battery, but it is a chronograph with no stated accuracy figure, and a daily watch is bought for how well it keeps time. No rating or review count is used as evidence.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Movement",
+         "v": "Grand Seiko 9F62 quartz"
+        },
+        {
+         "k": "Accuracy",
+         "v": "Plus or minus 10 seconds a year, printed by the maker"
+        },
+        {
+         "k": "Crystal",
+         "v": "Sapphire, anti-reflective coating inside"
+        },
+        {
+         "k": "Case",
+         "v": "37.0 mm across, 10.0 mm thick, 44.6 mm lug-to-lug"
+        },
+        {
+         "k": "Water resistance",
+         "v": "10 bar"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 2,60,000 on Grand Seiko's India site"
+        }
+       ]
+      }
+     ]
     },
     {
      "slug": "smartwatch",
      "name": "Smartwatch",
      "gate": "Health sensors named with what they actually measure, battery life in days, and the phone it works with.",
-     "picks": [],
-     "emptyHead": "Not checked yet",
-     "empty": "A smartwatch is judged on what its sensors really measure and how long it runs between charges, not on its watch faces."
+     "picks": [
+      {
+       "name": "Apple Watch Ultra 4, 49 mm titanium",
+       "brand": "Apple",
+       "price": 109900,
+       "store": "Apple",
+       "url": "https://www.apple.com/in/apple-watch-ultra-4/specs/",
+       "images": [
+        "photos/p18/watch-apple-ultra4-1.jpg"
+       ],
+       "why": "The best smartwatch there is for an iPhone: a 49 mm titanium case rated to 100 m, 50 hours of use, with ECG and blood oxygen on the wrist.",
+       "proof": "Apple's own India spec page for the Watch Ultra 4, read 30 Dec 2026, prints a Grade 5 titanium case 49 mm high, 44 mm wide and 12 mm deep at 63.0 g; a flat sapphire crystal display at 3,000 nits; the health sensing system as a second-generation electrical heart sensor (the ECG app), an always-on optical heart sensor, a blood oxygen sensor and a temperature sensor, plus a depth gauge, water temperature sensor, compass, always-on altimeter, high-g accelerometer and high-dynamic-range gyroscope; water resistance 100 m under ISO 22810:2010, dust resistance IP6X, and EN13319 for recreational scuba to 40 m; precision dual-frequency GPS; up to 50 hours of normal use and up to 84 hours in Low Power Mode; and the compatibility line 'iPhone 11 or later, including iPhone SE (2nd generation or later), with iOS 27 or later'. Rs 1,09,900 on Apple's India store the same day. The phone requirement is the caveat and it is stated rather than buried: this is the best smartwatch for someone already on an iPhone, and an Android phone cannot use it at all. No rating or review count is used as evidence.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Case",
+         "v": "Grade 5 titanium, 49 x 44 x 12 mm, 63 g"
+        },
+        {
+         "k": "Sensors",
+         "v": "ECG, optical heart, blood oxygen, temperature, depth gauge, compass, altimeter"
+        },
+        {
+         "k": "Water resistance",
+         "v": "100 m (ISO 22810), IP6X, EN13319 to 40 m"
+        },
+        {
+         "k": "Battery",
+         "v": "Up to 50 hours normal use, 84 hours in Low Power Mode"
+        },
+        {
+         "k": "Works with",
+         "v": "iPhone 11 or later on iOS 27 or later"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,09,900 on Apple's India store"
+        }
+       ],
+       "image": "photos/p18/watch-apple-ultra4-1.jpg"
+      }
+     ]
     }
    ]
   }

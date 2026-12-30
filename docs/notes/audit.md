@@ -1207,3 +1207,25 @@ Note on the reason line: 144 characters fitted the data but clipped 25 px on the
 overflow check caught it; the line is 113 characters now and says the same thing. Character count is the gate, not the proof of fit.
 
 Photo: maker's own shot, transparency flattened onto white and cropped on ingest (1102 px square to 705x1062).
+
+### Watches, branches three and four: daily quartz and smartwatch carded (30 Dec)
+
+**Daily quartz: Grand Seiko Heritage Quartz SBGX265, 37 mm, Rs 2,60,000 on Grand Seiko's own India site.** Caliber 9F62 quartz, accuracy plus or minus 10 seconds a
+year, printed by the maker; 37.0 mm steel case 10.0 mm thick, 44.6 mm lug-to-lug; sapphire with anti-reflective coating inside; screw case back; 10 bar; 4,800 A/m
+magnetic resistance. A quartz at this money is the right answer for this branch because 9F is where the quartz question ends - the instant date change and the backlash
+auto-adjust are the two things cheap quartz gets wrong. Named and not chosen: the Citizen Eco-Drive Super Titanium Zenshin at Rs 63,900 on Citizen's own India site,
+solar and so battery-free, but a chronograph with no stated accuracy figure, and a daily watch is bought for how well it keeps time.
+
+**Smartwatch: Apple Watch Ultra 4, 49 mm titanium, Rs 1,09,900 on Apple's India store.** Grade 5 titanium 49 x 44 x 12 mm at 63 g; flat sapphire display at 3,000
+nits; sensors printed by Apple as a second-generation electrical heart sensor (ECG app), always-on optical heart sensor, blood oxygen sensor, temperature sensor, depth
+gauge, water temperature sensor, compass, always-on altimeter, high-g accelerometer and HDR gyroscope; 100 m under ISO 22810:2010, IP6X, EN13319 to 40 m; precision
+dual-frequency GPS; up to 50 hours of normal use and 84 hours in Low Power Mode; **works with iPhone 11 or later on iOS 27 or later**.
+
+The phone requirement is the caveat and it is on the card in the reason line, not buried in the proof: this is the best smartwatch for someone already on an iPhone, and
+an Android phone cannot use it at all. The branch gate asks for "the phone it works with", which is exactly why the requirement belongs on the face.
+
+Photo for the Ultra 4 is the maker's own press hero, which is on black rather than white - it is the exact model and the exact finish, so it stands. Checked at 390 px
+with the photo in place; the black frame reads as product photography, not as a hole.
+
+Watches is now four branches, three carded. Dive and sports and smartwatch both had their first reason lines clipped by the overflow check at 144 and 138 characters
+respectively and were shortened; character count is the gate, not proof of fit.
