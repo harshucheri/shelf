@@ -1458,3 +1458,7 @@ A sweep that writes a new branch note must first copy the old one out, even when
 
 **SleepyCat Seika manual recliner, Rs 20,899, all four colours in stock on the maker's own store.** Verified fresh rather than taken from the old note: branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, 32D edge-support foam over 75 mm pocket springs with 25 mm each of 32D hard and soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, 12-month warranty covering structure and mechanism.
 Stressless is the better recliner and sells in India through dealers (Simply Sofas in Bangalore, Kochi, Chennai and Coimbatore) with no published Indian price, so it is named on the card rather than carded - the same shape as the watches.
+
+### Furniture, half two, second card: the IKEA HYLTARP (30 Dec)
+
+**IKEA HYLTARP three-seat sofa, Rs 57,990, read on IKEA India.** It prints what no Indian sofa card did: the frame's composition (solid wood, particleboard, plywood, fibreboard, LVL), the seat foam at 35 kg/cu.m. cold foam over 30 kg/cu.m., back cushions of recycled hollow fibre, a removable cover that machine washes at 40 C, and a ten-year warranty. Natuzzi and the hardwood-frame makers who build with hand-tied springs are the better sofas and sell here on request, so they are named on the card rather than carded.
