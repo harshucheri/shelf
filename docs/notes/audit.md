@@ -1489,3 +1489,9 @@ Every card states its evidence class in words, and the three never read the same
 A card that says "lab-tested" when it means somebody read the label is the bluff this shelf cannot afford.
 
 **Batter is not judged on protein.** The deciding facts are the dal-to-rice ratio and the fermentation, whether the pack is a fresh batter with days of shelf life or a heat-treated pouch that keeps for months, and whether a preservative or acidulant is declared. A batter with added plant protein and a long shelf life is a formulated product, not a better dosa. If the market turns out to be almost all pouches, that is the branch's finding and it belongs in the group line.
+
+## Archived branch note: dosa-batter / fresh-batter, before carding, 30 Dec 2026
+
+Kept because a branch note is archived before it is overwritten, even when a card takes its place. The text below was the branch's empty state until the Rishta card went on.
+
+> Read on 30 Dec 2026 through CleanPlate, which reads labels and scores them rather than testing in a lab, and through iD's own page. iD Fresh Protein-Rich Idli Dosa Batter scores C B 1: 15.2 g protein per 100 g, a short additive-free list, no added sugar. Rishta Fresh & Tasty scores E A 1: 4 g protein, five ingredients, no additives. iD's own page says no added preservatives and names urad dal and rice rava. What is missing before a card: the pack size and a price at a named seller, the shelf life and storage condition, and whether the protein is added plant protein rather than dal - the iD name says it is. A batter with added protein and a long shelf life is a formulated product, not a better dosa, and the card will say so in those words.
