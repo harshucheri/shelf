@@ -598,10 +598,53 @@
     {
      "slug": "plastic-bottles",
      "name": "Plastic bottles",
-     "gate": "Food-grade plastic that does not hold a smell, with a lid that seals.",
-     "empty": "Cello's Venice bottle is the obvious candidate: a branded BPA-free bottle with a large and steady buyer record, and it is the next card I take in this branch. What I still want first is Cello's own statement of the plastic grade and whether the body is dishwasher safe, because the marketplace title carries neither.",
-     "emptyHead": "Waiting on Cello's own statement of the plastic grade",
-     "state": "working"
+     "gate": "Food-grade plastic with a lid that seals, and the food-grade claim traced to its source.",
+     "picks": [
+      {
+       "brand": "Milton",
+       "name": "Hector PET water bottle, 1 litre",
+       "price": 249,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 35103,
+       "ratingsNote": "4.4 from 35,103 ratings and 2,145 reviews on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/milton-hector-pet-water-1-piece-1-litre-1000-ml-bottle/p/itm706ad3d73bcb0",
+       "image": "photos/p22/bottle-milton-hector-1.jpg",
+       "images": [
+        "photos/p22/bottle-milton-hector-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "PET on the Flipkart listing that is sold; Milton's own Hector product page describes the PP version, so the two do not describe the same plastic"
+        },
+        {
+         "k": "Capacity",
+         "v": "1,000 ml"
+        },
+        {
+         "k": "Claims",
+         "v": "BPA-free, leakproof, reusable, printed on the maker's Hector page"
+        },
+        {
+         "k": "Food-grade claim, and its limit",
+         "v": "Milton's PET and PP collection page says the collection is made from food-grade, FDA-approved material - a collection-level statement, not a per-SKU one, and the card says so"
+        },
+        {
+         "k": "Smell",
+         "v": "no maker prints a smell-resistance figure, so that half of the branch gate is unmet rather than satisfied"
+        }
+       ],
+       "proof": "Rs 249 for the 1,000 ml bottle on Flipkart, against a listed Rs 799, read 30 Dec 2026, with 4.4 from 35,103 ratings and 2,145 reviews on the same page. The BPA-free and leakproof claims and the collection-level food-grade statement are Milton's own, read the same day on milton.in: the Hector page and the PET and PP collection page. The maker's Hector page describes a PP bottle while the listing sells PET.",
+       "what": "A one-litre plastic bottle that costs what a bottle should, with a buyer record big enough to trust.",
+       "does": "It carries a litre of water, seals with a screw lid and a silicone washer, and takes being dropped in a school bag. It is the bottle for a desk or a commute where a steel flask is more than the job needs, and at this price losing one is not a disaster.",
+       "beat": "The case is the record rather than the plastic: 35,103 ratings at 4.4 with 2,145 written reviews is the largest sample in this branch by an order of magnitude, and the one-star share is 3.9 per cent. Two limits belong on the card rather than under it. The food-grade statement is collection-level - Milton says its PET and PP collection is food-grade and FDA-approved, not that this bottle is - and the maker's own Hector page describes the PP version while the listing sells the PET one, so a reader who clicks through will find a different material described. And no maker in this market prints a smell-resistance figure, so that half of the branch gate is unmet rather than met.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Rating is Flipkart's, 4.4 from 35,103, read live 30 Dec 2026. The material and claim language is Milton's own from milton.in, where the collection page carries the food-grade statement and the Hector page carries BPA-free and leakproof. No per-SKU food-grade certificate was found and none is claimed on the card.",
+       "why": "A litre, leakproof, BPA-free, with 35,103 buyers behind it at Rs 249.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "glass-containers",

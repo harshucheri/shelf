@@ -717,33 +717,33 @@
     {
      "slug": "earbuds",
      "name": "Earbuds",
-     "gate": "",
-     "empty": "TWS earbuds are the most crowded branch on the site and the worst recorded: the volume sellers are 3.5 from 146,458 and 3.7 from 105,948, with the best of them 4.1 from 52,765. Nothing here is worth a card.",
+     "gate": "Driver size, ANC depth with the state it was measured in, codec set and battery hours with ANC on.",
+     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "headphones",
      "name": "Headphones",
-     "gate": "",
-     "empty": "Wireless headphones top out at 4.0 from 24,448 ratings (a boAt Rockerz 412 at Rs 1,799), with the cheap ones 3.5 to 3.8. Nothing in the branch has earned a place.",
+     "gate": "Driver size, battery hours with ANC on, and whether the maker prints a measured response.",
+     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "speakers",
      "name": "Speakers",
-     "gate": "",
-     "empty": "Bluetooth speakers are 3.9 from 131,492 and 4.0 from 98,143. At these prices they are party boxes with a rating to match; nothing here is worth a card.",
+     "gate": "Driver configuration, printed power in watts and battery hours, with the maker's claim marked as a claim.",
+     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "soundbars",
      "name": "Soundbars",
-     "gate": "",
+     "gate": "Driver configuration, printed power, channel count, and whether a measurement exists beyond the spec sheet.",
      "emptyHead": "Waiting on a clean frame of the Aavante 1550 Plus",
-     "empty": "The boAt Aavante 1550 Plus is rated 4.4 from 61,514 ratings, and the boAt Bar Thump with a wired subwoofer 4.4 from 61,514 as well. The Aavante is the one worth a card; it is waiting on a clean frame and a same-day price.",
+     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
      "state": "working"
     }
    ],

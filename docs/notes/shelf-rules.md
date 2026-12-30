@@ -618,3 +618,16 @@ The research lane brought back three home-gym gates that no product in the India
 Two of my own notes were out of date and are corrected rather than deleted, with the date: "no bar prints its tensile strength" is false, and "no bench clears four stars on a real sample" is stale since Cult is 4.3 from 374 and Powermax 4.2 from 67.
 
 The same test applies to the audio branches, which carry no gate at all: a branch with no gate cannot be judged, and the gate gets written after its first three reads like every other.
+
+## Audio: four gates, and the measurement beats the crowd (30 Dec 2026)
+
+Eleven products read across four branches, from maker specification pages, with live Flipkart figures for all eleven. The gates written from those reads:
+
+- **Earbuds**: driver size, ANC depth with the state it was measured in, codec set, battery hours with ANC on.
+- **Headphones**: driver size, battery hours with ANC on, and whether the maker prints a measured response.
+- **Speakers**: driver configuration, printed power in watts and battery hours, with the maker's claim marked as a claim.
+- **Soundbars**: driver configuration, printed power, channel count, and whether a measurement exists beyond the spec sheet.
+
+**The rule the branch turns on**: in audio the crowd score and the measured performance disagree more often than they agree. The Sony WF-1000XM5 sits at 4.2 from 831 while the Samsung Buds3 Pro sits at 4.5 from 1,379, and the lab ANC measures go the other way - 8.7/10 for the Sony, 7.6 for the Samsung. Where they disagree, the measurement wins and the card says so; a gate that tested only the crowd score would recommend the weaker product at the thing earbuds are bought for. This is the opposite of the restaurant shelf, where the crowd is the only evidence there is.
+
+**A printed claim is not a measurement**: SoundGuys measured the Marshall Emberton II's battery as falling short of its 30-hour claim, so a card that quotes the claim must say it is a claim.

@@ -67,7 +67,7 @@
      "name": "Soft",
      "gate": "A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.",
      "emptyHead": "No soft bag has both a buyer base and a printed denier",
-     "empty": "The soft bags in this market fail on different facts. The makers print dimensions, litres and weight but not denier: VIP Adept medium prints 69 x 43 x 29 cm, 69 litres, 4 kg and a 5-year international warranty on the page, and its own warranty terms then say soft luggage is covered for 3 years, not 5. On the marketplace the same bag is Rs 1,849 and rated 2.7 from three ratings, which is neither a sample nor a good score. Safari and Skybags soft listings show no rating count at all across the first forty results of a Flipkart search. A soft bag life is its zip and its fabric, and denier is the number that says what the fabric is; with no maker printing it and no listing carrying a buyer base, the branch stays empty rather than carding a bag on a photograph.",
+     "empty": "No soft bag here has both a buyer base and a printed denier. VIP's Tuscany II is the one on sale with a record, and VIP prints no denier, no zip specification and no wheel specification for it. That is the finding for this branch rather than a gap to keep searching: if none of the Indian soft-luggage brands print their fabric, the branch says so and stays empty.",
      "state": "read",
      "picks": []
     },
@@ -1308,18 +1308,65 @@
     {
      "slug": "daypack",
      "name": "Daypack",
-     "gate": "",
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Nothing has been read for a daypack yet. What it needs is the same three facts the trekking pack prints - the harness, the back-length range and the load it is built for - at a price a named Indian seller shows. Osprey and Deuter are the makers who publish them; the Indian price route for a daypack has not been checked."
+     "gate": "A pack that prints its recommended load, its back-length range and its weight.",
+     "picks": [
+      {
+       "brand": "Deuter",
+       "name": "AC Lite 24 daypack, 24 L",
+       "price": 8074,
+       "store": "Flipkart",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "no buyer record: the Flipkart listing carries no ratings yet, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/deuter-ac-lite-24-l-backpack/p/itm4b1d0dd7701e9",
+       "image": "photos/p22/pack-deuter-aclite24-1.jpg",
+       "images": [
+        "photos/p22/pack-deuter-aclite24-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Weight and volume",
+         "v": "930 g for 24 litres, 57 x 30 x 23 cm"
+        },
+        {
+         "k": "Recommended load",
+         "v": "3-6 kg, printed by Deuter"
+        },
+        {
+         "k": "Back fit",
+         "v": "Back length 44-54 cm, for a body height of 170-195 cm"
+        },
+        {
+         "k": "Fabric",
+         "v": "600D polyester body with 210D polyamide"
+        },
+        {
+         "k": "Carry",
+         "v": "Aircomfort back system built for ventilation, with a detachable rain cover and a hydration sleeve up to 2 L"
+        },
+        {
+         "k": "Warranty",
+         "v": "none printed on the page read, which the card says rather than assuming one"
+        }
+       ],
+       "proof": "Rs 8,074 on Flipkart for the 24 L, against a listed Rs 8,499, read 30 Dec 2026. The specification is the maker's own, read the same day on Deuter's product page (pimcore.deuter.com, AC Lite 24): 930 g, 24 litres, 57 x 30 x 23 cm, a recommended load of 3-6 kg, a back length of 44-54 cm for a body height of 170-195 cm, 600D polyester body with 210D polyamide, the Aircomfort ventilated back, a detachable rain cover and a 2 L hydration sleeve. No warranty term is printed on that page.",
+       "what": "A 930-gram daypack that prints what it is built to carry and who it fits, rather than describing its pockets.",
+       "does": "It carries three to six kilos on a ventilated back for a day out, with the rain cover detachable and a sleeve for two litres of water. It is the pack for a long day rather than a laptop commute, and the printed back-length range is what makes the fit a measurement instead of a guess.",
+       "beat": "The comparison here is against the Wildcraft Daypack 30, the one a reader is most likely to see first: Wildcraft shows 4.2 from 70 buyers and prints no fabric, no denier and no weight at all. That is a crowd without a product. Deuter is the mirror image - a product without a crowd, because the Indian listing has no ratings yet - and of the two absences only this one can be carded, because the specification is the reason to buy a pack and it is all here. What it does not have: no warranty term is printed, and no buyer record exists in India, so a reader is buying on the maker's specification alone.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page read 30 Dec 2026 for every figure; the price is Flipkart's, read the same day. No buyer record exists on the Indian listing and no warranty term is printed, both stated on the card rather than left blank.",
+       "why": "Prints its load, 3-6 kg, and the back it fits, 44-54 cm, at 930 g.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "travel-pack",
      "name": "Travel pack",
-     "gate": "",
+     "gate": "A travel pack that prints its volume, its loaded dimensions and its carry system, with a price in India.",
      "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Nothing has been read for a travel pack yet. A travel pack has to print its usable volume against a cabin limit, its harness and its weight, and be sold here at a checkable price. What would open it is a maker's page that prints all three for a pack sold in India."
+     "emptyHead": "Read, but no Indian price",
+     "empty": "Osprey's Farpoint 40 was read on 30 Dec 2026 and it is the right object for this branch: 40 litres, 55 x 35 x 23 cm, 1.48 kg, a printed load range of 7-16 kg, bluepass-certified recycled 210D and 420D nylon with a PFAS-free DWR, and a SpacerMesh harness that stows away behind a zip. It stays uncarded for one reason: no Indian price was captured. A card without a price cannot be acted on, and every other absence on a card is survivable except that one. What would open the branch: a price on a seller's page for the Farpoint 40."
     }
    ]
   }
