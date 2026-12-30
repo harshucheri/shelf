@@ -941,92 +941,213 @@
     {
      "slug": "salicylic-acid-face-wash",
      "name": "Salicylic acid face wash",
-     "gate": "A wash that clears oil and dead cells without stripping the skin raw.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "Salicylic Acid + LHA 2% Face Cleanser, 100 ml",
-       "price": 239,
-       "store": "Amazon",
-       "rating": 4.2,
-       "ratings": 30463,
-       "url": "https://www.amazon.in/Minimalist-Regulation-Sulfate-Free-Exfoliation-Combination/dp/B096PJMGPL",
-       "image": "photos/p2/facewash-minimalist-salicylic-1.jpg",
-       "images": [
-        "photos/p2/facewash-minimalist-salicylic-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Actives",
-         "v": "2% salicylic acid, LHA, zinc"
-        },
-        {
-         "k": "Size",
-         "v": "100 ml"
-        },
-        {
-         "k": "For",
-         "v": "Oily and acne-prone skin"
-        },
-        {
-         "k": "Sulphates",
-         "v": "None"
-        }
-       ],
-       "proof": "4.2 with 30,463 ratings on the Amazon listing that carries the price, Rs 239 for 100 ml; the same formula is Rs 349 on Minimalist's own store. Read 28 Dec 2026.",
-       "what": "A gel cleanser built around 2% salicylic acid, with LHA and zinc alongside it. Salicylic is oil-soluble, so it gets into the pore lining where a normal face wash cannot, and LHA does the same job more gently at the surface. No sulphates, so it does not foam like a shampoo.",
-       "does": "It is the wash for a face that gets oily by lunchtime and breaks out along the jaw and forehead. Used once a day it keeps the pores clear enough that a serum has less to do, and it does not leave the skin tight the way a soap-based wash does. Two weeks is usually enough to see whether it suits you; if your face stings or flakes, you are using it more often than your skin wants.",
-       "beat": "Where it loses is to a plain gentle cleanser if your skin is dry or reactive - salicylic every day is too much for a face that is not oily - and to a leave-on salicylic serum if the problem is stubborn, since a wash is on your face for thirty seconds and then rinsed away. Cost to own: Rs 239 for 100 ml, which is Rs 239 per 100 ml; how long it lasts is your washing rate, which the pack does not print. Suits oily, acne-prone skin; if your skin is dry or you are on a retinoid, take a gentle cleanser instead.",
-       "checked": "2026-12-28",
-       "why": "For a face oily by lunchtime that breaks out along the jaw. Does not leave it tight.",
-       "bar": "2026-12-30"
-      }
-     ]
-    },
-    {
-     "slug": "gentle-face-wash",
-     "name": "Gentle face wash",
-     "gate": "A wash you can use twice a day without your skin tightening afterwards.",
+     "gate": "The printed salicylic strength, the surfactant system, no parfum, and a stated price per 100 ml.",
      "picks": [
       {
        "brand": "CeraVe",
-       "name": "Hydrating Cleanser, 236 ml, for normal to dry skin",
-       "price": 679,
-       "store": "Amazon",
+       "name": "SA Smoothing Cleanser, 236 ml",
+       "price": 1169,
+       "store": "Nykaa",
        "rating": 4.4,
-       "ratings": 36573,
-       "url": "https://www.amazon.in/dp/B07C5R51Q9",
-       "image": "photos/p2/facewash-cerave-hydrating-1.jpg",
+       "ratings": 2537,
+       "url": "https://www.nykaa.com/cerave-sa-smoothing-cleanser/p/18506605",
+       "image": "photos/p15/facewash-cerave-sa.jpg",
        "images": [
-        "photos/p2/facewash-cerave-hydrating-1.jpg"
+        "photos/p15/facewash-cerave-sa.jpg"
        ],
        "specs": [
         {
-         "k": "Type",
-         "v": "Non-foaming cream cleanser"
+         "k": "Pack",
+         "v": "236 ml bottle"
         },
         {
-         "k": "Size",
-         "v": "236 ml pump"
+         "k": "Per 100 ml",
+         "v": "Rs 495"
         },
         {
-         "k": "Actives",
-         "v": "Ceramides, hyaluronic acid"
+         "k": "Salicylic acid",
+         "v": "0.5%"
+        },
+        {
+         "k": "Surfactants",
+         "v": "Sodium lauroyl sarcosinate, cocamidopropyl hydroxysultaine, sodium methyl cocoyl taurate"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramides NP, AP and EOP with cholesterol"
         },
         {
          "k": "Fragrance",
          "v": "None"
+        },
+        {
+         "k": "Ingredients",
+         "v": "24 in the printed list"
         }
        ],
-       "proof": "4.4 with 36,573 ratings on the Amazon listing that carries the price, Rs 679 for 236 ml. Read 28 Dec 2026.",
-       "what": "A cream cleanser that does not foam, sold in a 236 ml pump. Three ceramides and hyaluronic acid are the ingredients that matter, and there is no fragrance in it at all, which is unusual at this price in India.",
-       "does": "It cleans a dry or treated face without the tight, squeaky feeling a foaming wash leaves, and because it does not strip the barrier, the moisturiser that follows has less work to do. It also takes off sunscreen and light makeup if you massage it in for a few seconds before rinsing, though a heavy sunscreen needs a separate step.",
-       "beat": "Where it loses is oily skin and heavy makeup. A non-foaming cream on a face that produces oil all day can feel like it never quite rinsed off, and anyone who wears long-wear base will want a proper first cleanse before this. It also costs more per millilitre than most pharmacy cleansers: Rs 679 for 236 ml, about Rs 288 per 100 ml. Cost to own: Rs 288 per 100 ml against a pharmacy cleanser's usual Rs 90 to Rs 180, which is the real price of a fragrance-free cream cleanser. Suits dry, sensitive or retinoid-treated skin; oily skin should take the salicylic wash above instead.",
-       "checked": "2026-12-28",
-       "why": "Cleans a dry face without the tight, squeaky feeling a foam leaves.",
+       "proof": "Rs 1,169 for the 236 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,299). 4.4 from 2,537 ratings and 179 reviews on that listing. INCI and the 0.5% salicylic from the INCIDecoder transcription of the pack and CeraVe's own product description, 24 ingredients.",
+       "what": "A fragrance-free exfoliating wash with 0.5% salicylic acid, three ceramides and niacinamide, for dry, rough and bumpy skin.",
+       "does": "Salicylic at 0.5% is the wash strength that clears pore debris without stripping a dry face, and it comes with gluconolactone, niacinamide and the ceramide-and-cholesterol set, so the exfoliation does not leave the barrier worse. Mild surfactants throughout.",
+       "beat": "The Minimalist below carries 2% salicylic plus LHA for Rs 299, but it is built for oily skin and carries no ceramide. On a dry face washed twice a day the 0.5% with ceramides is the better trade, and the card says so rather than chasing the bigger number.",
+       "why": "0.5% salicylic with ceramides: clears pores without stripping dry skin.",
+       "ratingsNote": "on Nykaa",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Minimalist",
+       "name": "Salicylic + LHA 2% Face Cleanser, 100 ml",
+       "price": 299,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 157665,
+       "url": "https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641",
+       "image": "photos/p15/facewash-minimalist-salicylic.jpg",
+       "images": [
+        "photos/p15/facewash-minimalist-salicylic.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "100 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 299"
+        },
+        {
+         "k": "Actives",
+         "v": "Salicylic acid, capryloyl salicylic acid (LHA) and lactic acid, 2% combined"
+        },
+        {
+         "k": "Added",
+         "v": "Zinc PCA, panthenol, betaine, oat kernel extract"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Ingredients",
+         "v": "34 in the printed list"
+        }
+       ],
+       "proof": "Rs 299 for the 100 ml on Nykaa, read 30 Dec 2026. 4.4 from 157,665 ratings and 8,326 reviews on that listing. INCI read from beminimalist.co, 34 ingredients, which is the brand's own full list.",
+       "what": "A 100 ml gel cleanser with salicylic acid, LHA and lactic acid at 2% combined, zinc PCA and panthenol, unscented.",
+       "does": "It is the stronger pore wash of the two: salicylic acid with LHA, which is oil-soluble and stays in the pore longer, plus lactic acid and zinc PCA for oil. It cleans with mild glucosides and betaines and carries no fragrance.",
+       "beat": "It beats the CeraVe on price and on acid strength, and loses on the barrier: no ceramide, no cholesterol, and a formula aimed at oily skin. Take it if the pimples are the bigger problem than the dryness; take the CeraVe if the face is tight after washing.",
+       "why": "2% salicylic and LHA for Rs 299, fragrance-free: the stronger pore wash.",
+       "ratingsNote": "on Nykaa",
+       "checked": "2026-12-30",
        "bar": "2026-12-30"
       }
-     ]
+     ],
+     "desc": "A wash that keeps pores clear on a face that is dry rather than oily, so the acid has to come with something that puts moisture back.",
+     "state": "read",
+     "fieldNote": "A reader comparing percentages gets this backwards. A wash is on the skin for thirty seconds, so 0.5% salicylic acid with ceramides beats 2% with none on a dry face. Read 30 Dec 2026."
+    },
+    {
+     "slug": "gentle-face-wash",
+     "name": "Gentle face wash",
+     "gate": "The printed surfactant system, no parfum and no sulphate, and a stated price per 100 ml.",
+     "picks": [
+      {
+       "brand": "CeraVe",
+       "name": "Hydrating Cleanser, 473 ml",
+       "price": 1019,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 58260,
+       "url": "https://www.nykaa.com/cerave-hydrating-facial-cleanser-non-foaming-face-wash-with-hyaluronic-acid-ceramides-glycerin/p/13169473",
+       "image": "photos/p15/facewash-cerave-hydrating.jpg",
+       "images": [
+        "photos/p15/facewash-cerave-hydrating.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "473 ml pump"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 215"
+        },
+        {
+         "k": "Surfactants",
+         "v": "Non-foaming: PEG-40 stearate, polysorbate 20, cetyl and stearyl alcohol"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramides NP, AP and EOP with cholesterol and phytosphingosine"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None: no parfum, no essential oil"
+        },
+        {
+         "k": "Ingredients",
+         "v": "24 in the printed list"
+        }
+       ],
+       "proof": "Rs 1,019 for the 473 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,199). 4.4 from 58,260 ratings and 3,458 reviews on that listing. INCI from the INCIDecoder transcription of the pack, 24 ingredients; CeraVe's own site prints a wrong shared block on its product pages, the same defect found on its body cream.",
+       "what": "A non-foaming cream cleanser for dry and normal skin, with three ceramides, cholesterol and hyaluronic acid in a 473 ml pump.",
+       "does": "It lifts sunscreen and oil with a very mild, low-foam system and leaves the barrier lipids behind rather than rinsing them off: ceramides NP, AP and EOP with cholesterol and phytosphingosine, plus glycerin and hyaluronic acid. Twenty-four ingredients, no fragrance, no sulphate.",
+       "beat": "Cetaphil's Gentle Skin Cleanser is the shorter formula at ten ingredients and the bigger record, but it carries no ceramide and costs Rs 319 per 100 ml against Rs 215 here. For a dry face washed twice a day, the one that puts ceramides back is the better pick, and it is the cheaper of the two per millilitre.",
+       "why": "Ceramides and no fragrance in a non-foaming wash that leaves dry skin un-stripped.",
+       "ratingsNote": "on Nykaa",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Cetaphil",
+       "name": "Gentle Skin Cleanser, 118 ml",
+       "price": 376,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 459889,
+       "url": "https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032",
+       "image": "photos/p15/facewash-cetaphil-gentle.jpg",
+       "images": [
+        "photos/p15/facewash-cetaphil-gentle.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "118 ml bottle"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 319"
+        },
+        {
+         "k": "Surfactant",
+         "v": "Sodium cocoyl isethionate, a mild one"
+        },
+        {
+         "k": "Added",
+         "v": "Glycerin, panthenol, niacinamide"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Ingredients",
+         "v": "10 in the printed list"
+        }
+       ],
+       "proof": "Rs 376 for the 118 ml on Nykaa, read 30 Dec 2026 (MRP Rs 459). 4.5 from 459,889 ratings and 17,841 reviews on that listing, which pools its sizes - the largest buyer record of any product read for this shelf so far, and not this size's own count. INCI from cetaphil.in: 10 ingredients.",
+       "what": "A ten-ingredient cream cleanser, fragrance-free, that can be wiped off or rinsed, for dry and sensitive skin.",
+       "does": "It cleans with one mild surfactant, sodium cocoyl isethionate, and leaves glycerin, panthenol and niacinamide on the skin. Ten ingredients is the shortest list of any face wash read here, which is the point of it on skin that reacts.",
+       "beat": "It loses to the CeraVe above on barrier lipids, since it has no ceramide, and it costs more per millilitre. It stays as the one to take if a wash has ever stung: ten ingredients and no fragrance is as little as a cleanser can be.",
+       "why": "Ten ingredients, no fragrance, no sulphate: the mildest wash on the shelf.",
+       "ratingsNote": "on Nykaa, pooled across sizes",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      }
+     ],
+     "desc": "A wash for a dry face that takes off sunscreen and the day's oil without leaving it tight.",
+     "state": "read"
     },
     {
      "slug": "salicylic-acid-serum",
@@ -1286,42 +1407,10 @@
      "slug": "oil-free-moisturiser",
      "name": "Oil-free moisturiser",
      "gate": "Water-based hydration that sinks in before you leave the bathroom.",
-     "picks": [
-      {
-       "brand": "Minimalist",
-       "name": "Vitamin B5 10% Oil-Free Moisturiser, 50 g",
-       "price": 349,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 79339,
-       "url": "https://www.flipkart.com/minimalist-vitamin-b5-oil-free-moisturizer/p/itm4d4ace6d0965a?pid=MSCGAMBANDF8YE5A",
-       "image": "photos/p2/moist-minimalist-b5-1.jpg",
-       "images": [
-        "photos/p2/moist-minimalist-b5-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Active",
-         "v": "Vitamin B5 (panthenol) 10%"
-        },
-        {
-         "k": "Size",
-         "v": "50 g"
-        },
-        {
-         "k": "Type",
-         "v": "Oil-free gel cream"
-        }
-       ],
-       "proof": "4.3 with 79,339 ratings on the Flipkart listing that carries the price, Rs 349 for 50 g. Read 28 Dec 2026.",
-       "what": "A fragrance-free, oil-free moisturiser built on 10% vitamin B5 with zinc and magnesium, in a 50 g tube. Panthenol holds water in the skin and calms redness; the zinc and magnesium are there for oiliness and blemish-prone skin.",
-       "does": "It hydrates without the oily film that makes combination skin break out, and it sits under sunscreen without pilling, which is the test most Indian moisturisers fail in summer. It is also the one thing here that helps the redness left behind after a spot has healed.",
-       "beat": "It wins on texture and on what is not in it: no fragrance, no oils, nothing that feeds a breakout, at a tube price that lasts about two months at ordinary use. Where it loses is winter and dry skin - it is not rich enough, and a ceramide cream does more for a barrier that is already damaged. Suits oily, combination and acne-prone skin in heat and humidity; dry or flaking skin should take something with ceramides instead.",
-       "checked": "2026-12-28",
-       "why": "Hydrates without the oily film that breaks out combination skin.",
-       "bar": "2026-12-30"
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "No product clears the bar",
+     "empty": "Read on 30 Dec 2026. The card here was the Minimalist Vitamin B5 10% gel at Rs 349, 4.3 from 79,339 ratings, a good product written for oily and combination skin. This face is dry with recurring pimples, so an oil-free gel is the wrong step and the branch is closed rather than kept for a customer he is not. What would open it is a gel that prints a barrier lipid alongside its humectant, unscented, at a stated price per 100 g."
     },
     {
      "slug": "dark-spot-serum",
@@ -1375,52 +1464,58 @@
     {
      "slug": "fragrance-free-moisturiser",
      "name": "Fragrance-free moisturiser",
-     "gate": "A moisturiser with nothing in it to react to, for skin that stings at scented products.",
+     "gate": "A cream that prints a barrier lipid and a humectant, no parfum, and a price per 100 g.",
      "picks": [
       {
-       "brand": "Minimalist",
-       "name": "B12 + Repair Complex 5.5% face moisturiser, 50 g",
-       "price": 359,
-       "store": "beminimalist.co",
-       "url": "https://beminimalist.co/products/vitamin-b12-repair-complex-5-5-face-moisturizer",
-       "image": "photos/p3/moisturiser-minimalist-b12.jpg",
+       "brand": "CeraVe",
+       "name": "PM Facial Moisturizer, 50 g",
+       "price": 1105,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 1567,
+       "url": "https://www.nykaa.com/cerave-pm-facial-moisturizer-ultra-lightweight-night-cream/p/13169461",
+       "image": "photos/p15/moisturiser-cerave-pm.jpg",
        "images": [
-        "photos/p3/moisturiser-minimalist-b12.jpg"
+        "photos/p15/moisturiser-cerave-pm.jpg"
        ],
        "specs": [
         {
-         "k": "Formula",
-         "v": "Vitamin B12, five ceramides, betaine, vitamin B5"
+         "k": "Pack",
+         "v": "50 g bottle"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "Rs 2,210"
+        },
+        {
+         "k": "Niacinamide",
+         "v": "Fourth in the list"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramides NP, AP and EOP with cholesterol and phytosphingosine"
         },
         {
          "k": "Fragrance",
-         "v": "None - the maker's page prints fragrance free"
+         "v": "None"
         },
         {
-         "k": "Size",
-         "v": "50 g"
-        },
-        {
-         "k": "Skin",
-         "v": "All skin types, including skin that reacts"
-        },
-        {
-         "k": "Use",
-         "v": "Morning and night"
+         "k": "Ingredients",
+         "v": "24 in the printed list"
         }
        ],
-       "proof": "Rs 359 for 50 g read on Minimalist's own store on 29 Dec 2026; that product page prints 'fragrance free' and lists the formula - vitamin B12, five ceramides, betaine, vitamin B5 - and the tube states 'for all skin types'. No rating is claimed - the brand store publishes none. 4.22 from 263 reviews on beminimalist.co, read 29 Dec 2026. Re-opened on Minimalist's own store on 29 Dec 2026: still Rs 359 for the size the card names.",
-       "what": "A fragrance-free face moisturiser built around ceramides, the fats skin makes its own barrier from, with vitamin B12 for redness.",
-       "does": "There is nothing in it to react to: no fragrance, and no scent to cover one. Ceramides replace what a stripped barrier is missing, which is the repair job reactive skin needs rather than a thicker cream, and it is light enough to sit under sunscreen twice a day. At Rs 359 for 50 g it is about Rs 718 per 100 g, against Rs 330 per 100 g for the Cetaphil lotion this branch used to hold.",
-       "beat": "It is maintenance, not treatment - eczema or rosacea needs a dermatologist's cream and this will not replace one. The brand store publishes no rating, so the card rests on the printed formula rather than on owners. The Cetaphil Moisturising Lotion that used to hold this branch is out of stock in Delhi on both sizes as of 29 Dec 2026, which is why the branch moved.",
-       "checked": "2026-12-29",
-       "rating": 4.22,
-       "ratings": 263,
-       "countLabel": "reviews",
-       "why": "Nothing in it to react to, and ceramides to rebuild a stripped barrier.",
+       "proof": "Rs 1,105 for the 50 g on Nykaa, read 30 Dec 2026 (MRP Rs 1,300). 4.4 from 1,567 ratings and 216 reviews on that listing. INCI from the INCIDecoder transcription of the pack, 24 ingredients; CeraVe's own site prints a wrong shared block, so the pack list is the source.",
+       "what": "A light unscented night cream with niacinamide fourth in the list, three ceramides, cholesterol and hyaluronic acid.",
+       "does": "Niacinamide at that position does the two jobs his skin needs at once: it calms the inflammation behind a pimple and it reduces water loss, while the ceramides and cholesterol replace the lipids a dry face is short of. It is light enough to sit under nothing and carries no fragrance.",
+       "beat": "The aloe gel in his routine is water and a humectant with no lipid at all, so it adds water and lets it evaporate. This is the step that stops the evaporation; at Rs 2,210 per 100 g it is the dearest thing per gram in this batch, and it is a face product used in pea-sized amounts, not a body cream.",
+       "why": "Niacinamide and three ceramides, unscented: the night cream for dry, spotty skin.",
+       "ratingsNote": "on Nykaa",
+       "checked": "2026-12-30",
        "bar": "2026-12-30"
       }
-     ]
+     ],
+     "state": "read",
+     "fieldNote": "Gate rewritten on 30 Dec 2026 for a dry face with recurring pimples. It used to ask for an oil-free product, which is the wrong step for this skin. The bar is now a printed barrier lipid with a humectant, unscented."
     }
    ],
    "blurb": "Washes, serums and sunscreens for a face that is oily, dry or both at once."
