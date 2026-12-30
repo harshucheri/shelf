@@ -1547,3 +1547,9 @@ Checked each: four of the five are not errors at all, they are different platfor
 - **Wakefit EcoLatex** - the one real error: field 4.3 and note 4.4, same count of 8,173. A typo either way. The card now shows 4.3 in both places, the lower of the two, pending a browser read of the Flipkart page since Flipkart's text fetch returns no rating.
 
 **What this says about the field rather than the cards.** The gaps do not share a platform. They split cleanly into "maker's own store against Flipkart", where the direct figure is higher because the crowd is smaller and self-selected, and "two variants of one product". So the rule that follows is not about a bad platform, it is about labelling: where a card's rating comes from the maker's own store, the card must say so on the face, because a direct-store 4.77 next to a marketplace 4.2 reads as agreement when it is the opposite. All three direct-store cards now carry that in the rating line.
+
+## Pulled: bedroom-and-bedding / pillows-latex, Organic Sleep pincore pillow, 30 Dec 2026
+
+**Which check failed.** The rating floor. The Flipkart listing for this pillow shows 3.9 from 26 ratings, read live in the browser - under 4.0, and 26 is the whole lifetime count on that listing, so the low score is not noise diluted by volume, it is the crowd's answer.
+
+Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton cover, Rs 2449 at Organic Sleep; why: "Latex springs back to the same height every night instead of flattening."

@@ -318,7 +318,7 @@
        "price": 899,
        "store": "SleepyCat",
        "rating": 4.3,
-       "ratings": 3220,
+       "ratings": 3227,
        "url": "https://sleepycat.in/products/memory-foam-sleeping-pillow",
        "image": "photos/p2/pillow-foam-1.jpg",
        "proof": "Rs 899 for the regular 22 x 14 x 4 in pillow, the size the page opens on, read on SleepyCat's own store on 29 Dec 2026; full size 25 x 16 x 4 in is Rs 1,099 and king 28 x 18 x 4 in Rs 1,999. Memory foam, medium feel, perforated for airflow, bamboo fabric cover. 4.75 from 1,827 reviews on the maker's own store, read 29 Dec 2026. Re-opened on SleepyCat's own store on 29 Dec 2026: still Rs 899 for the variant the card names.",
@@ -327,7 +327,7 @@
        "beat": "The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.",
        "checked": "2026-12-29",
        "evidenceNote": "The rating is SleepyCat's own store score, not a marketplace count, and the card says so on the rating line. Flipkart's listing for the same SoftTouch pillow shows 4.3 from 3,220 ratings, but that total is shared across two size listings on the same page, so it is not this variant's own count either; the maker's figure is labelled rather than swapped for a number that would look more independent than it is.",
-       "ratingsNote": "4.3 from 3,220 on Flipkart, the marketplace aggregate that governs; SleepyCat's own store shows 4.75 from 1,827, a self-selected sample",
+       "ratingsNote": "4.3 from 3,227 on Flipkart, read live 30 Dec 2026; SleepyCat's own store shows 4.75 from 1,827, a self-selected sample that does not govern",
        "countLabel": "reviews",
        "why": "Holds the neck level all night instead of sinking by morning."
       },
@@ -447,62 +447,10 @@
      "slug": "pillows-latex",
      "name": "Latex",
      "gate": "Natural latex that springs back instead of packing down, with the loft printed.",
-     "picks": [
-      {
-       "brand": "Organic Sleep",
-       "name": "100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton cover",
-       "price": 2449,
-       "store": "Organic Sleep",
-       "url": "https://organicsleep.in/products/natural-latex-standard-pincore-pillow",
-       "image": "photos/p6/pillow-organicsleep-latex-1.jpg",
-       "images": [
-        "photos/p6/pillow-organicsleep-latex-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Fill",
-         "v": "100% natural latex, pincore moulded, printed on the maker's page"
-        },
-        {
-         "k": "Size",
-         "v": "27 x 15 x 5 in"
-        },
-        {
-         "k": "Feel",
-         "v": "Medium soft"
-        },
-        {
-         "k": "Cover",
-         "v": "100% cotton"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 2,449 for one, Rs 4,749 for a pair"
-        },
-        {
-         "k": "Loft",
-         "v": "5 in, 12.7 cm, which sits in the side-sleeper band"
-        },
-        {
-         "k": "Adjustable",
-         "v": "No, on the maker's own page: the pincore mould is a single height"
-        },
-        {
-         "k": "Sleeps hot",
-         "v": "Pincore holes ventilate the block, which is the latex answer to sleeping hot; latex itself is cooler than solid memory foam"
-        }
-       ],
-       "proof": "Rs 2,449 for one pillow and Rs 4,749 for the pair, read on Organic Sleep's own product page on 29 Dec 2026, with the 100% natural latex fill, the 27 x 15 x 5 in size and the cotton cover printed there. The maker publishes no buyer rating: its review block reads \"Honest reviews, coming soon\", checked on the rendered page on 29 Dec 2026. Re-opened on Organic Sleep's own store on 29 Dec 2026: still Rs 2,449.",
-       "what": "A moulded natural latex pillow from Organic Sleep, 27 by 15 by 5 inches, medium soft, with a cotton cover, at Rs 2,449.",
-       "does": "Latex is the fill that does not sag: it is moulded as one piece with pinholes through it, so it springs back to the same height every night instead of packing down at the head like fibre or softening like memory foam. The pincore holes are channels rather than decoration - they let the heat out, which is the reason a latex pillow sleeps cooler than a foam one. At 5 inches it is a medium loft, which suits a back sleeper and a side sleeper who does not want their head propped high.",
-       "beat": "Where it loses: it is heavy and it is firm for anyone used to a soft pillow, and the pincore surface is not something you can fluff into shape - a latex pillow is what it is from the first night. At Rs 2,449 for one it costs about five times a fibre pillow, and the maker does not state the latex density, which is the number that separates a good moulding from a cheap one. What no spec sheet settles, and the maker's page cannot tell you either: how the loft holds after a year of nights and whether the cover survives the tenth wash.",
-       "checked": "2026-12-29",
-       "ratingsNote": "the maker's store prints no rating for this pillow; its review block reads \"Honest reviews, coming soon\", read 29 Dec 2026",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Latex springs back to the same height every night instead of flattening.",
-       "bar": "2026-12-30"
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "Nothing cleared the bar",
+     "empty": "The card that stood here was Organic Sleep's natural latex pincore pillow, and it came down on 30 Dec 2026: the Flipkart listing shows 3.9 from 26 ratings. The maker's side was never the problem - the page carries eco-INSTITUT certification plus ISO 9001, BIS-ISI and TUV Rheinland - but a pillow the buyers score 3.9 is not the best in its branch whatever its certificates say. What would open it: a latex pillow that clears 4.0 on real volume and still names its latex certification."
     },
     {
      "slug": "down-and-feather",
@@ -608,7 +556,8 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Fills the gap between head and mattress, so the neck is supported along its length.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "ratingsNote": "no marketplace aggregate found: the only Flipkart listing for this maker's latex pillows is the pincore one, and the maker sells direct with no count shown"
       },
       {
        "images": [
