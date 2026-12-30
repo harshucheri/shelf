@@ -753,44 +753,39 @@
        ],
        "specs": [
         {
-         "k": "Variant",
-         "v": "Pro, with 8 nozzle tips, at Rs 4,499; the Lite with 2 nozzle tips is Rs 3,949. Same unit, same 450 ml tank, same modes and pressures - the only difference is six more tips for Rs 550"
-        },
-        {
          "k": "Tank",
          "v": "450 ml"
+        },
+        {
+         "k": "Pressure",
+         "v": "5 speed settings, 30 to 90"
         },
         {
          "k": "Modes",
          "v": "2 (Clean and Pulse)"
         },
         {
-         "k": "Pressure",
-         "v": "5 settings"
-        },
-        {
          "k": "Jet",
-         "v": "6 mm ultra-fine spray, 360 degree rotary nozzle"
+         "v": "0.6 mm ultra-fine spray, 360 degree rotary nozzle"
         },
         {
          "k": "In the box",
-         "v": "Unit, 8 nozzle tips, carry pouch"
+         "v": "Unit and 2 nozzle tips"
         }
        ],
        "brand": "Oracura",
-       "name": "FamilyCare OC450 Pro water flosser, 450 ml, with eight nozzle tips",
-       "price": 4499,
-       "store": "oracura.in",
-       "url": "https://www.oracura.in/products/oc450-lite-countertop-smart-water-flosser",
+       "name": "OC450 Lite countertop water flosser, 450 ml, with two nozzle tips",
+       "price": 3660,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/oracura-oc450-lite-smart-countertop-450ml-watertank-rechargeable-white-water-flosser/p/itmfbf63afe67a51",
        "image": "photos/p3/flosser-oracura-oc450.jpg",
-       "proof": "Rs 4,499 for the Pro with eight nozzle tips on Oracura's own store, read 29 Dec 2026, against Rs 3,949 for the Lite with two. Oracura's record carries both as variants of one product, OC450LITE and OC450PRO, on the same 450 ml body with the same 2 modes, 5 pressure settings and 0.6 mm jet, so the only difference is six extra tips for Rs 550 and the Pro is the card. The card carried Rs 4,499 while describing the two-tip box before this audit; it now describes the eight-tip box it prices.",
-       "checked": "2026-12-29",
-       "evidenceNote": "The second card in the branch, carded so a reader can see the actual trade: tank size against pressure control. Both come from the maker's own store and neither claims a rating.",
-       "rating": 4.3,
-       "ratings": 458,
-       "countLabel": "reviews",
+       "proof": "Rs 3,660 on the Flipkart listing that carries 4.1 from 32 ratings, read 30 Dec 2026, against an MRP of Rs 4,350. The listing prints 450 ml capacity, 5 speed settings with a 30 to 90 range and two nozzle tips in the box. This card named the eight-tip Pro box at Rs 4,499 on Oracura's own store, whose page prints that price for a variant that is sold out in both colours, so the price was not a price; the Pro's own Flipkart listings carry 3.6 from 9 and 3.3 from 4, too few to weigh. The Lite is the same 450 ml unit with the same 2 modes, 5 pressures and 0.6 mm jet, and it is the variant with a live price and a real crowd.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Read on the Flipkart listing that carries both the price and the count, 30 Dec 2026. The eight-tip Pro box is the better-equipped variant and is recorded in audit.md as the one to card if it comes back in stock with a crowd behind it.",
+       "rating": 4.1,
+       "ratings": 32,
        "bar": "2026-12-30",
-       "distinct": "2 (Clean and Pulse)"
+       "distinct": "450 ml tank"
       },
       {
        "images": [
@@ -819,15 +814,16 @@
         }
        ],
        "brand": "Oracura",
-       "name": "Optimal Care OC200 water flosser, 200 ml",
+       "name": "Optimal Care OC200 water flosser, 200 ml, with two nozzle tips",
        "price": 2299,
        "store": "oracura.in",
-       "url": "https://www.oracura.in/products/oracura-optimal-care-water-flosser-oc200",
+       "url": "https://oracura.in/products/oracura-optimal-care-water-flosser-oc200w",
        "image": "photos/p3/flosser-oracura-oc200.jpg",
-       "proof": "Rs 2,299 read on Oracura's own store for model OC200 on 29 Dec 2026; the 200 ml tank, the 4 modes, the 8 adjustable pressure settings, the 360 degree rotary nozzle, the two tips and the USB charging are printed in that product's own description on the same store. No rating is claimed - the brand store publishes none",
-       "checked": "2026-12-29",
-       "evidenceNote": "This branch was held because the listing under its old card had changed hands and now sold a different flosser. It is carded again from the maker's own store, which prints the tank, the modes and the pressure settings - the three facts the gate asks for - and publishes no rating, so none is claimed.",
-       "distinct": "4 (Clean, Shoot, Pulse, Custom)"
+       "proof": "Rs 2,299 for the two-tip Lite box, read on Oracura's own page for the OC200 on 30 Dec 2026, which prints the 200 ml tank, the 4 modes, the 8 adjustable pressure settings, the 360 degree rotary nozzle and the two tips in that product's own description. The eight-tip Pro box on the same page is Rs 2,999. The card's old URL returned 404; this is the page the maker sells the model from. No rating is claimed: the page's 1,538 reviews are shared across the variants.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Carded from the maker's own store, which prints the tank, the modes and the pressure settings, and publishes one review count across the variants, so no count is claimed for this one.",
+       "distinct": "4 (Clean, Shoot, Pulse, Custom)",
+       "ratingsNote": "no count claimed: the maker's page shows 4.2 from 1,538 reviews shared across the OC200 variants, and Flipkart's 4.3 from 207 is the eight-tip Pro listing, read 30 Dec 2026"
       }
      ]
     }

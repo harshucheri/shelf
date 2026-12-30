@@ -5431,3 +5431,22 @@ Harsh, 30 Dec 2026: "don't write reason just list product when it's time". The r
 - **branch emptyHead** — Read, but no Indian price
 - **branch empty** — Read on 30 Dec 2026. Osprey's Farpoint 40 is the right object for this branch - 40 litres, 1.48 kg, a printed load range of 7-16 kg, bluepass-certified recycled 210D and 420D nylon - and it cannot be carded for one reason: no Indian retailer has it in stock at a buyable price. adventurepoint.in lists it at Rs 12,600 and addventureindia.com at Rs 17,900, both out of stock the same day, and Flipkart carries no Farpoint 40 at all. A price on an out-of-stock listing is not a price. What would open it is any Indian listing in stock, or Amazon.in readable for a score, which the browser refuses.
 
+
+## Personal care, re-audit: the OC450 read at source (30 Dec 2026)
+
+**The card that named a variant and printed another one's numbers.** It read "Oracura FamilyCare OC450 Pro, 450 ml, eight nozzle tips, Rs 4,499, 4.3 from 458 reviews" and linked Oracura's OC450 page, which prices both variants on one page and carries one review count across them. Every number was real and read off a rendered page; the model the numbers belonged to was not the model the card named.
+
+**What the rendered pages say, read 30 Dec 2026:**
+
+- Oracura's own page: Lite (2 tips) Rs 3,949, Pro (8 tips) Rs 4,499, one page, one shared count of 4.3 from 458 reviews. **Both colours are sold out** - the colour options read "Sold out" with a Notify Me button. A price on an out-of-stock page is not a price, so the maker's store cannot carry the card.
+- Flipkart, Pro, black: 3.6 from 9 ratings, Rs 4,394, "1 left".
+- Flipkart, Pro, white: 3.3 from 4 ratings, Rs 4,404.
+- Flipkart, Lite, white: 4.1 from 32 ratings, Rs 3,660, MRP Rs 4,350, live. Box: "1N Water Flosser Main Unit, 2 Nozzle Tips". Specs printed: 450 ml capacity, 5 speed settings, 30 to 90 range.
+- Amazon B01GBBUY2K could not be read: Amazon is unavailable in Instinct at the moment, so the Pro has no Amazon figure either way.
+- Moglix lists the Pro (OC450PRO-W) but its page prices sat among sponsored tiles and no rating was printed.
+
+**The call.** The Pro box is the better-equipped variant - the same machine with six more tips for Rs 550 - and it is the one a household would want. It cannot carry the card: sold out at the maker, and its only live listings are 9 ratings at 3.6 and 4 at 3.3, samples too small to weigh and below the 4.0 floor. The Lite is the same 450 ml unit, the same 2 modes, 5 pressures and 0.6 mm jet, and it has a live price and a real crowd. So the card is now the Lite, priced and rated on the one listing that carries both: Rs 3,660, 4.1 from 32, Flipkart, 30 Dec 2026. If the Pro comes back in stock with a crowd behind it, it is the variant to card and this note is the reason.
+
+**The second card in the branch was pointing at a 404.** Oracura's OC200 page at /products/oracura-optimal-care-water-flosser-oc200 returns 404 - the maker moved it. The live page is /products/oracura-optimal-care-water-flosser-oc200w, which prints Lite (2 tips) Rs 2,299 and Pro (8 tips) Rs 2,999, with 4.2 from 1,538 reviews shared across the variants. The card is repointed and now names the two-tip box its price belongs to. No count is claimed: the page's count spans the variants, and Flipkart's 4.3 from 207 sits on the eight-tip Pro listing, not this one.
+
+**Open, for the next pass.** 114 of the 308 cards carry no count on the face - 104 with no count at all and 10 with fewer than twenty - because the renderer suppresses a count under twenty and prints nothing when there is none. The no-crowd rule says the face states the absence and names the crowd-rated alternative. That is a face change across 114 cards and it needs its own decision before it is built.
