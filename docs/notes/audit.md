@@ -1807,3 +1807,9 @@ Every card in this batch rests on a printed INCI read on 30 Dec 2026, not on a m
 **oil-free-moisturiser - pulled, branch closed.** The card was the Minimalist Vitamin B5 10% gel, 30 g at Rs 349 on Nykaa, 4.3 from 79,339 ratings. Nothing was wrong with the product: it is written for oily and combination skin, and this face is dry with recurring pimples, so an oil-free gel is the wrong step. Same failure as the smart-bulb branch - a gate describing the wrong customer produces the wrong card. Pull reason recorded here as the wrong customer, not as a gate failure. What would open it is a gel that prints a barrier lipid alongside its humectant, unscented, at a stated price per 100 g.
 
 **Not carded:** serums and sunscreen. The research lane has not reported them yet.
+
+## Pull: pest control / neem oil, 30 Dec 2026
+
+**Pulled: Katyayani Dr Neem Oil 1500 PPM, Rs 761.** Two things on the page were not what they looked like. The 4.8 rating had zero reviews behind it, which is a placeholder rather than a crowd, and the Rs 761 sat under a struck-through Rs 1,216 on the maker's own store, which is a fake-discount pattern rather than a price. The card was honest that it had no marketplace aggregate, but it should not have gone up on a brand page with no reviews and a discount badge. The branch is closed until a neem concentrate turns up that prints its azadirachtin strength and carries a real review count on a marketplace listing, priced against what the same strength costs elsewhere.
+
+**Two rules from it, for every category.** A rating with no review count behind it is not a rating: if the only number is a placeholder on the maker's own page, the card has no crowd and the branch says so instead. And a struck-through list price on the maker's own store is not evidence of value: judge the price against what the same thing costs elsewhere, or say nothing about the price.

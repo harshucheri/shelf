@@ -276,52 +276,10 @@
      "slug": "neem-based",
      "name": "Neem-based",
      "gate": "The azadirachtin percentage printed with the carrier and the dose, not neem oil with no number.",
-     "picks": [
-      {
-       "brand": "Katyayani",
-       "name": "Dr Neem Oil 1500 PPM",
-       "price": 761,
-       "store": "Katyayani",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "No marketplace aggregate found for this exact 1500 PPM pack on the day of the read, so the card carries no buyer score rather than a figure from a different pack. The label's own figure is the evidence.",
-       "url": "https://www.katyayaniorganics.com/product/katyayani-katyayan-dr-neem-1500-neem-oil-insecticide",
-       "image": "photos/p23/pest-katyayani-neem-1.jpg",
-       "images": [
-        "photos/p23/pest-katyayani-neem-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Active",
-         "v": "azadirachtin 1500 ppm, which is 0.15 per cent, in a neem oil carrier"
-        },
-        {
-         "k": "Dose",
-         "v": "5 to 7 ml per litre of water as a foliar spray, printed on the label"
-        },
-        {
-         "k": "How it acts",
-         "v": "antifeedant, stomach poison, insect growth regulator and ovicide"
-        },
-        {
-         "k": "Packs",
-         "v": "1, 3, 5 and 10 litres"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 761 for the litre pack, down from Rs 1,216"
-        }
-       ],
-       "proof": "Rs 761 for the litre pack, down from Rs 1,216, read on Katyayani's own store on 30 Dec 2026. The label figures are the maker's own from the same page: azadirachtin 1500 ppm (0.15 per cent) in neem oil, a dose of 5 to 7 ml per litre as a foliar spray, packs from 1 to 10 litres. No marketplace listing for this exact pack was found with a rating on the day, so the card carries no aggregate and says so.",
-       "what": "A neem oil that prints its azadirachtin figure and its dose, which is what makes it a pesticide rather than a bottle of oil.",
-       "does": "It controls aphids, whiteflies, thrips and larval pests on contact and as a stomach poison, and the printed dose means you can mix it without guessing. Neem is slow: it works on feeding and on growth rather than knocking insects down, so a heavy infestation needs repeat sprays rather than one.",
-       "beat": "Neem oil in this market is sold as a bottle with a leaf on it. The gate here is the azadirachtin figure and the dose, because without the percentage a buyer cannot tell 300 ppm from 1500 ppm and the two behave differently - and this is the product that prints both, on the label and on the page. It is not an instant knock-down and not a substitute for removing a badly infested plant; it is the one with the number on it.",
-       "checked": "2026-12-30",
-       "evidenceNote": "Maker's own product page and label (katyayaniorganics.com) read 30 Dec 2026 for the azadirachtin figure, the dose, the modes of action and pack sizes. The label photograph on the card corroborates the 1500 figure. No marketplace aggregate for this pack was found, stated on the card.",
-       "why": "Azadirachtin 1500 ppm printed on the label, with a dose of 5 to 7 ml a litre.",
-       "bar": "2026-12-30"
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "No product clears the bar",
+     "empty": "Read on 30 Dec 2026. The card that stood here was Katyayani Dr Neem Oil 1500 PPM at Rs 761, down from a struck-through Rs 1,216, on the maker's own store. It carried a 4.8 rating with zero reviews behind it and no marketplace listing with a crowd, so it had neither a verified rating nor a verified price. Both of those are placeholders, not evidence. What would open this is a neem concentrate that prints its azadirachtin strength and carries a real review count on a marketplace listing, priced against what the same strength costs elsewhere."
     }
    ],
    "blurb": "What you spray or hang, by the active ingredient and its strength, because a pest does not care what the bottle is called."
