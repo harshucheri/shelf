@@ -5527,3 +5527,16 @@ The maker's hold-time claims stay in the specs where they belong, labelled as cl
 - **SoulTree's Licorice shampoo** has no marketplace count I could read today and no Flipkart listing surfaced for it; the card stays on the maker's store at Rs 1,400 with its printed surfactant system as the evidence.
 - **Nizral 2% ketoconazole** is a pharmacy line: a Flipkart search returns no listing for it, and Apollo Pharmacy, which carries the price, prints no count. No crowd-rated alternative exists in this branch, and the card says nothing about one.
 - **Fragrance**: the Amouage and Bombay Perfumery cards are maker-house bottles with no marketplace aggregate, and NEESH's discovery set carries 4.7 from 115 on the house's own store. No crowd-rated alternative exists for either branch, and the shelf is frozen against adding one.
+
+## Skincare and body-and-bath: six more distinct specs rewritten (31 Dec 2026)
+
+Same defect class as the hair cards - a distinct that was a size, a format, or a sentence fragment rather than a printed spec of the product. Each is now the fact that separates it from the other pick in its branch, taken from the spec list already on the card and its source:
+
+- **Minimalist 2% Salicylic Acid serum**: was "Dropper serum", now "Salicylic acid 2%".
+- **Plum 15% Vitamin C serum**: was "10 ml and 30 ml", now "15% vitamin C".
+- **Minimalist 10% Niacinamide serum**: was "10 ml, 30 ml, 60 ml", now "10% niacinamide with zinc".
+- **Minimalist Alpha Arbutin serum**: was "Dropper serum", now "Alpha arbutin 2%".
+- **CeraVe PM moisturiser**: was "Fourth in the list", which named no list; now "Niacinamide fourth in the printed ingredient list".
+- **i-feel intimate wash**: was "3.5, printed in the product's own name", a number with no noun; now "pH 3.5, printed on the pack".
+
+The body-lotion branches were left alone, as the standing instruction says: they belong to the separate deep-research task until it reports.
