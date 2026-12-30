@@ -1713,3 +1713,13 @@ Main asked that an empty garden branch say what it would take to fill it and whi
 ## The 24 short notes finished as decisions, 30 Dec 2026
 
 Main's evening instruction: every empty branch ends with the same full reason as the other 155. Twenty-four had a short note; all 24 now carry what sells, which gate fact is missing, and what would open the branch. None of them invented a read: where nothing had been read, the note says "nothing has been read for this branch yet" and names the fact a maker would have to print. Where a near-miss exists it is named - Taparia's SL 1012 at 4.1 from 436 in spirit levels, ARTMENT's arched mirror at 4.5 from 997, Wipro's Garnet strip printing 2,250 lumens and 60 LED/m at Rs 451 against Philips' WiZ strip which prints no lumens per metre.
+
+## Carded: lighting-and-decor / mirrors / full-length, ARTMENT Vista, 30 Dec 2026
+
+**ARTMENT Vista floor mirror, 160 x 50 cm, Rs 5,599, 4.4 from 70 on Flipkart.** Aluminium alloy frame with an MDF backing, powder-coated; wall-mounted or leaning with the hardware in the box. 70 is the whole count on this variant, so the score is on the face. Glass thickness is printed by neither the maker nor Flipkart, and the distortion-free and shatter-resistant lines are the maker's claims, labelled as claims on the card.
+
+## Read but not carded: smart bulbs, two reads, 30 Dec 2026
+
+**Philips WiZ 9 W smart bulb.** Philips' own India page prints 9 W, low dimming, the WiZ app and an MRP of Rs 1,999 - and no lumens, no colour temperature and no protocol beyond the word Wi-Fi in the title. The smart-bulbs gate asks for lumens, colour temperature, the protocol and a local control path, so it fails on three of four.
+**Wipro Garnet 9 W B22 RGB smart bulb, NS9400.** The Moglix listing prints 16 million colours and voice assistants, no lumens, and is out of stock. Fails the same gate.
+That is the pattern in this group: the Indian listings sell smart lighting on colour counts rather than on lumens, which is the one figure that says how much light comes out.

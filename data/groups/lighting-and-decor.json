@@ -324,9 +324,56 @@
      "slug": "full-length",
      "name": "Full length",
      "gate": "Height and width in centimetres, the mounting type, and glass that does not distort at the edge.",
-     "empty": "Read on 30 Dec 2026. The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349 and nothing else in the branch is close - which is a good product with a sample just under a thousand. The gate asks for height and width in centimetres, the mounting type and glass that does not distort. What would open this is the same mirror with its dimensions and glass spec printed, or a second full-length mirror from a furniture brand that prints them, so the branch can compare rather than present one.",
-     "emptyHead": "No product clears the bar",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "ARTMENT",
+       "name": "Vista floor mirror, 160 x 50 cm",
+       "price": 5599,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 70,
+       "ratingsNote": "4.4 from 70 ratings on Flipkart, read 30 Dec 2026 - the whole count on this variant, so the figure stays on the face",
+       "url": "https://www.flipkart.com/artment-vista-arched-floor-black-frame-160-x-50-cm-decorative-mirror/p/itme0f15928789d1",
+       "image": "photos/p23/mirror-artment-vista-1.jpg",
+       "images": [
+        "photos/p23/mirror-artment-vista-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "160 cm tall by 50 cm wide, in a black arched frame"
+        },
+        {
+         "k": "Frame",
+         "v": "aluminium alloy with an MDF backing, powder-coated and described by the maker as rust-resistant"
+        },
+        {
+         "k": "Mounting",
+         "v": "wall-mounted or leaning; the maker states the hardware for wall mounting is in the box"
+        },
+        {
+         "k": "Glass",
+         "v": "described by the maker as shatter-resistant and distortion-free; no glass thickness is printed"
+        },
+        {
+         "k": "Sizes",
+         "v": "150 x 40, 155 x 45 and 160 x 50 cm, square or arched"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 5,599 on Flipkart for the 160 x 50 arched; the maker's own store lists the square 160 x 50 in stock at Rs 7,499"
+        }
+       ],
+       "proof": "Rs 5,599 on Flipkart, read 30 Dec 2026, with 4.4 from 70 ratings. The construction is ARTMENT's own from its product page read the same day: an aluminium alloy frame with an MDF backing and a powder-coated finish, wall-mounted or leaning with the mounting hardware included, and glass the maker describes as shatter-resistant and distortion-free. No glass thickness is printed by either source, which the card states.",
+       "what": "A 160 x 50 cm floor mirror with an aluminium frame and hardware for both leaning and wall mounting.",
+       "does": "It gives a full-length reflection in 50 cm of width, which fits a bedroom wall without a wardrobe's worth of space, and it can lean or be hung - the maker ships the wall hardware rather than selling it separately. The frame is aluminium rather than the painted MDF most mirrors at this price use, so the edge does not swell in a bathroom-adjacent room. What is not printed is the glass thickness.",
+       "beat": "Full-length mirrors in this branch are sold by the photograph, and the two facts that decide one - the mounting and the frame material - are usually missing. This prints both, with the hardware in the box, at a price that is not the cheapest sheet of acrylic on the market. It is carded on a thin sample: 70 ratings is the whole count on this variant, so the score is on the face rather than presented as a crowd. The maker's own copy claims distortion-free glass, and the card says that is a claim, not a measurement.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (theartment.com) read 30 Dec 2026 for the frame material, backing, mounting and hardware; the price and rating are Flipkart's, read live the same day. The distortion-free and shatter-resistant lines are the maker's claims and are labelled as such. Glass thickness is printed by neither source.",
+       "why": "160 x 50 cm, aluminium frame, and hardware for both leaning and wall mounting.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "bathroom",
