@@ -1517,3 +1517,21 @@ Archived before the card went on, per the branch-note rule.
 **Card as it stood:** Rishta Fresh & Tasty Specialty Idli Dosa Batter, 1 kg, Rs 74.1 on bigbasket.com; why: "Named unpolished dal, a stone grind and eleven printed days. No extender, no preservative."
 
 **What would open the branch:** a packaged batter that clears 4.0 on real volume and still prints stone-ground, no preservative and a keeping time in days - or the honest conclusion that no pouch beats a fresh batter from a local shop, which is where the full survey may land.
+
+## Pulled: tools-and-hardware.json / safety-gear, Karam PN 581(T) Safety Helmet, 30 Dec 2026
+
+**Which check failed.** Karam PN 581(T) safety helmet shows 3.7 from 784 ratings on the listing that carries it - under the 4.0 floor with real volume.
+
+Card as it stood: PN 581(T) Safety Helmet, Rs 511 at Karam Online; why: "Certified for a site, not a road: IS 2925 and EN 397, with a ratchet that holds."
+
+## Pulled: tools-and-hardware.json / safety-gear, Karam Frontier FT161 Chemical Splash Goggles, 30 Dec 2026
+
+**Which check failed.** Karam PN 581(T) safety helmet shows 3.7 from 784 ratings on the listing that carries it - under the 4.0 floor with real volume.
+
+Card as it stood: Frontier FT161 Chemical Splash Goggles, Rs 739 at Karam Online; why: "Sealed against a chemical splash, with an optical-grade lens that does not distort."
+
+## Pulled: kitchen.json / storage-and-bottles, Borosil Colors Kube Blue Round Klip n Store set, 3 x 400 ml, 30 Dec 2026
+
+**Which check failed.** The Borosil Klip n Store container shows 3.9 from 51 ratings on the listing that carries it - under the 4.0 floor, and on a count small enough that the low score is not noise either.
+
+Card as it stood: Colors Kube Blue Round Klip n Store set, 3 x 400 ml, Rs 1136 at Borosil; why: "Takes microwave, fridge and dishwasher without clouding or holding a smell."
