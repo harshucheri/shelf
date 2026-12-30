@@ -5617,3 +5617,17 @@ MY ARMOR was rejected by main and the reasoning is now a rule in shelf-rules.md:
 **Distincts that named a use or a category, now naming the product:** the coconut oil's "Cooking, skin, hair" is now "Extra virgin coconut oil"; Saffola's "Blended refined oil" is now "Rice bran and soyabean blend"; the chia's "Soaked, in curd or water" is now "Raw, whole chia seeds"; the almonds' "Resealable pouch" is now "Californian almonds, 1 kg"; the pistachios' "Roasted and salted" is now "Jumbo size, roasted and salted".
 
 **Crowd question for this group, recorded:** the coffee branch's whole-bean picks are maker-store cards - Blue Tokai at 4.5 from 67, Devan's and Subko with no count at all - and the extra-virgin olive oil card is Jaypore's own store with no count. No crowd-rated alternative could be read for either: the coffee brands that do carry marketplace counts sell on Amazon, which is unreadable to this account. That branch stays as it is until Amazon is readable or a Flipkart listing for the same beans surfaces.
+
+## Standing constraint: branches whose only crowd is Amazon (31 Dec 2026)
+
+Amazon is unreadable to this account, so any branch whose crowd-rated option lives only there cannot be carded. Kept as a list so it can be acted on rather than rediscovered: either another marketplace carries the same products with counts, or the branch stays thin and Harsh is told which source is closed to us.
+
+- **Coffee, whole bean and ground** - Blue Tokai at 4.5 from 67 on its own store, Devan's and Subko with no count at all, Third Wave with none, Araku at 4.0 from 231. The brands with marketplace counts sell on Amazon.
+- **Extra-virgin olive oil** - Jaypore sells direct with no count; the olive oils with counts are Amazon listings.
+- **Decaf coffee** - Sleepy Owl's decaf card already prices an Amazon listing; it cannot be re-verified and counts as skipped.
+
+Rule that follows from it, same as the cervical pillow: **a maker's own page is not a crowd.** A branch whose only alternative is a maker-store product with no count stays unfilled and goes on this list.
+
+## The price and count sweep needs a schedule (31 Dec 2026)
+
+Two stale prices and six count drifts in one pass is too many to be an occasional tidy. Proposed interval: **every three days for the full set of marketplace-carded cards**, which is about eight cards a day at the current count of roughly twenty-five. Prices move faster than counts, and a stale price is the single thing that makes a reader distrust the page, so three days is the outside limit for a best-buy guide; anything longer and the shelf is quoting history.

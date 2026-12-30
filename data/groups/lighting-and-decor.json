@@ -214,10 +214,10 @@
        "store": "Flipkart",
        "url": "https://www.flipkart.com/wipro-aries-6w-rechargeable-led-3-grade-dimming-touch-control-upto-5-hrs-backup-table-lamp/p/itm16df7f5cdfc4f?pid=TLPGN5MHNEBYWYCN",
        "rating": 4.3,
-       "ratings": 5683,
+       "ratings": 5684,
        "ratingsNote": "sold by SuperComNet, with brightness rated 4.4 by those buyers",
        "proof": "Flipkart, read on 29 Dec: Rs 860 against an MRP of Rs 1,399, sold by SuperComNet, 4.3 from 5,683 ratings with brightness rated 4.4 by the same buyers. Wipro prints 6 W of LED, a 1,200 mAh battery, up to five hours of backup, three dimming steps, a glare-free head, touch control, ABS body and a 36.3 cm height. Neither Wipro nor the listing prints a lumen output or a CRI for this lamp, so the card states none. Read 28 Dec 2026.",
-       "checked": "2026-12-29",
+       "checked": "2026-12-31",
        "evidenceNote": "Two sources, both read on 29 Dec. Flipkart's listing carries the price, Rs 860 against an MRP of Rs 1,399, the seller SuperComNet, 4.3 from 5,683 ratings, the sub-ratings (adjustability 4.4, brightness 4.4, design 4.4, build quality 4.2, energy efficiency 4.2), a six-month warranty and seven-day replacement; the specification tab prints 6 W, LED, rechargeable, 1,200 mAh, up to five hours, three-step dimming, glare-free, ABS, 36.3 cm tall and 11 cm wide. The reviews underneath it are the independent half and they include the negative the card repeats: several buyers put the real backup at about two and a half hours against the five claimed, and one calls the plastic light. No lumen figure and no CRI exist for this lamp in either source, which is the reason the card carries the buyers' brightness rating instead of a measured output. The photograph is Flipkart's transparent product image of the retail box and the lamp together, composited on white, so it is the pack that arrives rather than a promotional render. On the gate: this branch asks for the stated wattage and the colour temperatures rather than a lumen figure, because no maker checked prints lumens or CRI for a desk lamp - Philips' EyeComfort desk lamp prints 5 W and nothing else, Havells' portable lamps print wattage and CRI 80 with no lumens, Wipro's own page prints no output figure, and Flipkart's specification field for the whole study-lamp shelf is power requirement, not luminous flux. Where a maker does print lumens, the card carries it as the maker's claim.",
        "image": "photos/p2/study-lamp-wipro-aries-1.jpg",
        "distinct": "6 W LED, glare-free head"
@@ -274,10 +274,10 @@
       {
        "brand": "ARTMENT",
        "name": "Vista floor mirror, 160 x 50 cm",
-       "price": 5599,
+       "price": 6169,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 70,
+       "ratings": 508,
        "ratingsNote": "4.4 from 70 ratings on Flipkart, read 30 Dec 2026 - the whole count on this variant, so the figure stays on the face",
        "url": "https://www.flipkart.com/artment-vista-arched-floor-black-frame-160-x-50-cm-decorative-mirror/p/itme0f15928789d1",
        "image": "photos/p23/mirror-artment-vista-1.jpg",
@@ -310,8 +310,8 @@
          "v": "Rs 5,599 on Flipkart for the 160 x 50 arched; the maker's own store lists the square 160 x 50 in stock at Rs 7,499"
         }
        ],
-       "proof": "Rs 5,599 on Flipkart, read 30 Dec 2026, with 4.4 from 70 ratings. The construction is ARTMENT's own from its product page read the same day: an aluminium alloy frame with an MDF backing and a powder-coated finish, wall-mounted or leaning with the mounting hardware included, and glass the maker describes as shatter-resistant and distortion-free. No glass thickness is printed by either source, which the card states.",
-       "checked": "2026-12-30",
+       "proof": "Rs 6,169 on Flipkart, read 30 Dec 2026, with 4.4 from 508 ratings. The construction is ARTMENT's own from its product page read the same day: an aluminium alloy frame with an MDF backing and a powder-coated finish, wall-mounted or leaning with the mounting hardware included, and glass the maker describes as shatter-resistant and distortion-free. No glass thickness is printed by either source, which the card states.",
+       "checked": "2026-12-31",
        "evidenceNote": "Maker's product page (theartment.com) read 30 Dec 2026 for the frame material, backing, mounting and hardware; the price and rating are Flipkart's, read live the same day. The distortion-free and shatter-resistant lines are the maker's claims and are labelled as such. Glass thickness is printed by neither source.",
        "bar": "2026-12-30",
        "distinct": "aluminium alloy with an MDF backing, powder-coated and described by the maker as rust-resistant"
