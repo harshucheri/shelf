@@ -1506,7 +1506,7 @@
        "proof": "Rs 1,400 for 250 ml on soultree.in, read 29 Dec 2026, with the full ingredient list printed in the store's own product record: aqua, decyl glucoside, glycerine, coco glucoside, lauryl glucoside, erythritol, sodium PCA, glycerol mono oleate, betaine, caprylyl/capryl glucoside, then the herbal infusions, and parfum further down. No sulphate in the list. This is a composition claim, so the printed list settles it; no dermatologist assessment of this product was found, and the card claims none. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): the glucosides sit at positions two, four and five, so they are the primary cleansers and the mildness is concentration-backed rather than a token; the maker prints no pH, so the paper's 5.5 ceiling cannot be shown to be met.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Parfum, listed after the herbal extracts"
+       "distinct": "Glucoside and glutamate surfactants, no sulphate"
       }
      ]
     },
@@ -1723,7 +1723,7 @@
        ],
        "proof": "4.2 from 54,023 ratings on the Flipkart listing that carries the Rs 230 price. Read 28 Dec 2026.",
        "checked": "2026-12-28",
-       "distinct": "Parabens and sulphates, per the listing"
+       "distinct": "Argan oil, paraben and sulphate free"
       }
      ]
     },
@@ -1857,7 +1857,7 @@
        "proof": "Rs 499 for 100 ml read on Arata's own store on 29 Dec 2026; the tube itself prints medium hold up to 48 hours, 92% moisture lock, 24-hour softness, natural finish and humidity resistance, and the maker's page names the Luviquat Supreme polymer system. No rating is claimed - the brand store publishes none. Re-opened on Arata's own store on 29 Dec 2026: still Rs 499, the only variant on its record.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Medium, up to 48 hours by the maker's claim"
+       "distinct": "Luviquat Supreme polymers, niacinamide and panthenol"
       },
       {
        "brand": "Arata",
@@ -1894,7 +1894,7 @@
        "proof": "Rs 449 for 100 ml read on Arata's own store on 29 Dec 2026; the tube prints strong hold up to 72 hours, 24-hour humidity resistance, 24-hour wet look and a glossy zero-crunch finish. No rating is claimed - the brand store publishes none. Re-opened on Arata's own store on 29 Dec 2026: still Rs 449, the only variant on its record.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Strong, up to 72 hours by the maker's claim"
+       "distinct": "Luviquat Supreme with flaxseed extract"
       }
      ]
     },
@@ -1976,7 +1976,7 @@
        ],
        "proof": "4.4 from 1,855 ratings on the Flipkart listing that carries the Rs 949 price, against an MRP of Rs 2,090. Read 29 Dec 2026.",
        "checked": "2026-12-29",
-       "distinct": "Yes, hinge folds the handle into the body"
+       "distinct": "Folds at the hinge, 1400 W"
       }
      ]
     }
@@ -2822,7 +2822,7 @@
         }
        ],
        "bar": "2026-12-30",
-       "distinct": "Jacques Chabert (Chanel, Naarden Quest/Givaudan, Firmenich)"
+       "distinct": "Eau de parfum, elemi and bergamot over vetiver and oakmoss"
       }
      ]
     }

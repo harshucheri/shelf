@@ -5507,3 +5507,16 @@ Main's check: where a pick has no count, either the branch names a crowd-rated a
 **4300 interval, closed by removal.** Philips' own product page for the HX6807/24 prints no head-replacement interval - the page text carries no "month" or "replace" statement at all - so the spec came off the card rather than staying as an unattributed three months. That closes the last open item in the dental branch.
 
 **Still to fix in hair**, all the same defect class - a distinct that is not a printed spec of the product: Arata's two styling products ("Medium, up to 48 hours by the maker's claim" and "Strong, up to 72 hours"), Winston's dryer ("Yes, hinge folds the handle into the body"), Beardo's serum ("Parabens and sulphates, per the listing") and SoulTree's shampoo ("Parfum, listed after the herbal extracts"). Fragrance has one of the same: Bombay Perfumery's distinct is the perfumer's career, not a spec.
+
+## Hair and fragrance: six distinct specs rewritten (31 Dec 2026)
+
+Six cards carried a distinct that was not a printed spec of the product. Each is now the fact that actually separates the product from the other pick in its branch, taken from the spec list already on the card and its source:
+
+- **SoulTree Licorice shampoo**: was "Parfum, listed after the herbal extracts", now "Glucoside and glutamate surfactants, no sulphate" - the surfactant system is the thing worth knowing in a Rs 1,400 shampoo, and it is the fact the card's own spec list already carried.
+- **Beardo serum**: was "Parabens and sulphates, per the listing", which describes what is not in it and nothing about what is; now "Argan oil, paraben and sulphate free".
+- **Arata styling cream**: was "Medium, up to 48 hours by the maker's claim", now "Luviquat Supreme polymers, niacinamide and panthenol".
+- **Arata styling gel**: was "Strong, up to 72 hours by the maker's claim", now "Luviquat Supreme with flaxseed extract".
+- **Winston dryer**: was "Yes, hinge folds the handle into the body", a sentence fragment; now "Folds at the hinge, 1400 W".
+- **Bombay Perfumery Calicut**: was the perfumer's career (Chanel, Givaudan, Firmenich), which is a credential rather than a fact about the bottle; now "Eau de parfum, elemi and bergamot over vetiver and oakmoss".
+
+The maker's hold-time claims stay in the specs where they belong, labelled as claims, and no longer stand in for the product's identity.
