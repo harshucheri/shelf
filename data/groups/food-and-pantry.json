@@ -375,7 +375,7 @@
        "price": 1092,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 210683,
+       "ratings": 210741,
        "url": "https://www.flipkart.com/happilo-essentials-californian-popular-almonds/p/itm8844571a9deca?pid=NDFF4N9PUD7PYPZ7",
        "image": "photos/p2/almond-happilo-1.jpg",
        "images": [
@@ -396,9 +396,9 @@
         }
        ],
        "proof": "4.3 with 2,10,683 ratings on the Flipkart listing that carries the price, Rs 1,092 for 1 kg. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "distinct": "Resealable pouch"
+       "checked": "2026-12-31",
+       "ratingsNote": "4.3 from 2,10,741 ratings on the Flipkart listing, which pools its count across the pack sizes; the price is the listing's 1 kg option",
+       "distinct": "Californian almonds, 1 kg"
       }
      ]
     },
@@ -412,7 +412,7 @@
        "price": 1409,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 46828,
+       "ratings": 46830,
        "url": "https://www.flipkart.com/wonderland-foods-roasted-salted-jumbo-size-pistachios/p/itm31dfa26445cb4?pid=NDFFF2MFDFRWGP2P",
        "image": "photos/p2/pista-wonderland-1.jpg",
        "images": [
@@ -433,9 +433,9 @@
         }
        ],
        "proof": "4.2 with 46,828 ratings on the Flipkart listing that carries the price, Rs 1,409 for 500 g. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "distinct": "Roasted and salted"
+       "checked": "2026-12-31",
+       "ratingsNote": "4.2 from 46,830 ratings on the Flipkart listing, which pools its count across the pack sizes; the price is the listing's 500 g option",
+       "distinct": "Jumbo size, roasted and salted"
       }
      ]
     },
@@ -446,10 +446,10 @@
       {
        "brand": "Farmley",
        "name": "Premium Chia Seeds, 200 g",
-       "price": 139,
+       "price": 133,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 77234,
+       "ratings": 77252,
        "url": "https://www.flipkart.com/farmley-premium-chia-seeds/p/itmf9c08ba8e1b0f?pid=EDSFSYD2VAYXUFZH",
        "image": "photos/p2/chia-farmley-1.jpg",
        "images": [
@@ -474,10 +474,10 @@
         }
        ],
        "proof": "Rs 139 for the 200 g pack, read on the Flipkart page with the 200 g option selected on 29 Dec 2026, 4.4 from 77,234 ratings. The listing sets a minimum order quantity of two units, so a first order is Rs 278. The link used to open on the 400 g pack at Rs 290.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-31",
        "ratingsNote": "4.4 from 77,234 ratings on the Flipkart listing for the 200 g pack, read 29 Dec 2026.",
        "countLabel": "ratings",
-       "distinct": "Soaked, in curd or water"
+       "distinct": "Raw, whole chia seeds"
       }
      ]
     },
