@@ -5469,3 +5469,18 @@ Read while starting the dental pass. The card is "Oral-B iO9 electric toothbrush
 - **The specs argue.** "About Rs 1,904 a year in heads - roughly two-fifths of the Sonicare's running cost" is a comparison, which belongs in this file, not on the card.
 
 The card also sits on 9 ratings, which makes it the first no-crowd case in the dental pass: the branch must either name a crowd-rated alternative on the page or record here that none exists. This is the first item of the next run.
+
+## Dental pass, first branch: the iO9 fixed, the 4300 left open (31 Dec 2026)
+
+**iO9, fixed.** Four defects, all of them the card's own, none of them the price. The price stands: Rs 10,898 on the Flipkart listing against an MRP of Rs 16,499, 4.4 from 9 ratings, read 31 Dec 2026.
+
+- **The replacement interval is now sourced.** Oral-B's own brush-head page prints the dentist recommendation to replace heads every three months, so the card's spec and its proof no longer contradict each other. The old proof said the maker printed no interval; that was wrong.
+- **"Rated 9.6 from 197 ratings" is gone.** It named no page and 9.6 is not on a five-star scale. The heads price stays as a price (Rs 952 for two, about Rs 476 a head) and carries no rating.
+- **The distinct spec is now the brush**: "7 modes with a pressure sensor", both printed on the listing. It used to be the replacement head.
+- **The argument is off the card.** "Roughly two-fifths of the Sonicare's running cost" is a comparison, and it lives here instead.
+
+The count is 9, so the renderer keeps it in the disclosure rather than the face. Oral-B's own store prints 4.3 from 834 reviews for the same brush; that is the maker's figure, it is named, and it does not govern.
+
+**No crowd-rated alternative in this branch.** The other pick, the Sonicare ProtectiveClean 4300, has no count at all, and the only crowd-rated electric brush on the shelf is the Sonicare 2100 at 4.4 from 5,071 - on Amazon, which is unreadable to this account right now, so it could not be re-verified today. Recorded here as main asked: the branch names no crowd-rated alternative because there is none that can be read.
+
+**4300, open.** Its distinct is also a replacement head ("C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"), which is the same defect the iO9 had, and its card carries no count while the 1mg page it links prints 4.1 from 25 ratings. Its price re-read today at Rs 5,144 against an MRP of Rs 5,249.11. The printed brush spec - strokes a minute, intensity modes, pressure sensor - is not in the 1mg page text and needs the Philips India page, which is the next read in this branch.

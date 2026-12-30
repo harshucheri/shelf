@@ -196,12 +196,12 @@
       },
       {
        "brand": "Oral-B",
-       "name": "iO9 electric toothbrush",
+       "name": "iO Series 9 electric toothbrush, 7 modes",
        "price": 10898,
        "store": "Flipkart",
        "rating": 4.4,
        "ratings": 9,
-       "ratingsNote": "4.4 from 9 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
+       "ratingsNote": "4.4 from 9 ratings on the Flipkart listing, read 31 Dec 2026, a sample too small to weigh; Oral-B's own store prints 4.3 from 834 reviews for the same brush, which is the maker's figure and does not govern",
        "url": "https://www.flipkart.com/oral-b-io9-electric-toothbrush-7-modes-pressure-sensor-display-ai-personalization-toothbrush/p/itm8ea8413796904",
        "image": "photos/p2/electric-oralb-io9.jpg",
        "images": [
@@ -209,28 +209,32 @@
        ],
        "specs": [
         {
-         "k": "Frequency",
-         "v": "Not printed for the iO. Oral-B's own technical manual gives 8,800 oscillations per minute for its oscillating-rotating brushes as a line, not for this model"
+         "k": "Modes",
+         "v": "7, printed on the Flipkart listing"
+        },
+        {
+         "k": "Sensor and display",
+         "v": "Pressure sensor with a display and AI personalisation, printed on the listing"
+        },
+        {
+         "k": "Replacement",
+         "v": "Every three months: Oral-B's own brush-head page prints the dentist recommendation to replace heads every three months"
         },
         {
          "k": "Heads",
          "v": "iO Ultimate Clean, Rs 952 for a pack of two on Flipkart, about Rs 476 a head"
         },
         {
-         "k": "Replacement",
-         "v": "Every 3 months, the interval Oral-B states"
-        },
-        {
-         "k": "Cost to own",
-         "v": "About Rs 1,904 a year in heads - roughly two-fifths of the Sonicare's running cost"
+         "k": "Frequency",
+         "v": "Not printed for this model: Oral-B's technical manual gives 8,800 oscillations a minute for its oscillating-rotating line, not for the iO"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026. Rs 10,898 on the Flipkart listing that carries the price, read 29 Dec 2026, where it shows 4.4 from 9 ratings; Oral-B's own Indian site shows 4.9 from 894 reviews for the same brush. The maker prints no oscillation or pulsation frequency, on the product page or in the user manual - both describe the movement without a number. Heads are Rs 952 for two on Flipkart, rated 9.6 from 197 ratings, which is Rs 476 a head; Oral-B prints no replacement interval, so three months a head is dental advice rather than a maker figure.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Oral-B technical manual (power_technical_manual_english.pdf) states the oscillating-rotating line is optimised to 8,800 oscillations per minute; that is a line figure and the card marks it as one rather than attributing it to the iO.",
+       "proof": "Rs 10,898 on the Flipkart listing that carries 4.4 from 9 ratings, read 31 Dec 2026, against an MRP of Rs 16,499. The listing prints 7 modes, a pressure sensor, a display and AI personalisation. Oral-B's own brush-head page prints the dentist recommendation to replace heads every three months, which settles the interval the card used to assert without a source. The maker prints no oscillation or pulsation frequency for the iO; its technical manual gives 8,800 oscillations a minute for the oscillating-rotating line, which is a line figure and is marked as one. Heads are Rs 952 for two on Flipkart, about Rs 476 a head.",
+       "checked": "2026-12-31",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both; the replacement interval from Oral-B's own brush-head page; the mode and sensor facts from the listing. The maker's store figure is named but does not govern.",
        "countLabel": "ratings",
-       "bar": "2026-12-30",
-       "distinct": "iO Ultimate Clean, Rs 952 for a pack of two on Flipkart, about Rs 476 a head"
+       "bar": "2026-12-31",
+       "distinct": "7 modes with a pressure sensor"
       }
      ]
     }
