@@ -2378,82 +2378,10 @@
      "slug": "aftercare",
      "name": "Aftercare",
      "gate": "What goes on the skin after the blade stops: a scent to finish with, or something that calms the redness.",
-     "picks": [
-      {
-       "brand": "Bombay Shaving Company",
-       "name": "Turmeric and sandalwood after shave lotion, 100 ml pump bottle",
-       "price": 228,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 11880,
-       "url": "https://www.flipkart.com/bombay-shaving-company-turmeric-sandalwood-after-shave-lotion/p/itmca930c681ad4a?pid=ASLGDDWFHAQJFGG6",
-       "image": "photos/p2/aftershave-bombay-turmeric-1.jpg",
-       "images": [
-        "photos/p2/aftershave-bombay-turmeric-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "100 ml pump bottle"
-        },
-        {
-         "k": "Type",
-         "v": "Alcohol-based splash, not a balm"
-        },
-        {
-         "k": "Smell",
-         "v": "Sandalwood with turmeric, menthol cooling"
-        },
-        {
-         "k": "Cost per 100 ml",
-         "v": "Rs 228"
-        }
-       ],
-       "proof": "4.3 from 11,880 ratings on the Flipkart listing that carries the Rs 228 price. Read 29 Dec 2026.",
-       "what": "A 100 ml pump bottle of alcohol-based after shave with sandalwood, turmeric and menthol, at Rs 228, for the man who wants the shave to end with a smell and a hit of cold.",
-       "does": "The point of this one is the finish, not the repair: sandalwood is the sort of scent that reads as grown-up rather than sporty, the turmeric is there for the antiseptic claim on the label, and the menthol gives the cold slap that makes a shave feel over. It goes on with a pump, so no cap to lose and no splash wasted. At 100 ml it lasts months at a few drops a shave.",
-       "beat": "It is alcohol, so it stings on a nick and dries the skin it lands on, which is exactly what a man with a raw neck does not want; the antiseptic and turmeric language on the bottle promises more repair than an alcohol splash can deliver. If the shave left you red, this is the wrong bottle - the LetsShave balm below is the one that calms it. Suits a man with normal skin who shaves, splashes and likes smelling of sandalwood at the start of a day.",
-       "checked": "2026-12-29",
-       "why": "Sandalwood and a cold menthol hit, so it smells grown-up rather than sporty."
-      },
-      {
-       "brand": "LetsShave",
-       "name": "After shave balm, alcohol-free, 100 ml tube",
-       "price": 239,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 516,
-       "url": "https://www.flipkart.com/letsshave-after-shave-balm/p/itmde38a8861442c?pid=ASLFHHRYZR5U53UG",
-       "image": "photos/p2/aftershave-letsshave-balm-1.jpg",
-       "images": [
-        "photos/p2/aftershave-letsshave-balm-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "100 ml tube"
-        },
-        {
-         "k": "Type",
-         "v": "Alcohol-free balm, not a splash"
-        },
-        {
-         "k": "Key ingredients",
-         "v": "Willow bark, soybean seed, argan oil, vitamin E, peppermint"
-        },
-        {
-         "k": "Count",
-         "v": "516 ratings - small, the balm shelf in India is thin"
-        }
-       ],
-       "proof": "4.3 from 516 ratings on the Flipkart listing that carries the Rs 239 price; the alcohol-free and ingredient claims are the maker's own, printed in the listing's additional traits. Read 29 Dec 2026.",
-       "what": "A 100 ml tube of alcohol-free after shave balm with willow bark, argan oil and peppermint at Rs 239, for skin that comes out of a shave red, tight or spotty rather than smooth.",
-       "does": "This is the one in the branch that treats the shave instead of announcing it: no alcohol to sting, willow bark for the inflammation and the little spots that follow a close shave, argan and vitamin E to put back the moisture the blade took off, peppermint for the cooling without the burn. It sinks in rather than sitting on top, so it can go on and be forgotten before getting dressed.",
-       "beat": "It has no scent worth the name, so a man who shaves partly for the smell will be disappointed, and 516 ratings is a thin record next to the 11,880 on the Bombay bottle - the balm shelf here is small, not the product new. At Rs 239 for 100 ml it costs about the same per ml as the splash, so the choice between them is about the job, not the money. Suits a sensitive neck, razor bumps, or anyone who shaves before work and cannot afford a red jaw at nine.",
-       "checked": "2026-12-29",
-       "why": "No alcohol to sting, and willow bark calms the red spots after a close shave."
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "No product clears the bar",
+     "empty": "Read on 30 Dec 2026. Both cards failed. The Bombay Shaving Company turmeric and sandalwood after shave lotion has alcohol as its first ingredient and denatured alcohol as its last, perfume third, menthol sixth and a yellow dye: on freshly shaved skin that stings, dries, and hides the sting with cold, which is a scented toner wearing the word lotion. The LetsShave after shave balm publishes no full ingredient list anywhere reachable, and a brand that will not print its list has answered the question by refusing to. What would open this is an aftercare product with a printed list, no alcohol high in it and no fragrance; if nothing in the Indian market meets that, the branch stays empty."
     },
     {
      "slug": "deodorant",
