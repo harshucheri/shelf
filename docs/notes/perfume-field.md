@@ -50,3 +50,23 @@ is the house's bench and the fact that Creed's channel here is the brand's own s
 
 Still unread, and honest to say so: Amouage's notes, prices and shipping confirmation for India; whether any brand names Maison Des Parfums as its Indian stockist; Arabian Oud's
 India channel; and prices at the Creed boutique itself, which no page prints.
+
+
+## Amouage, read properly (30 Dec, after the first pass)
+
+**Reflection Man, 100 ml eau de parfum, $395 on amouage.com.** The house page prints what almost nothing else in this field prints: **25% oil concentration, eight weeks of
+ageing - five weeks maceration and three weeks maturation** - plus the pyramid (top rosemary, red pepper berries, bitter orange leaves; heart neroli, orris, jasmine,
+ylang-ylang; base vetiver, patchouli, sandalwood, cedarwood) and the nose: **Lucas Sieuzac**, third generation of a line of perfumers and a pupil of Jean-Claude Ellena.
+That is the strongest craft evidence in the field, and it is printed by the maker.
+
+What it does not have is an Indian channel: amouage.com has no India storefront (en-in returns nothing), and the house ships from Oman to 63 locations with a Rest of the World
+tier at 25 USD. India appears in their Apple Pay exclusion list, which implies it is selectable, but no page read confirms an order reaching an Indian address, and duty is the
+buyer's problem at the border.
+
+So the field now has two answers and they are not the same answer:
+
+- **Best bottle on printed evidence: Amouage Reflection Man.** 25% oil, eight weeks of ageing, a named perfumer with a lineage - all printed by the house.
+- **Best bottle a person in India can actually buy from the brand: Creed Aventus.** The house's own boutique at The Chanakya, Delhi, Rs 38,500 at a retailer that names the SKU.
+
+The next step is one check, not a judgement: whether an Amouage order ships to an Indian address. If it does, Reflection Man is the pick and the card says the price is in dollars,
+the shipping is 25 USD and the duty is at the border. If it does not, Creed is the pick and Amouage is named as the better bottle that cannot be bought here without a courier.
