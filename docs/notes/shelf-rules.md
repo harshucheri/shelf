@@ -555,3 +555,13 @@ Harsh opened the BigBasket page for the batter card himself and found 3.8 from 3
 4. **Check the rating on the platform the link goes to, at the same time as the price**, and re-check it whenever the card is revisited. A rating is as live as a price.
 
 State of the shelf at the rule's introduction (data-level scan, 30 Dec 2026, before any verification): 0 cards below 4.0 after the Rishta pull, 38 cards at 4.0 or above but with fewer than 1,000 ratings on the stored figure, 95 cards with no rating at all of which 72 carry no note saying so. The 38 and the 72 are the worklist; the numbers are from the data, not re-read from the platforms, and each gets verified as its category comes up.
+
+## How to state a rating that does not exist (30 Dec 2026)
+
+The 72 silent cards are the ones that would catch the shelf again, because silence about a rating reads as a rating. Three instructions from main, and the method that makes them true rather than plausible:
+
+- **Each silent card gets a line** saying what the rating situation is: no aggregate on the platform the link goes to, a maker selling direct with none, or a count too small to mean anything.
+- **Thin-volume cards keep the count on the face** - "4.6 from 60", never a bare 4.6.
+- **Every stored figure is re-verified on the platform the link goes to**, on the same read as the maker's document. Live beats stored, and the card changes.
+
+**Method, because a page that shows no rating is not the same as a page with none.** A text fetch of a Shopify store returns the price and variants and often no reviews at all, and that silence can be the extractor rather than the page. So: fetch the page, then open it in the cloud browser and look for the reviews widget (Judge.me, Loox, Stamped, or the marketplace's own block). Two independent reads that both show no aggregate justify the line "no rating aggregate on the product page, read 30 Dec 2026". One read justifies nothing, and a marketplace listing (Amazon, Flipkart, BigBasket, Blinkit, Zepto) almost always has one, so silence there means the read failed, not that the rating is absent.
