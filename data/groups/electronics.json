@@ -522,8 +522,8 @@
        "brand": "DJI",
        "name": "Osmo Action 5 Pro, standard combo",
        "price": 35990,
-       "store": "DJI India Shop",
-       "url": "https://djiindiashop.com/products/osmo-action-5-pro-standard-combo",
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/dji-osmo-action-5-pro-standard-combo-sports-camera/p/itm719b3326358c9",
        "image": "photos/p20/camera-dji-osmo-action5pro-1.jpg",
        "images": [
         "photos/p20/camera-dji-osmo-action5pro-1.jpg"
@@ -558,11 +558,14 @@
          "v": "146 g"
         }
        ],
-       "proof": "Read on DJI's own specifications page on 30 Dec 2026: a 1/1.3-inch CMOS sensor behind a 155 degree f/2.8 lens, 4K at up to 120 fps in 4:3 and 1080p up to 240 fps, 40 MP stills at 7296 x 5472, RockSteady 3.0 and HorizonSteady stabilisation, 64 GB built in with 47 GB usable and a microSD slot to 1 TB, 146 g, 20 m waterproof without a case and 60 m with one, and 240 minutes of recording at 1080p24 with stabilisation on. DJI prints no Indian price on its own site: the Rs 35,990 is from the DJI India Shop, the authorised India store, which lists the standard combo in stock.",
-       "checked": "30 Dec 2026",
-       "evidenceNote": "Maker's own specifications page plus the authorised India store listing, both read 30 Dec 2026.",
-       "bar": "2026-12-30",
-       "distinct": "1/1.3-inch CMOS, 155 degree f/2.8 lens"
+       "proof": "Rs 35,990 on the Flipkart listing that carries 4.5 from 573 ratings, read 31 Dec 2026, against an MRP of Rs 40,990. The maker prints the sensor as a 1/1.3-inch CMOS with a 155 degree f/2.8 lens; the listing is the standard combo, which is the box this card describes. The card used to price DJI's own India store with no count; the same product is sold on Flipkart with a crowd, so the card now carries both.",
+       "checked": "2026-12-31",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both, read 31 Dec 2026; the sensor and lens from DJI's own specification.",
+       "bar": "2026-12-31",
+       "distinct": "1/1.3-inch CMOS, 155 degree f/2.8 lens",
+       "rating": 4.5,
+       "ratings": 573,
+       "countLabel": "ratings"
       }
      ]
     },

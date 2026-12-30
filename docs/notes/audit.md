@@ -5676,3 +5676,9 @@ Main's call: no aggregator class. The three evidence classes exist because each 
 **To restore them** someone needs Google's own Pixel 9 specifications page, or Google's confirmation of the figures elsewhere in writing. If Google has retired the page, the two cards stay down and the software-support card loses nothing, because its fact is the one Google still prints.
 
 **The rest of the electronics shelf is purchasable.** Every other electronics card read today returned a live price with a buy action and no sold-out or notify-me state: iPhone 16, Galaxy S25, iPad 10th generation, MacBook Air (page errored on this read and is unverified), Sony WF-1000XM5 and WH-1000XM5, JBL Flip 6, Marshall Emberton II, Sony HT-S2000, WD Elements. Superseded is not retired: several of these have newer models, and every one of them can still be bought, which is the test that matters here.
+
+## Electronics: the action camera gets its crowd, the TV has none (31 Dec 2026)
+
+- **DJI Osmo Action 5 Pro, fixed.** The card priced DJI's own India store at Rs 35,990 with no count. Flipkart carries the same standard combo at 4.5 from 573 ratings for the same Rs 35,990 against an MRP of Rs 40,990, read today, so the card now carries both from the one listing that has both.
+- **The LG 43-inch TV has no crowd to take.** Flipkart's 43-inch LG 4K listings all read "Not deliverable" for this location and print no counts, and the specific model on the card, 43UA73506LA, does not appear in the results at all. The card stays on Reliance Digital with no count and its printed panel spec. No crowd-rated alternative exists for that model; the branch stays as it is.
+- **Sony's Alpha 7R VI and the watches** (Rolex, Grand Seiko, Apple Watch Ultra, Galaxy Watch8) are maker-store or house cards with no marketplace aggregate for the exact model. Recorded, not changed.
