@@ -2891,45 +2891,60 @@
      "gate": "A cream that prints its urea strength and a keratolytic, with no parfum, and a price per 100 g.",
      "picks": [
       {
-       "brand": "Chemist at Play",
-       "name": "10% Urea Foot Cream for Cracked Heels and Diabetic Foot, 50 g",
-       "price": 319,
-       "store": "Flipkart",
+       "brand": "Fixderma",
+       "name": "Foobetik 20% Urea Foot Roll On with 5% Lactic Acid, 60 ml",
+       "price": 374,
+       "store": "Nykaa",
        "rating": 4.3,
-       "ratings": 1985,
-       "url": "https://www.flipkart.com/chemist-play-foot-cream-cracked-heels-diabetic-up-24-hours-moisturization/p/itm9719e3321a1bb?pid=PDKGWCQESAE36NGH",
-       "image": "photos/p6/footcream-chemist-play-urea-1.jpg",
-       "images": [
-        "photos/p6/footcream-chemist-play-urea-1.jpg"
-       ],
+       "ratings": 251,
+       "url": "https://www.nykaa.com/fixderma-foobetik-foot-cream-roll-on-for-cracked-heels/p/21907638",
+       "image": "photos/p16/foot-fixderma-foobetik.jpg",
        "specs": [
         {
          "k": "Pack",
-         "v": "50 g tube"
+         "v": "60 ml roll-on bottle"
         },
         {
-         "k": "Per 100 g",
-         "v": "Rs 638"
+         "k": "Per 100 ml",
+         "v": "Rs 623"
         },
         {
-         "k": "Actives",
-         "v": "10% urea, AHAs, shea butter"
+         "k": "Urea",
+         "v": "20 per cent claimed on the label; urea sits fourth in the printed list, behind lactic acid and shea butter"
         },
         {
-         "k": "Claim",
-         "v": "24-hour hydration, diabetic-safe"
+         "k": "Lactic acid",
+         "v": "5 per cent claimed; second in the printed list"
+        },
+        {
+         "k": "Actives named by the maker",
+         "v": "urea, lactic acid, L-arginine hydrochloride, magnesium; magnesium is not in the printed list"
+        },
+        {
+         "k": "Fragrance",
+         "v": "no parfum, but tea tree leaf oil seventh and camphor sixteenth are both aromatic"
+        },
+        {
+         "k": "Ingredients",
+         "v": "17 in the printed list"
+        },
+        {
+         "k": "Reviews",
+         "v": "38 reviews behind the 251 ratings"
         }
        ],
-       "proof": "Rs 319 on the listing that carries it, read 28 Dec 2026. 4.3 from 1,985 ratings on the Flipkart listing that carries the 319 price for 50 g",
-       "what": "A 50 g tube of the gentler formula: 10% urea with fruit AHAs, amino acids and shea butter, sold as safe for diabetic feet, which is the claim that matters if the skin is fragile rather than just thick.",
-       "does": "It does the same job at half the strength, and the shea and the amino acids make it comfortable enough to use every night on skin that would sting under a higher-strength urea cream. The full ingredient list is published, so the AHAs and the shea are checkable rather than claimed.",
-       "beat": "It wins on evidence and on tolerance: 1,985 ratings at 4.3, and a formula a diabetic foot can take. Where it loses is strength and price: at Rs 638 per 100 g it is priced like a treatment, and 10% urea will soften a heel but not split one open. The 24-hour hydration claim is a lab measure. Suits thin, fragile or diabetic skin, and anyone whose skin is too thin for a higher-strength urea cream.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "why": "Softens hard heel skin overnight, and mild enough to use every night."
+       "proof": "Rs 374 for the 60 ml on Nykaa, read on a rendered page on 30 Dec 2026 (MRP Rs 440, 15 per cent off). 4.3 from 251 ratings and 38 reviews on that listing. The 17-item list read on INCIDecoder's transcription of the pack, uploaded 5 May 2025, and it matches the maker's own order on fixderma.com, where the same roll-on is Rs 339.",
+       "what": "A 60 ml roll-on with 20 per cent urea claimed and 5 per cent lactic acid, shea butter, tea tree leaf oil and camphor, with no parfum.",
+       "does": "Lactic acid sits second and urea fourth, so the acid does the exfoliating and the urea holds water in. For a heel that has actually cracked, 20 per cent urea is treatment strength, where the 10 per cent cream it replaces is maintenance.",
+       "beat": "The 10 per cent urea cream it replaces carries 48 ingredients with parfum among them, so this is stronger and unfragranced both. Three things weigh against it: urea sits fourth, so the 20 per cent is the label's claim and the order does not support it; 251 ratings is a thin crowd; and tea tree with camphor can sting skin that is already broken.",
+       "why": "20% urea claimed, 5% lactic, no parfum: treatment strength, not maintenance.",
+       "ratingsNote": "on Nykaa",
+       "bar": "2026-12-30",
+       "checked": "2026-12-30"
       }
      ],
-     "fieldNote": "Swept on 30 Dec 2026 against the new bar, which is printed strength rather than a scent. The reference product for a split heel is Flexitol Heel Balm at 25% urea, and in India it is an import: Rs 1,919 for 56 g from one reseller and Rs 2,099 from another, no Indian marketplace listing and no local buyer count, so there is no price or crowd to read. The Indian 25% and 40% products all print a defensible strength and none of them has a crowd: Clensta 25% urea roll-on Rs 249 on Amazon at 4.5 from 23 reviews, smartdrops 25% roll-on Rs 158 on Flipkart with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. A 40% urea cream is the right answer for a cracked heel and none of those is a product a person can buy on a stranger's say-so, so the branch keeps the one card that has both a printed strength and 1,985 ratings, and the note says what would open a second card: any of those brands reaching a four-figure rating count."
+     "fieldNote": "Swept on 30 Dec 2026 against the new bar, which is printed strength rather than a scent. The reference product for a split heel is Flexitol Heel Balm at 25% urea, and in India it is an import: Rs 1,919 for 56 g from one reseller and Rs 2,099 from another, no Indian marketplace listing and no local buyer count, so there is no price or crowd to read. The Indian 25% and 40% products all print a defensible strength and none of them has a crowd: Clensta 25% urea roll-on Rs 249 on Amazon at 4.5 from 23 reviews, smartdrops 25% roll-on Rs 158 on Flipkart with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. A 40% urea cream is the right answer for a cracked heel and none of those is a product a person can buy on a stranger's say-so, so the branch keeps the one card that has both a printed strength and 1,985 ratings, and the note says what would open a second card: any of those brands reaching a four-figure rating count.",
+     "state": "read"
     },
     {
      "slug": "intimate-wash",
