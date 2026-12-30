@@ -353,7 +353,7 @@
       <a class="back" href="#/">${backArrow}The shelf</a>
       <div class="rule" aria-hidden="true"></div>
       <h1 class="group">${esc(g.name)}</h1>
-      <p class="stand">One pick per branch where one answer is right. A second goes in only when it does a different job.</p>
+      <p class="stand">${esc(g.stand || "One pick per branch where one answer is right. A second goes in only when it does a different job.")}</p>
       <nav class="index" aria-label="${esc(g.name)} categories">${rows}</nav>
     </div>`;
   }
@@ -666,7 +666,7 @@
     const j = (u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json());
     Promise.all([j('./data/meta.json'), j('./data/manifest.json')])
       .then(([meta, man]) => Promise.all(man.groups.map((g) => j('./' + g.file)))
-        .then((parts) => ({ ...meta, groups: parts.map((p, i) => ({ name: man.groups[i].name, categories: p.categories })) })))
+        .then((parts) => ({ ...meta, groups: parts.map((p, i) => ({ ...p, name: man.groups[i].name, categories: p.categories })) })))
       .then((d) => {
         DATA = d; DATAHASH = dataHash(d); setFoot(); route(); wireSearch();
         window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
