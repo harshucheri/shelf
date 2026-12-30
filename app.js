@@ -338,9 +338,14 @@
       const answered = picksOf(c).length;
       const total = c.branches.length;
       const dot = answered ? '<span class="dot" aria-hidden="true"></span>' : '';
+      /* A category with no pick is not the same as a category nobody opened. The
+         row says how many branches were read, so a group page cannot report
+         "0 of 3" over three branches that each carry a finding. */
+      const read = c.branches.filter((b) => b.state && b.state !== 'unread').length;
+      const count = answered ? `${answered} of ${total}` : (read ? `${read} of ${total} read` : `0 of ${total}`);
       return `<a class="row${answered ? '' : ' off'}" href="#/c/${esc(c.slug)}">
         <span class="name">${esc(c.name)}</span><span class="lead" aria-hidden="true"></span>
-        <span class="count">${dot}${answered} of ${total}</span></a>`;
+        <span class="count">${dot}${count}</span></a>`;
     }).join('');
     view.innerHTML = `<div class="wrap fade">
       <a class="back" href="#/">${backArrow}The shelf</a>
@@ -395,6 +400,21 @@
     </div>`;
   }
 
+  /* A category's or a group's status is derived from its branches, never carried
+     on its own: the Wall clocks header said "Not checked yet" over a branch that
+     had been checked and closed, and any stored flag will disagree with its
+     children the moment one of them moves. */
+  function statusOf(branches) {
+    const all = branches.flatMap((b) => [b]);
+    const read = all.filter((b) => b.state && b.state !== 'unread');
+    const dates = read.map((b) => b.stateDate).filter(Boolean).sort();
+    const when = dates.length ? 'Checked ' + prettyDate(dates[dates.length - 1]) : 'Checked';
+    if (!read.length) return 'Not checked yet';
+    if (read.length < all.length) return `${when} · ${read.length} of ${all.length} branches read`;
+    if (read.every((b) => b.state === 'working')) return `${when} · still being worked`;
+    return `${when} · nothing to card`;
+  }
+
   function category(s) {
     const c = catBySlug(s);
     if (!c) return notFound();
@@ -404,7 +424,7 @@
     const oldest = oldestUnder(c);
     const meta = pickTotal
       ? `${pickTotal} ${pickTotal === 1 ? 'pick' : 'picks'} · Checked ${prettyDate(oldest)}`
-      : 'Not checked yet';
+      : statusOf(c.branches);
     const rows = c.branches.map((b, i) => {
       const bg = (b.gate && b.gate !== c.gate) ? b.gate : (b.desc || '');
       const pl = listPicks(b);

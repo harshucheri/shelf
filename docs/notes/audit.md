@@ -1293,3 +1293,11 @@ they name what was looked at and what was missing - and until today none of that
 
 Ten of the read branches carry a date in their note and print it. The other 120 do not: the notes were written in the 29 Dec triage pass and no per-branch date was recorded, so
 the header prints "Checked · ..." without inventing one. The rule from here: whenever a branch is closed, set `state` and `stateDate` in the same edit.
+
+### Category and group headers now derive from their branches (30 Dec, parent's instruction)
+
+The Wall clocks header said "Not checked yet" over a branch that had been checked and closed - the same defect as the branch header, one level up. A category or group no
+longer carries its own flag; it is computed from its branches: **Not checked yet** when none are read, **Checked <date> · N of M branches read** when some are,
+**Checked <date> · nothing to card** when every branch is read and empty, **Checked <date> · still being worked** when every branch is read and waiting. The date is the
+newest stateDate among its branches. The group page's category rows say the same thing in short: "2 of 3" when there are picks, "1 of 3 read" when there are none but
+branches were read, "0 of 3" only when nothing has been opened.
