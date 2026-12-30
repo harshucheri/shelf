@@ -476,18 +476,19 @@
        "name": "Wash and Wax car shampoo, 1 L",
        "price": 584,
        "store": "Wavex",
-       "rating": 4.7,
-       "ratings": 45,
+       "rating": 4.2,
+       "ratings": 81,
        "url": "https://wavex.in/products/wavex-wash-and-wax-car-shampoo",
        "image": "photos/p3/shampoo-wavex-1l.jpg",
        "proof": "Rs 584 for the 1 L bottle on Wavex's own store, read 29 Dec 2026; the page states pH balanced, Brazilian wax polymers, and the dilution - 20 ml per 3 to 4 L for a bucket wash, 100 ml per 900 ml for a foam wash - and prints 4.69 from 45 reviews, shown here to one decimal. Re-opened on Wavex's own store on 29 Dec 2026: still Rs 584.",
        "what": "A pH-balanced wash shampoo with wax polymers in it, one litre, dosed at 20 ml a bucket.",
        "does": "At 20 ml a bucket a litre is about fifty washes, so the cost per wash is nearer eleven rupees than the price on the bottle suggests, and the wax polymers leave a slick surface that water beads off until the next wash. Being pH balanced matters on a car because a harsh alkaline shampoo strips whatever wax or sealant is already on the paint, and then you are re-waxing every month instead of every third.",
-       "beat": "Where it loses: it is not a cleaner for heavy mud or tar, and it will not remove old wax - that needs a strip wash. A 1 L bottle is also a lot to store if you wash once a month, and the 500 ml at Rs 370 is the smaller commitment. 45 reviews is a real sample but a small one, so treat 4.7 as encouraging rather than settled. Suits someone who washes their own car every few weeks and wants the wax to last between washes.",
+       "beat": "Against the wax it promises: the complaint that repeats across the seven written reviews on Flipkart is that it foams but leaves no wax finish - one owner writes that it generates foam but no wax-slick surface - and three of those seven reviews are one or two stars. Four of 81 ratings are one star and nine are at or below two. The dilution is the honest part of the card: 20 ml for a bucket, 100 ml for a foam wash, so a litre is roughly fifty bucket washes. What it is not: a wax. A reader who wants the beading wants the polish card next door.",
        "checked": "2026-12-29",
-       "evidenceNote": "Wavex prints per-product ratings on its own store and they differ across its shampoos, so this passes the shop test; 4.69 from 45 is a small sample and the card says so. The lead frame is the maker's white-ground bottle shot of the 1 L, matching the variant priced here.",
+       "evidenceNote": "Marketplace figure governing: Flipkart 4.2 from 81 ratings and 7 written reviews, read 30 Dec 2026, with the maker store's 4.69 from 45 shown as secondary. The dilution figures are the maker's own page. The complaint theme is from the written reviews, not from a test.",
        "countLabel": "reviews",
-       "why": "Twenty millilitres a bucket, and the paint comes up with a wax sheen."
+       "why": "Twenty millilitres a bucket, so a litre does about fifty washes.",
+       "ratingsNote": "4.2 from 81 ratings on Flipkart, read 30 Dec 2026, the marketplace figure that governs; the maker's own store shows 4.69 from 45, a self-selected sample"
       }
      ]
     },
@@ -502,7 +503,7 @@
        "price": 580,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 560,
+       "ratings": 565,
        "url": "https://www.flipkart.com/3m-paste-car-polish-exterior-metal-parts/p/itm7b896b9c7f478?pid=CPHGN7FHUP7WAAUS",
        "image": "photos/p6/polish-3m-cream-wax-1.jpg",
        "images": [
@@ -529,10 +530,12 @@
        "proof": "4.4 from 560 ratings on the Flipkart listing that carries the Rs 580 price. Read 28 Dec 2026.",
        "what": "A 220 g tin of 3M paste wax at Rs 580, for the afternoon you decide the car's paint has gone dull.",
        "does": "Paste wax does what a spray does not: it fills the fine swirls, lays down a layer that beads water for weeks, and makes the next wash easier because dirt sits on the wax rather than the paint. One tin does six to eight full applications, so a year of waxing twice costs Rs 580 plus the cloths.",
-       "beat": "It is work - a car takes an hour of applying and buffing by hand, and doing it in sun leaves streaks. A liquid wax takes half the time and lasts half as long; a ceramic coating costs ten times more and lasts two years but needs a professional. Suits someone who enjoys the hour and wants the car to look new; anyone who wants a shortcut should buy a spray wax instead.",
+       "beat": "Against Formula 1 Carnauba, the obvious alternative at a fifth of the price: Rs 2.64 a gram against Rs 0.85. That is not the whole comparison - the cheaper one carries 1,399 ratings with 5.8 per cent one-stars against this one's 3.9 per cent on 565 - so a buyer is choosing between a lower complaint rate on a smaller sample and a lower price on a bigger one, not between good and bad. What is not established: no 3M maker page was read for this pass, so the card rests on the marketplace alone, and the negative review text was not reachable on the default sort, so this product's complaint theme is unestablished rather than absent.",
        "checked": "2026-12-29",
        "why": "Fills the fine swirls and beads water for weeks, so the next wash is quicker.",
-       "bar": "2026-12-30"
+       "bar": "2026-12-30",
+       "ratingsNote": "4.4 from 565 ratings on Flipkart, read 30 Dec 2026; it was 560 when the card was written on 28 Dec and the score has not moved",
+       "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565)."
       }
      ]
     },
@@ -574,11 +577,12 @@
        "proof": "Rs 299 for the 40 x 40 cm towel on Wavex's own store, read 29 Dec 2026; the page states 400 GSM plush microfiber with an edgeless design for scratch-free, streak-free cleaning, safe on paintwork, glass and interiors, and prints 4.17 from 6 reviews, shown here to one decimal. Re-opened on Wavex's own store on 29 Dec 2026: still Rs 299.",
        "what": "A 40 by 40 cm plush microfiber towel at 400 GSM with no sewn border, the weight and the edge that decide whether a towel dries a car or scratches it.",
        "does": "It lifts water off paint in one pass and holds it, so you dry a panel with one stroke instead of rubbing the same spot, and the edgeless construction means there is no stitched hem to drag a line through the clear coat. At 400 GSM it is dense enough to buff polish off without pressure, which is where swirl marks come from.",
-       "beat": "Where it loses: one 40 cm towel is a small drying cloth, so a full car wants two or three, and at Rs 299 each that is not cheap against a pack of ten thin cloths at the same money. It also has to be washed without fabric softener, which clogs the fibers, or it stops absorbing. Six reviews is not a sample: the score is a hint, not a verdict. Suits someone who washes their own car and has already seen what a cheap cloth does to a black bonnet.",
+       "beat": "It is the edgeless single towel, and that is the whole case: one 400 GSM towel that lifts water in a pass and cannot scratch because there is no hem. It is not the better-evidenced one in this branch - Greensify's five-pack at 4.0 from 155 ratings is the towel with a real sample, and a reader who wants the evidence should take that. The choice here is single versus pack, not good versus bad.",
        "checked": "2026-12-29",
-       "evidenceNote": "Wavex prints a per-product rating on its own store - 4.17 from 6 here, and different figures on its other cloths - so it passes the shop test, but six reviews is too small a sample to call a verdict and the card says so. The lead frame is the maker's white-ground shot of the folded towel; the gloved-hand shot on the sibling cloth page was refused.",
+       "evidenceNote": "Maker's own page for the GSM and the edgeless construction, read 29 Dec 2026. No marketplace aggregate exists for this exact towel, which the card states; the six reviews on the maker's store establish no pattern.",
        "countLabel": "reviews",
-       "why": "Lifts water off paint in one pass, and the edgeless edge cannot scratch."
+       "why": "Lifts water off paint in one pass, and the edgeless edge cannot scratch.",
+       "ratingsNote": "no Flipkart listing for this exact towel was found on 30 Dec 2026; the maker's store carries six reviews, which is not a sample"
       }
      ]
     }
