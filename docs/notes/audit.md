@@ -5631,3 +5631,10 @@ Rule that follows from it, same as the cervical pillow: **a maker's own page is 
 ## The price and count sweep needs a schedule (31 Dec 2026)
 
 Two stale prices and six count drifts in one pass is too many to be an occasional tidy. Proposed interval: **every three days for the full set of marketplace-carded cards**, which is about eight cards a day at the current count of roughly twenty-five. Prices move faster than counts, and a stale price is the single thing that makes a reader distrust the page, so three days is the outside limit for a best-buy guide; anything longer and the shelf is quoting history.
+
+## What a big count move means (31 Dec 2026)
+
+Main's point on the ARTMENT mirror, recorded because it changes how the sweep is read: a count that has grown sevenfold is not a number correction. 70 ratings to 508 means the card was written when the product was young, and the rating it quotes came from the first seventy buyers rather than the five hundred who have now rated it. Those are different signals.
+
+- **A count that moves by more than a few percent is a prompt to re-read the card's substance, not just the number**: the rating may have shifted, the pack size may have changed, and the distinct may describe a product that has since been revised.
+- **The number is corrected in the same pass**, but it does not stand in for the re-read.
