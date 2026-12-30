@@ -510,3 +510,9 @@ that lasts twelve years beats one that lasts seven even at a higher price.
 
 The reason line says why the pick is the best, not why it is good value. A pick that is only there because it was the cheapest thing
 that cleared the bar is now a candidate for replacement, not a safe default.
+
+## A gate is written after the first three reads, not before them (30 Dec 2026)
+
+The dosa batter category caught itself twice on the same fault. The gate was written from expectation - "whether it is a fresh batter with days of shelf life or a heat-treated one that keeps for months" - and the first three reads showed that no such choice exists in India: every batter sold online is a refrigerated pouch with about a week of keeping. The card was right and the page argued with itself, in the lede, before a reader reached the card.
+
+The rule: read three products in the category first, then write the gate from what the market actually is. A gate written before the reads is provisional and must be rewritten once they land; a category with a gate and no cards is carrying an untested claim about the market, and the reader sees it as one. Applied to hing, jaggery, millets, copper, camphor, cotton, protein powders, makhana and kombucha: each gate gets rewritten after its first three reads, and the rewrite is reported rather than done quietly.
