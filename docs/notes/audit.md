@@ -5638,3 +5638,13 @@ Main's point on the ARTMENT mirror, recorded because it changes how the sweep is
 
 - **A count that moves by more than a few percent is a prompt to re-read the card's substance, not just the number**: the rating may have shifted, the pack size may have changed, and the distinct may describe a product that has since been revised.
 - **The number is corrected in the same pass**, but it does not stand in for the re-read.
+
+## Baby and kids, crowd check (31 Dec 2026)
+
+Read on Flipkart today, 31 Dec 2026:
+
+- **Strollers.** The pick is Joie's Pact Pro at Rs 26,999 from Mothercare with no count, and it rests on the EN 1888-2:2018 +A1:2022 certification printed in Joie's instructions. Flipkart does not carry the Pact Pro; the strollers it does carry with counts are 1st Step's Yoyo at 4.4 from 4,038 for Rs 3,493 and Little Rides' Explorer at 4.0 from 2,159 for Rs 3,528. Those are cheaper, lighter-spec strollers and not the same product class, so they are not a crowd-rated alternative to this card - they are a different branch of the market. The card keeps its certification and no count, and the branch stays as it is.
+- **Car seats.** The Jack N JIll Grand Pro and Little Jack Pro cards are maker-store cards resting on the UN R129 approval printed by the maker. Flipkart's R for Rabbit listings are carriers, not car seats, so there is no marketplace count for either model. No crowd-rated alternative exists in this branch.
+- **Diapers and bottles** already carry real counts (Pampers 13,218, 1,15,215 and 26,767; LuvLap 5,794; Philips Avent 1,772) and need no note.
+
+**Flipkart is throwing E002 tonight.** Three product pages - Pampers Complete Skin Comfort, LuvLap's glass bottle and Bosch's GLM 400 - returned "Something went wrong! Please try again later. E002" on load, twice in a row across two runs. They are recorded as unread rather than assumed, and the three-day sweep will pick them up. A page that errors is not a block and not a verdict on the product; it is a page that has to be opened again later.
