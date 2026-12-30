@@ -650,10 +650,56 @@
      "slug": "glass-containers",
      "name": "Glass containers",
      "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "Nothing cleared the bar",
-     "empty": "The Borosil Klip n Store container shows 3.9 from 51 ratings on the listing that carries it - under the 4.0 floor, and on a count small enough that the low score is not noise either. Pulled the same day the floor was set, rather than waiting for its category's turn, because the shelf is live. What would open the branch: a replacement that clears 4.0 on real volume and has a maker's own document behind it, read when this category comes up in the re-read."
+     "picks": [
+      {
+       "brand": "Borosil",
+       "name": "Klip N Store set of 3",
+       "price": 599,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 98,
+       "ratingsNote": "4.6 from 98 ratings on Flipkart, read 30 Dec 2026 - a thin sample, and the whole count on the listing, so the number stays on the face",
+       "url": "https://www.flipkart.com/borosil-klip-n-store-glass-storage-containers-kitchen-air-tight-lids-microwave-oven-safe-square-set-3-320-ml-520-800ml-office-lunch-box/p/itmb16cd8d147e03",
+       "image": "photos/p22/glass-containers-borosil-klipnstore-1.jpg",
+       "images": [
+        "photos/p22/glass-containers-borosil-klipnstore-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Glass",
+         "v": "low-alkali borosilicate Type 3.3, arsenic- and heavy-metal-free"
+        },
+        {
+         "k": "Expansion",
+         "v": "coefficient of linear expansion 32.5 x 10-7 per degree C"
+        },
+        {
+         "k": "Heat",
+         "v": "strain point 515 C, annealing point 565 C, softening point 820 C"
+        },
+        {
+         "k": "Thermal shock",
+         "v": "the sheet states 120 C for lab glassware, and warns sudden changes can still break a vessel"
+        },
+        {
+         "k": "Chemical resistance",
+         "v": "hydrolytic class HGB 1, acid class S 1, alkali class A 2"
+        },
+        {
+         "k": "Sizes",
+         "v": "three square containers, 320, 520 and 800 ml, with clip lids"
+        }
+       ],
+       "proof": "Rs 599 on Flipkart, read 30 Dec 2026, with 4.6 from 98 ratings. The glass figures are Borosil's own, from its borosilicate specification sheet read the same day: Type 3.3 low-alkali glass, expansion coefficient 32.5 x 10-7 per degree C, strain point 515 C and softening point 820 C, hydrolytic class HGB 1 with acid class S 1 and alkali class A 2.",
+       "what": "Three clip-lidded containers in Type 3.3 borosilicate, the glass whose numbers Borosil prints rather than names.",
+       "does": "It goes from fridge to microwave or oven without cracking at ordinary cooking temperatures, seals with a clip lid rather than a push-on one, and stacks square so it takes less shelf than round boxes. The maker's own sheet still warns that a sudden change can break a vessel, so it is not indestructible.",
+       "beat": "Nothing else in this branch has a buyer record at all, so this is carded on a thin 98 rather than on a large crowd - and the count is on the face so nobody mistakes it for a popular product. What makes it the pick is the documentation: Borosil prints an expansion coefficient, a strain point and a hydrolytic class, which is the difference between borosilicate as a word on a box and borosilicate as a measured material. A cheaper set will say 'borosilicate' and print none of it.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's borosilicate specification sheet (borosil.com) read 30 Dec 2026 for glass type, expansion coefficient, three heat points and the chemical classes. Price and rating read live on the Flipkart listing the same day; 98 is the whole count on the listing.",
+       "why": "Type 3.3 borosilicate with the expansion and heat figures printed, not just named.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "lunch-boxes",

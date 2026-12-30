@@ -527,9 +527,52 @@
      "slug": "mcbs",
      "name": "MCBs",
      "gate": "A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.",
-     "emptyHead": "Every breaker here prints its breaking capacity, and none has a thousand owners",
-     "empty": "The heading on this branch was wrong and is now corrected: Polycab's Polyshield C16 does print 10 kA in its own name, Dewon's prints 10 kA, and Havells' X7 is a 16 A single pole at Rs 448. What none of them has is owners - the Polycab carries 34 ratings, the Dewon 13, the Havells 4, and a 16 A breaker runs Rs 173 to Rs 300 with the counts thin across the whole aisle. A breaker is the one thing in a house that is never looked at again until it saves you, so a branch closed on a missing sample is the right answer here rather than a card built on thirteen opinions.",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "Havells",
+       "name": "DHMGCDPF032 MCB, 32 A double pole",
+       "price": 567,
+       "store": "Flipkart",
+       "rating": 4.0,
+       "ratings": 15,
+       "ratingsNote": "4.0 from 15 ratings on Flipkart, read 30 Dec 2026 - an electrician-bought part, so the sample is small and the count is on the face",
+       "url": "https://www.flipkart.com/havells-32a-dp-c-curve-dhmgcdpf032-mcb/p/itm08c76d6188491",
+       "image": "photos/p22/mcb-havells-32adp-1.jpg",
+       "images": [
+        "photos/p22/mcb-havells-32adp-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Standard",
+         "v": "IS/IEC 60898-1 for the range, the Indian standard for household circuit breakers"
+        },
+        {
+         "k": "Breaking capacity",
+         "v": "10 kA, printed in Havells' switchgear catalogue"
+        },
+        {
+         "k": "Rating",
+         "v": "32 A, double pole, C curve - C trips at 5 to 10 times the rated current"
+        },
+        {
+         "k": "Range",
+         "v": "6 A to 63 A, in B, C and D characteristics"
+        },
+        {
+         "k": "Model family",
+         "v": "DHMGCDPF032 sits inside the catalogue's DP C-curve family, which runs from DHMGCDPF006 to DHMGCDPF063"
+        }
+       ],
+       "proof": "Rs 567 on Flipkart, read 30 Dec 2026, with 4.0 from 15 ratings and one review. The electrical figures are Havells' own, from its consumer switchgear catalogue read the same day: conformity to IS/IEC 60898-1, 10 kA breaking capacity, 6 A to 63 A across B, C and D curves, with C tripping at 5 to 10 times rated current. The catalogue prints the DP C-curve family codes, and this model code falls inside that family.",
+       "what": "A 32 A double-pole breaker from a catalogue that prints its breaking capacity and its trip curve.",
+       "does": "It protects one 32 A circuit on both live and neutral, trips on a 5-to-10-times overload rather than instantly, and fits a standard distribution board. It is a part an electrician fits, not something a household buys and reviews.",
+       "beat": "This is carded on the maker's specification rather than on a crowd, and the card says so: 15 ratings is not a verdict, it is the whole population of people who review a circuit breaker. What earns it the place is that Havells publishes the standard it conforms to, the breaking capacity and the trip multiples, and the model code sits inside a documented family. A no-name breaker on the same shelf prints a current rating and nothing else, which tells a buyer nothing about whether it will interrupt a fault.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's consumer switchgear catalogue (havells.com) read 30 Dec 2026 for the standard, breaking capacity, current range and trip characteristics. The individual catalogue row for this exact code was not isolated - the family is documented and the code falls inside it, which is what the card says. Price and rating read live on the Flipkart listing.",
+       "why": "10 kA breaking capacity and a printed 5-10x trip curve, from a real catalogue.",
+       "bar": "2026-12-30"
+      }
+     ]
     }
    ],
    "blurb": "Switches, breakers and wire, by the rating printed on them."

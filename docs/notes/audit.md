@@ -1575,3 +1575,9 @@ Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton
 **Marshall Emberton II (speakers), Rs 14,999, 4.6 from 1,613.** Carded second despite the higher score: its 30-hour battery is a claim SoundGuys' own test measured short, and connection trouble repeats in its reviews. The card says both.
 
 **Sony HT-S2000 (soundbars), Rs 51,990, 4.4 from 639.** The first card in a branch that had none. Five-channel S-Master at 250 W, Atmos and DTS:X over eARC, subwoofer built in. 639 is the whole count on the listing, so the thin sample is on the face. Two price reads the same day differed by about Rs 2,600 (Rs 49,390 in the research file, Rs 51,990 on the live listing); the live listing read is the one on the card.
+
+## Carded: two from the research index, 30 Dec 2026
+
+**Borosil Klip N Store set of 3 (kitchen / glass-containers), Rs 599, 4.6 from 98.** Carded on a thin sample because nothing else in the branch has a buyer record at all; the 98 is on the face. Borosil prints expansion coefficient, strain and softening points and the chemical classes, which is the reason it is the pick rather than a set that says "borosilicate" and prints nothing.
+
+**Havells DHMGCDPF032 32 A DP MCB (electricals / mcbs), Rs 567, 4.0 from 15.** Carded on the maker's catalogue, not on a crowd: 15 ratings is the whole population of people who review a breaker. The catalogue documents the standard (IS/IEC 60898-1), 10 kA breaking capacity and the B/C/D trip multiples; the individual row for this exact code was not isolated, only the family, and the card says that in the open.
