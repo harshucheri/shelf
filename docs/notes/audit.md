@@ -1501,3 +1501,11 @@ Kept because a branch note is archived before it is overwritten, even when a car
 Archived before the card went on, per the branch-note rule.
 
 > Not read yet. What would card this is a maker who prints the copper's purity, the wall thickness or weight, and whether it is seamless or welded.
+
+## Replacement: pain-relief / supports, Tynor A05 out, Bauerfeind LumboTrain in, 30 Dec 2026
+
+**Which check the old card failed.** Its reason was value, not quality: it argued that the belt holds the back still and does it for Rs 1,057, and the branch gate it was written against - "sized by measurement rather than small-medium-large" - is met by five waist sizes just as it is by seven. The belt is a generic elastic panel with splints; it prints no indications and no mechanism, and the reason line would have read the same at three times the price, which is the test that shows a price-led pick. Main called it directly: a generic brace against clinician-grade supports, replace if better exists.
+
+**What the sources say now.** Bauerfeind LumboTrain, Rs 14,800 in every size at Maxwell India (the Indian distributor's own store), read 30 Dec 2026: seven bands by abdominal circumference from 70-80 cm to 130-145 cm, indications printed by the maker (acute and chronic lumbar pain, degenerative conditions including osteochondrosis and spondylolysis without displacement, conservative and post-op disc prolapse, post-discectomy), a knitted compression bandage with a viscoelastic pad, and a stated mechanism - pain relief during movement and proprioception that reactivates the muscles. Sizes 1-3 in stock, 4-7 out of stock. The same size 3 is Rs 36,835 to Rs 44,391 on Amazon.in, an import price. Branch gate rewritten from five letters to centimetres plus printed indications.
+
+**Old card, for the record:** Tynor Lumbo Sacral Belt A05, Rs 1,057 on Flipkart, 4.2 from 7,961, elastic panel with flexible splints, double-pull closure, S to XXL. It is still the cheap belt to buy, and the new card says so in its comparison rather than leaving a reader to guess.
