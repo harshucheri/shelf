@@ -642,3 +642,18 @@ Harsh's words tonight, and they override the earlier bar: "every product on shel
 - **Not a purity spiral.** "Best ingredients" means the card can name what is in it and defend why it beats the alternative. A cheap product with a short, good ingredient list beats an expensive one with a long, mediocre list. Price is not a proxy for quality and neither is the brand.
 - **Re-audit order:** body-and-bath and personal care, then electronics, then kitchen. Reported as cards reviewed, kept, pulled, with the reason for every pull.
 - **Body lotions are with a separate deep-research task**: leave that branch alone, card nothing there, until it reports.
+
+## The bar, restated: what may be on the shelf at all (30 Dec 2026)
+
+**His words, 30 Dec 2026, verbatim:** "every product on shelf must be high quality and best ingredients" and "or parts". Then, when he asked what makes us put any product up: "but dont randomly put naything" and "take as much time you want".
+
+**The four points below are mine, derived from his words, not his.** Written by the coordinating agent, 30 Dec 2026. Where they and his words differ, his words govern.
+
+1. A card goes up only if it is the best option in its branch on what is actually inside it, or on its parts where the thing has no ingredient list. Clearing a gate is the floor, not the reason. Price is not a proxy for quality, and neither is brand: a cheap short good list beats an expensive long mediocre one.
+2. Every claim on the card must be visible on the page it was read from. A rating needs a review count behind it that a person can see. A placeholder number is not a crowd. A struck-through list price is not evidence of value.
+3. If a number cannot be read on a rendered page, the card either carries no number or says plainly that it is unverified. It never carries the number alone.
+4. The card must state, in a line he can read, why this product and not the other one. If that line cannot be written honestly, the card should not exist.
+
+**The test before anything ships:** would he trust it if he opened the page? That question catches a rating with no reviews behind it, a figure read off listing text rather than a rendered page, and a photo that contradicts the spec. All three happened tonight.
+
+**In force now:** a full re-audit of every card at source, removals allowed and additions not, until he lifts the freeze.
