@@ -140,7 +140,7 @@
      "name": "Vegetables",
      "gate": "A named variety with a germination percentage and a packed-on date.",
      "emptyHead": "Waiting on a named variety",
-     "empty": "The vegetable seed shelf is dominated by combos: 45 varieties, 20 varieties, 3,500 seeds, sold as a box of surprises with no variety named and no date on the pack. A card needs a named variety with a germination percentage and a packed-on date. Qualtivate sells single named varieties, which is the shape that could pass; the listing still has to print the germination figure.",
+     "empty": "Read on 30 Dec 2026. Ugaoo's tomato seeds (Rs 99 for 600 mg) are the listing a home gardener lands on, and the page prints no variety name, no germination percentage and no packed-on date - the three facts the gate asks for, and the three that decide whether a packet is worth sowing. What would open this is a packet that prints all three, which in India means an agricultural seed brand - Indo-American, VNR, Known-You - sold through agri retail rather than a garden shop.",
      "state": "working"
     },
     {

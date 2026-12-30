@@ -1705,3 +1705,7 @@ Main asked that an empty garden branch say what it would take to fill it and whi
 
 **TrustBasket HDPE 15 x 15 x 15, Rs 835.** Prints no GSM, no UV treatment and no handles, so it fails the same gate the Indigrow passes.
 **Indigrow 24 x 24 without handles, Rs 528.** Correct fabric and UV, and no handles - the gate asks for handles that hold when the bag is full, and at 24 inches the bag is moved by two people or not at all. The handled 24-inch version exists at Rs 599 and is the one the card points at.
+
+## Garden branch finished as a decision: seeds / vegetables, 30 Dec 2026
+
+**Ugaoo tomato seeds, Rs 99 for 600 mg.** No variety name, no germination percentage, no packed-on date - all three are what the gate asks for and all three are absent from the page. What would open the branch is an agricultural seed brand (Indo-American, VNR, Known-You) sold through agri retail, where the packet is legally required to print germination and packing date.
