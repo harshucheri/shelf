@@ -125,7 +125,7 @@
 
   function buyRow(p) {
     if (!p.url) return '';
-    return `<div class="buy-row"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>Buy at ${esc(p.store)}</span>${arrow}</a></div>`;
+    return `<div class="buy-row"><a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(p.buyLabel || "Buy at " + p.store)}</span>${arrow}</a></div>`;
   }
   const chev = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
@@ -384,7 +384,7 @@
       : '<p class="bs-nophoto micro">No photograph of this exact product is clean enough to publish. Nothing is put in its place.</p>';
     const cap = p.pictureNote ? `<p class="bs-cap micro">${esc(p.pictureNote)}</p>` : '';
     const buy = p.url
-      ? `<a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>Buy at ${esc(p.store)}</span>${arrow}</a>`
+      ? `<a class="buy" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(p.buyLabel || "Buy at " + p.store)}</span>${arrow}</a>`
       : '';
     return `<div class="pick">
       <div class="bs-plate">${shot}${cap}</div>
