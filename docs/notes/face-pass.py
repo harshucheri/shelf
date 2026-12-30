@@ -35,3 +35,29 @@ for f in sorted(glob.glob('data/groups/*.json')):
         for s in (p.get('specs') or [])[:3]:
             print('  %s: %s' % (s['k'], s['v'][:110]))
 print('\ntotal over %d: %d' % (LIM, tot))
+
+# ---- one-fact worklist (rule added 30 Dec 2026) -------------------------
+# A card that reads thin once the padding is gone was never standing on a
+# comparison. Main's rule: when the re-read reaches a category and finds a
+# one-fact card, the outcome is a comparison against something real or a
+# replacement - never leaving it up because it survived the cut.
+#   python3 docs/notes/face-pass.py --one-fact
+if '--one-fact' in sys.argv:
+    import re
+    CMP = re.compile(r'\b(than|against|vs|because|so |twice|half|only|most|more|less|no |not |without|instead)\b', re.I)
+    from collections import Counter
+    per = Counter(); rows = []
+    for f in sorted(glob.glob('data/groups/*.json')):
+        d = json.load(open(f))
+        for c in d['categories']:
+            for b in c['branches']:
+                for p in b.get('picks') or []:
+                    w = p.get('why') or ''
+                    if len(w) <= 85 and not CMP.search(w):
+                        per[f.split('/')[-1][:-5]] += 1
+                        rows.append((f.split('/')[-1][:-5], c['slug'], p['brand'], w))
+    for k, v in per.most_common():
+        print('%-32s %d' % (k, v))
+    print('one-fact candidates: %d' % len(rows))
+    for r in rows:
+        print('  %-28s %-22s %-14s %s' % r)

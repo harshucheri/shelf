@@ -536,3 +536,11 @@ Harsh: "its fine if you briefly describe what its features are in simple languag
 - **The depth moves, it does not disappear.** The reads, the sources, the lab report number and the evidence class stay behind "How this was checked", collapsed. The card stays simple; the proof stays available.
 - **This is not permission to card something unread.** A properly read card should still read as three plain lines; the work is in the panel, not the face.
 - **Applied backwards.** Any reason that would run past three lines gets cut to what the object is and does, with the rest moved into the panel. `checkproof.py` now reports the count of reasons over 95 characters (about where a fourth line starts) so the pass has a number attached; 150 characters remains the hard truncation failure.
+
+## A one-fact card is a worklist item, not a survivor (30 Dec 2026)
+
+Cutting the face exposed the real problem: some cards read thin once the padding is gone because they were never standing on a comparison. The Omron 7124's whole case is "inflates only as far as the reading needs"; the Kore dumbbells' is "hex shape stops them rolling".
+
+- **When the re-read reaches a category and finds a one-fact card, there are two outcomes and never a third**: a comparison against something real that justifies the pick, or replacement. Leaving it up because it survived the cut is not allowed - a shelf of decisive-looking sentences with nothing behind them is worse than a long paragraph that at least shows the reasoning.
+- **Tracked separately from the cuts.** `python3 docs/notes/face-pass.py --one-fact` prints the count per group; the count goes to main with the replacements, because this list, not the face count, is the re-read's real worklist.
+- **Order unchanged:** the face count reaches zero before any new category opens.
