@@ -395,8 +395,57 @@
     {
      "slug": "dining-tables-and-chairs-solid-wood",
      "name": "Solid wood",
-     "gate": "Solid wood named with its species, the table's three dimensions printed, and a warranty term.",
-     "picks": [],
+     "gate": "Species named and all three dimensions printed; warranty where the maker states one, named as absent when not.",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "SKOGSTA dining table, 235 x 100 cm",
+       "price": 42990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. The maker also prints no warranty term on this table, and the card says so.",
+       "url": "https://www.ikea.com/in/en/p/skogsta-dining-table-acacia-black-40419265/",
+       "image": "photos/p23/dining-ikea-skogsta-1.jpg",
+       "images": [
+        "photos/p23/dining-ikea-skogsta-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wood",
+         "v": "solid acacia, with a clear acrylic lacquer on the top and a painted frame"
+        },
+        {
+         "k": "Size",
+         "v": "235 cm long, 100 cm wide, with the height printed on the page's measurement drawing"
+        },
+        {
+         "k": "Seats",
+         "v": "six to eight at 235 cm, which is the size that makes it a family table rather than a four-seater"
+        },
+        {
+         "k": "Warranty",
+         "v": "none printed by IKEA on this table - stated as absent, not assumed"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 42,990 including tax; delivery and assembly are charged separately"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "no aggregate score exists, because IKEA sells direct in India"
+        }
+       ],
+       "proof": "Rs 42,990 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: solid acacia with a clear acrylic lacquer on the top and an acrylic-painted frame, 235 x 100 cm. IKEA prints no warranty term for this table, which the card states rather than glosses. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A solid acacia table 235 cm long, from the one maker in the branch that names its species.",
+       "does": "It seats six to eight, the top is solid acacia rather than a veneer over board, and a lacquer finish means it takes a spilled drink without a ring. Acacia is hard and takes daily wear, which is what the species buys you over a laminate. What it does not come with is a warranty term: IKEA prints none for this table, and the card says so rather than leaving a buyer to assume one.",
+       "beat": "Dining tables are the branch where the market splits in two: the Indian sheesham sellers print a three-year warranty and rarely name a species with any figure behind it, and IKEA names the species and prints no warranty. A species is the fact that decides what the table is - acacia, sheesham and mango wear completely differently - so this is carded on the species and the dimensions, with the missing warranty named. It is not the cheapest 8-seater here, and the frame is painted, not solid, which is worth knowing.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the species, finish, dimensions and price; the page carries no warranty term for this table, checked on the same read. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
+       "why": "Solid acacia, 235 x 100 cm, and the species named rather than a board word.",
+       "bar": "2026-12-30"
+      }
+     ],
      "more": [
       {
        "name": "Damro Atlanta six seater, Rs 39,900",
@@ -422,10 +471,7 @@
        "name": "Wooden Street Wertex in honey finish, Rs 29,999",
        "why": "same table and the same facts in the lighter finish; the walnut is carded because the only clean customer photograph on the listing shows the walnut, and a picture of one finish must not sell the other."
       }
-     ],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Sheesham named, joinery and finish not. What would open this is a table that prints the joint, the wood's moisture content and the finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     ]
     },
     {
      "slug": "glass-top",

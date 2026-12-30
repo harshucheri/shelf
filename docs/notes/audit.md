@@ -1633,3 +1633,11 @@ Main's addition, applied to every chair card: where a chair prints no load ratin
 **IKEA TONSTAD extendable table, 140/196 x 85 cm, Rs 39,990.** Extends from four to six seats and prints both sizes, which is the extension fact the branch wanted, but the frame is particleboard with acrylic paint and melamine foil, not wood, so the extendable gate fails on the frame.
 
 **What would open both:** a solid-wood table from a maker who prints species, dimensions and a warranty together - the Indian sheesham sellers print a warranty and rarely a species with a moisture figure; IKEA does the reverse.
+
+## Solid-wood dining gate moved, and SKOGSTA carded, 30 Dec 2026
+
+Main moved this gate on 30 Dec for the same reason as the office chair: the species is the fact a buyer is paying for, and a warranty on a wooden table is a nice-to-have that Indian sellers print and IKEA does not.
+
+Gate as it prints on the branch: "Species named and all three dimensions printed; warranty where the maker states one, named as absent when not."
+
+**IKEA SKOGSTA dining table, 235 x 100 cm, Rs 42,990.** Solid acacia with a clear acrylic lacquer, dimensions printed, no warranty term printed - stated as absent on the card. No marketplace aggregate, because IKEA sells direct in India. The extendable gate was not moved: TONSTAD failing on a particleboard frame is correct, because the frame decides whether the table survives being pulled open.
