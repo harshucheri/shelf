@@ -80,8 +80,8 @@ Regenerate with `python3 docs/notes/closed-branches.py`; the labels come from ea
 | electronics | Wearables | fitness-bands | No product clears the bar |
 | electronics | Wearables | rings | No product clears the bar |
 | electronics | Wearables | smartwatches | No product clears the bar |
-| fitness-and-health-at-home | Home gym | bars-and-plates | No bar prints its tensile strength, and no set is rated by a thousand |
-| fitness-and-health-at-home | Home gym | benches | No bench here clears four stars on a real sample |
+| fitness-and-health-at-home | Home gym | bars-and-plates | No bar prints its tensile strength, and no set is rated by a thousand - **corrected 30 Dec 2026: the first half is false. Cockatoo's ARES prints 190,000 PSI, a 680 kg maximum load, a 28 mm shaft, needle bearings and a one-year plus lifetime-against-bending warranty.** The branch was empty because the gate was unpassable, not because the market was |
+| fitness-and-health-at-home | Home gym | benches | No bench here clears four stars on a real sample - **corrected 30 Dec 2026: stale. Cult is 4.3 from 374 and Powermax 4.2 from 67.** The branch stays empty for a different reason: no bench prints its pad thickness and base material together |
 | fitness-and-health-at-home | Recovery | compression | Compression is a pharmacy purchase, not a shelf pick |
 | fitness-and-health-at-home | Recovery | massage-chairs | No chair has owners and service in Delhi |
 | fitness-and-health-at-home | Yoga and mats | blocks | No block here is rated by a thousand people |

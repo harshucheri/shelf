@@ -606,3 +606,15 @@ A card held back because the marketplace listing does not print the card's model
 - **At the deadline with no confirmation, the card comes down.** A card that might be about a different product is not a recommendation.
 
 Open flags at 30 Dec 2026, both pull-by 1 Jan 2027: SleepyCat's GOLS latex topper (Flipkart 2.8 from 6 on a listing that does not name GOLS) and The Sleep Company's Smart Ortho cervical pillow (Flipkart 3.7 from 64 on a SmartGrid listing that does not print the model).
+
+## A gate that cannot be passed is a broken gate, not a strict one (30 Dec 2026)
+
+The research lane brought back three home-gym gates that no product in the Indian market can meet, and the fix is to move the gate onto a fact that exists while keeping the bar where it is.
+
+- **Blocks**: density in kg/m3 is printed by nobody - Strauss prints "high density" and no number - so the gate is now the printed maximum load in kilograms, the printed dimensions in centimetres and the foam grade. Gorilla Sports prints "Maximum Load 150 kg", 23.5 x 15 x 8 cm and EVA: that is the shape the gate accepts.
+- **Benches**: maximum user weight including the lifter, pad thickness and base material, plus a warranty term. Cult prints 350 kg including user, high-density foam on a 12 mm plywood base, Rexine. The pad question is answerable through thickness and base rather than density.
+- **Bars**: tensile strength in PSI, maximum load in kilograms, and a warranty against bending. Cockatoo's ARES answers all three - 190,000 PSI, 680 kg, 28 mm shaft, needle bearings, one year plus a lifetime against bending - so that gate needed no softening, only a product on sale with a buyer record.
+
+Two of my own notes were out of date and are corrected rather than deleted, with the date: "no bar prints its tensile strength" is false, and "no bench clears four stars on a real sample" is stale since Cult is 4.3 from 374 and Powermax 4.2 from 67.
+
+The same test applies to the audio branches, which carry no gate at all: a branch with no gate cannot be judged, and the gate gets written after its first three reads like every other.
