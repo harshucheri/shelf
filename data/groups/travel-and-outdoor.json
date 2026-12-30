@@ -997,54 +997,6 @@
      "picks": [
       {
        "brand": "Coach",
-       "name": "Charter crossbody bag 19, pebble leather",
-       "price": 34500,
-       "store": "Coach India",
-       "url": "https://coach.in/product/charter-crossbody-bag-19-17630636",
-       "image": "photos/p14/bag-coach-charter19-1.jpg",
-       "images": [
-        "photos/p14/bag-coach-charter19-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Leather",
-         "v": "Polished pebble leather, grade not named"
-        },
-        {
-         "k": "Size",
-         "v": "19.1 x 12.7 x 5.7 cm"
-        },
-        {
-         "k": "Weight",
-         "v": "440 g"
-        },
-        {
-         "k": "Strap",
-         "v": "Detachable, 55.2 cm drop"
-        },
-        {
-         "k": "Hardware",
-         "v": "Not printed by the maker"
-        },
-        {
-         "k": "Warranty",
-         "v": "Not printed by the maker"
-        },
-        {
-         "k": "Closure",
-         "v": "Zip, per the maker's closure type"
-        }
-       ],
-       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 34,500 inclusive of tax, style CR782 BLK, polished pebble leather, zip closure, detachable strap with a 55.2 cm drop, 19.1 x 12.7 x 5.7 cm, 440 g, made in the Philippines and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
-       "what": "A small polished pebble leather crossbody with its size and weight printed.",
-       "does": "It prints the measurements, the weight to the gram and the exact strap drop, so the fit on a body is a fact.",
-       "beat": "It is behind the sling above it because it prints no warranty and no hardware metal, and behind on the leather, which is named as a finish rather than a grade.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
-       "why": "Pebble leather takes a knock without showing it, and at 19 cm on a 55 cm drop it carries a phone, cards and keys across a body."
-      },
-      {
-       "brand": "Coach",
        "name": "Radio camera bag, natural grain leather",
        "price": 26999,
        "store": "Coach India",
@@ -1056,7 +1008,7 @@
        "specs": [
         {
          "k": "Leather",
-         "v": "Natural grain leather, grade not named"
+         "v": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
         },
         {
          "k": "Size",
@@ -1083,12 +1035,12 @@
          "v": "Zip, with an inside snap pocket"
         }
        ],
-       "proof": "Read on Coach's own Indian store on 29 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, made in Vietnam and imported by Reliance Brands. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
+       "proof": "Read on Coach's own Indian store in a browser on 30 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, add-to-bag live and Black the only colour. Coach's own leather guide, published October 2026, describes Natural Grain Leather as semi-vegetable tanned and never uses the words full grain anywhere on it, so no grade is claimed here. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. The Coach Charter 19 that led this branch was sold out at the maker when re-read on 30 Dec 2026, Black its only colour, so it came off and this bag leads.",
        "what": "A camera-shaped crossbody in natural grain leather, with its size and weight printed.",
        "does": "It carries the same printed measurements and weight as the bag above at a larger size, in natural grain rather than pebbled leather.",
-       "beat": "It prints the same three facts and the same two gaps as the Charter, so it sits beside it rather than above.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
+       "beat": "It loses on the two facts Coach does not print for any bag here: the hardware metal and a warranty. Hidesign's Marina below names solid brass and a lock-and-key closure but prints no size at all, which is the fact a buyer needs first.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Maker's own Indian store read in a browser, plus the maker's own leather guide, both 30 Dec 2026.",
        "why": "Natural grain leather that shows its own texture rather than a print, in a camera-bag shape that keeps a phone and a camera apart."
       },
       {
@@ -1134,6 +1086,10 @@
      ],
      "more": [
       {
+       "name": "Coach Charter crossbody bag 19",
+       "why": "the lead of this branch until it sold out at the maker on 30 Dec 2026, Black its only colour; it was right on the facts and comes back on the sweep if stock returns"
+      },
+      {
        "name": "Mokobara sling range",
        "why": "the store's product feed truncates before its slings and no printed size, weight or warranty could be read"
       },
@@ -1161,7 +1117,7 @@
        "specs": [
         {
          "k": "Leather",
-         "v": "Natural grain leather, grade not named"
+         "v": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
         },
         {
          "k": "Size",
@@ -1188,11 +1144,11 @@
          "v": "Not printed by the maker"
         }
        ],
-       "proof": "Read on Coach's own Indian store, coach.in, on 29 Dec 2026: MRP Rs 62,500 inclusive of tax, style CU044 B4 T2, natural grain leather, inside snap pocket, magnetic snap closure, handle with a 12 1/2 inch drop, fits a 15-inch laptop, 15 1/4 x 17 x 4 3/4 inches. The page prints no hardware metal and no warranty term, and 14-day returns are the only cover it offers. It prints no buyer rating or count.",
+       "proof": "Read on Coach's own Indian store, coach.in, on 29 Dec 2026: MRP Rs 62,500 inclusive of tax, style CU044 B4 T2, natural grain leather, inside snap pocket, magnetic snap closure, handle with a 12 1/2 inch drop, fits a 15-inch laptop, 15 1/4 x 17 x 4 3/4 inches. Coach's own leather guide, published October 2026, describes Natural Grain Leather as semi-vegetable tanned and never uses the words full grain anywhere on it, so no grade is claimed here. The page prints no hardware metal and no warranty term, and 14-day returns are the only cover it offers. It prints no buyer rating or count.",
        "what": "A large natural grain leather shoulder bag with a printed size and room for a 15-inch laptop.",
        "does": "It prints its measurements, its handle drop and what fits inside, which is more than most handbag pages give.",
        "beat": "Hidesign names its fittings as solid brass but prints no measurements and no warranty; Da Milano prints its size but not its metal. Coach answers three of the four facts and loses only on the metal.",
-       "checked": "29 Dec 2026",
+       "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
        "why": "A shoulder bag that takes a 15-inch laptop in natural grain leather, on a drop that sits under the arm rather than in the hand."
       },

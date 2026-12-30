@@ -1348,3 +1348,24 @@ a doctor is the person to ask about fit or pain.
 
 The other three branches are closed as unread, each with the figure that would open it. The cramps branch names the Rs 1,299 belt claiming FDA, ISO and gynaecologist approval
 with nothing behind any of the three as the example of what this category exists to keep off the shelf.
+
+### Bags: the leather-grade read, and one card that went out of stock (30 Dec)
+
+**The four brands checked, on their own pages, for what each actually prints about leather grade.** The finding is that none of them prints a grade word for the bags on
+this shelf, so no card was claiming something the maker had not said. "Grade not named" is now a checked statement rather than an assumption.
+
+- **Coach prints no grade anywhere, and that is itself the finding.** Its own leather guide (coach.com, published October 2026) walks through Glovetanned, Glovetanned Pebble,
+  Smooth Calf, Soft Grain, Crossgrain, Pebble, Signature Pebble, Nappa, Natural Grain, Sport Calf - and the words "full grain" do not appear once on the whole page. A buyer
+  will assume a Rs 34,500 bag is full grain unless told otherwise, so the cards now say what the house does name and do not imply the rest. The one real fact the guide does
+  print: **Natural Grain Leather is semi-vegetable tanned**, a process the guide says accentuates shade and colour variation. That line went onto the Radio Camera Bag and the
+  Brooklyn shoulder bag cards, with the guide as the source.
+- **Hidesign does use "full-grain" - for a different family.** Its leathers page lists East India (vegetable tanned), Luxury Exotic, Rugged Full-grain and Fashion. The Moon 04 is
+  East India vegetable-tanned leather and the Marina is natural grain Soweto; neither is the Rugged family, and neither page prints a grade. Both cards stand as written.
+- **Da Milano prints "Material: Saffiano Leather"** and nothing about the hide under it. Saffiano is a finish, so the card's "a textured finish, grade not named" is exact.
+- **Longchamp prints "Material: Cowhide leather"**, Rs 71,000, marked Available, 25 cm at the base x 23 cm high x 16 cm deep, metallic hardware "dark silver color" with no metal
+  named. Card stands.
+
+**The Coach Charter crossbody bag 19 came off the shelf.** Read in a browser on 30 Dec 2026, coach.in shows SOLD OUT where the add-to-bag control sits, MRP Rs 34,500, Black its
+only colour. It was right on the facts and it is kept as a candidate, not deleted from the record: the branch now leads with the **Coach Radio Camera Bag, Rs 26,999**, which
+was live add-to-bag the same morning, and the Charter returns to the sweep if stock does. This is the Cetaphil and Granix pattern - the pick was sound, the product went away,
+the branch moves and the reason is printed.
