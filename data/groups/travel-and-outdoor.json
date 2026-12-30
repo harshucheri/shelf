@@ -10,7 +10,6 @@
     {
      "slug": "hardshell",
      "name": "Hardshell",
-     "gate": "A shell that takes the belt without cracking, in the size that holds a week.",
      "picks": [
       {
        "brand": "American Tourister",
@@ -51,13 +50,9 @@
         }
        ],
        "proof": "Rs 5,720 for the medium check-in, read on the Flipkart page with the M option selected on 29 Dec 2026, 4.4 from 989 ratings. The listing sells this case in S, M and L; M is the 68 cm medium check-in, which is the 27 inch case the card names, and the link used to open on S, the small cabin. The card carried Rs 4,301 and 989 ratings read on 28 Dec from that wrong size. ",
-       "what": "A 68 cm hardshell check-in at Rs 5,390, for a week's clothes and the trip where the bag goes in the hold.",
-       "does": "Sixty-eight centimetres is the size that takes a week of clothes plus shoes, and it is the largest that most airlines still call medium, so it avoids the oversized-bag fee on a domestic flight. The polypropylene shell takes baggage-handler treatment better than the thin ABS that most Rs 2,000 check-in bags use, and the four wheels roll it loaded without the wobble that eight small wheels get on carpet.",
-       "beat": "Four wheels rather than eight means it will not spin in a tight aisle, and at 5,390 it costs twice the Kamiliant medium, which is rated 3.8 from 236 - so the money is buying the record as much as the shell. 989 ratings sits a hair under this shelf's thousand, stated rather than rounded up. Suits one or two hold trips a year where the bag has to survive the belt; anyone flying monthly should look at a soft bag with a lifetime warranty instead.",
        "checked": "2026-12-29",
        "evidenceNote": "Dimensions and weight are from the maker product page read 29 Dec 2026; the maker prints no litre capacity for this bag, so the card does not invent one from the box volume. Warranty wording is the maker policy, not the retailer badge: defects only, repair or replace at their discretion, capped at the product value.",
        "ratingsNote": "4.4 from 989 ratings on the Flipkart listing for the medium check-in, read 29 Dec 2026.",
-       "why": "A week of clothes in a size airlines still call a check-in, on wheels that roll straight.",
        "countLabel": "ratings",
        "distinct": "45 x 68 x 27 cm, printed by the maker"
       }
@@ -66,16 +61,12 @@
     {
      "slug": "soft",
      "name": "Soft",
-     "gate": "A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.",
-     "emptyHead": "No soft bag has both a buyer base and a printed denier",
-     "empty": "No soft bag here has both a buyer base and a printed denier. VIP's Tuscany II is the one on sale with a record, and VIP prints no denier, no zip specification and no wheel specification for it. That is the finding for this branch rather than a gap to keep searching: if none of the Indian soft-luggage brands print their fabric, the branch says so and stays empty.",
      "state": "read",
      "picks": []
     },
     {
      "slug": "cabin",
      "name": "Cabin",
-     "gate": "Fits the IndiGo cabin allowance with the wheels counted in, at a weight a 7 kg limit can live with.",
      "picks": [
       {
        "brand": "uppercase",
@@ -116,12 +107,8 @@
         }
        ],
        "proof": "Rs 2,280 on uppercase own store, read 29 Dec 2026, against a printed MRP of Rs 3,800. The maker prints the dimensions as 25 x 36.5 x 52 cm, the capacity as 47 litres and the weight as 2.26 kg. Warranty is 2000 days, and the policy says wheels, side and top handles, telescopic handle and lock are shipped as parts, shell cracks are replaced in India and zipper or stitching is repaired in India. No buyer rating is published on the product page. Re-opened on uppercase's own store on 29 Dec 2026: the page is live and prints Rs 2,280 against Rs 3,800, though its product record does not answer at .json.",
-       "what": "A hardshell cabin trolley at Rs 2,280 that measures 25 by 36.5 by 52 cm and holds 47 litres, which is the size that goes in an IndiGo cabin without an argument at the gate.",
-       "does": "It fits, and that is the whole job. IndiGo allows 55 by 35 by 25 cm with a 115 cm sum including handles and wheels; this bag is 52 cm at its longest and sums to 113.5 cm, so it clears both with 1.5 cm of slack on the sum. The 47 litres is more than a 7 kg allowance can fill with clothes, so the bag will feel empty before it feels small. The warranty is the other half: wheels, handles, telescopic handle and lock are shipped to you as parts, which is how a bag gets fixed without a trip to a service centre.",
-       "beat": "Where it loses: no buyer rating is published on the maker page, so nothing here rests on other buyers. At Rs 2,280 it is the cheapest way into a fitting cabin bag, and the shell feels it: this is a moulded hardshell with a printed recycling licence rather than a premium polycarbonate, and the 2000-day warranty covers parts and repairs rather than the bag being replaced outright. The 47 litres is generous to the point of being beside the point under a 7 kg cap. Suits the traveller who flies IndiGo often and wants a bag that never gets gate-checked.",
        "checked": "2026-12-29",
        "evidenceNote": "Dimensions, capacity, weight and the 2000-day warranty are printed on the maker product page, read 29 Dec 2026. The IndiGo allowance was read at source the same day on goindigo.in, which states 55 x 35 x 25 cm, a 115 cm sum, 7 kg, and that the dimension includes handles and wheels. The fit is arithmetic on the maker dimensions, not a measurement of my own. No rating is published for this product, and the card says so rather than borrowing a count from a sibling listing.",
-       "why": "Fits the cabin rules with the handles and wheels counted in, so it never goes in the hold.",
        "distinct": "25 x 36.5 x 52 cm, length x width x height, printed by the maker"
       },
       {
@@ -163,12 +150,8 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 2,799 unchanged, 4.4 from 6,861 ratings for the 21 inch cabin, where the listing's pooled count reads 6,856. 4.4 from 6,856 ratings on the Flipkart listing that carries the Rs 2,799 price; the three-year international warranty is American Tourister's own. Read 28 Dec 2026.",
-       "what": "A 55 cm hardshell cabin bag on eight wheels at Rs 2,799, the size that goes in the overhead bin on an Indian domestic flight.",
-       "does": "Fifty-five centimetres is the number that matters: it clears the cabin limits of IndiGo, Air India and Vistara, so it never goes to the belt and never gets lost. Eight wheels let it roll upright beside you in a queue and spin in a tight aisle, which four wheels cannot do. The shell takes the knocks of a cabin bag without cracking, the lock is built in rather than a padlock to lose, and three years of international warranty covers the handles and wheels, which are what fail first.",
-       "beat": "Hardshell means no give: it will not squeeze into a full overhead bin the way a soft bag does, and it scratches visibly. At Rs 2,799 it costs Rs 1,100 more than the Kamiliant below for the same cabin size, and the difference is the shell thickness and the warranty rather than the space. Suits a frequent flyer who only travels cabin and wants one bag that survives a year of it.",
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 6,861 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Clears the cabin limits of IndiGo, Air India and Vistara, so it flies with you.",
        "countLabel": "ratings",
        "distinct": "Hardshell polypropylene"
       },
@@ -211,16 +194,11 @@
         }
        ],
        "proof": "Rs 6,999 on Mokobara own store, against a printed Rs 11,999, read 29 Dec 2026. The maker prints 54 x 37.5 x 23.5 cm, 40 litres and 3.23 kg. Warranty on the Transit series is 3 years, and the policy names what is covered: wheels, zips, handles, nylon compression pad breakages and shell cracks, with spare parts shipped to the buyer rather than a trip to a service centre. No buyer rating is published on the product page. Re-opened on Mokobara's own store on 29 Dec 2026: still Rs 6,999, with every colourway at the same price.",
-       "what": "A polycarbonate cabin trolley at Rs 6,999 that prints 54 by 37.5 by 23.5 cm, 40 litres and 3.23 kg, and lands exactly on the IndiGo cabin allowance rather than under it.",
-       "does": "The numbers are all printed, which is rare in this branch: 54 cm long against IndiGo 55 cm limit, and a sum of 115 cm against a 115 cm limit. It fits, and it fits with nothing to spare, so a soft tape at the gate and a packed front pocket are the difference between the cabin and the hold. The shell is Makrolon polycarbonate rather than the moulded plastic on the cheaper card, which is what the extra Rs 4,700 buys, and the warranty ships parts to you.",
-       "beat": "Where it loses: it sits exactly on the IndiGo limit, so it is the bag most likely to be measured and the one with no slack if it is. The warranty is 3 years on the Transit series, while Mokobara gives 6 years on its main luggage line, so this is the shorter cover of the same brand. At Rs 6,999 it costs three times the uppercase card, which fits with 1.5 cm to spare; the money buys the polycarbonate shell and the part-shipping warranty, not more room. No rating is published, so nothing here rests on other buyers.",
        "checked": "2026-12-29",
        "evidenceNote": "Dimensions, capacity, weight, the Makrolon shell and the 3-year Transit warranty are from the maker product page and warranty page read 29 Dec 2026. The IndiGo allowance was read at source on goindigo.in: 55 x 35 x 25 cm, 115 cm sum, 7 kg, measured including handles and wheels. The fit is arithmetic on the printed dimensions. No rating is published for this product.",
-       "why": "Every cabin limit printed and measured, so you know it boards before you buy.",
        "distinct": "54 x 37.5 x 23.5 cm, printed by the maker"
       }
-     ],
-     "desc": "The cabin allowance is the fact this branch turns on, and it is tighter than most bags sold as cabin luggage. IndiGo takes one piece up to 55 by 35 by 25 cm, sum 115 cm, and the measurement includes handles and wheels, so a bag has to be measured as it stands, not as its shell. The first card fits with 1.5 cm to spare; the Mokobara Transit lands on exactly 115 cm, which is a fit with no margin at all. The trap to know about: Mokobara best-known bag, sold simply as The Cabin, measures 57.8 cm and 41 litres, which is 2.8 cm over IndiGo maximum and 2.6 cm over the sum. A bag sold as cabin luggage can still be a bag that gets checked, and the litre figure will not tell you. The litre figure matters less than it looks anyway: at 47 litres a cabin bag holds more than the 7 kg allowance lets you carry, so the weight, not the volume, is what stops you filling it."
+     ]
     }
    ],
    "blurb": "Cabin and check-in bags, by shell, wheels and warranty."
@@ -234,7 +212,6 @@
     {
      "slug": "universal",
      "name": "Universal",
-     "gate": "What it is rated to carry on the mains, and whether it earths: half a socket will not run a hair dryer.",
      "picks": [
       {
        "brand": "UGREEN",
@@ -246,7 +223,6 @@
        "images": [
         "photos/p6/adapter-ugreen-55001-1.jpg"
        ],
-       "why": "Carries the full load an Indian socket gives, so a hair dryer runs off it, earthed.",
        "proof": "UGREEN prints a 10 A maximum AC outlet protected by a 10 A fuse, 65 W of USB charging over two USB-C and one USB-A port, a grounded plug, retractable pins and four plug types (US, EU, UK, AU). Rs 6,449 on Ugreen's Indian store, read 29 Dec 2026; the listing carried no customer rating, so the printed rating and fuse are the evidence.",
        "specs": [
         {
@@ -270,25 +246,6 @@
        "bar": "2026-12-30",
        "distinct": "10 A maximum, 10 A fuse"
       }
-     ],
-     "fieldNote": "Swept on 29 Dec 2026: Ugreen's and Zebronics' Indian stores, Ambrane's store, Tanotis for the Swiss Skross, the marketplaces and the specialist travel-gear listings. Three candidates print the full mains rating this branch turns on - Zebronics' 150 and 650 and UGREEN's 55001 all carry 10 A / 2,500 W with a 10 A fuse. What separates them is the earth: only the UGREEN's plug is grounded, so only it passes an earth through to a three-pin appliance. Skross, the premium name here, is rated 5 A, which is half a socket.",
-     "more": [
-      {
-       "name": "Zebronics Travmate 650, Rs 2,499",
-       "why": "prints the same 10 A / 2,500 W AC output and the same 65 W USB-C as the UGREEN, but its plug is not grounded, so a three-pin appliance loses its earth"
-      },
-      {
-       "name": "Skross Combo World to India, Rs 3,083",
-       "why": "earths properly and takes plugs from eight countries, but it is rated 5 A / 250 V, which is half an Indian socket: a hair dryer will trip it or blow its fuse"
-      },
-      {
-       "name": "Ceptics universal adapters",
-       "why": "print no mains amperage on their Indian listings, so the one number this branch turns on cannot be read"
-      },
-      {
-       "name": "Marketplace universal adapters (Tukzer and the like)",
-       "why": "print neither an amperage nor an earth, and several are two-pole only"
-      }
      ]
     }
    ],
@@ -303,7 +260,6 @@
     {
      "slug": "umbrellas",
      "name": "Umbrellas",
-     "gate": "Something that keeps the sun off in May and does not turn inside out in July.",
      "picks": [
       {
        "brand": "Popy",
@@ -336,11 +292,7 @@
         }
        ],
        "proof": "4.5 from 481 ratings on the Flipkart listing that carries the Rs 593 price; the count is small because the category is bought offline, not because the product is new. Read 28 Dec 2026.",
-       "what": "A compact three-fold umbrella with a silver-coated canopy at Rs 593, for a Delhi summer that is 45 degrees at four in the afternoon and raining by seven.",
-       "does": "The silver coating is the part that earns it: it reflects the sun instead of soaking it, so the inside of the umbrella is measurably cooler to stand under than a plain black one, and it does not fade the canopy in one season. Three folds means it goes in a bag, the steel ribs hold shape in wind that turns cheap umbrellas inside out, and it opens with one hand.",
-       "beat": "It is not a storm umbrella - a three-fold canopy is small, so shoulders get wet in heavy rain, and the silver coating scuffs off the folds after a year or two of daily use. 481 ratings is a thin record next to a mass-market umbrella, because this category is still bought in shops. Suits a commute bag; anyone walking a distance in monsoon rain wants a large two-fold instead.",
        "checked": "2026-12-29",
-       "why": "The silver coating reflects the sun, so the inside stays cooler on a Delhi May afternoon.",
        "distinct": "3-fold, compact"
       }
      ]
@@ -348,7 +300,6 @@
     {
      "slug": "raincoats",
      "name": "Raincoats",
-     "gate": "A jacket that keeps a commute dry and states the waterproofing it claims.",
      "picks": [
       {
        "brand": "Decathlon",
@@ -389,12 +340,8 @@
         }
        ],
        "proof": "4.7 from 2,600 reviews on Decathlon's own page, which prints 20,000 mm H2O waterproofing to JIS 1092 and 15,000 g/sqm/24h breathability, for Rs 7,999. Read 28 Dec 2026.",
-       "what": "A three-layer waterproof shell at Rs 7,999, and the only raincoat on this shelf that prints the hydrostatic head it claims.",
-       "does": "Twenty thousand millimetres is the number that matters in a Delhi monsoon: a jacket needs about 5,000 mm to keep a commute dry and anything under 1,500 mm wets through in ten minutes of real rain. The three-layer build bonds the membrane to both the outer fabric and a thin inner scrim, so there is no loose lining to soak up water and the jacket packs to the size of a paperback. The hood adjusts in height and has a semi-rigid peak that keeps rain off glasses, and the pockets close with zips rather than flaps.",
-       "beat": "It wins on being the only card here that answers the gate with a figure instead of the word waterproof, and 20,000 mm with 15,000 g breathability is a mountain shell's spec, not a commute coat's. Where it loses is price and cut: Rs 7,999 is three times the green Decathlon below it, and a fitted hiking cut with raglan sleeves sits under a backpack well but covers less of the thigh than a long commute coat. Cost to own is the jacket and nothing else - the membrane needs no re-proofing spray if it is washed in the right detergent. Suits someone who walks or cycles to work through the monsoon and wants a jacket that also does a hill trip.",
        "checked": "2026-12-29",
        "countLabel": "reviews",
-       "why": "Twenty thousand millimetres of waterproofing: monsoon-proof, not shower-proof.",
        "bar": "2026-12-30",
        "distinct": "20,000 mm H2O, measured to JIS 1092"
       },
@@ -425,12 +372,8 @@
         }
        ],
        "proof": "4.7 from 4,182 reviews on Decathlon's own page, which prints 5,000 mm H2O waterproofing, for Rs 2,499. Read 28 Dec 2026.",
-       "what": "A 5,000 mm coated rain shell at Rs 2,499, cut for a walk or a scooter ride rather than a mountain.",
-       "does": "Five thousand millimetres is the figure that keeps a commute dry - the rain that soaks a rider on a scooter in ten minutes does not get through it - and it is stated on the page rather than implied by the word waterproof. The coating is lighter and stiffer than a membrane, which is why the jacket costs a third of the one above, and the two pockets close with a rip tab over a zip so a phone stays dry.",
-       "beat": "It wins on price and on the sample: 4,182 reviews is the largest owner base of any raincoat here, and at Rs 2,499 it costs less than half the MH500. Where it loses is the build - a coating rather than a membrane, no breathability figure printed, so a fast walk in warm rain gets clammy, and 5,000 mm is a commute number, not a hill number. Cost to own: the jacket, and a re-proofing wash every season or two. Suits a daily two-wheeler or pedestrian commute in a city monsoon.",
        "checked": "2026-12-29",
        "countLabel": "reviews",
-       "why": "Five thousand millimetres is enough for a scooter commute, and it folds under the seat.",
        "distinct": "5,000 mm H2O, coating"
       }
      ]
@@ -438,9 +381,6 @@
     {
      "slug": "shoe-covers",
      "name": "Shoe covers",
-     "gate": "Covers that stay on through a puddle and grip on a wet floor, not plastic bags for one walk.",
-     "emptyHead": "Shoe covers are a disposable, and nothing here is more",
-     "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them.",
      "state": "read",
      "picks": []
     }
@@ -456,7 +396,6 @@
     {
      "slug": "cleaning",
      "name": "Cleaning",
-     "gate": "Something that lifts road film without dulling the clear coat, with the dilution stated.",
      "picks": [
       {
        "images": [
@@ -489,13 +428,9 @@
        "url": "https://wavex.in/products/wavex-wash-and-wax-car-shampoo",
        "image": "photos/p3/shampoo-wavex-1l.jpg",
        "proof": "Rs 584 for the 1 L bottle on Wavex's own store, read 29 Dec 2026; the page states pH balanced, Brazilian wax polymers, and the dilution - 20 ml per 3 to 4 L for a bucket wash, 100 ml per 900 ml for a foam wash - and prints 4.69 from 45 reviews, shown here to one decimal. Re-opened on Wavex's own store on 29 Dec 2026: still Rs 584.",
-       "what": "A pH-balanced wash shampoo with wax polymers in it, one litre, dosed at 20 ml a bucket.",
-       "does": "At 20 ml a bucket a litre is about fifty washes, so the cost per wash is nearer eleven rupees than the price on the bottle suggests, and the wax polymers leave a slick surface that water beads off until the next wash. Being pH balanced matters on a car because a harsh alkaline shampoo strips whatever wax or sealant is already on the paint, and then you are re-waxing every month instead of every third.",
-       "beat": "Against the wax it promises: the complaint that repeats across the seven written reviews on Flipkart is that it foams but leaves no wax finish - one owner writes that it generates foam but no wax-slick surface - and three of those seven reviews are one or two stars. Four of 81 ratings are one star and nine are at or below two. The dilution is the honest part of the card: 20 ml for a bucket, 100 ml for a foam wash, so a litre is roughly fifty bucket washes. What it is not: a wax. A reader who wants the beading wants the polish card next door.",
        "checked": "2026-12-29",
        "evidenceNote": "Marketplace figure governing: Flipkart 4.2 from 81 ratings and 7 written reviews, read 30 Dec 2026, with the maker store's 4.69 from 45 shown as secondary. The dilution figures are the maker's own page. The complaint theme is from the written reviews, not from a test.",
        "countLabel": "reviews",
-       "why": "Twenty millilitres a bucket, so a litre does about fifty washes.",
        "ratingsNote": "4.2 from 81 ratings on Flipkart, read 30 Dec 2026, the marketplace figure that governs; the maker's own store shows 4.69 from 45, a self-selected sample",
        "distinct": "20 ml per 3 to 4 L of water for a bucket wash; 100 ml per 900 ml for a foam wash"
       }
@@ -504,7 +439,6 @@
     {
      "slug": "polish",
      "name": "Polish",
-     "gate": "A wax that beads water for weeks and does not leave the paint streaky.",
      "picks": [
       {
        "brand": "3M",
@@ -533,11 +467,7 @@
         }
        ],
        "proof": "4.4 from 560 ratings on the Flipkart listing that carries the Rs 580 price. Read 28 Dec 2026.",
-       "what": "A 220 g tin of 3M paste wax at Rs 580, for the afternoon you decide the car's paint has gone dull.",
-       "does": "Paste wax does what a spray does not: it fills the fine swirls, lays down a layer that beads water for weeks, and makes the next wash easier because dirt sits on the wax rather than the paint. One tin does six to eight full applications, so a year of waxing twice costs Rs 580 plus the cloths.",
-       "beat": "Against Formula 1 Carnauba, the obvious alternative at a fifth of the price: Rs 2.64 a gram against Rs 0.85. That is not the whole comparison - the cheaper one carries 1,399 ratings with 5.8 per cent one-stars against this one's 3.9 per cent on 565 - so a buyer is choosing between a lower complaint rate on a smaller sample and a lower price on a bigger one, not between good and bad. What is not established: no 3M maker page was read for this pass, so the card rests on the marketplace alone, and the negative review text was not reachable on the default sort, so this product's complaint theme is unestablished rather than absent.",
        "checked": "2026-12-29",
-       "why": "A cream wax that fills fine swirls and leaves a slick barrier against mud and tar.",
        "bar": "2026-12-30",
        "ratingsNote": "4.4 from 565 ratings on Flipkart, read 30 Dec 2026; it was 560 when the card was written on 28 Dec and the score has not moved",
        "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565).",
@@ -548,7 +478,6 @@
     {
      "slug": "accessories",
      "name": "Accessories",
-     "gate": "An accessory that solves a problem the car actually has, not one the listing invented.",
      "picks": [
       {
        "images": [
@@ -581,13 +510,9 @@
        "url": "https://wavex.in/products/wavex-edgeless-microfiber-towel-400gsm-40x40cm",
        "image": "photos/p3/cloth-wavex-400gsm.jpg",
        "proof": "Rs 299 for the 40 x 40 cm towel on Wavex's own store, read 29 Dec 2026; the page states 400 GSM plush microfiber with an edgeless design for scratch-free, streak-free cleaning, safe on paintwork, glass and interiors, and prints 4.17 from 6 reviews, shown here to one decimal. Re-opened on Wavex's own store on 29 Dec 2026: still Rs 299.",
-       "what": "A 40 by 40 cm plush microfiber towel at 400 GSM with no sewn border, the weight and the edge that decide whether a towel dries a car or scratches it.",
-       "does": "It lifts water off paint in one pass and holds it, so you dry a panel with one stroke instead of rubbing the same spot, and the edgeless construction means there is no stitched hem to drag a line through the clear coat. At 400 GSM it is dense enough to buff polish off without pressure, which is where swirl marks come from.",
-       "beat": "It is the edgeless single towel, and that is the whole case: one 400 GSM towel that lifts water in a pass and cannot scratch because there is no hem. It is not the better-evidenced one in this branch - Greensify's five-pack at 4.0 from 155 ratings is the towel with a real sample, and a reader who wants the evidence should take that. The choice here is single versus pack, not good versus bad.",
        "checked": "2026-12-29",
        "evidenceNote": "Maker's own page for the GSM and the edgeless construction, read 29 Dec 2026. No marketplace aggregate exists for this exact towel, which the card states; the six reviews on the maker's store establish no pattern.",
        "countLabel": "reviews",
-       "why": "Lifts water off paint in one pass, and the edgeless edge cannot scratch.",
        "ratingsNote": "no Flipkart listing for this exact towel was found on 30 Dec 2026; the maker's store carries six reviews, which is not a sample",
        "distinct": "Edgeless, no sewn border"
       }
@@ -606,7 +531,6 @@
     {
      "slug": "everyday-tote",
      "name": "Everyday tote",
-     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Craft & Glory",
@@ -649,12 +573,8 @@
         }
        ],
        "proof": "Read on Craft & Glory's own store on 29 Dec 2026: Rs 10,990 for the saddle tan, printed full-grain pull-up leather from an LWG gold-rated tannery, 100% solid brass hardware, YKK zips, hand-set copper rivets, 13.5 x 12 x 6 inches with a padded 13-inch laptop sleeve. The warranty page prints 24 months and names what it covers: leather structural failure, hardware defects (rivets, buckles, eyelets, zippers) and stitching failures. The store prints no buyer rating or count for this bag.",
-       "what": "A full-grain leather tote that takes a 13-inch laptop and a working day, with the leather, the brass and the warranty all printed by the maker.",
-       "does": "It names the tannery's certification, the metal of its fittings and a two-year warranty that covers the stitching, which is where a cheap tote opens up first.",
-       "beat": "Outback Dublin states full-grain leather and solid metal but warrants for one year, and does not name the metal. Carmanyaa states vegetable-tanned full grain and solid brass but prints no warranty at all.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record and warranty policy, read 29 Dec 2026.",
-       "why": "Full-grain leather from a gold-rated tannery, solid brass, two-year warranty on stitching.",
        "bar": "2026-12-30",
        "distinct": "Full-grain pull-up, from an LWG gold-rated tannery"
       },
@@ -703,12 +623,8 @@
         }
        ],
        "proof": "Read on Outback's own store on 29 Dec 2026: Rs 11,999 for the black, full-grain leather exterior, organic cotton lining, solid metal hardware, YKK zips, 21 litres, 41 x 34 x 15 cm, 0.78 kg, fits a 13-inch MacBook Air, one-year warranty, 30-day returns. The 4.9 from 126 reviews shown on the page is the store's own rating, not this bag's sample, so it is not used as evidence here.",
-       "what": "A full-grain leather tote with a zip top, a measured 21 litres and a 780 g empty weight.",
-       "does": "It is the only bag found that prints litres, centimetres and weight together, so the size is a fact rather than a photograph.",
-       "beat": "Craft & Glory wins on the warranty: 24 months covering stitching and hardware against one year here, and it names its metal as solid brass where Outback says only solid metal.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
-       "why": "Full-grain Dublin leather with a zip across the top of 21 litres.",
        "bar": "2026-12-30",
        "distinct": "Full-grain leather, exterior"
       },
@@ -753,12 +669,8 @@
         }
        ],
        "proof": "Read on Carmanyaa's own store on 29 Dec 2026: Rs 8,699 for Solar Rust, vegetable-tanned full-grain leather left unsealed so it patinas, solid brass fittings, cotton lining, 40 cm at the top and 30 cm at the base x 28 cm high x 15 cm deep, 24 cm handle drop. The store prints no warranty term for this bag, and no buyer rating. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
-       "what": "A vegetable-tanned full-grain leather tote with solid brass, measured to the centimetre.",
-       "does": "It prints the leather grade, the brass and the full size, and leaves the hide unsealed so it darkens with use instead of peeling.",
-       "beat": "It has no warranty printed at all, which is the one thing both bags above it do state, so it cannot lead the branch however good the leather is.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification, read 29 Dec 2026.",
-       "why": "Vegetable-tanned full grain with solid brass, sized to the centimetre, no warranty printed.",
        "distinct": "Vegetable-tanned full grain, unsealed"
       }
      ]
@@ -766,7 +678,6 @@
     {
      "slug": "work-backpack",
      "name": "Everyday and work backpack",
-     "gate": "A pack that carries a laptop and a day, with the fabric, zips and warranty printed by the maker.",
      "picks": [
       {
        "brand": "Eleven Theory",
@@ -809,12 +720,8 @@
         }
        ],
        "proof": "Read on Eleven Theory's own store on 29 Dec 2026: Rs 9,990, 1680D Cordura ballistic nylon, YKK Racquet Coil zips (#8 on the main opening, lockable), 24 litres measured usable, 48 x 32 x 20 cm, 1.28 kg, 230D high-tenacity polyester lining, WOOJIN POM hardware, 3D spacer mesh back panel over EVA foam, suspended laptop sleeve with a 1-inch raised false bottom, 30-day returns and a lifetime warranty that registers itself at purchase. The store prints no buyer rating or count.",
-       "what": "A 24-litre backpack in 1680D Cordura with YKK zips and a suspended laptop sleeve, carrying a lifetime warranty.",
-       "does": "It prints every fact that decides a technical bag: the fabric weight, the zipper maker, the litres measured rather than claimed, and a warranty that lasts.",
-       "beat": "Mokobara's Coupe prints its size and 28 litres but names its fabric only as premium nylon, names no zipper maker and prints no warranty term.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed specification block, read 29 Dec 2026.",
-       "why": "1680D Cordura, YKK zips, 24 litres measured, and a lifetime warranty.",
        "bar": "2026-12-30",
        "distinct": "1680D Cordura ballistic nylon"
       },
@@ -855,12 +762,8 @@
         }
        ],
        "proof": "Specification read on Bellroy's own store on 29 Dec 2026: 26 litres measured by filling the bag and measuring the filling, 33.7 oz, external 21.7 x 13.8 x 6.3 inches, strap length 18.1 to 31.5 inches, main material Baida nylon with a composition of 70% recycled nylon, 20% recycled polyester and 5% other, water-resistant coated zippers, AirTag slip pocket, and a 6-year warranty covering faults in materials and workmanship. The Indian price was read the same day on Tata CLiQ Luxury: Rs 23,995 against an MRP of Rs 25,500, inclusive of tax, sold by Quests Creative, listed there as the Bronze Venture Ready Medium Backpack. The maker does not name the zipper brand and prints no buyer rating or count for this bag.",
-       "what": "A 26-litre commuter backpack in recycled Baida nylon with a measured capacity and a six-year warranty.",
-       "does": "It prints the capacity by the filling method, the full composition percentages, the external dimensions and the strap range, so both the fit and the fabric are facts.",
-       "beat": "It is behind the Cordura bag only because it does not name its zipper maker, and its warranty runs six years against a lifetime.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's specification from bellroy.com and Indian price from Tata CLiQ Luxury, both read 29 Dec 2026.",
-       "why": "26 litres measured by filling, recycled Baida nylon, six-year warranty on the maker's spec.",
        "bar": "2026-12-30",
        "distinct": "Baida nylon, 70% recycled nylon and 20% recycled polyester"
       },
@@ -903,39 +806,16 @@
         }
        ],
        "proof": "Read on Decathlon India on 29 Dec 2026: Rs 4,999 against an MRP of Rs 9,999, 22 litres, 10-year warranty, 30-day returns, and 4.8 from 921 reviews on Decathlon's own listing. The specification block that would carry the fabric, the denier and the dimensions renders by script and did not appear in the page text, so those three facts are recorded as unread rather than absent.",
-       "what": "A 22-litre hiking backpack with a ten-year warranty and a large buyer sample behind it.",
-       "does": "It is the only bag in this branch with a ten-year warranty, and the only one whose rating rests on a product-level sample of 921 reviews rather than a store average.",
-       "beat": "On the warranty it is the strongest of the four: ten years against Eleven Theory's lifetime registration and Bellroy's six, on a pack that costs a fifth of either. What it does not print is the fabric weight, the zip maker and the dimensions, which the other three do, so it cannot be compared on construction - only on the promise. Satisfaction, as a footnote rather than a reason: 4.8 from 921 ratings on the listing, a large sample for this category. The fabric and the zipper maker are not readable on the page, so it cannot lead a branch whose first question is what the bag is made of, however good its warranty is.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store listing, read 29 Dec 2026; specification block script-rendered and not readable.",
-       "why": "A ten-year warranty on a 22 litre pack: a decade behind the seams, not a season.",
        "bar": "2026-12-30",
        "distinct": "Not printed in the page text read"
-      }
-     ],
-     "more": [
-      {
-       "name": "Mokobara Transit 20L, Rs 5,499",
-       "why": "prints 20 litres and a 15-inch laptop compartment but names its materials only as durable water-resistant, names no zipper maker and no warranty"
-      },
-      {
-       "name": "Uppercase, backpack range",
-       "why": "the store's product feed returns luggage first and no technical backpack with a printed fabric weight or zipper maker could be read"
-      },
-      {
-       "name": "Peak Design Everyday Backpack, 20 L and 30 L",
-       "why": "names its own UltraZips and MagLatch hardware but the page read prints no warranty term and no fabric weight, so two of the four facts are missing"
-      },
-      {
-       "name": "Uppercase Ryder, Rs 1,599",
-       "why": "prints a 750-day warranty and GRS recycled content but no fabric weight, no zipper maker and no dimensions"
       }
      ]
     },
     {
      "slug": "compact-carry",
      "name": "Compact carry",
-     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Coach",
@@ -978,12 +858,8 @@
         }
        ],
        "proof": "Read on Coach's own Indian store in a browser on 30 Dec 2026: MRP Rs 26,999 inclusive of tax, style CCB51 BLK, natural grain leather, zip closure, detachable strap with a 55.2 cm drop, 22.9 x 15.2 x 6.3 cm, 430 g, add-to-bag live and Black the only colour. Coach's own leather guide, published October 2026, describes Natural Grain Leather as semi-vegetable tanned and never uses the words full grain anywhere on it, so no grade is claimed here. The page prints no hardware metal and no warranty term, and prints no buyer rating or count. The Coach Charter 19 that led this branch was sold out at the maker when re-read on 30 Dec 2026, Black its only colour, so it came off and this bag leads.",
-       "what": "A camera-shaped crossbody in natural grain leather, with its size and weight printed.",
-       "does": "It carries the same printed measurements and weight as the bag above at a larger size, in natural grain rather than pebbled leather.",
-       "beat": "It loses on the two facts Coach does not print for any bag here: the hardware metal and a warranty. Hidesign's Marina below names solid brass and a lock-and-key closure but prints no size at all, which is the fact a buyer needs first.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store read in a browser, plus the maker's own leather guide, both 30 Dec 2026.",
-       "why": "Natural grain leather that shows its own texture, in a shape that keeps phone and camera apart.",
        "bar": "2026-12-30",
        "distinct": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
       },
@@ -1020,34 +896,15 @@
         }
        ],
        "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 11,995, natural grain Soweto leather, solid brass hardware including a lock-and-key closure and a fully leather-lined bound flap. The page prints no measurements, no warranty term and no buyer rating or count. Closure and measurements re-read on the maker's own page on 29 Dec 2026.",
-       "what": "A small crossbody in natural grain leather with solid brass and a lock-and-key closure.",
-       "does": "It names its metal as solid brass and lines the flap in leather, which is more than the two bags above say about their fittings.",
-       "beat": "It prints no size at all, so a reader cannot tell whether it fits what they carry, and it prints no warranty.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026.",
-       "why": "Natural grain leather with solid brass and a lock: a small bag built like a case.",
        "distinct": "Natural grain Soweto leather, grade not named"
-      }
-     ],
-     "more": [
-      {
-       "name": "Coach Charter crossbody bag 19",
-       "why": "the lead of this branch until it sold out at the maker on 30 Dec 2026, Black its only colour; it was right on the facts and comes back on the sweep if stock returns"
-      },
-      {
-       "name": "Mokobara sling range",
-       "why": "the store's product feed truncates before its slings and no printed size, weight or warranty could be read"
-      },
-      {
-       "name": "Da Milano crossbody range",
-       "why": "the house prints measurements and a leather name but no hardware metal and no warranty, the same two gaps that put its shopper third on the handbag branch"
       }
      ]
     },
     {
      "slug": "handbag",
      "name": "Handbag",
-     "gate": "Leather grade named, measurements given, closure named, warranty where the maker gives one.",
      "picks": [
       {
        "brand": "Coach",
@@ -1090,12 +947,8 @@
         }
        ],
        "proof": "Read on Coach's own Indian store, coach.in, on 29 Dec 2026: MRP Rs 62,500 inclusive of tax, style CU044 B4 T2, natural grain leather, inside snap pocket, magnetic snap closure, handle with a 12 1/2 inch drop, fits a 15-inch laptop, 15 1/4 x 17 x 4 3/4 inches. Coach's own leather guide, published October 2026, describes Natural Grain Leather as semi-vegetable tanned and never uses the words full grain anywhere on it, so no grade is claimed here. The page prints no hardware metal and no warranty term, and 14-day returns are the only cover it offers. It prints no buyer rating or count.",
-       "what": "A large natural grain leather shoulder bag with a printed size and room for a 15-inch laptop.",
-       "does": "It prints its measurements, its handle drop and what fits inside, which is more than most handbag pages give.",
-       "beat": "Hidesign names its fittings as solid brass but prints no measurements and no warranty; Da Milano prints its size but not its metal. Coach answers three of the four facts and loses only on the metal.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
-       "why": "Takes a 15-inch laptop in natural grain leather, on a drop that sits under the arm.",
        "bar": "2026-12-30",
        "distinct": "Natural grain leather, semi-vegetable tanned per Coach's own leather guide; grade not named"
       },
@@ -1136,12 +989,8 @@
         }
        ],
        "proof": "Read on Hidesign's own store on 29 Dec 2026: Rs 9,796.50 for the tan, vegetable-tanned leather tanned with natural seeds and barks, a leather tab with a solid brass fitting, room for a 15-inch laptop and a slip pocket at the back. The page prints no leather grade, no measurements in centimetres and no warranty term, and the store's refund policy prints none either. It prints no buyer rating or count.",
-       "what": "A vegetable-tanned leather tote with solid brass fittings and room for a 15-inch laptop.",
-       "does": "It names how the hide was tanned and what its fittings are made of, which is more than the rest of this branch prints.",
-       "beat": "It names the metal, which neither bag above it does, but it prints no measurements in centimetres and no warranty, so it answers two of the four facts.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product record and refund policy, read 29 Dec 2026.",
-       "why": "Vegetable-tanned leather, solid brass, room for a 15-inch laptop: ages rather than wears.",
        "distinct": "Vegetable-tanned with natural seeds and barks, grade not named"
       },
       {
@@ -1181,12 +1030,8 @@
         }
        ],
        "proof": "Read on Da Milano's own store on 29 Dec 2026: Rs 21,999 for the walnut, saffiano leather, zip closure over two compartments, two zip and two open pockets inside and two open pockets outside, 32.5 cm long x 11.5 cm wide x 25 cm high. Saffiano is a textured finish and the page does not say whether the hide under it is full grain. The page prints no hardware metal and no warranty term; the refund policy offers an exchange for a defective or wrong item and nothing longer. It prints no buyer rating or count.",
-       "what": "A saffiano leather shopper with a zip top, two compartments and its measurements printed.",
-       "does": "It prints its full size and its pocket layout, which most handbags do not.",
-       "beat": "It prints its measurements but not its metal and not a warranty, so it answers two of the four facts, the same two as the Hidesign above it.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own store, printed product details and refund policy, read 29 Dec 2026.",
-       "why": "Saffiano resists scuffs and rain, in a shopper wide enough for a laptop and zipped.",
        "distinct": "Saffiano, a textured finish, grade not named"
       },
       {
@@ -1226,31 +1071,9 @@
         }
        ],
        "proof": "Read on Longchamp's own Indian store, longchamp.com/in, on 29 Dec 2026: Rs 71,000, reference L1512987P55, cowhide leather, 25 cm at the base x 23 cm high x 16 cm wide, dark silver colour metallic hardware, recycled jacquard lining in polyamide and polyester, zip and snap closure, detachable adjustable strap, one zipped and one flat pocket inside, available, 30-day returns. The page prints no leather grade, no metal for its hardware and no warranty term - its care section gives advice rather than cover. It prints no buyer rating or count.",
-       "what": "A small cowhide leather handbag with its measurements printed and a zip-and-snap closure.",
-       "does": "It prints its size in centimetres and what the lining is made of, and leaves the hide unnamed beyond cowhide.",
-       "beat": "It answers fewer of the four facts than any bag above it: no grade, no metal and no warranty, where Coach prints its size and fit and Hidesign prints its metal.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026.",
-       "why": "Cowhide that softens with use, in a shape that folds flat but still zips shut.",
        "distinct": "Cowhide leather, grade not named"
-      }
-     ],
-     "more": [
-      {
-       "name": "Michael Kors Jet Set Travel Large Tote, Rs 14,000 on Tata CLiQ",
-       "why": "the maker's own page prints the composition as bonded leather blend, 55% bonded leather with 40% polyester, which is leather fibre glued to a backing and the bottom of the grade ladder"
-      },
-      {
-       "name": "Charles & Keith Ivette Woven Shoulder Bag, Rs 10,999",
-       "why": "the product page prints no material, no measurement and no hardware anywhere in the text, so the bag cannot be judged on any of the four facts"
-      },
-      {
-       "name": "Esbeda croco-stripe handbag",
-       "why": "prints a six-month warranty, the only mid-market house here that does, but no material and no measurements, so grade and fit cannot be judged"
-      },
-      {
-       "name": "Kate Spade, India store",
-       "why": "katespade.in is unreachable from here, tunnel failure, so no maker record could be read at all"
       }
      ]
     }
@@ -1266,7 +1089,6 @@
     {
      "slug": "multi-day-trekking",
      "name": "Multi-day trekking pack",
-     "gate": "",
      "picks": [
       {
        "brand": "Deuter",
@@ -1313,12 +1135,8 @@
         }
        ],
        "proof": "Read on deuter.in and deuter.com on 30 Dec 2026. The brand's India store prices it at Rs 20,999 and showed it out of stock that day. The maker's own page prints 2,050 g, 50 litres plus a 10-litre lid, 75 x 34 x 25 cm, a recommended load of 8 to 15 kg, a back length of 42 to 62 cm for a body height of 170 to 205 cm, a round profile frame in permanently elastic spring steel, VariSlide back-length adjustment, VariFlex and pull-forward hip fins and a two-way adjustable sternum strap.",
-       "what": "A multi-day trekking pack that prints the load it carries and the back it fits.",
-       "does": "It answers the two questions a pack buyer cannot judge from a photograph - how much weight it is built for, and whether it will sit on your back - and then carries that load on a spring-steel frame with a harness that adjusts to your torso.",
-       "beat": "No pack was on this shelf before, and the litre count is what packs are sold on. This one is built for 8 to 15 kg, so anything heavier belongs in a different pack whatever the litres say, and the 42 to 62 cm back range says who it fits. It was out of stock at the brand's India store on 30 Dec 2026 at Rs 20,999, which is the stock position rather than a reason to leave the branch blank.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own specification page plus the brand's India store for the price and stock, both read 30 Dec 2026.",
-       "why": "Prints the load it carries, 8-15 kg, and the back it fits, 42-62 cm.",
        "buyLabel": "Deuter India price and stock",
        "bar": "2026-12-30",
        "distinct": "8-15 kg recommended, printed by the maker"
@@ -1328,7 +1146,6 @@
     {
      "slug": "daypack",
      "name": "Daypack",
-     "gate": "A pack that prints its recommended load, its back-length range and its weight.",
      "picks": [
       {
        "brand": "Deuter",
@@ -1370,12 +1187,8 @@
         }
        ],
        "proof": "Rs 8,074 on Flipkart for the 24 L, against a listed Rs 8,499, read 30 Dec 2026. The specification is the maker's own, read the same day on Deuter's product page (pimcore.deuter.com, AC Lite 24): 930 g, 24 litres, 57 x 30 x 23 cm, a recommended load of 3-6 kg, a back length of 44-54 cm for a body height of 170-195 cm, 600D polyester body with 210D polyamide, the Aircomfort ventilated back, a detachable rain cover and a 2 L hydration sleeve. No warranty term is printed on that page.",
-       "what": "A 930-gram daypack that prints what it is built to carry and who it fits, rather than describing its pockets.",
-       "does": "It carries three to six kilos on a ventilated back for a day out, with the rain cover detachable and a sleeve for two litres of water. It is the pack for a long day rather than a laptop commute, and the printed back-length range is what makes the fit a measurement instead of a guess.",
-       "beat": "The comparison here is against the Wildcraft Daypack 30, the one a reader is most likely to see first: Wildcraft shows 4.2 from 70 buyers and prints no fabric, no denier and no weight at all. That is a crowd without a product. Deuter is the mirror image - a product without a crowd, because the Indian listing has no ratings yet - and of the two absences only this one can be carded, because the specification is the reason to buy a pack and it is all here. What it does not have: no warranty term is printed, and no buyer record exists in India, so a reader is buying on the maker's specification alone.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page read 30 Dec 2026 for every figure; the price is Flipkart's, read the same day. No buyer record exists on the Indian listing and no warranty term is printed, both stated on the card rather than left blank.",
-       "why": "Prints its load, 3-6 kg, and the back it fits, 44-54 cm, at 930 g.",
        "bar": "2026-12-30",
        "distinct": "930 g for 24 litres, 57 x 30 x 23 cm"
       }
@@ -1384,10 +1197,7 @@
     {
      "slug": "travel-pack",
      "name": "Travel pack",
-     "gate": "A travel pack that prints its volume, its loaded dimensions and its carry system, with a price in India.",
-     "state": "read",
-     "emptyHead": "Read, but no Indian price",
-     "empty": "Read on 30 Dec 2026. Osprey's Farpoint 40 is the right object for this branch - 40 litres, 1.48 kg, a printed load range of 7-16 kg, bluepass-certified recycled 210D and 420D nylon - and it cannot be carded for one reason: no Indian retailer has it in stock at a buyable price. adventurepoint.in lists it at Rs 12,600 and addventureindia.com at Rs 17,900, both out of stock the same day, and Flipkart carries no Farpoint 40 at all. A price on an out-of-stock listing is not a price. What would open it is any Indian listing in stock, or Amazon.in readable for a score, which the browser refuses."
+     "state": "read"
     }
    ]
   }

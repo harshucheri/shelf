@@ -10,7 +10,6 @@
     {
      "slug": "best-overall",
      "name": "Best overall",
-     "gate": "Suspension on all four wheels, a flat recline, and a fold that works with the canopy and basket on.",
      "picks": [
       {
        "brand": "Joie",
@@ -66,30 +65,17 @@
         }
        ],
        "proof": "Rs 26,999 (MRP) on the Mothercare listing that names the SKU, item 96728519, read 29 Dec 2026. The certification is printed in Joie's own instruction manual for the Pact Pro: EN 1888-2:2018+A1:2022, suitable up to 22 kg or four years. Joie's product page prints all-wheel suspension and lockable front swivel wheels; a UK retailer enumerates it as four-wheel all-wheel suspension.",
-       "what": "A compact stroller with a lie-flat seat that folds one-handed into a shape 24 cm deep.",
-       "does": "Takes a newborn flat and a four-year-old upright, absorbs a footpath on all four wheels, and stands folded in a boot or a hallway.",
-       "why": "Certified to EN 1888-2, 6.3 kg, and folds 24 cm deep with the canopy on.",
-       "beat": "It costs more than the Muze: Rs 26,999 against Rs 14,599, and that is the one number where it loses. On the two that decide a stroller in Delhi it wins plainly. Weight: 6.3 kg against 10.8 kg on Joie's own sheet for the Muze, which is the difference between lifting it into a boot with one hand and using both. Fold: 24.3 cm deep against 40 cm, with the canopy and basket still on. Carry limit: 22 kg, about four years, printed in the manual - where the Muze's Indian listing prints 15 kg against the maker's 22 kg, and nobody says which is right. Suspension: all four wheels, on Joie's own product page for this model. The brake is a single step-on lever on the rear axle; the front wheels swivel and lock for a footpath. Not printed anywhere and so not claimed: the wheel material and whether the tyres are puncture-proof. Spares: no published parts list in India; Joie is sold and serviced here through Mothercare and FirstCry, with a two-year warranty from Joie India, so ask the seller before buying.",
        "evidenceNote": "Source classes. The maker's instruction manual, the PDF on Joie's own download server, for the certification (EN 1888-2:2018+A1:2022), the 22 kg or four year carry limit, and the brake and front swivel lock procedure. The maker's own product page for this model for all-wheel suspension. A UK retailer, Cocun, which enumerates the same model as four-wheel all-wheel suspension - used because the maker states it in prose rather than as a specification line. The Indian retailer, Mothercare, for the price (Rs 26,999 MRP, item 96728519), the 6.3 kg weight and the folded size. Joie's own global sheet for the same figures: 6.3 kg and a fold of 66.1 x 47.1 x 24.3 cm. The maker again, Joie Baby India, for the two-year warranty. No independent measured test of this model in India was found; the suspension claim rests on the maker plus a retailer, and the card says which. The wheel material and puncture-proofing are printed on none of these and are not claimed.",
        "bar": "2026-12-30",
        "distinct": "EN 1888-2:2018 +A1:2022 (printed in Joie's instruction manual)"
-      }
-     ],
-     "more": [
-      {
-       "name": "Joie Muze LX stroller",
-       "why": "Rs 14,599 at Mothercare. Certified to the same EN 1888-2:2018+A1:2022 and sprung on all four wheels, but 10.8 kg on Joie's own sheet and a fold 40 cm deep against 24.3 - the two numbers this branch is decided on. Its Indian listing also prints a 15 kg limit where the maker's sheet says 22 kg, and the card cannot say which is right."
       }
      ]
     },
     {
      "slug": "lightweight",
      "name": "Lightweight",
-     "gate": "Small and cheap: light enough to lift into a boot one-handed, and honest about what it leaves out.",
      "picks": [],
-     "state": "read",
-     "empty": "Read on 30 Dec 2026. The card that stood here was the LuvLap Sunshine at Rs 4,492, and its own reason said it was the cheap one. A lightweight stroller has to be light and still lie flat for a newborn; what would open this is a maker page printing the weight, the fold size and a flat recline, sold here at a real price. Chicco's Goody XPlus prints the one-touch fold and a 22 kg limit but weighs 9.2 kg, which is not light.",
-     "emptyHead": "No product clears the bar"
+     "state": "read"
     }
    ],
    "blurb": "From the first six months to a child who wants to walk everywhere."
@@ -103,7 +89,6 @@
     {
      "slug": "car-seats-convertible",
      "name": "Convertible",
-     "gate": "A seat certified to hold a child in a crash, rear-facing long enough, fitted correctly.",
      "picks": [
       {
        "images": [
@@ -138,12 +123,8 @@
        "url": "https://rforrabbit.com/products/jack-n-jill-grand-pro-car-seat-grey",
        "image": "photos/p3/carseat-rfr-grandpro.jpg",
        "proof": "Rs 7,598 for the grey Grand Pro on R for Rabbit's own store, read 29 Dec 2026; the page states UN R129 i-Size certification tested with Q-series dummies, rear-facing from 40 to 105 cm, forward-facing with the harness from 76 to 105 cm, and forward-facing on the car belt from 100 to 150 cm up to 36 kg. The maker prints no buyer rating or count. Re-opened on R for Rabbit's own store on 29 Dec 2026: still Rs 7,598, the only variant on its record.",
-       "what": "One seat that starts as a rear-facing infant carrier and ends as a belt-positioning booster, certified to UN R129 i-Size, with a five-point harness for the early years.",
-       "does": "It keeps a child rear-facing to 105 cm, which is the whole argument for buying one seat instead of three: rear-facing is the position that protects the neck, and most seats in this price bracket turn forward at 9 kg or 13 kg because that is cheaper to build. R129 also tests side impact, which the older R44 standard did not, and a side hit is the commonest serious crash a child is in.",
-       "beat": "Where it loses: it is a heavy seat that stays in the car rather than moving between them, and at 81 cm tall and 46 cm deep it takes real back-seat space, so a small hatchback with three across is not its home. The cover is removable and washable, but crumbs and spills still get into the harness slots. Nobody publishes a buyer count for it anywhere I can reach, so the case rests on the certification and the rear-facing height rather than on owners. Suits a family keeping one car seat from birth to primary school.",
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: R for Rabbit prints none on its own product page. The lead frame is the maker's dimension drawing from the gallery with the heading cropped off, kept because whether the seat fits the car and the child's height is the decision; every other frame in that gallery shows a child strapped into the seat, which is a model shot and stays out.",
-       "why": "Keeps a child rear-facing to 105 cm: one seat bought once, not three.",
        "bar": "2026-12-30",
        "distinct": "40 to 105 cm, birth to about 4 years"
       }
@@ -152,7 +133,6 @@
     {
      "slug": "booster",
      "name": "Booster",
-     "gate": "A seat that puts the adult belt on a child's shoulder, not their neck.",
      "picks": [
       {
        "images": [
@@ -183,12 +163,8 @@
        "url": "https://rforrabbit.com/products/little-jack-pro-booster-seat-black-grey",
        "image": "photos/p3/booster-rfr-littlejack.jpg",
        "proof": "Rs 1,598 on R for Rabbit's own store, read 29 Dec 2026; the page states UN R129 i-Size certification tested with Q-series dummies, the 125 to 150 cm height band for about 7 to 12 years, and green belt guides for correct routing. The maker prints no buyer rating or count. Re-opened on R for Rabbit's own store on 29 Dec 2026: still Rs 1,598, the only variant on its record.",
-       "what": "A backless booster cushion, 19 cm high, with armrests and green guides that hold the car's own three-point belt in the right place across a child's shoulder and hips.",
-       "does": "It does the one thing a booster is for: it lifts a child so the adult belt crosses the shoulder and the hip bone instead of the neck and the stomach, and the green guides show where the belt goes so it is not left to guesswork. R129 is the standard that tests side impact as well as front, which the old R44 booster never did, and it is height-rated rather than weight-rated, which is the more honest measure of whether a child fits.",
-       "beat": "Where it loses: it has no back and no head support, so a child who still falls asleep in the car slumps sideways with nothing holding them, and there is no side-impact protection above the hip. It also only starts at 125 cm, so it is not the seat for a six-year-old who has outgrown a harness. The maker's own graphic prints a 12 kg weight limit beside a 7 to 12 year age band, which cannot both be right for a height-rated booster, so the card quotes the height band and not the weight. Suits a tall child in the back seat of a car with headrests, for short school runs.",
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: R for Rabbit prints none. The lead frame is the maker's product-only dimension drawing with the heading cropped and the three technical badges kept - age band, weight, certification - because whether the seat fits the child and the car is the decision; every other frame in the gallery shows a child in the seat. The 12 kg badge is reproduced in the frame but not quoted in the card, because it contradicts the 7 to 12 year band and a height-rated booster has no weight limit at all.",
-       "why": "Lifts a child so the adult belt crosses the shoulder and hip bone, not the neck.",
        "distinct": "125 to 150 cm, about 7 to 12 years"
       }
      ]
@@ -205,9 +181,6 @@
     {
      "slug": "wooden-cribs",
      "name": "Wooden cribs",
-     "gate": "A cot that meets a safety standard and holds a mattress without gaps.",
-     "emptyHead": "No maker's cot states a standard",
-     "empty": "Checked at the makers on 29 Dec 2026. Mee Mee's own store carries one wooden cot - a rocking cot with a mosquito net at Rs 10,999 - and its description promises a rocking motion, wood composites and the net, and states no safety standard, no bar spacing and no mattress size. R for Rabbit's catalogue has no cot in its first 250 products at all. The marketplace cribs are the same house brands as the car seats, with counts in the single digits or none: baybee's 3-in-1 at Rs 8,861 has no count. A cot has to meet a standard - bar spacing, a firm base, no drop side - and no listing here states one. What would earn the place: a wooden cot with a stated standard (IS 11607, EN 716 or ASTM F1169), a mattress that fits without gaps, and a thousand real ratings.",
      "state": "read",
      "stateDate": "2026-12-29"
     }
@@ -224,7 +197,6 @@
     {
      "slug": "taped",
      "name": "Taped",
-     "gate": "A nappy you can open flat and fasten to the exact waist, for the weeks before the baby rolls.",
      "picks": [
       {
        "brand": "Pampers",
@@ -253,11 +225,7 @@
         }
        ],
        "proof": "4.4 from 13,204 ratings on the Flipkart listing that carries the Rs 399 price for 22 taped size-S diapers. Read 28 Dec 2026.",
-       "what": "Taped diapers in size S, 22 for Rs 399, for the stage when you want the nappy off and the baby cleaned in one motion.",
-       "does": "Tape lets you open the diaper fully and lay the baby on it, then fasten to the exact waist, which is easier on a newborn's cord stump and on the messiest changes. The tabs re-fasten, so a change that goes wrong halfway can be redone without wasting a diaper.",
-       "beat": "At Rs 18 a diaper this is twice the cost per change of the pant packs, and once a baby rolls and kicks, tape becomes a wrestling match - that is when everyone moves to pants. 22 pieces is a small pack, so the per-diaper price is the worst in the size. Suits the first two or three weeks, night changes on a very small baby, and anyone who has been handed taped diapers by a hospital and wants the same thing at home.",
        "checked": "2026-12-29",
-       "why": "Tape lets you lay the baby on an open diaper and fasten to the exact waist.",
        "ratingsNote": "4.4 from 13,215 on Flipkart, read 30 Dec 2026; Pampers publishes no technical spec sheet for this diaper, so the card rests on the pack's claims and this aggregate",
        "distinct": "Adjustable tabs, re-fastenable"
       }
@@ -266,7 +234,6 @@
     {
      "slug": "pants",
      "name": "Pants",
-     "gate": "A pull-on that holds a night and does not leave the skin red, without leaking by morning.",
      "picks": [
       {
        "brand": "Pampers",
@@ -299,11 +266,7 @@
         }
        ],
        "proof": "4.4 from 1,15,168 ratings on the Flipkart listing that carries the Rs 779 price for 86 pants. Read 28 Dec 2026.",
-       "what": "An 86-pack of New Born pant diapers at Rs 779, about Rs 9 a diaper, for the first weeks when you change ten a day and want a pull-on that a half-asleep adult can manage.",
-       "does": "Pants beat tape at 3 am: you pull them up rather than line up two tabs on a wriggling baby. The absorbent core holds a night feed without the sheet going, and the aloe lotion on the sheet reduces the redness that comes from constant wiping. The per-diaper price is the number that matters more than the pack price; how many a day a newborn gets through is the household's own sum, not one the maker prints.",
-       "beat": "New Born size is outgrown in weeks - most babies leave it by 4-5 kg - so a large pack can outlast the size, and the 54-piece pack on the same listing costs Rs 16 a diaper if you only want to try them. Premium Care below is softer and dearer; the difference shows on a rash-prone baby, not on every baby. Suits the first month, and anyone who wants the cheapest diaper that is still a good one.",
        "checked": "2026-12-29",
-       "why": "Pants at 3 am: you pull them up instead of lining up two tabs on a wriggling baby.",
        "ratingsNote": "4.4 from 1,15,215 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself",
        "distinct": "Aloe vera and vitamin E, printed on the pack"
       },
@@ -334,11 +297,7 @@
         }
        ],
        "proof": "4.4 from 26,714 ratings on the Flipkart listing that carries the Rs 792 price for 70 pants. Read 28 Dec 2026.",
-       "what": "The softer Pampers line in pants, 70 for Rs 792, about Rs 11.31 a diaper, for a baby whose skin reacts to the cheaper sheet.",
-       "does": "The top sheet is the difference: it is softer against newborn skin and the fit is closer around the legs, which is where leaks start. On a baby who has already gone red with another brand, that is worth the extra Rs 2 a diaper. On a baby with no rash, it is money spent on a problem that has not happened.",
-       "beat": "It costs a quarter more per diaper than the Complete pack above for the same absorbency, and the difference is comfort rather than performance, so most families will not notice it. 70 pieces is also a shorter runway than 86 in the size that gets outgrown fastest. Suits a rash-prone newborn or a second baby after the first one reacted.",
        "checked": "2026-12-29",
-       "why": "A softer top sheet and a closer leg fit, which is what stops leaks up the back.",
        "ratingsNote": "4.4 from 26,767 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself",
        "distinct": "Softer top sheet and a wetness indicator than the Complete range"
       }
@@ -356,7 +315,6 @@
     {
      "slug": "bottles",
      "name": "Bottles",
-     "gate": "A bottle that feeds a newborn slowly, comes apart to clean, and lasts more than a year.",
      "picks": [
       {
        "brand": "LuvLap",
@@ -389,11 +347,7 @@
         }
        ],
        "proof": "4.4 from 5,780 ratings on the Flipkart listing that carries the Rs 265 price. Read 28 Dec 2026.",
-       "what": "A 150 ml glass bottle with a wide neck and a slow-flow silicone teat at Rs 265, for a newborn being bottle-fed or combination-fed.",
-       "does": "Glass is the material that does not hold smell, does not stain and can be boiled without leaching anything, which is why it is the bottle hospitals and cautious parents reach for. The wide neck takes a brush and a scoop of formula without a funnel, and the natural-flow teat is slow enough that a newborn does not gulp air.",
-       "beat": "Glass is heavy and it breaks, so it is not the bottle for a bag or a toddler, and 150 ml is outgrown by about four months. The teat is the consumable - replace it every two to three months, roughly Rs 100 each time - and the bottle itself lasts years if it is not dropped. Suits a newborn at home, combination feeding, and anyone who wants one bottle they can boil rather than replace.",
        "checked": "2026-12-29",
-       "why": "Glass holds no smell, does not stain, and can be boiled.",
        "ratingsNote": "4.4 from 5,794 on Flipkart, read 30 Dec 2026; the maker's own page prints the same Rs 265, borosilicate-grade glass and a BPA-free anti-colic nipple",
        "distinct": "Borosilicate glass with a silicone teat"
       },
@@ -428,11 +382,7 @@
         }
        ],
        "proof": "4.4 from 1,754 ratings on the Flipkart listing that carries the Rs 470 price. Read 28 Dec 2026.",
-       "what": "A 125 ml BPA-free bottle with Avent's wide breast-shaped teat at Rs 470, for a breastfed baby who has to take a bottle without refusing the breast.",
-       "does": "The teat is the reason this costs twice the glass bottle: it is wide and shaped like a breast, and the milk comes only when the baby sucks, so a breastfed baby does not learn a fast-flow habit and then reject the breast. It is light, does not break, and the wide neck is easy to clean.",
-       "beat": "Plastic scratches and clouds with boiling, so it has a shorter life than glass, and the teats are the expensive part - about Rs 250 for a pair, replaced every two to three months, which over a year costs more than the bottle. 125 ml is a newborn size. Suits combination feeding where the breast is still the main feed, and anyone who needs a bottle that survives a drop.",
        "checked": "2026-12-29",
-       "why": "A teat wide and shaped like a breast, so a breastfed baby takes it.",
        "bar": "2026-12-30",
        "ratingsNote": "4.4 from 1,772 on Flipkart, read 30 Dec 2026; the maker's own datasheet (documents.philips.com, SCF010/17) describes the wide breast-shaped nipple and natural latch-on",
        "distinct": "BPA-free plastic, silicone Natural teat"
@@ -442,7 +392,6 @@
     {
      "slug": "breast-pumps",
      "name": "Breast pumps",
-     "gate": "A pump that pulls gently enough to be comfortable and can be set to your own rhythm, not a fixed suck.",
      "picks": [
       {
        "brand": "Medela",
@@ -485,17 +434,12 @@
         }
        ],
        "proof": "Rs 8,999, 4.3 from 21 ratings on Flipkart, read 29 Dec 2026. The vacuum range and the cycling rate are printed in Medela FDA 510(k) summary K053052 for the Swing: vacuum levels from 0 to 250 mmHg with cycling rates up to 130 cycles per minute. The sales package on the listing names the Swing motor unit, the mains adapter and a 150 ml bottle.",
-       "what": "A single electric breast pump with a motor unit, a 150 ml bottle and a breast shield, at Rs 8,999, with the two numbers that decide how a pump feels printed in the maker regulatory filing.",
-       "does": "The vacuum is how hard it pulls, 0 to 250 mmHg on a dial you set with the plus and minus buttons, and the cycling rate is how fast it repeats, up to 130 a minute. Together they are what a mother actually feels: too little vacuum and nothing comes, too much and it hurts, and a slow cycle feels like a pump that is not trying. Medela builds the two-phase pattern into the motor, starting fast and shallow to trigger a let-down and then slowing once milk flows.",
-       "beat": "Where it loses: it is single, so both sides means two sittings or a hand on the other side, and a double pump halves that time. Twenty-one ratings is a small sample, enough to clear the shelf bar and not enough to call it proven. The maker does not use the words closed or open, so the card will not label it: what the manual shows is tubing, a valve head and a membrane between the milk and the pump. At Rs 8,999 it costs about Rs 1,500 more than the Philips Avent it replaced, and the extra buys the printed numbers rather than a bigger brand.",
        "checked": "2026-12-29",
        "evidenceNote": "The vacuum and cycling figures are from Medela FDA 510(k) summary K053052, the regulatory filing for the Swing, which states vacuum levels from 0 to 250 mmHg and cycling rates up to 130 cycles per minute. The price and the 21 ratings are the Flipkart listing. The system type is not printed as closed or open by the maker; the instruction manual shows tubing, a valve head and a valve membrane, and the card describes that rather than converting it into a label. The Philips Avent SCF323/11 card was removed the same day: its own spec sheet prints a closed expression system but no vacuum and no cycle rate, and no buyer count exists for it.",
-       "why": "A vacuum dial you control, so you start gentle and build.",
        "bar": "2026-12-30",
        "distinct": "0 to 250 mmHg, printed in the maker regulatory filing"
       }
-     ],
-     "desc": "A breast pump is the one baby purchase where the numbers decide the price. The two facts that matter are how hard it pulls and how fast it cycles, and almost nobody prints either. Medela prints both in the regulatory filing for the Swing, 0 to 250 mmHg and up to 130 cycles a minute, and has 21 ratings at 4.3 on Flipkart behind it. The Philips Avent SCF323/11 that used to sit here prints a closed expression system but no vacuum and no cycle rate, and no buyer count anywhere, so it came off: an honest note on a product nobody rates is still a recommendation. Neither maker uses the words closed or open on the page, so the card says what the manual shows rather than labelling the system."
+     ]
     }
    ],
    "blurb": "Bottles and pumps for the first year of feeding."
@@ -509,9 +453,6 @@
     {
      "slug": "study-tables",
      "name": "Study tables",
-     "gate": "A desk that grows with the child and puts their feet flat on the floor.",
-     "emptyHead": "Study tables belong in furniture, not here",
-     "empty": "What sits under this heading is a Rs 400 folding laptop table, rated 3.7 to 4.2, not a desk a child grows into. A study table is furniture: it needs a height that adjusts as the child grows, a top deep enough for books and a chair that puts the feet flat. That is the furniture lane's job on this site, and duplicating it here with laptop tables would put a worse product in front of the same question. What would earn the place is an adjustable-height desk with a real count, carded once, in furniture.",
      "state": "read"
     }
    ],

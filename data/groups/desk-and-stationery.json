@@ -10,7 +10,6 @@
     {
      "slug": "desk-lamps-study-lamps",
      "name": "Study lamps",
-     "gate": "A lamp with a stated colour temperature and no flicker, aimed at the page rather than at the room.",
      "picks": [
       {
        "images": [
@@ -51,28 +50,15 @@
        "url": "https://www.flipkart.com/havells-moderna-plus-touch-sensor-6w-3-in-1-rechargeable-lamp-5-hrs-lantern-emergency-light/p/itmc12d4c0223d8e?pid=TLPHHQSNPECFPTZX",
        "image": "photos/p3/lamp-havells-moderna.jpg",
        "proof": "Rs 2,263 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The price has risen since that read. The card carried Rs 1,619, read on 28 Dec. ",
-       "what": "A rechargeable desk lamp that changes colour temperature - warm white, neutral white and cool white - from a touch strip on the base, so the same lamp can be a warm bedside light and a cool study light. Six watts, a 2200 mAh battery for up to five hours at full brightness, and a USB-C port, so it charges off the same cable as everything else.",
-       "does": "The colour temperature is the reason to pay for this one. A cool white light at 6,000 K or so is what you want over a page at night, and a warm light is what you want on the same table an hour later; most lamps at any price fix you to one. CRI 80 or better means colours read close to how they read in daylight, which matters if you are looking at printed photographs or fabric samples rather than a textbook. The battery means it moves - to the balcony, to a power cut - without a cable.",
-       "beat": "Where it loses: six ratings is not a sample, it is a hint. The 4.0 is four people's opinion and the number beside it should not be read as evidence that the lamp lasts. The six-month warranty is the shortest in the branch and a third of what a wired lamp from a lighting brand usually carries, which tells you Havells expects the battery, not the LED, to be the part that goes. And Rs 1,619 buys a battery and a touch sensor as well as light; the Philips below does the light for Rs 298 if all you need is a patch of it on a page.",
        "checked": "2026-12-29",
        "evidenceNote": "The expensive end of the branch, and carded because the market prints the fact that matters - colour temperature - only at this price. The cheap end sits directly below: the Philips Breeze at Rs 298 with a far larger sample and no colour temperature stated at all, which is the trade this branch exists to make plain. The lead frame is Havells' own white-ground studio shot of the lamp, 1200 px square, from the product page for LHEXBZPNCN1R006; every frame on the Flipkart listing is a claim graphic, a hand on the touch sensor or a model reading.",
-       "why": "Cool white for reading, warm for after, and a battery that outlasts a power cut.",
        "distinct": "6 W, rechargeable (2200 mAh Li-ion)"
-      }
-     ],
-     "more": [
-      {
-       "name": "Philips Breeze LED desk light, model 61013 (Rs 949)",
-       "why": "The listing prints no colour temperature, no lumen figure and no flicker claim, so it fails this branch's gate on its own card's words; at Rs 949 it also no longer has the price that once justified carrying it beside the Havells."
       }
      ]
     },
     {
      "slug": "desk-lamps-monitor-light-bars",
      "name": "Monitor light bars",
-     "gate": "A bar that lights the desk and not the screen, in a colour temperature you can set.",
-     "emptyHead": "Light bars here have no record at all",
-     "empty": "The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record.",
      "state": "read"
     }
    ],
@@ -87,15 +73,11 @@
     {
      "slug": "chairs-and-stands-chairs",
      "name": "Chairs",
-     "gate": "A chair whose seat height, depth and back all adjust, because a fixed chair fits nobody for long.",
-     "emptyHead": "Chairs are the furniture lane's card",
-     "empty": "A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture.",
      "state": "read"
     },
     {
      "slug": "laptop-stands",
      "name": "Laptop stands",
-     "gate": "How far it lifts the screen, and whether it stays put at that height.",
      "picks": [
       {
        "brand": "Portronics",
@@ -128,11 +110,7 @@
         }
        ],
        "proof": "4.3 from 13,894 ratings on the Flipkart listing that carries the Rs 448 price. Read 29 Dec 2026.",
-       "what": "A folding aluminium laptop stand at Rs 448 that lifts the screen to eye level, so the laptop stops being a thing you bend your neck to look at.",
-       "does": "Raising the screen by 15 cm takes the neck out of the posture, and that is the whole job: eight hours a day at a laptop on a desk is eight hours of looking down. It folds flat, weighs about 700 g, so it goes in a bag and works from a cafe table as well as a desk. Aluminium does not flex under a heavy laptop the way the plastic stands at Rs 250 do.",
-       "beat": "It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; at Rs 448 it costs a tenth of a chair.",
        "checked": "2026-12-29",
-       "why": "Lifts the screen 15 cm, so you look straight ahead, and folds flat into a bag.",
        "distinct": "Laptops 26-35 cm wide"
       },
       {
@@ -166,11 +144,7 @@
         }
        ],
        "proof": "4.3 from 630 ratings on the Flipkart listing that carries the Rs 772 price. Read 29 Dec 2026.",
-       "what": "The same lift as the My Buddy K, on a 360-degree turntable, at Rs 772, for a desk where two people look at the screen or you swing it to a second chair.",
-       "does": "The turntable is the difference: you can turn the laptop to show someone without lifting it, and swing it out of the way when you switch to paper. The steel base is heavier than the aluminium frame, so it stays put when you type on the laptop's own keyboard, and the height range is taller than the K's.",
-       "beat": "It costs Rs 324 more for a feature most people use a few times a week, and 630 ratings is a much thinner record than the K's 13,894. Steel is heavier, so it stays on the desk rather than going in a bag. Suits a shared desk or someone who shows their screen often; a solo worker with a fixed desk should take the cheaper K.",
        "checked": "2026-12-29",
-       "why": "A turntable to swing the laptop round, on a steel base that does not creep.",
        "distinct": "Carbon steel with a rotating base"
       },
       {
@@ -183,32 +157,17 @@
        "images": [
         "photos/p6/laptop-stand-rain-mstand-1.jpg"
        ],
-       "why": "One piece of aluminium that lifts the screen and does not wobble when you type.",
        "proof": "Rain Design prints a 6 inch (15.2 cm) raise, a 1.4 kg single-piece aluminium body with a cable outlet, and fit for laptops under 10.3 inches deep. Rs 9,710 at Tanotis, an Indian importer, read 29 Dec 2026. The listing carries no customer rating, so the maker's printed specification is the evidence here.",
        "checked": "2026-12-29",
        "bar": "2026-12-30",
        "specs": [],
        "distinct": "Single-piece aluminium, a 15.2 cm raise and a cable outlet"
       }
-     ],
-     "fieldNote": "Swept on 29 Dec 2026: Portronics' own store and its Flipkart listings, Tanotis and the other Indian importers of Rain Design, the marketplaces, and the specialist desk-gear listings. Four candidates print enough to compare - the two Portronics stands, the Twister and the mStand. The rest of the field is marketplace aluminium with no printed load rating and no printed raise, which is exactly the fact this branch turns on.",
-     "more": [
-      {
-       "name": "Portronics Twister, POR 2638",
-       "why": "prints a 10 kg load and 15.6 inch compatibility, but its height and angle are called adjustable with no range and no raise figure, so it cannot answer this branch's fact"
-      },
-      {
-       "name": "Marketplace aluminium stands (Dyazo, STRIFF and the like)",
-       "why": "print no raise and no load rating at all, so there is nothing to compare; several do not name the alloy either"
-      }
      ]
     },
     {
      "slug": "monitor-arms",
      "name": "Monitor arms",
-     "gate": "An arm rated for the weight of your monitor, that holds the height you set without sagging.",
-     "emptyHead": "The maker prints the spec and the owners number 79",
-     "empty": "Checked at the maker and on the marketplace on 29 Dec 2026. Zebronics publishes the full sheet for its desk mounts - VESA 75 x 75 and 100 x 100, up to 9 kg, gas spring on the 1500 and mechanical arms on the 700, 55 cm and 40 cm of reach, C-clamp, cable channel - which is exactly what this branch said was missing. What is still missing is owners: the best-sampled arm on Flipkart is the Zeb-DMS200 at 4.4 from 79 ratings and Rs 1,699, then the Acer Ergo at 4.5 from 69, the DMS500 at 4.1 from 75, and the DMS 700 and 1500 carry no count at all. Nothing here is within an order of magnitude of a thousand. What would fill it: any arm that reaches four figures of ratings, or a maker whose own store carries a rating, at which point the Zebronics sheet above is enough to card it.",
      "state": "read",
      "stateDate": "2026-12-29"
     }
@@ -224,9 +183,6 @@
     {
      "slug": "label-printers",
      "name": "Label printers",
-     "gate": "A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.",
-     "emptyHead": "One maker store is readable; it prints no resolution",
-     "empty": "Re-read on 29 Dec 2026. niimbot.in, niimbotindia.com and supvanindia.com still do not resolve, and Portronics' catalogue still carries no label printer. HPRT's own store (shop.hprt.com) does sell a desk label maker rather than a warehouse printer - the T260LR, Bluetooth, tape-based, driven by a phone app - but its record prints no resolution in dpi and no maximum label width, and it is priced in dollars from the US store rather than sold here. The gate asks for the dpi and the label width, so the branch stays closed on the record rather than on the route. What would fill it: a label maker sold in India whose own page prints its dpi, its maximum label width and whether it works without a phone.",
      "state": "read",
      "stateDate": "2026-12-29"
     }
@@ -244,8 +200,6 @@
     {
      "slug": "fine-point-pens",
      "name": "Fine-point pens",
-     "gate": "A pen with a fine, wet line that does not skip, from a pack that states its tip size.",
-     "desc": "The everyday 0.5 mm pen for signing, writing and the school bag, from a seven-rupee gel to a sixty-rupee rollerball.",
      "picks": [
       {
        "brand": "Pilot",
@@ -278,27 +232,15 @@
         }
        ],
        "proof": "Rs 300 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The price has fallen since that read. The card carried Rs 358, read on 28 Dec. The listing's ratings count reads 14 today; the card carried 160, read on 28 Dec 2026, so the count has been reset and the card now shows no rating, because under 20 shows none. the 0.5 mm tip is printed on the barrel in the maker's own photograph and in the listing title, which names it a roller ball rather than a gel pen.",
-       "what": "A 0.5 mm needle-point rollerball in blue, sold six at a time for Rs 358.",
-       "does": "Liquid ink through a needle point is the combination that makes a signature look like one: the ink goes down wet and dark, the needle writes at any angle without skipping, and the line stays 0.5 mm instead of spreading. This is the pen that shape is known for, and at Rs 60 a pen it is the one to keep in a bag rather than hand out.",
-       "beat": "It is not a gel pen, so anyone wanting the thicker, slower gel line is not served here. Liquid ink runs out faster than gel in a fine tip, the barrel is not refillable, and Rs 60 a pen is a lot beside the four-rupee pens in any stationery shop - you are paying for the point and the ink, not for volume.",
        "checked": "2026-12-29",
-       "why": "Liquid ink through a needle point: the line stays 0.5 mm, wet and dark.",
        "bar": "2026-12-30",
        "distinct": "0.5 mm needle point, printed on the barrel and in the listing title"
-      }
-     ],
-     "more": [
-      {
-       "name": "Reynolds Jiffy gel pen (blue), pack of 50 (Rs 369)",
-       "why": "The listing prints no tip size anywhere, and the tip is the whole of a pen recommendation - without it the card cannot tell a reader what they are buying."
       }
      ]
     },
     {
      "slug": "ball-points",
      "name": "Ball-point pens",
-     "gate": "A ball pen that states its ink colour and its pack size, at a price per pen a drawer can absorb.",
-     "desc": "The pen that always writes, bought by the jar.",
      "picks": [
       {
        "brand": "DOMS",
@@ -331,11 +273,7 @@
         }
        ],
        "proof": "4.2 from 4,335 ratings at Rs 267 for the jar of 50, on the Flipkart listing that carries the price, read 29 Dec 2026; the jar's own label prints 50 N, the ink colour as blue and a per-pen MRP of Rs 5.",
-       "what": "Fifty blue ball pens in a jar for Rs 267, about Rs 5 a pen.",
-       "does": "A ball pen is the pen that always writes: no gel to dry out in the tip, no smudging under a hand, and a line that survives being left uncapped for a week. Fifty of them in a jar at five rupees each is the drawer supply for a house, a shop counter or a school - the pen you hand to someone who needs one and never expect back.",
-       "beat": "A five-rupee ball pen writes a thinner, drier line than any gel, needs more pressure, and will not make a signature look like anything. The jar label also prints no tip size, so there is no point width to choose; if the point matters, the gel pens in the branch above are the ones to read.",
        "checked": "2026-12-29",
-       "why": "No gel to dry, no smudge under the hand, and it survives a week uncapped.",
        "distinct": "Ball point, blue, as ticked on the jar label"
       }
      ]

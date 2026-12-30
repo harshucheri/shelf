@@ -10,7 +10,6 @@
     {
      "slug": "software-support",
      "name": "Software support",
-     "gate": "The years of updates the maker prints, because a phone is kept four years or more.",
      "picks": [
       {
        "brand": "Google",
@@ -24,30 +23,17 @@
        "images": [
         "photos/p6/phone-pixel9-1.jpg"
        ],
-       "why": "Seven years of updates, printed by Google, the longest commitment sold here.",
        "proof": "Google's own India announcement prints seven years of OS, Pixel Drops and security updates for the Pixel 9, and a 6.3 inch Actua display with a 48 MP ultrawide and the same main camera as the Pixel 9 Pro. Rs 79,999 for the 256 GB at Flipkart, 4.6 from 18,564 ratings on that listing, read 29 Dec 2026; the Pixel 9's colour and storage variants sit on separate pids under one listing, so the count is the listing's.",
        "checked": "2026-12-29",
        "bar": "2026-12-30",
        "specs": [],
        "distinct": "Seven years of OS and security updates, printed by Google"
       }
-     ],
-     "fieldNote": "Swept on 29 Dec 2026: Samsung's Indian newsroom and store, Google's India blog and the Flipkart listing, and Apple's own pages. Two makers print a seven-year commitment - Samsung for the S25 series (seven generations of OS upgrades and seven years of security updates) and Google for the Pixel 9 - and Apple prints no number at all for the iPhone. The Pixel is carded because its seven years covers OS, feature drops and security in one printed sentence and it has 18,564 ratings behind the listing.",
-     "more": [
-      {
-       "name": "Samsung Galaxy S25, 128 GB, Rs 72,999",
-       "why": "prints the same seven generations of OS upgrades and seven years of security updates, on a 4,000 mAh battery in a 15.64 cm body; it ties the Pixel on the fact and loses on battery size and on the sample behind the listing, so it is recorded rather than carded"
-      },
-      {
-       "name": "Apple iPhone 16, 128 GB, Rs 69,900",
-       "why": "Apple prints no support commitment anywhere, so the years cannot be compared on the branch's fact; it is carded in the compact branch, where it wins on size"
-      }
      ]
     },
     {
      "slug": "compact",
      "name": "Compact",
-     "gate": "A phone you can reach across with one hand and keep in a jeans pocket.",
      "picks": [
       {
        "images": [
@@ -85,10 +71,6 @@
        "image": "photos/p5/phone-iphone16-1.jpg",
        "checked": "2026-12-28",
        "proof": "Flipkart spec sheet for model MYE73HN/A: A18 six-core chip, 6.1-inch Super Retina XDR OLED at 2556 x 1179, 48 MP main camera, 12 MP front, 128 GB, iOS 18, USB-C. Compared at Flipkart on the listing that carries the price: 4.6 from 201,703 ratings at Rs 69,900. It replaced the iPhone 15 on this shelf on 29 December, when the 15 was found at Rs 69,999 - Rs 99 more than its own successor. Read 28 Dec 2026.",
-       "what": "Apple's 2024 phone: the A18 chip, a 6.1-inch OLED, a 48 MP main camera and the Camera Control button, in the same body and at the same money the 2023 model was still asking.",
-       "does": "It is the current iPhone at the price the previous one was charging, which is the whole reason it is here: Rs 69,900 against the iPhone 15's Rs 69,999, a generation newer for a rupee less. What the money buys that Android at this price still does not match is the resale - Cashify pays Rs 43,800 for a used 128 GB iPhone 15 and will pay more for this - plus day-one iOS updates for five to six years, service in every city, and video that is steadier and better exposed than anything Android makes near this price. The A18 also runs Apple's on-device AI features, which the 15 does not.",
-       "beat": "Where it loses: the screen is still 60 Hz in 2026, and next to a Rs 50,000 Android it looks a generation behind every time you scroll. It costs Rs 20,000 more than Samsung's S24, which is the better phone on paper and was this branch's pick until it went out of stock - at the Delhi pin it shows only Notify Me at Rs 49,999 - and the Pixel 8 in the alternative slot is Rs 17,000 less if you want Android now. There is no charger in the box, charging is 20 W, 128 GB fills quickly if you shoot video, and the A18 is not the fastest chip at this money. It suits someone inside Apple's ecosystem, or someone who upgrades every two or three years and would rather lose less at the end than pay less at the start.",
-       "why": "The current iPhone, with years of updates ahead of it, in a size that still fits a hand.",
        "bar": "2026-12-30",
        "distinct": "6.1 in Super Retina XDR OLED"
       }
@@ -97,7 +79,6 @@
     {
      "slug": "camera",
      "name": "Camera",
-     "gate": "The sensor size a specification database prints for every phone compared, so it is sensor against sensor.",
      "picks": [
       {
        "brand": "Google",
@@ -128,12 +109,8 @@
         }
        ],
        "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.31 inch for the 50 MP main camera. Google's own Indian specification page prints the megapixel counts only - 50 MP wide, 48 MP ultrawide, 48 MP telephoto on the Pro - and does not print the sensor size, so the deciding figure comes from the specification database and the megapixels from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The two sources do not disagree on any figure here.",
-       "what": "A phone whose main camera sits on a 1/1.31-inch sensor, the largest printed sensor of the three phones compared.",
-       "does": "A larger sensor collects more light per pixel, which is what decides a night photograph more than the megapixel count does.",
-       "beat": "The iPhone 16's main sensor is 1/1.56 inch from the same source, which is a smaller area, so it cannot match the Pixel in low light on the printed numbers.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor size from GSMArena, megapixels and price from the maker and the Flipkart listing, all read 29 Dec 2026.",
-       "why": "A 50 MP main camera on a 1/1.31-inch sensor, the largest printed here.",
        "bar": "2026-12-30",
        "distinct": "Seven years of OS and security updates, printed by Google"
       },
@@ -166,12 +143,8 @@
         }
        ],
        "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch for the 48 MP Fusion main camera. Apple's own Indian specification page prints the 26 mm focal length, the f/1.6 aperture and sensor-shift stabilisation, but no sensor size, so the deciding figure comes from the specification database and the lens from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The two sources do not disagree on any figure here.",
-       "what": "A phone whose 48 MP main camera sits on a 1/1.56-inch sensor with a bright f/1.6 lens.",
-       "does": "It prints the focal length and the aperture, which tell a reader how wide the shot is and how much light the lens passes.",
-       "beat": "Its sensor is smaller than the Pixel's 1/1.31 inch from the same source, so on the fact that decides low light it comes second.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor size from GSMArena, lens and price from Apple and the Flipkart listing, all read 29 Dec 2026.",
-       "why": "A 48 MP main camera on a 1/1.56-inch sensor, smaller than the Pixel's.",
        "distinct": "26 mm, f/1.6, sensor-shift stabilisation"
       },
       {
@@ -201,21 +174,15 @@
         }
        ],
        "proof": "Sensor size and megapixels read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch and 50 MP for the base Galaxy S25, from Samsung's own specification as carried there. Samsung's Indian page renders its specification table by script and returned no readable camera facts to a fetch. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
-       "what": "A phone whose 50 MP main camera sits on a 1/1.56-inch sensor, the same size as the iPhone's.",
-       "does": "It matches the iPhone on sensor area and prints more megapixels, which on the same sensor size buys resolution rather than light.",
-       "beat": "It sits below the iPhone only because the iPhone's f/1.6 lens and 26 mm focal length are printed and this one's lens is not, so the two tie on the fact that decides and the tie is stated rather than invented.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Sensor from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
-       "why": "A 50 MP main camera on a 1/1.56-inch sensor, the same sensor size as the iPhone 16's.",
        "distinct": "Not printed in the source read"
       }
-     ],
-     "more": []
+     ]
     },
     {
      "slug": "battery-life",
      "name": "Battery life",
-     "gate": "The capacity in mAh and the charging watts from one source for every phone compared.",
      "picks": [
       {
        "brand": "Google",
@@ -246,12 +213,8 @@
         }
        ],
        "proof": "Capacity and wired charging read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 4,700 mAh and 27 W wired. Google's own Indian specification page prints charging times rather than capacity - up to 75 per cent in about 30 minutes on a 45 W charger - so the capacity figure comes from the specification database and the charging behaviour from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The sources do not disagree on any figure here.",
-       "what": "A phone with a 4,700 mAh cell that charges at 27 W wired.",
-       "does": "It carries the largest printed capacity of the phones compared here, which is the fact that decides how long a day it lasts.",
-       "beat": "The iPhone 16 prints 3,561 mAh from the same source, more than a thousand milliamp hours less.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
-       "why": "A 4,700 mAh cell at 27 W wired, the largest printed capacity here.",
        "bar": "2026-12-30",
        "distinct": "Seven years of OS and security updates, printed by Google"
       },
@@ -286,12 +249,8 @@
         }
        ],
        "proof": "Capacity and charging read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: a 4,000 mAh battery with 25 W wired, 15 W wireless and up to 4.5 W reverse. Samsung's Indian page renders by script and gave no readable battery facts to a fetch, so the figures come from the specification source. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
-       "what": "A phone with a 4,000 mAh cell charging at 25 W wired and 15 W wirelessly.",
-       "does": "It sits between the other two on capacity and beats the iPhone on charging watts.",
-       "beat": "Its 4,000 mAh is below the Pixel's 4,700 and above the iPhone's 3,561, so it is second on the fact that decides how long a day lasts.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
-       "why": "A 4,000 mAh cell charging at 25 W wired, between the Pixel's 4,700 and the iPhone's 3,561.",
        "distinct": "15 W, up to 4.5 W reverse"
       },
       {
@@ -323,16 +282,11 @@
         }
        ],
        "proof": "Capacity read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 3,561 mAh. Apple's own Indian specification page prints no capacity at all - it gives up to 22 hours of video playback and up to 50 per cent charge in 30 minutes with a 20 W adapter or higher - so the capacity comes from the specification database and the charging and playback from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The sources do not disagree on any figure here.",
-       "what": "A phone with a 3,561 mAh cell that reaches half charge in about half an hour on a 20 W adapter.",
-       "does": "It prints playback hours and a charging time rather than a capacity, which is how it measures a day.",
-       "beat": "Its printed capacity is 3,561 mAh against the Pixel's 4,700 from the same source, so it lasts less on the number that decides.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Capacity from GSMArena, charging and playback from Apple, price from the Flipkart listing, all read 29 Dec 2026.",
-       "why": "3,561 mAh, half charge in 30 minutes on a 20 W adapter, against 4,700.",
        "distinct": "Up to 50 per cent in 30 minutes with a 20 W adapter or higher"
       }
-     ],
-     "more": []
+     ]
     }
    ],
    "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
@@ -346,7 +300,6 @@
     {
      "slug": "thin-and-light",
      "name": "Thin and light",
-     "gate": "Chip and memory printed, battery hours and weight printed, and a screen figure in nits and pixels.",
      "picks": [
       {
        "brand": "Apple",
@@ -392,12 +345,8 @@
         }
        ],
        "proof": "Rs 1,36,990 on Flipkart, read 30 Dec 2026, against a list price of Rs 1,49,900. Every figure is Apple's own from its MacBook Air specification page read the same day: an M5 chip with a 10-core CPU and 10-core GPU, 16 GB unified memory at 153 GB/s, up to 18 hours of video playback on a 53.8 Wh battery, a 13.6 inch 2560 x 1664 display at 500 nits, and 1.23 kg. The Flipkart listing carries no buyer rating yet, which the card states.",
-       "what": "The fanless 13-inch laptop that prints its chip, its battery hours and its screen brightness, and weighs 1.23 kg.",
-       "does": "It runs a full working day on a charge, has no fan to clog or whine, wakes instantly, and drives two external displays over one Thunderbolt port. The screen is 500 nits, which is bright enough for a train seat and not for direct sun. What it does not do is upgrade: memory and storage are fixed at purchase.",
-       "beat": "Thin-and-light laptops are sold here on the processor generation and the RAM figure, and the two facts that decide daily use - battery hours at a stated workload and screen brightness in nits - are usually missing. This is the machine that prints both, plus a weight, and it is the newest of its line rather than the discounted previous one. What it is not: repairable or upgradable, and not the cheapest way to get 16 GB. No buyer aggregate exists for this model yet, and the card says so instead of borrowing the M4's score.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification page (apple.com/in/macbook-air/specs) read 30 Dec 2026 for the chip, memory bandwidth, battery hours, display and weight; price read live on the Flipkart listing the same day. No rating on that listing at the time of the read, stated on the card.",
-       "why": "18 hours of video on a charge, a 500-nit screen, and 1.23 kg.",
        "bar": "2026-12-30",
        "distinct": "16 GB unified, with 153 GB/s of memory bandwidth"
       }
@@ -406,25 +355,16 @@
     {
      "slug": "laptops-gaming",
      "name": "Gaming",
-     "gate": "Chip and GPU printed with the graphics power in watts, the screen's refresh rate, and the price.",
-     "emptyHead": "Waiting on a clean frame of the Lenovo LOQ",
-     "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price.",
      "state": "working"
     },
     {
      "slug": "business",
      "name": "Business",
-     "gate": "Chip, memory, battery hours and weight printed, with a warranty and an on-site service term.",
-     "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "laptops-refurbished",
      "name": "Refurbished",
-     "gate": "The grade named, the battery's health stated, and a warranty written on the listing itself.",
-     "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -439,7 +379,6 @@
     {
      "slug": "ipad",
      "name": "iPad",
-     "gate": "",
      "picks": [
       {
        "images": [
@@ -476,11 +415,7 @@
        "url": "https://www.flipkart.com/apple-ipad-10th-gen-64-gb-rom-10-9-inch-wi-fi-only-gaming-a14-bionic-chip-pink/p/itmaf20456d05879?pid=TABGJ6XUSFTPNTKH",
        "image": "photos/p5/ipad-10th-gen-1.jpg",
        "proof": "Flipkart listing: 10.9-inch, A14 Bionic, 64 GB, USB-C, 4.6 from 18,498 ratings at Rs 28,768. The 9th generation that used to be the value pick reads Rs 42,990 on its own Flipkart listing today (4.6 from 56,728), which is why it is no longer the pick here. The rating count is for the 10.9-inch 64 GB Wi-Fi iPad in pink on that listing, not an aggregate across variants. The 11th generation was checked on 29 December: Rs 49,900, 4.7 from 18,151 ratings, and it does not win at that price. Read 28 Dec 2026.",
-       "what": "A 10.9-inch iPad with the A14 chip, USB-C instead of Lightning, the newer flat-edge body and the front camera moved to the long edge so a video call frames you properly.",
-       "does": "For reading, notes, streaming and calls it is the iPad to buy: a bigger screen than the 9th generation, the modern flat design, USB-C so the same cable charges it as your laptop and phone, and the landscape front camera that puts you in the middle of the frame instead of off to one side. 64 GB is plenty if the work lives in the cloud and the films are streamed; it is not enough if you keep a photo library or a stack of downloads on the device. Battery still runs a couple of days of light use between charges. And it beat its own successor on merit: the 11th generation is Rs 49,900 with 4.7 from 18,151 owners - Rs 21,132 more for a newer chip and a slightly bigger screen, which is not a trade worth making on a tablet bought for reading, notes and films.",
-       "beat": "Where it loses: it takes the USB-C Apple Pencil, and the first-generation Pencil only through an adapter, so anyone sketching seriously should look at the Air. The screen is not laminated, so it reflects more than the Air's and the Pencil sits a fraction above the glass. 64 GB is the real limit. The price is the story though: the 9th generation, the old cheap way in, now lists at Rs 42,990 on Flipkart - more than this newer, better tablet - so there is no case for buying it. It suits a household tablet, a student reading and typing on a keyboard case, or a second screen for a laptop. What it is not good for, and what else does the job: the Galaxy Tab A9+ does the same reading, streaming and video-call work at Rs 15,950 - 4.5 from 42,203 owners on its own Flipkart listing - which is Rs 12,818 less than this iPad. The difference buys the app library that actually exists on iPadOS (Procreate, LumaFusion, the tablet builds of Word and Excel that behave like desktop software), an update run Apple has kept to five or six years on tablets this cheap, and a screen that stays smooth as the storage fills. If none of that matters and the job is films in bed, the Samsung is the better buy and the iPad is the wrong purchase.",
        "checked": "2026-12-28",
-       "why": "For reading, notes and calls, on a screen bigger than the one before it.",
        "distinct": "12 MP, landscape edge"
       }
      ],
@@ -491,25 +426,18 @@
       "store": "Flipkart",
       "rating": 4.5,
       "ratings": 42203,
-      "url": "https://www.flipkart.com/samsung-galaxy-tab-a9-4-gb-ram-64-rom-11-0-inch-wi-fi-only-tablet-silver/p/itm864897d1cd2d6?pid=TABGTF4GXH4BZBNK",
-      "level": "Rs 12,818 less and the better buy if the job is films, video calls and reading - an 11-inch screen and 4.5 from 42,203 owners. It has no card here only because no clean photograph of the silver body exists; the tablet itself is sound, and the apps are the thing you give up."
+      "url": "https://www.flipkart.com/samsung-galaxy-tab-a9-4-gb-ram-64-rom-11-0-inch-wi-fi-only-tablet-silver/p/itm864897d1cd2d6?pid=TABGTF4GXH4BZBNK"
      }
     },
     {
      "slug": "android",
      "name": "Android",
-     "gate": "",
      "picks": [],
-     "state": "read",
-     "empty": "Read on 30 Dec 2026. The Galaxy Tab A9+ at Rs 15,950 was the budget pick and nothing more. The next Android tablet up, the Galaxy Tab S10 FE, does not have one price to quote: Samsung's own buy page shows Rs 54,999 for the silver 128 GB and marks it out of stock, Croma lists the same model at Rs 54,999, and Samsung's launch release says the series starts at Rs 42,999. What would open this is one buyable SKU at one price on a page that names it.",
-     "emptyHead": "No product clears the bar"
+     "state": "read"
     },
     {
      "slug": "with-keyboard",
      "name": "With keyboard",
-     "gate": "",
-     "empty": "What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -524,23 +452,16 @@
     {
      "slug": "oled",
      "name": "OLED",
-     "gate": "",
-     "empty": "Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "qled",
      "name": "QLED",
-     "gate": "",
-     "empty": "Read on 30 Dec 2026. What sells as QLED here is 4.2 from 21,256 ratings for a 43-inch T6D and 4.1 from 25,441 for a 75-inch X Pro, and neither is a panel worth spending on: the scores are high because the price is low, and the gate asks for the panel technology, the local dimming zones and the peak brightness in nits, none of which those listings print. What would open this is a QLED that prints its dimming zones and its measured brightness, which in this market means the brands selling at the top of the range rather than the ones selling on inches per rupee.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "led",
      "name": "LED",
-     "gate": "",
      "picks": [
       {
        "brand": "LG",
@@ -571,16 +492,12 @@
         }
        ],
        "proof": "Rs 36,490 against an MRP of Rs 54,390 on the Reliance Digital listing that names 43UA73506LA, read 29 Dec 2026. LG's own page for the same code gives 109.22 cm, 3840 x 2160 at 60 Hz, WebOS, and its render of the set carries the BEE label at 141.00 units a year.",
-       "what": "A 43-inch LED television: 3840 x 2160 at 60 Hz, WebOS with LG's apps and ThinQ, three HDMI and two USB ports, 20 W of sound, and a BEE label that reads 141.00 units a year. The panel is edge-lit LED, not full-array, not QLED and not OLED.",
-       "does": "Free-to-air and streaming television in a room where the set sits six to eight feet from the sofa, which is what 43 inches is for. It upscales 1080p to 4K and runs the apps itself, so no stick is needed unless you want one for a service WebOS does not carry.",
-       "beat": "What the card claims is the panel, the draw and the ports, not the picture of a dearer set: at 60 Hz this is the standard refresh, and the OLED and QLED branches beside it will beat it on contrast and motion for more money. The branch's other candidate was 43UT73006LA, the set the earlier note had chosen, and it is not on this card because no Indian retailer names that code with a price - Flipkart's LG 43-inch listing prints its series as NA. That substitution costs nothing on the panel: both are 4K LED at 60 Hz, UT73 is LG's 2024 series and this UA73 the 2025 one, so the newer set is what a named price buys. LG does not print a tier ranking between the two series, and the card does not invent one. What to watch in this branch is the model code, because LG sells three 43-inch 4K sets that look identical on a shelf - UT73, UA73 and UT80 - within a few thousand rupees of each other, and only the code tells them apart. One discrepancy stated rather than smoothed: the BEE label rendered on LG's own image prints the screen as 108.60 cm while LG's page and the retailer both say 109.22 cm, which is a certification rounding, not a different set.",
        "checked": "2026-12-29",
        "evidenceNote": "Source classes, and which fact came from which. LG, the maker, for everything on the card except the price: 109.22 cm, 3840 x 2160 at 60 Hz, webOS 25, three HDMI inputs supporting eARC and ALLM, two USB 2.0 inputs, the BEE label at 141.00 units a year, and the white-ground render used as the photograph. Reliance Digital, the retailer, for two things only: the price, Rs 36,490 against an MRP of Rs 54,390, and the fact that its listing names 43UA73506LA. Dropped from an earlier draft of this card: a 20 W audio figure and a port count taken from the retailer's bullet list. The ports were then found on LG's own page and kept with LG as the source; the 20 W figure is not on LG's page and is off the card rather than on it flagged. No rating is claimed because the listing carries no count. This branch was a fill, not a market read: the full LED comparison under the research standard replaces it in its turn, and the card says so.",
        "images": [
         "photos/p16/tv-lg-ua7350-43-1.jpg"
        ],
        "image": "photos/p16/tv-lg-ua7350-43-1.jpg",
-       "why": "A 43-inch 4K panel at 60 Hz drawing 141 units a year on its BEE label.",
        "distinct": "LED, 3840 x 2160, 60 Hz"
       }
      ]
@@ -588,9 +505,6 @@
     {
      "slug": "projectors",
      "name": "Projectors",
-     "gate": "",
-     "empty": "The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -605,7 +519,6 @@
     {
      "slug": "mirrorless",
      "name": "Mirrorless",
-     "gate": "",
      "picks": [
       {
        "brand": "Sony",
@@ -652,12 +565,8 @@
         }
        ],
        "proof": "Read on Sony India's own specifications page for ILCE-7RM6 on 30 Dec 2026. It prints MRP Rs 4,70,990 including all taxes, 66.8 MP effective on a 35.9 x 24.0 mm fully stacked Exmor RS sensor (72.6 MP total), 8K at 29.97p in 10-bit 4:2:2 up to 520 Mbps, five-axis in-body stabilisation rated 8.5 stops at the centre and 7.0 at the periphery to CIPA 2024, a 9.44 million dot Quad-XGA viewfinder at 0.90x, a 3.2-inch 2.09 million dot four-axis monitor, two card slots each taking SD UHS-II or CFexpress Type A, 713 g with battery and card, and 600 shots on the finder or 710 on the LCD to CIPA. Sony prints the MRP on its own page rather than a cart price: the body is sold through Sony centres and authorised dealers in India, so the price is the house MRP and not a shop's discount.",
-       "what": "The highest-resolution full-frame body sold in India, with a stacked sensor behind it.",
-       "does": "The stacked sensor is what makes 66.8 megapixels usable: fast readout, blackout-free bursts, and an electronic finder that keeps showing the subject while the shutter runs.",
-       "beat": "The Canon EOS R50 that stood here was an entry-level kit, chosen because it finds an eye at Rs 67,990. This is the other end of the same market. On resolution nothing else sold here comes close: Sony's own A7R V and Sigma's fp L stop at 61 MP, Canon's R5 II at 45, Nikon's Z8 at 45.7, Leica's SL3 at 60. What the stacked sensor adds is that those 66.8 MP are usable handheld and in burst, which is the part a resolution number alone does not tell you.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Sony India's own product specifications page, read 30 Dec 2026.",
-       "why": "The highest-resolution full-frame body sold here, usable handheld at 66.8 MP.",
        "buyLabel": "Sony India price and specs",
        "bar": "2026-12-30",
        "distinct": "66.8 MP effective full-frame fully stacked CMOS Exmor RS, 35.9 x 24.0 mm"
@@ -667,15 +576,11 @@
     {
      "slug": "dslr",
      "name": "DSLR",
-     "gate": "",
-     "empty": "Read on 30 Dec 2026. Canon and Nikon have both moved their current catalogues to mirrorless, so what is still sold here as a DSLR is old stock at old prices, which is the opposite of the bar. What would open this is a current DSLR sold in India at a maker's printed price that is better at something a photographer would name - an optical finder that runs for a week on one battery, or a body that takes the older lenses natively.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "action",
      "name": "Action",
-     "gate": "",
      "picks": [
       {
        "brand": "DJI",
@@ -718,12 +623,8 @@
         }
        ],
        "proof": "Read on DJI's own specifications page on 30 Dec 2026: a 1/1.3-inch CMOS sensor behind a 155 degree f/2.8 lens, 4K at up to 120 fps in 4:3 and 1080p up to 240 fps, 40 MP stills at 7296 x 5472, RockSteady 3.0 and HorizonSteady stabilisation, 64 GB built in with 47 GB usable and a microSD slot to 1 TB, 146 g, 20 m waterproof without a case and 60 m with one, and 240 minutes of recording at 1080p24 with stabilisation on. DJI prints no Indian price on its own site: the Rs 35,990 is from the DJI India Shop, the authorised India store, which lists the standard combo in stock.",
-       "what": "An action camera with the largest sensor in its class and a battery that lasts a ride rather than a clip.",
-       "does": "A 1/1.3-inch sensor is the biggest on any action camera sold here, which is what decides how the footage looks after dark, and 240 minutes is one charge for a whole ride or dive.",
-       "beat": "The Osmo Action 4 that stood here was the previous model, and its reason leaned on what cheaper cameras get wrong. GoPro's HERO13 Black, the other serious action camera, uses a smaller 1/1.9-inch sensor, so it loses the light this one keeps.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own specifications page plus the authorised India store listing, both read 30 Dec 2026.",
-       "why": "The largest sensor on any action camera sold here, and 240 minutes of recording on one charge.",
        "bar": "2026-12-30",
        "distinct": "1/1.3-inch CMOS, 155 degree f/2.8 lens"
       }
@@ -732,9 +633,6 @@
     {
      "slug": "lenses",
      "name": "Lenses",
-     "gate": "",
-     "empty": "Read on 30 Dec 2026. The card that stood here argued from ratings and counts, which is the frame that has just been ruled out. What would open this is a maker's own page printing the mount, the maximum aperture, the element construction and the Indian price for a lens that is the best at a use a photographer would name - a portrait prime, a fast standard zoom, a macro.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -749,25 +647,16 @@
     {
      "slug": "smartwatches",
      "name": "Smartwatches",
-     "gate": "",
-     "empty": "The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
-     "gate": "Screen and brightness printed, battery days at typical use, a water rating, and the sensors named.",
-     "empty": "Read on 30 Dec 2026. Xiaomi's own spec sheet for the Smart Band 9 prints the facts this gate asks for - a 1.62-inch AMOLED at 192 x 490 and up to 1200 nits, up to 21 days of typical use on a 233 mAh battery, 5ATM water resistance, and the accelerometer, gyroscope, optical heart rate and ambient light sensors. It cannot be carded yet: Flipkart shows the Band 9 at Rs 2,148 but no listing could be matched to the model to read its rating, and the Mi Band figures already on file (4.2 from 181,086) belong to the line rather than this model. What would open this is the Band 9's own listing with its rating, or a maker price with a marketplace figure beside it.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "rings",
      "name": "Rings",
-     "gate": "",
-     "empty": "Read on 30 Dec 2026. Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196, both under the floor. The gate asks for the sensor set, the battery hours and the subscription, because a ring that charges a monthly fee is a different purchase from one that does not. What would open this is an Oura or an Ultrahuman with an Indian listing and a printed subscription term - the products that define the category do not currently sell here with a rating behind them.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -782,7 +671,6 @@
     {
      "slug": "earbuds",
      "name": "Earbuds",
-     "gate": "Driver size, ANC depth with the state it was measured in, codec set and battery hours with ANC on.",
      "picks": [
       {
        "brand": "Sony",
@@ -824,12 +712,8 @@
         }
        ],
        "proof": "Rs 14,240 on Flipkart, read 30 Dec 2026, with 4.2 from 831 ratings and 78 reviews on the same page. Every deciding figure is Sony's own, from its India specification page read the same day: 8.4 mm closed dynamic driver, 5.9 g an earbud, 8 hours with noise cancelling on and 12 with it off, SBC/AAC/LDAC/LC3, IPX4, multipoint. The noise-cancelling figure is not Sony's: SoundGuys measures it at 8.7/10.",
-       "what": "Earbuds that cancel the most noise in this branch, measured rather than claimed, with the codecs to keep a high-resolution file intact.",
-       "does": "They cut the room down to near silence on a flight, hold eight hours with the cancelling on, and switch between a laptop and a phone without being re-paired. The fit takes a few days to settle, which is the complaint that repeats in the reviews and in the independent test.",
-       "beat": "The buyer score and the measurement disagree here, and the measurement wins: Flipkart's crowd scores the Samsung Buds3 Pro higher, 4.5 against 4.2, while SoundGuys measures this one's noise cancelling at 8.7/10 against the Samsung's 7.6. Noise cancelling is the thing earbuds at this price are bought for, so the lower-rated pair is the better product at the job. What it is not: the cheapest, and not the one with the biggest buyer record - 831 ratings is a real sample but a smaller one than the Nothing's 5,396.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, battery and codecs; the ANC figure is SoundGuys' measurement, named as a measurement and not as a maker claim. Rating is Flipkart's, read live the same day.",
-       "why": "The best noise cancelling here: SoundGuys measures 8.7/10 against the Samsung's 7.6.",
        "bar": "2026-12-30",
        "distinct": "8.4 mm closed dynamic, 5.9 g an earbud with the M tip"
       },
@@ -873,12 +757,8 @@
         }
        ],
        "proof": "Rs 16,899 on Flipkart, read 30 Dec 2026, with 4.5 from 1,379 ratings and 132 reviews. The construction and battery figures are Samsung's own from its India product page read the same day: two-way planar tweeter and woofer, dual amplifier, 6 hours with ANC on and 26 with the case, IP57, Bluetooth 5.4 and the 24-bit/96 kHz SSC codec. SoundGuys measures its noise cancelling at 7.6/10.",
-       "what": "A two-way earbud with a planar tweeter, rated against dust as well as water, and the highest buyer score in the branch.",
-       "does": "It plays louder and cleaner at the top end than a single-driver earbud, survives a dusty commute at IP57, and gives six hours with the cancelling on. Calls are its weak point - microphone quality is the complaint that repeats in the reviews.",
-       "beat": "It wins the crowd and loses the measurement: 4.5 from 1,379 buyers against the Sony's 4.2 from 831, but SoundGuys measures its noise cancelling at 7.6/10 against the Sony's 8.7. So this is the pair to take if you want the two-way driver, the dust rating and the higher score, and the Sony is the pair to take if cancelling is the job. Two facts a buyer should know: early production units had a quality-control problem serious enough that Samsung suspended deliveries while it reviewed them, and the Silver variant was out of stock on the day of the read.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (samsung.com/in) read 30 Dec 2026 for the two-way speaker, battery in both ANC states, IP57 and the codec; the ANC figure is SoundGuys' measurement, named as one. Rating is Flipkart's, read live the same day.",
-       "why": "A two-way planar tweeter, IP57, and the highest buyer score in the branch.",
        "bar": "2026-12-30",
        "distinct": "6 hours in the buds and 26 with the case with ANC on, on Samsung's own page"
       },
@@ -922,12 +802,8 @@
         }
        ],
        "proof": "Rs 5,999 on Flipkart, read 30 Dec 2026, with 4.1 from 5,396 ratings and 523 reviews. The ANC depth, battery in both ANC states, codecs, water ratings and weight are Nothing's own from its product page, read the same day: 45 dB claimed ANC, 5.5 hours with ANC on and 24.5 with the case, AAC/SBC/LDAC, IP54 buds and IPX2 case, 4.8 g an earbud.",
-       "what": "The cheap way into LDAC and adaptive noise cancelling, with the biggest buyer record in the branch and a battery that worries its owners.",
-       "does": "It does most of what the expensive pairs do for a third of the price: three levels of cancelling, LDAC for high-resolution files, and a small case that charges in ten minutes for ten hours of listening with the cancelling off. The ChatGPT feature is reported to work only with a Nothing or CMF phone, which is worth knowing before buying it for that.",
-       "beat": "This is the value end and the card says so plainly. Against the Sony and the Samsung it gives up measured cancelling depth and build, and it keeps the codec set and most of the battery life for Rs 5,999 against Rs 14,240. The reason it is not the lead card is durability: battery failure inside a year is the complaint that repeats across the reviews, with three separate owners reporting it in the text read, and that is a worse fault than a weaker ANC curve. A buyer who wants the cheapest pair that does the job should take this one knowing the risk; a buyer who wants it to last should not.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (nothing.tech) read 30 Dec 2026 for ANC claim, battery in both states, codecs, water and weight. Rating is Flipkart's, 4.1 from 5,396, read live. The battery complaint is from the written reviews, not from a test, and the card says so by quoting owners rather than asserting a failure rate.",
-       "why": "Five thousand buyers at 4.1 for a third of the price, and a battery that fails inside a year.",
        "bar": "2026-12-30",
        "distinct": "up to 45 dB, the maker's claim, adaptive across three levels"
       }
@@ -936,7 +812,6 @@
     {
      "slug": "headphones",
      "name": "Headphones",
-     "gate": "Driver size, battery hours with ANC on, and whether the maker prints a measured response.",
      "picks": [
       {
        "brand": "Sony",
@@ -978,12 +853,8 @@
         }
        ],
        "proof": "Rs 23,499 on Flipkart, read 30 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC.",
-       "what": "A 250-gram headphone that prints a measured-style frequency response and runs thirty hours on a charge.",
-       "does": "It plays for a long-haul flight without a cable, folds flat into a bag, and takes a three-minute charge for three more hours. Calls are the weak point: microphone quality is the criticism that repeats in the reviews, which matters if the headphones are for meetings.",
-       "beat": "It is the only headphone in this branch with a real buyer record on Flipkart, and it clears the floor at 4.5 from 991 - a count just under the comfortable thousand, which is why it is on the face. Sony prints a frequency response, 4 Hz to 40 kHz, which most makers in this market do not, and that is the fact worth having: a maker who publishes a response expects to be measured. What it is not: the cheapest, and not the best for calls.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, frequency response, battery and Bluetooth. Rating is Flipkart's, read live the same day. The call-quality criticism is from the written reviews.",
-       "why": "250 g, 30 hours a charge, and a frequency response Sony is willing to print.",
        "bar": "2026-12-30",
        "distinct": "30 mm closed dynamic, carbon-fibre composite dome, neodymium magnet"
       }
@@ -992,7 +863,6 @@
     {
      "slug": "speakers",
      "name": "Speakers",
-     "gate": "Driver configuration, printed power in watts and battery hours, with the maker's claim marked as a claim.",
      "picks": [
       {
        "brand": "JBL",
@@ -1034,12 +904,8 @@
         }
        ],
        "proof": "Rs 7,999 on Flipkart, read 30 Dec 2026, with 4.5 from 7,726 ratings and 863 reviews. The acoustic and battery figures are JBL's own from its specification sheet read the same day: a racetrack woofer with a separate tweeter and two passive radiators, 20 W RMS, 63 Hz-20 kHz, a 17.28 Wh battery for up to 12 hours, IP67.",
-       "what": "A two-way portable speaker with a real tweeter, a printed frequency response and the fewest one-star ratings in the branch.",
-       "does": "It plays loud enough for a room or a terrace, survives rain and dust at IP67, runs twelve hours, and pairs with a second JBL for stereo. It is not the lightest or the prettiest; what it is, is the one whose buyers complain least.",
-       "beat": "It leads on the evidence rather than on the buyer score: the Marshall scores higher, 4.6 against 4.5, but the Marshall's headline 30-hour battery is a claim SoundGuys measured short, and connection trouble repeats in its reviews. Here the claims hold - a printed response, a printed 20 W, and the lowest one-star share of any audio product read, 5.4 per cent - so the cheaper, lower-scored speaker is the better object. What it is not: a hi-fi speaker. It is a portable that survives a bag.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification sheet (jbl.com) read 30 Dec 2026 for drivers, output, response, battery and IP rating. Price and rating read live on the Flipkart listing the same day.",
-       "why": "IP67, 20 W of real output, and the fewest one-star ratings in the branch.",
        "bar": "2026-12-30",
        "distinct": "a 45 x 80 mm racetrack woofer plus a separate tweeter, with two passive radiators"
       },
@@ -1083,12 +949,8 @@
         }
        ],
        "proof": "Rs 14,999 on Flipkart, read 30 Dec 2026, with 4.6 from 1,613 ratings. The driver, amplifier, response, battery and IP67 figures are Marshall's own from its product page read the same day: two 2-inch 10 W full-range drivers with two passive radiators, two 10 W class-D amplifiers, 60 Hz-20 kHz, 30+ hours, 0.7 kg.",
-       "what": "Marshall's 360-degree sound in 0.7 kg, with a 30-hour battery claim that does not survive a measurement.",
-       "does": "It fills a room from any side, lasts a long weekend on one charge in practice, and takes rain at IP67. It connects over Bluetooth 5.1, which is the older standard here, and the reviews say the connection drops more than it should.",
-       "beat": "It has the highest buyer score in the branch, 4.6 from 1,613, and it does not lead for one reason: the 30-hour figure on the box is a claim, and SoundGuys' own battery test measured short of it. Marshall prints a response and a driver count, which is more than most, but a maker whose headline number fails a measurement does not get the lead card while a cheaper speaker with a printed 20 W and a 12-hour figure that holds is sitting next to it. Buy this one for the sound and the look; do not buy it for the battery.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (marshall.com) read 30 Dec 2026 for drivers, amplifiers, response, battery claim and IP rating. The battery measurement is SoundGuys', named on the card as a measurement and not as a maker claim. Price and rating read live on Flipkart the same day.",
-       "why": "Marshall's 360-degree sound in 0.7 kg, with a 30-hour claim measured short.",
        "bar": "2026-12-30",
        "distinct": "two 2-inch 10 W full-range drivers plus two passive radiators, two 10 W class-D amplifiers"
       }
@@ -1097,7 +959,6 @@
     {
      "slug": "soundbars",
      "name": "Soundbars",
-     "gate": "Driver configuration, printed power, channel count, and whether a measurement exists beyond the spec sheet.",
      "picks": [
       {
        "brand": "Sony",
@@ -1139,12 +1000,8 @@
         }
        ],
        "proof": "Rs 51,990 on Flipkart, read 30 Dec 2026, with 4.4 from 639 ratings and 95 reviews. Every technical figure is Sony's own from its specification page read the same day: five-channel S-Master amplification at 250 W total, a built-in subwoofer, Atmos/TrueHD/DD+/DTS:X/DTS-HD MA over eARC, one HDMI out, Bluetooth 5.2, 800 x 64 x 124 mm at 3.7 kg.",
-       "what": "A bar that decodes Dolby Atmos and DTS:X and carries its own subwoofer, so there is no second box to place.",
-       "does": "It gives a small or medium room real height and rear cues from one 800 mm bar, takes a console and a TV through one eARC port, and needs no separate sub. Owners and the independent verdict agree on the room size it suits, which is the useful fact: it is not a large-room system.",
-       "beat": "This branch had nothing carded, and this is the first bar with a live buyer record that clears the floor: 4.4 from 639, and 639 is the whole count on the listing, so it is a thin sample and the count is on the face. What it is not: a bar with a separate subwoofer, and not one for a big room. The card says both.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for amplification, formats, ports and dimensions; the price read live on the Flipkart listing the same day, where a text read and an earlier browser read the same day differed by about Rs 2,600 and the later live read is the one on the card.",
-       "why": "Dolby Atmos and DTS:X with the subwoofer built into the bar.",
        "bar": "2026-12-30",
        "distinct": "five channels, digital S-Master, 250 W total, with the subwoofer built into the bar"
       }
@@ -1162,9 +1019,6 @@
     {
      "slug": "charging",
      "name": "Charging",
-     "gate": "",
-     "emptyHead": "Not built yet",
-     "empty": "One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done.",
      "state": "unread"
     }
    ],
@@ -1179,15 +1033,11 @@
     {
      "slug": "portable-ssd",
      "name": "Portable SSD",
-     "gate": "",
-     "empty": "What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.",
-     "emptyHead": "Searched: only hard disks sold here",
      "state": "working"
     },
     {
      "slug": "hard-drives",
      "name": "Hard drives",
-     "gate": "",
      "picks": [
       {
        "images": [
@@ -1218,10 +1068,6 @@
        "image": "photos/p5/hdd-wd-elements-1.jpg",
        "checked": "2026-12-29",
        "proof": "The listing's own title reads WD Elements 3 TB External Hard Disk Drive, model STKM3000400-class portable drive in the Elements line, USB 3.0. Compared at Flipkart on the listing that carries the price: 4.4 from 838 ratings at Rs 8,667 - a real sample for this category, and the capacity and price are what decide the branch. The Seagate Expansion 2 TB is Rs 11,999, 4.4 from 11,900. The rating and count on this card are Flipkart's, read on 29 December 2026.",
-       "what": "A 3 TB portable hard drive in WD's plain black Elements shell, USB-powered, no software needed to use it.",
-       "does": "It is the best value in the branch by a distance: three terabytes for Rs 8,667 works out at Rs 2,889 a terabyte against the Seagate's Rs 6,000, so you get a terabyte more and pay Rs 3,332 less. For the job a portable mechanical drive actually does - a second copy that is not in the same account as the original, in a drawer or at a relative's house - capacity per rupee is the only number that matters, and nothing in this lane beats it. It needs no connection, no subscription and no company's continued goodwill, and it mounts on Windows and Mac without a driver.",
-       "beat": "Where it loses: there is no power switch, so the only way to turn it off is to pull the cable, and it spins up every time the laptop wakes if you leave it attached. It is a portable drive, which means it is built to be carried and used, not to sit plugged in as the backup that runs every night - bus-powered drives spin down and sleep, and a desktop drive or a NAS is the right object for that. There is no recovery service bundled: if it fails with the only copy of something on it, that is a specialist bill, where the Seagate in the alternative slot includes three years of exactly that. It has no hardware encryption either, so anything sensitive on it is readable by anyone who plugs it in. Mechanically it is slow next to an SSD, it runs warm under a long copy, and mechanical drives tend to die without warning rather than gracefully. It is not the drive to edit from, and it is not a backup on its own - it is the cheap second copy.",
-       "why": "Three terabytes for a photo library, on a drive that needs no software.",
        "distinct": "Portable external hard drive"
       }
      ],
@@ -1232,16 +1078,12 @@
       "store": "Flipkart",
       "rating": 4.4,
       "ratings": 11900,
-      "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843?pid=ACCG3FE4ABHXBYZD",
-      "level": "Rs 3,332 more for a terabyte less, and what it buys is insurance: 11,900 owners against the WD's 838, and three years of Seagate's clean-room data recovery bundled. Worth it if the drive will hold the only other copy of something you could not bear to lose; otherwise the WD above is the better buy."
+      "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843?pid=ACCG3FE4ABHXBYZD"
      }
     },
     {
      "slug": "nas",
      "name": "NAS",
-     "gate": "",
-     "empty": "NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.",
-     "emptyHead": "Searched: only external drives, no NAS units",
      "state": "working"
     }
    ],
@@ -1256,16 +1098,12 @@
     {
      "slug": "mechanical-dress",
      "name": "Mechanical dress",
-     "gate": "An automatic movement named, a case size printed, and a service route in India.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. The Seiko Presage that stood here was the best dress watch at its price, which is the frame that has gone. A dress watch that beats the Submariner in the branch beside it on merit, at a price a reader can check, has not been found: the Reverso Tribute, the Lange 1 and the Patek 5811 are all finer watches, and none of the three publishes an Indian price - JLC prints price on request, Lange and Patek print nothing here. What would open this is a dress watch with a house or authorised-retailer Indian price that beats the Submariner on movement and finishing."
+     "state": "read"
     },
     {
      "slug": "dive-and-sports",
      "name": "Dive and sports",
-     "gate": "A depth rating, a bezel that turns one way, and a crystal named.",
      "picks": [
       {
        "brand": "Rolex",
@@ -1313,12 +1151,8 @@
         }
        ],
        "proof": "Read on Rolex's own India pages and at Ethos, an authorised Rolex retailer, on 30 Dec 2026. Rolex prints Rs 11,04,000 for ref 126610LN on its India page, and Ethos prints the same figure as MRP inclusive of GST, so the number is the house price rather than a shop's discount. Rolex prints a 41 mm Oyster case and Oyster bracelet in Oystersteel, a unidirectional 60-minute bezel with a black Cerachrom insert and platinum-coated numerals, waterproofness to 300 m through a Triplock crown, and calibres 3230 and 3235 with the Chronergy escapement, about 70 hours of reserve, the Superlative Chronometer rate of -2 to +2 seconds a day after casing, and a five-year guarantee.",
-       "what": "The reference mechanical watch: a 300 m diver in steel that is also the one you wear to dinner.",
-       "does": "It is the whole of what a mechanical watch has to do in one object - in-house movement held to -2/+2 seconds a day, 70 hours of reserve, 300 m, and a bracelet that takes a desk and a sea wall without being a special-occasion watch.",
-       "beat": "The Seiko Prospex that stood here was the best diver at its price, which is the frame that has gone. Above this sit finer watches - the Lange 1 with its 368-part hand-finished calibre, the Patek 5811 in white gold, the Reverso Tribute - and not one of the three publishes an Indian price: JLC prints price on request, Lange and Patek print nothing here. A card cannot quote a number nobody can check, so they are named rather than carded. What the Submariner has is a house price and a boutique you can walk into.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Rolex's own India product and collection pages, cross-checked against an authorised retailer's listing of the same reference, read 30 Dec 2026.",
-       "why": "The best mechanical watch here at a published price: 300 m, 70 hours.",
        "bar": "2026-12-30",
        "distinct": "41 mm Oyster case, Oystersteel"
       }
@@ -1327,7 +1161,6 @@
     {
      "slug": "daily-quartz",
      "name": "Daily quartz",
-     "gate": "A movement named, a sapphire or mineral crystal stated, and a battery or solar line.",
      "picks": [
       {
        "name": "Grand Seiko Heritage Quartz SBGX265, 37 mm",
@@ -1339,7 +1172,6 @@
        "images": [
         "photos/p18/watch-grand-seiko-sbgx265-1.jpg"
        ],
-       "why": "9F62 quartz at plus or minus 10 seconds a year, in a 37 mm sapphire case.",
        "proof": "Grand Seiko's own India page for SBGX265, read 30 Dec 2026, prints caliber 9F62, quartz, accuracy plus or minus 10 seconds a year; a 37.0 mm stainless case 10.0 mm thick with a 44.6 mm lug-to-lug and a 19 mm band; sapphire crystal with anti-reflective coating on the inner surface; a screw case back; 10 bar; magnetic resistance 4,800 A/m; a folding clasp with push button release; at Rs 2,60,000. The same price is printed by the Grand Seiko boutique in India, which lists the reference in stock. Why a quartz at this money: 9F is the movement the quartz question ends at - the instant date change and backlash auto-adjust are the two things every cheap quartz gets wrong, and the case is finished by hand. Named and not chosen: the Citizen Eco-Drive Super Titanium Zenshin chronograph at Rs 63,900 on Citizen's own India site the same day - it is solar, so it never needs a battery, but it is a chronograph with no stated accuracy figure, and a daily watch is bought for how well it keeps time. No rating or review count is used as evidence.",
        "checked": "2026-12-30",
        "specs": [
@@ -1376,7 +1208,6 @@
     {
      "slug": "smartwatch-iphone",
      "name": "Smartwatch for iPhone",
-     "gate": "Sensors named with what they measure, battery life in days, and the iPhone it needs.",
      "picks": [
       {
        "name": "Apple Watch Ultra 4, 49 mm titanium",
@@ -1387,7 +1218,6 @@
        "images": [
         "photos/p18/watch-apple-ultra4-1.jpg"
        ],
-       "why": "A 49 mm titanium case rated to 100 m, 50 hours of use, ECG on the wrist.",
        "proof": "Apple's own India spec page for the Watch Ultra 4, read 30 Dec 2026, prints a Grade 5 titanium case 49 mm high, 44 mm wide and 12 mm deep at 63.0 g; a flat sapphire crystal display at 3,000 nits; the health sensing system as a second-generation electrical heart sensor (the ECG app), an always-on optical heart sensor, a blood oxygen sensor and a temperature sensor, plus a depth gauge, water temperature sensor, compass, always-on altimeter, high-g accelerometer and high-dynamic-range gyroscope; water resistance 100 m under ISO 22810:2010, dust resistance IP6X, and EN13319 for recreational scuba to 40 m; precision dual-frequency GPS; up to 50 hours of normal use and up to 84 hours in Low Power Mode; and the compatibility line 'iPhone 11 or later, including iPhone SE (2nd generation or later), with iOS 27 or later'. Rs 1,09,900 on Apple's India store the same day. The phone requirement is the caveat and it is stated rather than buried: this is the best smartwatch for someone already on an iPhone, and an Android phone cannot use it at all. No rating or review count is used as evidence.",
        "checked": "2026-12-30",
        "specs": [
@@ -1426,7 +1256,6 @@
     {
      "slug": "smartwatch-android",
      "name": "Smartwatch for Android",
-     "gate": "Sensors named with what they measure, the battery figure the maker prints, and the Android version it needs.",
      "picks": [
       {
        "name": "Samsung Galaxy Watch8 Classic, 46 mm",
@@ -1438,7 +1267,6 @@
        "images": [
         "photos/p18/watch-samsung-watch8-classic-1.jpg"
        ],
-       "why": "A rotating bezel over sapphire, 5 ATM and IP68, on 445 mAh.",
        "proof": "Samsung's own India buy page for SM-L500NZKA, read 30 Dec 2026, prints Rs 46,999 against an MRP of Rs 54,999, in stock, with the 46 mm Classic shown as the top of the Watch8 line above the 40 mm and 44 mm models. Samsung's release for the Watch8 series, read the same day, prints a 1.34-inch 438x438 Super AMOLED always-on display under Sapphire Crystal for the 46 mm Classic, 5ATM + IP68 water and dust resistance, MIL-STD 810H, a 445 mAh typical battery, and the sensor list: a BioActive sensor (optical bio-signal, electrical heart signal and bioelectrical impedance analysis), temperature sensor, accelerometer, barometer, gyro sensor, geomagnetic sensor, light sensor and a 3D Hall sensor, which is what reads the rotating bezel. Compatibility is printed as Android 12.0 or higher with more than 1.5 GB of memory. The bezel is the reason this is the pick and not the cheaper 40 mm: it is the one control on a smartwatch that works with a wet or gloved thumb, and no other current Android watch has one. Named and not chosen: the Galaxy Watch Ultra (2025), the higher model, shows 'Get stock alert' with no price on Samsung's own buy page the same day - it cannot be bought, so it cannot be picked. Samsung prints a battery capacity but no runtime hours for this model; that absence is stated here rather than filled in with a shop's claim. 445 mAh is capacity, not runtime, and it is not comparable with the 50 hours printed on the Apple card - two different measurements, and putting them side by side would invite a comparison that cannot be made.",
        "checked": "2026-12-30",
        "specs": [

@@ -10,7 +10,6 @@
     {
      "slug": "three-seater-fabric",
      "name": "Three-seater fabric",
-     "gate": "",
      "picks": [
       {
        "brand": "IKEA",
@@ -45,12 +44,8 @@
         }
        ],
        "proof": "Read on IKEA India's own page on 30 Dec 2026: Rs 57,990 including all taxes, delivery and assembly charged separately, a 10-year warranty, and the material list printed in full - a frame of solid wood, particleboard, plywood, fibreboard and laminated veneer lumber, seat cushions of highly resilient cold foam at 35 kg/cu.m. over 30 kg/cu.m., back cushions of 100% recycled polyester hollow fibre, and a cotton and polyester cover that comes off and machine washes at 40 C.",
-       "what": "A three-seat sofa that prints its frame's composition, its foam densities and a ten-year structural warranty.",
-       "does": "It answers the three questions a sofa buyer cannot test in a shop - what the frame is made of, how dense the seat foam is, and how long the maker stands behind the structure - and the cover comes off to wash.",
-       "beat": "The sofa that stood here printed its dimensions and a warranty and nothing about its frame. Above this sit the makers who build a kiln-dried hardwood frame with hand-tied springs - Natuzzi among them, sold in India through franchisees with prices on request - and not one prints a number a reader can check. What IKEA prints is the frame's composition, the seat foam at 35 kg/cu.m. and a ten-year warranty, which no card in this category came near.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own Indian store, product and material pages read 30 Dec 2026.",
-       "why": "Ten years of frame warranty, 35 kg foam and a cover that washes.",
        "bar": "2026-12-30",
        "distinct": "Solid wood, particleboard, plywood, fibreboard and laminated veneer lumber"
       }
@@ -59,57 +54,18 @@
     {
      "slug": "leather",
      "name": "Leather",
-     "gate": "Genuine leather named, the foam density printed, the frame wood named and a warranty term.",
-     "empty": "Read on 30 Dec 2026. The Hudson printed 40 density foam and a solid sal wood frame, and no leather split at all - the one fact that decides what a leather sofa is. What would open this is a sofa that names the hide's grade and its tannery. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Duraster Chesterfield three seater, Rs 1,10,890",
-       "why": "genuine leather with 40 DNS high-resilience foam, solid wood legs and 75 kg printed, but the page carries no warranty term at all, so the one fact this category tests for after the foam is missing."
-      },
-      {
-       "name": "Wooden Street Milano three seater, Rs 1,82,549",
-       "why": "100% genuine top-grain leather on a solid wood frame, but no foam density printed anywhere and only 12 months of warranty."
-      },
-      {
-       "name": "Urban Ladder Weston three seater, Rs 90,999",
-       "why": "Italian leather and 36 months warranty, but the page prints neither the foam density nor the frame wood."
-      },
-      {
-       "name": "Pepperfry Castle leather three seater, Rs 60,999",
-       "why": "a 36-month warranty and leather, but no foam density and no frame material printed, so it cannot be compared on the fact that decides a sofa."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
-     "gate": "The foam density printed, the frame wood named and a warranty term, since this is a sofa and a bed in one.",
-     "empty": "Read on 30 Dec 2026. IKEA's FRIHETEN is the closest thing sold here to a sofa bed that prints its facts - Rs 54,990, a solid wood frame, 30 kg/cu.m. foam and a ten-year warranty - and it names no mechanism at all, which is the part that fails on every sofa bed. What would open this is a sofa bed that prints the mechanism's maker and its cycle rating, at a price sold here.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Wakefit Flipper three seater, about Rs 14,487",
-       "why": "32 density foam and 5 years of warranty printed, but no frame material anywhere, and the product page would not serve so nothing else could be read."
-      },
-      {
-       "name": "Pepperfry Imperial fabric convertible, Rs 62,699",
-       "why": "a 24-month warranty and 4.5 from 23 ratings, but no foam density and no frame material printed, so it fails both facts this branch tests."
-      },
-      {
-       "name": "Wooden Street folding sofa cum beds",
-       "why": "the range page describes charcoal-infused high-resilience foam and a sheesham frame as the line's approach but prints no density figure per product, so no single listing can be compared on it."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "recliner",
      "name": "Recliner",
-     "gate": "The upholstery weight, the mechanism named, and a warranty that names the frame and the mechanism.",
      "picks": [
       {
        "brand": "SleepyCat",
@@ -152,49 +108,17 @@
         }
        ],
        "proof": "Read on SleepyCat's own store on 30 Dec 2026: Rs 20,899 for every colour, all four in stock, a branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, cushioning of 32D edge-support foam over 75 mm pocket springs and 25 mm each of 32D hard and 32D soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, and a 12-month warranty that covers the structure and the mechanism. The page prints no buyer rating or count.",
-       "what": "A compact manual recliner that names its mechanism, its rub count and what its frame holds.",
-       "does": "It prints the three things that decide whether a recliner lasts - the mechanism's make, the upholstery's rub count and the frame's load rating - and it reclines without power, so there is nothing to fail in a socket.",
-       "beat": "The recliner branch had no card: what stood here was chosen for foam density and a warranty, with no mechanism named at all. Above it sits Stressless, the Norwegian recliner sold in India through dealers - Simply Sofas in Bangalore, Kochi, Chennai and Coimbatore - with no published Indian price, so it cannot be carded at a number a reader can check. The Seika is the one that prints the part that fails.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own store, product page read 30 Dec 2026.",
-       "why": "It prints the part that fails: a branded R1 mechanism, 50,000 rub count and a 125 kg frame.",
        "bar": "2026-12-30",
        "distinct": "Branded manual R1, no power"
       }
-     ],
-     "more": [
-      {
-       "name": "Wooden Street Blacksburg Luxe electric recliner (Rs 84,999)",
-       "why": "ErgoWave motorised recline, zero-wall, 33D and 28D foam, solid wood frame with no MDF or plywood. No upholstery weight is printed, the warranty is twelve months, and its gallery frames carry the shop name across the sofa."
-      },
-      {
-       "name": "Urban Ladder Levanto zero-wall electric recliner (Rs 1,09,900)",
-       "why": "Half leather, motorised, 2.20 m wide, 144.2 kg, twelve-month warranty. No upholstery weight and a warranty that does not name the mechanism."
-      }
-     ],
-     "desc": "The test is the upholstery weight, the mechanism by name and a warranty split by part, because the frame and mechanism outlive the fabric on a recliner."
+     ]
     },
     {
      "slug": "modular",
      "name": "Modular",
-     "gate": "The foam density printed, the frame named with its wood, and a warranty that says what it covers.",
-     "empty": "Read on 30 Dec 2026. Chosen for foam densities and a frame spec, which is the documentation every modular maker prints. What would open this is a modular sofa from a maker a furniture person would name, with joinery and fabric wear printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "The Maple Tree Solace modular sectional, Rs 49,999",
-       "why": "40 density Sleepwell foam, a Marandi wood and teak ply frame and a 5-year warranty - the longest cover and the best facts in the field - but every frame in its gallery is another model's stock photograph, so it could not be shown honestly."
-      },
-      {
-       "name": "Modholic Haven sectional, price not printed in the page served",
-       "why": "32 density open-cell foam and a termite-resistant solid wood and plywood frame printed, but no warranty term anywhere on the page."
-      },
-      {
-       "name": "Aarvyn modular sofa",
-       "why": "a kiln-dried sheesham frame, 40 density seat foam and a 36-month structural warranty printed, but the page served no price, so it could not be compared against the others."
-      }
-     ],
      "state": "read"
     }
    ],
@@ -209,60 +133,30 @@
     {
      "slug": "beds-and-bed-frames-solid-wood",
      "name": "Solid wood",
-     "gate": "Solid wood named, all three dimensions printed, and a warranty term.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Chosen for printing its dimensions and a 12-month warranty. What would open this is a bed that names its joinery - mortise and tenon, dowel - the species, and the moisture content of the wood. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "state": "read"
     },
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
-     "gate": "The board named and the dimensions printed, with the warranty term.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Wakefit's Taurus line is the only bed in this branch with a real buyer record - the Flipkart queen box bed shows 4.5 from 12,288 ratings by verified buyers at Rs 13,609 - but that listing names the board only as \"engineered wood\", which is the one fact the gate asks for. Wakefit's own site prints 18mm MR plywood with a Colombian Walnut laminate for the plywood variants of the same bed, at Rs 16,539 non-storage and Rs 17,850 for manual box storage, with a 3-year warranty, so the board is printed for a different SKU than the one with the ratings. What would open this is either a listing that names the board on the rated SKU, or a confirmed match between the plywood SKU and a marketplace listing."
+     "state": "read"
     },
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
-     "gate": "All three outside dimensions printed, the material named, and a warranty term.",
-     "empty": "Read on 30 Dec 2026. It prints its size and a 70 kg frame but not the tube size or gauge, which is the whole of a metal bed. What would open this is one that prints tube size, wall thickness and finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the outside size, the material and a warranty term. No metal bed read here prints its tube size or gauge, which is what decides whether a metal frame squeaks and sags.",
      "picks": [],
-     "more": [
-      {
-       "name": "Urban Ladder Perryn four poster metal king bed (Rs 20,799)",
-       "why": "Iron and metal, 60 months of warranty, but the printed length is 43 cm for a king bed, so its own dimensions cannot be trusted."
-      },
-      {
-       "name": "Nilkamal Striker metal queen bed (black)",
-       "why": "The store returned a rate-limit page to every fetch from here, so neither its facts nor its photographs could be verified."
-      },
-      {
-       "name": "Wakefit Struve metal queen bed",
-       "why": "The page refused this reader with a 403, so its facts and photographs could not be verified."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "storage-beds",
      "name": "Storage beds",
-     "gate": "A cavity you can actually reach, with the lift mechanism rated and the outside size stated.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Wakefit's hydraulic storage bed prints the frame (18mm MR plywood), the outside size (78 x 60 inches), the price (Rs 31,731) and a 3-year warranty, and prints no cavity dimension and no rated lift capacity - the two facts the gate asks for, and the two that decide whether the storage is usable. The lift rating is what fails on every storage bed, so a card without it would be a guess."
+     "state": "read"
     },
     {
      "slug": "upholstered",
      "name": "Upholstered",
-     "gate": "The fabric named with its composition, and the frame under it described.",
-     "empty": "Read on 30 Dec 2026. Every upholstered bed read prints the covering as \"Fabric\" and stops there: no composition, no weight, no rub count. The frame under it is \"premium solid wood\" with no species. Wooden Street's Nuvo (Rs 41,999) and Adhiraj (Rs 78,999) both print exactly that much. The branch's test is the fabric named with its composition, and no listing in the field passes it.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -277,27 +171,12 @@
     {
      "slug": "sliding",
      "name": "Sliding",
-     "gate": "The board named, all three dimensions printed, and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Particle board named, a 12-month warranty, and nothing about the runners, which are what fail first on a sliding wardrobe. What would open this is one that prints the runner make and its cycle rating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the board, all three dimensions and a warranty term. No sliding wardrobe read here prints the channel it runs on, so the cards say that outright.",
      "picks": [],
-     "more": [
-      {
-       "name": "Wooden Street Maple two-door sliding wardrobe (Rs 89,609)",
-       "why": "71 x 24 x 79 inches, 244 kg, no mirror and no lock, 12 months. It prints engineered wood without naming the board, which is the one thing the branch tests."
-      },
-      {
-       "name": "Wooden Street Kosmo Ripples two-door sliding wardrobe in high gloss",
-       "why": "Read in the same sweep; the listing prints a gloss finish and a size but not the board under the finish, so it cannot be carded."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "hinged",
      "name": "Hinged",
-     "gate": "The board named, all three dimensions printed, and a warranty term.",
      "picks": [
       {
        "brand": "IKEA",
@@ -339,12 +218,8 @@
         }
        ],
        "proof": "Rs 26,750 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 53,500, with delivery and assembly charged separately. The facts are IKEA's own from the same page: particleboard with honeycomb-paper fibreboard, paper foil, laminate and melamine foil, 150 x 58 x 201 cm, a 10-year warranty, a rail that holds about 40 shirts, and the 202 cm ceiling the frame needs to be assembled upright. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A wardrobe that prints its board, its three dimensions and a ten-year warranty, in a category where most listings print a colour.",
-       "does": "It gives a 100 cm hanging run and a shelved half with mesh baskets, and the interior is drilled on a system so shelves and rails move. It is bought as a frame and then filled, which is the point: the carcass is the durable part and the fittings are cheap to change. The catch is assembly - it needs a 202 cm ceiling to go up standing, and IKEA charges for fitting.",
-       "beat": "Wardrobes are the emptiest branch in the group and the reason is the same as bookcases: Indian listings print a colour, a board word and a warranty month, and nothing that decides whether the carcass survives a move. This is the only wardrobe read that names the board, all three dimensions and a ten-year term, so it is carded on documentation. It is not the cheapest way to hang clothes - a local carpenter in plywood will cost less - but it is the one whose carcass has a stated life and a stated material, and the ten years is the fact that separates it from a Rs 9,900 engineered-wood wardrobe with a one-year warranty.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, warranty, interior and assembly height. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open. For comparison, Wakefit's Twill 2-door wardrobe prints engineered wood, one year and no board grade, and Godrej Interio's Slimline almirah prints neither a steel gauge nor a lock description - both reads are in audit.md.",
-       "why": "Particleboard named, 150 x 58 x 201 cm, and a printed ten-year warranty.",
        "bar": "2026-12-30",
        "distinct": "10 years, printed by IKEA"
       }
@@ -353,37 +228,12 @@
     {
      "slug": "walk-in",
      "name": "Walk-in",
-     "gate": "The carcass material, the internal dimensions and a warranty printed for the same system.",
-     "empty": "Read on 30 Dec 2026. Two things carry the word walk-in here: a collapsible PP cupboard at Rs 998, and made-to-measure systems a modular studio or carpenter builds per foot. Neither prints the carcass material, the internal dimensions and a warranty on the same listing, which is the branch's test. No ready-made walk-in that prints all three came back in the sweep.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
-     "gate": "The steel thickness and a lock described, because the body and the contents rest on those two.",
-     "empty": "Read on 30 Dec 2026. 0.8 mm Tata steel is a real fact, and the lock has no make, which is the part that decides whether an almirah is secure. What would open this is one that names the lock and the gauge through the whole body. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the steel thickness and how the lock is described, since those decide whether the body dents and whether the contents stay in it.",
      "picks": [],
-     "more": [
-      {
-       "name": "GK Almirah 36 GK Laxmi (Rs 13,700)",
-       "why": "Cold-rolled steel, 1980 x 910 x 525 mm, multi-point security lock, fully assembled, 10 years on paint and lock. No steel thickness printed, which is the figure the branch turns on."
-      },
-      {
-       "name": "Godrej Interio Orane 2-door steel almirah (Rs 31,390)",
-       "why": "90 x 195 x 50 cm, 57 kg, hinged doors, one locker, five shelves, one-year warranty. No steel thickness printed and the warranty is a year."
-      },
-      {
-       "name": "Godrej Interio Storwel M2 2-door steel almirah (Rs 34,990)",
-       "why": "One locker, three shelves, one-year warranty, spec tab prints no steel thickness or dimensions."
-      },
-      {
-       "name": "Godrej Interio Slimline 2-door steel almirah (Rs 26,290)",
-       "why": "Four shelves, a mirror and an overhead unit, rated 4.9 by 47 buyers. No steel thickness printed and a one-year warranty."
-      }
-     ],
      "state": "read"
     }
    ],
@@ -398,7 +248,6 @@
     {
      "slug": "dining-tables-and-chairs-solid-wood",
      "name": "Solid wood",
-     "gate": "Species named and all three dimensions printed; warranty where the maker states one, named as absent when not.",
      "picks": [
       {
        "brand": "IKEA",
@@ -440,98 +289,29 @@
         }
        ],
        "proof": "Rs 42,990 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: solid acacia with a clear acrylic lacquer on the top and an acrylic-painted frame, 235 x 100 cm. IKEA prints no warranty term for this table, which the card states rather than glosses. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A solid acacia table 235 cm long, from the one maker in the branch that names its species.",
-       "does": "It seats six to eight, the top is solid acacia rather than a veneer over board, and a lacquer finish means it takes a spilled drink without a ring. Acacia is hard and takes daily wear, which is what the species buys you over a laminate. What it does not come with is a warranty term: IKEA prints none for this table, and the card says so rather than leaving a buyer to assume one.",
-       "beat": "Dining tables are the branch where the market splits in two: the Indian sheesham sellers print a three-year warranty and rarely name a species with any figure behind it, and IKEA names the species and prints no warranty. A species is the fact that decides what the table is - acacia, sheesham and mango wear completely differently - so this is carded on the species and the dimensions, with the missing warranty named. It is not the cheapest 8-seater here, and the frame is painted, not solid, which is worth knowing.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the species, finish, dimensions and price; the page carries no warranty term for this table, checked on the same read. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
-       "why": "Solid acacia, 235 x 100 cm, and the species named rather than a board word.",
        "bar": "2026-12-30",
        "distinct": "solid acacia, with a clear acrylic lacquer on the top and a painted frame"
-      }
-     ],
-     "more": [
-      {
-       "name": "Damro Atlanta six seater, Rs 39,900",
-       "why": "solid wood named, table 160 x 90 x 75 cm and a 12-month warranty printed, but the species is not named, so it fails this branch's test"
-      },
-      {
-       "name": "Wooden Street Janet six seater table, Rs 19,999",
-       "why": "sheesham named, 149.9 x 91.4 x 76.2 cm and 36 months of warranty, table only, and its gallery carries the same watermark"
-      },
-      {
-       "name": "Wooden Street Saumik six seater, Rs 74,999",
-       "why": "sheesham frame but a quartz top rather than a wood top, table only, and the same watermark"
-      },
-      {
-       "name": "Damro Venis six seater, Rs 58,000",
-       "why": "solid wood structure with an MDF and veneer top, so the top is not solid wood"
-      },
-      {
-       "name": "Nilkamal dining tables, Rs 3,590 to Rs 25,500",
-       "why": "engineered wood or marble-top tables, no species named anywhere in the catalogue"
-      },
-      {
-       "name": "Wooden Street Wertex in honey finish, Rs 29,999",
-       "why": "same table and the same facts in the lighter finish; the walnut is carded because the only clean customer photograph on the listing shows the walnut, and a picture of one finish must not sell the other."
       }
      ]
     },
     {
      "slug": "glass-top",
      "name": "Glass top",
-     "gate": "The glass thickness printed, the frame metal named and a warranty term.",
-     "empty": "Read on 30 Dec 2026. 15 mm glass and an MS frame, with nothing about the glass's tempering or the frame's coating. What would open this is a table that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Hamza Tech metal dining set, Rs 34,500",
-       "why": "12 mm toughened glass and a powder-coated steel frame printed, but no warranty term anywhere on the listing, so the last fact this branch tests is missing."
-      },
-      {
-       "name": "Royaloak Penang glass top six seater, Rs 22,900",
-       "why": "tempered glass and powder-coated textured steel named, but no glass thickness and no warranty printed, so it cannot be compared on what decides a glass top."
-      },
-      {
-       "name": "Home Centre Helios glass top six seater, Rs 22,998",
-       "why": "tempered glass and a high-gauge mild steel frame named, but no thickness figure and no warranty printed."
-      },
-      {
-       "name": "Nilkamal Merlin glass top table",
-       "why": "the maker's own page would not serve, so no thickness or warranty could be read for it."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "extendable",
      "name": "Extendable",
-     "gate": "The extension named with both seating sizes, the frame wood and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Mango wood and a 36-month warranty, with the extension mechanism - the part that decides the table - not described. What would open this is one that prints it. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Wooden Street Franco extendable set, Rs 69,999",
-       "why": "sheesham wood, 172.7 x 90.2 x 76.2 cm and 36 months warranty, extending six to eight with chairs included - the same facts as the carded table plus the seating - but every frame in its gallery carries the shop's plaque printed on a chair back, so it could not be shown honestly. The facts were level with the pick and the photographs were the only thing against it."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
-     "gate": "The seat height printed, the wood named and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Seat height and sheesham, with no joint and no load rating. What would open this is a chair that prints both, and the finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Pepperfry Merritt sheesham dining chairs, set of two, Rs 12,499",
-       "why": "36-month warranty and sheesham wood printed, and the page labels a seating height but its value did not render in the text served, so the figure this branch is decided on could not be read."
-      }
-     ],
      "state": "read"
     }
    ],
@@ -546,16 +326,12 @@
     {
      "slug": "writing-desks",
      "name": "Writing desks",
-     "gate": "The board named, the three dimensions printed, a cupboard or drawer count, and a warranty term.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Chosen for board, dimensions and warranty. What would open this is a desk that prints the board's grade and the fittings. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "state": "read"
     },
     {
      "slug": "computer-desks",
      "name": "Computer desks",
-     "gate": "The board named, the three dimensions printed, and a warranty term.",
      "picks": [
       {
        "brand": "IKEA",
@@ -597,31 +373,16 @@
         }
        ],
        "proof": "Rs 22,990 including tax, read on IKEA India's own product page on 30 Dec 2026, down from Rs 24,990 and against an MRP of Rs 49,980. The facts are IKEA's own from the same page: a particle- and fibreboard top with honeycomb paper filling and an ash veneer, a powder-coated steel underframe, 120 x 70 cm with the height adjustable from 65 to 79 cm, a printed maximum load of 70 kg, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A steel-framed desk with an ash-veneered top, a printed 70 kg load and a ten-year warranty.",
-       "does": "It carries 70 kg without a wobble, which is the figure that decides a desk, and the legs adjust from 65 to 79 cm without tools so it can follow a chair. The top is board with an ash veneer rather than solid wood, and IKEA prints that plainly instead of calling it wood. Cable management is built into the frame rather than sold as an extra.",
-       "beat": "Desks in this branch are the thinnest documentation in the group: a listing prints a colour, a width and a warranty month, and nothing about what the top is made of or what it holds. This is the one desk read that prints the board, the steel, the load and a ten-year term, so it is carded on documentation. What it is not: a solid-wood desk, and not a sit-stand - the height adjusts in steps by hand, and the electric version is a different and much dearer product.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the top's construction, the steel frame, dimensions, height range, load and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
-       "why": "Ash veneer over board, a printed 70 kg load, and a ten-year warranty.",
        "bar": "2026-12-30",
        "distinct": "steel tubes and rails with a pigmented epoxy/polyester powder coating, on a triangular leg"
-      }
-     ],
-     "more": [
-      {
-       "name": "Damro Swift computer table, Rs 3,690",
-       "why": "same 80 x 40 x 79 cm and the same 12-month warranty, but no castors, so it does not do anything the Aero cannot"
-      },
-      {
-       "name": "Nilkamal's computer tables",
-       "why": "the catalogue's desk listings print no dimensions or warranty at all"
       }
      ]
     },
     {
      "slug": "height-adjustable",
      "name": "Height-adjustable",
-     "gate": "Height adjustable, drive named plainly (electric, gas or hand crank), plus range, load and warranty.",
      "picks": [
       {
        "brand": "IKEA",
@@ -667,28 +428,10 @@
         }
        ],
        "proof": "Rs 21,990 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 43,980. The facts are IKEA's own from the same page: a 70-120 cm crank-driven height range with the measurement drawing giving 72-122 cm overall, a printed 50 kg load, a particleboard top with melamine foil, a powder-coated steel frame, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A sit-stand desk that goes from 70 to 120 cm on a hand crank, with a printed 50 kg load and a ten-year warranty.",
-       "does": "It raises and lowers between sitting and standing heights without a motor to fail or a cable to trip on, and the crank can live on either side. The trade is effort: you turn a handle rather than press a button, so it gets raised when you mean to raise it. It carries 50 kg, which covers a monitor, a laptop and a lamp but not a workshop.",
-       "beat": "This is the branch's first card and it is the honest version of the category: a real sit-stand range and a ten-year term at a fifth of what an electric desk costs, with the drive stated plainly as a hand crank so nobody buys it expecting a button. What it is not: electric, and not a 100 kg desk. An electric desk with an Indian price and a readable specification would beat it and would take the lead card; none has been readable yet.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the height range, load, drive, top material and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
-       "why": "70 to 120 cm on a hand crank, 50 kg load, ten-year warranty - not electric.",
        "bar": "2026-12-30",
        "distinct": "70 to 120 cm by hand crank, printed; the measurement drawing gives 72 to 122 cm overall"
-      }
-     ],
-     "more": [
-      {
-       "name": "Wakefit Notiq electric desk, Rs 18,000",
-       "why": "the better record in the field - 70 to 120 cm, an 80 kg load, and 5 years on the frame with 2 on the electrics - but the desk is sold on Amazon only, Amazon is not reachable from here, and Wakefit's own site does not list it, so no photograph of it could be read. The facts were the best and the photograph was the only thing against it."
-      },
-      {
-       "name": "Featherlite Motion 2 height adjustable table, Rs 35,999",
-       "why": "an electric table moving 720 to 1,210 mm with a 40 kg load printed, but the page carries no warranty term at all."
-      },
-      {
-       "name": "Featherlite Rise and Elevate tables, from Rs 15,859",
-       "why": "gas-lift tables that lift 8 kg - fine for a laptop riser, not for a desk that has to carry a monitor and a machine."
       }
      ]
     }
@@ -704,7 +447,6 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
      "picks": [
       {
        "brand": "Featherlite",
@@ -746,97 +488,29 @@
         }
        ],
        "proof": "Rs 9,459 on Featherlite's own store, read 30 Dec 2026. The dimensions are Featherlite's own from its product page, read the same day: seat height 435-535 mm, backrest 520 mm from the seat, seat depth 420 mm, arm-to-arm 430 mm, overall height 950-1050 mm, a single-lock synchro mechanism on a pneumatic gas lift.",
-       "what": "A mesh-back work chair with a printed 100 mm seat range and a named synchro mechanism, at a price that is not a lifetime purchase.",
-       "does": "It adjusts 100 mm in seat height and 90 mm at the armrests, and the back flexes with a lumbar pad you can move up and down. It arrives knocked down and you assemble it, which is how Featherlite sells direct. What it does not give you is a warranty term or a load rating: Featherlite prints neither, and those are two different risks - no warranty is a two-year exposure on the mechanism, no load rating is not knowing what the chair holds.",
-       "beat": "It is carded on what a maker prints, which in this branch is rare: the seat range, the back height and the mechanism type, all stated, and the two gaps named individually instead of glossed. The chair a furniture person would name first is the Aeron, and its card is not here for one reason - Herman Miller publishes no Indian price, though it prints every dimension and a 12-year warranty. What this is not: an Aeron, and not a chair with a warranty behind it.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's product page (featherlitefurniture.com) read 30 Dec 2026 for the seat range, back height, geometry and mechanism; price read on Featherlite's own store the same day. No marketplace listing carries this chair, so there is no buyer aggregate and the card says so. The warranty and load gaps were checked on both Featherlite pages and are absent from both.",
-       "why": "A printed 100 mm seat range, a 520 mm back and a named synchro mechanism.",
        "bar": "2026-12-30",
        "distinct": "435 to 535 mm, a 100 mm range, printed by Featherlite"
-      }
-     ],
-     "more": [
-      {
-       "name": "Green Soul Zodiac Pro, Rs 15,990",
-       "why": "4D armrests and a 3-year warranty, but the listing prints no seat height range, no back height and no gas-lift class, so it fails the gate the Superb clears."
-      },
-      {
-       "name": "The Sleep Company Ultron, Rs 37,999",
-       "why": "Class IV Samhongsa gas lift, seat height 44.4 to 53.3 cm and 3 years warranty printed, but no back height figure, and the rest of the page is a footrest and recline pitch."
-      },
-      {
-       "name": "Featherlite Astro, Rs 4,990",
-       "why": "seat height 435 to 535 mm and a 520 mm backrest printed, but no gas-lift class and no warranty term anywhere on the page."
-      },
-      {
-       "name": "Godrej Interio Motion, Rs 15,090",
-       "why": "a 1-year warranty and a mesh back, and the page prints no seat height, back height or gas-lift class at all."
-      },
-      {
-       "name": "Nilkamal ergonomic mesh chairs",
-       "why": "the newer listings print a spec block without seat or back height, and the older ones print nothing - the same split as its furniture."
-      },
-      {
-       "name": "Wakefit Gravita high back",
-       "why": "the listing title names a Class 4 gas lift but the product page would not serve, so no seat height, back height or warranty term could be read."
       }
      ]
     },
     {
      "slug": "executive",
      "name": "Executive",
-     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
-     "empty": "Read on 30 Dec 2026. Height and four tilt locks, with no mechanism maker and no leather grade. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Godrej Interio Thrill executive high back, Rs 24,728",
-       "why": "leatherette and a three-position recline lock, but the page prints no seat height, no back height and no gas-lift class, and its warranty is a per-product note rather than a term."
-      },
-      {
-       "name": "Featherlite Indigo high back in leatherette and half leather",
-       "why": "the page describes the upholstery and the synchro-tilt mechanism but prints no seat height, back height or gas-lift class, so nothing could be compared on the measurements this branch tests."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
-     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. A 180-degree recline and a gas lift class, with the foam density and mechanism unnamed. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
      "picks": [],
-     "more": [],
      "state": "read"
     },
     {
      "slug": "stools",
      "name": "Stools",
-     "gate": "The seat height printed, the weight it holds, the wood or frame named and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Seat height and a load figure. What would open this is a stool whose joint and finish are named. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
      "picks": [],
-     "more": [
-      {
-       "name": "Nilkamal Essilor bar stool",
-       "why": "an adjustable 24 to 34 inch height, a metal frame and a 90 kg capacity printed, but no listing carried a working price, so it could not be compared."
-      },
-      {
-       "name": "Wooden Street Rapid bar stool, Rs 2,999",
-       "why": "a metal frame and a 32-inch height printed, but no warranty term and no weight capacity anywhere, so it fails the two facts this branch tests."
-      },
-      {
-       "name": "Nilkamal Bling bar stool, Rs 5,500",
-       "why": "12-month warranty and a seating height printed, but no frame material and no capacity, so it cannot be compared on what decides a stool."
-      },
-      {
-       "name": "Umark sheesham bar stools, set of two",
-       "why": "solid sheesham and full dimensions printed, but no seating height and no warranty, which are the facts that decide whether a stool works at a counter."
-      }
-     ],
      "state": "read"
     }
    ],
@@ -851,7 +525,6 @@
     {
      "slug": "wood",
      "name": "Wood",
-     "gate": "Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.",
      "picks": [
       {
        "brand": "IKEA",
@@ -889,12 +562,8 @@
         }
        ],
        "proof": "Rs 9,990 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 19,980. The facts are IKEA's own from the same page: an ash veneer top over particleboard and birch plywood with a tinted clear acrylic lacquer, solid birch legs, 70 x 70 x 50 cm. The page prints no warranty term for this table, which the card states. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A square coffee table with an ash veneer top and solid birch legs, and no warranty term printed.",
-       "does": "It is 70 cm square and 50 cm high, which is the size that works in front of a two-seater, and the veneer is thick enough that IKEA's own copy says it can be sanded if it is damaged. The legs are solid birch rather than board, so the joints take the knocks. What it does not have is a warranty term.",
-       "beat": "Coffee tables in this branch are sold on photographs. This one names the wood properly - ash veneer over board, solid birch legs - and prints all three dimensions, so it is carded on the documentation and the absent warranty is named on the face. It is not solid wood throughout: the top is a veneer, which is the honest trade at Rs 9,990, and IKEA prints that rather than calling it wood.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the veneer, the board under it, the birch legs, dimensions and price. No warranty term appears on the page, checked on the same read.",
-       "why": "Ash veneer over board, solid birch legs, and no warranty term printed.",
        "bar": "2026-12-30",
        "distinct": "ash veneer over particleboard and birch plywood, with a tinted clear acrylic lacquer"
       }
@@ -903,61 +572,19 @@
     {
      "slug": "marble-and-stone",
      "name": "Marble and stone",
-     "gate": "The stone named, all three dimensions printed, and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Banswara marble named, its thickness not, and thickness is what decides a stone top. What would open this is a table that prints the stone's thickness and finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the stone named, all three dimensions and a warranty term. No marble or stone table read here prints the thickness of its top, so every card on this branch says so.",
      "picks": [],
-     "more": [
-      {
-       "name": "Wooden Street Levi metal and marble coffee table (Rs 12,479)",
-       "why": "Metal legs and a marble top, 71.1 x 71.1 cm and 40.6 cm high, rated 5 by its buyers. It does not name the stone and prints no thickness."
-      },
-      {
-       "name": "Urban Ladder Largo sintered stone coffee table",
-       "why": "The store returned an error page to every fetch from here, so its facts and photographs could not be verified."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
-     "gate": "The metal named, all three dimensions printed, and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Size and weight printed, with the top's material not separated from the frame. What would open this is a table that names the steel and the coating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the metal named, all three dimensions and a warranty term, on a table low enough to sit at.",
      "picks": [],
-     "more": [
-      {
-       "name": "Urban Ladder Grazia square metal coffee table (Rs 11,167)",
-       "why": "Metal and 12 months of warranty, but it prints a 70 cm height, which is dining height rather than coffee-table height."
-      },
-      {
-       "name": "Urban Ladder Linda round metal coffee table (Rs 10,408)",
-       "why": "Metal, 18.6 kg, 12 months, but the printed height is 75 cm, too tall for a coffee table, so its own figures contradict the use."
-      }
-     ],
      "state": "read"
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
-     "gate": "The wood named with its species, all three dimensions printed, and a warranty term.",
-     "empty": "Read on 30 Dec 2026. Mango wood and dimensions. What would open this is one whose joints and finish are printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "desc": "The test is the species of wood, all three dimensions and a warranty term, since a nest is only as good as the wood in three thin tops.",
      "picks": [],
-     "more": [
-      {
-       "name": "Wooden Street Inaya sheesham nest of three (Rs 6,999)",
-       "why": "Sheesham, each of the three tables' dimensions in inches, 36 months of warranty, cheaper than the Clapton. Every gallery frame carries the shop's name printed across the tabletops, so there is no clean picture of it to publish."
-      },
-      {
-       "name": "Wooden Street Ayotte solid wood nest of three (Rs 14,999)",
-       "why": "Mango wood with each table's dimensions in inches and centimetres, a 10 kg weight capacity and 36 months. Its frames carry the same shop name across the tops."
-      }
-     ],
      "state": "read"
     }
    ],
@@ -972,7 +599,6 @@
     {
      "slug": "bookcases",
      "name": "Bookcases",
-     "gate": "Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.",
      "picks": [
       {
        "brand": "IKEA",
@@ -1014,12 +640,8 @@
         }
        ],
        "proof": "Rs 8,990 including taxes, read on IKEA India's own product page on 30 Dec 2026, with delivery and assembly charged separately. The facts are IKEA's own, from the same page: particleboard with paper foil and plastic edging, a fibreboard back, 80 x 28 x 202 cm, a printed maximum of 30 kg per shelf, one fixed and four adjustable shelves. No marketplace listing for it exists in India, so there is no buyer aggregate to report.",
-       "what": "The bookcase that sets the shape of the market: particleboard, 202 cm tall, with a printed load on every shelf.",
-       "does": "It holds 30 kg on a shelf, which is a stated figure rather than a hope, and the four adjustable shelves move on pre-drilled holes without tools beyond a screwdriver. It is 28 cm deep, so it fits a wall behind a door, and it stacks with an extension unit if the ceiling allows. What it does not do is survive rough handling: IKEA's own reviews include boards cracking, and the material is particleboard, not ply.",
-       "beat": "Furniture is the emptiest group on the shelf, and the reason is documentation rather than product: the Indian listings in this category print a board name and nothing that decides quality. This is the first product in the group where the maker prints the material, all three dimensions and a per-shelf load, so it is carded first. It is not the best bookcase money can buy - a plywood or solid-wood case from a carpenter will outlast it - but of the bookcases that print their facts, it is the one to buy, and the particleboard is stated rather than hidden.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, per-shelf load, shelf count and price. IKEA is both maker and retailer here, so there is no marketplace aggregate and the card says so in the open instead of borrowing IKEA's own review stars.",
-       "why": "Particleboard, 80 x 28 x 202 cm, and a printed 30 kg on every shelf.",
        "bar": "2026-12-30",
        "distinct": "particleboard with paper foil and plastic edging for the frame and shelves; fibreboard back"
       }
@@ -1028,7 +650,6 @@
     {
      "slug": "tv-units",
      "name": "TV units",
-     "gate": "Board, three dimensions and warranty printed. Nilkamal's newer listings print them; older ones print nothing.",
      "picks": [
       {
        "brand": "IKEA",
@@ -1070,12 +691,8 @@
         }
        ],
        "proof": "Rs 10,000 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: a particle- and fibreboard frame with honeycomb paper filling, paper foil and plastic edging, 180 x 40 x 64 cm, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate, and the card says that in the open rather than borrowing IKEA's own stars.",
-       "what": "A 180 cm TV bench that prints its board, its three dimensions and a ten-year warranty, and is priced as a frame to build on.",
-       "does": "It holds a large television across 180 cm, and the interior is drilled so doors, drawers and shelves can be added later - which is the point of the series, and also the catch: what arrives is a frame. The board is particleboard with paper foil, not veneer, and IKEA's own reviews note gaps around added doors.",
-       "beat": "TV units are the branch where every Indian listing prints a length and a colour, and the two facts that decide whether the thing survives a move - the board and a warranty - are missing. This is the only unit read that prints both, with a ten-year term. It is not a solid-wood unit and it is not a finished piece: legs, doors and drawers cost extra, which the card says rather than hides. A buyer who wants a closed cabinet should price those in before comparing it with a Rs 15,000 closed unit.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the frame material, dimensions, warranty and what is sold separately. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
-       "why": "Board named, 180 x 40 x 64 cm, and a printed ten-year warranty.",
        "bar": "2026-12-30",
        "distinct": "Particleboard and fibreboard over honeycomb paper fill, 10-year warranty"
       }
@@ -1084,16 +701,12 @@
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
-     "gate": "Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Dimensions and a shelf count. What would open this is a rack that prints the board grade and how it ventilates. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "state": "read"
     },
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
-     "gate": "Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.",
      "picks": [
       {
        "brand": "IKEA",
@@ -1131,12 +744,8 @@
         }
        ],
        "proof": "Rs 16,990 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: a particleboard body with acrylic paint and fibreboard drawer bases, 80 x 48 x 123 cm with a 43 cm drawer depth, six drawers on runners. The page prints no warranty term for this chest, which the card states. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "what": "A six-drawer chest that names its board and its dimensions, and prints no warranty term at all.",
-       "does": "It gives six drawers in 123 cm of height, which is the storage a bedroom actually needs, and the runners are smooth rather than the sliding-wood kind. The body is particleboard with a painted finish, and IKEA's own page tells you to fix it to the wall, which matters with 123 cm of drawers that all open at once.",
-       "beat": "Chests of drawers in this branch print a width, a colour and a price. This one prints the board and all three dimensions, which is the documentation standard the group is being held to, and it prints no warranty - so the card says that rather than hiding it. That absence is the comparison a buyer needs: a chest carrying a ten-year term is a different proposition from one carrying none, and only a card that states both facts lets the reader weigh them. What it is not: solid wood, or a piece with a term behind it.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, drawer depth and warranty. No warranty term appears anywhere on the page, checked on the same read; the card states the absence rather than treating it as a reason to exclude the product.",
-       "why": "Board and dimensions named, six drawers, and no warranty term printed at all.",
        "bar": "2026-12-30",
        "distinct": "particleboard with acrylic paint, and fibreboard for the drawer bases"
       }

@@ -50,14 +50,16 @@ for f in GROUPS:
             if picks:
                 rows.append((f, b['slug'], 'carded', len(picks), ''))
                 continue
+            # Since 30 Dec 2026 a branch with nothing in it is simply empty on the
+            # shelf: no note, no standard, no "nothing to card" head (Harsh: "don't
+            # write reason just list product"). The sweep now only asserts that the
+            # branch has a name to print, and that no leftover note argues at the
+            # reader from the data.
             probs = []
             soft = []
-            if not h: probs.append('no heading')
-            elif not heading_names_type(h): probs.append('placeholder heading')
-            elif heading_soft(h): soft.append('short heading')
-            if not e: probs.append('no note')
-            if PLACEHOLDER in (e or '').lower(): probs.append('placeholder note')
-            rows.append((f, b['slug'], 'closed:' + state(e), 0, '; '.join(probs + soft)))
+            if not (b.get('name') or '').strip(): probs.append('no name')
+            if h or e: probs.append('note still in the data')
+            rows.append((f, b['slug'], 'closed', 0, '; '.join(probs + soft)))
             if probs: bad.append((f, b['slug'], '; '.join(probs)))
 
 total = len(rows)

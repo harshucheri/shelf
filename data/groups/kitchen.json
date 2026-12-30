@@ -10,7 +10,6 @@
     {
      "slug": "stainless-steel",
      "name": "Stainless steel",
-     "gate": "Triply or heavy-gauge steel that spreads heat evenly and does not warp.",
      "picks": [
       {
        "brand": "Vinod",
@@ -22,7 +21,6 @@
        "images": [
         "photos/p6/kadhai-vinod-triply-26cm-1.jpg"
        ],
-       "why": "Three bonded layers, so heat spreads instead of burning a ring in the middle.",
        "proof": "Vinod prints the SAS build: AISI 304 food-grade steel inside, an aluminium core through the body, and AISI 430 magnetic steel outside for induction. Gas and induction, dishwasher safe, 60-month warranty, 3.2 L at Rs 3,244 on the maker's own store, read 29 Dec 2026. The store carries no customer rating, so the printed construction is the evidence here.",
        "specs": [
         {
@@ -56,7 +54,6 @@
        "images": [
         "photos/p6/kadhai-pradeep-triply-26cm-1.jpg"
        ],
-       "why": "Prints its body thickness, 2.5 mm, which is what stops a kadhai warping.",
        "proof": "Pradeep prints a 2.5 mm heavy-gauge triply body: 18/10 (304) steel inside, a 99.8% aluminium core, 430 magnetic steel outside, rivet-free, all cooktops. 26 cm / 3,250 ml at Rs 2,268 at Kitchen and Home, read 29 Dec 2026; the listing carries no customer rating.",
        "specs": [
         {
@@ -75,23 +72,11 @@
        "checked": "2026-12-29",
        "distinct": "Triply, 2.5 mm body, rivet-free"
       }
-     ],
-     "fieldNote": "Swept on 29 Dec 2026: Vinod's, Bergner's and Pradeep's own stores, Kitchen and Home, the marketplaces and the specialist cookware retailers. Three triply kadhais print their construction - Vinod Platinum, Bergner TriPro and Pradeep - and they are the field. The disc-base steel kadhais that fill the marketplaces print a base but no body thickness, which is the fact this branch turns on.",
-     "more": [
-      {
-       "name": "Prestige Platina Popular Kadhai, 26 cm, Rs 1,463",
-       "why": "impact-forged stainless base rather than a triply body, and no body thickness printed; it was the card here before this sweep and it cannot answer the branch's fact"
-      },
-      {
-       "name": "Bergner TriPro triply kadai, 24 cm",
-       "why": "prints 18/10 steel inside and 18/0 outside with an aluminium core, but no body thickness, so it cannot be compared with the two carded pans on the number that decides warping"
-      }
      ]
     },
     {
      "slug": "cast-iron",
      "name": "Cast iron",
-     "gate": "Real cast iron, pre-seasoned, heavy enough to hold heat.",
      "picks": [
       {
        "images": [
@@ -120,13 +105,9 @@
        "url": "https://www.flipkart.com/indus-valley-pre-seasoned-cast-iron-deep-kadai-curved-handle-9-8-inch-kadhai-25-cm-diameter-3-2-l-capacity/p/itm731b7fba8be30?pid=PTPG2HVWCFZN7C43",
        "image": "photos/p2/kadai-indus-1.jpg",
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.1 from 3,357 ratings for this 25 cm kadai, where the listing's pooled count reads 3,355. Rs 1,399 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 100% pure cast iron, pre-seasoned with vegetable oil, no chemical coating, 25 cm across, 3.2 litres, 3.3 kg, induction friendly, model KC-FE-KA-009",
-       "what": "A 3.2-litre cast iron kadhai, 25 cm across, pre-seasoned with vegetable oil and carrying no chemical coating.",
-       "does": "It is the pan for a family sabzi, a dal, a chicken curry or a batch of pakoras, on gas, induction, in an OTG or over a fire, and it will still be the same pan in twenty years.",
-       "beat": "Cast iron is the one pan here with nothing to wear out: no coating to flake, no non-stick layer to scratch, and the maker seasons it before it ships, so it goes on the heat the day it arrives. It holds heat after it comes off the ring and puts iron into the food, which is worth something in a kitchen where most cooking happens in a coated pan. Its buyers give it 4.1 from 3,355, and the complaints are the material's own terms rather than this pan failing: rust if it is left wet, a surface that stays coarse until it has been cooked on enough, and vegetables that darken in a sour or watery dish. What it is not good for: anyone who wants to wash a pan in the sink and leave it to dry, a quick low-fat saute, or a wrist that minds 3.3 kg with a full kadhai in it.",
        "checked": "2026-12-29",
        "ratingsNote": "4.1 from 3,357 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "evidenceNote": "The specification is the maker's own for this model: 100% pure cast iron, pre-seasoned with vegetable oil, no chemical coating, 25 cm across, 3.2 litres, 3.3 kg, induction friendly, model KC-FE-KA-009, and Flipkart's page adds a 24.4 cm inner diameter. The brand is The Indus Valley, a Chennai cookware maker whose catalogue is cast iron and iron cookware, and the seller on Flipkart is its own store, TheIndusValley, nine years on the marketplace. The price is Flipkart's Rs 1,399 against an MRP of 2,339, read on the listing that carries this product id, with 4.1 from 3,355 ratings. The breakdown behind that average is quality 3.9, design and finish 3.9, induction compatibility 3.8, size 4.1, value 3.8, coating durability 4.1, ease of cleaning 4 and non-stick 3.9, and the complaints that repeat are rust, a surface that is coarse inside, and vegetables turning dark, which is bare iron behaving as bare iron does when it is not dried and seasoned. No lab test of this kadhai exists that I could find, so the card rests on the maker's specification and on the buyers. The field at this money: The Indus Valley's own super-smooth kadai, Rock Tawa's pre-seasoned kadhai and a shelf of unbranded cast iron sell within a few hundred rupees of it, and the maker's super-smooth one is its 2.5 litre at 2.4 kg, a smaller, lighter pan rather than a better one. The photograph is a kadhai of curry shot on white: the maker's own frame of this deep kadhai, taken from its gallery on the sister listing for the 25.4 cm version, because this listing's own gallery is styled scenes with a pasted badge and an AI-assisted watermark. The corner badge in that frame sat on the background and was filled out with white behind the pan; nothing on the pan itself was touched.",
-       "why": "Seasoned iron that improves every year, and it will still be the same pan in twenty.",
        "countLabel": "ratings",
        "bar": "2026-12-30",
        "distinct": "25 cm cast iron, 3.2 litres, 3.3 kg"
@@ -136,7 +117,6 @@
     {
      "slug": "non-stick-pfas-free",
      "name": "Non-stick, PFAS-free",
-     "gate": "A non-stick surface that says what it is made of and is free of PFAS.",
      "picks": [
       {
        "brand": "Wonderchef",
@@ -175,12 +155,8 @@
         }
        ],
        "proof": "Rs 899 for the 20 cm Natura fry pan read on Wonderchef's own store on 29 Dec 2026; that product page prints the ceramic coating as free from PFAS, PFOA, PTFE, lead and cadmium, the 99.9% virgin aluminium body, induction, gas and electric compatibility, the dishwasher instruction and the 2-year warranty. No rating is claimed: Flipkart carries no listing for the Natura line at all, checked on 29 Dec 2026, only Wonderchef's Tivoli and Ebony pans. Re-opened on Wonderchef's own store on 29 Dec 2026: still Rs 899, the only variant on its record.",
-       "what": "A small ceramic-coated fry pan for eggs, a tadka, a single dosa: aluminium under a ceramic non-stick layer, on a stay-cool handle.",
-       "does": "It is the only pan in this aisle whose coating chemistry is printed. Ceramic is the non-stick that skips PFAS entirely rather than being a PTFE made without PFOA, and the page names what it is free of - PFAS, PFOA, PTFE, lead, cadmium - rather than saying 'non-stick' and stopping. The aluminium body takes induction as well as gas, and at 20 cm and Rs 899 it is the cheapest way into the line.",
-       "beat": "Ceramic gives up its release sooner than PTFE: expect a year or two of daily use before eggs start sticking, where a PTFE pan lasts longer but is the thing this branch exists to avoid. It also has no owners behind it - no rating is claimed, because the maker's line is not on Flipkart at all. The 24 cm card above is the same pan with more room for Rs 250 more.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "The only pan here that prints its coating chemistry: ceramic, with no PFAS.",
        "distinct": "Ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium"
       },
       {
@@ -220,12 +196,8 @@
         }
        ],
        "proof": "Rs 1,149 for the 24 cm Natura fry pan read on Wonderchef's own store on 29 Dec 2026; that product page prints the ceramic coating as free from PFAS, PFOA, PTFE, lead and cadmium, the 99.9% virgin aluminium body, induction, gas and electric compatibility, the dishwasher instruction and the 2-year warranty. No rating is claimed: Flipkart carries no listing for the Natura line at all, checked on 29 Dec 2026. Re-opened on Wonderchef's own store on 29 Dec 2026: still Rs 1,149, the only variant on its record.",
-       "what": "The same ceramic pan one size up, for a family breakfast or a curry base that needs room to move.",
-       "does": "24 cm and 1.8 L is the size most Indian kitchens actually reach for, and it keeps the printed chemistry that earns the branch: ceramic over virgin aluminium, named free of PFAS, PFOA, PTFE, lead and cadmium, induction-capable, dishwasher-safe and covered for two years. At Rs 1,149 it is Rs 250 over the 20 cm.",
-       "beat": "Same trade as the card above - ceramic releases for a shorter life than PTFE, so it is a pan you replace rather than inherit, and the brand store publishes no rating for it. If you cook for one, the 20 cm is the better buy; if you want a lid and a deeper vessel, the Natura kadhai is Rs 1,499 on the same page.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "The size Indian kitchens reach for, same printed ceramic over aluminium, no PFAS.",
        "distinct": "Ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium"
       }
      ]
@@ -233,7 +205,6 @@
     {
      "slug": "pressure-cookers",
      "name": "Pressure cookers",
-     "gate": "A body thick enough to hold pressure safely, with a certified valve and a real warranty.",
      "picks": [
       {
        "images": [
@@ -266,13 +237,9 @@
        "url": "https://www.flipkart.com/hawkins-contura-ssc30-3-l-inner-lid-induction-bottom-pressure-cooker/p/itma1dfe69579bea?pid=PRCEMJ8RFSM4HHM8",
        "image": "photos/p2/cooker-hawkins-ssc30-1.jpg",
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 2,826 unchanged, 4.4 from 25,356 ratings for the 3 litre Contura, where the listing's pooled count reads 25,346. Rs 2,826 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. AISI 304 body and lid, magnetic AISI 430 outer base for induction, 6.6 mm sandwich bottom with an aluminium core, inner-fitting lid, safety valve set under the handle bar, works on gas, induction, electric, ceramic and halogen, 5-year guarantee",
-       "what": "A 3-litre stainless steel pressure cooker with an inner lid, a 6.6 mm sandwich base and a five-year guarantee.",
-       "does": "It pressure-cooks dal, rice or a meat curry for three or four people, and it works on an induction ring as well as gas, so it survives a change of hob. Steel also does not react with tamarind or tomato the way aluminium does, so a sour dal keeps its colour and the pot does not pit.",
-       "beat": "Stainless steel conducts heat badly, so the whole question in a steel cooker is what sits under it. Here it is a 6.6 mm sandwich, an aluminium core sealed between two sheets of steel, about as thick as a 3-litre cooker gets, and that base is why this one heats across the bottom instead of scorching a ring in the middle. The body and lid are AISI 304, the outer base is magnetic 430 so an induction ring reads it, and Hawkins gives five years with free repair labour for the life of the cooker. Know what it is not: light, cheap or quick to clean. Steel with a base that thick is heavier than the aluminium Classic in this branch and costs twice as much at Rs 2,826 against Rs 1,401, food catches in bare steel if you walk away so it wants soaking rather than scrubbing, and 3 litres is three or four people. Prestige, Butterfly and Vinod all sell 3-litre stainless cookers within a few hundred rupees of this one with buyer averages in the same band, so the extra buys the thicker base and the guarantee rather than the badge.",
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 25,356 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "evidenceNote": "What is in it, from Hawkins' own spec sheet for the SSC30: AISI 304 body and lid, an outer base of magnetic AISI 430 so an induction ring reads it, a 6.6 mm sandwich bottom, the inner-fitting lid, the safety valve under the handle bar, and suitability for gas, induction, electric, ceramic and halogen. The brand is Hawkins Cookers, the Mumbai maker whose business is pressure cookers, and the five-year guarantee with free repair labour for the life of the product is Hawkins' own wording. The price is Flipkart's, Rs 2,826 on the listing that carries the SSC30 product id against an MRP of Rs 3,175; Hawkins' own store sells the same cooker at Rs 2,855, read today. On independent evidence: I found no lab test of the SSC30, so the card rests on the maker's specification and on Flipkart's buyers, who rate quality 4.4, safety 4.5 and value for money 4.2 across 25,346 ratings, and whose recurring complaint is that it is expensive rather than that it fails. The field at this money: Prestige's Deluxe Alpha, Butterfly's Curve and Vinod's 18/8 are 3-litre stainless cookers within a few hundred rupees of this one with buyer averages in the same band, and the aluminium Classic in this branch is Rs 1,401 for anyone who does not need induction. Conclusion: it earns the second card in this branch as the induction and stainless answer, and it is not good for anyone who wants a light pan, a cheap one, or one they can scrub without soaking.",
-       "why": "Dal for three in minutes on a low flame, and it works on induction as well as gas.",
        "countLabel": "ratings",
        "bar": "2026-12-30",
        "distinct": "AISI 304 stainless steel"
@@ -304,13 +271,9 @@
        "url": "https://www.flipkart.com/hawkins-classic-tall-cl3t-3-l-inner-lid-pressure-cooker/p/itmdf06df2cd1f34?pid=PRCE9WZ2ZWTTJN5C",
        "image": "photos/p2/cooker-hawkins-1.jpg",
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 1,507 and 4.4 from 56,024 ratings for the 3 litre CL3T, where the listing's pooled count reads 56,010. Rs 1,401 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 3.25 mm base, pure virgin aluminium, mirror polished, inner lid with a safety lid that will not open under pressure, improved pressure regulator, 5-year guarantee",
-       "what": "A 3-litre aluminium pressure cooker with an inner lid, a 3.25 mm base and a five-year guarantee.",
-       "does": "It takes a dal or rice for three or four people from cold to done in a few minutes on a low flame, and the inner lid lifts off as one piece instead of unscrewing.",
-       "beat": "What sets it apart is metal: 3.25 mm of virgin aluminium that spreads the heat instead of scorching one spot, mirror polished inside and out, with Hawkins' five-year guarantee behind it. Mishry tested this 3 L model for over two months in a lab and a home kitchen and scored it 4 out of 5 for both design and usability, calling it economic, sturdy and a good buy for a medium family. Know that it is aluminium, so it is not dishwasher safe and it will not go on an induction ring, and 3 litres is a two-to-four person cooker rather than a family-sized one.",
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 56,024 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "evidenceNote": "The rating is Flipkart's, 4.4 from 56,010. The two-month test, the 4 out of 5 scores for design and usability, the not-dishwasher-safe and not-induction points are Mishry's review of this 3 L Classic Tall. The 3.25 mm base, the virgin aluminium and the five-year guarantee are Hawkins' own.",
-       "why": "The inner lid lifts off in one piece instead of unscrewing on a hurried morning.",
        "countLabel": "ratings",
        "distinct": "3.25 mm aluminium"
       }
@@ -319,9 +282,6 @@
     {
      "slug": "bakeware",
      "name": "Bakeware",
-     "gate": "A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.",
-     "empty": "Re-read on 29 Dec 2026 including the structured record, and the temperature this branch said nobody prints is printed. Femora's own store sells a borosilicate glass loaf pan, 1800 ml, 30 x 12 x 7 cm, described as oven safe up to 300 degrees C, microwave, freezer and dishwasher safe, with a one-year replacement warranty, at Rs 418 for one and Rs 790 for two - and its carbon steel loaf pan states 232 C. So the gate is answerable at Femora on the glass type and the temperature together. What is missing is owners: Femora's own page carries no rating count at all, and the marketplace listings for the same pan are a different capacity - a 1 L loaf pan on Bigbasket, a 1000 + 1600 ml dish set on Flipkart - so neither count belongs to this SKU. What would fill the branch: a rating count on this exact pan, or another maker that prints the glass type and the temperature and has one.",
-     "emptyHead": "The figure is printed at one maker; the owners are not",
      "picks": [
       {
        "brand": "Femora",
@@ -360,13 +320,9 @@
         }
        ],
        "proof": "The glass type, the 300 C oven rating, the 1800 ml capacity, the dishwasher and freezer claims and the one-year replacement warranty are printed on Femora's own store record on 29 Dec 2026, at Rs 418 for one pan and Rs 790 for two. No owner count is claimed for this exact pan: Femora's page carries no reviews at all, and the marketplace listings under the Femora name are a different capacity - a 1 L loaf pan on Bigbasket, a 1000 + 1600 ml dish set on Flipkart - so no count there belongs to this SKU. Re-opened on Femora's own store on 29 Dec 2026: Rs 418 for the single pan, with the two-pack at Rs 790.",
-       "what": "A borosilicate glass loaf pan for a banana bread, a meatloaf or a small bake, at Rs 418.",
-       "does": "Borosilicate is the right glass for an oven: it takes the heat shock of a cold batter in a hot oven, and 300 C is well above what a home oven reaches, so the pan is not the limit in a bake. It is also the pan you can serve from and put in the dishwasher, which a non-stick tin is not.",
-       "beat": "The listing disagrees with itself on size - 30 x 12 x 7 cm in the description, 27 x 14 x 7 cm in its own dimension drawing - so measure the oven shelf before you buy. And it is glass: no grill, no stovetop, and no drop.",
        "checked": "2026-12-29",
        "ratingsNote": "no owner count claimed - Femora's page carries none, and the marketplace listings are a different capacity",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Borosilicate takes cold batter into a hot oven, and you watch the loaf rise.",
        "distinct": "Borosilicate glass, BPA free"
       }
      ]
@@ -383,7 +339,6 @@
     {
      "slug": "mixer-grinders",
      "name": "Mixer grinders",
-     "gate": "A motor with real wattage for Indian grinding, and a warranty on the motor.",
      "picks": [
       {
        "images": [
@@ -412,13 +367,9 @@
        "url": "https://www.flipkart.com/bosch-truemixx-pro-mgm8842min-1000-w-mixer-grinder-4-jars-black-steel/p/itmc7152d12b913e?pid=MIXFC8AZGTVKJRW4",
        "image": "photos/p2/mixer-bosch-1.jpg",
        "proof": "Rs 6,109 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 1000 W copper-wound motor with overload cut-off, four jars including a 1.5 L wet jar and a juicer, lid locks on every jar, pounding blade, 2-year warranty and 5 years on the motor",
-       "what": "A 1000-watt mixer grinder with four jars, lids that lock themselves down, and a blunt pounding blade for dry spices.",
-       "does": "It grinds idli-dosa batter smooth in under a minute without warming it, and it will powder a jar of whole spices while you get on with something else, because the lids hold without a hand on them.",
-       "beat": "Most grinders in Indian kitchens run 500 to 750 watts. This one is 1000 watts of copper winding with an overload cut-off, and an independent index scores it 90 out of 100, third of the thirty-three grinders it lists and second of the twenty-six mixer grinders. A separate review that tested it with a tachometer and a decibel meter found the wet grinding better than most and the service a doorstep pickup. Know what it is not: a continuous-duty machine. The motor is rated for 30 minutes with rest cycles, so a long batter session has to be broken up, the blender jar is plastic rather than steel, it is loud at 95 to 100 dB in that test, and the chutney jar leaves coarse bits.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.5 from 30,496. The 90/100, the placing, the 30-minute motor rating with rest cycles and the plastic blender jar are bestappliance's mixer grinder index; the tachometer and decibel testing, the 95 to 100 dB reading and the doorstep service are the separate review cited on the card. The 1,000 W copper motor, the jars and the five-year motor warranty are Bosch's own. At 1,000 W it draws about one unit, roughly 7 to 8 rupees, for an hour at full power.",
-       "why": "Grinds idli-dosa batter smooth in under a minute without warming it.",
        "bar": "2026-12-30",
        "distinct": "1000 W, copper winding"
       }
@@ -427,7 +378,6 @@
     {
      "slug": "air-fryers",
      "name": "Air fryers",
-     "gate": "A basket big enough for a family portion, with heat that circulates evenly.",
      "picks": [
       {
        "images": [
@@ -456,13 +406,9 @@
        "url": "https://www.flipkart.com/philips-na120-00-air-fryer-90-less-fat-1500w-4-2-liter-rapid-technology-black/p/itmaf10e1713a251?pid=AFRHY864CKYUN2YH",
        "image": "photos/p2/airfryer-1.jpg",
        "proof": "Rs 4,451 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 4.2 litres, 1500 W, Rapid Air, one time dial and one temperature dial, 2-year warranty",
-       "what": "A 4.2-litre air fryer with a dial for time and a dial for temperature, at 1500 watts.",
-       "does": "It turns out a batch of fries or nuggets evenly in about ten minutes without a pan of oil, and the basket and tray go straight into the sink.",
-       "beat": "An independent index scores it 90 out of 100, second of the thirty-five air fryers it lists, which is a real placing for a 4.2 litre basket, and a reviewer who tested it found the cooking even across the basket and the matte finish solid. Philips gives two years on it. Know what it is not: a family machine or a machine you can watch. There is no window to see the food through, the timer dial is marked every ten minutes so a three-minute or fifteen-minute cook is guesswork, and 4.2 litres suits two to four people rather than five. At 1,500 W it uses about 1.5 units, roughly 11 to 12 rupees, for an hour at full power.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.4 from 25,554. The 90/100, the second-of-thirty-five placing, the no-window and 2-to-4-people points and the 1,500 W running cost are from bestappliance's air fryer index; the even cooking and the finish are from the review cited on the card. The 4.2 litres, 1,500 W, Rapid Air and two-year warranty are Philips' own.",
-       "why": "Fries or nuggets in ten minutes without a pan of oil, basket to the sink.",
        "distinct": "4.2 litres, 1,500 W"
       }
      ]
@@ -470,7 +416,6 @@
     {
      "slug": "kettles",
      "name": "Kettles",
-     "gate": "A steel body, a concealed element and a cut-off that works.",
      "picks": [
       {
        "images": [
@@ -499,13 +444,9 @@
        "url": "https://www.flipkart.com/havells-aqua-plus-1250-w-electric-kettle/p/itm57a612dde7db1?pid=EKTFSZQ5YGPTZVNB",
        "image": "photos/p2/kettle-1.jpg",
        "proof": "Rs 1,734 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. SS304 inner body, double wall, 1.2 L, 1250 W, auto shut-off, boil-dry protection, 2-year warranty",
-       "what": "A 1.2-litre electric kettle with a stainless steel interior and a double wall that stays cool on the outside.",
-       "does": "It boils two or three cups in a couple of minutes with no plastic touching the water, and it switches itself off when it is done.",
-       "beat": "What matters in a kettle is what touches your water: a 304 stainless interior behind a cool outer wall, boil-dry protection and a two-year warranty. An analysis of more than 1,700 verified reviews for this model found the cool-touch exterior and the auto shut-off both hold up, and buyers reporting daily use for one to five years without failure. Know what they complain about: the cord is short at 40 to 45 cm, which is the single most common criticism and sends people to an extension cord, 1.2 litres is two or three cups so chai for four means two boils, the spring-loaded lid needs force to hold open while filling, and a small share under five per cent report it occasionally not heating on the first switch-on, which the warranty covers.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.5 from 20,161. The review-pattern analysis of more than 1,700 verified buyers, the 40 to 45 cm cord, the capacity complaint, the lid and the intermittent-heating share are from appliancevault's review of this model. The SS304 inner body, double wall, 1,250 W, auto shut-off and two-year warranty are Havells' own.",
-       "why": "Boils two or three cups in minutes with no plastic touching the water.",
        "distinct": "304 stainless steel"
       }
      ]
@@ -513,7 +454,6 @@
     {
      "slug": "ovens",
      "name": "Ovens",
-     "gate": "Even heat across the cavity, with a capacity that fits your trays.",
      "picks": [
       {
        "images": [
@@ -542,13 +482,9 @@
        "url": "https://www.flipkart.com/agaro-30-litre-motorised-rotisserie-oven-toaster-grill-otg-33393-black/p/itm42ef525cce410?pid=OTNFZZ6KYBMRFHQC",
        "image": "photos/p2/otg-agaro-1.jpg",
        "proof": "Rs 4,999 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 30-litre cavity, 1500 W, six heating modes, motorised rotisserie rod, adjustable thermostat with auto shut-off and a ready bell",
-       "what": "A 30-litre oven toaster grill with six heating modes, a fan behind the element and a motorised rotisserie rod.",
-       "does": "It bakes a nine-inch cake or a tray of muffins without you standing over it, roasts a whole chicken on the turning rod, and takes a standard baking tray, which the small toaster ovens will not.",
-       "beat": "Most toaster ovens are 9 to 20 litres with one element and no fan, so a cake browns on top while the middle stays raw. This one has the 30-litre cavity, six modes, the fan and the motorised rod, and at Rs 4,999 it is the cheapest way into a cavity that takes a full cake tin. Know that its evidence is the listing's buyers rather than a test: 1,548 ratings at 4.3, and the complaint that repeats is that the body and the glass door run very hot in use, so give it room and keep it away from a wall. No independent test of this 30 L Marvel exists in the indexes I use, and the AGARO model those indexes do score is a different oven, so this card does not borrow that score.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 1,548, on the listing that names the 30 L Marvel 33393. The 30 litres, 1,500 W, six modes and the rotisserie are AGARO's own. There is no independent test of this model that I could find, and the bestappliance OTG index scores AGARO's Regency rather than this Marvel, so no score has been transferred.",
-       "why": "Bakes a nine-inch cake or roasts a chicken, and takes a standard tray.",
        "distinct": "6, plus rotisserie"
       }
      ]
@@ -565,7 +501,6 @@
     {
      "slug": "steel-bottles",
      "name": "Steel bottles",
-     "gate": "Double-walled steel that keeps a litre at temperature through a working day.",
      "picks": [
       {
        "images": [
@@ -598,12 +533,8 @@
        "url": "https://www.flipkart.com/milton-aura-1000-thermosteel-water-bottle-isi-certified-24-hr-hot-cold-ml-stainless-steel-flask/p/itmfcbd58a9baa92?pid=BOTGFKXH5YHYGYWG",
        "image": "photos/p3/bottle-milton-aura1000.jpg",
        "proof": "Rs 1,067 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The card carried Rs 903, read on 28 Dec. ",
-       "what": "A one-litre steel flask with a double wall, a vacuum gap and a copper coating between the two skins, sealed by a screw lid with a carry strap.",
-       "does": "It holds a litre of water at temperature for most of a working day, which is the job: the copper layer is there to stop heat crossing the vacuum gap by radiation, and it is the difference between a flask that is still cold at four o'clock and one that is merely not warm. The ISI mark is the one claim here that a third party checked rather than the maker.",
-       "beat": "Where it loses: a litre of steel weighs about a kilo full, so it is a bag bottle rather than a desk bottle, and the wide body does not fit a car cup holder. The coating is a finish, not armour, so a drop on a hard floor dents the outer skin and a dent can break the vacuum seal. At Rs 903 it costs three times a plastic bottle that does the same job badly. Suits someone carrying water to an office or a site all day, not someone who wants a light bottle for a walk.",
        "checked": "2026-12-29",
        "evidenceNote": "The lead frame is Milton's construction cutaway from the Flipkart gallery with the heading cropped off, kept because the double wall, the vacuum gap and the copper coating are what the money buys on a flask. The bottle-beside-its-box shot and the coloured claim graphics on the same gallery were refused.",
-       "why": "Holds a litre at temperature most of a working day, on an ISI-certified body.",
        "distinct": "SS304 inside and outside"
       }
      ]
@@ -611,7 +542,6 @@
     {
      "slug": "plastic-bottles",
      "name": "Plastic bottles",
-     "gate": "Food-grade plastic with a lid that seals, and the food-grade claim traced to its source.",
      "picks": [
       {
        "brand": "Milton",
@@ -649,12 +579,8 @@
         }
        ],
        "proof": "Rs 249 for the 1,000 ml bottle on Flipkart, against a listed Rs 799, read 30 Dec 2026, with 4.4 from 35,103 ratings and 2,145 reviews on the same page. The BPA-free and leakproof claims and the collection-level food-grade statement are Milton's own, read the same day on milton.in: the Hector page and the PET and PP collection page. The maker's Hector page describes a PP bottle while the listing sells PET.",
-       "what": "A one-litre plastic bottle that costs what a bottle should, with a buyer record big enough to trust.",
-       "does": "It carries a litre of water, seals with a screw lid and a silicone washer, and takes being dropped in a school bag. It is the bottle for a desk or a commute where a steel flask is more than the job needs, and at this price losing one is not a disaster.",
-       "beat": "The case is the record rather than the plastic: 35,103 ratings at 4.4 with 2,145 written reviews is the largest sample in this branch by an order of magnitude, and the one-star share is 3.9 per cent. Two limits belong on the card rather than under it. The food-grade statement is collection-level - Milton says its PET and PP collection is food-grade and FDA-approved, not that this bottle is - and the maker's own Hector page describes the PP version while the listing sells the PET one, so a reader who clicks through will find a different material described. And no maker in this market prints a smell-resistance figure, so that half of the branch gate is unmet rather than met.",
        "checked": "2026-12-30",
        "evidenceNote": "Rating is Flipkart's, 4.4 from 35,103, read live 30 Dec 2026. The material and claim language is Milton's own from milton.in, where the collection page carries the food-grade statement and the Hector page carries BPA-free and leakproof. No per-SKU food-grade certificate was found and none is claimed on the card.",
-       "why": "A litre, leakproof, BPA-free, with 35,103 buyers behind it at Rs 249.",
        "bar": "2026-12-30",
        "distinct": "BPA-free, leakproof, reusable, printed on the maker's Hector page"
       }
@@ -663,7 +589,6 @@
     {
      "slug": "glass-containers",
      "name": "Glass containers",
-     "gate": "Borosilicate glass that takes a microwave and a freezer, with lids that seal.",
      "picks": [
       {
        "brand": "Borosil",
@@ -705,12 +630,8 @@
         }
        ],
        "proof": "Rs 599 on Flipkart, read 30 Dec 2026, with 4.6 from 98 ratings. The glass figures are Borosil's own, from its borosilicate specification sheet read the same day: Type 3.3 low-alkali glass, expansion coefficient 32.5 x 10-7 per degree C, strain point 515 C and softening point 820 C, hydrolytic class HGB 1 with acid class S 1 and alkali class A 2.",
-       "what": "Three clip-lidded containers in Type 3.3 borosilicate, the glass whose numbers Borosil prints rather than names.",
-       "does": "It goes from fridge to microwave or oven without cracking at ordinary cooking temperatures, seals with a clip lid rather than a push-on one, and stacks square so it takes less shelf than round boxes. The maker's own sheet still warns that a sudden change can break a vessel, so it is not indestructible.",
-       "beat": "Nothing else in this branch has a buyer record at all, so this is carded on a thin 98 rather than on a large crowd - and the count is on the face so nobody mistakes it for a popular product. What makes it the pick is the documentation: Borosil prints an expansion coefficient, a strain point and a hydrolytic class, which is the difference between borosilicate as a word on a box and borosilicate as a measured material. A cheaper set will say 'borosilicate' and print none of it.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's borosilicate specification sheet (borosil.com) read 30 Dec 2026 for glass type, expansion coefficient, three heat points and the chemical classes. Price and rating read live on the Flipkart listing the same day; 98 is the whole count on the listing.",
-       "why": "Type 3.3 borosilicate with the expansion and heat figures printed, not just named.",
        "bar": "2026-12-30",
        "distinct": "low-alkali borosilicate Type 3.3, arsenic- and heavy-metal-free"
       }
@@ -719,7 +640,6 @@
     {
      "slug": "lunch-boxes",
      "name": "Lunch boxes",
-     "gate": "A box that keeps courses apart and does not leak in a bag.",
      "picks": [
       {
        "images": [
@@ -750,15 +670,11 @@
        "url": "https://milton.in/products/legend-deluxe-insulated-tiffin-box",
        "image": "photos/p3/tiffin-milton-legend.jpg",
        "proof": "Rs 637 for the two-container 400 ml set on Milton's own store, read 29 Dec 2026; the page states stainless steel containers in an insulated outer body, food-grade materials, a steam vent, leak-proof storage and dishwasher safe. The store's rendered product page prints 4.8 from 15 reviews - a thin sample, which the card states - while its product record carries no rating field. Re-opened on Milton's own store on 29 Dec 2026: still Rs 637 for the two-piece 400 ml set, against Rs 954 for three and Rs 1,120 for four.",
-       "what": "Two 400 ml steel containers stacked inside an insulated plastic shell with a carry strap, so a hot lunch stays hot until one o'clock without a microwave.",
-       "does": "It keeps the two courses apart in their own sealed containers, which is the thing a single steel box cannot do: dal in one, rice in the other, no mingling on the walk to work. The insulated shell is what a plain tiffin lacks - steel alone loses heat in twenty minutes, and this holds it for a few hours.",
-       "beat": "Where it loses: the shell is plastic, so it cannot go in a microwave or an oven, and the containers must come out of it to be reheated. Two 400 ml containers is a modest lunch; a full meal for a big eater wants the three-container set at Rs 954. The strap is short and the whole thing is bulkier in a bag than a flat box. Suits someone who leaves home with a cooked lunch and eats it four hours later.",
        "checked": "2026-12-29",
        "evidenceNote": "The count is 15 reviews from the maker's rendered product page, which is the only place Milton prints it; the product record carries no rating field, so the card says where the number came from rather than calling it absent. Fifteen is a thin sample and the card says so.",
        "rating": 4.8,
        "ratings": 15,
        "countLabel": "reviews",
-       "why": "Keeps dal and rice in their own sealed containers, so nothing mingles.",
        "distinct": "2 x 400 ml, stainless steel"
       }
      ]
@@ -775,7 +691,6 @@
     {
      "slug": "dinnerware-ceramic",
      "name": "Ceramic",
-     "gate": "A set whose material and care are printed, that you can add a plate to later.",
      "picks": [
       {
        "images": [
@@ -810,12 +725,8 @@
        "url": "https://www.thetablefable.com/products/azure-dinner-set-13-piece",
        "image": "photos/p3/dinnerware-table-fable-azure.jpg",
        "proof": "Rs 7,500 read on The Table Fable's own store for the 13-piece Azure set on 29 Dec 2026; the porcelain body, the glossy finish, the microwave and dishwasher safety, the four piece dimensions and the piece count are printed in that product's own description. Single dinner plates are sold on the same store at Rs 900. No rating is claimed - the maker's record carries none. Re-opened on The Table Fable's own store on 29 Dec 2026: still Rs 7,500, the only variant on its record.",
-       "what": "A 13-piece porcelain dinner set in a pale sky blue with a hand-thrown ring detail: four 10-inch dinner plates, four 7.5-inch quarter plates, four katoris and a serving bowl, all microwave and dishwasher safe.",
-       "does": "Three things make this the set to buy in a market of unbranded four-packs. The material is stated as porcelain rather than the vague \"ceramic\" the marketplace uses, and porcelain is the denser body that does not craze in a dishwasher. The finish is glossy and the care instructions are printed, so a buyer knows it will survive both the microwave and the machine. And the store sells single plates at Rs 900, so a set can be extended or repaired one piece at a time instead of being thrown away when one plate chips - which is the thing that actually happens to a dinner set in a house with a sink.",
-       "beat": "Where it loses: Rs 7,500 is four to five times an unbranded 13-piece set, and nothing here is rated by anyone, so the money is buying a stated material and a shape rather than a record. The katoris are small at 3.6 inches, which is a dal portion rather than a serving. And hand-glazed porcelain varies piece to piece - the maker says so in its own copy - so a buyer who wants six identical plates should expect slight differences, not a defect.",
        "checked": "2026-12-29",
        "evidenceNote": "This branch was closed on \"branded porcelain has no buyer record\". Checked at the maker: the spec is complete and the single plates are sold separately, which answers the branch's gate. Lead frame is the maker's own photograph of a single dinner plate with the plate as the subject - the styling is linen and sprigs around it, which is a table rather than a claim, so it is a usable frame under the rule that a styled still life is fine when the product is the subject rather than a prop.",
-       "why": "Porcelain, stated as porcelain, so it takes heat and a dishwasher without crazing.",
        "distinct": "13 pieces: 4 dinner plates, 4 quarter plates, 4 katoris, 1 serving bowl"
       }
      ]
@@ -823,16 +734,12 @@
     {
      "slug": "melamine",
      "name": "Melamine",
-     "gate": "A melamine that is food-grade and rated for hot food, with a print that does not lift.",
-     "empty": "Read again on 29 Dec 2026, this time looking for a name behind the volume. Flipkart's own brand is now the biggest seller in the aisle: the SmartBuy Emerald Bloom 40-piece at Rs 1,498 carries 4.2 from 16,693 ratings, and its specification table prints dishwasher safe, freezer safe and stain resistant - and microwave safe: no. It prints no food-grade claim and no hot-food claim. Sigri-wala's 40-piece at Rs 1,410 carries 4.3 from 5,731 and the same gap. The branded sets are still the other way round: Cello's Flavia Grace, 31 pieces at Rs 1,899, reads 4.2 from 38 ratings, and its Magneta Onex, 40 pieces at Rs 2,399, reads 4.3 from 15. So the choice is still a name with no sample or a sample with no food-grade claim, and this branch's gate asks for exactly that claim.",
-     "emptyHead": "The big samples still print no food-grade claim",
      "state": "read",
      "stateDate": "2026-12-29"
     },
     {
      "slug": "steel",
      "name": "Steel",
-     "gate": "Food-grade steel heavy enough not to bend in the hand, with rims that stay round.",
      "picks": [
       {
        "images": [
@@ -867,12 +774,8 @@
        "url": "https://www.wonderchef.com/products/verona-ss304-12-dinner-plates-set-of-6",
        "image": "photos/p3/plates-wonderchef-verona.jpg",
        "proof": "Rs 1,999 for the six-plate set on Wonderchef's own store, read 29 Dec 2026; the page states 304-grade food-grade stainless steel, 0.6 mm plate thickness and dishwasher safe. Wonderchef prints one 4.5 from 20 across its whole range rather than a count for this set, so no rating or count is claimed here. Re-opened on Wonderchef's own store on 29 Dec 2026: still Rs 1,999 for the six-plate set, the only variant on its record.",
-       "what": "Six 30 cm dinner plates pressed from 304 stainless steel at 0.6 mm, mirror polished, sized for a full thali rather than a single serving.",
-       "does": "It takes a hot dal, a knife and a dishwasher without chipping, staining or holding a smell, which is what steel buys over melamine and what melamine buys over ceramic. The 304 grade is the one that does not rust or pit in Indian kitchens; cheaper plates are often 201, which spots within a year.",
-       "beat": "Where it loses: 0.6 mm is the light end for a dinner plate, so it will flex a little under a hand pressing hard on it and it dents more readily than a 0.8 mm plate; the maker's phrase is warp-resistant, and the number is the thing to judge it by. Steel also gets hot in a microwave, so these are plates for serving, not for reheating. Suits a household that wants a stack of plates that outlives a set of crockery, and Rs 333 a plate is honest for 304.",
        "checked": "2026-12-29",
        "evidenceNote": "No per-product buyer count: Wonderchef's store prints the same 4.5 from 20 on unrelated products in its range, so it is a shop-wide average and the card claims neither score nor count. The lead frame is the maker's white-ground shot of the six plates stacked; the styled table shot with the 30 cm dimension callout was left out because it carries the maker's banner.",
-       "why": "Takes a hot dal, a knife and a dishwasher without chipping or holding a smell.",
        "distinct": "SS304, food grade"
       }
      ]
@@ -890,8 +793,6 @@
     {
      "slug": "foil",
      "name": "Aluminium foil",
-     "gate": "Thick enough to line a tray without tearing, with the micron printed.",
-     "desc": "The foil that lines a tray or wraps a chapati, in the thickness the maker prints.",
      "picks": [
       {
        "brand": "ALU ALU",
@@ -927,12 +828,8 @@
         }
        ],
        "proof": "Rs 301 for the 18 m roll on HOMEFOIL's own store, read 29 Dec 2026, where the record prints 11 micron, 18 metres, aluminium and \"Is Microwaveable: No\". No owner count is claimed: the maker's page carries no review block at all, checked on the rendered page. Re-opened on HOMEFOIL's own store on 29 Dec 2026: still Rs 301 for the 18 metre roll, the only variant on its record.",
-       "what": "An 18 metre roll of 11 micron aluminium foil, at Rs 301 - about Rs 17 a metre.",
-       "does": "Eleven micron is the thickness that matters: thinner foil (9 micron and under) tears along the fold when you line a tray or wrap a chapati, and thicker catering foil is stiff enough that it will not sit into a corner. This is the kitchen weight, and it is the same 11 micron the supermarket rolls print.",
-       "beat": "It is not microwaveable and the record says so - metal in a microwave arcs, so this is for the oven, the tray and the fridge, not the microwave. No owner count anywhere, so nothing rests on other buyers, and 18 m is about three months of daily use for a family.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Eleven micron is thick enough not to tear along the fold when you line a tray.",
        "distinct": "11 micron, printed on the record"
       }
      ]

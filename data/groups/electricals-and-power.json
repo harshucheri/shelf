@@ -10,7 +10,6 @@
     {
      "slug": "with-surge-protection",
      "name": "With surge protection",
-     "gate": "A board that clamps a spike, holds the plugs you actually own and states its rating.",
      "picks": [
       {
        "brand": "Belkin",
@@ -45,12 +44,8 @@
         }
        ],
        "proof": "Read on 30 Dec 2026. Belkin's own India page for the Economy Series 8-socket board prints a 700 joule energy rating; the retail listing that names the model, F9E800zb2MGRY, prints 13,000 A maximum spike current, a response time under one nanosecond, a connected equipment warranty to Rs 20,000 and a five-year warranty, at Rs 1,898 in stock. Belkin prints no Indian price on its own site, so the price is the retailer's.",
-       "what": "A board that states how much surge energy it absorbs instead of only naming the part inside.",
-       "does": "It prints the joules, the spike current, the response time and a connected equipment warranty that pays to Rs 20,000 - the four numbers that say whether a board protects anything.",
-       "beat": "The Havells board that stood here named a metal oxide varistor and stopped there, which says a part is inside but not how much it takes. Nothing else in the aisle prints a joule rating at all.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own product page for the energy rating, and the retail listing naming the model for the price and the warranty terms, both read 30 Dec 2026.",
-       "why": "Prints what it absorbs: 700 joules, 13,000 A, Rs 20,000 cover.",
        "bar": "2026-12-30",
        "distinct": "700 joules, printed by Belkin"
       },
@@ -89,11 +84,7 @@
         }
        ],
        "proof": "4.3 from 6,755 ratings at Rs 523 on Flipkart on 29 Dec 2026; the four sockets, the 2 m cord, the model number AHNKXXW101 and the strip type are printed in that listing's own specification table, and the glass fuse for overload is printed on the board itself in the listing's photographs.",
-       "what": "The same idea as the four-way above with a longer 2 m cord and a glass fuse instead of a blade fuse, for a socket that is behind the furniture.",
-       "does": "Two metres of cord is the difference that matters in a bedroom, where the wall socket is never where the desk is. It keeps the MOV and adds a glass fuse that shows when it has blown rather than hiding the failure, and it carries 4.3 from 6,755 owners.",
-       "beat": "It costs Rs 223 more than the four-way for the same 6 A ceiling and the same lack of a joule figure, and the 'spike guard' name promises more than its spec sheet proves. Take the four-way when 1.5 m reaches; take this when it does not.",
        "checked": "2026-12-29",
-       "why": "Two metres of cord, so the board reaches the desk, with a fuse and a spike guard.",
        "distinct": "Four universal"
       }
      ]
@@ -101,7 +92,6 @@
     {
      "slug": "plain",
      "name": "Plain",
-     "gate": "A board with one switch for everything, shutters in each socket, and a cord long enough to reach.",
      "picks": [
       {
        "brand": "Ambrane",
@@ -144,23 +134,16 @@
         }
        ],
        "proof": "Rs 1,199, and the single switch, the 3 m cord, the child-protection circuit, the 2500 W rating, the surge and short-circuit protection, the ABS body and the 365-day warranty are all printed on Ambrane's own store on 29 Dec 2026. No owner count is claimed for this board: Ambrane's page carries none, and the Flipkart results for it are a mixed grid where no count can be tied to this model. Re-opened on Ambrane's own store on 29 Dec 2026: still Rs 1,199.",
-       "what": "An 11-port board that switches every socket from one button, with a 3 m cord to reach the wall from where the desk actually sits.",
-       "does": "The single switch is the thing a plain board is for: one press and the monitor, the lamp, the charger and the router are all off, with no standby draw left behind. The child-protection circuit is the shutter that stops a pin going into a live socket, and 3 m is long enough to reach a wall socket from under a desk rather than needing another extension.",
-       "beat": "It prints no joule rating and no varistor figure, so the surge claim is a claim and not a number - if a surge number is what you need, this board does not give it. The USB-C ports are PD but the board does not state their wattage.",
        "checked": "2026-12-29",
        "ratingsNote": "no owner count claimed - Ambrane's page carries none, and no Flipkart count ties to this model",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "One switch for everything, so the router and charger draw nothing overnight.",
        "distinct": "7 universal AC, 2500 W across the board"
       }
-     ],
-     "emptyHead": "The board is printed; the owners are not",
-     "empty": "Re-read on 29 Dec 2026 against the gate rather than against the joules. Ambrane's own store prints what this branch asks for on the SmartStrip+: a single switch that cuts every socket, a child-protection circuit in the sockets, and a 3 m cord, at Rs 1,199, plus 2500 W, surge and short-circuit protection, ABS body and a 365-day warranty. It prints no joule rating and no metal-oxide varistor figure, which the earlier note treated as the bar; the gate as written asks for the switch, the shutters and the cord, and this board states all three. What is missing is owners - Ambrane's own page carries no rating count, and the Flipkart results for this board are a mixed grid where the counts cannot be tied to the model. What would fill it: a rating count on this board, or another maker printing the same three facts with one."
+     ]
     },
     {
      "slug": "with-usb",
      "name": "With USB",
-     "gate": "USB ports so phones charge without a charger, and a wattage figure that says what it will carry.",
      "picks": [
       {
        "brand": "Portronics",
@@ -201,16 +184,10 @@
         }
        ],
        "proof": "4.5 from 133 ratings on the Flipkart listing that carries the Rs 1,364 price. Read 29 Dec 2026.",
-       "what": "A five-socket strip where every socket has its own switch, with a charger block on the end carrying one 20 W USB-C port and two USB-A, on a three metre cord.",
-       "does": "The per-socket switches are what make it work on a desk: you turn the printer or the lamp off without pulling a plug, and the router stays on. The 20 W USB-C port charges a phone or a pair of earbuds as fast as their own charger, so that charger can stay in a bag. Three metres reaches from a floor socket to a desk without an extension on an extension, and the body is ABS with the shutters in the sockets so a child cannot push something in.",
-       "beat": "Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.",
        "checked": "2026-12-29",
-       "why": "A switch per socket, so the printer goes off and the router stays on.",
        "distinct": "5 universal, each with its own switch"
       }
-     ],
-     "emptyHead": "The one board with a record prints ten watts across four USB ports",
-     "empty": "FERVIK's six-socket board is 4.3 from 5,365 ratings at Rs 392 and it does print its ratings - 10 A, 250 V, 2500 W, four USB ports, a 2 m copper cord - which is more than any other board in this search does. Two things stop the card. Its gallery is entirely text-overlay graphics, including one that gives the USB figure away: 2.0 A total current at 5 V is ten watts shared across four ports, which will not fast-charge a modern phone and is the number the listing's own artwork is least keen for you to multiply. And it is a marketplace label rather than a brand, sold at 87% off an MRP of Rs 2,999 that nothing suggests was ever charged. A board that carries a laptop and a router is not the place to save Rs 300 on an unknown seller."
+     ]
     }
    ],
    "blurb": "Boards that take the plugs you own, with the rating printed on them."
@@ -224,7 +201,6 @@
     {
      "slug": "for-ac",
      "name": "For AC",
-     "gate": "Holds a 1.5 ton split through a Delhi summer without the compressor cutting out.",
      "picks": [
       {
        "brand": "V-Guard",
@@ -257,13 +233,9 @@
         }
        ],
        "proof": "170-270 V working range for an AC up to 1.5 ton, low and high voltage cut-off, 3-year warranty, Rs 2,162 on Flipkart, 4.2 from 11,763 ratings. Read 28 Dec 2026.",
-       "what": "A wall-mounted stabiliser for one split air conditioner up to 1.5 ton. It holds the AC's supply inside a 170 to 270 volt window and cuts the supply when the mains goes outside it, so the compressor never runs on the voltage that kills it.",
-       "does": "The job is narrow and it does it: Delhi mains swing from about 180 volts at night to 250 in the afternoon, and the compressor is the part that dies of it. The cut-off is the safety layer, not the boost - when the line falls below 170 or climbs past 270 the unit drops the load instead of straining to correct it, which is what protects the winding. Three years of warranty is the other half of the case, because a stabiliser is a part you buy once per AC and then forget.",
-       "beat": "Before you buy it, check your AC: most inverter splits sold now run from about 100 to 290 volts and the maker often does not require a stabiliser at all, so a new inverter AC owner does not need this box. It earns its place for a non-inverter AC, or a grid that dips hard enough to trip the compressor. It corrects a window, not the grid: below 170 volts it cuts the AC off rather than running it, so in a deep brownout the room still gets hot, and no stabiliser this size will hold a compressor at 140 volts. It is also single-purpose, one AC up to 1.5 tons.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from V-Guard's own page for the VG 400: one air conditioner up to 1.5 ton or 18,000 BTU, working range 170 to 270 VAC, low and high voltage cut-off protection, 3-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 2,162 and 4.2 from 11,763 ratings, read on the rendered page today with this product id pinned; the page also carries a Rs 2,053 special price, so the figure here is the plain one rather than the offer. The brand is V-Guard, an Indian electricals maker from Kochi whose business is stabilisers, inverters, pumps and wiring, and whose service network is the reason people in smaller towns buy it. On independent evidence: I found no lab test of this model, and the case rests on the maker's specification and on 11,763 owners rather than on a measured score. The field at the same money, read on the same search page today: V-Guard's own bestseller listing of the same VG 400 is Rs 1,976 with 70,790 ratings but was marked not deliverable, the grey version is Rs 2,217, and an 18,000 BTU version is Rs 2,371 from just 15 ratings, which is not enough owners to carry a card. Conclusion: it wins on a printed range, a real cut-off and a three-year warranty at a price that is small next to the AC it protects, and it is not good for a brownout below 170 volts, for a 2-ton unit, or for a fridge.",
-       "why": "Holds the compressor steady when the mains fall to 180 at night.",
        "bar": "2026-12-30",
        "distinct": "AC up to 1.5 ton"
       }
@@ -272,7 +244,6 @@
     {
      "slug": "for-fridge",
      "name": "For fridge",
-     "gate": "Keeps the compressor starting on low voltage, which is what kills a fridge quietly.",
      "picks": [
       {
        "brand": "V-Guard",
@@ -305,13 +276,9 @@
         }
        ],
        "proof": "135-280 V working range for a fridge up to 300 litres, low and high cut-off, 5-year V-Guard warranty, Rs 1,878 on Flipkart, 4.3 from 15,764 ratings. Read 28 Dec 2026.",
-       "what": "A small stabiliser that sits behind a fridge of up to 300 litres. Its working range is the widest of the three branches here, 135 to 280 volts, because a fridge draws far less than an air conditioner and can be held through a much deeper sag.",
-       "does": "The fridge is the appliance that suffers most quietly: a compressor that starts on 150 volts heats up, trips its overload, and does it again an hour later until the winding gives out. This holds the supply inside 135 to 280 volts, so the fridge keeps running through the evening sag that takes an AC offline. Five years of warranty is the other half of the argument, twice what the AC unit gets, which matches how a fridge is used - plugged in, never switched off, for a decade.",
-       "beat": "Check the fridge first: an inverter-compressor fridge usually runs wide voltage on its own and does not need this, so the case for buying it is an older fridge or a line that drops hard. It does not run your fridge through a power cut; that is an inverter's job and a different branch. Below 135 volts it cuts the fridge off rather than holding it, and it is rated for a fridge up to 300 litres, so a 400-litre double-door with an inverter compressor wants the bigger unit.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from V-Guard's own page for the VG 50: working range 135 to 280 VAC, low and high voltage cut-off protection, 5-year warranty. The price, the rating and the count are the Flipkart listing's, Rs 1,878 and 4.3 from 15,764 ratings, read on the rendered product page today with this product id pinned; the page also offers it at Rs 1,784 with a bank offer, so the figure here is the plain price. The listing's own spec line puts it at a fridge of 251 to 300 litres. The brand is V-Guard, an Indian electricals maker whose stabilisers and inverters are its oldest line. On independent evidence: no lab test of this model that I could find, so the case rests on the maker's range and on 15,764 owners. The field at the same money, read on the same page today: V-Guard's own other VG 50 listings sit at Rs 1,863 to Rs 1,873 from 13,982 ratings, which is the same product sold by other sellers, and the VGSD 50 for a 300-litre fridge is Rs 2,341 from 4,956 at 4.4, which is the step up if you want the newer model. Conclusion: it wins on the widest range in the branch, a five-year warranty and a price that is a rounding error next to the fridge, and it is not good for a 400-litre fridge, for a power cut, or as a substitute for the AC unit.",
-       "why": "Stops the fridge compressor starting on 150 volts and tripping all night.",
        "bar": "2026-12-30",
        "distinct": "Fridge up to 300 L"
       }
@@ -320,7 +287,6 @@
     {
      "slug": "inverters",
      "name": "Inverters",
-     "gate": "Pure sine output, so fans and fridge motors run properly on backup power.",
      "picks": [
       {
        "images": [
@@ -361,12 +327,8 @@
        "url": "https://www.flipkart.com/exide-star12v900-42-months-warranty-pure-sine-wave-inverter/p/itm?pid=INVHBRZFGDMWJSV5",
        "image": "photos/p3/inverter-exide-star-900.jpg",
        "proof": "Rs 6,149 and 4.3 from 1,121 ratings read on the Flipkart listing for pid INVHBRZFGDMWJSV5 on 29 Dec 2026; the 900 VA rating, the 12 V system voltage, the pure sine wave output, the 180-270 V input range, the 9.5 kg weight, the LCD and the 42-month warranty are printed on that listing and in its own feature frame",
-       "what": "A 900 VA inverter box that turns battery power into mains-shaped electricity for a Delhi flat: three or four fans and lights, a router, a television, for a few hours on a charged battery. Pure sine wave rather than the cheaper square wave, which is the version that does not hum through a fan or upset a router.",
-       "does": "Pure sine wave is the reason to buy this over a Rs 3,000 square wave box. Anything with a motor in it - a fan, a fridge, a pump - runs on a stepped waveform with a buzz and extra heat, and electronics with switching supplies are happier on a true sine. 900 VA is the size that carries a two-bedroom flat's lights, fans and router without being big enough to need a separate circuit, and the 180-270 V input range means it charges through the dips that a Delhi summer brings. 1,121 ratings at 4.3 is a real owner base for a box that people only think about when the power goes.",
-       "beat": "Where it loses: the listing does not say whether a battery is included, and at 9.5 kg and Rs 6,149 this is the electronics rather than the electronics plus a 150 Ah lead-acid battery, so budget for the battery separately, which is how these are sold in India and where most of the money actually goes. 900 VA also will not start a 1.5 ton air conditioner - that is a 3-4 kVA job - and the 42-month warranty is 36 months plus 6 more only if you register the box on Exide's site, so the sixth half-year is paperwork.",
        "checked": "2026-12-29",
        "evidenceNote": "First card in the electricals lane, and the branch it fills is the one where the printed number decides everything: a VA rating and a sine wave claim are on the box, and a buyer who cannot see them is buying a red metal case. Lead frame is the listing's white-ground product shot with the marketing heading cropped off the top.",
-       "why": "Pure sine wave, so a fan runs at speed and a fridge motor does not hum.",
        "bar": "2026-12-30",
        "distinct": "900 VA, 12 V"
       }
@@ -375,7 +337,6 @@
     {
      "slug": "small-ups",
      "name": "Small UPS",
-     "gate": "A box that keeps the router, or the desk, alive through the two-second dip that reboots everything.",
      "picks": [
       {
        "brand": "Resonate",
@@ -416,17 +377,11 @@
         }
        ],
        "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price. Read 29 Dec 2026.",
-       "what": "A small box that sits between the router's power adapter and the router. It keeps a 12 V router and its ONT running when the mains goes, and it is on the DC side, so the router never sees the switch at all.",
-       "does": "This is the answer to the failure that actually happens in Delhi, which is not a four-hour outage but the two-second dip that reboots the router and drops the call, the download and the video. Because it feeds 12 V continuously and tops itself up from the mains, there is no transfer time and nothing to notice: the lights flicker, the router does not. It holds up to six hours at a router's draw, which is what makes it different from a desk UPS that gives a desktop five minutes. Installation is plug and play, about thirty seconds.",
-       "beat": "Check your router first, because this decides whether it works at all: it needs a router whose power adapter outputs 12 V at 2 A or less and ends in a barrel plug, which is most standalone Wi-Fi routers and most fibre ONTs. It does not work with Jio AirFiber or Airtel AirFiber, the 5G home boxes, which have no 12 V barrel input - and in a Delhi flat those are common enough that this is the first thing to check, not the last. It powers the router, not the desk: there is no AC socket on it, so a laptop, a monitor or a lamp still dies with the mains, and if the broadband line is powered from the building's own supply the internet goes regardless. The battery is sealed inside the case and the listing offers no replacement cell, so the whole box is the wear item at Rs 4,491. For the desk you need an AC UPS, and the standard one, APC's BX600C-IN at Rs 4,299, sits at 4.1 from 32,990 ratings, under this shelf's door; a 600 VA line-interactive box gives a desktop five to ten minutes, enough to save and shut down and not enough to keep working. Suits a flat with a 12 V router whose problem is the dip, where keeping the router alive is worth more than keeping the desk alive.",
        "checked": "2026-12-29",
-       "why": "For the two-second dip that reboots the router, not a four-hour outage.",
        "bar": "2026-12-30",
        "distinct": "A 12 V router and its ONT, nothing else"
       }
-     ],
-     "emptyHead": "The whole small-UPS aisle sits at four stars",
-     "empty": "Nobody in this aisle clears the door. Microtek's LEGEND 650 is 4.0 from 26,614 ratings at Rs 2,799, Luminous' LB600PRO is 4.0 from 12,209 at Rs 2,899, and APC's 4.1 is not a product score at all - the identical 4.1 and the identical 32,991 ratings appear on its 600 VA, 1100 VA and 1000 VA models, which is one shop counter across the range, so neither the score nor the count belongs beside any one of them. What the listings do print is the useful part and it is why the branch is worth keeping open: the Microtek is a modified sine wave at 360 W with a 4 ms transfer, the Luminous claims a sine wave output at 360 W with an 8 ms transfer, and both run a 12 V 7 Ah SMF battery that is the first thing to fail. A router and a desk survive either one; what nobody has is a thousand owners who are happy."
+     ]
     }
    ],
    "blurb": "Protection for an AC, a fridge or a router through a Delhi summer."
@@ -440,7 +395,6 @@
     {
      "slug": "modular-switches",
      "name": "Modular switches",
-     "gate": "A module rated for the circuit it sits on, from a range whose plates are still sold.",
      "picks": [
       {
        "images": [
@@ -475,12 +429,8 @@
        "url": "https://havells.com/magnus-6-a-one-way-switch-grey-acgspxg061.html",
        "image": "photos/p3/switch-havells-magnus-6a.jpg",
        "proof": "Rs 53 (MRP Rs 85) read on Havells' own store for the Magnus 6 A one-way switch in grey on 29 Dec 2026, in stock; the 6 A input rating, the 1-module width, the flame-retardant polycarbonate body, the silver alloy contacts and the 1-year warranty are printed in that page's technical specifications. No rating is claimed - the page says there are no reviews yet. The URL the card carried before this audit returned not-found on Havells' own site on 29 Dec 2026; this one resolves and shows the same Rs 53 against an MRP of Rs 85, in stock, with the silver alloy contacts and flame-retardant construction in its key features. Re-opened on Havells' own store on 29 Dec 2026: still Rs 53 against an MRP of Rs 85, in stock.",
-       "what": "One 6 A one-way switch module, 1 module wide, in grey polycarbonate, for the light circuits in a house. It clips into a Havells Magnus plate that is bought separately.",
-       "does": "The rating is the thing: 6 A is a lighting circuit, and putting a 6 A module on a socket circuit is how a switch gets warm and dies young. Silver alloy contacts are stated, which is the difference between a switch that still clicks cleanly after ten years and one that arcs and blackens; flame-retardant polycarbonate is the body, which matters more in a wall than it sounds. And it is Havells' own Magnus range, so the plates are on every hardware shelf in the country and will still be in five years - the part of a modular switch nobody thinks about until a plate cracks and the range has been discontinued.",
-       "beat": "Where it loses: Rs 53 is the module alone and the plate, the frame and the labour are all separate, so a room's worth of switches is a project rather than a purchase. There is no review record at all - Havells' own page says none yet - so nothing here is tested by owners, and this card rests entirely on the printed rating and the range staying in production. For a socket circuit you want the 16 A version of the same module, which is a different part.",
        "checked": "2026-12-29",
        "evidenceNote": "This branch was closed on \"the 6 A modules have no owners to judge\". Checked at the maker: Havells prints the rating, the material, the contacts and the warranty on its own product page, and sells the module direct at Rs 53. The branch's gate asks for a printed 6 A or 16 A rating from a brand whose plates you can still buy, which is a spec question rather than a review question - so the card is built on the spec, and the absence of reviews is stated on it rather than hidden.",
-       "why": "Six amps for lighting, silver alloy contacts, and a click you can feel.",
        "distinct": "6 A, one way"
       }
      ]
@@ -488,7 +438,6 @@
     {
      "slug": "wire",
      "name": "Wire",
-     "gate": "The grade and the fire behaviour printed on the insulation, at the size a house is wired in.",
      "picks": [
       {
        "images": [
@@ -520,14 +469,10 @@
        "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm?pid=ELWGQTCTH7UYPJDW",
        "image": "photos/p3/wire-polycab-optima-1-5.jpg",
        "proof": "Rs 3,717 and 4.4 read on the Flipkart listing for pid ELWGQTCTH7UYPJDW on 29 Dec 2026, with the coil's 1.5 sq mm cross-section, 90 m length, stranded copper conductor and FR-LF insulation printed on that listing and on the maker's box in the lead frame. The listing shows 20,079 ratings, but the same 20,079 appears on the yellow variant of the same coil, so the card claims no count - it is one counter across the colours, not this coil's own sample. The struck MRP of Rs 6,300 is not repeated: nothing suggests anyone paid it. 4.4 from 20,079 ratings on the Flipkart listing that carries the Rs 3,717 price, read 29 Dec 2026.",
-       "what": "A 90 metre coil of 1.5 square millimetre house wire in green, the size that carries the socket circuits in a flat - the plug points, not the lights - with stranded copper inside a flame-retardant low-fume PVC sheath.",
-       "does": "Two things matter in wire and both are on the box: the cross-section and what the insulation does in a fire. 1.5 sq mm is the size a 16 A socket circuit is wired in, so a 2 kW heater or a microwave does not warm the cable; 1.0 sq mm is for lighting and 2.5 for a heavy single circuit. FR-LF means the sheath resists catching and gives off less smoke and acid gas than plain PVC, which is the version worth the extra few hundred rupees in a flat where the wiring runs inside the walls and above a false ceiling. Stranded copper rather than aluminium: aluminium is cheaper, needs bigger cross-sections for the same current and is where loose, hot joints come from. Polycab is the largest cable maker in the country, which matters for the one thing wire needs - that the same colour and grade is still on the shelf in five years when you add a point.",
-       "beat": "Where it loses: green is the earth colour, and if you are wiring from scratch you need red, yellow and blue for the phases plus green for earth, so this coil is one of four and the price is per coil. The listing prints 20,079 ratings but that same number sits on the yellow coil too, so it is one counter across the range rather than a record for this colour, and this card does not put a count beside the score for that reason. And wire is the one purchase where the seller matters more than the rating: a coil that has sat in a damp godown or been sold by weight rather than by the maker's seal is a coil to refuse, whatever the score says.",
        "checked": "2026-12-29",
        "evidenceNote": "First card in the wire branch. The lead frame is the maker's own box and coil on white, which for wire is the honest picture: you are buying a sealed box with a grade printed on it, and the box in the frame is the one that should arrive.",
        "ratingsNote": "count shared across colours",
        "ratings": 20079,
-       "why": "Cross-section and fire behaviour both printed on the box for the electrician.",
        "bar": "2026-12-30",
        "distinct": "Stranded copper, 99.97% pure per the maker"
       }
@@ -536,7 +481,6 @@
     {
      "slug": "mcbs",
      "name": "MCBs",
-     "gate": "A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.",
      "picks": [
       {
        "brand": "Havells",
@@ -574,12 +518,8 @@
         }
        ],
        "proof": "Rs 567 on Flipkart, read 30 Dec 2026, with 4.0 from 15 ratings and one review. The electrical figures are Havells' own, from its consumer switchgear catalogue read the same day: conformity to IS/IEC 60898-1, 10 kA breaking capacity, 6 A to 63 A across B, C and D curves, with C tripping at 5 to 10 times rated current. The catalogue prints the DP C-curve family codes, and this model code falls inside that family.",
-       "what": "A 32 A double-pole breaker from a catalogue that prints its breaking capacity and its trip curve.",
-       "does": "It protects one 32 A circuit on both live and neutral, trips on a 5-to-10-times overload rather than instantly, and fits a standard distribution board. It is a part an electrician fits, not something a household buys and reviews.",
-       "beat": "This is carded on the maker's specification rather than on a crowd, and the card says so: 15 ratings is not a verdict, it is the whole population of people who review a circuit breaker. What earns it the place is that Havells publishes the standard it conforms to, the breaking capacity and the trip multiples, and the model code sits inside a documented family. A no-name breaker on the same shelf prints a current rating and nothing else, which tells a buyer nothing about whether it will interrupt a fault.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's consumer switchgear catalogue (havells.com) read 30 Dec 2026 for the standard, breaking capacity, current range and trip characteristics. The individual catalogue row for this exact code was not isolated - the family is documented and the code falls inside it, which is what the card says. Price and rating read live on the Flipkart listing.",
-       "why": "10 kA breaking capacity and a printed 5-10x trip curve, from a real catalogue.",
        "bar": "2026-12-30",
        "distinct": "IS/IEC 60898-1 for the range, the Indian standard for household circuit breakers"
       }
@@ -597,7 +537,6 @@
     {
      "slug": "aa-and-aaa",
      "name": "AA and AAA",
-     "gate": "An alkaline cell rather than a zinc-carbon one, in a pack where the cell count is printed.",
      "picks": [
       {
        "brand": "Duracell",
@@ -626,21 +565,14 @@
         }
        ],
        "proof": "4.4 from 16,459 ratings on the Flipkart listing for the 10-cell pack, Rs 248. Read 29 Dec 2026.",
-       "what": "Ten alkaline AA cells for Rs 248, about Rs 25 a cell, for the remotes, the clock and the toys that eat them.",
-       "does": "Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.",
-       "beat": "Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.",
        "checked": "2026-12-29",
-       "why": "Alkaline holds charge for years and does not leak like a zinc cell.",
        "distinct": "Alkaline 1.5 V cells, pack of 10"
       }
-     ],
-     "emptyHead": "Every AA listing here is an advert, or a listing that disagrees with itself",
-     "empty": "Four makers checked on 29 Dec. Eveready Ultima is 4.3 from 3,535 ratings and all four of its gallery frames are claim graphics - 400% longer lasting, 10 year shelf life, keeps your gadgets safe. Nippo Thor is the better listing: alkaline, Pack of 10 at Rs 249, Rs 25 a cell, 4.3 from 2,629, and its arithmetic checks against the maker - Nippo's own site lists Thor AA as a pack of 10 at an MRP of Rs 25 a unit, so the Rs 249 is Rs 25 a cell and not a figure the listing invented - but its frames are lightning bolts and 'extra power, extra safety' across the product. Panasonic Evolta AA carries 208 ratings, under the door. Duracell is the only one with a real packshot, a 12-pack photographed on white, and its listing sells a Pack of 10 and a Pack of 12 from one pid with a Rs 315 headline against a chip printing Rs 17 a cell, so no price on that page can be trusted to attach to a pack. What fills this branch: one listing that carries a product photograph and one pack size whose headline, chip and per-cell figure all agree."
+     ]
     },
     {
      "slug": "rechargeable",
      "name": "Rechargeable",
-     "gate": "Cells and a charger that end the cycle of buying disposables, with the capacity printed.",
      "picks": [
       {
        "brand": "Envie",
@@ -677,25 +609,16 @@
         }
        ],
        "proof": "Charger plus four 2800 mAh Ni-MH AA cells, LCD display, Rs 807 on Flipkart, 4.1 from 2,948 ratings. Read 29 Dec 2026.",
-       "what": "A four-bay charger with four 2800 mAh AA cells in the box. The cells carry their own numbers on the wrapper: 2800 mAh, a 16-hour charge at 280 mA, and 70 per cent of the charge still there after two years on the shelf.",
-       "does": "It ends the cycle of buying alkaline cells. Four 2800 mAh cells, recharged, replace a few hundred disposable AAs over their life, which is the whole point: the remote, the wall clock, the toys and the trimmer stop being a shopping item. The charger holds two or four cells, shows each bay on an LCD, and takes AA and AAA Ni-MH or Ni-Cd, so the AAAs in the house use the same box.",
-       "beat": "It is not a fast charger, whatever the SprintX name says: the cell itself prints about sixteen hours at 280 mA, so cells go in overnight rather than in an hour, and anyone who wants a battery back in the remote tonight should keep a pack of alkalines as well. Ni-MH also self-discharges - the 70 per cent figure is over two years, not zero loss - and the charger will not touch lithium cells or non-rechargeables. At 4.1 from 2,948 ratings it is a well-used product rather than a loved one, and the weak ratings are worth reading before you buy.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "What is in it, from the cells' own wrapper and the listing: four AA Ni-MH cells at 2800 mAh, printed charge of about 16 hours at 280 mA and 70 per cent charge retained after two years, in an ECR 11 MC SprintX charger with an LCD, two or four bays, and AA/AAA Ni-MH and Ni-Cd support. The brand is Envie, an Indian battery brand whose rechargeable line is sold through Croma as well as the marketplaces; I could not find a maker spec sheet online that prints more than the wrapper does, so nothing beyond the wrapper and the listing is claimed here. The price, rating and count are the Flipkart listing's, Rs 807 and 4.1 from 2,948 ratings, read on the rendered product page today with this product id pinned. On independent evidence: no lab test of this bundle that I could find; the case rests on the printed capacity and on 2,948 owners, and the rating is honest about the product being competent rather than excellent. The field at this money: the same charger sells body-only at Rs 299 from 4,977 at 3.8, and with the four cells at Rs 749 from 1,959 at 3.9 on a second listing; ECR 31 Rapide is Rs 649 from 780, and Envie's Ni-Cd 1000 mAh four-pack is Rs 394 from 855 at 4.1, which is the cheap route if the devices are low-drain. Panasonic's Eneloop, the usual answer elsewhere, is not sold on Flipkart India at all. Conclusion: it wins on being the rechargeable kit with the biggest owner base at a price a household recovers quickly, and it is not good for anyone who needs a cell charged in an hour, for lithium devices, or for a house that will not keep the charger somewhere visible.",
-       "why": "Four 2,800 mAh cells and a charger, replacing hundreds of disposables.",
        "distinct": "LCD, 2 or 4 cells"
       }
-     ],
-     "emptyHead": "Every rechargeable cell here is one seller's, and the best is four stars",
-     "empty": "Envie is the whole rechargeable aisle on Flipkart. Its AA 1000 mAh pack of eight is 4.0 from 1,118 ratings at Rs 713, its 2,800 mAh cells are rated from 274 and 253, and the 4 AA plus 4 AAA kit from 67. Nothing clears 4.2, and nothing on any of them prints a charge time or a cycle count - the two numbers that decide whether rechargeable cells pay for themselves. A Ni-MH cell that loses its capacity after fifty charges costs more per use than a pack of alkalines, and no listing here will tell you. What fills this branch: a cell or a kit that prints capacity, charge time and a cycle figure, from a maker whose charger is sold separately rather than bundled with the cheapest cells."
+     ]
     },
     {
      "slug": "button-cells",
      "name": "Button cells",
-     "gate": "A coin cell that names its chemistry and its date code, in a pack small enough to use before it drains.",
-     "emptyHead": "Nothing separates one CR2032 from another",
-     "empty": "A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between.",
      "state": "read"
     }
    ],

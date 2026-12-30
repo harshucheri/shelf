@@ -10,7 +10,6 @@
     {
      "slug": "dumbbells",
      "name": "Dumbbells",
-     "gate": "Hex heads that will not roll or mark the floor, on a knurled handle, at a weight you keep lifting.",
      "picks": [
       {
        "images": [
@@ -39,13 +38,9 @@
        "url": "https://www.amazon.in/dp/B094GTWBNV",
        "image": "photos/p6/dumbbells-kore-hex-10kg.jpg",
        "proof": "Rs 2,899 on the listing that carries it, read 28 Dec 2026. Cast hex heads in a rubber casing on a knurled chrome handle, 10 kg each, weight moulded into the head; 4.4 from 8,286 ratings on the Amazon listing, read 28 Dec 2026. Amazon has been unavailable to re-read since, so that count is a dated reading rather than today's.",
-       "what": "A pair of 10 kg fixed dumbbells: cast hex heads in a rubber casing, on a knurled chrome steel handle, with the weight moulded into the head so you can see which one you picked up.",
-       "does": "The hex shape stops them rolling across the floor between sets, and the rubber casing is what saves your floor and your neighbours when you put them down, which matters more in a flat than in a gym. Ten kilos a hand is a useful middle: light enough for raises and rows, heavy enough for presses for a good while.",
-       "beat": "Fixed dumbbells have no collar to work loose and nothing to adjust, which is why a pair like this outlives most of the gym you buy around it; the rubber is the part that ages, and at home it is not being dropped from overhead. Kore's own site shows 3,000 for this pair today, so Amazon is 101 cheaper. The knurling is fine enough to grip without tearing your palms.",
        "checked": "2026-12-28",
        "evidenceNote": "The rating count is the Amazon listing's across the weights it sells under one page, not this pair alone, and the card says so on the rating line. Kore's own store shows 3,000 for the pair today. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
        "ratingsNote": "across weights on Amazon",
-       "why": "Hex shape stops them rolling between sets; the rubber saves the floor.",
        "distinct": "Cast hex, rubber coated"
       }
      ]
@@ -53,7 +48,6 @@
     {
      "slug": "resistance-bands",
      "name": "Resistance bands",
-     "gate": "Enough resistance, in a form that fits in a flat, to train pulling as well as pushing.",
      "picks": [
       {
        "brand": "Strauss",
@@ -86,11 +80,7 @@
         }
        ],
        "proof": "4.2 from 2,696 ratings on the Flipkart listing that carries the Rs 404 price against a Rs 699 MRP; pack of five, 10 lb to 40 lb by the listing chart. Read 29 Dec 2026.",
-       "what": "Five silicone loop bands from extra light to extra heavy for Rs 404, for glute work, warm-ups and the rehab exercises a physio hands you.",
-       "does": "Loops are a different tool from tubes: they go around the thighs or the ankles and stay there, which is what makes them good for hip work, side steps and the warm-up that stops a knee hurting. Silicone does not smell like latex and does not perish in a hot room, and five levels means you can start at the light one and actually progress.",
-       "beat": "A loop gives a fixed length, so the resistance range is narrow and it will not replace a tube for pressing or pulling movements. The lightest two are barely resistance at all for a trained person, and the heaviest can roll up the leg mid-set. Suits anyone doing glute or hip work at home, and anyone who has been given band exercises by a physio; a full home gym needs the tube set above as well.",
        "checked": "2026-12-29",
-       "why": "Loops stay round the thighs on their own, which is what makes them usable.",
        "distinct": "5 loop bands, 10 lb to 40 lb by the listing chart"
       }
      ]
@@ -98,17 +88,11 @@
     {
      "slug": "benches",
      "name": "Benches",
-     "gate": "A bench that prints its maximum user weight including the lifter, the pad thickness and the base material.",
-     "empty": "The benches with four-figure samples are both rated 3.8 - SLOVIC's seven-position bench from 4,563 ratings and Sporto's S-102 from 1,163 - and the ones that clear four stars are rated by a few hundred people at most (Lifelong 4.4 from 429, Sparnod 4.1 from 56). Boldfit's ProLift prints the two things a bench ought to print, a 250 kg capacity and eight backrest positions on a triangular steel frame, at Rs 4,899, but prints no pad density and carries no rating count anywhere. Pad density is printed by no bench sold in India at any price, so the gate here is answerable and the door is what closes the branch: the market's benches are either cheap and rated low by thousands or decent and rated by hundreds.",
-     "emptyHead": "No bench here clears four stars on a real sample",
      "state": "read"
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
-     "gate": "A bar that prints its tensile strength in PSI, its maximum load in kg and a warranty against bending.",
-     "empty": "Re-read at the makers on 29 Dec 2026. Kore's own store lists a 26 mm weight-lifting bar at Rs 3,000 and its product record carries no description at all - no tensile strength, no shaft diameter tolerance, no bearing type - so the maker route that was missing is now tried and still empty. YMD's 7 ft bar is 4.3 from 164 ratings, LCARNO's 5 ft 4.5 from 89, Konark's 4.1 from 23, and none of them states bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is a broken wrist, so the branch stays closed with both halves of the reason named.",
-     "emptyHead": "No bar prints its tensile strength, and no set is rated by a thousand",
      "state": "read",
      "stateDate": "2026-12-29"
     }
@@ -124,7 +108,6 @@
     {
      "slug": "mats",
      "name": "Mats",
-     "gate": "Enough grip and cushion to do floor work on a hard floor, without spending like a studio.",
      "picks": [
       {
        "images": [
@@ -155,12 +138,8 @@
        "url": "https://www.boldfit.com/products/boldfit-pro-align-6-mm-tpe-yoga-mat-with-strap-blue",
        "image": "photos/p3/mat-boldfit-proalign.jpg",
        "proof": "Rs 899 for the 6 mm TPE mat on Boldfit's own store, read 29 Dec 2026; the maker states the TPE material, the 6 mm thickness and the carry strap in the product name and options, and prints no buyer rating or count anywhere on the page. Re-opened on Boldfit's own store on 29 Dec 2026: the page still sells the 6 mm TPE mat with strap at Rs 899, the only variant on the record.",
-       "what": "A 6 mm mat in TPE with alignment lines printed on it and a strap to roll it up, light enough to carry to a park and thick enough for a knee on a hard floor.",
-       "does": "TPE is the material that matters here: it grips a tiled floor when your hands are sweaty and it does not carry the rubber smell that PVC and NBR mats have for the first month. Six millimetres is the useful middle - enough under a knee and a wrist for floor work, thin enough that you do not wobble doing a balance pose, which is what 10 mm and 12 mm mats cost you.",
-       "beat": "Where it loses: 6 mm is still thin for kneeling lunges on a concrete floor, and TPE tears at the edges if you drag it rather than roll it. The alignment lines are printed, not embossed, so they wear at the hand and foot spots first. Boldfit prints no buyer rating or count on its own page and its description is boilerplate, so the case rests on the material and the thickness rather than on other people's experience. Suits a home practice or a class you walk to, not a studio that supplies mats.",
        "checked": "2026-12-29",
        "evidenceNote": "Boldfit prints no rating or count on its own product page, and its description carries no specification beyond the options, so nothing here is claimed that the page does not say. The lead frame is the maker's white-ground shot of the mat and its strap; the frame with the 6MM COMFORT CUSHIONING heading and the Optimum Cushion badge was refused as a claim graphic.",
-       "why": "Grips a tiled floor with sweaty hands, and does not hold a smell.",
        "distinct": "Mat with alignment markings, strap included"
       }
      ]
@@ -168,15 +147,11 @@
     {
      "slug": "blocks",
      "name": "Blocks",
-     "gate": "A block that prints its maximum load in kg, its dimensions in cm and its foam grade - EVA, and how dense.",
-     "emptyHead": "No block here is rated by a thousand people",
-     "empty": "The yoga blocks in this market are Rs 250 to Rs 550 accessories, and the best samples are HOMEGALLEY's pair with a belt at 674 ratings, Strauss at 379 and GOCART at 285. Nothing reaches four figures, so the branch is closed by the door rather than by the gate: a block either holds your weight on one hand or it does not, and no listing that sells enough of them to be worth trusting has been found.",
      "state": "read"
     },
     {
      "slug": "straps",
      "name": "Straps",
-     "gate": "Reach the parts of a stretch your hands cannot.",
      "picks": [
       {
        "brand": "Boldfit",
@@ -205,11 +180,7 @@
         }
        ],
        "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price; the pack shot is Boldfit's own, from boldfit.com. Read 29 Dec 2026.",
-       "what": "A nine-foot cotton strap with a metal loop at Rs 146, for reaching the parts of a stretch your hands cannot.",
-       "does": "It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. At Rs 146 it costs less than a mat and does the job a mat cannot do.",
-       "beat": "It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.",
        "checked": "2026-12-29",
-       "why": "Holds a foot in a hamstring stretch and keeps the shoulders open.",
        "distinct": "Metal D-ring at one end"
       }
      ]
@@ -226,7 +197,6 @@
     {
      "slug": "massage-guns",
      "name": "Massage guns",
-     "gate": "Enough stroke to reach a muscle under your own weight, from a maker who will service it.",
      "picks": [
       {
        "brand": "AGARO",
@@ -263,13 +233,9 @@
         }
        ],
        "proof": "Rs 2,109 on the listing that carries it, read 28 Dec 2026. Rating, count and price read from the Flipkart listing on 28 Dec 2026; 25 W motor, 3,500 strokes a minute, 4,000 mAh battery, four heads and the one-year warranty confirmed on agarolifestyle.com for the Galaxy gun massager",
-       "what": "A cordless percussion massager: a 25 W motor driving a piston at up to 3,500 strokes a minute, six speeds, four heads and a 4,000 mAh battery that AGARO rates at about three hours of use from a five-hour charge. It is for the shoulder and lower back that stiffen through a desk day, and for legs the morning after a run.",
-       "does": "The point of the tool is that the head keeps its rhythm into a muscle for as long as you hold it there, so the pressure stays even instead of fading the way a hand does after a minute. The four heads change what it can reach: the round one for a broad back, the flat one along the spine, the bullet into the knot beside the shoulder blade, and the fork either side of the spine. Six speeds let you start light on the neck and press harder into the glutes. AGARO does not publish the stroke depth, so judge it by the muscle it reaches rather than by the number on the box.",
-       "beat": "It loses on force. Rs 2,109 buys a real brand's gun with a one-year warranty and AGARO's service behind it, not the best gun made: a 25 W motor slows when you lean your weight into it, and the deeper, quieter machines that hold their stroke under load cost three to five times as much. Cost to own is the gun and nothing much else, because the battery is the part that ages and it is covered for the first year.",
        "checked": "2026-12-28",
        "evidenceNote": "Flipkart lists the same gun at 4.3 from 3,872 ratings at Rs 2,109; AGARO's own page carries the spec sheet but no stroke depth or stall force, so neither is claimed here.",
        "ratingsNote": "on Flipkart",
-       "why": "Keeps its rhythm into a muscle for as long as you hold it there, which is what loosens a knot.",
        "distinct": "25 W, up to 3,500 strokes a minute"
       }
      ]
@@ -277,15 +243,11 @@
     {
      "slug": "massage-chairs",
      "name": "Massage chairs",
-     "gate": "A chair that can be serviced where you live, because 60 kg cannot be carried to a service centre.",
-     "emptyHead": "No chair has owners and service in Delhi",
-     "empty": "A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here.",
      "state": "read"
     },
     {
      "slug": "foam-rollers",
      "name": "Foam rollers",
-     "gate": "Something that gets into a tight muscle at home, without a massage appointment.",
      "picks": [
       {
        "images": [
@@ -314,12 +276,8 @@
        "url": "https://www.flipkart.com/fitness-scout-grid-foam-roller/p/itmfb4b2d3f2a3e8?pid=FORGTJ8KVRNSQZSK",
        "image": "photos/p3/foam-roller-fitness-scout.jpg",
        "proof": "Rs 345 and 4.2 from 5,706 ratings read on the Flipkart listing for pid FORGTJ8KVRNSQZSK on 29 Dec 2026; the 33 cm length and 15 cm diameter are printed in that listing's own dimension drawing, which is the lead frame with the maker's headings cropped off. The struck-through Rs 2,999 on the card is not repeated here because nothing suggests anyone paid it",
-       "what": "A hollow EVA foam roller 33 cm long and 15 cm across, with a grid of raised blocks cut to different depths, for rolling out a back, a calf or a thigh on the floor at home.",
-       "does": "The grid is the point. A flat roller presses evenly and the muscle slides away from it; the raised blocks dig in at intervals and the gaps let the tissue sink, which is the difference between a pleasant roll and one that reaches a knot. The 15 cm diameter is the other useful number: it is wide enough to lie on without the roller rolling out from under your spine, and small enough to get under a calf. 33 cm is one thigh or the length of a spine, which is all a home roller needs to be.",
-       "beat": "Where it loses: it is foam, and foam softens. The listing says high density and multi-density, which is a description rather than a number, and no roller sold in India prints a density figure in kg per cubic metre, so how long this one stays firm is the one thing this card cannot tell you. The hollow core helps, because a hollow roller keeps its shape better than a solid one under a body's weight, but it is still the part that will give first. The 4.2 is a real sample at 5,706 ratings, which is more than any other roller in this search carries.",
        "checked": "2026-12-29",
        "evidenceNote": "This fills a branch that was empty for a month on a photograph rather than on the product: the earlier card described a grid roller whose listing had changed hands. The roller itself is unremarkable and the branch is a one-card branch because it should be - a foam roller is a Rs 345 object with one job, and the second-best in this market is rated from 654 ratings or fewer.",
-       "why": "The raised blocks dig in where a flat roller slides over a tight quad.",
        "distinct": "EVA foam, hollow core"
       }
      ]
@@ -327,9 +285,6 @@
     {
      "slug": "compression",
      "name": "Compression",
-     "gate": "Compression that states its pressure in millimetres of mercury, worn for a reason rather than a feeling.",
-     "emptyHead": "Compression is a pharmacy purchase, not a shelf pick",
-     "empty": "The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg.",
      "state": "read"
     }
    ],

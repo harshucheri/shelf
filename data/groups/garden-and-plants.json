@@ -10,23 +10,16 @@
     {
      "slug": "straight",
      "name": "Straight",
-     "gate": "One nutrient on its own with its analysis on the bag, in a size a balcony can finish.",
-     "emptyHead": "Not built yet",
-     "empty": "A straight feed is a farm input. Urea, DAP and potash are sold in 45 and 50 kg sacks through agri dealers, and the marketplace listings that come up under those words are vermicompost and manure with the word fertiliser in the title. A card here needs a consumer pack that prints its own analysis and a weight a balcony can finish. Until one appears, the branch stays empty rather than quoting a farm sack nobody will buy for a few pots.",
      "state": "unread"
     },
     {
      "slug": "complex-npk",
      "name": "Complex NPK",
-     "gate": "A complete NPK with the ratio printed on the pack and a dose written for pots rather than for a field.",
-     "empty": "Read on 30 Dec 2026. SPIC Triumph 19:19:19 is the right object and prints the whole specification table - minimum 19 per cent nitrogen, 19 per cent water-soluble P2O5 and 19 per cent water-soluble K2O - with a 5 g per litre foliar dose. It cannot be carded because SPIC sells through dealers and no Indian listing with a price was found on the day. What would open this is a retail listing in stock with a price for the 1 kg pack.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "organic-manure",
      "name": "Organic manure",
-     "gate": "A bag that says what it is made from and how much to use.",
      "picks": [
       {
        "brand": "UGAOO",
@@ -58,14 +51,10 @@
         }
        ],
        "proof": "5 kg of screened vermicompost powder, Rs 349 or Rs 70 a kilo, 4.3 from 10,855 ratings on Flipkart. Read 28 Dec 2026.",
-       "what": "A 5 kg bag of screened vermicompost, the base feed you mix into potting soil or scratch into the top of a bed. It is not a rescue treatment: it feeds slowly, and it will not burn roots the way a strong fertiliser does when you get the dose wrong.",
-       "does": "What it does better than a garden-centre sack is consistency. It is screened and dry, so there are no weed seeds, no rubbish and none of the smell of raw cow dung, which is what makes it storable in a flat. Vermicompost is already broken down by the worms, so the nutrients are available to the roots straight away rather than needing months to rot down in the pot, and it improves the soil itself - porosity, water retention and the microbial life in it - which is the part that keeps a balcony pot alive through a Delhi summer. How much to use: neither the bag nor UGAOO's pages print a dose, so no rate is quoted here rather than a made-up one.",
-       "beat": "An enricher, not a fertiliser: it will not green a yellowing plant or push flowering the way an NPK feed does, and it will not replace repotting. Kraft's 5 kg is 242 on Flipkart at 3.6 from 5,079, so it is cheaper and visibly worse. TrustBasket matches this bag's 4.3 from 27,992 but is sold only on Amazon, so its number cannot be re-checked here. Within UGAOO's own sizes the 5 kg is the sweet spot at 70 a kilo; the 2 kg is 112 and the 20 kg falls to 55.",
        "image": "photos/p9/manure-ugaoo.jpg",
        "checked": "2026-12-29",
        "ratingsNote": "across pack sizes on Flipkart",
        "evidenceNote": "The rating is the Flipkart listing's, 4.3 from 10,855, pooled across the pack sizes, and the 5 kg bag is pinned by its own product id. The price ladder was read off the same listing today: 2 kg 224, 5 kg 349, 10 kg 649, 20 kg 1,096, which is 112, 70, 65 and 55 rupees a kilo. The field at this money: Kraft Seeds 5 kg is 242 on Flipkart from 5,079 at 3.6, re-read today on its own product id SMNGG8VUKMZJQUEY, and TrustBasket 5 kg is about 322 from 27,992 at 4.3, but TrustBasket is sold only on Amazon, so its number cannot be re-checked and it does not carry the card. No independent lab test of this bag exists that I could find. What does exist is the buyer summary on the Amazon listing for the same 5 kg bag, which reports that some buyers say the compost is not pure vermicompost and contains leaf compost, and that opinion is split on moisture and on smell; UGAOO's own guidance says a good vermicompost should be moist, which is part of why damp bags get complained about. On what is in it, the bag and the brand's pages print no NPK figure, so none is claimed here; the brand's guidance describes vermicompost as carrying NPK, sulphur, calcium, magnesium and iron plus the usual micronutrients, without numbers. The brand is UGAOO, a garden nursery and supply brand selling plants, soil and tools under its own label. On dose: the gate asks an organic amendment for how much to use, and UGAOO prints none - not on the bag, not in the listing text, and ugaoo.com refuses an automated read - so the card says so instead of inventing a rate.",
-       "why": "Screened and dry: no weed seeds, no flies, and it does not crust on the pot.",
        "distinct": "Soil enricher, top dressing"
       }
      ]
@@ -73,17 +62,11 @@
     {
      "slug": "micronutrients",
      "name": "Micronutrients",
-     "gate": "Each micronutrient named with its percentage, and a dose.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Chelated micronutrient mixes are sold on Flipkart - Bio Research Center and Casa De Amor both have one - and what a card needs from them is the percentage of each micronutrient and the chelating agent, not the word chelated by itself. The listings I can see put the product name and the weight in front and leave the analysis to a label photograph. A card goes up when one of them prints the numbers in text that can be read and quoted.",
      "state": "working"
     },
     {
      "slug": "growth-promoters",
      "name": "Growth promoters",
-     "gate": "A bottle that names its active and its strength, not a booster with no numbers.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Humic acid dominates this branch: FarmCraft sells a humic and fulvic blend and prints 98%, Bio Research Center sells humic acid as a liquid and a powder, and seaweed extract is the other bottle on the shelf. A card needs the active named with its concentration and a dose for a pot, and the listings that print a percentage stop there. This branch waits for a maker who prints both.",
      "state": "working"
     }
    ],
@@ -98,33 +81,21 @@
     {
      "slug": "potting-mix",
      "name": "Potting mix",
-     "gate": "A mix that names what is in it and drains, and is not a bag of garden soil with a plant on the front.",
-     "emptyHead": "Waiting on the recipe",
-     "empty": "Read on 30 Dec 2026. Ugaoo Pot-O-Mix 5 kg (Rs 379) names no composition, no drainage figure and no pH - its page sells on comparison tables against local nurseries. What would open this is a mix that lists its components and its drainage, which in India is usually a hydroponic or professional grower supplier rather than a consumer garden brand.",
      "state": "working"
     },
     {
      "slug": "cocopeat",
      "name": "Cocopeat",
-     "gate": "Coir that states its washed grade and the volume it expands to.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Read on 30 Dec 2026. Ugaoo's Cocopeat Block 5 kg (Rs 199) is the one on sale with a real listing, and its page prints neither the volume the block expands to nor a washed or EC grade - the two facts the gate asks for, and the two that decide whether the coir will burn seedlings. What would open this is a block that states litres after expansion and an EC figure; the brands that do are hydroponic suppliers rather than garden shops.",
      "state": "working"
     },
     {
      "slug": "compost",
      "name": "Compost",
-     "gate": "A compost that says what it was made from, is finished and screened, and gives a dose.",
-     "emptyHead": "Not built yet",
-     "empty": "This branch is a brand name rather than a specification: UGAOO's cow dung manure and vermicompost take most of the shelf, with VERMIQORA and a dozen small sellers behind them, and the bags say what they are made from but not what is in them or how much to use. The vermicompost card in the organic manure branch already covers the best of what this shelf holds, so this branch stays empty until a compost appears that is a different product rather than the same product in a different bag.",
      "state": "unread"
     },
     {
      "slug": "perlite-and-vermiculite",
      "name": "Perlite and vermiculite",
-     "gate": "The grade and grain size printed, sold by volume rather than a guessed weight.",
-     "emptyHead": "Waiting on the grade",
-     "empty": "Perlite is sold by small weight - 850 g, 1 kg - which is the wrong unit for something measured by the handful into a mix, and the grade and grain size are what a card needs. UGAOO, RGDECOR and KSC all sell a bag of it and none of the listings I can see prints a grade. A card goes up when one names the grain size and the volume the bag fills.",
      "state": "working"
     }
    ],
@@ -139,25 +110,16 @@
     {
      "slug": "vegetables",
      "name": "Vegetables",
-     "gate": "A named variety with a germination percentage and a packed-on date.",
-     "emptyHead": "Waiting on a named variety",
-     "empty": "Read on 30 Dec 2026. Ugaoo's tomato seeds (Rs 99 for 600 mg) are the listing a home gardener lands on, and the page prints no variety name, no germination percentage and no packed-on date - the three facts the gate asks for, and the three that decide whether a packet is worth sowing. What would open this is a packet that prints all three, which in India means an agricultural seed brand - Indo-American, VNR, Known-You - sold through agri retail rather than a garden shop.",
      "state": "working"
     },
     {
      "slug": "flowers",
      "name": "Flowers",
-     "gate": "A named variety with a germination percentage and a date, not mixed seed with no name.",
-     "emptyHead": "Waiting on a named variety",
-     "empty": "The same shape as the vegetables and worse: moss rose double mix, climbing rose mix, 20-variety combo packs. A named variety with a germination percentage and a date is what a card needs, and mixed seed cannot supply it. This branch waits for a seed house that sells a flower the way it sells a named vegetable.",
      "state": "working"
     },
     {
      "slug": "herbs",
      "name": "Herbs",
-     "gate": "A named herb with a germination figure and a date, because herb seed goes stale first.",
-     "emptyHead": "Waiting on a named variety",
-     "empty": "Herb seed on Flipkart is a muddle: basil sold as sabja for weight management, coriander listed as dhania by one seller and as cilantro by the next, and the same packet described two ways. A card needs a named variety with a germination percentage and a date. ActrovaX's coriander F1 is the closest thing to a named variety in the results, and none of the listings I can see prints a germination figure.",
      "state": "working"
     }
    ],
@@ -172,23 +134,16 @@
     {
      "slug": "plastic",
      "name": "Plastic",
-     "gate": "A pot with real drainage and a plastic that does not go brittle in a Delhi summer.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "The plastic pot shelf is decorative: ribbed planters with stands, a tower pot sold in inches, white pots with a drain tray. A card needs the diameter and the volume in the listing, real drainage holes, and a plastic that survives a Delhi summer on a terrace. The pots that print a size print the top diameter and stop, and volume is what a root ball is chosen by.",
      "state": "working"
     },
     {
      "slug": "ceramic",
      "name": "Ceramic",
-     "gate": "Glazed and fired rather than painted, with a drainage hole and a saucer.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Ceramic pots are sold in sets of two with the gloss finish and the colour named and nothing else: no drainage hole stated, no fired or painted distinction, no volume. A card needs a drainage hole, a saucer and a size that matches a root ball. This branch stays empty until a potter's listing prints them.",
      "state": "working"
     },
     {
      "slug": "grow-bags",
      "name": "Grow bags",
-     "gate": "A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil.",
      "picks": [
       {
        "brand": "Indigrow",
@@ -230,12 +185,8 @@
         }
        ],
        "proof": "Rs 299 for one 15-inch bag, read on Indigrow's own store on 30 Dec 2026. The figures are the maker's own from the same page: 400 GSM non-woven geotextile, UV protected, stitched handles, 15 x 15 x 15 inches, air-pruning fabric with drainage. The page's '10-12 litres' line contradicts its own dimensions, which give about 55 litres, and the card says so rather than repeating it. No marketplace aggregate for this bag was found, stated on the card.",
-       "what": "A 400 GSM geo-fabric grow bag with stitched handles, which is the combination most bags in this market lack.",
-       "does": "It holds about 55 litres of mix, drains through the fabric and the base, and prunes roots at the wall so a tomato or a lemon does not circle itself to death. The handles are stitched rather than looped, so the bag can be lifted full. The fabric is UV protected, which is what stops it going brittle in a Delhi summer - the failure that ends most grow bags in one season.",
-       "beat": "Grow bags are sold by the litre and the photograph, and the two facts that decide whether one lasts a summer - the fabric weight and UV treatment - are usually missing. This prints 400 GSM and UV protection, and the handles are stitched on. It is not the cheapest bag on the market and the brand's own copy has a litre figure that contradicts its dimensions; the card corrects it rather than repeating it. A 15-inch bag at Rs 299 is the size to start with; the 24-inch at Rs 599 is the one for a fruit tree.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page (indigrowhortitech.com) read 30 Dec 2026 for the fabric weight, UV treatment, handles, dimensions and price; the litre figure was computed from the printed dimensions because the page's own figure is a copy error. No marketplace aggregate found, stated on the card.",
-       "why": "400 GSM fabric, UV protected, stitched handles, and about 55 litres of root space.",
        "bar": "2026-12-30",
        "distinct": "400 GSM non-woven geotextile, printed on the product page, UV protected"
       }
@@ -244,9 +195,6 @@
     {
      "slug": "self-watering",
      "name": "Self-watering",
-     "gate": "A reservoir big enough for a vegetable, with a way to see the water level.",
-     "emptyHead": "Waiting on the reservoir",
-     "empty": "Self-watering pots on the shelf are four to 6.7 inches across, sold in fives for herbs on a windowsill. A card needs a stated reservoir capacity and a pot big enough for a vegetable, and none of the listings I can see gives the reservoir in millilitres. UGAOO's Atlantis is the one from a maker with a catalogue behind it, and it is four inches.",
      "state": "working"
     }
    ],
@@ -261,27 +209,18 @@
     {
      "slug": "insecticide",
      "name": "Insecticide",
-     "gate": "The active, its strength, and the waiting period before you eat what you sprayed.",
-     "emptyHead": "Not built yet",
-     "empty": "The shelf under this word is botanical sprays with brand names - MealyMagic, Pest Guard, pest control spray - and the active ingredient is not in the listing. A card needs the active, its concentration and the approved site printed in text. This branch stays empty rather than card a bottle whose contents cannot be read from the page.",
      "state": "unread"
     },
     {
      "slug": "sticky-traps",
      "name": "Sticky traps",
-     "gate": "A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs.",
-     "emptyHead": "No product clears the bar",
-     "empty": "Every sticky trap with real buyers behind it on Flipkart carries a rating its reviews explain. Green Revolution's 150 x 200 mm trap, 25 to a pack, is 3.7 from 550 ratings at Rs 219, with adhesive strength 3.5 and effectiveness 3.4; its mixed pack is 3.8 from 456 at Rs 197, adhesive 3.6; HEDO's 25-pack is 4.0 from 61 at Rs 142 and its longest review complains of weak gum; Garden Genie's 25 is 3.5 from 11 at Rs 289; Luxmi's 25-pack at Rs 209 carries no product rating at all; the 4.3 on that page is the seller's, a reseller seven months on the marketplace. What the buyers describe is the trap not holding the insect, which is the product failing rather than a category that rates hard, so the rating is the reason this branch has no card. What would fill it: a trap that prints its adhesive and its size and a pack count you can compare, from a maker whose buyers say it holds through a Delhi summer.",
      "state": "read"
     },
     {
      "slug": "neem-based",
      "name": "Neem-based",
-     "gate": "The azadirachtin percentage printed with the carrier and the dose, not neem oil with no number.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. The card that stood here was Katyayani Dr Neem Oil 1500 PPM at Rs 761, down from a struck-through Rs 1,216, on the maker's own store. It carried a 4.8 rating with zero reviews behind it and no marketplace listing with a crowd, so it had neither a verified rating nor a verified price. Both of those are placeholders, not evidence. What would open this is a neem concentrate that prints its azadirachtin strength and carries a real review count on a marketplace listing, priced against what the same strength costs elsewhere."
+     "state": "read"
     }
    ],
    "blurb": "What you spray or hang, by the active ingredient and its strength, because a pest does not care what the bottle is called."
@@ -295,33 +234,21 @@
     {
      "slug": "pruners",
      "name": "Pruners",
-     "gate": "A bypass blade of hardened steel with a replaceable spring and a lock, sized for one hand.",
-     "emptyHead": "Waiting on the steel",
-     "empty": "Pruners on the shelf are unbranded scissors with a spring: DeoDap, Sne and WOQZILINE all call themselves heavy duty and none names the steel. A card needs a bypass blade of hardened steel, a replaceable spring and a lock, from a maker whose page says so. Nothing in the results offers a spare part, and a pruner you cannot re-spring is a scissors with a spring.",
      "state": "working"
     },
     {
      "slug": "trowels",
      "name": "Trowels",
-     "gate": "A one-piece or welded stainless head with a measured width, and a handle that stays on in wet soil.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "The trowel shelf mixes khurpi and fawda with hand shovels, and the material is the only specification offered: stainless steel in the better listings, mild steel in the rest. A card needs a measured width and a head that will not part from the handle in wet soil. Verilux and SAFURE both sell a stainless trowel and neither prints the width or the join.",
      "state": "working"
     },
     {
      "slug": "watering-cans",
      "name": "Watering cans",
-     "gate": "A rose fine enough not to wash out seed, balanced so it does not spill when full.",
-     "emptyHead": "Waiting on the rose",
-     "empty": "Watering cans are sold by capacity, and 5 litres is the standard. The rose is the part that decides whether the can washes out seed, and no listing I can see describes it. A card needs the capacity, the hole size of the rose and a balance that does not spill when full. RADIANCE PLUS is the name that repeats in the results with a 5 litre can and a long spout.",
      "state": "working"
     },
     {
      "slug": "sprayers",
      "name": "Sprayers",
-     "gate": "x",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Pressure sprayers are sold at 2 litres by Alwayscare, omkar and NEXXA, and the number that decides whether one works is the pressure it holds, which none of the listings prints. A card needs the capacity, the pressure rating and an adjustable nozzle, in parts that can be replaced.",
      "state": "working"
     }
    ],

@@ -10,7 +10,6 @@
     {
      "slug": "room-purifiers-by-cadr-band",
      "name": "Room purifiers by CADR band",
-     "gate": "Enough clean air for the room it stands in, with the noise at the lowest speed printed.",
      "picks": [
       {
        "images": [
@@ -51,13 +50,9 @@
        "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832?pid=APFGZNV6HUBTGG8F",
        "image": "photos/p2/purifier-mi-1.jpg",
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 10,999 unchanged, 4.4 from 3,016 ratings for the 4 Lite. Rs 10,999 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because the marketplace answers 429 to every fetch. 360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown. Rated 4.4 from 3,015 ratings on Flipkart, read on 29 Dec on Flipkart. Xiaomi's own specification page prints a particle CADR of 360 m³/h and a maximum noise of 61 dB(A).",
-       "what": "An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.",
-       "does": "In a Delhi December this is the machine that lets you shut the bedroom window and still breathe: 360 m³/h of clean air is enough for a room up to about 25 square metres, which is most bedrooms, and it turns that room over five times an hour. The quiet setting is 33.4 dB, which is a fridge hum and low enough to sleep through, so it runs all night instead of being switched off at bedtime. The 3-stage filter is the part that matters in smoke season: the pre-filter catches the visible dust, the HEPA takes the PM2.5 that the AQI is actually counting, and the carbon layer takes the smell of the stubble smoke.",
-       "beat": "It loses on the room it can hold and on the filter bill. A filter is Rs 2,999 from Xiaomi and the maker advises a change every six to twelve months without printing an interval you could turn into a yearly figure, so what a Delhi year costs is your own sum - on a machine that costs Rs 10,999 that is the number to weigh before buying. Its 43 square metres is a small flat's bedroom, not a hall, and at 360 m³/h it will not clear a living room with the door open. It also has no separate carbon weight to speak of, so it handles the smell of smoke but not a room that reeks. Buy it for one room you sleep in; buy the Philips below for a bigger room or an open plan.",
        "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. CADR, coverage and the 33.4 dB quiet figure are on that listing; the 6 to 12 month filter advice is Xiaomi's own on mi.com, and one filter sells around Rs 3,200 (MRP Rs 3,499), so a bad Delhi year is two of those. Re-read on 29 Dec against the new gate: Xiaomi prints 360 m³/h particle CADR and a maximum of 61 dB(A), and does not print a formaldehyde CADR, a minimum noise figure, a filter grade in the H13 or H11 sense, or a filter price. The replacement filters sold for this model on Flipkart are third-party ones - the cheapest I found is Rs 1,719 from a seller that is not Xiaomi - so the card carries no rupees-a-year figure rather than one built on a copy part. Xiaomi's own Indian store does list the 4 Lite filter as a product at Rs 2,999, sold by Xiaomi Technology India, and says on the same page that it fits this model only; it prints no replacement interval there, so the card gives the price of a filter and stops short of a figure per year.",
        "ratingsNote": "4.4 from 3,016 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Shut the bedroom window in a Delhi December and still breathe, to 25 sq m.",
        "countLabel": "ratings",
        "distinct": "33.4 dB on its quiet setting, 61 dB(A) at its highest"
       },
@@ -104,13 +99,9 @@
        "url": "https://www.flipkart.com/philips-ac3221-63-covers-large-rooms-135-m2-1450-sqft-520-m3-h-cadr-dual-fan-quiet-silentwings-3-layer-hepa-nanoprotect-aerasense-pm2-5-temp-humidity-sensors-air-app-portable-room-air-purifier/p/itm77ec5c34c012e?pid=APFHZUZKMZQX6R76",
        "image": "photos/p2/purifier-philips-ac3221.jpg",
        "proof": "Rs 17,999 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because the marketplace answers 429 to every fetch. 520 m³/h particle CADR, rooms up to 62 m², 3-layer NanoProtect HEPA plus active carbon (99.97% down to 0.003 µm), PM2.5 and gas sensors, Air+ app; the replacement filter price is not printed on the product page. Rated 4.4 from 1,831 ratings on Flipkart, read on 29 Dec on Flipkart. Philips' own page prints a 520 m³/h CADR and a lowest noise of 15 dB(A) under its SilentWings fan design.",
-       "what": "A 520 m³/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.",
-       "does": "It is the one to buy when the room is big or the flat is open plan. 520 m³/h is half again what the Xiaomi moves, so it holds a 40 square metre living room through a Delhi December evening when the AQI outside is over 400, and the NanoProtect filter is a three-layer stack with a real carbon bed, which is the layer that does the work on smoke rather than dust. 36 W is the printed draw, about 26 units a month if you run it continuously, so the bill is your own tariff times that, and the sleep mode drops the fan and the display so it does not light up the room.",
-       "beat": "It loses on the bill and on the night. The filter price is not published on the product page, and 51.5 dB at full tilt is loud enough that you will not sleep next to it on anything above the lowest setting, so in a bedroom it has to be run hard before bed and turned down after. It is also Rs 17,999 against Rs 10,999, for a machine that does the same job in a smaller room. Buy it for the living room or a large bedroom; buy the Xiaomi for a bedroom you sleep in.",
        "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026, which also carries the 520 m³/h CADR, 62 m² coverage, 51.5 dB and 36 W figures. An earlier version of this card carried Rs 4,995 a year for filters; that figure rested on an assumed yearly change rather than a printed interval, and it has been removed. Re-read on 29 Dec against the new gate: Philips prints 520 m³/h CADR, a three-stage pre-filter, NanoProtect HEPA and active carbon capturing 99.97% of particles at 0.003 micron, and a lowest noise of 15 dB(A); it does not print a maximum noise figure, a formaldehyde CADR, or a filter price on the product page, and no filter price on the product page. The FY3433 HEPA filter that Flipkart sells for the 3000 series is listed by Philips' own store as the filter for AC3256 and AC3259, not for AC3221, so the card does not attach that price to this machine at all - the fit is unproven and a wrong filter price is worse than none.",
        "ratingsNote": "on Flipkart",
-       "why": "Half again the air of the Xiaomi, so it holds a 40 square metre room clean.",
        "bar": "2026-12-30",
        "distinct": "3-layer NanoProtect HEPA with active carbon"
       }
@@ -119,25 +110,16 @@
     {
      "slug": "smoke-and-delhi-winter",
      "name": "Smoke and Delhi winter",
-     "gate": "A carbon bed for smoke, not only a particle filter, with the noise at each speed.",
-     "emptyHead": "No product clears the bar",
-     "empty": "What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
      "state": "read"
     },
     {
      "slug": "car-purifiers",
      "name": "Car purifiers",
-     "gate": "A published clean-air figure for a cabin, and a size that fits between the seats.",
-     "empty": "Car purifiers have almost no owners on either marketplace: the best is 4.0 from 18 ratings, and the Qubo is 3.8 from 27. A car cabin is about three cubic metres and a purifier in it is a small HEPA fan, so the honest answer is that the category has not been bought enough for anyone to know which one works. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
-     "gate": "The model numbers it fits printed, and the grade stated rather than implied.",
-     "empty": "What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -152,7 +134,6 @@
     {
      "slug": "ro",
      "name": "RO",
-     "gate": "RO for dissolved solids, UV after it for whatever grows in the tank.",
      "picks": [
       {
        "brand": "NATIVE",
@@ -189,13 +170,9 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 15,999 unchanged, 4.5 from 18,454 ratings. Rating, count and price read from the Flipkart listing on 28 Dec 2026; 10-stage process, 8 L tank, 2,000 ppm input rating, 2-year filter life, 2-year unconditional cover and the Rs 5,500 two-yearly service price all confirmed on urbancompany.com's own Native M1 page, where the same machine is Rs 15,999",
-       "what": "A wall-mounted RO purifier with an 8 litre tank, sold by Urban Company under its own Native brand: ten stages of RO, UV, copper and alkaline media, built to take borewell or tanker water up to 2,000 ppm TDS. It is for a Delhi flat where the supply is hard water, or where the tanker and the borewell take turns.",
-       "does": "The parts that decide the bill are the filters and the service, and Native is the only one here that puts a number on both: filters rated for two years of use, and a fixed Rs 5,500 service every two years that covers every filter, with electricals and spares covered unconditionally for those two years. That works out at about Rs 2,750 a year for everything except electricity, which is the printed Rs 5,500 divided by the two years it covers, against the open-ended AMC most purifiers land you in. The 2,000 ppm input rating is the number that matters in Delhi: it keeps working through a bad tanker week instead of clogging in a month.",
-       "beat": "It costs nearly double the KENT below, and that is the whole argument between them. You are paying Rs 15,499 for a known service bill and a two-year cover on the parts that fail, and you are tied to Urban Company for the servicing, which is fine in a city it covers and a problem if you move. It also runs no TDS adjuster, so every drop is fully RO water: right for a hard supply, less kind to a soft one where you would rather keep the minerals. Cost to own is the machine, Rs 5,500 every two years, and the electricity.",
        "checked": "2026-12-29",
        "evidenceNote": "Flipkart carries this at Rs 15,499 with 4.5 from 18,433 ratings; Urban Company's own page prices it at Rs 15,999 and shows 4.9 from 99,352 ratings of its own, which is the seller's own scoreboard and is not used here.",
        "ratingsNote": "4.5 from 18,454 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "The only purifier here that puts a number on its filters and its service.",
        "countLabel": "ratings",
        "distinct": "10-stage RO + UV + copper + alkaline"
       },
@@ -230,13 +207,9 @@
         }
        ],
        "proof": "Rs 15,599 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The card carried Rs 7,989, read on 28 Dec. Rs 7,989 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because the marketplace answers 429 to every fetch. Rating, count and price read from the Flipkart listing on 28 Dec 2026; 20 L/hr output, 8 L storage, the RO+UV+UF+alkaline+copper+TDS control process, the UV LED in the tank and the one-year warranty confirmed on kent.co.in for the Ace Plus, SKU 111108B",
-       "what": "Kent's mid-range purifier: RO with UV and UF after it, alkaline and copper media, and a TDS controller that keeps some minerals in instead of stripping the water to nothing, in an 8 litre tank with a UV lamp inside it. Twenty litres an hour is enough for a family of four to drink and cook from.",
-       "does": "Two things earn it over a cheaper machine. The TDS controller matters on Delhi municipal water, which is already low in dissolved solids: full RO on soft water gives flat-tasting water and sends more of it down the drain, and the controller lets Kent hold some minerals back. The UV LED in the storage tank is the other, because stored water is where a purifier quietly goes bad, and Kent keeps it lit. Kent's service network is also the largest of any purifier brand in India, which is worth real money in a city where the man who changes your filters decides whether you drink clean water.",
-       "beat": "It loses on the parts that fail. The warranty is one year, not two, and filters and the AMC are priced by your city rather than fixed, so the Rs 7,989 on the sticker is the start of the bill and not the end of it. Kent does not put a filter cost in front of you the way Native does, and its TDS controller is the reason it suits Delhi's municipal supply and less so a 2,000 ppm tanker. Take this one if the supply is municipal and you want the widest service net for the least money; take the Native above if the water is hard and you want a fixed service bill.",
        "checked": "2026-12-29",
        "evidenceNote": "Flipkart's Rs 7,989 sits well under Kent's own Rs 15,599 for the same SKU 111108B, which is normal for Kent on marketplaces but worth knowing before comparing it with the maker's site.",
        "ratingsNote": "4.4 from 86,470 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "A TDS controller for Delhi's low-solids water, then RO and UV.",
        "countLabel": "ratings",
        "distinct": "RO + UV + UF + alkaline + copper + TDS control"
       }
@@ -245,33 +218,21 @@
     {
      "slug": "uv-and-uf",
      "name": "UV and UF",
-     "gate": "UV kills what is alive and leaves dissolved solids alone, so it only works on low-TDS water.",
-     "emptyHead": "No product clears the bar",
-     "empty": "UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it.",
      "state": "read"
     },
     {
      "slug": "gravity-non-electric",
      "name": "Gravity, non-electric",
-     "gate": "No pump and no electricity, for a supply already low in dissolved solids.",
-     "emptyHead": "No product clears the bar",
-     "empty": "A gravity purifier is the honest answer where the power is unreliable and the water is soft: nothing to plug in, nothing to break, and a filter you change yourself. KENT's Gold 20 L is the one that sells in volume, at 4.0 from 13,244 ratings, and that is a thin score for a device whose only job is to be trusted. It goes here when one earns it.",
      "state": "read"
     },
     {
      "slug": "alkaline",
      "name": "Alkaline",
-     "gate": "An alkaline stage whose maker states what it adds and when the filter needs replacing.",
-     "empty": "No alkaline purifier on either marketplace has a rating base worth reading, and none of the makers publishes what the alkaline stage adds to the water or what it does to the RO membrane's life. It stays empty until one does.",
-     "emptyHead": "Not built yet",
      "state": "unread"
     },
     {
      "slug": "cartridges",
      "name": "Cartridges",
-     "gate": "The purifier models it fits, the stage it is, and a change interval in litres rather than in months.",
-     "empty": "RO membranes sell at 3.9 from 2,600 ratings, and the rest of the shelf sits between 3.2 and 3.8. A membrane is the one part where a bad one fails silently, so this waits for a maker that publishes the GPD and the salt rejection rate on the same page.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -286,17 +247,11 @@
     {
      "slug": "humidifiers",
      "name": "Humidifiers",
-     "gate": "A humidifier that holds a set humidity instead of running until the tank empties.",
-     "empty": "Room humidifiers sit at 3.9 from 1,900 and 4.1 from 2,000 on Amazon, and the cheap ones at 3.9 from 4,100. Not one of them pairs a real ultrasonic plate with a hygrometer that cuts it off, which is the thing that stops a Delhi bedroom going from dry to damp overnight.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "dehumidifiers",
      "name": "Dehumidifiers",
-     "gate": "A compressor dehumidifier that pulls enough water to matter, with a refrigerant and a pull rate stated.",
-     "empty": "The only compressor dehumidifiers with owners behind them are the HINISO pair at 4.6 from 607, at 15,990 and up. That is the best in the market and just short of the owners I want, so the card is one spec sheet away: a dehumidifier that cannot pull ten litres a day is a fan with a tank, and I want the pull rate and the refrigerant named before it goes up.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -311,7 +266,6 @@
     {
      "slug": "ceiling",
      "name": "Ceiling",
-     "gate": "A fan that moves the air a room needs, on a motor that does not run up the bill.",
      "picks": [
       {
        "images": [
@@ -344,13 +298,9 @@
        "url": "https://www.flipkart.com/atomberg-efficio-alpha-india-s-no-1-bldc-fan-high-air-flow-led-speed-indicator-2-year-warranty-motor-remote-1200-mm-ceiling-fan/p/itmaafaebd7653c9?pid=FANHFPVYPMJUBN5Z",
        "image": "photos/p6/fan-atomberg-efficio-alpha.jpg",
        "proof": "Rs 2,849 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because the marketplace answers 429 to every fetch. BLDC motor at 35 W, 230 CMM air delivery, under 57 dB, remote with LED speed indicator, 1+1 year warranty",
-       "what": "A 1200 mm three-blade ceiling fan on a BLDC motor: about 35 W at full speed where an ordinary induction fan of the same sweep draws 70 to 80 W, a remote instead of a wall regulator, and a row of LEDs on the hub that shows the speed.",
-       "does": "230 CMM of air delivery, which is ordinary-fan territory for a 1200 mm, so the saving is not bought with a weaker breeze. Atomberg rates it under 57 dB, and the speed holds when the voltage drops, which in a Delhi May is most evenings.",
-       "beat": "Atomberg gives 1+1 years on this model. The saving is real but smaller than the sticker suggests: 40 W less over eight hours a night is about 117 units a year, roughly 900 rupees at Delhi tariffs, so against an ordinary fan at about half the price it pays back over two summers rather than one. Atomberg advertises about 1,500 rupees a year saved; that figure needs more running hours than the eight a night used here, and at eight hours the honest number is nearer 900. What it is not good for: the remote is the only control, so a lost remote is a nuisance rather than a five-minute fix, and a BLDC fan starts and stops differently from an induction one, which some people never stop noticing. It is also a ceiling fan, so the fitting has to be done properly by someone who knows what a hook and a downrod are.",
        "checked": "2026-12-29",
        "evidenceNote": "Air delivery, noise and warranty are Atomberg's own figures for the model; the wattage is on the listing that carries the price. The rating is Flipkart's, 4.3 from 20,364, and the maker's own store sells the same fan at the same 2,849, so there is no marketplace premium. The photograph is Atomberg's product render, trimmed and placed on a white 4:5 canvas.",
        "ratingsNote": "on Flipkart",
-       "why": "Full-size air delivery, so the low bill is not bought with a weaker breeze.",
        "bar": "2026-12-30",
        "distinct": "1200 mm, 3 blades"
       }
@@ -359,17 +309,11 @@
     {
      "slug": "table-and-pedestal",
      "name": "Table and pedestal",
-     "gate": "A fan that moves air at head height without rattling, on a stand that does not walk across the floor.",
-     "empty": "Pedestal fans sit at 4.0 from 19,300 and 3.9 from 9,800: nobody loves a pedestal fan, and the ones that sell are the cheapest. A pedestal fan is a motor on a stand, and the pick would be the one that does not rattle at speed three, which none of the listings lets you judge.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     },
     {
      "slug": "air-coolers",
      "name": "Air coolers",
-     "gate": "Air delivery in m³/h, tank litres and the power draw in watts, with a honeycomb pad rather than straw.",
-     "empty": "Air coolers sit at 4.0 from 9,300 and 4.0 from 2,600. A cooler's life is the pump and the honeycomb pad, and the listings that sell best describe neither, so there is nothing to argue from but the tank size.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
@@ -384,7 +328,6 @@
     {
      "slug": "storage",
      "name": "Storage",
-     "gate": "Tank litres, the wattage and the standing heat loss, with the inner tank's material.",
      "picks": [
       {
        "images": [
@@ -421,12 +364,8 @@
        "url": "https://www.flipkart.com/v-guard-pebble-shine-15-l-storage-water-geyser-viterous-enamel-coating-rust-proof-abs-body-bee-5-star-rating-advanced-4-layer-safety-suitable-hard/p/itm5f53fba31fc9c?pid=WGYG6GZBQCJKURXC",
        "image": "photos/p7/geyser-vguard-pebble-shine-15.jpg",
        "proof": "4.4 from 1,303 ratings on the Flipkart listing that carries the Rs 10,849 price; titanium-enriched vitreous enamel lining, single weld line, PUF insulation, 2 kW Incoloy 800 element and magnesium anode confirmed on vguard.com for the Pebble Shine 15 L, where it lists at Rs 11,549 with pipes and installation. Read 28 Dec 2026.",
-       "what": "V-Guard's 15-litre storage geyser in white with a maroon band: a titanium-enriched vitreous enamel lining on a single-weld steel tank, a rust-proof ABS shell, thick PUF insulation and a 2 kW Incoloy 800 element. It is the geyser for a normal bathroom - one shower, a bucket, a morning rush of three or four people - in a flat where the water is hard and the tank has to last.",
-       "does": "The enamel lining is what decides how long it lives, because tanks rust and scale from the inside and a glass lining with a magnesium anode standing in for the steel is the difference between ten years and five. V-Guard builds the tank from a single weld line, which it says cuts leakage, and BEE rates it five stars, so the overnight heat loss is low and the morning switch-on is cheaper to run. The dial and the temperature scale sit on the front panel, and the ABS shell stays cool enough to touch in a small bathroom.",
-       "beat": "It loses on litres for the money: Rs 10,849 buys 15 litres here, where the V-Guard below gives 25 litres for about Rs 1,600 less. There is no digital temperature readout, so you read hot water off the indicator rather than a number, and 15 litres runs out mid-shower for a family of four. V-Guard's own store sells it at Rs 11,549 with connection pipes and installation included, which is worth weighing against Flipkart plus a plumber. Cost to own is about 2 kW for 20-30 minutes a day, plus an element every few years.",
        "ratingsNote": "on Flipkart",
        "checked": "2026-12-29",
-       "why": "A glass-lined tank with a magnesium anode: that is what stops the rust.",
        "bar": "2026-12-30",
        "distinct": "Titanium-enriched vitreous enamel"
       },
@@ -460,13 +399,9 @@
         }
        ],
        "proof": "4.3 from 9,253 ratings on the Flipkart listing that carries the Rs 9,249 price; digital display, hard-water suitability and 5-year inner tank warranty confirmed on vguard.com for Matteo DG 25 L, where it lists at Rs 10,399 with pipes and installation included. Read 28 Dec 2026.",
-       "what": "V-Guard's 25-litre storage geyser, the Matteo DG: a digital display that shows the water temperature live, four-layer safety, a five-year inner tank warranty and a BEE five-star rating, in a white body with a black display panel. It is for a bigger bathroom or a hard-water supply, where a 15-litre tank runs out and a cheap tank scales up.",
-       "does": "Twenty-five litres is two showers back to back without waiting, which is the whole reason to spend more than a 15-litre box. The digital display is more useful than it sounds: you can see the tank has reached 60 degrees instead of guessing from an indicator light, which is how people end up stepping into lukewarm water. It is rated for hard water, and V-Guard backs the inner tank for five years, so the scale that kills geysers in Delhi and NCR is the maker's problem, not yours.",
-       "beat": "It loses on the rating and on the tank story: 4.3 from 9,253 ratings against 4.4 from 1,303 on the Pebble Shine above, and the Pebble names a titanium-enriched vitreous enamel lining where this listing does not. What it wins is litres and money: 25 litres for Rs 9,249, about Rs 1,600 less than the Pebble, with a digital panel that shows the water temperature live. V-Guard's own store sells it at Rs 10,399 with pipes and installation bundled, so weigh that against Flipkart plus a plumber. Take it if four or more people share the bathroom, or two bathrooms draw off one tank.",
        "image": "photos/p7/geyser-vguard-matteo-dg-25.jpg",
        "ratingsNote": "on Flipkart",
        "checked": "2026-12-29",
-       "why": "Twenty-five litres is two showers back to back without waiting for the tank to refill.",
        "distinct": "Digital, live temperature"
       }
      ]
@@ -474,9 +409,6 @@
     {
      "slug": "instant",
      "name": "Instant",
-     "gate": "A small tank that heats in minutes for a kitchen or a basin, with the warranty stated.",
-     "empty": "Havells' Instanio 3 L is the one with owners, 4.2 from 14,600 at 3,549, but the same name is sold in several wattages and builds: the first listing I opened for it turned out to be an 11-rating variant at 4,550. The card waits until the exact variant is pinned, which is the variant trap doing its job rather than a gap in the market.",
-     "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],

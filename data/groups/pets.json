@@ -10,7 +10,6 @@
     {
      "slug": "dog-food-dry",
      "name": "Dry",
-     "gate": "Complete food a healthy adult dog can eat every day, with meat first instead of grain.",
      "picks": [
       {
        "brand": "Farmina",
@@ -24,7 +23,6 @@
        "images": [
         "photos/p6/dogfood-farmina-pumpkin-chicken-2-5kg-1.jpg"
        ],
-       "why": "Chicken is 24% of the recipe and dehydrated chicken another 22%: named animal protein.",
        "proof": "Farmina's own page for this recipe, read 29 Dec 2026, prints the composition (chicken 24%, dehydrated chicken protein 22%, dried pumpkin 5%), the analytical constituents (crude protein 30.00%, crude fat 18.00%, crude fibre 2.90%, moisture 9.00%, crude ash 7.00%) and the line \"complete food for adult dogs\". Rs 2,635 for 2.5 kg on the Flipkart listing that names the SKU, read the same day. Ratings are a footnote, not the reason: 4.7 from 10 ratings, a sample too small to mean anything.",
        "checked": "2026-12-29",
        "specs": [
@@ -57,7 +55,6 @@
          "v": "Not printed on the maker's page read; the brand is Italian but the country of manufacture is not stated there"
         }
        ],
-       "beat": "What it wins on is the recipe. Chicken is the first ingredient by weight at 24% and a further 22% is dehydrated chicken protein, so 46% of the bag is named chicken before cooking, and the protein lands at about 33% on a dry-matter basis - which is what a dog food is actually judged on, since the as-fed figure is diluted by moisture. It is a complete food for the adult life stage printed on the bag, with no cereals and no artificial preservatives, and its vitamin and mineral additions are printed rather than implied. What it is not: a food with an independent Indian test behind it, and the maker's page does not print the country of manufacture, so the card says that rather than assuming Italy. What it costs: Rs 1,054 a kilo against the Royal Canin card's Rs 820, which is a real premium for a named-protein recipe rather than a badge.",
        "evidenceNote": "Source classes. The maker, Farmina's own page for this recipe, for the composition percentages, the analytical constituents, the complete-food statement and the absence of cereals and artificial preservatives. The retailer, Flipkart, for the price (Rs 2,635 for 2.5 kg) on a listing naming the SKU. Not found, and therefore not claimed: an AAFCO or FEDIAF statement in the text read, the country of manufacture, and any independent laboratory test of this recipe in India. The rating (4.7 from 10) is recorded as a footnote with its sample size and is not part of the reason the card gives.",
        "bar": "2026-12-30",
        "distinct": "30% as fed, about 33% on a dry-matter basis (30% protein, 9% moisture)"
@@ -74,22 +71,10 @@
        "images": [
         "photos/p6/dogfood-royalcanin-medium-adult-4kg-1.jpg"
        ],
-       "why": "Sized for a dog of 11 to 25 kg; dogs loose on grain food often settle on it.",
        "proof": "Royal Canin's Indian site prints protein 25.0% and fat 14.0%, with dehydrated poultry protein as the first ingredient and maize second. The Flipkart listing behind the Rs 3,282 price shows 4.5 from 303 ratings, a count pooled across the pack sizes on that one listing, so it is not the 4 kg bag's own sample. Read 29 Dec 2026.",
        "checked": "2026-12-29",
        "specs": [],
        "distinct": "Protein 25.0 per cent, fat 14.0 per cent, dehydrated poultry protein first"
-      }
-     ],
-     "fieldNote": "Seven dog foods sold in India were opened at their own pages for a printed protein and fat figure with a named first ingredient. Four print one and are carded or recorded here; Pedigree and Purepet were carded before this pass and come off because each loses the printed fact to the two cards above, and their only case was cost. Drools prints no figure on its own page at all, Kennel Kitchen prints its analysis only in a retailer's description, and Orijen's Indian page prints its ingredient split but no percentage.",
-     "more": [
-      {
-       "name": "Royal Canin Medium Adult",
-       "why": "Rs 820 a kilo, the cheaper card in the branch. Complete feed for an adult medium breed, crude protein 25.0%, and the composition opens on maize, maize flour and wheat - a cereal-led recipe at 25% protein against Farmina's 33% on dry matter with 46% named chicken. It loses on the branch's own gate, which asks for meat first instead of grain, not on price."
-      },
-      {
-       "name": "Orijen Original",
-       "why": "The other plausible challenger at the top end: named fresh chicken and turkey with wild-caught fish, sold in India through Orijen's own store and the specialist pet retailers. Its protein figure has not been read from the maker's page yet, so it is recorded here as a candidate that is still open rather than as a food that lost."
       }
      ]
     }
@@ -105,7 +90,6 @@
     {
      "slug": "cat-food-dry",
      "name": "Dry",
-     "gate": "Complete dry food a cat will finish, with the taurine it cannot make itself.",
      "picks": [
       {
        "brand": "Farmina",
@@ -136,12 +120,8 @@
         }
        ],
        "proof": "Read on Farmina's own India page and at PawStore on 30 Dec 2026. The maker prints 98% of protein animal origin, no cereals or grains, a low glycemic index, and an ingredient list that opens with boneless chicken 30% and dehydrated chicken protein 28%. PawStore, which names the SKU, lists 1.5 kg at Rs 2,232 in stock (CFODF0004ND), with 300 g at Rs 760 and 5 kg at Rs 5,560 also in stock. No buyer rating is printed on either page.",
-       "what": "A grain-free adult cat food whose protein is animal protein, not a cereal blend.",
-       "does": "It prints the animal share of its protein and the two chicken fractions at the head of the ingredient list, which is what separates it from a supermarket bag.",
-       "beat": "Whiskas, the card that stood here, argued from kibble size and a fish smell, which says nothing about what is in the bag. Farmina prints 98% of protein animal origin, no grain, and chicken as its first two ingredients.",
        "checked": "30 Dec 2026",
        "evidenceNote": "Maker's own India product page plus the retailer listing that names the SKU, both read 30 Dec 2026.",
-       "why": "98% of its protein is animal and there is no grain in the bag.",
        "bar": "2026-12-30",
        "distinct": "98% of protein is animal protein, printed on the pack"
       }
@@ -159,9 +139,6 @@
     {
      "slug": "clippers",
      "name": "Clippers",
-     "gate": "Clippers that cut a coat without pulling, for a dog that needs a trim between groomer visits.",
-     "emptyHead": "The store is readable now; the decibel figure is not printed",
-     "empty": "Re-read on 29 Dec 2026. The maker route that was dead is not the only one: VGR's own store (vgrofficial.in) is readable and sells the V-209 pet clipper at Rs 4,199, and its record prints more than any marketplace listing here - a ceramic blade, five RPM steps from 5,000 to 7,000, a zoom wheel from 0.8 to 1.8 mm, IPX7 waterproofing and a 200-minute runtime. What it still does not print is the noise level in dB and whether the blade is replaceable, which are the two facts this branch is closed on: a clipper that frightens the dog is the failure mode, and a blade you cannot replace makes a Rs 4,199 tool disposable. Wahl's Indian sites still do not resolve. What would earn the place: a clipper whose own record prints its noise in dB and a replaceable blade.",
      "state": "read",
      "stateDate": "2026-12-29"
     }
@@ -178,7 +155,6 @@
     {
      "slug": "litter",
      "name": "Litter",
-     "gate": "Litter that clumps so the tray lasts, and does not track across the floor.",
      "picks": [
       {
        "images": [
@@ -213,12 +189,8 @@
        "url": "https://huft.com/products/meowsi-odourshield-cat-litter-unscented-5kg",
        "image": "photos/p3/litter-meowsi.jpg",
        "proof": "Rs 499 for the 5 kg pack on Heads Up For Tails' own store, read 29 Dec 2026; the page states natural clay and minerals with honeycomb activated carbon, fast clumping, unscented, 99% dust-free. The store prints no buyer rating or count for it, so the card carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 499.",
-       "what": "Five kilos of unscented clumping clay litter with activated carbon blended in, enough for one cat for about a month of full changes with daily scooping.",
-       "does": "It clumps hard and fast, so the tray is scooped rather than emptied: the clump lifts out whole and the clean litter around it stays dry, which is what makes a bag last. The carbon is the part that matters in a small flat, because it adsorbs the ammonia instead of perfuming over it, and unscented means a cat with a sensitive nose does not refuse the tray.",
-       "beat": "Where it loses: clay is heavy and it tracks, so a mat at the tray mouth is part of the cost, and 99% dust-free still means dust when you pour a fresh bag. A bag of this size is also awkward to store in a small bathroom. Nobody has rated this litter anywhere I can reach, so the case rests on the spec and on HUFT making it themselves rather than on owners. Suits one cat in a flat where the tray sits in a room people use.",
        "checked": "2026-12-29",
        "evidenceNote": "No buyer rating or count: Heads Up For Tails prints none on its own product page, and the marketplace listings for clumping litter churn between sellers, which is why this branch had been held. The lead frame is the maker's pack shot of the 5 kg bag, which is the product itself rather than a composed scene; the claim graphics on the same page were left out.",
-       "why": "The clump lifts out whole, so you scoop the tray instead of emptying it.",
        "distinct": "Natural clay and minerals with honeycomb activated carbon"
       },
       {
@@ -260,11 +232,7 @@
         }
        ],
        "proof": "4.3 from 1,704 ratings at Rs 323 for the 5 kg pack of 2 refills, on the Flipkart listing that carries the price, read 29 Dec 2026; the bentonite, the clumping action, the lavender fragrance and the 5 kg net quantity are the listing's own product highlights, and the absorbency, tight-clump and 99% dust-free claims are printed on the bag itself.",
-       "what": "A clumping bentonite litter with a lavender scent, 5 kg in two refills, at Rs 323 - about Rs 65 a kilo.",
-       "does": "Clumping bentonite is the type that holds a clump together on the scoop, which is what decides whether a tray lasts a fortnight or a week, and this is the cheapest per kilo of the litters with a real sample behind them. The lavender is doing work in a small flat: the reviews that complain about it are the ones that wanted it to cover more smell, not the ones that found it too strong.",
-       "beat": "Scented, so a cat that avoids a perfumed tray will avoid this one - take the unscented Meowsi if that is your cat. The listing's own reviews run back three years, which says the product is established rather than fresh, and one of the visible reviews asks for more quantity at the price, so a 5 kg pack is about a month for one cat. Dust-free is the bag's claim, not a tested figure.",
        "checked": "2026-12-29",
-       "why": "Clumps hold on the scoop, so the tray lasts longer. Lavender takes the edge off.",
        "distinct": "Lavender fragrance"
       }
      ]
@@ -279,7 +247,6 @@
     {
      "slug": "soft-carriers",
      "name": "Soft carriers",
-     "gate": "A carrier the animal fits in, the airline will take, and you can carry with one hand.",
      "picks": [
       {
        "images": [
@@ -310,12 +277,8 @@
        "url": "https://huft.com/products/trixie-capri-2-dog-cat-carrier-21-6-x-14-5-x-13-3-inch-holds-up-to-8-kg",
        "image": "photos/p3/carrier-trixie-capri-2.jpg",
        "proof": "Rs 3,599 read on HUFT's own listing for the Trixie Capri 2 on 29 Dec 2026; the outer size of 21.6 x 14.5 x 13.3 inches, the 8 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 3,599.",
-       "what": "A hard-plastic carrier for a cat or a small dog, 55 cm long and 34 cm tall, rated for animals up to 8 kg, with a metal grid door at the front and a hatch in the top.",
-       "does": "The top hatch is the thing that makes this worth the money over a soft bag. A frightened cat can be lowered in from above rather than pushed through a door it can see through, which is the difference between a two-minute job and a chase round the room. The hard shell also means the carrier does not fold onto the animal when it is squeezed under a seat or into a car footwell, and the 8 kg rating covers a big adult cat or a small beagle.",
-       "beat": "Where it loses: 34 cm of height is taller than the under-seat space on most narrow-body flights, and 55 cm is exactly the length airlines allow for a cabin bag, so this is a car-and-train carrier that may not go in the cabin - check the specific airline's under-seat measurement before you plan on it. It is also 3.4 kg empty, which is weight you carry rather than weight the animal uses. For a cat that travels twice a year, the Savic below is smaller and lighter for less money.",
        "checked": "2026-12-29",
        "evidenceNote": "One of two cards in this branch, both built on the printed outer size and weight limit because those two numbers decide the purchase and the marketplace listings rarely print either. Lead frame is the maker's white-ground product shot from HUFT's own record.",
-       "why": "The top opens, so a frightened cat goes in from above, not through the door.",
        "bar": "2026-12-30",
        "distinct": "21.6 x 14.5 x 13.3 in (55 x 37 x 34 cm)"
       },
@@ -348,12 +311,8 @@
        "url": "https://huft.com/products/savic-trotter-carrier-for-1-pets-light-grey-ash-rose-49x33x30-cm",
        "image": "photos/p3/carrier-savic-trotter-1.jpg",
        "proof": "Rs 2,450 read on HUFT's own listing for the Savic Trotter 1 on 29 Dec 2026; the 49 x 33 x 30 cm size, the 5 kg limit and the hard shell with a grid door are printed on that listing's title and page. No rating is claimed - HUFT's product record carries none. Re-opened on HUFT's own store on 29 Dec 2026: still Rs 2,450.",
-       "what": "A smaller hard carrier, 49 cm long and 30 cm tall, rated to 5 kg, in a two-tone shell with a metal grid door and a top handle.",
-       "does": "30 cm of height is the number that matters here: it is low enough to go under more seats than the Trixie's 34 cm, and 49 cm of length sits inside the cabin-bag allowance rather than exactly at it. For a cat up to about 5 kg that is the whole case - a carrier that is small enough to be allowed in the cabin and rigid enough that the animal is not squashed when it is stowed.",
-       "beat": "Where it loses: 5 kg is a cat or a very small dog and nothing more, and the shell is thin enough that a determined animal can rattle it. There is no top opening, so a reluctant cat goes in through the front door, which is the harder of the two ways. It also has no ventilation on more than one side, so a long summer car journey will be warmer inside than the Trixie's shell.",
        "checked": "2026-12-29",
        "evidenceNote": "The smaller and cheaper of the branch's two carriers, carded on its printed size and limit rather than on any rating. Between the two cards a reader can see the trade the category is actually about: height against cabin allowance, and 5 kg against 8 kg.",
-       "why": "Low enough for an airline seat, light enough to carry one-handed.",
        "distinct": "19 x 13 x 12 in (49 x 33 x 30 cm)"
       }
      ]

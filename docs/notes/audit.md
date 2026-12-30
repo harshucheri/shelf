@@ -1843,3 +1843,3591 @@ Branch standard now written on the branch: a men's formula, D3 rather than D2, B
 **Branch check added to the pre-ship pass:** whose body is this for. Oil-free moisturiser for a dry face and a women's iron formula for a man are the same failure, and neither is caught by reading ingredients.
 
 **Oracura finding, next step identified, 30 Dec 2026.** The card names the OC450 Pro with 450 ml and eight nozzle tips, and that is the right product: oracura.in's own page separates the two models, the LITE shipping two tips and the PRO eight. What is wrong is the link and the numbers: the card points at the LITE page and its Rs 4,499 with 458 reviews are that page's. The PRO is a separate SKU sold as "ORACURA OC450 Dental Smart PRO Countertop, 8 Nozzle Tip, 450ml" on Flipkart and as B01GBBUY2K on Amazon, with a Moglix listing at Rs 4,096. The next pass reads the PRO on a rendered page, takes its own price and its own review count, and either repoints the card or, if the PRO has no crowd, says so on the face of the card as the no-crowd rule requires. Until then the card carries numbers that belong to another model, which is why this stays open and not closed.
+
+## Appendix: the reasoning taken off the shelf, 30 Dec 2026
+
+Harsh, 30 Dec 2026: "don't write reason just list product when it's time". The reason, description, gate and empty-branch text that used to sit on the shelf was moved here rather than deleted, card by card, because it is the record of why a product is there. Nothing below renders anywhere.
+
+### Baby and kids / strollers / best-overall
+- **branch gate** — Suspension on all four wheels, a flat recline, and a fold that works with the canopy and basket on.
+- **rejected: Joie Muze LX stroller** — Rs 14,599 at Mothercare. Certified to the same EN 1888-2:2018+A1:2022 and sprung on all four wheels, but 10.8 kg on Joie's own sheet and a fold 40 cm deep against 24.3 - the two numbers this branch is decided on. Its Indian listing also prints a 15 kg limit where the maker's sheet says 22 kg, and the card cannot say which is right.
+
+**Joie Pact Pro stroller, 6.3 kg, birth to 22 kg**
+- what: A compact stroller with a lie-flat seat that folds one-handed into a shape 24 cm deep.
+- does: Takes a newborn flat and a four-year-old upright, absorbs a footpath on all four wheels, and stands folded in a boot or a hallway.
+- beat: It costs more than the Muze: Rs 26,999 against Rs 14,599, and that is the one number where it loses. On the two that decide a stroller in Delhi it wins plainly. Weight: 6.3 kg against 10.8 kg on Joie's own sheet for the Muze, which is the difference between lifting it into a boot with one hand and using both. Fold: 24.3 cm deep against 40 cm, with the canopy and basket still on. Carry limit: 22 kg, about four years, printed in the manual - where the Muze's Indian listing prints 15 kg against the maker's 22 kg, and nobody says which is right. Suspension: all four wheels, on Joie's own product page for this model. The brake is a single step-on lever on the rear axle; the front wheels swivel and lock for a footpath. Not printed anywhere and so not claimed: the wheel material and whether the tyres are puncture-proof. Spares: no published parts list in India; Joie is sold and serviced here through Mothercare and FirstCry, with a two-year warranty from Joie India, so ask the seller before buying.
+- why: Certified to EN 1888-2, 6.3 kg, and folds 24 cm deep with the canopy on.
+
+### Baby and kids / strollers / lightweight
+- **branch gate** — Small and cheap: light enough to lift into a boot one-handed, and honest about what it leaves out.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here was the LuvLap Sunshine at Rs 4,492, and its own reason said it was the cheap one. A lightweight stroller has to be light and still lie flat for a newborn; what would open this is a maker page printing the weight, the fold size and a flat recline, sold here at a real price. Chicco's Goody XPlus prints the one-touch fold and a 22 kg limit but weighs 9.2 kg, which is not light.
+
+### Baby and kids / car-seats / car-seats-convertible
+- **branch gate** — A seat certified to hold a child in a crash, rear-facing long enough, fitted correctly.
+
+**R for Rabbit Jack N Jill Grand Pro car seat, UN R129 i-Size, 40-150 cm**
+- what: One seat that starts as a rear-facing infant carrier and ends as a belt-positioning booster, certified to UN R129 i-Size, with a five-point harness for the early years.
+- does: It keeps a child rear-facing to 105 cm, which is the whole argument for buying one seat instead of three: rear-facing is the position that protects the neck, and most seats in this price bracket turn forward at 9 kg or 13 kg because that is cheaper to build. R129 also tests side impact, which the older R44 standard did not, and a side hit is the commonest serious crash a child is in.
+- beat: Where it loses: it is a heavy seat that stays in the car rather than moving between them, and at 81 cm tall and 46 cm deep it takes real back-seat space, so a small hatchback with three across is not its home. The cover is removable and washable, but crumbs and spills still get into the harness slots. Nobody publishes a buyer count for it anywhere I can reach, so the case rests on the certification and the rear-facing height rather than on owners. Suits a family keeping one car seat from birth to primary school.
+- why: Keeps a child rear-facing to 105 cm: one seat bought once, not three.
+
+### Baby and kids / car-seats / booster
+- **branch gate** — A seat that puts the adult belt on a child's shoulder, not their neck.
+
+**R for Rabbit Little Jack Pro booster seat, UN R129 i-Size, 125-150 cm**
+- what: A backless booster cushion, 19 cm high, with armrests and green guides that hold the car's own three-point belt in the right place across a child's shoulder and hips.
+- does: It does the one thing a booster is for: it lifts a child so the adult belt crosses the shoulder and the hip bone instead of the neck and the stomach, and the green guides show where the belt goes so it is not left to guesswork. R129 is the standard that tests side impact as well as front, which the old R44 booster never did, and it is height-rated rather than weight-rated, which is the more honest measure of whether a child fits.
+- beat: Where it loses: it has no back and no head support, so a child who still falls asleep in the car slumps sideways with nothing holding them, and there is no side-impact protection above the hip. It also only starts at 125 cm, so it is not the seat for a six-year-old who has outgrown a harness. The maker's own graphic prints a 12 kg weight limit beside a 7 to 12 year age band, which cannot both be right for a height-rated booster, so the card quotes the height band and not the weight. Suits a tall child in the back seat of a car with headrests, for short school runs.
+- why: Lifts a child so the adult belt crosses the shoulder and hip bone, not the neck.
+
+### Baby and kids / cribs-and-cots / wooden-cribs
+- **branch gate** — A cot that meets a safety standard and holds a mattress without gaps.
+- **branch emptyHead** — No maker's cot states a standard
+- **branch empty** — Checked at the makers on 29 Dec 2026. Mee Mee's own store carries one wooden cot - a rocking cot with a mosquito net at Rs 10,999 - and its description promises a rocking motion, wood composites and the net, and states no safety standard, no bar spacing and no mattress size. R for Rabbit's catalogue has no cot in its first 250 products at all. The marketplace cribs are the same house brands as the car seats, with counts in the single digits or none: baybee's 3-in-1 at Rs 8,861 has no count. A cot has to meet a standard - bar spacing, a firm base, no drop side - and no listing here states one. What would earn the place: a wooden cot with a stated standard (IS 11607, EN 716 or ASTM F1169), a mattress that fits without gaps, and a thousand real ratings.
+
+### Baby and kids / diapers / taped
+- **branch gate** — A nappy you can open flat and fasten to the exact waist, for the weeks before the baby rolls.
+
+**Pampers Active Baby taped diapers, size S, 22 pieces**
+- what: Taped diapers in size S, 22 for Rs 399, for the stage when you want the nappy off and the baby cleaned in one motion.
+- does: Tape lets you open the diaper fully and lay the baby on it, then fasten to the exact waist, which is easier on a newborn's cord stump and on the messiest changes. The tabs re-fasten, so a change that goes wrong halfway can be redone without wasting a diaper.
+- beat: At Rs 18 a diaper this is twice the cost per change of the pant packs, and once a baby rolls and kicks, tape becomes a wrestling match - that is when everyone moves to pants. 22 pieces is a small pack, so the per-diaper price is the worst in the size. Suits the first two or three weeks, night changes on a very small baby, and anyone who has been handed taped diapers by a hospital and wants the same thing at home.
+- why: Tape lets you lay the baby on an open diaper and fasten to the exact waist.
+
+### Baby and kids / diapers / pants
+- **branch gate** — A pull-on that holds a night and does not leave the skin red, without leaking by morning.
+
+**Pampers Complete Skin Comfort pant diapers, New Born, 86 pieces**
+- what: An 86-pack of New Born pant diapers at Rs 779, about Rs 9 a diaper, for the first weeks when you change ten a day and want a pull-on that a half-asleep adult can manage.
+- does: Pants beat tape at 3 am: you pull them up rather than line up two tabs on a wriggling baby. The absorbent core holds a night feed without the sheet going, and the aloe lotion on the sheet reduces the redness that comes from constant wiping. The per-diaper price is the number that matters more than the pack price; how many a day a newborn gets through is the household's own sum, not one the maker prints.
+- beat: New Born size is outgrown in weeks - most babies leave it by 4-5 kg - so a large pack can outlast the size, and the 54-piece pack on the same listing costs Rs 16 a diaper if you only want to try them. Premium Care below is softer and dearer; the difference shows on a rash-prone baby, not on every baby. Suits the first month, and anyone who wants the cheapest diaper that is still a good one.
+- why: Pants at 3 am: you pull them up instead of lining up two tabs on a wriggling baby.
+
+**Pampers Premium Care pant diapers, New Born, 70 pieces**
+- what: The softer Pampers line in pants, 70 for Rs 792, about Rs 11.31 a diaper, for a baby whose skin reacts to the cheaper sheet.
+- does: The top sheet is the difference: it is softer against newborn skin and the fit is closer around the legs, which is where leaks start. On a baby who has already gone red with another brand, that is worth the extra Rs 2 a diaper. On a baby with no rash, it is money spent on a problem that has not happened.
+- beat: It costs a quarter more per diaper than the Complete pack above for the same absorbency, and the difference is comfort rather than performance, so most families will not notice it. 70 pieces is also a shorter runway than 86 in the size that gets outgrown fastest. Suits a rash-prone newborn or a second baby after the first one reacted.
+- why: A softer top sheet and a closer leg fit, which is what stops leaks up the back.
+
+### Baby and kids / feeding / bottles
+- **branch gate** — A bottle that feeds a newborn slowly, comes apart to clean, and lasts more than a year.
+
+**LuvLap Natural Flow wide-neck glass feeding bottle, 150 ml**
+- what: A 150 ml glass bottle with a wide neck and a slow-flow silicone teat at Rs 265, for a newborn being bottle-fed or combination-fed.
+- does: Glass is the material that does not hold smell, does not stain and can be boiled without leaching anything, which is why it is the bottle hospitals and cautious parents reach for. The wide neck takes a brush and a scoop of formula without a funnel, and the natural-flow teat is slow enough that a newborn does not gulp air.
+- beat: Glass is heavy and it breaks, so it is not the bottle for a bag or a toddler, and 150 ml is outgrown by about four months. The teat is the consumable - replace it every two to three months, roughly Rs 100 each time - and the bottle itself lasts years if it is not dropped. Suits a newborn at home, combination feeding, and anyone who wants one bottle they can boil rather than replace.
+- why: Glass holds no smell, does not stain, and can be boiled.
+
+**Philips Avent Natural 2.0 feeding bottle, 125 ml, with slow-flow teat**
+- what: A 125 ml BPA-free bottle with Avent's wide breast-shaped teat at Rs 470, for a breastfed baby who has to take a bottle without refusing the breast.
+- does: The teat is the reason this costs twice the glass bottle: it is wide and shaped like a breast, and the milk comes only when the baby sucks, so a breastfed baby does not learn a fast-flow habit and then reject the breast. It is light, does not break, and the wide neck is easy to clean.
+- beat: Plastic scratches and clouds with boiling, so it has a shorter life than glass, and the teats are the expensive part - about Rs 250 for a pair, replaced every two to three months, which over a year costs more than the bottle. 125 ml is a newborn size. Suits combination feeding where the breast is still the main feed, and anyone who needs a bottle that survives a drop.
+- why: A teat wide and shaped like a breast, so a breastfed baby takes it.
+
+### Baby and kids / feeding / breast-pumps
+- **branch gate** — A pump that pulls gently enough to be comfortable and can be set to your own rhythm, not a fixed suck.
+- **branch desc** — A breast pump is the one baby purchase where the numbers decide the price. The two facts that matter are how hard it pulls and how fast it cycles, and almost nobody prints either. Medela prints both in the regulatory filing for the Swing, 0 to 250 mmHg and up to 130 cycles a minute, and has 21 ratings at 4.3 on Flipkart behind it. The Philips Avent SCF323/11 that used to sit here prints a closed expression system but no vacuum and no cycle rate, and no buyer count anywhere, so it came off: an honest note on a product nobody rates is still a recommendation. Neither maker uses the words closed or open on the page, so the card says what the manual shows rather than labelling the system.
+
+**Medela Swing single electric breast pump, 150 ml bottle**
+- what: A single electric breast pump with a motor unit, a 150 ml bottle and a breast shield, at Rs 8,999, with the two numbers that decide how a pump feels printed in the maker regulatory filing.
+- does: The vacuum is how hard it pulls, 0 to 250 mmHg on a dial you set with the plus and minus buttons, and the cycling rate is how fast it repeats, up to 130 a minute. Together they are what a mother actually feels: too little vacuum and nothing comes, too much and it hurts, and a slow cycle feels like a pump that is not trying. Medela builds the two-phase pattern into the motor, starting fast and shallow to trigger a let-down and then slowing once milk flows.
+- beat: Where it loses: it is single, so both sides means two sittings or a hand on the other side, and a double pump halves that time. Twenty-one ratings is a small sample, enough to clear the shelf bar and not enough to call it proven. The maker does not use the words closed or open, so the card will not label it: what the manual shows is tubing, a valve head and a membrane between the milk and the pump. At Rs 8,999 it costs about Rs 1,500 more than the Philips Avent it replaced, and the extra buys the printed numbers rather than a bigger brand.
+- why: A vacuum dial you control, so you start gentle and build.
+
+### Baby and kids / kids-furniture / study-tables
+- **branch gate** — A desk that grows with the child and puts their feet flat on the floor.
+- **branch emptyHead** — Study tables belong in furniture, not here
+- **branch empty** — What sits under this heading is a Rs 400 folding laptop table, rated 3.7 to 4.2, not a desk a child grows into. A study table is furniture: it needs a height that adjusts as the child grows, a top deep enough for books and a chair that puts the feet flat. That is the furniture lane's job on this site, and duplicating it here with laptop tables would put a worse product in front of the same question. What would earn the place is an adjustable-height desk with a real count, carded once, in furniture.
+
+### Bedroom and bedding / bedsheets / cotton-percale
+- **branch gate** — A sheet that breathes in a Delhi summer and survives ten washes without thinning.
+- **rejected: Bombay Dyeing 180 TC cotton king** — 4.1 with 107 ratings: on a small count, and the weave is not stated
+- **rejected: MYTRIDENT 210 TC fitted king** — 4.2 with 150 ratings: short on both rating and count
+
+**Belong White Essential Percale bedsheet set, 200 TC long staple organic cotton, queen/double**
+- what: A white percale bedsheet set from Belong in 200 thread count long staple organic cotton, sold by the maker at Rs 2,449 for a queen or double, with two pillow covers.
+- does: Percale is the weave that sleeps cool: the yarns cross one over one instead of floating, so the cloth is matte, crisp and breathes, which is the opposite of the sheen and warmth of sateen. At 200 TC in long staple cotton it is the sheet for a hot room, and the maker prints the staple length, which is the number most Indian sheet listings leave out. White, one colour, no print.
+- beat: Where it loses: percale creases and stays creased, and 200 TC is a light sheet, so it is a summer sheet rather than a winter one. There is one colour and no print, which is fine for a plain bed and dull for a child's room. At Rs 2,449 for the queen it costs more than a marketplace sheet of the same stated count, and it buys the staple length being named rather than implied. Suits someone who sleeps hot and wants a white sheet they can bleach back, not a decor piece. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.
+- why: Percale crosses one over one, so the cloth stays matte and crisp, not clinging.
+
+### Bedroom and bedding / bedsheets / cotton-sateen
+- **branch gate** — Cotton with a smooth, slight sheen that feels cool rather than slippery, dense enough to last.
+
+**haus & kinder 300 TC cotton sateen bedsheet set, king flat or double fitted, with two pillow covers**
+- what: A 300 thread count cotton sateen bedsheet from haus & kinder, sold by the maker at Rs 3,199 as a set with two pillow covers, in a king flat or a double fitted size.
+- does: It is the one sheet on this page where all three numbers that matter are printed by the seller rather than inferred from a photograph: 100% cotton, a sateen weave, 300 thread count. Sateen floats its yarns over four and under one, which is what gives the sheen and the cool-hand feel, and 300 TC is dense enough to feel smooth without the glassy finish of a 600. The fitted size states a 30 cm pocket, so it will go over a mattress with a topper rather than riding up at the corners.
+- beat: Where it loses: the maker does not name the cotton's staple length, so the one thing that separates a good 300 TC from a marketing 300 TC is the fact this page leaves out. Sateen sleeps warmer than a percale of the same count, which matters in a Delhi June, and the two sizes on offer leave out a queen flat entirely. At Rs 3,199 it costs about three times a marketplace sheet of the same stated count, and it buys a maker who prints the spec and answers the phone. Suits someone replacing a sheet they intend to keep for years, not a guest-room spare. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.
+- why: A sateen weave that feels smooth against skin, in a colour that survives washing.
+
+### Bedroom and bedding / bedsheets / linen
+- **branch gate** — Real flax linen, washed soft, in a weight heavy enough to drape.
+
+**Kinavu Living Deep Indigo linen bedsheet set, king, 100% Euroflax linen, 150 GSM**
+- what: A king bedsheet set in 100% Euroflax linen from Kinavu Living, pre-washed and sold by the maker at Rs 9,499 with two pillow covers.
+- does: Linen is the one bedding fibre that gets better with washing rather than thinner: the fibre is long and brittle in the yarn, so it breaks in at the fold lines and softens where you sleep. At 150 GSM it is a mid-weight cloth, heavy enough to drape over the mattress edge without going limp, and light enough to sleep under in a Delhi summer. The 92 thread count is not a weakness - linen is measured in GSM because its yarn is thick, and a linen sold on a high thread count is usually a cotton blend.
+- beat: Where it loses: Rs 9,499 buys one bed, so a second bedroom is another nine and a half thousand, and there is one colour on the page. Linen creases from the first night and stays creased unless you iron it, which is the trade for the feel. The set is king only, with no double or queen, and the pillow covers are 20 x 30 in, so a standard 18 x 27 pillow will sit loose inside them. Suits someone who has already decided they want linen and would rather buy it once from a maker who prints the GSM than gamble on a marketplace blend. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.
+- why: Linen gets softer with every wash instead of thinner.
+
+### Bedroom and bedding / bedsheets / bamboo-or-modal
+- **branch gate** — The fibre is named as bamboo viscose or modal with its blend %, not "bamboo cotton" with no ratio.
+
+**Hygge Life Bamboo Silk 300 TC bedsheet set, 100% organic bamboo, queen/double**
+- what: A 300 thread count bamboo viscose bedsheet set from Hygge Life in snow white, sold by the maker at Rs 4,999 for a queen or double.
+- does: Bamboo viscose is the softest of the sheet fibres: the yarn is smoother than cotton at the same count, so a 300 TC bamboo feels like a cotton sheet of half again the thread count, and it hangs rather than creases. It also takes dye deeply, which is why the white reads whiter than a cotton white, and it is cool to the touch in a way cotton is not.
+- beat: Where it loses: bamboo viscose is the least durable of the four weaves, because the fibre is short and pills at the friction points - the foot of the bed and the pillow edge - after a year or so of washing, and it loses strength when wet, so a hot machine wash shortens its life. There is one colour here and no print, the set is a sheet with pillow covers rather than a full four-piece, and at Rs 4,999 it costs twice the percale. What no spec sheet settles, and the maker's page cannot tell you either: how the cloth feels after ten washes and whether the colour survives the tenth.
+- why: Softer than cotton at the same count, and it hangs cool.
+
+### Bedroom and bedding / bedsheets / hotel-weight
+- **branch gate** — 100% cotton at 300 thread count or more, crisp and dense, deep enough for a thick mattress.
+
+**Love for White 300 TC luxury hotel fitted sheet, white, queen, fits 17.5 to 25 cm mattresses**
+- what: A white 300 thread count cotton fitted sheet from Love for White, sold by the maker at Rs 2,000 for a queen, elastic all round and cut for a mattress 17.5 to 25 cm thick.
+- does: This is the hotel-sheet specification written down rather than implied: 300 TC in fine cotton, white enough to bleach back, and a stated pocket depth instead of a hope that it fits. Elastic all round rather than at the corners means it stays tucked when you turn over, which is the difference between a fitted sheet and one that creeps up the mattress by morning. At 17.5 to 25 cm it goes over a mattress with a topper, which is where most fitted sheets fail.
+- beat: Where it loses: no pillow covers, so the set costs more than the number suggests once you add a pair, and white shows every mark a dark sheet hides. The cotton is not described by staple length, so the 300 TC is the only quality signal on the page. What no spec sheet settles, and the maker's page cannot tell you either: how the elastic holds after fifty washes and whether the white stays white or turns grey.
+- why: 300 count, white enough to bleach, deep enough pockets to stay tucked.
+
+### Bedroom and bedding / pillows / pillows-memory-foam
+- **branch gate** — Foam whose fill and loft are printed, with a washable cover and a core that does not trap heat.
+
+**SleepyCat SoftTouch Memory Foam Pillow, regular 22 x 14 x 4 in**
+- what: One medium-firm memory foam pillow, 4 to 5 inches high, with a zip-off bamboo fabric cover.
+- does: It keeps your neck level all night instead of sinking by morning, which is what side sleepers need to stop waking up stiff.
+- beat: The core is perforated so heat escapes instead of building up under your head, and the cover unzips for washing. Know that the loft is fixed, so back sleepers who want a flat pillow should look at SleepyCat's Slim instead.
+- why: Holds the neck level all night instead of sinking by morning.
+
+**SleepyCat CoolTEC Memory Foam Pillow, Standard 25 x 16 in**
+- what: One standard-size memory foam pillow, 25 by 16 inches and 4 inches high, under a knitted cover made to pull heat off the surface.
+- does: It holds a level neck like any memory foam pillow, with a cover that SleepyCat rates 4 degrees cooler than its plain knit, which is the part that matters in a Delhi summer without air conditioning on all night.
+- beat: The foam is perforated and the cover wicks, so the pillow does not turn into a warm patch by 3 am. The 4 inch loft suits side sleepers; back sleepers who want it lower want the same maker's Slim.
+- why: The same level neck with a cover that stays cooler, for anyone who wakes up with a hot head.
+
+### Bedroom and bedding / pillows / fibre-and-everyday
+- **branch gate** — A fibre pillow with a loft you can set, a cover you can wash, and a price that makes replacing it easy.
+- **rejected: Love for White Supersoft microfiber pillow, standard 45 x 67.5 cm, pair (Rs 1,980)** — The loft is the product and it is not printed in centimetres; the maker describes it as low, which is not a figure a buyer can check.
+
+**Wakefit Sleeping Pillow, height adjustable, set of 2, 27 x 16 in, with 300 g of spare filling**
+- what: A pair of hollow-fibre pillows you set yourself: 300 g of spare fibre ships with them, so you add or take out filling until the loft suits your sleeping position, and the zipped cover comes off to wash.
+- does: This is the answer to the pillow problem the rest of the branch describes. Loft is the number that decides whether a pillow suits a side, back or stomach sleeper, and almost nobody prints it; here you do not need them to, because the height is yours to set. Fibre also washes and does not trap heat the way solid memory foam does through a Delhi summer.
+- beat: Where it loses: hollow fibre packs down, so expect to top it up and eventually replace it, where latex and foam hold their shape for years. It gives no cervical support, so a bad neck still wants the contour branch. And the maker prints no wash temperature, only the zip.
+- why: Loft decides the fit, so you add or take out fill until the neck sits straight.
+
+### Bedroom and bedding / pillows / pillows-latex
+- **branch gate** — Natural latex that springs back instead of packing down, with the loft printed.
+- **branch emptyHead** — Nothing cleared the bar
+- **branch empty** — The card that stood here was Organic Sleep's natural latex pincore pillow, and it came down on 30 Dec 2026: the Flipkart listing shows 3.9 from 26 ratings. The maker's side was never the problem - the page carries eco-INSTITUT certification plus ISO 9001, BIS-ISI and TUV Rheinland - but a pillow the buyers score 3.9 is not the best in its branch whatever its certificates say. What would open it: a latex pillow that clears 4.0 on real volume and still names its latex certification.
+
+### Bedroom and bedding / pillows / down-and-feather
+- **branch gate** — Down or feather, with the blend and the loft stated and a cotton casing that keeps it in.
+
+**Love for White White duck down and feather pillow, 30% down and 70% feather, standard, pair**
+- what: A pair of standard pillows from Love for White filled with 30% white duck down and 70% white duck feather, in a 100% cotton casing, at Rs 5,380 for two.
+- does: A down and feather blend is the pillow that can be shaped: the feather gives it body and the down gives it softness, so you can punch it back into the height you want each night, which no foam or fibre pillow does. The 30/70 split is a medium pillow - more down would be softer and need more fluffing, more feather would be firmer and noisier. Cotton casing rather than a synthetic shell means it breathes.
+- beat: Where it loses: the maker does not print a fill power, which is the one number that tells you how good the down is, so this is a blend bought on trust rather than on specification. It cannot be washed - sun and spot clean only - which rules it out for an allergic sleeper or a dusty room, and feather quills can work through a casing over years. At Rs 5,380 for the pair it costs more than three fibre pillows. Suits someone who likes a pillow they can shape, in a dry room with a washable protector over it.
+- why: Feather gives it body, down gives it softness: fold it to read, flatten it to sleep.
+
+### Bedroom and bedding / pillows / cervical-contour
+- **branch gate** — Support at the base of the skull, with the height of each side printed.
+
+**Organic Sleep 100% natural latex cervical contour pillow, 3 in and 4 in sides**
+- what: A moulded natural latex contour pillow from Organic Sleep with two heights in one pillow, a 3 inch side for side sleeping and a 4 inch side for the back, at Rs 2,349.
+- does: A contour pillow works by filling the gap between the head and the mattress, so the neck is supported along its length rather than bent. The two heights are the useful part: turn it one way for a side sleeper who needs the shoulder gap filled, the other for a back sleeper who needs less. Latex holds that shape instead of packing down at the dip the way fibre does, which is what makes a contour pillow stop working after a few months.
+- beat: Where it loses: a contour shape only suits a back or side sleeper - a stomach sleeper will find the ridge in the wrong place - and it takes a week to get used to if you have slept flat all your life. Latex is heavy and it is not washable; only the cover is. The maker does not state the latex density. Suits someone who wakes with a stiff neck from a pillow that has flattened, not someone shopping for a softer pillow.
+- why: Fills the gap between head and mattress, so the neck is supported along its length.
+
+**The Sleep Company Smart Ortho Cervical Pillow, 24 x 16 x 5 in, one pillow**
+- what: A contoured cervical pillow, 24 by 16 inches and 5 inches at the high edge, built from a gel grid bonded over responsive foam under a washable cotton cover.
+- does: It holds the neck's own curve at the height it needs while the head sits in the dip, which is the shape that stops a side or back sleeper from waking with a stiff neck. The grid flexes under the shoulder and stays firm under the neck, so it does not push the head up the way a single slab of foam does.
+- beat: The grid is the reason to pay: it is open enough to breathe, so the pillow does not store heat, and it gives under pressure points instead of resisting them. The cost is that a grid feels different from foam for the first week, and it needs the cover on because the grid itself is not comfortable against skin. Suits a back or side sleeper with neck pain rather than someone who wants a soft pillow.
+- why: Holds the neck's own curve while the head sits in the dip.
+
+### Bedroom and bedding / cushions / lumbar-and-back
+- **branch gate** — A cushion shaped for the lower back, with the foam described and a cover that comes off.
+
+**SleepyCat Lumbar seat cushion, memory foam, 15.5 x 8 x 5 in, washable cover**
+- what: A contoured lumbar cushion in memory foam from SleepyCat, 15.5 by 8 by 5 inches, with a removable washable cover, at Rs 999.
+- does: It fills the gap between the lower back and the chair, which is what makes an upright sit comfortable rather than an act of will. The contour is shaped rather than flat, so it presses into the lumbar curve instead of pushing the whole back forward, and the dual-layer cover comes off to wash, which matters for something that lives against your shirt.
+- beat: Where it loses: the maker does not state the foam density and there is no strap, so it slides on a smooth chair and has to be repositioned. Memory foam also runs warm against the back. Suits a desk chair or a car seat with a straight back; it will do nothing for a soft armchair that already swallows you.
+- why: Fills the gap between the lower back and the chair, so sitting upright stops being effort.
+
+### Bedroom and bedding / cushions / neck-and-travel
+- **branch gate** — The shape is given with dimensions, and the cover is removable and washable.
+- **branch emptyHead** — Waiting on a stated size
+- **branch empty** — Every travel neck pillow sold by a maker in India is sold on adjectives rather than measurements. Sleepsia's memory foam pillow at Rs 899 states a removable velvet cover and a moulded shape, and then no dimensions at all, which is the one fact a buyer needs to know whether it fits in a bag; the marketplace versions are the same. SleepyCat's own product record for its Travel Neck Pillow, read straight off the store's JSON on 29 Dec, carries 1,716 characters of copy and not one measurement in it - the same absence at the maker's own page rather than only on the marketplace. What would fill the branch: a travel pillow that prints its size and its weight, with a cover that comes off to wash.
+
+### Bedroom and bedding / cushions / reading-wedge
+- **branch gate** — A wedge that holds its angle on a bed, with foam dense enough not to bottom out.
+
+**FOVERA Bed Wedge Pillow, 18 x 17.5 x 11 inch**
+- what: A bed wedge 18 inches wide, 17.5 deep and 11 high: a one-inch memory-foam layer over a high-resilience foam core, in a 250 GSM velvet cover that zips off for the machine.
+- does: It holds your torso at an angle, which is what keeps stomach acid down at night and what props you up to read or work on a laptop without six pillows behind your back. The inch of memory foam is there so the firm core does not feel like a block, and the core is what stops the wedge folding under a shoulder.
+- beat: FOVERA gives two years on the foam, which is unusual on a pillow and the number to hold them to if the wedge goes flat. The velvet cover is the part that will look tired first, and it washes. At 1,649 it costs about what a decent pillow costs and does a job a pillow cannot; check the 18-inch width against your bed, because that is one person, not two.
+- why: Holds the torso at an angle, keeping stomach acid down and you propped to read.
+
+### Bedroom and bedding / cushions / seat-and-chair
+- **branch gate** — A cushion that takes pressure off a tailbone or a hip, with foam that does not flatten in a month.
+
+**Sleepsia Coccyx orthopedic seat cushion, cooling gel memory foam, U-shape, 46.5 x 40.6 x 11.4 cm**
+- what: A U-shaped coccyx seat cushion in cooling gel memory foam from Sleepsia, 46.5 by 40.6 cm and 11.4 cm thick, at Rs 1,399.
+- does: The cut-out is the whole point: it takes the pressure off the tailbone and the base of the spine, which is what hurts after two hours on a hard office chair. The gel layer is there to stop the foam getting hot under you, which is the usual complaint about a plain memory foam cushion, and the cover comes off to wash.
+- beat: Where it loses: the maker does not print the foam density, so how long it holds its shape is unknown, and a cheap memory foam cushion flattens within months. It raises you about 11 cm off the seat, which drops your desk height and can leave you reaching for the keyboard unless the chair adjusts. Suits a long day on a hard chair, or a car seat, not a soft sofa where the cut-out does nothing.
+- why: The cut-out takes the pressure off the tailbone after a long drive or a desk day.
+
+### Bedroom and bedding / mattresses / mattresses-memory-foam
+- **branch gate** — Foam that takes the shape of your hips and shoulders over a base firm enough not to sink through.
+- **branch desc** — No maker in this branch prints a density for every foam layer. Wakefit prints one number, 72 kg/m3 for the base foam of its orthopaedic mattress, in its own durability guide; SleepyCat prints the thickness of each layer and no density at all. Both cards carry a density row that says which figure is printed and which is missing, because density is what decides how long the foam holds its shape, and a number guessed here would be worse than the gap. Both also carry the warranty in full, since a ten-year warranty in this market means one year of replacement and a pro-rated refund after it.
+- **rejected: SleepyCat Ultima memory foam** — 4.9 with 2,578 ratings, but Rs 13,299: the cooler 7-zone foam costs Rs 6,750 more
+
+**SleepyCat Original Mattress**
+- what: A medium-firm foam mattress: open-cell memory foam over a transition layer on a high-density foam base.
+- does: It holds your hips and shoulders up instead of letting them sink, and SleepyCat says which thickness for your weight: 6 inch under 60 kg, 8 inch for 60 to 80 kg, 10 inch above that.
+- beat: The thickness is graded to your weight, and the top layer is open-cell memory foam that keeps its support instead of packing down; one owner has slept on hers for eight years with the top still even. Know that she named the top stitching as the weak point, and the anti-skid base wears if the mattress goes straight on the floor. The density is the gap: SleepyCat prints a layer stack and no number, so the card cannot say how long the base holds, only that the maker calls it super high density and backs the foam for ten years, one year of it with replacement.
+- why: Holds the hips and shoulders up instead of letting them sink, in a thickness by weight.
+
+**Wakefit ShapeSense Ortho Classic Mattress, 5 inch king**
+- what: A 5-inch king memory-foam mattress: a layer of Wakefit's memory foam over a grooved seven-zone pressure layer, on a firm support-foam base, in a removable knitted cover.
+- does: The memory foam takes the shape of your hips and shoulders while the zoned layer under it pushes back harder where you are heavy and softer at the neck and legs, which is the whole argument for an orthopaedic mattress. The grooves run the length of that layer so air moves through the foam instead of the mattress holding heat, and the cover unzips for washing, which most mattresses at this price skip.
+- beat: Ten years on the warranty and a 100-night trial, both Wakefit own terms rather than a retailer, and the card says where each one stops: the trial is a wakefit.co offer, and the ten years is one year of replacement followed by a pro-rated refund. The honest limit of a 5-inch build is that it is a mattress for one
+- why: Takes the shape of hips and shoulders, over a firmer layer where you carry weight.
+
+### Bedroom and bedding / mattresses / mattresses-latex
+- **branch gate** — Real latex: it springs back, it sleeps cool, and the maker lets you send it back if it is wrong.
+- **branch desc** — Latex pushes back instead of letting you sink, which is why it suits a hot room and a back that needs holding rather than moulding. Neither card here prints a density: SleepyCat prints the layer stack and no number, Wakefit prints neither. The sharp difference between them is the trial. SleepyCat excludes marketplace orders from its 100 nights in its own fine print, so the card that sits on Flipkart has no trial at all, and the card says so instead of repeating the maker headline.
+
+**SleepyCat Hybrid Latex Mattress, queen 72 x 60 in, 6 inch**
+- what: A firm 6-inch queen mattress, 75 by 60 inches, with a perforated natural latex layer over memory foam and a five-zone support base.
+- does: The latex pushes back, so you turn over and get up easily instead of wallowing, and it sleeps cooler than foam alone. The perforations run through the latex so air moves rather than sitting under you. What you do not get is the 100 nights the maker advertises, because that trial does not apply to a marketplace order, so buying here means committing without the option to send it back.
+- beat: Where it loses: the latex is a 1 inch layer on top, not a latex block, so a buyer who wants solid latex is looking at the Ultima card and a different price. And the 4.77 is the maker's own store score; the Flipkart buyers who left 6,181 ratings averaged 4.2, which is the same mattress seen by a much larger and less happy group.
+- why: Latex pushes back, so turning over is easy instead of wallowing, and it sleeps cooler.
+
+**SleepyCat Ultima Natural Latex Mattress, queen 72 x 60 in, 8 inch**
+- what: A latex-topped mattress: 1.5 inches of GOLS-certified natural latex over a foam core, 8 inches deep, with a washable CoolTEC cover, a 100-night trial buying direct and a 10-year warranty.
+- does: Latex is the material that answers the thing foam cannot: it springs back instead of packing down, it sleeps cooler than memory foam, and it holds its shape for years. The 7-zone foam underneath gives the pressure relief, so this is a latex hybrid rather than a solid latex block - which is worth knowing, because the natural latex is the top inch and a half and the rest is foam.
+- beat: Where it loses: 4.18 from 131 reviews is under the door, the thinnest sample of any mattress in this group, and the price is two and a half times the Wakefit foam card. The latex layer is 1.5 inches, so a buyer wanting a solid latex mattress is looking at a different product and a different price. It does not lead the branch for a printed reason: SleepyCat's Hybrid Latex reads 4.77 from 3,076 reviews on the same store with the same trial, at Rs 16,899 for the queen against this card's Rs 30,999, so this is the latex alternative rather than the pick.
+- why: Natural latex springs back instead of packing down, so year five is month one.
+
+**Wakefit EcoLatex Classic Mattress, 6 inch queen**
+- what: A 6-inch queen latex mattress: a high-density natural latex layer over a support base, in a knitted cover.
+- does: Latex pushes back instead of letting you sink into it the way memory foam does, so you sleep on it rather than in it, and it does not hold your body heat. The trade is a firmer feel under a hip or a shoulder than foam gives, and that is the point of it in a hot room.
+- beat: Ten-year manufacturer warranty and the 100-night trial, both Wakefit own, with the same two limits the foam cards carry: the trial is written for purchases on wakefit.co, and the ten years is one year of replacement and a pro-rated refund after that. Latex costs more to make than foam, which is why this sits above the foam cards; Wakefit prices its thicker EcoLatex sizes around 17,846 on its own site, so the marketplace price is not a premium over the maker.
+- why: You sleep on latex rather than in it, and it stays cooler than foam.
+
+### Bedroom and bedding / mattresses / pocket-spring
+- **branch gate** — Two people on one bed without one rolling into the other, under a top layer soft enough to sleep on.
+- **branch desc** — Pocket springs are the one construction where the number that matters is the coil count and the wire gauge, and neither maker here prints either. The Sleep Company prints every layer thickness and the steel it uses; Wakefit prints the spring type and nothing more. Both cards say which numbers are missing. Read the warranty rows before the price: Wakefit covers the foam and names no spring, and The Sleep Company pays out on a credit schedule that is capped below the purchase price.
+
+**Wakefit Elevate pocket spring mattress with memory foam, 8 inch, queen**
+- what: An eight-inch queen mattress with individually wrapped pocket springs under memory foam, at Rs 18,502, for two people of different weights on one bed.
+- does: Pocket springs are the reason this costs more than foam: each spring moves on its own, so the heavier sleeper does not roll the lighter one out of the dip, and the edge holds when you sit on it to put socks on. The memory foam layer on top takes the pressure off a shoulder or a hip, and eight inches is deep enough that a 90 kg person does not feel the base through it.
+- beat: It is heavy and it cannot be folded, so getting it up a staircase is a two-person job and it will not go round a tight turn. Memory foam on top sleeps warmer than a plain spring mattress, which matters in a Delhi June. At Rs 18,502 it costs about Rs 4,000 more than a good orthopaedic foam mattress, and the money buys motion isolation rather than firmness. Know what the warranty covers: the foam, not the springs, and no coil count or gauge is printed to judge the part that does the work.
+- why: Each spring moves on its own, so the heavier sleeper does not roll the lighter one out of bed.
+
+**The Sleep Company Smart Ortho Hybrid pocket spring mattress, 8 in, single 72 x 36 in**
+- what: A hybrid mattress from The Sleep Company that puts four inches of pocketed steel coils under an inch of its SmartGRID and two inches of orthopaedic foam, sold at Rs 23,290 for a single at eight inches thick.
+- does: Pocketed coils are the answer to two people on one bed: each spring sits in its own pocket and compresses on its own, so one person turning over does not lift the other. The SmartGRID layer above them spreads pressure across the contact points, which is what stops the shoulder or the hip taking the load, and the foam layers are stacked in the order the diagram prints, comfort over support over the coils.
+- beat: Where it loses: it is the most expensive mattress in this group at Rs 23,290 for a single, and a hybrid with this much foam on top will still sleep warmer than a plain latex one. The maker publishes no coil count and no wire gauge, the two numbers that would tell you how dense and how strong the spring layer is, and no foam density for the layers above it. The warranty pays on a credit schedule that caps at 90 per cent, so the tenth year is not the price back. Suits a couple who wake each other up, or a back that aches on plain foam; a single sleeper on a budget is paying for springs they do not need.
+- why: Each coil compresses only where the weight is, so two people stop disturbing each other.
+
+### Bedroom and bedding / mattresses / orthopaedic-firm
+- **branch gate** — Firm enough to keep the spine straight, thin enough to sit on the frame you already own.
+- **branch desc** — Firm is the easy part to claim and the hard part to check, so these cards lean on what the makers print: the layer stack, the warranty policy and its exclusions. Duroflex and SleepyCat both sell a medium-firm foam mattress at a similar price and their warranties are not similar at all. Duroflex runs one to ten years by product and excludes dips under an inch; SleepyCat covers sagging over an inch and gives a pro-rated credit after the first year. Neither prints a foam density.
+
+**SleepyCat Original Ortho mattress, AirGen memory foam, medium firm, 5 inch, queen**
+- what: A five-inch medium-firm foam mattress at Rs 13,999, for a back that needs the mattress to hold its shape rather than the body to sink into it.
+- does: The firmness is the point: medium firm is the setting that keeps the spine straight for most sleepers, and the high-resilience base stops the memory foam layer from bottoming out after a year. Five inches is thin enough that it sits on an existing bed frame without a new base, and the cover comes off to wash.
+- beat: Five inches is the compromise: a heavy sleeper will feel the frame through it and it will not last the decade a deeper mattress does. It is foam, so it sleeps warmer and it does not isolate movement the way pocket springs do, and two people on it will feel each other turn. At Rs 13,999 it is Rs 4,500 less than the pocket spring, and the saving is exactly the springs. Know that the trial does not reach this listing, so the warranty is the only protection, and the maker prints no density to say how long the foam holds.
+- why: Medium firm keeps the spine straight, with a top layer soft enough not to press a shoulder.
+
+**Duroflex Back Magic Pro Plus orthopedic mattress, medium firm, single 72 x 30 in, 6 in**
+- what: An orthopedic mattress from Duroflex built up in foam layers, rated medium firm by the maker, sold at Rs 13,166 for a 72 by 30 inch single at 6 inches thick.
+- does: The layering is the argument: a five-zone dual density layer over high density bonded foam, with an HR foam layer under the quilting, which is a construction that holds its shape in the middle where a cheap foam mattress sags first. Medium firm is the rating most back-pain buyers are actually looking for, firm enough to stop you sinking at the hip, soft enough not to leave a shoulder aching. The 15 year warranty is the maker's own statement about how long the foam is expected to last.
+- beat: The layering is the argument: a five-zone dual density layer over high density bonded foam, with an HR foam layer under the quilting, which is a construction that holds its shape in the middle where a cheap foam mattress sags first. Medium firm is the rating most back-pain buyers are actually looking for. The warranty needs reading twice: the page says fifteen years and the policy runs one to ten, covers the core sagging only, and excludes a dip under an inch, which is the sag most owners actually notice.
+- why: Five zones of support, firmer where the back needs it.
+
+### Bedroom and bedding / mattress-toppers / mattress-toppers-memory-foam
+- **branch gate** — Softens a mattress that is too firm, in a thickness that does the job without raising the bed.
+- **branch desc** — A topper is the cheap way to change a bed you already own, so the card has to say what it adds and how long it lasts. The one card here prints its thickness and no density, which is the usual gap: foam toppers are sold on feel and almost never on the number that decides whether the foam packs down in two years. The warranty is one year, and it is the maker policy rather than the listing badge that says what that covers.
+
+**Duroflex Memory Foam Topper, 2 inch queen**
+- what: A 2-inch memory-foam topper in a knitted cover: an adaptive memory-foam layer over support foam, with an anti-skid base fabric and corner straps that hold it round the mattress.
+- does: It softens a mattress that is too firm without replacing it, which is the only job a topper has. The anti-skid base and the straps are the part that matters night after night, because a topper that slides is worse than none. It will not rescue a mattress that has sagged or a spring that has gone; nothing laid on top will.
+- beat: Duroflex sells the queen on its own site at the same 6,749, so the marketplace price is not a markup. The warranty is one year and conditional, which is short and tells you what Duroflex expects of a foam topper life: the foam is the part that packs down, and the policy sections for accessories exclude softening and settling of thickness from cover. No density is printed for the foam, so the card cannot say how long the two inches hold, only that the maker backs them for a year.
+- why: Softens a mattress that is too firm, and the anti-skid base keeps it in place.
+
+### Bedroom and bedding / mattress-toppers / mattress-toppers-latex
+- **branch gate** — A latex topper that gives pressure back instead of swallowing it, from a maker who names the latex.
+- **branch desc** — Latex is the topper that does not pack down, which is why it costs more than the mattress it saves. The card prints the thickness the maker prints, 1.5 inches, and says plainly that no density is published for the latex. The trial is the fact worth reading twice: SleepyCat runs 100 nights on its mattresses and 7 days on this topper, and its mattress returns policy says in terms that it does not apply to bedding.
+
+**SleepyCat Natural latex mattress topper, GOLS-certified organic latex, queen**
+- what: A natural latex mattress topper from SleepyCat in GOLS-certified organic latex with a removable washable cover, Rs 10,624 for a queen.
+- does: A topper is the cheap answer to a mattress that is too firm, and latex is the right material for it: it gives back pressure instead of swallowing it, so it softens the surface without the sinking feeling a memory foam layer gives. The GOLS certification is the useful part of the claim, because it is a third-party organic standard rather than a word the maker chose for itself, and the cover zips off, which is what keeps a topper from becoming a dust trap.
+- beat: Where it loses: at Rs 10,624 for a queen it costs a third of a new mattress, so it only makes sense on a mattress that is firm rather than worn out. Latex is heavy, and the page prints no density, so the card can name the certification and the thickness and not the number that decides how the latex ages. The trial is 7 days, not the 100 nights the maker advertises on mattresses, and its mattress returns page says in terms that the policy does not apply to bedding.
+- why: Latex gives the pressure back instead of swallowing it, so firm becomes comfortable.
+
+### Bedroom and bedding / mattress-toppers / fibre-and-quilted
+- **branch gate** — A washable fibre layer for warmth and a softer surface, in a thickness that stays where you put it.
+- **branch desc** — A fibre topper is warmth and a softer surface, not support, and the card says so. The maker prints the filling, the stitching that keeps it even, the thickness and the fit; it prints no warranty and no trial for this product, which is the opposite of what the same maker prints on its mattresses.
+
+**SleepyCat Microfiber mattress topper, virgin microfiber fill, queen**
+- what: A microfiber-filled mattress topper from SleepyCat with a removable zipper cover and elastic straps, Rs 5,899 for a queen.
+- does: This is the warmth-and-softness topper rather than the support one: a fibre fill adds a plush layer over a hard mattress, which is what you want in winter or in a guest room where the bed is only slept in occasionally. The straps and the stated 10 inch fit mean it stays on a deep mattress, and the zipper cover means the part that touches you can be washed, which a sewn-shut fibre topper cannot.
+- beat: Where it loses: fibre compacts. A microfiber topper will feel thinner at the hip and shoulder after a year of nightly use, and no amount of shaking brings it fully back, which is why it costs half the latex one. It also sleeps warmer than latex. The maker prints no warranty and no trial for this topper, against a year and seven days on its latex one, which is the clearest statement of how long it expects the filling to last. Suits a guest bed or a cold room rather than a bed slept in nightly.
+- why: Adds a plush layer over a hard mattress: softness, not support.
+
+### Bedroom and bedding / duvet-covers-and-quilts / duvet-covers
+- **branch gate** — 100% cotton in a weave that breathes, cut to the mattress size.
+- **branch emptyHead** — Held on a sample: Love for White 300 TC duvet cover
+- **branch empty** — The only duvet cover that cleared the price and spec read - 300 TC fine cotton, Rs 3,390 for the queen, Rs 2,590 single and Rs 3,790 king on the maker's own page - stands on 5.0 from three reviews. Three reviews cannot carry a card: they show nobody has complained, not that the cover is good. Held on 29 Dec 2026 by the parent's ruling; it comes back when a real sample exists, on that store or on a listing for the same cover.
+
+### Bedroom and bedding / duvet-covers-and-quilts / quilts-and-comforters
+- **branch gate** — A fill weight that suits Indian winters, in a breathable cover, warm without being heavy.
+
+**haus & kinder Comfy Flip reversible comforter, 220 GSM, single or double**
+- what: A reversible polyester comforter from haus & kinder at 220 GSM, in two tones so either face can be the top, sold at Rs 1,499 in a single or a double.
+- does: 220 GSM is the number that decides the season: it is a light comforter, which is what an Indian winter and an air-conditioned room actually need, and it is warm enough to replace a blanket without the weight of a quilt. The quilting holds the fill in place through a machine wash, and the two-tone reversible face means one purchase covers two room schemes.
+- beat: Where it loses: polyester does not breathe the way cotton or a cotton-filled quilt does, so a hot sleeper will wake up damp under it even at 220 GSM, and it will not last the decade a cotton-filled quilt does. There is no fill power or fill material beyond the word polyester, and the sizing is single or double only. Suits a guest room, an AC bedroom or a first comforter bought on a budget, not a cold-climate sleeper.
+- why: Light enough for an Indian winter or an air-conditioned room, and reversible.
+
+### Bedroom and bedding / duvet-covers-and-quilts / blankets
+- **branch gate** — A fibre and weight that warm you without weight, in a size that covers the bed.
+
+**BSB HOME Sherpa Blanket for Heavy Winter, double bed**
+- what: A double-bed sherpa blanket: a 240 GSM soft fleece face over a 260 GSM plush sherpa pile, bound at the edges, in a dark blue print.
+- does: Sherpa is the warm one. The pile traps air, so it holds heat without the weight of a quilt, which is what an Indian winter actually calls for: a heavy comforter is too much by two in the morning and a cotton blanket is not enough at four. The two faces do different jobs, fleece against the sheet and pile against the room.
+- beat: At 1,604 for a double it costs a fraction of a quilt and it will not need a dry cleaner. What it is not is a cotton blanket: polyester pile holds heat and does not breathe like cotton, and it will pill where cotton does not. BSB sells it as a heavy-winter blanket and that is the winter it is for, not a Delhi January in a room with no heater.
+- why: The pile traps air, so it holds heat without a quilt's weight.
+
+### Bedroom and bedding / curtains / curtains-blackout
+- **branch gate** — Light blocked at the fabric, not by a lining that peels after a wash.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence.
+- **rejected: COMFY HOME Silk Blackout Window Curtain, 5 ft, pack of 2 (Rs 695)** — Blackout is the claim and neither a blackout percentage nor a fabric GSM is printed, so the branch would be promising a property the card cannot evidence.
+
+### Bedroom and bedding / bath-linen / bath-towels
+- **branch gate** — A bath towel with its weight in GSM and its size printed, in cotton, that dries between uses.
+- **branch desc** — The everyday bath towel, chosen by weight and size.
+
+**Spaces Exotica bath towel, 575 GSM, 75 x 150 cm**
+- what: A 575 GSM cotton bath towel, 75 x 150 cm, in white with a ribbed dobby band, at Rs 1,549.
+- does: 575 GSM is a heavy towel: it holds enough water to dry you in one pass instead of two, and it is the weight hotels use. The zero-twist construction the record names is what makes a heavy towel feel soft rather than scratchy, and 75 x 150 cm wraps an adult without leaving a gap.
+- beat: It takes longer to dry than a 450 GSM towel and wants a rail with air round it, which matters in a bathroom with no window. No owner count anywhere, so nothing here rests on other buyers.
+- why: Heavy enough to dry you in one pass, and it still dries overnight on a rail.
+
+**Spaces Opulent bath towel, 550 GSM, 75 x 150 cm**
+- what: A 550 GSM cotton bath towel, 75 x 150 cm, in dark blue, at Rs 1,249.
+- does: The same weight class as the towel above at Rs 300 less: 550 GSM dries a body in one pass and still dries overnight on a rail, which is the practical middle of this ladder.
+- beat: It is 25 GSM lighter than the Exotica, which nobody will feel, and the colour is a solid dark blue rather than a white that shows every mark - some will want the white. No owner count claimed.
+- why: Dries a body in one pass and dries itself overnight, at a lighter weight than the Exotica.
+
+**Spaces Swift Dry bath towel, 450 GSM, 75 x 150 cm**
+- what: A 450 GSM cotton bath towel, 75 x 150 cm, in a golden yellow, at Rs 1,049.
+- does: 450 GSM is the weight to buy for a bathroom that stays damp: it dries in a few hours on a rail, so it does not go sour between washes, and it is the weight most Indian bathrooms actually suit.
+- beat: It holds less water than the two above, so it takes two passes on wet hair, and it will wear thinner sooner because there is less cotton in it. No owner count claimed.
+- why: Dries in a few hours on a rail, so it does not go sour between washes.
+
+### Cleaning and laundry / vacuum-and-mops / robot
+- **branch gate** — Suction and run time that suit an Indian flat, with a filter you can clean.
+
+**Dreame D10 Plus Gen 2, robot vacuum and mop with a self-emptying dock**
+- what: A robot vacuum that also mops, with a base it empties itself into, so the dust you have to touch is a bag you change about once a quarter rather than a bin you tip every day.
+- does: It runs a mapped route over hard floors, docks itself, and pushes what it collects into a 4 litre bag in the base, while a pad on a small water tank wipes the same pass. The maker claims 6,000 Pa of suction and up to 285 minutes of running, and it is sold direct by Dreame in India at Rs 22,999.
+- beat: What it wins on is the dock at this money: self-emptying is usually a feature of machines that cost twice as much, and the independent test agrees it is the cheapest way into one that also cleans hard floors well. Tom's Guide tested it and came away with a split verdict: excellent on hard floors, and it falters on carpet, where it called the suction low, with mopping that is basic and a water tank you refill by hand because the base only empties dust. What it is not good for: a home with wall-to-wall carpet, a heavy-shedding pet, or anyone who wants the mop to scrub rather than wipe.
+- why: Runs a mapped route and empties itself into the base: you touch it monthly.
+
+### Cleaning and laundry / vacuum-and-mops / cordless-stick
+- **branch gate** — Enough suction for daily crumbs and hair, with a run time that covers one floor.
+
+**Dyson V8 Absolute Cordless Vacuum Cleaner**
+- what: Dyson's cordless stick with the Absolute tool kit: a soft roller head for tile and marble, a direct-drive head for carpet, a crevice tool and a dusting brush, on a 0.54 litre bin. It is for a flat with hard floors and a rug or two, where the daily job is dust, crumbs and hair rather than deep carpet work.
+- does: It is the machine that made cordless vacuuming normal: 115 air watts, a bin you empty with a trigger instead of a bag, and a filter you wash under the tap. The soft roller head is the part that earns the price on Indian floors, because it lifts fine dust off tile without throwing it back, and the body lifts off the wand to become a handheld for the sofa and the car. Dyson's service is the other half of what you pay for - two years including accidental damage, and a repair network that collects from your door.
+- beat: It loses on price by a distance: Rs 29,899 against Rs 14,568 for the AGARO below, for the same daily job. The 40 minutes is on the lowest setting and closer to seven on max, the bin needs emptying twice in a big flat, and the battery is a service part rather than something you swap mid-clean. Take it if the floors are mostly hard and you want the lightest tool with the best service behind it; take the AGARO if you want crumbs and hair gone for half the money. Cost to own is the machine plus a filter every year or two.
+- why: The soft roller lifts dust off tile instead of flicking it about. 25 minutes a charge.
+
+**AGARO Supreme Cordless Stick Vacuum Cleaner, 400 W**
+- what: AGARO's cordless stick: a 400 W brushless motor, 25 kPa of suction, a 0.5 litre bin and a body that lifts off the wand to become a handheld. The box carries a motorised floor brush, a mattress brush, a crevice nozzle and a bristle brush, and it is the machine for a flat that wants cordless convenience without paying Dyson money.
+- does: It gives you the same shape of tool for half the price: 25 kPa is enough for tile, crumbs and hair, the three speeds include a quiet one for a quick pass before guests arrive, and the mattress brush is the attachment people actually keep using, for bedding. The bin empties one-handed, the filter washes, and AGARO quotes up to 60 minutes on the lowest setting, which is a whole flat if you stay off the top speed.
+- beat: It loses on suction, build and service: the Dyson pulls harder, the body is plastic where the Dyson is not, and the warranty is one year against two. Run time drops to about eight minutes on high, and the five-hour charge means one flat per charge rather than the whole house in one go. AGARO's own store lists it at Rs 15,490 and out of stock, so buy it where it is in stock at the price shown. Take it if the job is crumbs and hair on hard floors; take the Dyson if you want the machine to still be working in ten years. Cost to own is the machine plus a spare filter.
+- why: Enough suction for crumbs, hair and tile, with a quiet speed for a quick pass.
+
+### Cleaning and laundry / vacuum-and-mops / wet-and-dry
+- **branch gate** — Suction that survives water, with a tank you can empty without mess.
+
+**Tineco Floor ONE i5 Stretch Plus II, cordless wet and dry washer**
+- what: A cordless hard-floor washer: it vacuums and mops in one pass, lays clean water down and pulls the dirty water back into a separate tank, and the wand lies flat to 180 degrees to get under a bed. It suits a flat that is mostly tile or marble, where mopping with a bucket and wiper is the chore nobody wants.
+- does: It does what a mop cannot, which is take the dirty water away instead of pushing it around, so the floor is dry within a minute and there is no grey film left behind. The two tanks keep clean and dirty water apart, the roller brush washes itself on the dock after each run, and the lay-flat wand reaches under furniture without moving it. On a marble or tile floor it replaces both a vacuum and a mop in one daily pass.
+- beat: It loses on price, weight and carpet: Rs 27,999 against a few hundred for a bucket and wiper, 4.5 kg with a full tank is a machine you carry up stairs, and the brush is built for hard floors, so rugs and carpet are the wrong job for it. It also needs its roller brush replaced and a bottle of Tineco's solution to keep working as it should. Take it if the flat is tile or marble and mopping is what you hate; take a stick vacuum instead if you have carpet. Cost to own is the machine, a roller brush every few months, and the cleaning solution.
+- why: Takes the dirty water away instead of pushing it around, so no grey film.
+
+### Cleaning and laundry / vacuum-and-mops / manual-mops
+- **branch gate** — A wringer that works, a handle long enough to save your back, and refills you can buy.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The spin mops that sell most sit at 4.1 from 63,300 and 4.1 from 55,100 on Amazon, and 3.9 from 49,900 on Flipkart. The biggest sellers here are not the best-liked ones, which is the whole warning about this category. A mop is a wringer and a handle, and this stays open until one is better made rather than better advertised.
+
+### Cleaning and laundry / detergents / front-load
+- **branch gate** — Low-foam for a front loader, with a dose that matches a full drum.
+
+**Surf excel Matic Front Load Liquid Detergent, 1 L**
+- what: A one litre bottle of the front-load version of Surf excel Matic, dosed from the cap.
+- does: The job a front-load liquid has to do first is stay low-foam. A front loader washes in a fraction of the water a top loader uses, so a high-foam detergent leaves suds in the drum and in the weave, the rinse cannot carry them out, and clothes come back stiff and grey after a few months of that. Matic is built for the machine: the cap dose is small, the lather collapses early in the cycle, and the rinse clears it. It also dissolves in a cold wash, which is where most front-load cycles run in an Indian flat.
+- beat: The dose is what makes this comparable: 60 g a wash means a litre is about 16 loads, so the Rs 250 pack is Rs 15 a wash, and the bigger pack is only a saving if you use the same cap. It is formulated low-foam for a front loader, which is not a marketing line: high-foam liquid in a front loader triggers extra rinses and strains the pump. What it does not tell you is how much active surfactant is in it, because HUL prints no percentage, so the only honest comparison between brands here is cost per printed dose.
+- why: Made for a front loader's small water: it rinses out instead of foaming up.
+
+### Cleaning and laundry / detergents / top-load
+- **branch gate** — A formula that rinses clean in a top loader, dosed per load.
+
+**Surf excel Matic Top Load Liquid Detergent, 5 kg**
+- what: A 5 kg refill pouch of the top-load version of Surf excel Matic. The same liquid is sold in 1 litre bottles if you would rather not decant.
+- does: It rinses out of a top loader without leaving the sticky film that a hand-wash powder leaves behind, which is what keeps a top-load drum from smelling.
+- beat: The pouch is where the cost per wash collapses: about Rs 9 a load against Rs 15 for the front-load litre, because you buy five kilos at once. That is the whole argument for a top loader in an Indian home, and it is also the trap, since a 5 kg pouch absorbs moisture in a humid kitchen and sets. It prints no surfactant percentage either, so the honest comparison with the front-load liquid is cost per printed dose, not strength. Suits a top loader doing several loads a week, with the pouch kept sealed and dry.
+- why: Rinses clean out of a top loader, so the drum stops smelling of old detergent.
+
+### Cleaning and laundry / detergents / liquid
+- **branch gate** — A liquid that dissolves in cold water, with a cap that measures.
+- **branch emptyHead** — Not built yet
+- **branch empty** — Nothing sold here as a general hand-wash or bucket-wash liquid has enough of a buyer record to put on the page. The liquids with the deep counts are all machine liquids, and they sit in the front-load and top-load branches above. The branch stays empty rather than filled with a stand-in.
+- **rejected: Ciramist readymix liquid detergent concentrate** — 4.0 from 1,163 ratings: plenty of buyers, the rating is too low
+- **rejected: Rin Ala liquid detergent** — 4.1 from 188 ratings: the rating is close, the count is nowhere near
+- **rejected: Staypure washing liquid** — 3.9 from 1,174 ratings: plenty of buyers, the rating is too low
+
+### Cleaning and laundry / detergents / bars
+- **branch gate** — What the bar is made of, because it is rubbed straight onto a collar and then onto the hands.
+- **branch fieldNote** — Swept on 29 Dec 2026: the supermarket bar brands through the marketplaces, and the specialist laundry bars at BubbleNut Wash, Bon Organics and Earthy Sapo. No bar in this field prints a surfactant percentage, so the comparison is what the bar is made of: the specialist bars print saponified oils or soapnut saponin, and the supermarket bars print neither an ingredient list nor a figure on their own pages.
+- **rejected: Bon Organics Bio Laundry Bar, Rs 127** — prints saponified organic oils with no harsh chemicals, colours or fragrance, but its own page prints no weight, so it cannot be put on a per-100 g footing with the two carded bars
+- **rejected: Anuved Bio-D laundry bar** — markets itself on being gentle but prints no ingredient list on its page, so it cannot be judged on what it is made of
+
+**BubbleNut Wash Natural laundry detergent bar, pack of 3 x 100 g**
+- beat: The composition is the reason, not a claim: saponin from soapnut is what does the cleaning, and coconut oil is what leaves the cloth soft and the hands unharmed.
+- why: Soapnut and coconut oil, so it lifts collar grime without stiffening cloth.
+
+### Cleaning and laundry / detergents / fabric-care
+- **branch gate** — A conditioner or starch that softens without coating the weave.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Fabric conditioner is where the marketplace counts are thinnest: Comfort's own listings top out at 4.0 from 303 ratings, Ezee at 4.1 from 74, and the only listing with a deep count is a Higard bottle at 4.1.
+- **rejected: Higard Black Hive fabric conditioner** — 4.1 from 1,214 ratings: plenty of buyers, the rating is too low
+- **rejected: Comfort fabric conditioner, lilac fresh 2 L** — 4.0 from 303 ratings: short on both
+- **rejected: Godrej Ezee liquid fabric conditioner** — 4.1 from 74 ratings: short on both
+
+### Cleaning and laundry / dishwash / gel-and-liquid
+- **branch gate** — A gel whose dose is printed, so you know how many sinks a bottle does.
+- **branch desc** — Dish gel is bought by the bottle and used by the teaspoon, so the only number that compares two bottles is the cost per wash. Vim prints no dose on the front of the pouch, but the product directions give one teaspoon, about 5 ml, in a bowl of water, and at that dose the 3 litre pouch is about 600 washes, which is under a rupee a wash. Flipkart also prints the unit price on the listing, Rs 14 per 100 ml for the 3 litre against Rs 18 for the 2 litre, which is the same argument in the marketplace own words.
+
+**Vim Dishwash Core dish cleaning gel, lemon, 3 L pouch**
+- what: A three-litre refill pouch of Vim dish gel at Rs 435, which at the product dose is about 600 bowls of washing-up for under a rupee a wash.
+- does: The dose is what makes this worth the counter space: one teaspoon in a bowl of water, scrubber dipped and squeezed, does a sink of vessels, so three litres goes a very long way and the cost per wash lands under a rupee. It is the cheapest per wash of anything in this category by a wide margin, and the pouch pours into a bottle you already have, which is why it costs less per 100 ml than the 2 litre.
+- beat: Where it loses: the pouch is soft, so it needs a bottle to stand in or it flops while you pour, and a three-litre refill is a lot of gel to store in a small kitchen. The pack claims 100+ odours and grease gone in one wash, which is a marketing claim rather than a measured one, and no surfactant percentage is printed anywhere, so the comparison with a cheaper gel is cost per wash and nothing more. Suits a household that washes up every day and has somewhere to keep three litres.
+- why: A teaspoon does a whole sink, and it cuts grease without leaving perfume.
+
+### Cleaning and laundry / dishwash / bars
+- **branch gate** — A bar that cuts grease on a plate without scratching the glaze.
+- **branch emptyHead** — No bar has both a sample and a clean frame of the bar itself
+- **branch empty** — The bar with the sample is Vim 100 g at Rs 10, rated 4.2 from 5,902 ratings, which is Rs 100 a kilo and the cheapest way to wash a dish. Two things stop the card. A bar is rubbed on the plate, so there is no printed dose and no cost per wash to put beside the gel, only a price per gram. And the listing frames for it are the tub pack and a composed "power of 100 lemons" advert rather than a photograph of the 100 g bar, so there is no frame of the thing being sold. The branch fills when a listing shows the bar itself and a maker prints how many washes a bar gives.
+
+### Cleaning and laundry / dishwash / machine-tablets
+- **branch gate** — A tablet that gets a full load clean without pre-rinsing, in the water you have.
+
+**Finish All in 1 Max Powerball Dishwasher Tablets, 24 tabs**
+- what: A 24-tablet pouch of Finish All in 1 Max Powerball: a wrapped tablet with a red gel centre, dropped in whole without unwrapping. It suits a normal Indian kitchen running a dishwasher on hard water - one tablet a load, no separate salt or rinse aid to buy.
+- does: The All in 1 part is the point: detergent, rinse aid and salt action in one tablet, so a machine without a full salt setup still rinses clear instead of leaving the white film that hard water leaves on glass. The gel centre is aimed at that film, the tablet dissolves in the main wash rather than needing a pre-rinse cycle, and the pack's own print says no pre-rinsing, which is the habit that saves the most water in a daily load.
+- beat: It loses on cost per load and on control: a tablet is one fixed dose, so a half-filled machine wastes it and a very greasy load cannot be doubled without spending two. There is no second card here because the other tablets sold in India - Finish's own Powerball Quantum at 4.3 from 63 ratings, ArmiGo's All in One - are bought by too few people to judge. Cost to own is about Rs 28 a tablet, one tablet being the dose the pack prints for a load, so the monthly bill follows the number of loads you run rather than anything the maker states.
+- why: Detergent, rinse aid and salt in one, so glass dries clear in hard water.
+
+### Cleaning and laundry / bins-and-bags / pedal-bins
+- **branch gate** — Litres, the pedal's mechanism and the bag size it takes, in a body that will not dent.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Pedal bins top out at 4.0 from 888 on Amazon and 4.6 from 39 on Flipkart. A pedal bin's whole life is the pedal, and the models with thousands of owners behind them are the ones where the pedal has failed.
+
+### Cleaning and laundry / bins-and-bags / sensor-bins
+- **branch gate** — Litres, the sensor's range and the power source, with a manual override for when the battery dies.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The branch is thin at both ends: sensor bins sit at 4.1 from 223 ratings and 4.1 from 20, so the best-selling sensor bin has a sample too small to be a verdict. The gate asks for litres, the sensor's range and the power source, with a manual override for when the battery dies - and a bin whose lid stops sensing is a bin you throw away rather than repair. What would open this is a bin that prints all four, which in India means a branded kitchen bin rather than the no-name listings that dominate the search.
+
+### Cleaning and laundry / bins-and-bags / garbage-bags
+- **branch gate** — A bag thick enough not to split on the way out, in the litre size your bin actually is.
+- **branch emptyHead** — Neither the listings nor the packs print a thickness
+- **branch empty** — The split is clean and it survives reading the packaging. The listings that print a thickness in the title (51 micron) rate 3.7 from 19 ratings. The ones with a buyer base print none, and their pack panels do not either: I read the pack art on three of the best-sampled bags and every one prints the size, the count and a certification badge, and no micron figure. ELLA 19x21 compostable reads 120 bags and ISO 17088; CHIKMA reads 30 bags x 10 packs and ISO 9001:2015; BH Homes reads 120 bags and ISO 17088. The one bag with a large sample behind it, Presto medium at 4.4 from 56,171 on Amazon at about Rs 1.83 a bag, prints no thickness either and Amazon is not reachable from this shelf. So the answer is not that the listings hide it, it is that the category does not print it: a bin bag is bought on thickness and on whether the roll tears at the perforation, and no pack here states either. The branch fills when a pack panel prints microns beside a thousand ratings.
+
+### Cleaning and laundry / cleaning-tools / brushes
+- **branch gate** — The bristle material and stiffness named, with the head shape and a handle that reaches without bending.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Cleaning brushes reach 4.1 from 1,600 on Amazon and 4.1 from 873 on Flipkart. A brush is bristles and a handle, and the ones that sell are the ones with a wiper bolted on; none of them says what the bristles are.
+
+### Cleaning and laundry / cleaning-tools / wipers
+- **branch gate** — Two edges, one wet and one dry, on a blade that can be replaced when it wears.
+- **branch desc** — A wiper is a blade on a handle, and the only questions that matter are whether the blade is doubled and whether you can replace it when it dulls. No maker in this market prints the blade material or its width, so the gate asks for what they do print: the dual blade, the replaceability, and the handle. This one has two blades moulded into the handle, which means the whole squeegee is the consumable at Rs 425 rather than a head you swap.
+
+**Scotch-Brite Dual Blade kitchen squeegee**
+- what: A kitchen and bathroom squeegee with two blades set in one head, at Rs 425, for pulling water off a counter, a tile wall or a shower screen in one pass.
+- does: Two blades in one head do the job of a wet pass and a dry pass at once, which is why a squeegee leaves streaks when it has one blade: the second edge catches what the first pushes. The blade is moulded into the handle rather than clipped in, so nothing comes loose mid-wipe and the head does not wander. It is the same shape professional window cleaners use, scaled for a countertop.
+- beat: Where it loses: because the blade is moulded to the handle, there is no replacement head, so when the edge dulls the whole thing is the consumable and Rs 425 is the replacement cost rather than a few rupees for a blade. The maker prints no blade material and no width, so the card cannot tell you whether the edge is silicone or rubber, or how wide the wipe is. It is a kitchen tool rather than a floor wiper: for a bathroom floor you want a long handle and a wider blade. Suits a kitchen with stone counters and a glass shower screen.
+- why: Two edges, one wet and one dry, so the glass is left without streaks.
+
+### Cleaning and laundry / cleaning-tools / gloves
+- **branch gate** — The material with its thickness in mil and the size, and whether they are flock-lined.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Dishwashing gloves reach 4.0 from 39,300: everyone buys them, nobody likes them. A glove lives or dies on the cuff and the seam, and no listing here gives either.
+
+### Cleaning and laundry / cleaning-tools / brooms
+- **branch gate** — The bristle material and head width, with a handle that screws on rather than pushes on.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The brooms that sell are 4.0 to 4.1. Gala's no-dust broom is the default at 4.1 from 35,700 on Flipkart, and the best-rated result for a floor broom on Amazon is a mop, which tells you how little anyone is engineering this.
+
+### Desk and stationery / desk-lamps / desk-lamps-study-lamps
+- **branch gate** — A lamp with a stated colour temperature and no flicker, aimed at the page rather than at the room.
+- **rejected: Philips Breeze LED desk light, model 61013 (Rs 949)** — The listing prints no colour temperature, no lumen figure and no flicker claim, so it fails this branch's gate on its own card's words; at Rs 949 it also no longer has the price that once justified carrying it beside the Havells.
+
+**Havells Moderna Plus 6W 3-in-1 rechargeable table lamp**
+- what: A rechargeable desk lamp that changes colour temperature - warm white, neutral white and cool white - from a touch strip on the base, so the same lamp can be a warm bedside light and a cool study light. Six watts, a 2200 mAh battery for up to five hours at full brightness, and a USB-C port, so it charges off the same cable as everything else.
+- does: The colour temperature is the reason to pay for this one. A cool white light at 6,000 K or so is what you want over a page at night, and a warm light is what you want on the same table an hour later; most lamps at any price fix you to one. CRI 80 or better means colours read close to how they read in daylight, which matters if you are looking at printed photographs or fabric samples rather than a textbook. The battery means it moves - to the balcony, to a power cut - without a cable.
+- beat: Where it loses: six ratings is not a sample, it is a hint. The 4.0 is four people's opinion and the number beside it should not be read as evidence that the lamp lasts. The six-month warranty is the shortest in the branch and a third of what a wired lamp from a lighting brand usually carries, which tells you Havells expects the battery, not the LED, to be the part that goes. And Rs 1,619 buys a battery and a touch sensor as well as light; the Philips below does the light for Rs 298 if all you need is a patch of it on a page.
+- why: Cool white for reading, warm for after, and a battery that outlasts a power cut.
+
+### Desk and stationery / desk-lamps / desk-lamps-monitor-light-bars
+- **branch gate** — A bar that lights the desk and not the screen, in a colour temperature you can set.
+- **branch emptyHead** — Light bars here have no record at all
+- **branch empty** — The monitor light bars on this shelf are Rs 1,400 to Rs 5,700 with no counts and no stated colour temperature or CRI, and the whole point of a light bar is that it lights the desk without putting glare on the screen - a spec you cannot check from a listing that does not print it. What would earn the place is a bar with a stated CRI, adjustable colour temperature and a real record.
+
+### Desk and stationery / chairs-and-stands / chairs-and-stands-chairs
+- **branch gate** — A chair whose seat height, depth and back all adjust, because a fixed chair fits nobody for long.
+- **branch emptyHead** — Chairs are the furniture lane's card
+- **branch empty** — A desk chair is the one item here where the wrong buy costs a back, and it is furniture rather than stationery: it needs seat height, lumbar support and a gas lift that holds. The listings on this shelf are Rs 3,000 to Rs 8,000 mesh chairs with thin records. What would earn the place is a chair with a stated weight rating and a real count, carded once, in furniture.
+
+### Desk and stationery / chairs-and-stands / laptop-stands
+- **branch gate** — How far it lifts the screen, and whether it stays put at that height.
+- **branch fieldNote** — Swept on 29 Dec 2026: Portronics' own store and its Flipkart listings, Tanotis and the other Indian importers of Rain Design, the marketplaces, and the specialist desk-gear listings. Four candidates print enough to compare - the two Portronics stands, the Twister and the mStand. The rest of the field is marketplace aluminium with no printed load rating and no printed raise, which is exactly the fact this branch turns on.
+- **rejected: Portronics Twister, POR 2638** — prints a 10 kg load and 15.6 inch compatibility, but its height and angle are called adjustable with no range and no raise figure, so it cannot answer this branch's fact
+- **rejected: Marketplace aluminium stands (Dyazo, STRIFF and the like)** — print no raise and no load rating at all, so there is nothing to compare; several do not name the alloy either
+
+**Portronics My Buddy K aluminium laptop stand, POR-421, adjustable height**
+- what: A folding aluminium laptop stand at Rs 448 that lifts the screen to eye level, so the laptop stops being a thing you bend your neck to look at.
+- does: Raising the screen by 15 cm takes the neck out of the posture, and that is the whole job: eight hours a day at a laptop on a desk is eight hours of looking down. It folds flat, weighs about 700 g, so it goes in a bag and works from a cafe table as well as a desk. Aluminium does not flex under a heavy laptop the way the plastic stands at Rs 250 do.
+- beat: It holds the laptop up, so you need an external keyboard and mouse to use it for a full day, which doubles the real cost - without them you have fixed your neck and wrecked your wrists. It is a fixed-angle frame rather than a rotating one, so sharing the screen across a desk means moving the whole laptop. Suits anyone who works at a laptop at a desk for hours; at Rs 448 it costs a tenth of a chair.
+- why: Lifts the screen 15 cm, so you look straight ahead, and folds flat into a bag.
+
+**Portronics My Buddy K9 Lite rotating metal laptop stand, POR-3260**
+- what: The same lift as the My Buddy K, on a 360-degree turntable, at Rs 772, for a desk where two people look at the screen or you swing it to a second chair.
+- does: The turntable is the difference: you can turn the laptop to show someone without lifting it, and swing it out of the way when you switch to paper. The steel base is heavier than the aluminium frame, so it stays put when you type on the laptop's own keyboard, and the height range is taller than the K's.
+- beat: It costs Rs 324 more for a feature most people use a few times a week, and 630 ratings is a much thinner record than the K's 13,894. Steel is heavier, so it stays on the desk rather than going in a bag. Suits a shared desk or someone who shows their screen often; a solo worker with a fixed desk should take the cheaper K.
+- why: A turntable to swing the laptop round, on a steel base that does not creep.
+
+**Rain Design mStand laptop stand, single-piece aluminium**
+- why: One piece of aluminium that lifts the screen and does not wobble when you type.
+
+### Desk and stationery / chairs-and-stands / monitor-arms
+- **branch gate** — An arm rated for the weight of your monitor, that holds the height you set without sagging.
+- **branch emptyHead** — The maker prints the spec and the owners number 79
+- **branch empty** — Checked at the maker and on the marketplace on 29 Dec 2026. Zebronics publishes the full sheet for its desk mounts - VESA 75 x 75 and 100 x 100, up to 9 kg, gas spring on the 1500 and mechanical arms on the 700, 55 cm and 40 cm of reach, C-clamp, cable channel - which is exactly what this branch said was missing. What is still missing is owners: the best-sampled arm on Flipkart is the Zeb-DMS200 at 4.4 from 79 ratings and Rs 1,699, then the Acer Ergo at 4.5 from 69, the DMS500 at 4.1 from 75, and the DMS 700 and 1500 carry no count at all. Nothing here is within an order of magnitude of a thousand. What would fill it: any arm that reaches four figures of ratings, or a maker whose own store carries a rating, at which point the Zebronics sheet above is enough to card it.
+
+### Desk and stationery / filing / label-printers
+- **branch gate** — A printer that labels a shelf or a cable without a subscription, on tape you can buy anywhere.
+- **branch emptyHead** — One maker store is readable; it prints no resolution
+- **branch empty** — Re-read on 29 Dec 2026. niimbot.in, niimbotindia.com and supvanindia.com still do not resolve, and Portronics' catalogue still carries no label printer. HPRT's own store (shop.hprt.com) does sell a desk label maker rather than a warehouse printer - the T260LR, Bluetooth, tape-based, driven by a phone app - but its record prints no resolution in dpi and no maximum label width, and it is priced in dollars from the US store rather than sold here. The gate asks for the dpi and the label width, so the branch stays closed on the record rather than on the route. What would fill it: a label maker sold in India whose own page prints its dpi, its maximum label width and whether it works without a phone.
+
+### Desk and stationery / writing-and-paper / fine-point-pens
+- **branch gate** — A pen with a fine, wet line that does not skip, from a pack that states its tip size.
+- **branch desc** — The everyday 0.5 mm pen for signing, writing and the school bag, from a seven-rupee gel to a sixty-rupee rollerball.
+- **rejected: Reynolds Jiffy gel pen (blue), pack of 50 (Rs 369)** — The listing prints no tip size anywhere, and the tip is the whole of a pen recommendation - without it the card cannot tell a reader what they are buying.
+
+**Pilot Hi-Tecpoint 05 needle-point pen, 0.5 mm, pack of 6**
+- what: A 0.5 mm needle-point rollerball in blue, sold six at a time for Rs 358.
+- does: Liquid ink through a needle point is the combination that makes a signature look like one: the ink goes down wet and dark, the needle writes at any angle without skipping, and the line stays 0.5 mm instead of spreading. This is the pen that shape is known for, and at Rs 60 a pen it is the one to keep in a bag rather than hand out.
+- beat: It is not a gel pen, so anyone wanting the thicker, slower gel line is not served here. Liquid ink runs out faster than gel in a fine tip, the barrel is not refillable, and Rs 60 a pen is a lot beside the four-rupee pens in any stationery shop - you are paying for the point and the ink, not for volume.
+- why: Liquid ink through a needle point: the line stays 0.5 mm, wet and dark.
+
+### Desk and stationery / writing-and-paper / ball-points
+- **branch gate** — A ball pen that states its ink colour and its pack size, at a price per pen a drawer can absorb.
+- **branch desc** — The pen that always writes, bought by the jar.
+
+**DOMS Proxima ball pen (blue), jar of 50**
+- what: Fifty blue ball pens in a jar for Rs 267, about Rs 5 a pen.
+- does: A ball pen is the pen that always writes: no gel to dry out in the tip, no smudging under a hand, and a line that survives being left uncapped for a week. Fifty of them in a jar at five rupees each is the drawer supply for a house, a shop counter or a school - the pen you hand to someone who needs one and never expect back.
+- beat: A five-rupee ball pen writes a thinner, drier line than any gel, needs more pressure, and will not make a signature look like anything. The jar label also prints no tip size, so there is no point width to choose; if the point matters, the gel pens in the branch above are the ones to read.
+- why: No gel to dry, no smudge under the hand, and it survives a week uncapped.
+
+### Electricals and power / extension-boards / with-surge-protection
+- **branch gate** — A board that clamps a spike, holds the plugs you actually own and states its rating.
+
+**Belkin Economy Series 8-socket surge protector, 700 joules, 2 m**
+- what: A board that states how much surge energy it absorbs instead of only naming the part inside.
+- does: It prints the joules, the spike current, the response time and a connected equipment warranty that pays to Rs 20,000 - the four numbers that say whether a board protects anything.
+- beat: The Havells board that stood here named a metal oxide varistor and stopped there, which says a part is inside but not how much it takes. Nothing else in the aisle prints a joule rating at all.
+- why: Prints what it absorbs: 700 joules, 13,000 A, Rs 20,000 cover.
+
+**Havells Spikestar Spikeguard, 4 socket, 2 m**
+- what: The same idea as the four-way above with a longer 2 m cord and a glass fuse instead of a blade fuse, for a socket that is behind the furniture.
+- does: Two metres of cord is the difference that matters in a bedroom, where the wall socket is never where the desk is. It keeps the MOV and adds a glass fuse that shows when it has blown rather than hiding the failure, and it carries 4.3 from 6,755 owners.
+- beat: It costs Rs 223 more than the four-way for the same 6 A ceiling and the same lack of a joule figure, and the 'spike guard' name promises more than its spec sheet proves. Take the four-way when 1.5 m reaches; take this when it does not.
+- why: Two metres of cord, so the board reaches the desk, with a fuse and a spike guard.
+
+### Electricals and power / extension-boards / plain
+- **branch gate** — A board with one switch for everything, shutters in each socket, and a cord long enough to reach.
+- **branch emptyHead** — The board is printed; the owners are not
+- **branch empty** — Re-read on 29 Dec 2026 against the gate rather than against the joules. Ambrane's own store prints what this branch asks for on the SmartStrip+: a single switch that cuts every socket, a child-protection circuit in the sockets, and a 3 m cord, at Rs 1,199, plus 2500 W, surge and short-circuit protection, ABS body and a 365-day warranty. It prints no joule rating and no metal-oxide varistor figure, which the earlier note treated as the bar; the gate as written asks for the switch, the shutters and the cord, and this board states all three. What is missing is owners - Ambrane's own page carries no rating count, and the Flipkart results for this board are a mixed grid where the counts cannot be tied to the model. What would fill it: a rating count on this board, or another maker printing the same three facts with one.
+
+**Ambrane SmartStrip+ 11-port extension board with 3 m cord**
+- what: An 11-port board that switches every socket from one button, with a 3 m cord to reach the wall from where the desk actually sits.
+- does: The single switch is the thing a plain board is for: one press and the monitor, the lamp, the charger and the router are all off, with no standby draw left behind. The child-protection circuit is the shutter that stops a pin going into a live socket, and 3 m is long enough to reach a wall socket from under a desk rather than needing another extension.
+- beat: It prints no joule rating and no varistor figure, so the surge claim is a claim and not a number - if a surge number is what you need, this board does not give it. The USB-C ports are PD but the board does not state their wattage.
+- why: One switch for everything, so the router and charger draw nothing overnight.
+
+### Electricals and power / extension-boards / with-usb
+- **branch gate** — USB ports so phones charge without a charger, and a wattage figure that says what it will carry.
+- **branch emptyHead** — The one board with a record prints ten watts across four USB ports
+- **branch empty** — FERVIK's six-socket board is 4.3 from 5,365 ratings at Rs 392 and it does print its ratings - 10 A, 250 V, 2500 W, four USB ports, a 2 m copper cord - which is more than any other board in this search does. Two things stop the card. Its gallery is entirely text-overlay graphics, including one that gives the USB figure away: 2.0 A total current at 5 V is ten watts shared across four ports, which will not fast-charge a modern phone and is the number the listing's own artwork is least keen for you to multiply. And it is a marketplace label rather than a brand, sold at 87% off an MRP of Rs 2,999 that nothing suggests was ever charged. A board that carries a laptop and a router is not the place to save Rs 300 on an unknown seller.
+
+**Portronics Power Plate 20 multi-plug, 5 sockets each with its own switch, 20 W USB-C and two USB-A, 3 m cord**
+- what: A five-socket strip where every socket has its own switch, with a charger block on the end carrying one 20 W USB-C port and two USB-A, on a three metre cord.
+- does: The per-socket switches are what make it work on a desk: you turn the printer or the lamp off without pulling a plug, and the router stays on. The 20 W USB-C port charges a phone or a pair of earbuds as fast as their own charger, so that charger can stay in a bag. Three metres reaches from a floor socket to a desk without an extension on an extension, and the body is ABS with the shutters in the sockets so a child cannot push something in.
+- beat: Read the rating with its count in the same breath: 4.5 from 133 ratings is a small sample, not a track record, and the brand is value-tier rather than a Belkin or an APC. 20 W will not charge anything bigger than an ultraportable laptop - a MacBook Air will trickle, a 14-inch work machine wants 65 W or more. The printed ceiling is 1,440 W, lower than the 1,500 W board it replaces, so a room heater, an iron or a kettle still exceeds it on its own, and it states no surge energy in joules, so it is not the board for a desktop you care about in a thunderstorm. The argument for it is the port: a 20 W PD port is a different product from a shared 2.1 A one, and the individual switches let you turn the desk off without unplugging it. Suits someone with five plugs and a phone to charge on one desk.
+- why: A switch per socket, so the printer goes off and the router stays on.
+
+### Electricals and power / stabilisers-and-inverters / for-ac
+- **branch gate** — Holds a 1.5 ton split through a Delhi summer without the compressor cutting out.
+
+**V-Guard VG 400 Voltage Stabilizer for 1.5 Ton AC, 170-270 V**
+- what: A wall-mounted stabiliser for one split air conditioner up to 1.5 ton. It holds the AC's supply inside a 170 to 270 volt window and cuts the supply when the mains goes outside it, so the compressor never runs on the voltage that kills it.
+- does: The job is narrow and it does it: Delhi mains swing from about 180 volts at night to 250 in the afternoon, and the compressor is the part that dies of it. The cut-off is the safety layer, not the boost - when the line falls below 170 or climbs past 270 the unit drops the load instead of straining to correct it, which is what protects the winding. Three years of warranty is the other half of the case, because a stabiliser is a part you buy once per AC and then forget.
+- beat: Before you buy it, check your AC: most inverter splits sold now run from about 100 to 290 volts and the maker often does not require a stabiliser at all, so a new inverter AC owner does not need this box. It earns its place for a non-inverter AC, or a grid that dips hard enough to trip the compressor. It corrects a window, not the grid: below 170 volts it cuts the AC off rather than running it, so in a deep brownout the room still gets hot, and no stabiliser this size will hold a compressor at 140 volts. It is also single-purpose, one AC up to 1.5 tons.
+- why: Holds the compressor steady when the mains fall to 180 at night.
+
+### Electricals and power / stabilisers-and-inverters / for-fridge
+- **branch gate** — Keeps the compressor starting on low voltage, which is what kills a fridge quietly.
+
+**V-Guard VG 50 Voltage Stabilizer for Refrigerator up to 300 L, 135-280 V**
+- what: A small stabiliser that sits behind a fridge of up to 300 litres. Its working range is the widest of the three branches here, 135 to 280 volts, because a fridge draws far less than an air conditioner and can be held through a much deeper sag.
+- does: The fridge is the appliance that suffers most quietly: a compressor that starts on 150 volts heats up, trips its overload, and does it again an hour later until the winding gives out. This holds the supply inside 135 to 280 volts, so the fridge keeps running through the evening sag that takes an AC offline. Five years of warranty is the other half of the argument, twice what the AC unit gets, which matches how a fridge is used - plugged in, never switched off, for a decade.
+- beat: Check the fridge first: an inverter-compressor fridge usually runs wide voltage on its own and does not need this, so the case for buying it is an older fridge or a line that drops hard. It does not run your fridge through a power cut; that is an inverter's job and a different branch. Below 135 volts it cuts the fridge off rather than holding it, and it is rated for a fridge up to 300 litres, so a 400-litre double-door with an inverter compressor wants the bigger unit.
+- why: Stops the fridge compressor starting on 150 volts and tripping all night.
+
+### Electricals and power / stabilisers-and-inverters / inverters
+- **branch gate** — Pure sine output, so fans and fridge motors run properly on backup power.
+
+**Exide Star 12V 900VA pure sine wave inverter**
+- what: A 900 VA inverter box that turns battery power into mains-shaped electricity for a Delhi flat: three or four fans and lights, a router, a television, for a few hours on a charged battery. Pure sine wave rather than the cheaper square wave, which is the version that does not hum through a fan or upset a router.
+- does: Pure sine wave is the reason to buy this over a Rs 3,000 square wave box. Anything with a motor in it - a fan, a fridge, a pump - runs on a stepped waveform with a buzz and extra heat, and electronics with switching supplies are happier on a true sine. 900 VA is the size that carries a two-bedroom flat's lights, fans and router without being big enough to need a separate circuit, and the 180-270 V input range means it charges through the dips that a Delhi summer brings. 1,121 ratings at 4.3 is a real owner base for a box that people only think about when the power goes.
+- beat: Where it loses: the listing does not say whether a battery is included, and at 9.5 kg and Rs 6,149 this is the electronics rather than the electronics plus a 150 Ah lead-acid battery, so budget for the battery separately, which is how these are sold in India and where most of the money actually goes. 900 VA also will not start a 1.5 ton air conditioner - that is a 3-4 kVA job - and the 42-month warranty is 36 months plus 6 more only if you register the box on Exide's site, so the sixth half-year is paperwork.
+- why: Pure sine wave, so a fan runs at speed and a fridge motor does not hum.
+
+### Electricals and power / stabilisers-and-inverters / small-ups
+- **branch gate** — A box that keeps the router, or the desk, alive through the two-second dip that reboots everything.
+- **branch emptyHead** — The whole small-UPS aisle sits at four stars
+- **branch empty** — Nobody in this aisle clears the door. Microtek's LEGEND 650 is 4.0 from 26,614 ratings at Rs 2,799, Luminous' LB600PRO is 4.0 from 12,209 at Rs 2,899, and APC's 4.1 is not a product score at all - the identical 4.1 and the identical 32,991 ratings appear on its 600 VA, 1100 VA and 1000 VA models, which is one shop counter across the range, so neither the score nor the count belongs beside any one of them. What the listings do print is the useful part and it is why the branch is worth keeping open: the Microtek is a modified sine wave at 360 W with a 4 ms transfer, the Luminous claims a sine wave output at 360 W with an 8 ms transfer, and both run a 12 V 7 Ah SMF battery that is the first thing to fail. A router and a desk survive either one; what nobody has is a thousand owners who are happy.
+
+**Resonate RouterUPS Gen2 CRU12V2A power backup for a 12 V router, 3 x 2600 mAh lithium**
+- what: A small box that sits between the router's power adapter and the router. It keeps a 12 V router and its ONT running when the mains goes, and it is on the DC side, so the router never sees the switch at all.
+- does: This is the answer to the failure that actually happens in Delhi, which is not a four-hour outage but the two-second dip that reboots the router and drops the call, the download and the video. Because it feeds 12 V continuously and tops itself up from the mains, there is no transfer time and nothing to notice: the lights flicker, the router does not. It holds up to six hours at a router's draw, which is what makes it different from a desk UPS that gives a desktop five minutes. Installation is plug and play, about thirty seconds.
+- beat: Check your router first, because this decides whether it works at all: it needs a router whose power adapter outputs 12 V at 2 A or less and ends in a barrel plug, which is most standalone Wi-Fi routers and most fibre ONTs. It does not work with Jio AirFiber or Airtel AirFiber, the 5G home boxes, which have no 12 V barrel input - and in a Delhi flat those are common enough that this is the first thing to check, not the last. It powers the router, not the desk: there is no AC socket on it, so a laptop, a monitor or a lamp still dies with the mains, and if the broadband line is powered from the building's own supply the internet goes regardless. The battery is sealed inside the case and the listing offers no replacement cell, so the whole box is the wear item at Rs 4,491. For the desk you need an AC UPS, and the standard one, APC's BX600C-IN at Rs 4,299, sits at 4.1 from 32,990 ratings, under this shelf's door; a 600 VA line-interactive box gives a desktop five to ten minutes, enough to save and shut down and not enough to keep working. Suits a flat with a 12 V router whose problem is the dip, where keeping the router alive is worth more than keeping the desk alive.
+- why: For the two-second dip that reboots the router, not a four-hour outage.
+
+### Electricals and power / switches-and-wiring / modular-switches
+- **branch gate** — A module rated for the circuit it sits on, from a range whose plates are still sold.
+
+**Havells Magnus 6 A one-way switch module, grey**
+- what: One 6 A one-way switch module, 1 module wide, in grey polycarbonate, for the light circuits in a house. It clips into a Havells Magnus plate that is bought separately.
+- does: The rating is the thing: 6 A is a lighting circuit, and putting a 6 A module on a socket circuit is how a switch gets warm and dies young. Silver alloy contacts are stated, which is the difference between a switch that still clicks cleanly after ten years and one that arcs and blackens; flame-retardant polycarbonate is the body, which matters more in a wall than it sounds. And it is Havells' own Magnus range, so the plates are on every hardware shelf in the country and will still be in five years - the part of a modular switch nobody thinks about until a plate cracks and the range has been discontinued.
+- beat: Where it loses: Rs 53 is the module alone and the plate, the frame and the labour are all separate, so a room's worth of switches is a project rather than a purchase. There is no review record at all - Havells' own page says none yet - so nothing here is tested by owners, and this card rests entirely on the printed rating and the range staying in production. For a socket circuit you want the 16 A version of the same module, which is a different part.
+- why: Six amps for lighting, silver alloy contacts, and a click you can feel.
+
+### Electricals and power / switches-and-wiring / wire
+- **branch gate** — The grade and the fire behaviour printed on the insulation, at the size a house is wired in.
+
+**Polycab Optima Plus FR-LF house wire, 1.5 sq mm, 90 m, green**
+- what: A 90 metre coil of 1.5 square millimetre house wire in green, the size that carries the socket circuits in a flat - the plug points, not the lights - with stranded copper inside a flame-retardant low-fume PVC sheath.
+- does: Two things matter in wire and both are on the box: the cross-section and what the insulation does in a fire. 1.5 sq mm is the size a 16 A socket circuit is wired in, so a 2 kW heater or a microwave does not warm the cable; 1.0 sq mm is for lighting and 2.5 for a heavy single circuit. FR-LF means the sheath resists catching and gives off less smoke and acid gas than plain PVC, which is the version worth the extra few hundred rupees in a flat where the wiring runs inside the walls and above a false ceiling. Stranded copper rather than aluminium: aluminium is cheaper, needs bigger cross-sections for the same current and is where loose, hot joints come from. Polycab is the largest cable maker in the country, which matters for the one thing wire needs - that the same colour and grade is still on the shelf in five years when you add a point.
+- beat: Where it loses: green is the earth colour, and if you are wiring from scratch you need red, yellow and blue for the phases plus green for earth, so this coil is one of four and the price is per coil. The listing prints 20,079 ratings but that same number sits on the yellow coil too, so it is one counter across the range rather than a record for this colour, and this card does not put a count beside the score for that reason. And wire is the one purchase where the seller matters more than the rating: a coil that has sat in a damp godown or been sold by weight rather than by the maker's seal is a coil to refuse, whatever the score says.
+- why: Cross-section and fire behaviour both printed on the box for the electrician.
+
+### Electricals and power / switches-and-wiring / mcbs
+- **branch gate** — A breaker with the curve and the breaking capacity printed on it, rated for the circuit it protects.
+
+**Havells DHMGCDPF032 MCB, 32 A double pole**
+- what: A 32 A double-pole breaker from a catalogue that prints its breaking capacity and its trip curve.
+- does: It protects one 32 A circuit on both live and neutral, trips on a 5-to-10-times overload rather than instantly, and fits a standard distribution board. It is a part an electrician fits, not something a household buys and reviews.
+- beat: This is carded on the maker's specification rather than on a crowd, and the card says so: 15 ratings is not a verdict, it is the whole population of people who review a circuit breaker. What earns it the place is that Havells publishes the standard it conforms to, the breaking capacity and the trip multiples, and the model code sits inside a documented family. A no-name breaker on the same shelf prints a current rating and nothing else, which tells a buyer nothing about whether it will interrupt a fault.
+- why: 10 kA breaking capacity and a printed 5-10x trip curve, from a real catalogue.
+
+### Electricals and power / batteries / aa-and-aaa
+- **branch gate** — An alkaline cell rather than a zinc-carbon one, in a pack where the cell count is printed.
+- **branch emptyHead** — Every AA listing here is an advert, or a listing that disagrees with itself
+- **branch empty** — Four makers checked on 29 Dec. Eveready Ultima is 4.3 from 3,535 ratings and all four of its gallery frames are claim graphics - 400% longer lasting, 10 year shelf life, keeps your gadgets safe. Nippo Thor is the better listing: alkaline, Pack of 10 at Rs 249, Rs 25 a cell, 4.3 from 2,629, and its arithmetic checks against the maker - Nippo's own site lists Thor AA as a pack of 10 at an MRP of Rs 25 a unit, so the Rs 249 is Rs 25 a cell and not a figure the listing invented - but its frames are lightning bolts and 'extra power, extra safety' across the product. Panasonic Evolta AA carries 208 ratings, under the door. Duracell is the only one with a real packshot, a 12-pack photographed on white, and its listing sells a Pack of 10 and a Pack of 12 from one pid with a Rs 315 headline against a chip printing Rs 17 a cell, so no price on that page can be trusted to attach to a pack. What fills this branch: one listing that carries a product photograph and one pack size whose headline, chip and per-cell figure all agree.
+
+**Duracell Alkaline AA batteries, pack of 10**
+- what: Ten alkaline AA cells for Rs 248, about Rs 25 a cell, for the remotes, the clock and the toys that eat them.
+- does: Alkaline rather than zinc: a zinc cell leaks and dies in a remote within months, an alkaline one holds its charge for years on a shelf and does not corrode the contacts. Ten at a time is the pack size that makes the price per cell sensible, because the four-packs work out at nearly double.
+- beat: Nothing here is better than the rechargeable branch for anything used weekly - four NiMH cells and a charger cost about Rs 1,400 once and replace hundreds of disposables. These are for the drawer, the remote and the device you use twice a year. Suits a household that needs a spare cell now; anyone buying AA every month should buy the charger.
+- why: Alkaline holds charge for years and does not leak like a zinc cell.
+
+### Electricals and power / batteries / rechargeable
+- **branch gate** — Cells and a charger that end the cycle of buying disposables, with the capacity printed.
+- **branch emptyHead** — Every rechargeable cell here is one seller's, and the best is four stars
+- **branch empty** — Envie is the whole rechargeable aisle on Flipkart. Its AA 1000 mAh pack of eight is 4.0 from 1,118 ratings at Rs 713, its 2,800 mAh cells are rated from 274 and 253, and the 4 AA plus 4 AAA kit from 67. Nothing clears 4.2, and nothing on any of them prints a charge time or a cycle count - the two numbers that decide whether rechargeable cells pay for themselves. A Ni-MH cell that loses its capacity after fifty charges costs more per use than a pack of alkalines, and no listing here will tell you. What fills this branch: a cell or a kit that prints capacity, charge time and a cycle figure, from a maker whose charger is sold separately rather than bundled with the cheapest cells.
+
+**Envie SprintX ECR 11 MC Charger with 4 x AA 2800 mAh Ni-MH**
+- what: A four-bay charger with four 2800 mAh AA cells in the box. The cells carry their own numbers on the wrapper: 2800 mAh, a 16-hour charge at 280 mA, and 70 per cent of the charge still there after two years on the shelf.
+- does: It ends the cycle of buying alkaline cells. Four 2800 mAh cells, recharged, replace a few hundred disposable AAs over their life, which is the whole point: the remote, the wall clock, the toys and the trimmer stop being a shopping item. The charger holds two or four cells, shows each bay on an LCD, and takes AA and AAA Ni-MH or Ni-Cd, so the AAAs in the house use the same box.
+- beat: It is not a fast charger, whatever the SprintX name says: the cell itself prints about sixteen hours at 280 mA, so cells go in overnight rather than in an hour, and anyone who wants a battery back in the remote tonight should keep a pack of alkalines as well. Ni-MH also self-discharges - the 70 per cent figure is over two years, not zero loss - and the charger will not touch lithium cells or non-rechargeables. At 4.1 from 2,948 ratings it is a well-used product rather than a loved one, and the weak ratings are worth reading before you buy.
+- why: Four 2,800 mAh cells and a charger, replacing hundreds of disposables.
+
+### Electricals and power / batteries / button-cells
+- **branch gate** — A coin cell that names its chemistry and its date code, in a pack small enough to use before it drains.
+- **branch emptyHead** — Nothing separates one CR2032 from another
+- **branch empty** — A CR2032 is Rs 67 to 186 and Panasonic, Maxell and Duracell all sit between 4.1 and 4.2, so the only real differences are the date code on the pack and how many you get. Nothing worth a card until one of them publishes a shelf life worth choosing between.
+
+### Electronics / phones / software-support
+- **branch gate** — The years of updates the maker prints, because a phone is kept four years or more.
+- **branch fieldNote** — Swept on 29 Dec 2026: Samsung's Indian newsroom and store, Google's India blog and the Flipkart listing, and Apple's own pages. Two makers print a seven-year commitment - Samsung for the S25 series (seven generations of OS upgrades and seven years of security updates) and Google for the Pixel 9 - and Apple prints no number at all for the iPhone. The Pixel is carded because its seven years covers OS, feature drops and security in one printed sentence and it has 18,564 ratings behind the listing.
+- **rejected: Samsung Galaxy S25, 128 GB, Rs 72,999** — prints the same seven generations of OS upgrades and seven years of security updates, on a 4,000 mAh battery in a 15.64 cm body; it ties the Pixel on the fact and loses on battery size and on the sample behind the listing, so it is recorded rather than carded
+- **rejected: Apple iPhone 16, 128 GB, Rs 69,900** — Apple prints no support commitment anywhere, so the years cannot be compared on the branch's fact; it is carded in the compact branch, where it wins on size
+
+**Google Pixel 9, 256 GB**
+- why: Seven years of updates, printed by Google, the longest commitment sold here.
+
+### Electronics / phones / compact
+- **branch gate** — A phone you can reach across with one hand and keep in a jeans pocket.
+
+**Apple iPhone 16, 128 GB**
+- what: Apple's 2024 phone: the A18 chip, a 6.1-inch OLED, a 48 MP main camera and the Camera Control button, in the same body and at the same money the 2023 model was still asking.
+- does: It is the current iPhone at the price the previous one was charging, which is the whole reason it is here: Rs 69,900 against the iPhone 15's Rs 69,999, a generation newer for a rupee less. What the money buys that Android at this price still does not match is the resale - Cashify pays Rs 43,800 for a used 128 GB iPhone 15 and will pay more for this - plus day-one iOS updates for five to six years, service in every city, and video that is steadier and better exposed than anything Android makes near this price. The A18 also runs Apple's on-device AI features, which the 15 does not.
+- beat: Where it loses: the screen is still 60 Hz in 2026, and next to a Rs 50,000 Android it looks a generation behind every time you scroll. It costs Rs 20,000 more than Samsung's S24, which is the better phone on paper and was this branch's pick until it went out of stock - at the Delhi pin it shows only Notify Me at Rs 49,999 - and the Pixel 8 in the alternative slot is Rs 17,000 less if you want Android now. There is no charger in the box, charging is 20 W, 128 GB fills quickly if you shoot video, and the A18 is not the fastest chip at this money. It suits someone inside Apple's ecosystem, or someone who upgrades every two or three years and would rather lose less at the end than pay less at the start.
+- why: The current iPhone, with years of updates ahead of it, in a size that still fits a hand.
+
+### Electronics / phones / camera
+- **branch gate** — The sensor size a specification database prints for every phone compared, so it is sensor against sensor.
+
+**Google Pixel 9, 50 MP main camera on a 1/1.31-inch sensor**
+- what: A phone whose main camera sits on a 1/1.31-inch sensor, the largest printed sensor of the three phones compared.
+- does: A larger sensor collects more light per pixel, which is what decides a night photograph more than the megapixel count does.
+- beat: The iPhone 16's main sensor is 1/1.56 inch from the same source, which is a smaller area, so it cannot match the Pixel in low light on the printed numbers.
+- why: A 50 MP main camera on a 1/1.31-inch sensor, the largest printed here.
+
+**Apple iPhone 16, 48 MP Fusion on a 1/1.56-inch sensor**
+- what: A phone whose 48 MP main camera sits on a 1/1.56-inch sensor with a bright f/1.6 lens.
+- does: It prints the focal length and the aperture, which tell a reader how wide the shot is and how much light the lens passes.
+- beat: Its sensor is smaller than the Pixel's 1/1.31 inch from the same source, so on the fact that decides low light it comes second.
+- why: A 48 MP main camera on a 1/1.56-inch sensor, smaller than the Pixel's.
+
+**Samsung Galaxy S25, 50 MP main camera on a 1/1.56-inch sensor**
+- what: A phone whose 50 MP main camera sits on a 1/1.56-inch sensor, the same size as the iPhone's.
+- does: It matches the iPhone on sensor area and prints more megapixels, which on the same sensor size buys resolution rather than light.
+- beat: It sits below the iPhone only because the iPhone's f/1.6 lens and 26 mm focal length are printed and this one's lens is not, so the two tie on the fact that decides and the tie is stated rather than invented.
+- why: A 50 MP main camera on a 1/1.56-inch sensor, the same sensor size as the iPhone 16's.
+
+### Electronics / phones / battery-life
+- **branch gate** — The capacity in mAh and the charging watts from one source for every phone compared.
+
+**Google Pixel 9, 4,700 mAh, 27 W wired**
+- what: A phone with a 4,700 mAh cell that charges at 27 W wired.
+- does: It carries the largest printed capacity of the phones compared here, which is the fact that decides how long a day it lasts.
+- beat: The iPhone 16 prints 3,561 mAh from the same source, more than a thousand milliamp hours less.
+- why: A 4,700 mAh cell at 27 W wired, the largest printed capacity here.
+
+**Samsung Galaxy S25, 4,000 mAh, 25 W wired**
+- what: A phone with a 4,000 mAh cell charging at 25 W wired and 15 W wirelessly.
+- does: It sits between the other two on capacity and beats the iPhone on charging watts.
+- beat: Its 4,000 mAh is below the Pixel's 4,700 and above the iPhone's 3,561, so it is second on the fact that decides how long a day lasts.
+- why: A 4,000 mAh cell charging at 25 W wired, between the Pixel's 4,700 and the iPhone's 3,561.
+
+**Apple iPhone 16, 3,561 mAh, 20 W adapter**
+- what: A phone with a 3,561 mAh cell that reaches half charge in about half an hour on a 20 W adapter.
+- does: It prints playback hours and a charging time rather than a capacity, which is how it measures a day.
+- beat: Its printed capacity is 3,561 mAh against the Pixel's 4,700 from the same source, so it lasts less on the number that decides.
+- why: 3,561 mAh, half charge in 30 minutes on a 20 W adapter, against 4,700.
+
+### Electronics / laptops / thin-and-light
+- **branch gate** — Chip and memory printed, battery hours and weight printed, and a screen figure in nits and pixels.
+
+**Apple MacBook Air 13in, M5, 16 GB / 512 GB**
+- what: The fanless 13-inch laptop that prints its chip, its battery hours and its screen brightness, and weighs 1.23 kg.
+- does: It runs a full working day on a charge, has no fan to clog or whine, wakes instantly, and drives two external displays over one Thunderbolt port. The screen is 500 nits, which is bright enough for a train seat and not for direct sun. What it does not do is upgrade: memory and storage are fixed at purchase.
+- beat: Thin-and-light laptops are sold here on the processor generation and the RAM figure, and the two facts that decide daily use - battery hours at a stated workload and screen brightness in nits - are usually missing. This is the machine that prints both, plus a weight, and it is the newest of its line rather than the discounted previous one. What it is not: repairable or upgradable, and not the cheapest way to get 16 GB. No buyer aggregate exists for this model yet, and the card says so instead of borrowing the M4's score.
+- why: 18 hours of video on a charge, a 500-nit screen, and 1.23 kg.
+
+### Electronics / laptops / laptops-gaming
+- **branch gate** — Chip and GPU printed with the graphics power in watts, the screen's refresh rate, and the price.
+- **branch emptyHead** — Waiting on a clean frame of the Lenovo LOQ
+- **branch empty** — The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price.
+
+### Electronics / laptops / business
+- **branch gate** — Chip, memory, battery hours and weight printed, with a warranty and an on-site service term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.
+
+### Electronics / laptops / laptops-refurbished
+- **branch gate** — The grade named, the battery's health stated, and a warranty written on the listing itself.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.
+
+### Electronics / tablets / ipad
+- **alternative Galaxy Tab A9+, 64 GB, Wi-Fi** — Rs 12,818 less and the better buy if the job is films, video calls and reading - an 11-inch screen and 4.5 from 42,203 owners. It has no card here only because no clean photograph of the silver body exists; the tablet itself is sound, and the apps are the thing you give up.
+
+**Apple iPad (10th generation), 64 GB, Wi-Fi**
+- what: A 10.9-inch iPad with the A14 chip, USB-C instead of Lightning, the newer flat-edge body and the front camera moved to the long edge so a video call frames you properly.
+- does: For reading, notes, streaming and calls it is the iPad to buy: a bigger screen than the 9th generation, the modern flat design, USB-C so the same cable charges it as your laptop and phone, and the landscape front camera that puts you in the middle of the frame instead of off to one side. 64 GB is plenty if the work lives in the cloud and the films are streamed; it is not enough if you keep a photo library or a stack of downloads on the device. Battery still runs a couple of days of light use between charges. And it beat its own successor on merit: the 11th generation is Rs 49,900 with 4.7 from 18,151 owners - Rs 21,132 more for a newer chip and a slightly bigger screen, which is not a trade worth making on a tablet bought for reading, notes and films.
+- beat: Where it loses: it takes the USB-C Apple Pencil, and the first-generation Pencil only through an adapter, so anyone sketching seriously should look at the Air. The screen is not laminated, so it reflects more than the Air's and the Pencil sits a fraction above the glass. 64 GB is the real limit. The price is the story though: the 9th generation, the old cheap way in, now lists at Rs 42,990 on Flipkart - more than this newer, better tablet - so there is no case for buying it. It suits a household tablet, a student reading and typing on a keyboard case, or a second screen for a laptop. What it is not good for, and what else does the job: the Galaxy Tab A9+ does the same reading, streaming and video-call work at Rs 15,950 - 4.5 from 42,203 owners on its own Flipkart listing - which is Rs 12,818 less than this iPad. The difference buys the app library that actually exists on iPadOS (Procreate, LumaFusion, the tablet builds of Word and Excel that behave like desktop software), an update run Apple has kept to five or six years on tablets this cheap, and a screen that stays smooth as the storage fills. If none of that matters and the job is films in bed, the Samsung is the better buy and the iPad is the wrong purchase.
+- why: For reading, notes and calls, on a screen bigger than the one before it.
+
+### Electronics / tablets / android
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The Galaxy Tab A9+ at Rs 15,950 was the budget pick and nothing more. The next Android tablet up, the Galaxy Tab S10 FE, does not have one price to quote: Samsung's own buy page shows Rs 54,999 for the silver 128 GB and marks it out of stock, Croma lists the same model at Rs 54,999, and Samsung's launch release says the series starts at Rs 42,999. What would open this is one buyable SKU at one price on a page that names it.
+
+### Electronics / tablets / with-keyboard
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What comes back for a tablet with a keyboard is a Lenovo Idea Tab Plus at 4.4 from 2,350, a Logitech keyboard at 4.5 from 1,207 and a OnePlus keyboard at 4.0 from 640 - the keyboards are not tablets, and the one tablet in the branch has no keyboard bundle with a record of its own.
+
+### Electronics / tvs / oled
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Searched as OLED, the branch returns LG's Crystal 4K LED line at 4.4 from 91,593 - which is not OLED. A true OLED set with a rating and a count in this branch did not come back, so there is nothing to put up.
+
+### Electronics / tvs / qled
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. What sells as QLED here is 4.2 from 21,256 ratings for a 43-inch T6D and 4.1 from 25,441 for a 75-inch X Pro, and neither is a panel worth spending on: the scores are high because the price is low, and the gate asks for the panel technology, the local dimming zones and the peak brightness in nits, none of which those listings print. What would open this is a QLED that prints its dimming zones and its measured brightness, which in this market means the brands selling at the top of the range rather than the ones selling on inches per rupee.
+
+### Electronics / tvs / led
+
+**LG 43UA73506LA 43-inch 4K LED smart TV, WebOS**
+- what: A 43-inch LED television: 3840 x 2160 at 60 Hz, WebOS with LG's apps and ThinQ, three HDMI and two USB ports, 20 W of sound, and a BEE label that reads 141.00 units a year. The panel is edge-lit LED, not full-array, not QLED and not OLED.
+- does: Free-to-air and streaming television in a room where the set sits six to eight feet from the sofa, which is what 43 inches is for. It upscales 1080p to 4K and runs the apps itself, so no stick is needed unless you want one for a service WebOS does not carry.
+- beat: What the card claims is the panel, the draw and the ports, not the picture of a dearer set: at 60 Hz this is the standard refresh, and the OLED and QLED branches beside it will beat it on contrast and motion for more money. The branch's other candidate was 43UT73006LA, the set the earlier note had chosen, and it is not on this card because no Indian retailer names that code with a price - Flipkart's LG 43-inch listing prints its series as NA. That substitution costs nothing on the panel: both are 4K LED at 60 Hz, UT73 is LG's 2024 series and this UA73 the 2025 one, so the newer set is what a named price buys. LG does not print a tier ranking between the two series, and the card does not invent one. What to watch in this branch is the model code, because LG sells three 43-inch 4K sets that look identical on a shelf - UT73, UA73 and UT80 - within a few thousand rupees of each other, and only the code tells them apart. One discrepancy stated rather than smoothed: the BEE label rendered on LG's own image prints the screen as 108.60 cm while LG's page and the retailer both say 109.22 cm, which is a certification rounding, not a different set.
+- why: A 43-inch 4K panel at 60 Hz drawing 141 units a year on its BEE label.
+
+### Electronics / tvs / projectors
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The projectors that sell are 4.0 from 2,230, 4.0 from 2,012 and 4.1 from 1,256 - all budget LCD units that look dim in a lit room. Nothing here has earned a place.
+
+### Electronics / cameras / mirrorless
+
+**Sony Alpha 7R VI full-frame body, 66.8 MP fully stacked**
+- what: The highest-resolution full-frame body sold in India, with a stacked sensor behind it.
+- does: The stacked sensor is what makes 66.8 megapixels usable: fast readout, blackout-free bursts, and an electronic finder that keeps showing the subject while the shutter runs.
+- beat: The Canon EOS R50 that stood here was an entry-level kit, chosen because it finds an eye at Rs 67,990. This is the other end of the same market. On resolution nothing else sold here comes close: Sony's own A7R V and Sigma's fp L stop at 61 MP, Canon's R5 II at 45, Nikon's Z8 at 45.7, Leica's SL3 at 60. What the stacked sensor adds is that those 66.8 MP are usable handheld and in burst, which is the part a resolution number alone does not tell you.
+- why: The highest-resolution full-frame body sold here, usable handheld at 66.8 MP.
+
+### Electronics / cameras / dslr
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Canon and Nikon have both moved their current catalogues to mirrorless, so what is still sold here as a DSLR is old stock at old prices, which is the opposite of the bar. What would open this is a current DSLR sold in India at a maker's printed price that is better at something a photographer would name - an optical finder that runs for a week on one battery, or a body that takes the older lenses natively.
+
+### Electronics / cameras / action
+
+**DJI Osmo Action 5 Pro, standard combo**
+- what: An action camera with the largest sensor in its class and a battery that lasts a ride rather than a clip.
+- does: A 1/1.3-inch sensor is the biggest on any action camera sold here, which is what decides how the footage looks after dark, and 240 minutes is one charge for a whole ride or dive.
+- beat: The Osmo Action 4 that stood here was the previous model, and its reason leaned on what cheaper cameras get wrong. GoPro's HERO13 Black, the other serious action camera, uses a smaller 1/1.9-inch sensor, so it loses the light this one keeps.
+- why: The largest sensor on any action camera sold here, and 240 minutes of recording on one charge.
+
+### Electronics / cameras / lenses
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here argued from ratings and counts, which is the frame that has just been ruled out. What would open this is a maker's own page printing the mount, the maximum aperture, the element construction and the Indian price for a lens that is the best at a use a photographer would name - a portrait prime, a fast standard zoom, a macro.
+
+### Electronics / wearables / smartwatches
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The volume sellers are 4.0 from 231,477 (a Fire-Boltt) and 4.3 from 152,327 (a Fastrack at Rs 1,699). At this price they are notification watches with a week of battery and a screen that scratches; nothing here is a watch I would spend my own money on.
+
+### Electronics / wearables / fitness-bands
+- **branch gate** — Screen and brightness printed, battery days at typical use, a water rating, and the sensors named.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Xiaomi's own spec sheet for the Smart Band 9 prints the facts this gate asks for - a 1.62-inch AMOLED at 192 x 490 and up to 1200 nits, up to 21 days of typical use on a 233 mAh battery, 5ATM water resistance, and the accelerometer, gyroscope, optical heart rate and ambient light sensors. It cannot be carded yet: Flipkart shows the Band 9 at Rs 2,148 but no listing could be matched to the model to read its rating, and the Mi Band figures already on file (4.2 from 181,086) belong to the line rather than this model. What would open this is the Band 9's own listing with its rating, or a maker price with a marketplace figure beside it.
+
+### Electronics / wearables / rings
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Smart rings barely sell here: the boAt Smart Ring is 3.4 from 290 ratings and the Plus 3.6 from 196, both under the floor. The gate asks for the sensor set, the battery hours and the subscription, because a ring that charges a monthly fee is a different purchase from one that does not. What would open this is an Oura or an Ultrahuman with an Indian listing and a printed subscription term - the products that define the category do not currently sell here with a rating behind them.
+
+### Electronics / audio / earbuds
+- **branch gate** — Driver size, ANC depth with the state it was measured in, codec set and battery hours with ANC on.
+
+**Sony WF-1000XM5 earbuds**
+- what: Earbuds that cancel the most noise in this branch, measured rather than claimed, with the codecs to keep a high-resolution file intact.
+- does: They cut the room down to near silence on a flight, hold eight hours with the cancelling on, and switch between a laptop and a phone without being re-paired. The fit takes a few days to settle, which is the complaint that repeats in the reviews and in the independent test.
+- beat: The buyer score and the measurement disagree here, and the measurement wins: Flipkart's crowd scores the Samsung Buds3 Pro higher, 4.5 against 4.2, while SoundGuys measures this one's noise cancelling at 8.7/10 against the Samsung's 7.6. Noise cancelling is the thing earbuds at this price are bought for, so the lower-rated pair is the better product at the job. What it is not: the cheapest, and not the one with the biggest buyer record - 831 ratings is a real sample but a smaller one than the Nothing's 5,396.
+- why: The best noise cancelling here: SoundGuys measures 8.7/10 against the Samsung's 7.6.
+
+**Samsung Galaxy Buds3 Pro**
+- what: A two-way earbud with a planar tweeter, rated against dust as well as water, and the highest buyer score in the branch.
+- does: It plays louder and cleaner at the top end than a single-driver earbud, survives a dusty commute at IP57, and gives six hours with the cancelling on. Calls are its weak point - microphone quality is the complaint that repeats in the reviews.
+- beat: It wins the crowd and loses the measurement: 4.5 from 1,379 buyers against the Sony's 4.2 from 831, but SoundGuys measures its noise cancelling at 7.6/10 against the Sony's 8.7. So this is the pair to take if you want the two-way driver, the dust rating and the higher score, and the Sony is the pair to take if cancelling is the job. Two facts a buyer should know: early production units had a quality-control problem serious enough that Samsung suspended deliveries while it reviewed them, and the Silver variant was out of stock on the day of the read.
+- why: A two-way planar tweeter, IP57, and the highest buyer score in the branch.
+
+**Nothing Ear (a) earbuds**
+- what: The cheap way into LDAC and adaptive noise cancelling, with the biggest buyer record in the branch and a battery that worries its owners.
+- does: It does most of what the expensive pairs do for a third of the price: three levels of cancelling, LDAC for high-resolution files, and a small case that charges in ten minutes for ten hours of listening with the cancelling off. The ChatGPT feature is reported to work only with a Nothing or CMF phone, which is worth knowing before buying it for that.
+- beat: This is the value end and the card says so plainly. Against the Sony and the Samsung it gives up measured cancelling depth and build, and it keeps the codec set and most of the battery life for Rs 5,999 against Rs 14,240. The reason it is not the lead card is durability: battery failure inside a year is the complaint that repeats across the reviews, with three separate owners reporting it in the text read, and that is a worse fault than a weaker ANC curve. A buyer who wants the cheapest pair that does the job should take this one knowing the risk; a buyer who wants it to last should not.
+- why: Five thousand buyers at 4.1 for a third of the price, and a battery that fails inside a year.
+
+### Electronics / audio / headphones
+- **branch gate** — Driver size, battery hours with ANC on, and whether the maker prints a measured response.
+
+**Sony WH-1000XM5 headphones**
+- what: A 250-gram headphone that prints a measured-style frequency response and runs thirty hours on a charge.
+- does: It plays for a long-haul flight without a cable, folds flat into a bag, and takes a three-minute charge for three more hours. Calls are the weak point: microphone quality is the criticism that repeats in the reviews, which matters if the headphones are for meetings.
+- beat: It is the only headphone in this branch with a real buyer record on Flipkart, and it clears the floor at 4.5 from 991 - a count just under the comfortable thousand, which is why it is on the face. Sony prints a frequency response, 4 Hz to 40 kHz, which most makers in this market do not, and that is the fact worth having: a maker who publishes a response expects to be measured. What it is not: the cheapest, and not the best for calls.
+- why: 250 g, 30 hours a charge, and a frequency response Sony is willing to print.
+
+### Electronics / audio / speakers
+- **branch gate** — Driver configuration, printed power in watts and battery hours, with the maker's claim marked as a claim.
+
+**JBL Flip 6 speaker**
+- what: A two-way portable speaker with a real tweeter, a printed frequency response and the fewest one-star ratings in the branch.
+- does: It plays loud enough for a room or a terrace, survives rain and dust at IP67, runs twelve hours, and pairs with a second JBL for stereo. It is not the lightest or the prettiest; what it is, is the one whose buyers complain least.
+- beat: It leads on the evidence rather than on the buyer score: the Marshall scores higher, 4.6 against 4.5, but the Marshall's headline 30-hour battery is a claim SoundGuys measured short, and connection trouble repeats in its reviews. Here the claims hold - a printed response, a printed 20 W, and the lowest one-star share of any audio product read, 5.4 per cent - so the cheaper, lower-scored speaker is the better object. What it is not: a hi-fi speaker. It is a portable that survives a bag.
+- why: IP67, 20 W of real output, and the fewest one-star ratings in the branch.
+
+**Marshall Emberton II speaker**
+- what: Marshall's 360-degree sound in 0.7 kg, with a 30-hour battery claim that does not survive a measurement.
+- does: It fills a room from any side, lasts a long weekend on one charge in practice, and takes rain at IP67. It connects over Bluetooth 5.1, which is the older standard here, and the reviews say the connection drops more than it should.
+- beat: It has the highest buyer score in the branch, 4.6 from 1,613, and it does not lead for one reason: the 30-hour figure on the box is a claim, and SoundGuys' own battery test measured short of it. Marshall prints a response and a driver count, which is more than most, but a maker whose headline number fails a measurement does not get the lead card while a cheaper speaker with a printed 20 W and a 12-hour figure that holds is sitting next to it. Buy this one for the sound and the look; do not buy it for the battery.
+- why: Marshall's 360-degree sound in 0.7 kg, with a 30-hour claim measured short.
+
+### Electronics / audio / soundbars
+- **branch gate** — Driver configuration, printed power, channel count, and whether a measurement exists beyond the spec sheet.
+
+**Sony HT-S2000 soundbar**
+- what: A bar that decodes Dolby Atmos and DTS:X and carries its own subwoofer, so there is no second box to place.
+- does: It gives a small or medium room real height and rear cues from one 800 mm bar, takes a console and a TV through one eARC port, and needs no separate sub. Owners and the independent verdict agree on the room size it suits, which is the useful fact: it is not a large-room system.
+- beat: This branch had nothing carded, and this is the first bar with a live buyer record that clears the floor: 4.4 from 639, and 639 is the whole count on the listing, so it is a thin sample and the count is on the face. What it is not: a bar with a separate subwoofer, and not one for a big room. The card says both.
+- why: Dolby Atmos and DTS:X with the subwoofer built into the bar.
+
+### Electronics / chargers-and-cables / charging
+- **branch emptyHead** — Not built yet
+- **branch empty** — One rule covers the whole drawer: buy the maker's own, and match the spec to the device. A charger: use the one in the box, and if you need a second, the phone maker's own for that model - Samsung's 45 W USB-C for a Galaxy that takes 45 W, Apple's 20 W for an iPhone - at the wattage the phone actually draws. A 25 W phone charges no faster on a 45 W brick, and a 45 W phone on a 25 W brick charges slower than it should. A cable: the one in the box, or a branded one that names the standard and the wattage it carries. Two C-to-C cables that look identical can be limited to 480 Mbps and 3 A, and that is where most slow-charging complaints come from. A power bank: the capacity you will actually carry rather than the biggest number, from a brand whose cells are known - a 20,000 mAh brick that weighs like a paperback stays at home. Third-party GaN adapters earn their place for travel, where one brick replaces three, and only when the listing names the fast-charge standard your phone uses. A charger is not worth researching like an appliance: buy the maker's own and be done.
+
+### Electronics / storage / portable-ssd
+- **branch emptyHead** — Searched: only hard disks sold here
+- **branch empty** — What comes back as a portable SSD is a spinning disk: WD Elements, WD My Passport and Seagate One Touch are all hard drives. A true portable SSD with a rating and a count in this branch did not come back.
+
+### Electronics / storage / hard-drives
+- **alternative Expansion 2 TB portable drive** — Rs 3,332 more for a terabyte less, and what it buys is insurance: 11,900 owners against the WD's 838, and three years of Seagate's clean-room data recovery bundled. Worth it if the drive will hold the only other copy of something you could not bear to lose; otherwise the WD above is the better buy.
+
+**WD Elements 3 TB portable hard drive**
+- what: A 3 TB portable hard drive in WD's plain black Elements shell, USB-powered, no software needed to use it.
+- does: It is the best value in the branch by a distance: three terabytes for Rs 8,667 works out at Rs 2,889 a terabyte against the Seagate's Rs 6,000, so you get a terabyte more and pay Rs 3,332 less. For the job a portable mechanical drive actually does - a second copy that is not in the same account as the original, in a drawer or at a relative's house - capacity per rupee is the only number that matters, and nothing in this lane beats it. It needs no connection, no subscription and no company's continued goodwill, and it mounts on Windows and Mac without a driver.
+- beat: Where it loses: there is no power switch, so the only way to turn it off is to pull the cable, and it spins up every time the laptop wakes if you leave it attached. It is a portable drive, which means it is built to be carried and used, not to sit plugged in as the backup that runs every night - bus-powered drives spin down and sleep, and a desktop drive or a NAS is the right object for that. There is no recovery service bundled: if it fails with the only copy of something on it, that is a specialist bill, where the Seagate in the alternative slot includes three years of exactly that. It has no hardware encryption either, so anything sensitive on it is readable by anyone who plugs it in. Mechanically it is slow next to an SSD, it runs warm under a long copy, and mechanical drives tend to die without warning rather than gracefully. It is not the drive to edit from, and it is not a backup on its own - it is the cheap second copy.
+- why: Three terabytes for a photo library, on a drive that needs no software.
+
+### Electronics / storage / nas
+- **branch emptyHead** — Searched: only external drives, no NAS units
+- **branch empty** — NAS drives come back as external hard disks rather than NAS-rated units; no enclosure or NAS drive with a rating and a count in this branch came back as something to recommend.
+
+### Electronics / watches / mechanical-dress
+- **branch gate** — An automatic movement named, a case size printed, and a service route in India.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The Seiko Presage that stood here was the best dress watch at its price, which is the frame that has gone. A dress watch that beats the Submariner in the branch beside it on merit, at a price a reader can check, has not been found: the Reverso Tribute, the Lange 1 and the Patek 5811 are all finer watches, and none of the three publishes an Indian price - JLC prints price on request, Lange and Patek print nothing here. What would open this is a dress watch with a house or authorised-retailer Indian price that beats the Submariner on movement and finishing.
+
+### Electronics / watches / dive-and-sports
+- **branch gate** — A depth rating, a bezel that turns one way, and a crystal named.
+
+**Rolex Submariner Date 126610LN, Oystersteel, 41 mm**
+- what: The reference mechanical watch: a 300 m diver in steel that is also the one you wear to dinner.
+- does: It is the whole of what a mechanical watch has to do in one object - in-house movement held to -2/+2 seconds a day, 70 hours of reserve, 300 m, and a bracelet that takes a desk and a sea wall without being a special-occasion watch.
+- beat: The Seiko Prospex that stood here was the best diver at its price, which is the frame that has gone. Above this sit finer watches - the Lange 1 with its 368-part hand-finished calibre, the Patek 5811 in white gold, the Reverso Tribute - and not one of the three publishes an Indian price: JLC prints price on request, Lange and Patek print nothing here. A card cannot quote a number nobody can check, so they are named rather than carded. What the Submariner has is a house price and a boutique you can walk into.
+- why: The best mechanical watch here at a published price: 300 m, 70 hours.
+
+### Electronics / watches / daily-quartz
+- **branch gate** — A movement named, a sapphire or mineral crystal stated, and a battery or solar line.
+
+**Grand Seiko Grand Seiko Heritage Quartz SBGX265, 37 mm**
+- why: 9F62 quartz at plus or minus 10 seconds a year, in a 37 mm sapphire case.
+
+### Electronics / watches / smartwatch-iphone
+- **branch gate** — Sensors named with what they measure, battery life in days, and the iPhone it needs.
+
+**Apple Apple Watch Ultra 4, 49 mm titanium**
+- why: A 49 mm titanium case rated to 100 m, 50 hours of use, ECG on the wrist.
+
+### Electronics / watches / smartwatch-android
+- **branch gate** — Sensors named with what they measure, the battery figure the maker prints, and the Android version it needs.
+
+**Samsung Samsung Galaxy Watch8 Classic, 46 mm**
+- why: A rotating bezel over sapphire, 5 ATM and IP68, on 445 mAh.
+
+### Fitness and health at home / home-gym / dumbbells
+- **branch gate** — Hex heads that will not roll or mark the floor, on a knurled handle, at a weight you keep lifting.
+
+**Kore Rubber Coated Hex Dumbbells, 10 kg Pair**
+- what: A pair of 10 kg fixed dumbbells: cast hex heads in a rubber casing, on a knurled chrome steel handle, with the weight moulded into the head so you can see which one you picked up.
+- does: The hex shape stops them rolling across the floor between sets, and the rubber casing is what saves your floor and your neighbours when you put them down, which matters more in a flat than in a gym. Ten kilos a hand is a useful middle: light enough for raises and rows, heavy enough for presses for a good while.
+- beat: Fixed dumbbells have no collar to work loose and nothing to adjust, which is why a pair like this outlives most of the gym you buy around it; the rubber is the part that ages, and at home it is not being dropped from overhead. Kore's own site shows 3,000 for this pair today, so Amazon is 101 cheaper. The knurling is fine enough to grip without tearing your palms.
+- why: Hex shape stops them rolling between sets; the rubber saves the floor.
+
+### Fitness and health at home / home-gym / resistance-bands
+- **branch gate** — Enough resistance, in a form that fits in a flat, to train pulling as well as pushing.
+
+**Strauss Silicone resistance loop bands, set of five levels**
+- what: Five silicone loop bands from extra light to extra heavy for Rs 404, for glute work, warm-ups and the rehab exercises a physio hands you.
+- does: Loops are a different tool from tubes: they go around the thighs or the ankles and stay there, which is what makes them good for hip work, side steps and the warm-up that stops a knee hurting. Silicone does not smell like latex and does not perish in a hot room, and five levels means you can start at the light one and actually progress.
+- beat: A loop gives a fixed length, so the resistance range is narrow and it will not replace a tube for pressing or pulling movements. The lightest two are barely resistance at all for a trained person, and the heaviest can roll up the leg mid-set. Suits anyone doing glute or hip work at home, and anyone who has been given band exercises by a physio; a full home gym needs the tube set above as well.
+- why: Loops stay round the thighs on their own, which is what makes them usable.
+
+### Fitness and health at home / home-gym / benches
+- **branch gate** — A bench that prints its maximum user weight including the lifter, the pad thickness and the base material.
+- **branch emptyHead** — No bench here clears four stars on a real sample
+- **branch empty** — The benches with four-figure samples are both rated 3.8 - SLOVIC's seven-position bench from 4,563 ratings and Sporto's S-102 from 1,163 - and the ones that clear four stars are rated by a few hundred people at most (Lifelong 4.4 from 429, Sparnod 4.1 from 56). Boldfit's ProLift prints the two things a bench ought to print, a 250 kg capacity and eight backrest positions on a triangular steel frame, at Rs 4,899, but prints no pad density and carries no rating count anywhere. Pad density is printed by no bench sold in India at any price, so the gate here is answerable and the door is what closes the branch: the market's benches are either cheap and rated low by thousands or decent and rated by hundreds.
+
+### Fitness and health at home / home-gym / bars-and-plates
+- **branch gate** — A bar that prints its tensile strength in PSI, its maximum load in kg and a warranty against bending.
+- **branch emptyHead** — No bar prints its tensile strength, and no set is rated by a thousand
+- **branch empty** — Re-read at the makers on 29 Dec 2026. Kore's own store lists a 26 mm weight-lifting bar at Rs 3,000 and its product record carries no description at all - no tensile strength, no shaft diameter tolerance, no bearing type - so the maker route that was missing is now tried and still empty. YMD's 7 ft bar is 4.3 from 164 ratings, LCARNO's 5 ft 4.5 from 89, Konark's 4.1 from 23, and none of them states bar tensile strength or plate tolerance. That is the one place in a home gym where a wrong number is a broken wrist, so the branch stays closed with both halves of the reason named.
+
+### Fitness and health at home / yoga-and-mats / mats
+- **branch gate** — Enough grip and cushion to do floor work on a hard floor, without spending like a studio.
+
+**Boldfit Pro Align 6 mm TPE yoga mat with strap**
+- what: A 6 mm mat in TPE with alignment lines printed on it and a strap to roll it up, light enough to carry to a park and thick enough for a knee on a hard floor.
+- does: TPE is the material that matters here: it grips a tiled floor when your hands are sweaty and it does not carry the rubber smell that PVC and NBR mats have for the first month. Six millimetres is the useful middle - enough under a knee and a wrist for floor work, thin enough that you do not wobble doing a balance pose, which is what 10 mm and 12 mm mats cost you.
+- beat: Where it loses: 6 mm is still thin for kneeling lunges on a concrete floor, and TPE tears at the edges if you drag it rather than roll it. The alignment lines are printed, not embossed, so they wear at the hand and foot spots first. Boldfit prints no buyer rating or count on its own page and its description is boilerplate, so the case rests on the material and the thickness rather than on other people's experience. Suits a home practice or a class you walk to, not a studio that supplies mats.
+- why: Grips a tiled floor with sweaty hands, and does not hold a smell.
+
+### Fitness and health at home / yoga-and-mats / blocks
+- **branch gate** — A block that prints its maximum load in kg, its dimensions in cm and its foam grade - EVA, and how dense.
+- **branch emptyHead** — No block here is rated by a thousand people
+- **branch empty** — The yoga blocks in this market are Rs 250 to Rs 550 accessories, and the best samples are HOMEGALLEY's pair with a belt at 674 ratings, Strauss at 379 and GOCART at 285. Nothing reaches four figures, so the branch is closed by the door rather than by the gate: a block either holds your weight on one hand or it does not, and no listing that sells enough of them to be worth trusting has been found.
+
+### Fitness and health at home / yoga-and-mats / straps
+- **branch gate** — Reach the parts of a stretch your hands cannot.
+
+**Boldfit Cotton yoga belt and stretching strap, 9 ft, with loop**
+- what: A nine-foot cotton strap with a metal loop at Rs 146, for reaching the parts of a stretch your hands cannot.
+- does: It does one job and does it: holding a foot in a hamstring stretch, keeping the shoulders open in a doorway stretch, or giving a beginner the reach for a seated forward fold. Cotton grips skin and does not slide, the loop takes a foot or a hand, and nine feet is long enough for a tall man. At Rs 146 it costs less than a mat and does the job a mat cannot do.
+- beat: It is a strap - it adds no resistance, so it does nothing for strength, and the metal loop is the part that will eventually rub or bend. Anyone with normal flexibility will use it twice and forget it. Suits a man who is stiff in the hamstrings or shoulders and will not pay for a physio's band.
+- why: Holds a foot in a hamstring stretch and keeps the shoulders open.
+
+### Fitness and health at home / recovery / massage-guns
+- **branch gate** — Enough stroke to reach a muscle under your own weight, from a maker who will service it.
+
+**AGARO Galaxy Gun Massager, 25 W, 4 heads**
+- what: A cordless percussion massager: a 25 W motor driving a piston at up to 3,500 strokes a minute, six speeds, four heads and a 4,000 mAh battery that AGARO rates at about three hours of use from a five-hour charge. It is for the shoulder and lower back that stiffen through a desk day, and for legs the morning after a run.
+- does: The point of the tool is that the head keeps its rhythm into a muscle for as long as you hold it there, so the pressure stays even instead of fading the way a hand does after a minute. The four heads change what it can reach: the round one for a broad back, the flat one along the spine, the bullet into the knot beside the shoulder blade, and the fork either side of the spine. Six speeds let you start light on the neck and press harder into the glutes. AGARO does not publish the stroke depth, so judge it by the muscle it reaches rather than by the number on the box.
+- beat: It loses on force. Rs 2,109 buys a real brand's gun with a one-year warranty and AGARO's service behind it, not the best gun made: a 25 W motor slows when you lean your weight into it, and the deeper, quieter machines that hold their stroke under load cost three to five times as much. Cost to own is the gun and nothing much else, because the battery is the part that ages and it is covered for the first year.
+- why: Keeps its rhythm into a muscle for as long as you hold it there, which is what loosens a knot.
+
+### Fitness and health at home / recovery / massage-chairs
+- **branch gate** — A chair that can be serviced where you live, because 60 kg cannot be carried to a service centre.
+- **branch emptyHead** — No chair has owners and service in Delhi
+- **branch empty** — A full-body chair is the one thing in this group that can genuinely give a desk-bound back an hour back, and India is the wrong market for it right now. The only full-body chair on a major listing with any rating base is a Rs 54,999 zero-gravity unit with 82 ratings, and the cheap chairs are recliners with a vibrating pad in them. A chair weighs 60 kg or more, so it cannot be carried to a service centre: it has to be fixed where it stands. When one has enough owners behind it and names on-site service in Delhi, it goes here.
+
+### Fitness and health at home / recovery / foam-rollers
+- **branch gate** — Something that gets into a tight muscle at home, without a massage appointment.
+
+**Fitness Scout Grid foam roller, 33 cm**
+- what: A hollow EVA foam roller 33 cm long and 15 cm across, with a grid of raised blocks cut to different depths, for rolling out a back, a calf or a thigh on the floor at home.
+- does: The grid is the point. A flat roller presses evenly and the muscle slides away from it; the raised blocks dig in at intervals and the gaps let the tissue sink, which is the difference between a pleasant roll and one that reaches a knot. The 15 cm diameter is the other useful number: it is wide enough to lie on without the roller rolling out from under your spine, and small enough to get under a calf. 33 cm is one thigh or the length of a spine, which is all a home roller needs to be.
+- beat: Where it loses: it is foam, and foam softens. The listing says high density and multi-density, which is a description rather than a number, and no roller sold in India prints a density figure in kg per cubic metre, so how long this one stays firm is the one thing this card cannot tell you. The hollow core helps, because a hollow roller keeps its shape better than a solid one under a body's weight, but it is still the part that will give first. The 4.2 is a real sample at 5,706 ratings, which is more than any other roller in this search carries.
+- why: The raised blocks dig in where a flat roller slides over a tight quad.
+
+### Fitness and health at home / recovery / compression
+- **branch gate** — Compression that states its pressure in millimetres of mercury, worn for a reason rather than a feeling.
+- **branch emptyHead** — Compression is a pharmacy purchase, not a shelf pick
+- **branch empty** — The compression listings here are unbranded socks and sleeves with no rating counts at all, and the ones that work are graduated 18-21 mmHg garments sold through pharmacies and physios rather than marketplaces. A card would send him to a listing with no evidence behind it. What would earn the place is a named graduated-compression brand with a real count and a stated mmHg.
+
+### Food and pantry / honey / manuka-umf-or-mgo
+- **branch gate** — A grade with real antibacterial activity behind it, from a brand the honey association lists.
+- **branch desc** — The grade is the whole product here, and a grade is only worth reading if the brand is licensed to use the mark. The association publishes its licensee list, and this card carries the licence number it found there rather than the number on the jar alone. It also carries the conversion, because readers compare UMF and MGO as if they were two products: UMF 10+ is MGO 263+, and the same honey gets sold under either figure.
+- **alternative Manuka Honey UMF 10+ MGO 263+ 500 g** — Same UMF 10+ grade and the same MGO number, in a 500 g jar at roughly half the price per gram.
+
+**Manuka Health Raw Manuka Honey, UMF 10+, MGO 263+**
+- what: Raw, unpasteurised Manuka honey from New Zealand, certified UMF 10+ and MGO 263+.
+- does: That grade is the first with real antibacterial activity, so a teaspoon does what you bought it for, and both numbers are printed on the jar.
+- beat: What the jar promises is specific and printed on it: UMF 10+ and MGO 263+, a licensed grade rather than a marketing word, with 8,038 buyers at 4.8 behind it and the brand on the association licensee list. What it does not promise is a high grade: this sits at the lower end of the certified scale, so it is a daily spoon rather than the high-MGO jar sold for a sore throat.
+- why: The grade is the point: measured antibacterial activity, not just a honey label.
+
+### Food and pantry / honey / raw-and-unprocessed
+- **branch gate** — Honey that was never heated past the hive, from a named forest or flower.
+- **branch desc** — Raw honey is the part of this aisle where the claim and the proof separate. The jar in this branch is harvested from forest, unheated and unfiltered, and the maker says every batch is NMR tested in Germany, which is the test that catches the syrup adulteration Indian honey is known for. What the maker does not do is name the laboratory or publish a report, so the card says that too: the claim is a claim until the batch report is in your hands, and an FSSAI licence is not a substitute, because the 2020 CSE investigation bought honey on Indian shelves with licences and found most of it adulterated.
+
+**DADEV NMR Tested Raw Forest Honey, 250 g glass jar**
+- what: Raw, unheated forest honey in a 250 g glass jar. Multi-floral rather than single-source: the bees work whatever is flowering in the forest, so the honey is darker and stronger than a mono-floral jar and it changes with the season.
+- does: Raw means it has not been heated or fine-filtered, so pollen and enzymes stay in and the honey crystallises in winter, which is normal rather than a fault. The maker ships an NMR test report with the batch, and after the CSE investigation found 77 per cent of the honey it bought was adulterated, a test report is the whole point rather than marketing.
+- beat: At Rs 1,032 a kilo it is the expensive way to buy honey, and it will not taste the same twice, because it is a forest harvest and not a formula. Crystallisation puts people off; stand the jar in warm water and it goes liquid again. The purity claim is the part to hold at arms length: the maker says every batch is NMR tested in Germany and publishes neither the laboratory nor a report, so the strongest evidence behind this jar is a test you cannot read. Suits someone who eats honey by the spoon or in warm water rather than baking with it.
+- why: Unheated and unfiltered, so the pollen stays in and it crystallises like real honey.
+
+### Food and pantry / honey / single-origin-floral
+- **branch gate** — One flower and one region, so the jar tastes of that flower and nothing else.
+- **branch desc** — A single-origin claim is worth what the jar prints beside it: the flower, the region it was gathered in, and the season. This one names the litchi blossom, Bihar and West Bengal, and the annual flowering window, and it is monofloral rather than a blend with litchi essence, which the maker says in terms. The purity claim is NMR testing on every batch with no laboratory named and no report published, so the card calls it a claim. It is the only jar in this branch so far; the second candidate, a jamun honey that names its region and its March and April harvest, was held because one of its published reviews is a machine-written review pasted in whole, and a store that prints that has not earned a rating on a card.
+- **branch emptyHead** — Single-origin honey is rated in the dozens
+- **branch empty** — Single-origin Indian honey is sold by small producers and rated in small numbers: Bonphool's lychee, mustard and eucalyptus set is 4.5 with 64 ratings, ORGBLENDZ eucalyptus 4.2 with 47, and the best-rated single-origin jar on the site, BEQVILLE's NMR-tested honey, has 386. None has the buyers behind it to stand on, so the branch stays empty rather than sending you to a jar nobody has opened.
+
+**Shuddhta Organic Litchi Blossom Honey, raw and monofloral, 500 g**
+- what: A raw monofloral litchi honey from litchi orchards in Bihar and West Bengal, in a 500 g jar, at about Rs 1,030 a kilo.
+- does: Monofloral means the bees worked the litchi flowering and little else, so the jar tastes of one flower rather than of whatever the season offered, and it is pale and mild rather than dark and malty. Cold filtering takes out wax and debris without heating the honey, so the pollen stays in and it will crystallise in winter, which is normal. The four jar sizes make it cheap to try: a 50 g jar costs Rs 74.
+- beat: Where it loses: no laboratory is named for the NMR testing and no batch report is published, so the purity claim is a claim, and the page prints no moisture figure, which is the number that decides whether honey keeps. The reviews are the maker own, on the maker own store, and several of them share the same phrasing, so 59 is a small sample rather than a market. What it does have is the thing a single-origin jar needs: a named flower and a named region, in writing, on the page.
+- why: Bees worked the litchi flowering and little else, so it tastes of one flower.
+
+### Food and pantry / honey / everyday-blended
+- **branch gate** — A blend that is honest about what is in it, at a price you can stir into tea twice a day.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here, Saffola Honey Active, rested on a 2020 adulteration test rather than on the honey in the jar, and a blended honey cannot be the best of anything when the raw and single-origin branches are two doors away. What would open this is a blended or everyday honey that prints its own NMR results and where the nectar came from, at a price a household would pay for a kilo.
+
+### Food and pantry / honey / infused
+- **branch gate** — Honey with something steeped in it that you can taste, not a flavour name printed on a label.
+- **branch emptyHead** — No infused jar has both a printed infusion and a buyer base
+- **branch empty** — Infused honey fails the same way soft luggage does, on two facts at once. The listings that carry a real buyer count on Flipkart are tulsi and ginger jars rated 4.1 from 76, 4.1 from 57 and 3.4 from 5, all under the shelf bar, and none of them prints how much of the infusion is in the jar, which is the number that would tell you whether you are buying honey with ginger in it or honey with a flavour name on the label. The house stores that do print their ingredients have no review base at all, and the one that prints composition and a count together, Indigenous Honey, publishes a machine-written review in its own list. So the branch stays empty. It fills the day a maker prints the grams of infusion per jar beside a real sample.
+
+### Food and pantry / oils-and-ghee / cold-pressed
+- **branch gate** — Pressed without heat or solvent, in a bottle that says so and names what was pressed.
+
+**Indus Valley Bio Organic Extra Virgin Coconut Oil, cold pressed, 350 ml**
+- what: Extra virgin coconut oil, cold pressed and unrefined, in a 350 ml jar. The same oil does the cooking, the skin and the hair.
+- does: Cold pressing keeps the coconut taste and the lauric acid that heat and solvent refining take out, so it behaves like coconut oil should - solid below about 24 degrees, liquid above, and it smells of coconut rather than of nothing.
+- beat: It wins on being genuinely unrefined and on the rating base behind it: 17,401 ratings at 4.3, and a jar that is extra virgin rather than 'pure' refined coconut oil. Where it loses is smoke point - unrefined oil smokes lower than refined, so it is not the fat for a hot deep fry - and the price per litre is roughly double a refined coconut oil. Cost to own: about Rs 500 a jar, and a household using it daily goes through three or four a year. Suits south Indian cooking, skin and hair; for deep frying, a refined oil is the right tool.
+- why: Cold pressing keeps the coconut taste and the lauric acid that refining takes out.
+
+### Food and pantry / oils-and-ghee / refined
+- **branch gate** — A neutral oil for frying that says what it was refined from and how hot it can go.
+
+**Saffola Active Rice Bran and Soyabean Blended Oil, 4 x 0.84 kg**
+- what: A refined blend of rice bran and soyabean oil in four one-litre pouches. Rice bran carries oryzanol and a good fatty acid profile; blending it with soyabean brings the cost down.
+- does: It is a neutral, high-smoke-point oil for everyday Indian cooking - frying, tadka, baking - at about Rs 178 a litre. The blend is the point: rice bran alone is expensive, and soyabean alone is thin.
+- beat: It wins on price and on the rating base: 1,05,973 ratings at 4.4, and cheaper per litre than any cold-pressed oil here. Where it loses is on processing - refining strips the minor compounds a cold-pressed oil keeps - and it is a blend, so you cannot say what the ratio is from the pack. Cost to own: Rs 178 a litre and nothing else to buy, so a family's yearly bill is the number of litres it gets through and not a figure the maker prints. Suits everyday frying and baking; for a finishing oil or a cold-pressed cooking fat, take the coconut oil in this category.
+- why: A neutral oil that takes high heat without smoking, which is what frying and a tadka need.
+
+### Food and pantry / oils-and-ghee / extra-virgin-olive
+- **branch gate** — First-press olive oil, unrefined, bought to use raw rather than to fry in.
+- **branch emptyHead** — The harvest date is printed at one maker; the owners are not
+- **branch empty** — Re-read on 29 Dec 2026, this time at a maker rather than the two that were dead. borgesindia.com and colavita.in still do not resolve, but Jaypore Olives' own store prints what this branch said nobody prints: the current batch is the produce of HARVEST-SEPTEMBER 2026, with cold extraction, Rajasthan-grown polycultivar olives and 0.28% free fatty acid as oleic acid, at Rs 500 for 250 ml, Rs 1,000 for 500 ml and Rs 2,000 for a litre. The branch is carded on that. What is still missing is owners: the store prints no rating at all.
+
+**Jaypore Olives Extra virgin olive oil, first press, 500 ml**
+- what: A first-press extra virgin from olives grown in Rajasthan, with the month it was picked printed on the record, at Rs 1,000 for 500 ml.
+- does: A harvest date is the one fact that tells you whether an extra virgin is this season's or last year's, and it is what the price difference between a Rs 900 litre and a Rs 2,400 litre actually buys. September 2026 is the current batch, so the fruit is months old rather than a year, and 0.28% free fatty acid is a fresh-oil number - under 0.8% is the legal ceiling for extra virgin and good oils run 0.2 to 0.3.
+- beat: No rating count anywhere, so nothing here rests on other buyers. It is a single-estate Indian oil rather than a Mediterranean one, which means the flavour is its own thing and not the reference point a Tuscan or a Greek oil would be. Buy the 250 ml first if you have not tasted it.
+- why: A harvest date on the bottle, which is the one fact that matters for an extra virgin.
+
+### Food and pantry / oils-and-ghee / a2-ghee
+- **branch gate** — A single-breed A2 ghee, churned from curd, in a jar you will finish before it turns.
+
+**Anveshan Bilona-Churned A2 Desi Cow Ghee, mason jar, 750 ml**
+- what: Ghee from Hallikar cows, made the long way: milk set to curd, curd churned to butter, butter simmered down. Hallikar is a single Karnataka draught breed, so the jar is one breed's milk rather than a blend of whatever the collection route brought in that morning. Anveshan's own page names the breed and the state, and the jar carries the net weight and FSSAI number.
+- does: The curd route is what you taste. Butter churned from cultured curd carries a faint tang and a caramel smell that cream-separated ghee does not have, and the ghee sets grainy rather than smooth. It also means a lower yield from the same milk, which is most of why the jar costs what it does. For someone who eats ghee with a spoon over dal or on a hot roti, that aroma is the whole point; for someone using it as frying fat, it is money burned.
+- beat: Where it loses is on price and on proof. At Rs 1,336 for 750 ml it works out to about Rs 1,780 a litre, roughly twice a supermarket tin, and the A2 claim rests on the brand's word, because no breed test travels with the jar. The mason jar is also a jar you spoon from, not a tin you can put on a flame. Cost to own: Rs 1,780 a litre, and how long a jar lasts follows the spoon you use rather than any serving the maker prints. Suits a household that treats ghee as a finish, not a cooking medium; if you fry in it, buy a plain tin and spend the difference on the good stuff for the table.
+- why: Churned from cultured curd, not cream, which is why it tastes tangy, not flat.
+
+### Food and pantry / dry-fruits-and-nuts / dry-fruits-and-nuts-whole
+- **branch gate** — Whole nuts with the origin printed on the pack, in a resealable pouch that keeps them from going soft.
+
+**Happilo Essentials Californian Almonds, 1 kg**
+- what: A one-kilo resealable pouch of raw Californian almonds. Nothing is done to them: no roasting, no salt, no oil.
+- does: It is the cheapest reliable way to keep almonds in the house, and the resealable pouch is what keeps them from going soft - almonds are mostly fat, and fat goes rancid once air gets in. A kilo at this price is about Rs 109 per 100 g.
+- beat: It wins on turnover and price: 2,10,683 ratings at 4.3, the largest base of any nut here, which matters for a product where freshness is the whole quality question - a fast-moving pouch is a fresher pouch. Where it loses is to Farmley if you care about the sourcing story, and to a local dry-fruit shop where you can smell the batch before buying. Cost to own: the kilo price and nothing else to buy; a handful a day is a habit, so the yearly figure is yours to work out from the kilo. Suits a household that eats almonds daily; if you buy slowly, take a 500 g pack so the last handful is still crisp.
+- why: Keeps almonds in the house without them going soft, in a resealable pouch that actually closes.
+
+### Food and pantry / dry-fruits-and-nuts / roasted-and-salted
+- **branch gate** — Roasted and salted rather than fried and flavoured, with the grade and the weight on the pack.
+
+**Wonderland Foods Roasted and Salted Jumbo Pistachios, 500 g jar**
+- what: Jumbo pistachios, roasted and salted, in a clear 500 g jar. The jumbo grade is the large shell - more nut per crack.
+- does: The roasting is what you are buying: a pistachio roasted in oil and salted tastes of more than a raw one, and the jar keeps them crisp in a way a pouch does not. Jumbo grade also means fewer closed shells in the handful.
+- beat: It wins on the jar and on grade - a clear jar with a lid that reseals is the right container for a nut you eat a few of at a time, and jumbo pistachios are the ones worth paying for. Where it loses is salt: roasted and salted means you cannot control it, and for anyone watching sodium the raw pistachio is the better buy. Cost to own: Rs 1,409 for 500 g is about Rs 282 per 100 g, and a jar lasts a month or two depending on the household. Suits a household that eats nuts as a snack; for cooking or for a low-salt diet, buy raw.
+- why: Roasted in oil and salted, which is why they taste of more than a raw pistachio does.
+
+### Food and pantry / dry-fruits-and-nuts / seeds
+- **branch gate** — Seeds in a pack small enough to finish before they go stale, with the type and the weight printed.
+
+**Farmley Premium Chia Seeds, 200 g**
+- what: Raw chia seeds in a 200 g pouch. Chia is the seed that gels: soaked in water or curd it swells into a soft pudding, which is why it works as a fibre supplement people will actually swallow.
+- does: Two tablespoons carry around 8 g of fibre and 4 g of omega-3 plant fat, and the gel keeps you full - the useful part for anyone trying to eat less at the next meal. It needs no cooking.
+- beat: It wins on what is in the bag and on price per gram: whole chia seed, nothing else in it, about Rs 70 per 100 g (4.4 from 77,211 ratings). Where it loses is to a mixed-seed blend if you want variety, and to flax if you want lignans - chia's fibre is mostly insoluble, which some stomachs handle badly at first. Cost to own: the 200 g price, with two tablespoons a day a habit rather than a serving the pack prints. Suits anyone adding fibre to a diet; start with one tablespoon and build up, or it will bloat you.
+- why: Two tablespoons carry the fibre and plant fat that keep you full until lunch.
+
+### Food and pantry / dry-fruits-and-nuts / trail-mixes
+- **branch gate** — A mix where the fruit is not just sugar and the nuts are still crisp, in a portion you can carry.
+
+**Farmley Trail Mix, dried fruit and seed combo, 3 x 200 g**
+- what: Three 200 g pouches - a nut and dried fruit trail mix, a berry mix and a seed mix - sold as one box. It is the desk-drawer version of a trail mix rather than a single blend.
+- does: It gives you the three things people actually snack on separately, in portioned pouches, without the salt and oil of a roasted mix. The seed pouch is the useful one: pumpkin and sunflower seeds are the cheapest protein and magnesium in the nut aisle.
+- beat: It wins on being unsalted and portioned, and on having the only trail mix in the branch with a real rating base over a thousand at 4.3. Where it loses is price per gram against buying one nut in bulk, and the berry mix is the weakest of the three - dried fruit is mostly sugar. Cost to own: Rs 698 for 600 g, roughly Rs 116 per 100 g, and a box lasts a month at a pouch a week. Suits a desk or a gym bag; a household that eats nuts daily should buy a kilo of almonds instead.
+- why: Nuts, seeds and dried fruit in portioned pouches, without a shop mix's salt.
+
+### Food and pantry / spices-and-masalas / spices-and-masalas-whole
+- **branch gate** — Whole spice, one spice and not a blend, in a jar that seals against the air.
+- **branch emptyHead** — Only pouches clear the door
+- **branch empty** — Checked at Flipkart on 29 Dec 2026. The gate wants a whole spice in a jar that seals against the air, and the aisle splits against it: whole cumin in a pouch clears the door - KESARCO 500 g at Rs 245, 4.3 from 1,967 ratings, sold by NutsDelish, FSSAI 10021061000023 - but the listing's own Container Type is Pouch. zoff's 500 g at 4.3 from 1,403 is a pouch too, and its gallery is the 100 g pack plus another seller's hing pouch, so there is no frame of it either. The one jar pack in this aisle is Avlokan's jeera jar at 4.2 from 103 ratings. Cloves peak at 629 ratings (Eatoriyumm) and green cardamom at 256 and under four stars. Granic Farms' cumin, the card that stood here, is still out of stock at Delhi on both sizes.
+
+### Food and pantry / spices-and-masalas / ground
+- **branch gate** — Ground spice that smells citrusy when you open it, with nothing added for colour.
+
+**Tata Sampann Coriander Powder (Dhaniya), 200 g**
+- what: Ground coriander in a 200 g pouch, from Tata's spice line, with no added colour on the label.
+- does: It is the base note of most Indian gravies, and a fresh ground coriander smells citrusy rather than dusty. Buying it in a small pack is the point: ground spice loses its oils within a few months of opening.
+- beat: It wins on price and on being honest about additives - no colour, Rs 40 per 100 g - and it is the only ground coriander with a count over a thousand. Where it loses is to grinding whole seed at home, which is better within a week of doing it, and its rating count is modest. Cost to own: Rs 80 for 200 g, with no replacement interval printed, so the yearly bill follows how fast the kitchen uses it. Suits a kitchen that cooks gravy twice a week; if you cook daily, a 500 g pack is better value.
+- why: A fresh ground coriander smells citrusy rather than dusty, which is the difference in a gravy.
+
+### Food and pantry / spices-and-masalas / blends
+- **branch gate** — A masala whose ingredient list is printed in order, so you know what you are mostly buying.
+- **branch emptyHead** — No blend is rated in real numbers
+- **branch empty** — Checked at Flipkart on 29 Dec 2026. No blend in this aisle has a thousand ratings: the best is Tata Sampann's Kitchen King, 100 g at Rs 90, 4.3 from 547 ratings, and MDH's Kitchen King is 4.3 from 375. Everest's garam masala shows why a grid tile cannot be trusted here - the tile read 4.5 from 914 and the listing it opens reads 4.3 from 58, because the same product is sold by several sellers and the tile's number belongs to whichever one it showed. A blend is the wrong thing to buy on a thin base anyway: the spice mix is the one place where a bad batch hides behind a brand name.
+
+### Food and pantry / spices-and-masalas / organic
+- **branch gate** — Organic spice that carries the certification number, not just the word on the front of the pack.
+- **branch emptyHead** — The makers print the word organic and not the certification number
+- **branch empty** — Checked at the makers on 29 Dec. Conscious Food's own store, 98 products, sells haldi and jeera and dhania with descriptions that say "our turmeric is organic and iron-pounded" and nothing else - no certification body, no licence number, no Jaivik Bharat mark in the record. This branch's gate asks for the certification number precisely because "organic" on a pack is a claim and a number is a fact. The marketplace counts are thin as well - Two Brothers Lakadong turmeric is 4.4 from 764 - but the gate is what closes it, and now it closes at the source rather than at the listing. What would fill it: a spice whose own product record prints its NPOP or Jaivik Bharat certification number and the body that issued it.
+
+### Food and pantry / tea / leaf-tea
+- **branch gate** — Leaf tea with a garden or a region named, in a pack that keeps it away from air.
+
+**Tata Tea Gold Tea, 1 kg vacuum pack**
+- what: A one-kilo vacuum pack of Tata Tea Gold, the Assam CTC blend most Indian kitchens boil with milk and sugar. The pack carries the leaf grade and the vacuum seal that keeps it from going flat.
+- does: It makes a strong, malty cup that stands up to milk and to boiling, which is the test for an everyday chai tea. The vacuum pack is the part that matters more than the brand: tea loses its aroma to air faster than almost anything else in the kitchen.
+- beat: It wins on the score and on the rating base - 4.5 with 1,48,514 ratings is the highest-scoring tea here, and at Rs 72 per 100 g it is cheap for a vacuum-packed kilo. Where it loses is to a single-estate orthodox leaf if you drink tea without milk, where the CTC granular style tastes harsh, and to a smaller pack if you drink two cups a day rather than ten. Cost to own: the kilo price; how long it lasts is the household's drinking rate, which no pack prints. Suits milk chai in quantity; for black or green tea, take a leaf tea instead.
+- why: Malty enough to stand up to milk and a hard boil, which is the test for everyday chai.
+
+### Food and pantry / tea / green-and-herbal
+- **branch gate** — Tea that names what is in it and comes sealed, so it does not taste of hay.
+
+**Organic India Tulsi Sweet Lemon Green Tea, 4 x 25 tea bags**
+- what: Green tea with tulsi and lemon, four boxes of 25 bags. Tulsi is the adaptogen Indian households already use; here it is blended with green tea rather than sold as a herbal infusion on its own.
+- does: It gives you a green tea that tastes of something - lemon and tulsi cover the grassiness that puts people off green tea - and it still carries the catechins. The organic certification is the part that matters for a leaf you steep rather than rinse.
+- beat: It wins on taste and on certification: 24,004 ratings at 4.4, certified organic, and at about Rs 6 a bag it is cheaper per cup than a Lipton box. Where it loses is caffeine - it is a green tea, not a caffeine-free herbal - and to a plain green tea if you want the leaf to taste of tea rather than of tulsi and lemon. Cost to own: Rs 627 for 100 bags, which is Rs 6.27 a bag, and a cup a day is a habit rather than a printed serving. Suits an evening cup for someone who does not like plain green tea; for caffeine-free, take a pure tulsi infusion instead.
+- why: Lemon and tulsi cover the grassiness that puts people off green tea.
+
+### Food and pantry / coffee / whole-bean
+- **branch gate** — A single estate sold as beans, with the roast date or the roast-to-order promise printed.
+
+**Blue Tokai Attikan Estate, medium-dark roast, washed, 250 g - whole beans or ground to order**
+- what: A single-estate washed Arabica from the Biligiri hills in Karnataka, roasted medium-dark and ground to whichever brewer you own, at Rs 700 for 250 g.
+- does: This is the safest first bag of good coffee in India. Medium-dark washes out the sourness that puts people off light roasts, so it drinks well as a milk coffee and still tastes of something black: cocoa, a bit of dried fruit, a long finish. It is forgiving of a bad grind and a bad ratio, which matters more than any tasting note when you are learning.
+- beat: Where it loses: it is a single estate at Rs 280 per 100 g, so a supermarket filter powder at a fraction of that will feel like better value on a Monday morning, and there is no chicory here - the body a traditional 80:20 blend gives is missing by design. Blue Tokai's page prints 4.5 from 67 reviews, a real sample but a small one, so the case for the card rests on the estate and the roast rather than on the count. Suits someone who already owns a filter or a pour-over and wants to taste what one estate does.
+- why: Medium-dark takes out the sourness that makes people give up on black coffee.
+
+**Devan's Monsooned Malabar Arabica AA, medium roast, 250 g - whole beans or ground**
+- what: Monsooned Malabar is the one Indian coffee with no twin anywhere else. Green beans are exposed to monsoon wind and moisture for weeks before roasting; they swell, lose their acidity and turn pale gold. Devan's has been doing it in Bangalore since 1978 and sells this as Arabica AA, medium roasted, whole bean or ground to any of ten brew methods.
+- does: It tastes like almost nothing else: wood, a little spice, damp cellar, dark chocolate, and almost no acidity. That low acid is why it suits people whose stomach objects to coffee, and why it makes a heavy, syrupy cup that stands up to milk and to South Indian filter. If you have only ever had Nescafe and Bru, this is the widest gap in flavour you can buy for the money.
+- beat: Where it loses: it is not fresh-fruit coffee and nobody would call it bright - monsooning is a deliberately aged, mellowed taste and specialty drinkers sometimes find it flat. No chicory means less body than the 80:20 blend a South Indian filter drinker expects. At Rs 550 for 250 g it is Rs 220 per 100 g, and the roaster publishes no buyer record, so this rests on their spec. Suits someone who drinks filter coffee every morning and wants a lower-acid cup.
+- why: Wood, spice, damp cellar, dark chocolate, and almost no acidity.
+
+**Subko VLGE Paderu, Lot SV09, Gurram hand washed, medium roast, 250 g**
+- what: A single lot from the Araku valley belt in Andhra Pradesh, grown by tribal smallholders and pulped by hand, roasted medium by Subko in Mumbai. Lot-numbered, so the exact coffee changes as lots sell out; what stays constant is the style: clean, sweet, lightly fruity.
+- does: The cupper's notes are honey and walnuts with a heavy body, and that is what you get: sweet, nutty, low on the sourness people fear from specialty coffee, and thick enough to hold up in milk without disappearing. Subko is the roaster most responsible for the current Indian specialty wave and this lot is their everyday drinker rather than their showpiece.
+- beat: At Rs 895 for 250 g it is the dearest here by weight, Rs 358 per 100 g, and the lot you taste in March will not be the lot in July. Suits someone who wants the best cup rather than the cheapest, and who is happy to grind for a pour-over or an espresso machine. Subko publishes no buyer record for a single lot, so this card rests on their lot notes rather than on other people's ratings.
+- why: Sweet and nutty with a heavy body, low on the acid, from a single hand-washed lot.
+
+### Food and pantry / coffee / ground-coffee
+- **branch gate** — Ground for the way you brew it, with the freshness stated by the roaster.
+
+**Third Wave Speciality Single Origin, Chikmagalur, ground or whole bean, 250 g**
+- what: A Chikmagalur single origin from the café chain that made specialty coffee normal in Indian cities, roasted medium to medium-light and sold whole bean or ground coarse, medium or fine.
+- does: Brighter and more citric than the Attikan, with the sweetness that Chikmagalur beans are known for. It is the pick if you already know you like a lighter roast, or if you drink your coffee black and want to taste the fruit instead of the roast.
+- beat: Light roasts punish sloppy brewing: too little coffee and it turns sour, too much and it turns bitter. At Rs 665 for 250 g it sits between the supermarket and the top lots. Suits a pour-over or AeroPress drinker who wants to taste a region rather than a brand. Third Wave publishes no buyer record for this coffee, so the card rests on their roast notes rather than on a rating count.
+- why: Brighter and more citric than the Attikan, with the sweetness Chikmagalur beans are known for.
+
+**Araku Signature, medium roast, ground to your method, 250 g**
+- what: Araku's house blend, part washed and part natural, roasted medium and sold ground to five settings, from very fine for South Indian filter to coarse for a French press. This is the branch for anyone without a grinder.
+- does: Its flavour opens with chocolate, green pepper and cherry, then a fine-tea aroma in the finish, which is a more interesting cup than any supermarket ground coffee at the price. Buying it pre-ground is the compromise: it stales faster than beans, so buy the 250 g and finish it in a month.
+- beat: The 4.0 is the honest number, and the complaints are about bitterness when it is brewed too strong or in a machine set for a milder coffee; ground fine and used in a filter it is fine. Suits a filter or French press drinker who wants one bag that tastes of somewhere. If you own a grinder, the whole-bean Attikan above is the better buy.
+- why: Opens with chocolate, green pepper and cherry, then a fine-tea finish that stays after the cup.
+
+### Food and pantry / coffee / coffee-instant
+- **branch gate** — Freeze dried rather than spray dried, so it tastes of coffee and not of the tin.
+
+**Toffee Coffee Roasters Colombia and Brazil Speciality instant coffee, pack of 2 x 100 g**
+- what: A two-jar pack of freeze-dried instant coffee from Toffee Coffee Roasters, a Bangalore roaster: one 100 g jar of Colombian arabica and one of Brazilian. Spoon, stir, done - no grinder, no filter, no machine. The two jars let you taste the difference the origin makes, and the Brazilian is the one for milk.
+- does: It is the cheapest instant in this branch per 100 g: Rs 410 against Rs 591 for the Rage jar, and it comes from a roaster rather than a flavour house, so the coffee underneath the convenience is a real lot rather than a blend bulked out with robusta. The Brazil jar is chocolate and nuts, the safe end of coffee and the right one for milk; the Colombia jar is the brighter of the two and better black.
+- beat: What it gives up is everything that makes a bean worth buying: no crema, no aroma off a grind, and none of the fruit or acidity a freshly roasted single estate has. It is a good instant, not a substitute for the whole-bean cards above. Know what it is not: sold one jar at a time. This pid only sells the pair, so the entry price is Rs 820 for 200 g rather than Rs 410 for the one jar you might have wanted, and at two grams a cup that is a hundred cups before you are through. Buy it if you want a proper roaster's coffee at a desk with a kettle and you will drink both jars.
+- why: Instant that tastes of the bean rather than of burnt sugar, from a roaster.
+
+**Rage Coffee Sparky Orange flavoured instant coffee, 100 g jar**
+- what: Freeze-dried arabica instant with orange flavouring, in a glass jar, from a Delhi brand that sells flavoured instant as its main line. The label states 100 g and the jar is the one shown.
+- does: What it does that the Toffee jar cannot: the orange is a real flavour rather than a hint, and over ice with cold milk it stays bright instead of turning artificial. That is the whole case for it, and it is a good one if iced coffee is what you actually drink.
+- beat: The gap is the problem. At Rs 591 for 100 g it is Rs 591 per 100 g against Rs 410 for the Toffee jar - double the money for the same weight - and the difference buys flavouring, not better coffee; the bean underneath is a plain arabica. It is a one-note jar too: the orange dominates, so it does not work black and it is not the one to buy if you want to taste the coffee. Worth it only when the orange is the thing you are buying.
+- why: A real orange flavour rather than a hint, which is what makes it work over ice.
+
+### Food and pantry / coffee / cold-brew
+- **branch gate** — Coarse ground for cold water, brewed slow and low.
+
+**Sleepy Owl Cold brew packs, original blend, 5 packs of 50 g**
+- what: Coarse-ground coffee in paper bags, five to a box. Drop a bag in a litre of cold water, leave it in the fridge overnight, pull the bag out and you have cold brew concentrate for about three glasses.
+- does: Cold water pulls the chocolate and the sweetness out of a bean and leaves most of the acidity and bitterness behind, so cold brew tastes smoother than the same coffee brewed hot. Doing it with bags means no filtering, no grit and no special kit.
+- beat: It costs about Rs 47 a glass against Rs 250 for the same drink at a café, but it is a concentrate: undiluted it is strong, and it is best over ice with milk. Suits a household that already buys cold coffee in cartons and wants it without the sugar.
+- why: Cold water pulls the chocolate out and leaves the bitterness behind.
+
+### Food and pantry / coffee / decaf
+- **branch gate** — Caffeine actually removed, and a taste left worth drinking.
+
+**Sleepy Owl Decaf instant coffee, 100% Arabica, 100 g**
+- what: Instant decaf made from Arabica, freeze dried into granules and sold in a 100 g jar. The caffeine is removed from the green bean before roasting.
+- does: Decaf is for the 9 pm cup that would otherwise cost you the night, and freeze-dried instant is the version that needs no grinder and no machine: a spoon, hot water or hot milk, done. Decaffeinating the green bean before roasting keeps more of the coffee's aroma than stripping it afterwards.
+- beat: Decaf always tastes a little flatter than the same coffee with caffeine; expect a soft, slightly sweet cup rather than a vivid one. At Rs 549 per 100 g it is the cheapest way to keep drinking coffee after dinner. Suits anyone told to cut caffeine by a doctor, or a household where one person is pregnant.
+- why: For the 9 pm cup, freeze-dried so it still tastes of coffee.
+
+### Furniture / sofas / three-seater-fabric
+
+**IKEA HYLTARP three-seat sofa, washable Hallarp cover**
+- what: A three-seat sofa that prints its frame's composition, its foam densities and a ten-year structural warranty.
+- does: It answers the three questions a sofa buyer cannot test in a shop - what the frame is made of, how dense the seat foam is, and how long the maker stands behind the structure - and the cover comes off to wash.
+- beat: The sofa that stood here printed its dimensions and a warranty and nothing about its frame. Above this sit the makers who build a kiln-dried hardwood frame with hand-tied springs - Natuzzi among them, sold in India through franchisees with prices on request - and not one prints a number a reader can check. What IKEA prints is the frame's composition, the seat foam at 35 kg/cu.m. and a ten-year warranty, which no card in this category came near.
+- why: Ten years of frame warranty, 35 kg foam and a cover that washes.
+
+### Furniture / sofas / leather
+- **branch gate** — Genuine leather named, the foam density printed, the frame wood named and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The Hudson printed 40 density foam and a solid sal wood frame, and no leather split at all - the one fact that decides what a leather sofa is. What would open this is a sofa that names the hide's grade and its tannery. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Duraster Chesterfield three seater, Rs 1,10,890** — genuine leather with 40 DNS high-resilience foam, solid wood legs and 75 kg printed, but the page carries no warranty term at all, so the one fact this category tests for after the foam is missing.
+- **rejected: Wooden Street Milano three seater, Rs 1,82,549** — 100% genuine top-grain leather on a solid wood frame, but no foam density printed anywhere and only 12 months of warranty.
+- **rejected: Urban Ladder Weston three seater, Rs 90,999** — Italian leather and 36 months warranty, but the page prints neither the foam density nor the frame wood.
+- **rejected: Pepperfry Castle leather three seater, Rs 60,999** — a 36-month warranty and leather, but no foam density and no frame material printed, so it cannot be compared on the fact that decides a sofa.
+
+### Furniture / sofas / sofa-cum-bed
+- **branch gate** — The foam density printed, the frame wood named and a warranty term, since this is a sofa and a bed in one.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. IKEA's FRIHETEN is the closest thing sold here to a sofa bed that prints its facts - Rs 54,990, a solid wood frame, 30 kg/cu.m. foam and a ten-year warranty - and it names no mechanism at all, which is the part that fails on every sofa bed. What would open this is a sofa bed that prints the mechanism's maker and its cycle rating, at a price sold here.
+- **rejected: Wakefit Flipper three seater, about Rs 14,487** — 32 density foam and 5 years of warranty printed, but no frame material anywhere, and the product page would not serve so nothing else could be read.
+- **rejected: Pepperfry Imperial fabric convertible, Rs 62,699** — a 24-month warranty and 4.5 from 23 ratings, but no foam density and no frame material printed, so it fails both facts this branch tests.
+- **rejected: Wooden Street folding sofa cum beds** — the range page describes charcoal-infused high-resilience foam and a sheesham frame as the line's approach but prints no density figure per product, so no single listing can be compared on it.
+
+### Furniture / sofas / recliner
+- **branch gate** — The upholstery weight, the mechanism named, and a warranty that names the frame and the mechanism.
+- **branch desc** — The test is the upholstery weight, the mechanism by name and a warranty split by part, because the frame and mechanism outlive the fabric on a recliner.
+- **rejected: Wooden Street Blacksburg Luxe electric recliner (Rs 84,999)** — ErgoWave motorised recline, zero-wall, 33D and 28D foam, solid wood frame with no MDF or plywood. No upholstery weight is printed, the warranty is twelve months, and its gallery frames carry the shop name across the sofa.
+- **rejected: Urban Ladder Levanto zero-wall electric recliner (Rs 1,09,900)** — Half leather, motorised, 2.20 m wide, 144.2 kg, twelve-month warranty. No upholstery weight and a warranty that does not name the mechanism.
+
+**SleepyCat Seika manual recliner, leatherette, 50,000 rub count**
+- what: A compact manual recliner that names its mechanism, its rub count and what its frame holds.
+- does: It prints the three things that decide whether a recliner lasts - the mechanism's make, the upholstery's rub count and the frame's load rating - and it reclines without power, so there is nothing to fail in a socket.
+- beat: The recliner branch had no card: what stood here was chosen for foam density and a warranty, with no mechanism named at all. Above it sits Stressless, the Norwegian recliner sold in India through dealers - Simply Sofas in Bangalore, Kochi, Chennai and Coimbatore - with no published Indian price, so it cannot be carded at a number a reader can check. The Seika is the one that prints the part that fails.
+- why: It prints the part that fails: a branded R1 mechanism, 50,000 rub count and a 125 kg frame.
+
+### Furniture / sofas / modular
+- **branch gate** — The foam density printed, the frame named with its wood, and a warranty that says what it covers.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Chosen for foam densities and a frame spec, which is the documentation every modular maker prints. What would open this is a modular sofa from a maker a furniture person would name, with joinery and fabric wear printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: The Maple Tree Solace modular sectional, Rs 49,999** — 40 density Sleepwell foam, a Marandi wood and teak ply frame and a 5-year warranty - the longest cover and the best facts in the field - but every frame in its gallery is another model's stock photograph, so it could not be shown honestly.
+- **rejected: Modholic Haven sectional, price not printed in the page served** — 32 density open-cell foam and a termite-resistant solid wood and plywood frame printed, but no warranty term anywhere on the page.
+- **rejected: Aarvyn modular sofa** — a kiln-dried sheesham frame, 40 density seat foam and a 36-month structural warranty printed, but the page served no price, so it could not be compared against the others.
+
+### Furniture / beds-and-bed-frames / beds-and-bed-frames-solid-wood
+- **branch gate** — Solid wood named, all three dimensions printed, and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Chosen for printing its dimensions and a 12-month warranty. What would open this is a bed that names its joinery - mortise and tenon, dowel - the species, and the moisture content of the wood. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+
+### Furniture / beds-and-bed-frames / engineered-wood
+- **branch gate** — The board named and the dimensions printed, with the warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Wakefit's Taurus line is the only bed in this branch with a real buyer record - the Flipkart queen box bed shows 4.5 from 12,288 ratings by verified buyers at Rs 13,609 - but that listing names the board only as "engineered wood", which is the one fact the gate asks for. Wakefit's own site prints 18mm MR plywood with a Colombian Walnut laminate for the plywood variants of the same bed, at Rs 16,539 non-storage and Rs 17,850 for manual box storage, with a 3-year warranty, so the board is printed for a different SKU than the one with the ratings. What would open this is either a listing that names the board on the rated SKU, or a confirmed match between the plywood SKU and a marketplace listing.
+
+### Furniture / beds-and-bed-frames / beds-and-bed-frames-metal
+- **branch gate** — All three outside dimensions printed, the material named, and a warranty term.
+- **branch desc** — The test is the outside size, the material and a warranty term. No metal bed read here prints its tube size or gauge, which is what decides whether a metal frame squeaks and sags.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. It prints its size and a 70 kg frame but not the tube size or gauge, which is the whole of a metal bed. What would open this is one that prints tube size, wall thickness and finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Urban Ladder Perryn four poster metal king bed (Rs 20,799)** — Iron and metal, 60 months of warranty, but the printed length is 43 cm for a king bed, so its own dimensions cannot be trusted.
+- **rejected: Nilkamal Striker metal queen bed (black)** — The store returned a rate-limit page to every fetch from here, so neither its facts nor its photographs could be verified.
+- **rejected: Wakefit Struve metal queen bed** — The page refused this reader with a 403, so its facts and photographs could not be verified.
+
+### Furniture / beds-and-bed-frames / storage-beds
+- **branch gate** — A cavity you can actually reach, with the lift mechanism rated and the outside size stated.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Wakefit's hydraulic storage bed prints the frame (18mm MR plywood), the outside size (78 x 60 inches), the price (Rs 31,731) and a 3-year warranty, and prints no cavity dimension and no rated lift capacity - the two facts the gate asks for, and the two that decide whether the storage is usable. The lift rating is what fails on every storage bed, so a card without it would be a guess.
+
+### Furniture / beds-and-bed-frames / upholstered
+- **branch gate** — The fabric named with its composition, and the frame under it described.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Every upholstered bed read prints the covering as "Fabric" and stops there: no composition, no weight, no rub count. The frame under it is "premium solid wood" with no species. Wooden Street's Nuvo (Rs 41,999) and Adhiraj (Rs 78,999) both print exactly that much. The branch's test is the fabric named with its composition, and no listing in the field passes it.
+
+### Furniture / wardrobes / sliding
+- **branch gate** — The board named, all three dimensions printed, and a warranty term.
+- **branch desc** — The test is the board, all three dimensions and a warranty term. No sliding wardrobe read here prints the channel it runs on, so the cards say that outright.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Particle board named, a 12-month warranty, and nothing about the runners, which are what fail first on a sliding wardrobe. What would open this is one that prints the runner make and its cycle rating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Wooden Street Maple two-door sliding wardrobe (Rs 89,609)** — 71 x 24 x 79 inches, 244 kg, no mirror and no lock, 12 months. It prints engineered wood without naming the board, which is the one thing the branch tests.
+- **rejected: Wooden Street Kosmo Ripples two-door sliding wardrobe in high gloss** — Read in the same sweep; the listing prints a gloss finish and a size but not the board under the finish, so it cannot be carded.
+
+### Furniture / wardrobes / hinged
+- **branch gate** — The board named, all three dimensions printed, and a warranty term.
+
+**IKEA PAX wardrobe combination, 150 x 58 x 201 cm**
+- what: A wardrobe that prints its board, its three dimensions and a ten-year warranty, in a category where most listings print a colour.
+- does: It gives a 100 cm hanging run and a shelved half with mesh baskets, and the interior is drilled on a system so shelves and rails move. It is bought as a frame and then filled, which is the point: the carcass is the durable part and the fittings are cheap to change. The catch is assembly - it needs a 202 cm ceiling to go up standing, and IKEA charges for fitting.
+- beat: Wardrobes are the emptiest branch in the group and the reason is the same as bookcases: Indian listings print a colour, a board word and a warranty month, and nothing that decides whether the carcass survives a move. This is the only wardrobe read that names the board, all three dimensions and a ten-year term, so it is carded on documentation. It is not the cheapest way to hang clothes - a local carpenter in plywood will cost less - but it is the one whose carcass has a stated life and a stated material, and the ten years is the fact that separates it from a Rs 9,900 engineered-wood wardrobe with a one-year warranty.
+- why: Particleboard named, 150 x 58 x 201 cm, and a printed ten-year warranty.
+
+### Furniture / wardrobes / walk-in
+- **branch gate** — The carcass material, the internal dimensions and a warranty printed for the same system.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Two things carry the word walk-in here: a collapsible PP cupboard at Rs 998, and made-to-measure systems a modular studio or carpenter builds per foot. Neither prints the carcass material, the internal dimensions and a warranty on the same listing, which is the branch's test. No ready-made walk-in that prints all three came back in the sweep.
+
+### Furniture / wardrobes / steel-almirah
+- **branch gate** — The steel thickness and a lock described, because the body and the contents rest on those two.
+- **branch desc** — The test is the steel thickness and how the lock is described, since those decide whether the body dents and whether the contents stay in it.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. 0.8 mm Tata steel is a real fact, and the lock has no make, which is the part that decides whether an almirah is secure. What would open this is one that names the lock and the gauge through the whole body. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: GK Almirah 36 GK Laxmi (Rs 13,700)** — Cold-rolled steel, 1980 x 910 x 525 mm, multi-point security lock, fully assembled, 10 years on paint and lock. No steel thickness printed, which is the figure the branch turns on.
+- **rejected: Godrej Interio Orane 2-door steel almirah (Rs 31,390)** — 90 x 195 x 50 cm, 57 kg, hinged doors, one locker, five shelves, one-year warranty. No steel thickness printed and the warranty is a year.
+- **rejected: Godrej Interio Storwel M2 2-door steel almirah (Rs 34,990)** — One locker, three shelves, one-year warranty, spec tab prints no steel thickness or dimensions.
+- **rejected: Godrej Interio Slimline 2-door steel almirah (Rs 26,290)** — Four shelves, a mirror and an overhead unit, rated 4.9 by 47 buyers. No steel thickness printed and a one-year warranty.
+
+### Furniture / dining-tables-and-chairs / dining-tables-and-chairs-solid-wood
+- **branch gate** — Species named and all three dimensions printed; warranty where the maker states one, named as absent when not.
+- **rejected: Damro Atlanta six seater, Rs 39,900** — solid wood named, table 160 x 90 x 75 cm and a 12-month warranty printed, but the species is not named, so it fails this branch's test
+- **rejected: Wooden Street Janet six seater table, Rs 19,999** — sheesham named, 149.9 x 91.4 x 76.2 cm and 36 months of warranty, table only, and its gallery carries the same watermark
+- **rejected: Wooden Street Saumik six seater, Rs 74,999** — sheesham frame but a quartz top rather than a wood top, table only, and the same watermark
+- **rejected: Damro Venis six seater, Rs 58,000** — solid wood structure with an MDF and veneer top, so the top is not solid wood
+- **rejected: Nilkamal dining tables, Rs 3,590 to Rs 25,500** — engineered wood or marble-top tables, no species named anywhere in the catalogue
+- **rejected: Wooden Street Wertex in honey finish, Rs 29,999** — same table and the same facts in the lighter finish; the walnut is carded because the only clean customer photograph on the listing shows the walnut, and a picture of one finish must not sell the other.
+
+**IKEA SKOGSTA dining table, 235 x 100 cm**
+- what: A solid acacia table 235 cm long, from the one maker in the branch that names its species.
+- does: It seats six to eight, the top is solid acacia rather than a veneer over board, and a lacquer finish means it takes a spilled drink without a ring. Acacia is hard and takes daily wear, which is what the species buys you over a laminate. What it does not come with is a warranty term: IKEA prints none for this table, and the card says so rather than leaving a buyer to assume one.
+- beat: Dining tables are the branch where the market splits in two: the Indian sheesham sellers print a three-year warranty and rarely name a species with any figure behind it, and IKEA names the species and prints no warranty. A species is the fact that decides what the table is - acacia, sheesham and mango wear completely differently - so this is carded on the species and the dimensions, with the missing warranty named. It is not the cheapest 8-seater here, and the frame is painted, not solid, which is worth knowing.
+- why: Solid acacia, 235 x 100 cm, and the species named rather than a board word.
+
+### Furniture / dining-tables-and-chairs / glass-top
+- **branch gate** — The glass thickness printed, the frame metal named and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. 15 mm glass and an MS frame, with nothing about the glass's tempering or the frame's coating. What would open this is a table that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Hamza Tech metal dining set, Rs 34,500** — 12 mm toughened glass and a powder-coated steel frame printed, but no warranty term anywhere on the listing, so the last fact this branch tests is missing.
+- **rejected: Royaloak Penang glass top six seater, Rs 22,900** — tempered glass and powder-coated textured steel named, but no glass thickness and no warranty printed, so it cannot be compared on what decides a glass top.
+- **rejected: Home Centre Helios glass top six seater, Rs 22,998** — tempered glass and a high-gauge mild steel frame named, but no thickness figure and no warranty printed.
+- **rejected: Nilkamal Merlin glass top table** — the maker's own page would not serve, so no thickness or warranty could be read for it.
+
+### Furniture / dining-tables-and-chairs / extendable
+- **branch gate** — The extension named with both seating sizes, the frame wood and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Mango wood and a 36-month warranty, with the extension mechanism - the part that decides the table - not described. What would open this is one that prints it. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Wooden Street Franco extendable set, Rs 69,999** — sheesham wood, 172.7 x 90.2 x 76.2 cm and 36 months warranty, extending six to eight with chairs included - the same facts as the carded table plus the seating - but every frame in its gallery carries the shop's plaque printed on a chair back, so it could not be shown honestly. The facts were level with the pick and the photographs were the only thing against it.
+
+### Furniture / dining-tables-and-chairs / dining-tables-and-chairs-chairs
+- **branch gate** — The seat height printed, the wood named and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Seat height and sheesham, with no joint and no load rating. What would open this is a chair that prints both, and the finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Pepperfry Merritt sheesham dining chairs, set of two, Rs 12,499** — 36-month warranty and sheesham wood printed, and the page labels a seating height but its value did not render in the text served, so the figure this branch is decided on could not be read.
+
+### Furniture / study-and-office-desks / writing-desks
+- **branch gate** — The board named, the three dimensions printed, a cupboard or drawer count, and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Chosen for board, dimensions and warranty. What would open this is a desk that prints the board's grade and the fittings. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+
+### Furniture / study-and-office-desks / computer-desks
+- **branch gate** — The board named, the three dimensions printed, and a warranty term.
+- **rejected: Damro Swift computer table, Rs 3,690** — same 80 x 40 x 79 cm and the same 12-month warranty, but no castors, so it does not do anything the Aero cannot
+- **rejected: Nilkamal's computer tables** — the catalogue's desk listings print no dimensions or warranty at all
+
+**IKEA IDÅSEN desk, 120 x 70 cm**
+- what: A steel-framed desk with an ash-veneered top, a printed 70 kg load and a ten-year warranty.
+- does: It carries 70 kg without a wobble, which is the figure that decides a desk, and the legs adjust from 65 to 79 cm without tools so it can follow a chair. The top is board with an ash veneer rather than solid wood, and IKEA prints that plainly instead of calling it wood. Cable management is built into the frame rather than sold as an extra.
+- beat: Desks in this branch are the thinnest documentation in the group: a listing prints a colour, a width and a warranty month, and nothing about what the top is made of or what it holds. This is the one desk read that prints the board, the steel, the load and a ten-year term, so it is carded on documentation. What it is not: a solid-wood desk, and not a sit-stand - the height adjusts in steps by hand, and the electric version is a different and much dearer product.
+- why: Ash veneer over board, a printed 70 kg load, and a ten-year warranty.
+
+### Furniture / study-and-office-desks / height-adjustable
+- **branch gate** — Height adjustable, drive named plainly (electric, gas or hand crank), plus range, load and warranty.
+- **rejected: Wakefit Notiq electric desk, Rs 18,000** — the better record in the field - 70 to 120 cm, an 80 kg load, and 5 years on the frame with 2 on the electrics - but the desk is sold on Amazon only, Amazon is not reachable from here, and Wakefit's own site does not list it, so no photograph of it could be read. The facts were the best and the photograph was the only thing against it.
+- **rejected: Featherlite Motion 2 height adjustable table, Rs 35,999** — an electric table moving 720 to 1,210 mm with a 40 kg load printed, but the page carries no warranty term at all.
+- **rejected: Featherlite Rise and Elevate tables, from Rs 15,859** — gas-lift tables that lift 8 kg - fine for a laptop riser, not for a desk that has to carry a monitor and a machine.
+
+**IKEA TROTTEN desk sit/stand, 160 x 80 cm**
+- what: A sit-stand desk that goes from 70 to 120 cm on a hand crank, with a printed 50 kg load and a ten-year warranty.
+- does: It raises and lowers between sitting and standing heights without a motor to fail or a cable to trip on, and the crank can live on either side. The trade is effort: you turn a handle rather than press a button, so it gets raised when you mean to raise it. It carries 50 kg, which covers a monitor, a laptop and a lamp but not a workshop.
+- beat: This is the branch's first card and it is the honest version of the category: a real sit-stand range and a ten-year term at a fifth of what an electric desk costs, with the drive stated plainly as a hand crank so nobody buys it expecting a button. What it is not: electric, and not a 100 kg desk. An electric desk with an Indian price and a readable specification would beat it and would take the lead card; none has been readable yet.
+- why: 70 to 120 cm on a hand crank, 50 kg load, ten-year warranty - not electric.
+
+### Furniture / office-chairs / ergonomic-mesh
+- **branch gate** — Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.
+- **rejected: Green Soul Zodiac Pro, Rs 15,990** — 4D armrests and a 3-year warranty, but the listing prints no seat height range, no back height and no gas-lift class, so it fails the gate the Superb clears.
+- **rejected: The Sleep Company Ultron, Rs 37,999** — Class IV Samhongsa gas lift, seat height 44.4 to 53.3 cm and 3 years warranty printed, but no back height figure, and the rest of the page is a footrest and recline pitch.
+- **rejected: Featherlite Astro, Rs 4,990** — seat height 435 to 535 mm and a 520 mm backrest printed, but no gas-lift class and no warranty term anywhere on the page.
+- **rejected: Godrej Interio Motion, Rs 15,090** — a 1-year warranty and a mesh back, and the page prints no seat height, back height or gas-lift class at all.
+- **rejected: Nilkamal ergonomic mesh chairs** — the newer listings print a spec block without seat or back height, and the older ones print nothing - the same split as its furniture.
+- **rejected: Wakefit Gravita high back** — the listing title names a Class 4 gas lift but the product page would not serve, so no seat height, back height or warranty term could be read.
+
+**Featherlite Astro medium-back chair**
+- what: A mesh-back work chair with a printed 100 mm seat range and a named synchro mechanism, at a price that is not a lifetime purchase.
+- does: It adjusts 100 mm in seat height and 90 mm at the armrests, and the back flexes with a lumbar pad you can move up and down. It arrives knocked down and you assemble it, which is how Featherlite sells direct. What it does not give you is a warranty term or a load rating: Featherlite prints neither, and those are two different risks - no warranty is a two-year exposure on the mechanism, no load rating is not knowing what the chair holds.
+- beat: It is carded on what a maker prints, which in this branch is rare: the seat range, the back height and the mechanism type, all stated, and the two gaps named individually instead of glossed. The chair a furniture person would name first is the Aeron, and its card is not here for one reason - Herman Miller publishes no Indian price, though it prints every dimension and a 12-year warranty. What this is not: an Aeron, and not a chair with a warranty behind it.
+- why: A printed 100 mm seat range, a 520 mm back and a named synchro mechanism.
+
+### Furniture / office-chairs / executive
+- **branch gate** — Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Height and four tilt locks, with no mechanism maker and no leather grade. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Godrej Interio Thrill executive high back, Rs 24,728** — leatherette and a three-position recline lock, but the page prints no seat height, no back height and no gas-lift class, and its warranty is a per-product note rather than a term.
+- **rejected: Featherlite Indigo high back in leatherette and half leather** — the page describes the upholstery and the synchro-tilt mechanism but prints no seat height, back height or gas-lift class, so nothing could be compared on the measurements this branch tests.
+
+### Furniture / office-chairs / office-chairs-gaming
+- **branch gate** — Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. A 180-degree recline and a gas lift class, with the foam density and mechanism unnamed. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+
+### Furniture / office-chairs / stools
+- **branch gate** — The seat height printed, the weight it holds, the wood or frame named and a warranty term.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Seat height and a load figure. What would open this is a stool whose joint and finish are named. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Nilkamal Essilor bar stool** — an adjustable 24 to 34 inch height, a metal frame and a 90 kg capacity printed, but no listing carried a working price, so it could not be compared.
+- **rejected: Wooden Street Rapid bar stool, Rs 2,999** — a metal frame and a 32-inch height printed, but no warranty term and no weight capacity anywhere, so it fails the two facts this branch tests.
+- **rejected: Nilkamal Bling bar stool, Rs 5,500** — 12-month warranty and a seating height printed, but no frame material and no capacity, so it cannot be compared on what decides a stool.
+- **rejected: Umark sheesham bar stools, set of two** — solid sheesham and full dimensions printed, but no seating height and no warranty, which are the facts that decide whether a stool works at a counter.
+
+### Furniture / coffee-and-side-tables / wood
+- **branch gate** — Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.
+
+**IKEA LISABO coffee table, 70 x 70 x 50 cm**
+- what: A square coffee table with an ash veneer top and solid birch legs, and no warranty term printed.
+- does: It is 70 cm square and 50 cm high, which is the size that works in front of a two-seater, and the veneer is thick enough that IKEA's own copy says it can be sanded if it is damaged. The legs are solid birch rather than board, so the joints take the knocks. What it does not have is a warranty term.
+- beat: Coffee tables in this branch are sold on photographs. This one names the wood properly - ash veneer over board, solid birch legs - and prints all three dimensions, so it is carded on the documentation and the absent warranty is named on the face. It is not solid wood throughout: the top is a veneer, which is the honest trade at Rs 9,990, and IKEA prints that rather than calling it wood.
+- why: Ash veneer over board, solid birch legs, and no warranty term printed.
+
+### Furniture / coffee-and-side-tables / marble-and-stone
+- **branch gate** — The stone named, all three dimensions printed, and a warranty term.
+- **branch desc** — The test is the stone named, all three dimensions and a warranty term. No marble or stone table read here prints the thickness of its top, so every card on this branch says so.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Banswara marble named, its thickness not, and thickness is what decides a stone top. What would open this is a table that prints the stone's thickness and finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Wooden Street Levi metal and marble coffee table (Rs 12,479)** — Metal legs and a marble top, 71.1 x 71.1 cm and 40.6 cm high, rated 5 by its buyers. It does not name the stone and prints no thickness.
+- **rejected: Urban Ladder Largo sintered stone coffee table** — The store returned an error page to every fetch from here, so its facts and photographs could not be verified.
+
+### Furniture / coffee-and-side-tables / coffee-and-side-tables-metal
+- **branch gate** — The metal named, all three dimensions printed, and a warranty term.
+- **branch desc** — The test is the metal named, all three dimensions and a warranty term, on a table low enough to sit at.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Size and weight printed, with the top's material not separated from the frame. What would open this is a table that names the steel and the coating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Urban Ladder Grazia square metal coffee table (Rs 11,167)** — Metal and 12 months of warranty, but it prints a 70 cm height, which is dining height rather than coffee-table height.
+- **rejected: Urban Ladder Linda round metal coffee table (Rs 10,408)** — Metal, 18.6 kg, 12 months, but the printed height is 75 cm, too tall for a coffee table, so its own figures contradict the use.
+
+### Furniture / coffee-and-side-tables / nest-of-tables
+- **branch gate** — The wood named with its species, all three dimensions printed, and a warranty term.
+- **branch desc** — The test is the species of wood, all three dimensions and a warranty term, since a nest is only as good as the wood in three thin tops.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Mango wood and dimensions. What would open this is one whose joints and finish are printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+- **rejected: Wooden Street Inaya sheesham nest of three (Rs 6,999)** — Sheesham, each of the three tables' dimensions in inches, 36 months of warranty, cheaper than the Clapton. Every gallery frame carries the shop's name printed across the tabletops, so there is no clean picture of it to publish.
+- **rejected: Wooden Street Ayotte solid wood nest of three (Rs 14,999)** — Mango wood with each table's dimensions in inches and centimetres, a 10 kg weight capacity and 36 months. Its frames carry the same shop name across the tops.
+
+### Furniture / storage-and-shelving / bookcases
+- **branch gate** — Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.
+
+**IKEA BILLY bookcase, 80 x 28 x 202 cm**
+- what: The bookcase that sets the shape of the market: particleboard, 202 cm tall, with a printed load on every shelf.
+- does: It holds 30 kg on a shelf, which is a stated figure rather than a hope, and the four adjustable shelves move on pre-drilled holes without tools beyond a screwdriver. It is 28 cm deep, so it fits a wall behind a door, and it stacks with an extension unit if the ceiling allows. What it does not do is survive rough handling: IKEA's own reviews include boards cracking, and the material is particleboard, not ply.
+- beat: Furniture is the emptiest group on the shelf, and the reason is documentation rather than product: the Indian listings in this category print a board name and nothing that decides quality. This is the first product in the group where the maker prints the material, all three dimensions and a per-shelf load, so it is carded first. It is not the best bookcase money can buy - a plywood or solid-wood case from a carpenter will outlast it - but of the bookcases that print their facts, it is the one to buy, and the particleboard is stated rather than hidden.
+- why: Particleboard, 80 x 28 x 202 cm, and a printed 30 kg on every shelf.
+
+### Furniture / storage-and-shelving / tv-units
+- **branch gate** — Board, three dimensions and warranty printed. Nilkamal's newer listings print them; older ones print nothing.
+
+**IKEA BESTÅ TV bench, 180 x 40 x 64 cm**
+- what: A 180 cm TV bench that prints its board, its three dimensions and a ten-year warranty, and is priced as a frame to build on.
+- does: It holds a large television across 180 cm, and the interior is drilled so doors, drawers and shelves can be added later - which is the point of the series, and also the catch: what arrives is a frame. The board is particleboard with paper foil, not veneer, and IKEA's own reviews note gaps around added doors.
+- beat: TV units are the branch where every Indian listing prints a length and a colour, and the two facts that decide whether the thing survives a move - the board and a warranty - are missing. This is the only unit read that prints both, with a ten-year term. It is not a solid-wood unit and it is not a finished piece: legs, doors and drawers cost extra, which the card says rather than hides. A buyer who wants a closed cabinet should price those in before comparing it with a Rs 15,000 closed unit.
+- why: Board named, 180 x 40 x 64 cm, and a printed ten-year warranty.
+
+### Furniture / storage-and-shelving / shoe-racks
+- **branch gate** — Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Dimensions and a shelf count. What would open this is a rack that prints the board grade and how it ventilates. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.
+
+### Furniture / storage-and-shelving / chest-of-drawers
+- **branch gate** — Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.
+
+**IKEA MALM chest of 6 drawers, 80 x 48 x 123 cm**
+- what: A six-drawer chest that names its board and its dimensions, and prints no warranty term at all.
+- does: It gives six drawers in 123 cm of height, which is the storage a bedroom actually needs, and the runners are smooth rather than the sliding-wood kind. The body is particleboard with a painted finish, and IKEA's own page tells you to fix it to the wall, which matters with 123 cm of drawers that all open at once.
+- beat: Chests of drawers in this branch print a width, a colour and a price. This one prints the board and all three dimensions, which is the documentation standard the group is being held to, and it prints no warranty - so the card says that rather than hiding it. That absence is the comparison a buyer needs: a chest carrying a ten-year term is a different proposition from one carrying none, and only a card that states both facts lets the reader weigh them. What it is not: solid wood, or a piece with a term behind it.
+- why: Board and dimensions named, six drawers, and no warranty term printed at all.
+
+### Garden and plants / fertilizers / straight
+- **branch gate** — One nutrient on its own with its analysis on the bag, in a size a balcony can finish.
+- **branch emptyHead** — Not built yet
+- **branch empty** — A straight feed is a farm input. Urea, DAP and potash are sold in 45 and 50 kg sacks through agri dealers, and the marketplace listings that come up under those words are vermicompost and manure with the word fertiliser in the title. A card here needs a consumer pack that prints its own analysis and a weight a balcony can finish. Until one appears, the branch stays empty rather than quoting a farm sack nobody will buy for a few pots.
+
+### Garden and plants / fertilizers / complex-npk
+- **branch gate** — A complete NPK with the ratio printed on the pack and a dose written for pots rather than for a field.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. SPIC Triumph 19:19:19 is the right object and prints the whole specification table - minimum 19 per cent nitrogen, 19 per cent water-soluble P2O5 and 19 per cent water-soluble K2O - with a 5 g per litre foliar dose. It cannot be carded because SPIC sells through dealers and no Indian listing with a price was found on the day. What would open this is a retail listing in stock with a price for the 1 kg pack.
+
+### Garden and plants / fertilizers / organic-manure
+- **branch gate** — A bag that says what it is made from and how much to use.
+
+**UGAOO Organic Vermicompost for Plants, 5 kg**
+- what: A 5 kg bag of screened vermicompost, the base feed you mix into potting soil or scratch into the top of a bed. It is not a rescue treatment: it feeds slowly, and it will not burn roots the way a strong fertiliser does when you get the dose wrong.
+- does: What it does better than a garden-centre sack is consistency. It is screened and dry, so there are no weed seeds, no rubbish and none of the smell of raw cow dung, which is what makes it storable in a flat. Vermicompost is already broken down by the worms, so the nutrients are available to the roots straight away rather than needing months to rot down in the pot, and it improves the soil itself - porosity, water retention and the microbial life in it - which is the part that keeps a balcony pot alive through a Delhi summer. How much to use: neither the bag nor UGAOO's pages print a dose, so no rate is quoted here rather than a made-up one.
+- beat: An enricher, not a fertiliser: it will not green a yellowing plant or push flowering the way an NPK feed does, and it will not replace repotting. Kraft's 5 kg is 242 on Flipkart at 3.6 from 5,079, so it is cheaper and visibly worse. TrustBasket matches this bag's 4.3 from 27,992 but is sold only on Amazon, so its number cannot be re-checked here. Within UGAOO's own sizes the 5 kg is the sweet spot at 70 a kilo; the 2 kg is 112 and the 20 kg falls to 55.
+- why: Screened and dry: no weed seeds, no flies, and it does not crust on the pot.
+
+### Garden and plants / fertilizers / micronutrients
+- **branch gate** — Each micronutrient named with its percentage, and a dose.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — Chelated micronutrient mixes are sold on Flipkart - Bio Research Center and Casa De Amor both have one - and what a card needs from them is the percentage of each micronutrient and the chelating agent, not the word chelated by itself. The listings I can see put the product name and the weight in front and leave the analysis to a label photograph. A card goes up when one of them prints the numbers in text that can be read and quoted.
+
+### Garden and plants / fertilizers / growth-promoters
+- **branch gate** — A bottle that names its active and its strength, not a booster with no numbers.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — Humic acid dominates this branch: FarmCraft sells a humic and fulvic blend and prints 98%, Bio Research Center sells humic acid as a liquid and a powder, and seaweed extract is the other bottle on the shelf. A card needs the active named with its concentration and a dose for a pot, and the listings that print a percentage stop there. This branch waits for a maker who prints both.
+
+### Garden and plants / soil-and-compost / potting-mix
+- **branch gate** — A mix that names what is in it and drains, and is not a bag of garden soil with a plant on the front.
+- **branch emptyHead** — Waiting on the recipe
+- **branch empty** — Read on 30 Dec 2026. Ugaoo Pot-O-Mix 5 kg (Rs 379) names no composition, no drainage figure and no pH - its page sells on comparison tables against local nurseries. What would open this is a mix that lists its components and its drainage, which in India is usually a hydroponic or professional grower supplier rather than a consumer garden brand.
+
+### Garden and plants / soil-and-compost / cocopeat
+- **branch gate** — Coir that states its washed grade and the volume it expands to.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — Read on 30 Dec 2026. Ugaoo's Cocopeat Block 5 kg (Rs 199) is the one on sale with a real listing, and its page prints neither the volume the block expands to nor a washed or EC grade - the two facts the gate asks for, and the two that decide whether the coir will burn seedlings. What would open this is a block that states litres after expansion and an EC figure; the brands that do are hydroponic suppliers rather than garden shops.
+
+### Garden and plants / soil-and-compost / compost
+- **branch gate** — A compost that says what it was made from, is finished and screened, and gives a dose.
+- **branch emptyHead** — Not built yet
+- **branch empty** — This branch is a brand name rather than a specification: UGAOO's cow dung manure and vermicompost take most of the shelf, with VERMIQORA and a dozen small sellers behind them, and the bags say what they are made from but not what is in them or how much to use. The vermicompost card in the organic manure branch already covers the best of what this shelf holds, so this branch stays empty until a compost appears that is a different product rather than the same product in a different bag.
+
+### Garden and plants / soil-and-compost / perlite-and-vermiculite
+- **branch gate** — The grade and grain size printed, sold by volume rather than a guessed weight.
+- **branch emptyHead** — Waiting on the grade
+- **branch empty** — Perlite is sold by small weight - 850 g, 1 kg - which is the wrong unit for something measured by the handful into a mix, and the grade and grain size are what a card needs. UGAOO, RGDECOR and KSC all sell a bag of it and none of the listings I can see prints a grade. A card goes up when one names the grain size and the volume the bag fills.
+
+### Garden and plants / seeds / vegetables
+- **branch gate** — A named variety with a germination percentage and a packed-on date.
+- **branch emptyHead** — Waiting on a named variety
+- **branch empty** — Read on 30 Dec 2026. Ugaoo's tomato seeds (Rs 99 for 600 mg) are the listing a home gardener lands on, and the page prints no variety name, no germination percentage and no packed-on date - the three facts the gate asks for, and the three that decide whether a packet is worth sowing. What would open this is a packet that prints all three, which in India means an agricultural seed brand - Indo-American, VNR, Known-You - sold through agri retail rather than a garden shop.
+
+### Garden and plants / seeds / flowers
+- **branch gate** — A named variety with a germination percentage and a date, not mixed seed with no name.
+- **branch emptyHead** — Waiting on a named variety
+- **branch empty** — The same shape as the vegetables and worse: moss rose double mix, climbing rose mix, 20-variety combo packs. A named variety with a germination percentage and a date is what a card needs, and mixed seed cannot supply it. This branch waits for a seed house that sells a flower the way it sells a named vegetable.
+
+### Garden and plants / seeds / herbs
+- **branch gate** — A named herb with a germination figure and a date, because herb seed goes stale first.
+- **branch emptyHead** — Waiting on a named variety
+- **branch empty** — Herb seed on Flipkart is a muddle: basil sold as sabja for weight management, coriander listed as dhania by one seller and as cilantro by the next, and the same packet described two ways. A card needs a named variety with a germination percentage and a date. ActrovaX's coriander F1 is the closest thing to a named variety in the results, and none of the listings I can see prints a germination figure.
+
+### Garden and plants / pots-and-planters / plastic
+- **branch gate** — A pot with real drainage and a plastic that does not go brittle in a Delhi summer.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — The plastic pot shelf is decorative: ribbed planters with stands, a tower pot sold in inches, white pots with a drain tray. A card needs the diameter and the volume in the listing, real drainage holes, and a plastic that survives a Delhi summer on a terrace. The pots that print a size print the top diameter and stop, and volume is what a root ball is chosen by.
+
+### Garden and plants / pots-and-planters / ceramic
+- **branch gate** — Glazed and fired rather than painted, with a drainage hole and a saucer.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — Ceramic pots are sold in sets of two with the gloss finish and the colour named and nothing else: no drainage hole stated, no fired or painted distinction, no volume. A card needs a drainage hole, a saucer and a size that matches a root ball. This branch stays empty until a potter's listing prints them.
+
+### Garden and plants / pots-and-planters / grow-bags
+- **branch gate** — A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil.
+
+**Indigrow Superior geo-fabric grow bag, 15 x 15 x 15 in**
+- what: A 400 GSM geo-fabric grow bag with stitched handles, which is the combination most bags in this market lack.
+- does: It holds about 55 litres of mix, drains through the fabric and the base, and prunes roots at the wall so a tomato or a lemon does not circle itself to death. The handles are stitched rather than looped, so the bag can be lifted full. The fabric is UV protected, which is what stops it going brittle in a Delhi summer - the failure that ends most grow bags in one season.
+- beat: Grow bags are sold by the litre and the photograph, and the two facts that decide whether one lasts a summer - the fabric weight and UV treatment - are usually missing. This prints 400 GSM and UV protection, and the handles are stitched on. It is not the cheapest bag on the market and the brand's own copy has a litre figure that contradicts its dimensions; the card corrects it rather than repeating it. A 15-inch bag at Rs 299 is the size to start with; the 24-inch at Rs 599 is the one for a fruit tree.
+- why: 400 GSM fabric, UV protected, stitched handles, and about 55 litres of root space.
+
+### Garden and plants / pots-and-planters / self-watering
+- **branch gate** — A reservoir big enough for a vegetable, with a way to see the water level.
+- **branch emptyHead** — Waiting on the reservoir
+- **branch empty** — Self-watering pots on the shelf are four to 6.7 inches across, sold in fives for herbs on a windowsill. A card needs a stated reservoir capacity and a pot big enough for a vegetable, and none of the listings I can see gives the reservoir in millilitres. UGAOO's Atlantis is the one from a maker with a catalogue behind it, and it is four inches.
+
+### Garden and plants / pest-control / insecticide
+- **branch gate** — The active, its strength, and the waiting period before you eat what you sprayed.
+- **branch emptyHead** — Not built yet
+- **branch empty** — The shelf under this word is botanical sprays with brand names - MealyMagic, Pest Guard, pest control spray - and the active ingredient is not in the listing. A card needs the active, its concentration and the approved site printed in text. This branch stays empty rather than card a bottle whose contents cannot be read from the page.
+
+### Garden and plants / pest-control / sticky-traps
+- **branch gate** — A trap that states its colour, size and count per pack, and comes with the stakes or hangers it needs.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Every sticky trap with real buyers behind it on Flipkart carries a rating its reviews explain. Green Revolution's 150 x 200 mm trap, 25 to a pack, is 3.7 from 550 ratings at Rs 219, with adhesive strength 3.5 and effectiveness 3.4; its mixed pack is 3.8 from 456 at Rs 197, adhesive 3.6; HEDO's 25-pack is 4.0 from 61 at Rs 142 and its longest review complains of weak gum; Garden Genie's 25 is 3.5 from 11 at Rs 289; Luxmi's 25-pack at Rs 209 carries no product rating at all; the 4.3 on that page is the seller's, a reseller seven months on the marketplace. What the buyers describe is the trap not holding the insect, which is the product failing rather than a category that rates hard, so the rating is the reason this branch has no card. What would fill it: a trap that prints its adhesive and its size and a pack count you can compare, from a maker whose buyers say it holds through a Delhi summer.
+
+### Garden and plants / pest-control / neem-based
+- **branch gate** — The azadirachtin percentage printed with the carrier and the dose, not neem oil with no number.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here was Katyayani Dr Neem Oil 1500 PPM at Rs 761, down from a struck-through Rs 1,216, on the maker's own store. It carried a 4.8 rating with zero reviews behind it and no marketplace listing with a crowd, so it had neither a verified rating nor a verified price. Both of those are placeholders, not evidence. What would open this is a neem concentrate that prints its azadirachtin strength and carries a real review count on a marketplace listing, priced against what the same strength costs elsewhere.
+
+### Garden and plants / garden-tools / pruners
+- **branch gate** — A bypass blade of hardened steel with a replaceable spring and a lock, sized for one hand.
+- **branch emptyHead** — Waiting on the steel
+- **branch empty** — Pruners on the shelf are unbranded scissors with a spring: DeoDap, Sne and WOQZILINE all call themselves heavy duty and none names the steel. A card needs a bypass blade of hardened steel, a replaceable spring and a lock, from a maker whose page says so. Nothing in the results offers a spare part, and a pruner you cannot re-spring is a scissors with a spring.
+
+### Garden and plants / garden-tools / trowels
+- **branch gate** — A one-piece or welded stainless head with a measured width, and a handle that stays on in wet soil.
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — The trowel shelf mixes khurpi and fawda with hand shovels, and the material is the only specification offered: stainless steel in the better listings, mild steel in the rest. A card needs a measured width and a head that will not part from the handle in wet soil. Verilux and SAFURE both sell a stainless trowel and neither prints the width or the join.
+
+### Garden and plants / garden-tools / watering-cans
+- **branch gate** — A rose fine enough not to wash out seed, balanced so it does not spill when full.
+- **branch emptyHead** — Waiting on the rose
+- **branch empty** — Watering cans are sold by capacity, and 5 litres is the standard. The rose is the part that decides whether the can washes out seed, and no listing I can see describes it. A card needs the capacity, the hole size of the rose and a balance that does not spill when full. RADIANCE PLUS is the name that repeats in the results with a 5 litre can and a long spout.
+
+### Garden and plants / garden-tools / sprayers
+- **branch gate** — x
+- **branch emptyHead** — Waiting on the numbers
+- **branch empty** — Pressure sprayers are sold at 2 litres by Alwayscare, omkar and NEXXA, and the number that decides whether one works is the pressure it holds, which none of the listings prints. A card needs the capacity, the pressure rating and an adjustable nozzle, in parts that can be replaced.
+
+### Health and wellness / supplements / multivitamins
+- **branch gate** — A men's formula with a printed vitamin panel, D3 not D2, B12 and folate near the RDA, no iron.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Two cards came off. Revital H Women Complete is a women's formula with 21 mg of iron and 250 mg of calcium, vitamin D printed as D2 at 300 IU, folate at 80 mcg and B12 at 0.8 mcg: the wrong customer, not a failed gate. MuscleBlaze MB-Vite passed a Trustified mineral assay, iodine testing 112.88 mcg against a 140 claim, but no vitamin panel with doses could be read on a rendered page, and the vitamins are the reason it exists, so nothing honest could be written for why it and not another. What opens this: a men's formula with the vitamin panel printed with doses, D3 rather than D2, B12 and folate near the RDA, no iron without a reason. Note for the reader: ingredient counts are coverage, and coverage is not proof.
+- **branch fieldNote** — The branch standard is set on what the panel prints, not on how many ingredients it lists. A 51-ingredient formula with six blends is a coverage number: it says how much is in the bottle, not whether any of it is dosed to do anything. Same mistake as a rating with no reviews behind it.
+
+### Health and wellness / supplements / omega-3
+- **branch gate** — The EPA and DHA printed in milligrams, not a big omega-3 number and nothing else.
+
+**MuscleBlaze Omega 3 Fish Oil 1000 mg, 180 mg EPA and 120 mg DHA, 60 capsules**
+- what: A fish oil capsule with 1,000 mg of oil carrying 180 mg EPA and 120 mg DHA. That ratio matters more than the headline 1,000 mg, which is mostly the oil the actives sit in.
+- does: It gives a standard daily dose of the two omega-3 fats, which is what the evidence is for - triglycerides, and a small effect on blood pressure. It is the cheapest way to take them without eating oily fish twice a week.
+- beat: It wins on the numbers being on the label: 180 and 120 mg are declared per capsule, so you know the dose, and 84,337 ratings at 4.3 back the batch consistency. Where it loses is potency per capsule against a concentrated omega-3, where 500 mg of EPA and DHA fits in one softgel instead of two, and to Tata 1mg's brand if you would rather buy from a pharmacy label. Cost to own: one capsule a day is the printed dose, so the bottle price against its 60-count is the whole sum. Suits anyone told to take omega-3; if a doctor wants a high dose for triglycerides, a concentrated prescription product is the right route.
+- why: A standard daily dose of EPA and DHA at the strength the evidence is for.
+
+**Tata 1mg Fish Oil Omega 3 Softgel Capsules, 60**
+- what: Tata 1mg's own fish oil, the pharmacy chain's label rather than a sports-nutrition one, in a 60-count bottle.
+- does: It does the same job as the MuscleBlaze capsule - a daily omega-3 dose - from a company whose business is dispensing medicines, which is a reasonable thing to want from a supplement.
+- beat: It wins on trust and on price: the highest score in the branch at 4.4, 23,612 ratings, and a rupee or two cheaper per capsule than the MuscleBlaze bottle. Where it loses is disclosure - the EPA and DHA numbers are not as prominent as MuscleBlaze's, so you have to read the pack to know the dose - and the bottle is smaller. Cost to own: Rs 345 a bottle against its count at the printed dose. Suits someone who wants a pharmacy brand and does not care about the sports-nutrition shelf; if you are counting EPA and DHA grams, take the MuscleBlaze.
+- why: The same daily omega-3 dose, from a company that dispenses medicines.
+
+### Health and wellness / supplements / vitamin-d
+- **branch gate** — The strength printed in IU, from a maker who shows the assay.
+
+**hk vitals Vitamin D3 + K2 (MK-7) 600 IU, 60 capsules**
+- what: A daily vitamin D3 capsule paired with vitamin K2 in the MK-7 form, 600 IU of D3 each.
+- does: It keeps vitamin D topped up day to day, and the K2 is there because D3 raises calcium absorption - K2 is supposed to steer that calcium into bone rather than artery. It is a maintenance dose, not a correction dose.
+- beat: It wins on the pairing and on the form: MK-7 is the K2 with the better half-life, and most cheap D3 tablets leave K2 out entirely. Where it loses is strength - 600 IU is a maintenance dose, and anyone with a diagnosed deficiency needs 60,000 IU a week under a doctor, which this cannot do - and it is the smallest review base in the branch. Cost to own: the bottle price against its count at the one-capsule dose the label prints. Suits someone whose levels are already fine and who wants to stay there; if you have not had a test, get one before buying any of these.
+- why: Vitamin D topped up with K2, which steers the calcium into bone, not artery.
+
+### Health and wellness / supplements / protein
+- **branch gate** — Protein per scoop with the source named, and a lab test rather than a blend.
+
+**Optimum Nutrition Gold Standard 100% Whey Protein, 1.5 kg**
+- what: The default whey: a blend of isolate, concentrate and peptides at 24 g of protein a scoop, in the 1.5 kg tub. It is the tub a gym has been selling for twenty years, which is the point of it.
+- does: It delivers protein at a cost per gram that is hard to beat from real food in India, and it does it with a label that has been independently assayed for years rather than a claim printed on the side. For anyone training seriously, that consistency is the whole product.
+- beat: It wins on verification: Optimum's batches are tested for banned substances and for protein content, and 91,230 ratings at 4.2 mean the tubs that arrive are what the label says. Where it loses is price against the Indian brands - the AS-IT-IS tub below costs less than half per kilo - and the 1.5 kg size is a commitment if you have never used whey before. Cost to own: a 1.5 kg tub is roughly 45 to 50 scoops, so about Rs 130-140 a scoop, and it is a monthly bill if you train five days a week. Suits someone who trains hard and wants a tested product; a beginner, or anyone who just needs protein cheaply, should start with a smaller tub of an Indian brand.
+- why: 24 g of protein a scoop, from a label independently assayed for years.
+
+### Health and wellness / first-aid / kits
+- **branch gate** — A box whose contents are listed and dated, with the sizes you actually use.
+- **branch emptyHead** — The best-scored kits have the fewest buyers
+- **branch empty** — A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.
+
+### Health and wellness / first-aid / bandages
+- **branch gate** — Sterile, individually wrapped, with the size printed, and adhesive that holds on skin that moves.
+- **branch emptyHead** — No bandage has both a score and a sample
+- **branch empty** — The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.
+
+### Health and wellness / first-aid / antiseptics
+- **branch gate** — The active and its strength printed, in a bottle that does not leak in a cabinet.
+
+**Dettol Antiseptic Liquid, 1.3 L**
+- what: The brown bottle every Indian house already has: a chloroxylenol antiseptic for cleaning a cut, a bite or a surface, sold here in the 1.3 litre size.
+- does: It disinfects. Diluted, it is what you put on a graze before a plaster, and it is the same liquid for the bathroom floor and the laundry, which is why one bottle covers the whole house instead of a shelf of single-purpose sprays.
+- beat: It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.
+- why: One bottle for a graze, the bathroom floor and the laundry. Diluted, it does all three jobs.
+
+### Health and wellness / first-aid / instant-ice
+- **branch gate** — A hot-and-cold pack that prints how it is filled and has a real sample of owners behind it.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here rested on the brand having owners behind it, which is popularity. Nothing in the aisle prints what a cold pack has to print - how long it holds a temperature, and how cold. What would open this is a maker page with a hold time and a temperature, sold here.
+
+### Health and wellness / pain-relief / topical-gels
+- **branch gate** — A gel that prints its active and its percentage, so the strength can be compared before you buy.
+
+**Voltaren Relief Gel, 30 g, 2% diclofenac**
+- what: A topical anti-inflammatory gel: diclofenac diethylamine at 2.32% w/w, equivalent to diclofenac sodium 2% w/w, which is the strongest diclofenac sold over the counter here. The diethylamine is the salt the gel is built on; the 2% is the figure to compare with, because Volini and the 1% Emulgel are both quoted as diclofenac sodium.
+- does: For a joint that is hot and swollen, or a shoulder that has been sore for days. A thin layer on the joint, not a handful worked into a muscle: this is a medicine, not a rub. Twice a day is the maker's interval, which is where the 12 hours on the carton comes from.
+- beat: There are two Voltaren gels sold here and the brand does not tell them apart, the percentage does. This is the 2.32% one at Rs 87.2 for 30 g. The other, Voltaren Emulgel, is diclofenac 1% w/w at Rs 140.50 for the same 30 g on Apollo, so the weaker one costs more. Against Volini: this tube carries 0.6 g of diclofenac for Rs 145 a gram of the drug, Volini's 75 g carries 0.87 g at Rs 297 a gram. What the numbers say is strength and cost, and that is all they say; they do not say it will relieve your pain better than the 1.16% gel would. The cautions are the ones for any topical NSAID: not if you are allergic to aspirin or any NSAID, not on broken or infected skin, not under a bandage or a heat pad, not alongside oral ibuprofen or diclofenac without a doctor, and not in the third trimester of pregnancy.
+- why: Twice the diclofenac of Volini's gel, 2% against 1.16%.
+
+### Health and wellness / pain-relief / rubs
+- **branch gate** — A rub whose label names every active it carries, so you know what is going on your skin.
+
+**Moov Fast Pain Relief Cream, 3 x 50 g**
+- what: A counterirritant rub, not an anti-inflammatory: oil of wintergreen, which is methyl salicylate, mint extract, eucalyptus oil and turpentine oil at 11% w/w, with no diclofenac in it at all. What it does is the counterirritant job, working on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes.
+- does: For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.
+- beat: Its place is the muscle. A joint that is hot and swollen needs the gels branch, which carries diclofenac at 2% and at 1.16%; this has none. The price is Rs 512 for three 50 g tubes, Rs 3.41 a gram of rub. What the label does not print is a percentage for anything except the turpentine, so what you are getting per gram of the actives is not stated. The limit worth saying plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.
+- why: Warms and settles an ordinary stiff back. Nothing for a hot, swollen joint.
+
+### Health and wellness / pain-relief / sprays
+- **branch gate** — Reaches where a hand cannot, with the active named on the label.
+
+**Volini Activ Pain Relief Spray, 2 x 60 g**
+- what: A spray rather than a rub, in two 60 g cans: diclofenac diethylamine with methyl salicylate at 10% w/w, menthol at 5% w/w and virgin linseed oil at 3% w/w, which is the same set of actives as the gel in a form you can aim. The can sprays at any angle, upside down included, which is the one thing it does that a tube cannot.
+- does: For a shoulder you cannot reach, a calf, or a back you cannot twist to rub, it puts an anti-inflammatory on the spot without help and without touching the skin. The trade is dose: a spray lays down less per application than a measured rub, so a broad lower back takes more of it and the can empties faster.
+- beat: The cautions matter more than the convenience. It is flammable, it does not go on broken skin, and heat must not go on top of it: no hot water bottle and no heating pad over the sprayed area, because the methyl salicylate is already warming the skin and stacking heat on that is how people burn themselves. It is not for under-12s without a doctor. Its weakness: for a large area, or for anyone who can reach the spot, the gel is cheaper per gram and puts down more per application.
+- why: Reaches a shoulder you cannot twist to rub, and puts the gel on without touching the skin.
+
+### Health and wellness / pain-relief / heat-and-cold-packs
+- **branch gate** — Steady heat that needs no boiling water, with a thermostat and a cover against the skin.
+
+**CRETO Electric Gel Heating Pad, 1 L**
+- what: A gel-filled electric pad sold as a hot water bag replacement: it heats from the mains, the gel holds the warmth, and one litre of it gives steady dry heat over a back or a shoulder. The listing says it cuts off automatically; that claim is the maker's and I could not verify it against a spec sheet.
+- does: It stays warm far longer than a bottle filled from a kettle, and there is no boiling water to carry, which is the part that burns people. The published case series on body heating devices counted 1,343 burn patients from hot water bottles, hot wheat bags and heating pads, mostly on the legs and feet, so the whole point of a pad like this is that it removes the kettle from the routine rather than the heat.
+- beat: Treat the cut-off as unproven: never sleep on it, never use it over an area you cannot feel, and keep the cover between it and bare skin. That is the weakness, and it is the one that matters, because a heat pad used past the point of comfort is how the burns in that case series happened. It also needs a socket while it heats, so it is not the thing for a hotel or a sofa away from a plug, and for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.
+- why: Stays warm far longer than a hot-water bottle, with no boiling water to carry.
+
+### Health and wellness / pain-relief / supports
+- **branch gate** — A support sized in centimetres with the indications it is made for printed, not five letters and a promise.
+
+**Bauerfeind LumboTrain back support, seven sizes**
+- what: A knitted compression support for the lower back with a viscoelastic pad over the spine, built in seven size bands measured in centimetres rather than five letters.
+- does: It is for the weeks when a lower back hurts to move and the muscles around it have stopped doing their share. The knit compresses, the pad presses on the spine, and the maker's stated mechanism is that the two together relieve pain during movement and sharpen proprioception so the muscles switch back on. It is worn during activity rather than instead of it, which is the difference between this and a stiff belt that does the work for you.
+- beat: Against the Tynor A05 that was here, and against the mass market generally. Tynor's belt is an elastic panel with flexible splints, five waist sizes, Rs 1,057, and its job is to hold the back still. This is the object a physiotherapist names when the problem is a back that hurts while you move: seven size bands in centimetres, an indications list that says which conditions it is made for, and a stated mechanism instead of the word support. It costs about fourteen times as much, and the price is not the reason it is here - the reason is that it is built for movement and prescribes itself by measurement. What it does not do: it is not for a leg that is numb or weak, which is a doctor's question, and the same is true of any belt. Limits worth knowing: sizes 4 to 7 were out of stock in India on the day of the read, and the evidence here is the maker's printed sizing, indications and construction plus the fact that clinics prescribe it - not a trial I have read.
+- why: Seven size bands in centimetres, with the indications it is made for printed by the maker.
+
+### Health and wellness / home-diagnostics / bp-monitors
+- **branch gate** — A cuff that fits an adult arm, a validated model, and memory for two people.
+
+**Omron HEM-7124 Upper Arm Blood Pressure Monitor**
+- what: Omron's standard upper-arm monitor, model HEM-7124, sold with the cuff in the box. It measures on the upper arm, which is the site clinical practice uses, rather than at the wrist.
+- does: It is the one most people should buy. IntelliSense inflates only to the pressure the reading needs instead of squeezing to a fixed high point, so it is easier to sit through, and a hypertension indicator flags a reading in the high range instead of leaving you to interpret the numbers. There is nothing to configure: one button, one reading.
+- beat: It wins on the two things that decide whether a home monitor is any use - a big review base behind its accuracy, 67,625 ratings at 4.3, and the lowest price of the three here at Rs 1,670 against a Rs 2,166 maker list. Where it loses is memory: it holds the reading on screen but not a history, so if you need a month of readings to show a doctor, the Bluetooth model is the one above. Cost to own is close to nothing: four AA cells about once a year, no strips, no filters, and the cuff is the only part that wears. Suits one person taking a reading a few times a week; a household tracking two people, or anyone whose doctor wants a log, should take the 7140T1.
+- why: Inflates only as far as the reading needs, so it is easier to sit through.
+
+**Omron HEM-7120 Automatic Blood Pressure Monitor**
+- what: The next step up Omron's standard line, model HEM-7120, with the same upper-arm measurement and the same one-button operation.
+- does: It adds the checks that stop a wrong reading before you believe it. A cuff wrapping guide tells you when the cuff is sitting badly, body movement detection warns that you moved, and an irregular heartbeat indicator flags an uneven rhythm. For a first-time user, or a parent who will not read an instruction book, that is worth more than any extra feature.
+- beat: It wins on guidance: the cuff guide and movement detection catch the two mistakes that produce a wrong number at home. Where it loses is price against the 7124, roughly Rs 230 more for those guides and no more accuracy, and it still keeps no history. Cost to own is the same as the 7124 - batteries once a year, nothing consumable. Suits a first-time user or an older parent; if you already know how to sit and wrap a cuff, the 7124 does the same job for less.
+- why: Tells you when the cuff sits badly or you moved, so you can trust the number.
+
+**Omron HEM-7140T1 Bluetooth Blood Pressure Monitor**
+- what: The same upper-arm measurement with Bluetooth, model HEM-7140T1, so every reading goes into Omron's app instead of onto a scrap of paper.
+- does: It keeps the history. Readings sync to the phone, which means a month of morning and evening numbers you can hand a doctor, and two people can be tracked separately. It also carries the cuff wrapping guide and the hypertension indicator.
+- beat: It wins on the one thing the cheaper two cannot do: a record. Where it loses is price and simplicity - it is the most expensive of the three and it depends on an app that has to keep working, so a phone-averse user gets nothing from it. Cost to own is the same batteries plus a phone that stays paired; nothing expires. Suits anyone whose doctor asked for a log, or a household where two people both need tracking; a single occasional reading is better served by the 7124.
+- why: Keeps a month of readings on your phone, two people tracked separately.
+
+### Health and wellness / home-diagnostics / glucometers
+- **branch gate** — A meter whose strips are in date and easy to keep buying, with the strip code printed.
+
+**Dr. Morepen Gluco One BG-03 Glucometer Kit with 50 Strips**
+- what: A blood glucose meter sold as a starter kit: the BG-03 meter, 50 strips, a lancing device and lancets. It reads a finger-prick drop and gives a number in seconds.
+- does: It is the cheap, reliable way to know what a meal did to your sugar. It needs a small drop rather than a smeared one, it codes itself so there is no matching step to get wrong, and it keeps the last readings so you can see a pattern rather than a single number.
+- beat: It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 779, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.
+- why: Needs a small drop and codes itself, so there is no matching step to get wrong.
+
+### Health and wellness / home-diagnostics / thermometers
+- **branch gate** — An accuracy figure in the mode you will use, and a reading in seconds rather than a contact guess.
+
+**Dr Trust DT-025 Waterproof Flexible Tip Digital Thermometer (model 604)**
+- what: A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.
+- does: It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.
+- beat: It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.
+- why: Reads in seconds and beeps when settled. A flexible tip for a child who will not sit still.
+
+### Health and wellness / home-diagnostics / pulse-oximeters
+- **branch gate** — Prints what it measures and how accurate it is, on a screen you can read in the dark.
+- **branch fieldNote** — Seven candidates were opened for this branch: Contec's CMS50D1, CMS50-Pro and CMS50Q1 on the maker's Indian store, BPL's Smart Oxy, and Dr Trust's 217, 201 and 202. Only Contec prints an accuracy figure, and only Contec's store sells direct to a buyer in India.
+- **rejected: Dr Trust Pulse Oximeter 217, Rs 937** — prints no accuracy figure on its own product record, so it cannot be judged on the branch's deciding fact; a Contec at Rs 859 prints ±2 per cent in the same band
+- **rejected: Contec CMS50-Pro, Rs 859** — same maker, same price and the same printed accuracy as the D1, but its own record marks the perfusion index and the battery indication as optional, so the base unit's specification is less certain than the D1's, which prints every figure without qualification
+- **rejected: Contec CMS50Q1 pediatric, Rs 938** — built for children, so it does not answer an adult spot check; its accuracy figures are the same ±2 per cent band
+- **rejected: BPL Smart Oxy** — no accuracy figure is printed on the listings or the specification sheet found for it, so it cannot be judged on this branch's deciding fact
+
+**Contec CMS50D1 fingertip pulse oximeter with pulse waveform display**
+- what: A fingertip oximeter that prints its accuracy the way a measuring instrument should, and shows the pulse waveform beside the number so a reading that is not settled can be seen rather than trusted.
+- does: The number on an oximeter is only worth what its accuracy figure says. This one prints ±2 per cent in the useful band and, unusually, also prints the worse figure below 70 per cent and under low perfusion, which is where a cheap oximeter quietly stops being a measurement.
+- beat: Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.
+- why: Prints its accuracy, including the worse figure for cold hands.
+
+**Dr Trust Professional Series 202 fingertip pulse oximeter, blue**
+- what: The Professional 202: the same fingertip reading with respiratory rate on the screen and an alarm that sounds when a reading leaves its band.
+- does: Respiratory rate is the addition that earns it: breaths per minute is the number a doctor asks for first in a fever, and it is what a home oximeter usually cannot give. The audio-visual alarm is what you want on a night when someone is ill and everyone else is asleep, and the IP22 rating means a splash will not end it. It costs Rs 100 more than the Signature.
+- beat: The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.
+- why: Adds breathing rate, which a home oximeter usually cannot give you.
+
+### Health and wellness / periods / the-cup
+- **branch gate** — A cup with its silicone grade and its capacity printed by the maker, in stock, sold by the maker.
+
+**Sirona Sirona reusable menstrual cup**
+- why: Silicone grade and capacity both printed: 15, 25 and 30 ml by size.
+
+### Health and wellness / periods / cramps-and-heat
+- **branch gate** — A heat source that prints the temperature it holds and the time it switches itself off.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — Sustained heat at a steady temperature is what helps cramps, so the product that belongs here is a heat pad that prints the temperature it holds and the time it switches itself off. What is sold instead is a Rs 1,299 belt claiming 'FDA Registered', 'ISO Certified' and 'Gynaecologist Approved' with no register entry behind any of the three - that is exactly the kind of product this category exists to keep off the shelf. Nothing has been read at a maker yet.
+
+### Health and wellness / periods / overnight-protection
+- **branch gate** — A product that prints its absorbency in millilitres and the hours it is rated for.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — The honest answer overnight is absorbency that matches the flow plus a backup layer, not a longer daytime product. What would open this branch: a maker printing absorbency in millilitres and the hours the product is rated for. Nothing has been read yet.
+
+### Health and wellness / periods / period-underwear
+- **branch gate** — A maker printing the layers, the millilitres absorbed and the fibre content.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — Period underwear is the product most often sold on adjectives and least often on numbers. What would open this branch: a maker printing the layers, the millilitres it absorbs and the fibre content. Nothing has been read yet.
+
+### Home air and water / air-purifiers / room-purifiers-by-cadr-band
+- **branch gate** — Enough clean air for the room it stands in, with the noise at the lowest speed printed.
+
+**Xiaomi Mi Smart Air Purifier 4 Lite**
+- what: An air purifier with a 360 m³/h particle CADR, a three-stage filter and a screen that shows the PM2.5 number as it changes.
+- does: In a Delhi December this is the machine that lets you shut the bedroom window and still breathe: 360 m³/h of clean air is enough for a room up to about 25 square metres, which is most bedrooms, and it turns that room over five times an hour. The quiet setting is 33.4 dB, which is a fridge hum and low enough to sleep through, so it runs all night instead of being switched off at bedtime. The 3-stage filter is the part that matters in smoke season: the pre-filter catches the visible dust, the HEPA takes the PM2.5 that the AQI is actually counting, and the carbon layer takes the smell of the stubble smoke.
+- beat: It loses on the room it can hold and on the filter bill. A filter is Rs 2,999 from Xiaomi and the maker advises a change every six to twelve months without printing an interval you could turn into a yearly figure, so what a Delhi year costs is your own sum - on a machine that costs Rs 10,999 that is the number to weigh before buying. Its 43 square metres is a small flat's bedroom, not a hall, and at 360 m³/h it will not clear a living room with the door open. It also has no separate carbon weight to speak of, so it handles the smell of smoke but not a room that reeks. Buy it for one room you sleep in; buy the Philips below for a bigger room or an open plan.
+- why: Shut the bedroom window in a Delhi December and still breathe, to 25 sq m.
+
+**Philips 3200i Series AC3221/63**
+- what: A 520 m³/h purifier with a three-layer NanoProtect HEPA and carbon filter, particle and gas sensors, and a filter-life countdown in the app.
+- does: It is the one to buy when the room is big or the flat is open plan. 520 m³/h is half again what the Xiaomi moves, so it holds a 40 square metre living room through a Delhi December evening when the AQI outside is over 400, and the NanoProtect filter is a three-layer stack with a real carbon bed, which is the layer that does the work on smoke rather than dust. 36 W is the printed draw, about 26 units a month if you run it continuously, so the bill is your own tariff times that, and the sleep mode drops the fan and the display so it does not light up the room.
+- beat: It loses on the bill and on the night. The filter price is not published on the product page, and 51.5 dB at full tilt is loud enough that you will not sleep next to it on anything above the lowest setting, so in a bedroom it has to be run hard before bed and turned down after. It is also Rs 17,999 against Rs 10,999, for a machine that does the same job in a smaller room. Buy it for the living room or a large bedroom; buy the Xiaomi for a bedroom you sleep in.
+- why: Half again the air of the Xiaomi, so it holds a 40 square metre room clean.
+
+### Home air and water / air-purifiers / smoke-and-delhi-winter
+- **branch gate** — A carbon bed for smoke, not only a particle filter, with the noise at each speed.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What a Delhi December actually asks for is different from what most purifiers sell: not a bigger HEPA, but more carbon, because the smell and the gases in stubble smoke pass straight through a particle filter. The machines that publish a carbon weight are the ones priced above Rs 40,000, and the ones below it either do not publish one or carry a token layer. Until a machine here publishes both its carbon weight and a CADR that matches a real room, the two picks above are the honest answer and the filter gets changed every winter. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.
+
+### Home air and water / air-purifiers / car-purifiers
+- **branch gate** — A published clean-air figure for a cabin, and a size that fits between the seats.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Car purifiers have almost no owners on either marketplace: the best is 4.0 from 18 ratings, and the Qubo is 3.8 from 27. A car cabin is about three cubic metres and a purifier in it is a small HEPA fan, so the honest answer is that the category has not been bought enough for anyone to know which one works. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.
+
+### Home air and water / air-purifiers / replacement-filters
+- **branch gate** — The model numbers it fits printed, and the grade stated rather than implied.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What is sold for the popular purifiers is third-party compatibles: 4.0 from 121 ratings, 4.5 from 71. The maker's own filter is the one to buy, and those listings carry few ratings because people replace a filter once a year rather than shop for one. This opens when I can pin the exact filter code for the Xiaomi and Philips units already on the site. The failure this branch is built around: a coverage claim in square feet with no CADR, no filter price and no noise figure - which is what most purifier listings print, because a room size sells and a decibel does not.
+
+### Home air and water / water-purifiers / ro
+- **branch gate** — RO for dissolved solids, UV after it for whatever grows in the tank.
+
+**NATIVE By Urban Company M1 Copper, 8 L RO + UV**
+- what: A wall-mounted RO purifier with an 8 litre tank, sold by Urban Company under its own Native brand: ten stages of RO, UV, copper and alkaline media, built to take borewell or tanker water up to 2,000 ppm TDS. It is for a Delhi flat where the supply is hard water, or where the tanker and the borewell take turns.
+- does: The parts that decide the bill are the filters and the service, and Native is the only one here that puts a number on both: filters rated for two years of use, and a fixed Rs 5,500 service every two years that covers every filter, with electricals and spares covered unconditionally for those two years. That works out at about Rs 2,750 a year for everything except electricity, which is the printed Rs 5,500 divided by the two years it covers, against the open-ended AMC most purifiers land you in. The 2,000 ppm input rating is the number that matters in Delhi: it keeps working through a bad tanker week instead of clogging in a month.
+- beat: It costs nearly double the KENT below, and that is the whole argument between them. You are paying Rs 15,499 for a known service bill and a two-year cover on the parts that fail, and you are tied to Urban Company for the servicing, which is fine in a city it covers and a problem if you move. It also runs no TDS adjuster, so every drop is fully RO water: right for a hard supply, less kind to a soft one where you would rather keep the minerals. Cost to own is the machine, Rs 5,500 every two years, and the electricity.
+- why: The only purifier here that puts a number on its filters and its service.
+
+**KENT Ace Plus B, 8 L RO + UV + UF**
+- what: Kent's mid-range purifier: RO with UV and UF after it, alkaline and copper media, and a TDS controller that keeps some minerals in instead of stripping the water to nothing, in an 8 litre tank with a UV lamp inside it. Twenty litres an hour is enough for a family of four to drink and cook from.
+- does: Two things earn it over a cheaper machine. The TDS controller matters on Delhi municipal water, which is already low in dissolved solids: full RO on soft water gives flat-tasting water and sends more of it down the drain, and the controller lets Kent hold some minerals back. The UV LED in the storage tank is the other, because stored water is where a purifier quietly goes bad, and Kent keeps it lit. Kent's service network is also the largest of any purifier brand in India, which is worth real money in a city where the man who changes your filters decides whether you drink clean water.
+- beat: It loses on the parts that fail. The warranty is one year, not two, and filters and the AMC are priced by your city rather than fixed, so the Rs 7,989 on the sticker is the start of the bill and not the end of it. Kent does not put a filter cost in front of you the way Native does, and its TDS controller is the reason it suits Delhi's municipal supply and less so a 2,000 ppm tanker. Take this one if the supply is municipal and you want the widest service net for the least money; take the Native above if the water is hard and you want a fixed service bill.
+- why: A TDS controller for Delhi's low-solids water, then RO and UV.
+
+### Home air and water / water-purifiers / uv-and-uf
+- **branch gate** — UV kills what is alive and leaves dissolved solids alone, so it only works on low-TDS water.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — UV alone is the right answer for a Delhi flat on municipal supply that is already low in dissolved solids: it keeps the minerals and wastes no water. The problem is the machines. KENT's UV-only model is rated 4.0 from 7,909 ratings, and the rest of the UV shelf is unbranded. It goes here when one has a real owner base and a service network behind it.
+
+### Home air and water / water-purifiers / gravity-non-electric
+- **branch gate** — No pump and no electricity, for a supply already low in dissolved solids.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — A gravity purifier is the honest answer where the power is unreliable and the water is soft: nothing to plug in, nothing to break, and a filter you change yourself. KENT's Gold 20 L is the one that sells in volume, at 4.0 from 13,244 ratings, and that is a thin score for a device whose only job is to be trusted. It goes here when one earns it.
+
+### Home air and water / water-purifiers / alkaline
+- **branch gate** — An alkaline stage whose maker states what it adds and when the filter needs replacing.
+- **branch emptyHead** — Not built yet
+- **branch empty** — No alkaline purifier on either marketplace has a rating base worth reading, and none of the makers publishes what the alkaline stage adds to the water or what it does to the RO membrane's life. It stays empty until one does.
+
+### Home air and water / water-purifiers / cartridges
+- **branch gate** — The purifier models it fits, the stage it is, and a change interval in litres rather than in months.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — RO membranes sell at 3.9 from 2,600 ratings, and the rest of the shelf sits between 3.2 and 3.8. A membrane is the one part where a bad one fails silently, so this waits for a maker that publishes the GPD and the salt rejection rate on the same page.
+
+### Home air and water / humidifiers-and-dehumidifiers / humidifiers
+- **branch gate** — A humidifier that holds a set humidity instead of running until the tank empties.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Room humidifiers sit at 3.9 from 1,900 and 4.1 from 2,000 on Amazon, and the cheap ones at 3.9 from 4,100. Not one of them pairs a real ultrasonic plate with a hygrometer that cuts it off, which is the thing that stops a Delhi bedroom going from dry to damp overnight.
+
+### Home air and water / humidifiers-and-dehumidifiers / dehumidifiers
+- **branch gate** — A compressor dehumidifier that pulls enough water to matter, with a refrigerant and a pull rate stated.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The only compressor dehumidifiers with owners behind them are the HINISO pair at 4.6 from 607, at 15,990 and up. That is the best in the market and just short of the owners I want, so the card is one spec sheet away: a dehumidifier that cannot pull ten litres a day is a fan with a tank, and I want the pull rate and the refrigerant named before it goes up.
+
+### Home air and water / fans-and-coolers / ceiling
+- **branch gate** — A fan that moves the air a room needs, on a motor that does not run up the bill.
+
+**Atomberg Efficio Alpha 1200 mm BLDC Ceiling Fan**
+- what: A 1200 mm three-blade ceiling fan on a BLDC motor: about 35 W at full speed where an ordinary induction fan of the same sweep draws 70 to 80 W, a remote instead of a wall regulator, and a row of LEDs on the hub that shows the speed.
+- does: 230 CMM of air delivery, which is ordinary-fan territory for a 1200 mm, so the saving is not bought with a weaker breeze. Atomberg rates it under 57 dB, and the speed holds when the voltage drops, which in a Delhi May is most evenings.
+- beat: Atomberg gives 1+1 years on this model. The saving is real but smaller than the sticker suggests: 40 W less over eight hours a night is about 117 units a year, roughly 900 rupees at Delhi tariffs, so against an ordinary fan at about half the price it pays back over two summers rather than one. Atomberg advertises about 1,500 rupees a year saved; that figure needs more running hours than the eight a night used here, and at eight hours the honest number is nearer 900. What it is not good for: the remote is the only control, so a lost remote is a nuisance rather than a five-minute fix, and a BLDC fan starts and stops differently from an induction one, which some people never stop noticing. It is also a ceiling fan, so the fitting has to be done properly by someone who knows what a hook and a downrod are.
+- why: Full-size air delivery, so the low bill is not bought with a weaker breeze.
+
+### Home air and water / fans-and-coolers / table-and-pedestal
+- **branch gate** — A fan that moves air at head height without rattling, on a stand that does not walk across the floor.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Pedestal fans sit at 4.0 from 19,300 and 3.9 from 9,800: nobody loves a pedestal fan, and the ones that sell are the cheapest. A pedestal fan is a motor on a stand, and the pick would be the one that does not rattle at speed three, which none of the listings lets you judge.
+
+### Home air and water / fans-and-coolers / air-coolers
+- **branch gate** — Air delivery in m³/h, tank litres and the power draw in watts, with a honeycomb pad rather than straw.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Air coolers sit at 4.0 from 9,300 and 4.0 from 2,600. A cooler's life is the pump and the honeycomb pad, and the listings that sell best describe neither, so there is nothing to argue from but the tank size.
+
+### Home air and water / geysers / storage
+- **branch gate** — Tank litres, the wattage and the standing heat loss, with the inner tank's material.
+
+**V-Guard Pebble Shine 15 L Storage Water Geyser**
+- what: V-Guard's 15-litre storage geyser in white with a maroon band: a titanium-enriched vitreous enamel lining on a single-weld steel tank, a rust-proof ABS shell, thick PUF insulation and a 2 kW Incoloy 800 element. It is the geyser for a normal bathroom - one shower, a bucket, a morning rush of three or four people - in a flat where the water is hard and the tank has to last.
+- does: The enamel lining is what decides how long it lives, because tanks rust and scale from the inside and a glass lining with a magnesium anode standing in for the steel is the difference between ten years and five. V-Guard builds the tank from a single weld line, which it says cuts leakage, and BEE rates it five stars, so the overnight heat loss is low and the morning switch-on is cheaper to run. The dial and the temperature scale sit on the front panel, and the ABS shell stays cool enough to touch in a small bathroom.
+- beat: It loses on litres for the money: Rs 10,849 buys 15 litres here, where the V-Guard below gives 25 litres for about Rs 1,600 less. There is no digital temperature readout, so you read hot water off the indicator rather than a number, and 15 litres runs out mid-shower for a family of four. V-Guard's own store sells it at Rs 11,549 with connection pipes and installation included, which is worth weighing against Flipkart plus a plumber. Cost to own is about 2 kW for 20-30 minutes a day, plus an element every few years.
+- why: A glass-lined tank with a magnesium anode: that is what stops the rust.
+
+**V-Guard Matteo DG 25 L Storage Water Geyser**
+- what: V-Guard's 25-litre storage geyser, the Matteo DG: a digital display that shows the water temperature live, four-layer safety, a five-year inner tank warranty and a BEE five-star rating, in a white body with a black display panel. It is for a bigger bathroom or a hard-water supply, where a 15-litre tank runs out and a cheap tank scales up.
+- does: Twenty-five litres is two showers back to back without waiting, which is the whole reason to spend more than a 15-litre box. The digital display is more useful than it sounds: you can see the tank has reached 60 degrees instead of guessing from an indicator light, which is how people end up stepping into lukewarm water. It is rated for hard water, and V-Guard backs the inner tank for five years, so the scale that kills geysers in Delhi and NCR is the maker's problem, not yours.
+- beat: It loses on the rating and on the tank story: 4.3 from 9,253 ratings against 4.4 from 1,303 on the Pebble Shine above, and the Pebble names a titanium-enriched vitreous enamel lining where this listing does not. What it wins is litres and money: 25 litres for Rs 9,249, about Rs 1,600 less than the Pebble, with a digital panel that shows the water temperature live. V-Guard's own store sells it at Rs 10,399 with pipes and installation bundled, so weigh that against Flipkart plus a plumber. Take it if four or more people share the bathroom, or two bathrooms draw off one tank.
+- why: Twenty-five litres is two showers back to back without waiting for the tank to refill.
+
+### Home air and water / geysers / instant
+- **branch gate** — A small tank that heats in minutes for a kitchen or a basin, with the warranty stated.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Havells' Instanio 3 L is the one with owners, 4.2 from 14,600 at 3,549, but the same name is sold in several wattages and builds: the first listing I opened for it turned out to be an 11-rating variant at 4,550. The card waits until the exact variant is pinned, which is the variant trap doing its job rather than a gap in the market.
+
+### Kitchen / cookware / stainless-steel
+- **branch gate** — Triply or heavy-gauge steel that spreads heat evenly and does not warp.
+- **branch fieldNote** — Swept on 29 Dec 2026: Vinod's, Bergner's and Pradeep's own stores, Kitchen and Home, the marketplaces and the specialist cookware retailers. Three triply kadhais print their construction - Vinod Platinum, Bergner TriPro and Pradeep - and they are the field. The disc-base steel kadhais that fill the marketplaces print a base but no body thickness, which is the fact this branch turns on.
+- **rejected: Prestige Platina Popular Kadhai, 26 cm, Rs 1,463** — impact-forged stainless base rather than a triply body, and no body thickness printed; it was the card here before this sweep and it cannot answer the branch's fact
+- **rejected: Bergner TriPro triply kadai, 24 cm** — prints 18/10 steel inside and 18/0 outside with an aluminium core, but no body thickness, so it cannot be compared with the two carded pans on the number that decides warping
+
+**Vinod Platinum triply kadai with lid, 26 cm, 3.2 L**
+- why: Three bonded layers, so heat spreads instead of burning a ring in the middle.
+
+**Pradeep Triply stainless tasla with lid, 26 cm, 3.25 L**
+- why: Prints its body thickness, 2.5 mm, which is what stops a kadhai warping.
+
+### Kitchen / cookware / cast-iron
+- **branch gate** — Real cast iron, pre-seasoned, heavy enough to hold heat.
+
+**The Indus Valley Pre-Seasoned Cast Iron Deep Kadai 25 cm, 3.2 L**
+- what: A 3.2-litre cast iron kadhai, 25 cm across, pre-seasoned with vegetable oil and carrying no chemical coating.
+- does: It is the pan for a family sabzi, a dal, a chicken curry or a batch of pakoras, on gas, induction, in an OTG or over a fire, and it will still be the same pan in twenty years.
+- beat: Cast iron is the one pan here with nothing to wear out: no coating to flake, no non-stick layer to scratch, and the maker seasons it before it ships, so it goes on the heat the day it arrives. It holds heat after it comes off the ring and puts iron into the food, which is worth something in a kitchen where most cooking happens in a coated pan. Its buyers give it 4.1 from 3,355, and the complaints are the material's own terms rather than this pan failing: rust if it is left wet, a surface that stays coarse until it has been cooked on enough, and vegetables that darken in a sour or watery dish. What it is not good for: anyone who wants to wash a pan in the sink and leave it to dry, a quick low-fat saute, or a wrist that minds 3.3 kg with a full kadhai in it.
+- why: Seasoned iron that improves every year, and it will still be the same pan in twenty.
+
+### Kitchen / cookware / non-stick-pfas-free
+- **branch gate** — A non-stick surface that says what it is made of and is free of PFAS.
+
+**Wonderchef Natura Ceramic fry pan, 20 cm, 1.2 L, soft peach**
+- what: A small ceramic-coated fry pan for eggs, a tadka, a single dosa: aluminium under a ceramic non-stick layer, on a stay-cool handle.
+- does: It is the only pan in this aisle whose coating chemistry is printed. Ceramic is the non-stick that skips PFAS entirely rather than being a PTFE made without PFOA, and the page names what it is free of - PFAS, PFOA, PTFE, lead, cadmium - rather than saying 'non-stick' and stopping. The aluminium body takes induction as well as gas, and at 20 cm and Rs 899 it is the cheapest way into the line.
+- beat: Ceramic gives up its release sooner than PTFE: expect a year or two of daily use before eggs start sticking, where a PTFE pan lasts longer but is the thing this branch exists to avoid. It also has no owners behind it - no rating is claimed, because the maker's line is not on Flipkart at all. The 24 cm card above is the same pan with more room for Rs 250 more.
+- why: The only pan here that prints its coating chemistry: ceramic, with no PFAS.
+
+**Wonderchef Natura Ceramic fry pan, 24 cm, 1.8 L, soft peach**
+- what: The same ceramic pan one size up, for a family breakfast or a curry base that needs room to move.
+- does: 24 cm and 1.8 L is the size most Indian kitchens actually reach for, and it keeps the printed chemistry that earns the branch: ceramic over virgin aluminium, named free of PFAS, PFOA, PTFE, lead and cadmium, induction-capable, dishwasher-safe and covered for two years. At Rs 1,149 it is Rs 250 over the 20 cm.
+- beat: Same trade as the card above - ceramic releases for a shorter life than PTFE, so it is a pan you replace rather than inherit, and the brand store publishes no rating for it. If you cook for one, the 20 cm is the better buy; if you want a lid and a deeper vessel, the Natura kadhai is Rs 1,499 on the same page.
+- why: The size Indian kitchens reach for, same printed ceramic over aluminium, no PFAS.
+
+### Kitchen / cookware / pressure-cookers
+- **branch gate** — A body thick enough to hold pressure safely, with a certified valve and a real warranty.
+
+**Hawkins Contura (SSC30) 3 L, stainless steel**
+- what: A 3-litre stainless steel pressure cooker with an inner lid, a 6.6 mm sandwich base and a five-year guarantee.
+- does: It pressure-cooks dal, rice or a meat curry for three or four people, and it works on an induction ring as well as gas, so it survives a change of hob. Steel also does not react with tamarind or tomato the way aluminium does, so a sour dal keeps its colour and the pot does not pit.
+- beat: Stainless steel conducts heat badly, so the whole question in a steel cooker is what sits under it. Here it is a 6.6 mm sandwich, an aluminium core sealed between two sheets of steel, about as thick as a 3-litre cooker gets, and that base is why this one heats across the bottom instead of scorching a ring in the middle. The body and lid are AISI 304, the outer base is magnetic 430 so an induction ring reads it, and Hawkins gives five years with free repair labour for the life of the cooker. Know what it is not: light, cheap or quick to clean. Steel with a base that thick is heavier than the aluminium Classic in this branch and costs twice as much at Rs 2,826 against Rs 1,401, food catches in bare steel if you walk away so it wants soaking rather than scrubbing, and 3 litres is three or four people. Prestige, Butterfly and Vinod all sell 3-litre stainless cookers within a few hundred rupees of this one with buyer averages in the same band, so the extra buys the thicker base and the guarantee rather than the badge.
+- why: Dal for three in minutes on a low flame, and it works on induction as well as gas.
+
+**Hawkins Classic Tall CL3T 3 L**
+- what: A 3-litre aluminium pressure cooker with an inner lid, a 3.25 mm base and a five-year guarantee.
+- does: It takes a dal or rice for three or four people from cold to done in a few minutes on a low flame, and the inner lid lifts off as one piece instead of unscrewing.
+- beat: What sets it apart is metal: 3.25 mm of virgin aluminium that spreads the heat instead of scorching one spot, mirror polished inside and out, with Hawkins' five-year guarantee behind it. Mishry tested this 3 L model for over two months in a lab and a home kitchen and scored it 4 out of 5 for both design and usability, calling it economic, sturdy and a good buy for a medium family. Know that it is aluminium, so it is not dishwasher safe and it will not go on an induction ring, and 3 litres is a two-to-four person cooker rather than a family-sized one.
+- why: The inner lid lifts off in one piece instead of unscrewing on a hurried morning.
+
+### Kitchen / cookware / bakeware
+- **branch gate** — A pan that will not warp at oven heat, with an honest non-stick or bare-metal surface.
+- **branch emptyHead** — The figure is printed at one maker; the owners are not
+- **branch empty** — Re-read on 29 Dec 2026 including the structured record, and the temperature this branch said nobody prints is printed. Femora's own store sells a borosilicate glass loaf pan, 1800 ml, 30 x 12 x 7 cm, described as oven safe up to 300 degrees C, microwave, freezer and dishwasher safe, with a one-year replacement warranty, at Rs 418 for one and Rs 790 for two - and its carbon steel loaf pan states 232 C. So the gate is answerable at Femora on the glass type and the temperature together. What is missing is owners: Femora's own page carries no rating count at all, and the marketplace listings for the same pan are a different capacity - a 1 L loaf pan on Bigbasket, a 1000 + 1600 ml dish set on Flipkart - so neither count belongs to this SKU. What would fill the branch: a rating count on this exact pan, or another maker that prints the glass type and the temperature and has one.
+
+**Femora Borosilicate glass loaf pan, 1800 ml**
+- what: A borosilicate glass loaf pan for a banana bread, a meatloaf or a small bake, at Rs 418.
+- does: Borosilicate is the right glass for an oven: it takes the heat shock of a cold batter in a hot oven, and 300 C is well above what a home oven reaches, so the pan is not the limit in a bake. It is also the pan you can serve from and put in the dishwasher, which a non-stick tin is not.
+- beat: The listing disagrees with itself on size - 30 x 12 x 7 cm in the description, 27 x 14 x 7 cm in its own dimension drawing - so measure the oven shelf before you buy. And it is glass: no grill, no stovetop, and no drop.
+- why: Borosilicate takes cold batter into a hot oven, and you watch the loaf rise.
+
+### Kitchen / small-appliances / mixer-grinders
+- **branch gate** — A motor with real wattage for Indian grinding, and a warranty on the motor.
+
+**Bosch TrueMixx Pro 1000 W MGM8842MIN**
+- what: A 1000-watt mixer grinder with four jars, lids that lock themselves down, and a blunt pounding blade for dry spices.
+- does: It grinds idli-dosa batter smooth in under a minute without warming it, and it will powder a jar of whole spices while you get on with something else, because the lids hold without a hand on them.
+- beat: Most grinders in Indian kitchens run 500 to 750 watts. This one is 1000 watts of copper winding with an overload cut-off, and an independent index scores it 90 out of 100, third of the thirty-three grinders it lists and second of the twenty-six mixer grinders. A separate review that tested it with a tachometer and a decibel meter found the wet grinding better than most and the service a doorstep pickup. Know what it is not: a continuous-duty machine. The motor is rated for 30 minutes with rest cycles, so a long batter session has to be broken up, the blender jar is plastic rather than steel, it is loud at 95 to 100 dB in that test, and the chutney jar leaves coarse bits.
+- why: Grinds idli-dosa batter smooth in under a minute without warming it.
+
+### Kitchen / small-appliances / air-fryers
+- **branch gate** — A basket big enough for a family portion, with heat that circulates evenly.
+
+**Philips 1000 Series Airfryer NA120/00**
+- what: A 4.2-litre air fryer with a dial for time and a dial for temperature, at 1500 watts.
+- does: It turns out a batch of fries or nuggets evenly in about ten minutes without a pan of oil, and the basket and tray go straight into the sink.
+- beat: An independent index scores it 90 out of 100, second of the thirty-five air fryers it lists, which is a real placing for a 4.2 litre basket, and a reviewer who tested it found the cooking even across the basket and the matte finish solid. Philips gives two years on it. Know what it is not: a family machine or a machine you can watch. There is no window to see the food through, the timer dial is marked every ten minutes so a three-minute or fifteen-minute cook is guesswork, and 4.2 litres suits two to four people rather than five. At 1,500 W it uses about 1.5 units, roughly 11 to 12 rupees, for an hour at full power.
+- why: Fries or nuggets in ten minutes without a pan of oil, basket to the sink.
+
+### Kitchen / small-appliances / kettles
+- **branch gate** — A steel body, a concealed element and a cut-off that works.
+
+**Havells Aqua Plus 1.2 L Electric Kettle**
+- what: A 1.2-litre electric kettle with a stainless steel interior and a double wall that stays cool on the outside.
+- does: It boils two or three cups in a couple of minutes with no plastic touching the water, and it switches itself off when it is done.
+- beat: What matters in a kettle is what touches your water: a 304 stainless interior behind a cool outer wall, boil-dry protection and a two-year warranty. An analysis of more than 1,700 verified reviews for this model found the cool-touch exterior and the auto shut-off both hold up, and buyers reporting daily use for one to five years without failure. Know what they complain about: the cord is short at 40 to 45 cm, which is the single most common criticism and sends people to an extension cord, 1.2 litres is two or three cups so chai for four means two boils, the spring-loaded lid needs force to hold open while filling, and a small share under five per cent report it occasionally not heating on the first switch-on, which the warranty covers.
+- why: Boils two or three cups in minutes with no plastic touching the water.
+
+### Kitchen / small-appliances / ovens
+- **branch gate** — Even heat across the cavity, with a capacity that fits your trays.
+
+**AGARO Marvel 30 L OTG 33393**
+- what: A 30-litre oven toaster grill with six heating modes, a fan behind the element and a motorised rotisserie rod.
+- does: It bakes a nine-inch cake or a tray of muffins without you standing over it, roasts a whole chicken on the turning rod, and takes a standard baking tray, which the small toaster ovens will not.
+- beat: Most toaster ovens are 9 to 20 litres with one element and no fan, so a cake browns on top while the middle stays raw. This one has the 30-litre cavity, six modes, the fan and the motorised rod, and at Rs 4,999 it is the cheapest way into a cavity that takes a full cake tin. Know that its evidence is the listing's buyers rather than a test: 1,548 ratings at 4.3, and the complaint that repeats is that the body and the glass door run very hot in use, so give it room and keep it away from a wall. No independent test of this 30 L Marvel exists in the indexes I use, and the AGARO model those indexes do score is a different oven, so this card does not borrow that score.
+- why: Bakes a nine-inch cake or roasts a chicken, and takes a standard tray.
+
+### Kitchen / storage-and-bottles / steel-bottles
+- **branch gate** — Double-walled steel that keeps a litre at temperature through a working day.
+
+**Milton Aura 1000 thermosteel bottle, ISI certified, 1000 ml**
+- what: A one-litre steel flask with a double wall, a vacuum gap and a copper coating between the two skins, sealed by a screw lid with a carry strap.
+- does: It holds a litre of water at temperature for most of a working day, which is the job: the copper layer is there to stop heat crossing the vacuum gap by radiation, and it is the difference between a flask that is still cold at four o'clock and one that is merely not warm. The ISI mark is the one claim here that a third party checked rather than the maker.
+- beat: Where it loses: a litre of steel weighs about a kilo full, so it is a bag bottle rather than a desk bottle, and the wide body does not fit a car cup holder. The coating is a finish, not armour, so a drop on a hard floor dents the outer skin and a dent can break the vacuum seal. At Rs 903 it costs three times a plastic bottle that does the same job badly. Suits someone carrying water to an office or a site all day, not someone who wants a light bottle for a walk.
+- why: Holds a litre at temperature most of a working day, on an ISI-certified body.
+
+### Kitchen / storage-and-bottles / plastic-bottles
+- **branch gate** — Food-grade plastic with a lid that seals, and the food-grade claim traced to its source.
+
+**Milton Hector PET water bottle, 1 litre**
+- what: A one-litre plastic bottle that costs what a bottle should, with a buyer record big enough to trust.
+- does: It carries a litre of water, seals with a screw lid and a silicone washer, and takes being dropped in a school bag. It is the bottle for a desk or a commute where a steel flask is more than the job needs, and at this price losing one is not a disaster.
+- beat: The case is the record rather than the plastic: 35,103 ratings at 4.4 with 2,145 written reviews is the largest sample in this branch by an order of magnitude, and the one-star share is 3.9 per cent. Two limits belong on the card rather than under it. The food-grade statement is collection-level - Milton says its PET and PP collection is food-grade and FDA-approved, not that this bottle is - and the maker's own Hector page describes the PP version while the listing sells the PET one, so a reader who clicks through will find a different material described. And no maker in this market prints a smell-resistance figure, so that half of the branch gate is unmet rather than met.
+- why: A litre, leakproof, BPA-free, with 35,103 buyers behind it at Rs 249.
+
+### Kitchen / storage-and-bottles / glass-containers
+- **branch gate** — Borosilicate glass that takes a microwave and a freezer, with lids that seal.
+
+**Borosil Klip N Store set of 3**
+- what: Three clip-lidded containers in Type 3.3 borosilicate, the glass whose numbers Borosil prints rather than names.
+- does: It goes from fridge to microwave or oven without cracking at ordinary cooking temperatures, seals with a clip lid rather than a push-on one, and stacks square so it takes less shelf than round boxes. The maker's own sheet still warns that a sudden change can break a vessel, so it is not indestructible.
+- beat: Nothing else in this branch has a buyer record at all, so this is carded on a thin 98 rather than on a large crowd - and the count is on the face so nobody mistakes it for a popular product. What makes it the pick is the documentation: Borosil prints an expansion coefficient, a strain point and a hydrolytic class, which is the difference between borosilicate as a word on a box and borosilicate as a measured material. A cheaper set will say 'borosilicate' and print none of it.
+- why: Type 3.3 borosilicate with the expansion and heat figures printed, not just named.
+
+### Kitchen / storage-and-bottles / lunch-boxes
+- **branch gate** — A box that keeps courses apart and does not leak in a bag.
+
+**Milton Legend Deluxe insulated tiffin box, 2 x 400 ml**
+- what: Two 400 ml steel containers stacked inside an insulated plastic shell with a carry strap, so a hot lunch stays hot until one o'clock without a microwave.
+- does: It keeps the two courses apart in their own sealed containers, which is the thing a single steel box cannot do: dal in one, rice in the other, no mingling on the walk to work. The insulated shell is what a plain tiffin lacks - steel alone loses heat in twenty minutes, and this holds it for a few hours.
+- beat: Where it loses: the shell is plastic, so it cannot go in a microwave or an oven, and the containers must come out of it to be reheated. Two 400 ml containers is a modest lunch; a full meal for a big eater wants the three-container set at Rs 954. The strap is short and the whole thing is bulkier in a bag than a flat box. Suits someone who leaves home with a cooked lunch and eats it four hours later.
+- why: Keeps dal and rice in their own sealed containers, so nothing mingles.
+
+### Kitchen / dinnerware / dinnerware-ceramic
+- **branch gate** — A set whose material and care are printed, that you can add a plate to later.
+
+**The Table Fable Azure porcelain dinner set, 13 pieces**
+- what: A 13-piece porcelain dinner set in a pale sky blue with a hand-thrown ring detail: four 10-inch dinner plates, four 7.5-inch quarter plates, four katoris and a serving bowl, all microwave and dishwasher safe.
+- does: Three things make this the set to buy in a market of unbranded four-packs. The material is stated as porcelain rather than the vague "ceramic" the marketplace uses, and porcelain is the denser body that does not craze in a dishwasher. The finish is glossy and the care instructions are printed, so a buyer knows it will survive both the microwave and the machine. And the store sells single plates at Rs 900, so a set can be extended or repaired one piece at a time instead of being thrown away when one plate chips - which is the thing that actually happens to a dinner set in a house with a sink.
+- beat: Where it loses: Rs 7,500 is four to five times an unbranded 13-piece set, and nothing here is rated by anyone, so the money is buying a stated material and a shape rather than a record. The katoris are small at 3.6 inches, which is a dal portion rather than a serving. And hand-glazed porcelain varies piece to piece - the maker says so in its own copy - so a buyer who wants six identical plates should expect slight differences, not a defect.
+- why: Porcelain, stated as porcelain, so it takes heat and a dishwasher without crazing.
+
+### Kitchen / dinnerware / melamine
+- **branch gate** — A melamine that is food-grade and rated for hot food, with a print that does not lift.
+- **branch emptyHead** — The big samples still print no food-grade claim
+- **branch empty** — Read again on 29 Dec 2026, this time looking for a name behind the volume. Flipkart's own brand is now the biggest seller in the aisle: the SmartBuy Emerald Bloom 40-piece at Rs 1,498 carries 4.2 from 16,693 ratings, and its specification table prints dishwasher safe, freezer safe and stain resistant - and microwave safe: no. It prints no food-grade claim and no hot-food claim. Sigri-wala's 40-piece at Rs 1,410 carries 4.3 from 5,731 and the same gap. The branded sets are still the other way round: Cello's Flavia Grace, 31 pieces at Rs 1,899, reads 4.2 from 38 ratings, and its Magneta Onex, 40 pieces at Rs 2,399, reads 4.3 from 15. So the choice is still a name with no sample or a sample with no food-grade claim, and this branch's gate asks for exactly that claim.
+
+### Kitchen / dinnerware / steel
+- **branch gate** — Food-grade steel heavy enough not to bend in the hand, with rims that stay round.
+
+**Wonderchef Verona SS304 dinner plates, 30 cm, set of 6**
+- what: Six 30 cm dinner plates pressed from 304 stainless steel at 0.6 mm, mirror polished, sized for a full thali rather than a single serving.
+- does: It takes a hot dal, a knife and a dishwasher without chipping, staining or holding a smell, which is what steel buys over melamine and what melamine buys over ceramic. The 304 grade is the one that does not rust or pit in Indian kitchens; cheaper plates are often 201, which spots within a year.
+- beat: Where it loses: 0.6 mm is the light end for a dinner plate, so it will flex a little under a hand pressing hard on it and it dents more readily than a 0.8 mm plate; the maker's phrase is warp-resistant, and the number is the thing to judge it by. Steel also gets hot in a microwave, so these are plates for serving, not for reheating. Suits a household that wants a stack of plates that outlives a set of crockery, and Rs 333 a plate is honest for 304.
+- why: Takes a hot dal, a knife and a dishwasher without chipping or holding a smell.
+
+### Kitchen / wrap-and-foil / foil
+- **branch gate** — Thick enough to line a tray without tearing, with the micron printed.
+- **branch desc** — The foil that lines a tray or wraps a chapati, in the thickness the maker prints.
+
+**ALU ALU Aluminium foil, 11 micron, 18 m roll**
+- what: An 18 metre roll of 11 micron aluminium foil, at Rs 301 - about Rs 17 a metre.
+- does: Eleven micron is the thickness that matters: thinner foil (9 micron and under) tears along the fold when you line a tray or wrap a chapati, and thicker catering foil is stiff enough that it will not sit into a corner. This is the kitchen weight, and it is the same 11 micron the supermarket rolls print.
+- beat: It is not microwaveable and the record says so - metal in a microwave arcs, so this is for the oven, the tray and the fridge, not the microwave. No owner count anywhere, so nothing rests on other buyers, and 18 m is about three months of daily use for a family.
+- why: Eleven micron is thick enough not to tear along the fold when you line a tray.
+
+### Large appliances / refrigerators / side-by-side
+- **branch gate** — The biggest fridge a normal kitchen takes, so the freezer litres and the build decide it.
+- **branch emptyHead** — Not decided yet
+- **branch empty** — Four side by sides are read and none is picked yet: LG GL-X257AMC3 (630 L net, 3 star BEE, 524 units a year, Rs 1,90,990), Bosch KAN92VI35I (658 L gross, listed 5 star, no net figure published, Rs 1,29,420), Hitachi R-W720FPND1X (638 L, listed 5 star, Rs 1,52,900) and Samsung RS76CG8003S9HL (653 L net, 3 star, no price verified). The BEE label figures for the Bosch and the Hitachi are not yet read, and without them the running cost - the number this branch turns on - cannot be compared. Nothing is carded until it can.
+
+### Large appliances / refrigerators / french-door
+- **branch gate** — Two doors and wide shelves: only worth it if the kitchen has the width for it.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — A French door is the widest fridge most kitchens can take. This branch opens when a French door has been read against the side by sides it competes with, not before.
+
+### Large appliances / refrigerators / convertible
+- **branch gate** — The conversion modes named, with what each one does to the litres.
+- **branch desc** — Can a fridge switch between fridge, freezer and both, and how much space does each mode actually give you?
+- **branch emptyHead** — Not checked yet
+- **branch empty** — The convertible branch reopens when a convertible has been compared against the side by sides and double doors at the same money, on freezer litres, build and finish.
+
+### Large appliances / refrigerators / double-door
+- **branch gate** — A double door at 250 to 400 litres: units a year and freezer litres are what separate them.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — The double door cards were pulled on 29 Dec: at 236 to 256 litres they were entry-level appliances answering a question this category is not asking. The branch reopens with a double door that would be the best of its kind.
+- **rejected: Samsung RT34HG5A23BXHL 330 L 3 star** — The better fridge on this branch's own axis: 210 units a year and a 75 litre freezer against this card's 202 and 53, and Samsung prints twin cooling and the same digital inverter. It is not carded because no seller in India names it at a price - Flipkart returns a title with no price, Amazon is unreachable from here, Reliance Digital and Croma list the 330 litre class only under older SKUs, and Smartprix shows an MRP. A better fridge with no named price is a lead, not a card.
+
+### Large appliances / refrigerators / single-door
+- **branch gate** — For a second fridge, a small flat or a rented room, not the main fridge for a family.
+- **branch emptyHead** — Not checked yet
+- **branch empty** — A small fridge for a second kitchen, a small flat or a rented room. The 201 litre card was pulled on 29 Dec because it was answering this question while the page was being read as a main-fridge category.
+- **rejected: Samsung RR21H2H25S8 189 L 5 star** — Samsung's own sheet and the BEE register both print 189 litres at 115 units a year, which is twelve litres less than this card for four more units, and its freezer is smaller again. Read on Samsung India and in the register; not carded because it loses both numbers this branch is decided by.
+
+### Large appliances / washing-machines / front-load
+- **branch gate** — Capacity in kg and spin speed printed, with the water and energy per cycle, and a drum warranty in years.
+
+**LG AI Direct Drive Front Load, 9 kg, FHP1209Z5M**
+- what: A 9 kg front loader with LG's direct-drive motor: the drum is driven from the back of the drum itself, with no belt and no pulley between the motor and the load, which is the whole mechanical argument for it.
+- does: Nine kilos is a week of clothes for four people in one load, and the direct drive is what makes the drum balance a heavy load without the thump a belt-driven machine gives when a duvet lands on one side. The steam cycle is the part that earns its keep in an Indian winter: it is the allergy and dust-mite cycle, not a gimmick.
+- beat: The merit case is mechanical, not popular: no belt to stretch or snap, no pulley bearing to wear, and LG warrants the motor for ten years, which is the part that normally fails. What it is not: ten years is the motor only, not the machine, and the AI sensing that adjusts the wash works in three cycles out of the list. A front loader also means longer cycles and a door gasket that needs drying, and at 42,990 it costs more than the Bosch at 29,390 for two kilos less, so the extra buys capacity and the motor rather than a better wash.
+- why: Nine kilos is a week of clothes for four, balanced without the thump of a belt drive.
+
+**Bosch Series 2 Front Load Washing Machine, 7 kg, WAJ24266IN**
+- what: A 7 kg front loader with an in-built heater and a steam cycle, in silver. This is the machine for a household that wants clothes washed gently and rinsed properly without pouring a bucket of water at every load, and that can give it a permanent inlet connection and a level floor.
+- does: The drum tumbles rather than agitates, so the same wash uses a fraction of the water a top loader needs and puts far less strain on the weave; a shirt washed here lasts longer than the same shirt washed in a top loader. The in-built heater is the part that matters most day to day: it holds a genuinely hot wash, which is what lifts oil and sweat out of cottons and what sanitises towels. Bosch's build is the reason it sits first here - a brushless motor, a quiet spin, and a door and drum assembly that stays true over years rather than months.
+- beat: It is the value pick and it loses to the LG above on capacity, on features and on how it looks: 7 kg against 9, no steam refresh worth the name, no app, and a silver box with a knob where the LG has a black glass front and a touch panel. What it wins on is simplicity and money - Rs 29,390 against Rs 42,990, a Bosch drum and door assembly that stays true for years, and no software deciding your cycle. Take it if the loads are simple and the budget is the point.
+- why: Tumbles rather than agitates, so a shirt lasts longer and the water bill is small.
+
+### Large appliances / washing-machines / top-load
+- **branch gate** — Capacity in kg, the wash system named (agitator, pulsator, impeller) and a lint filter you can reach.
+
+**LG 7.5 kg 5 Star Top Load Washing Machine, T75VBMB1Z**
+- what: A 7.5 kg fully automatic top loader with LG's inverter motor and TurboDrum, in middle black. This is the machine for a household that wants to drop clothes in from the top, needs no plumbing work to install it, and washes a full family load in one go.
+- does: The inverter motor is the part that decides how long the machine lasts and how loud it is, and it is the reason this one sits first: it has no brushes to wear out and it spins up smoothly instead of thumping. TurboDrum moves the water in a stronger current than a plain pulsator, which is what actually shifts mud and grime out of cotton rather than just wetting it. The 7.5 kg drum takes a family's daily load plus a bedsheet, and a top loader lets you add a forgotten sock mid-cycle, which a front loader does not.
+- beat: It loses to a front loader on water and on gentleness - a top loader uses several times the water per wash and works the fabric harder, so it is the wrong choice for delicate clothing. Among top loaders, Whirlpool and Samsung machines that clear the same numbers cost about the same; LG wins on the motor and on how far its service reaches. The 98,473 is the count on this TurboDrum listing rather than a per-model figure, and it is the largest in the category. Cost to own is water and power - the inverter motor keeps the power modest, but you will use noticeably more water than a front loader every single wash.
+- why: A motor with no brushes to wear out, which is why it should still run in ten years.
+
+### Large appliances / washing-machines / semi-automatic
+- **branch gate** — Wash kg and spin kg printed separately, with the spin speed, in a body that will not rust on a wet floor.
+
+**Samsung 7.5 kg 5 Star Semi Automatic Washing Machine, WT75B3200GD/TL**
+- what: A 7.5 kg semi automatic with separate wash and spin tubs, an Air Turbo drying cycle and a rust-proof body. This is the machine for a rented flat, a home with no permanent inlet, or a house that loses water pressure - you fill it yourself and it needs nothing but a drain.
+- does: Two tubs do two jobs properly: the wash tub soaks and agitates, and the spin tub dries far harder than any top loader's spin, so clothes come out close to line-dry and dry in a fraction of the time in monsoon. Air Turbo pushes air through the spin tub, which is what keeps a heavy load from sitting damp. Because nothing is plumbed in, it works through a water cut, moves house with you, and can be repaired by any local technician.
+- beat: It loses to a fully automatic on effort - you fill it, you drain it, and you move the clothes across by hand, every single load. Whirlpool's ACE Wash Station sits at the same numbers at 4.4 from 36,630 ratings and adds a collar scrubber, which is the better pick if shirt collars are your problem; Samsung wins on the drying cycle and on a body that resists rust in a wet bathroom. The 51,027 is the count across Samsung's 7.5, 8 and 8.5 kg semi automatic listings rather than this model's own. Cost to own is low and predictable: no filters, no service contracts, and repairs are cheap because the mechanism is simple.
+- why: Two tubs, two jobs: one washes, the other spins harder than any top loader.
+
+### Large appliances / washing-machines / washer-dryer
+- **branch gate** — Wash kg and dry kg printed separately, because they are never the same number.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Washer dryers do not have the buyer base that plain washers do: the best count in the category is LG's 11 kg at 387 ratings, and nothing in the branch has the record behind it that would let a card stand. A washer dryer is two machines in one body, and the ones on sale here are mostly washers with a drying cycle bolted on, so the branch stays empty rather than being filled with a machine whose dry half nobody has vouched for.
+- **rejected: LG 11 kg washer dryer** — 4.3 from 387 ratings: a good rating, too few buyers
+- **rejected: LG 10.5 kg washer dryer** — 4.4 from 143 ratings: a good rating, too few buyers
+- **rejected: IFB 7 kg steam wash** — 4.3 from 1,198 ratings: a washer, not a washer dryer
+
+### Large appliances / air-conditioners / split-inverter
+- **branch gate** — Tonnage, ISEER and star rating printed, with the running cost at a stated tariff.
+
+**Panasonic EU 8-in-1 Convertible 1.5 Ton 5 Star Inverter Split AC**
+- what: A 1.5 ton five-star inverter split with a copper condenser and a PM0.1 filter, built for Indian summer heat.
+- does: It holds a bedroom at temperature without the on-off swing of a fixed-speed unit, and the finer filter is the part that matters in Delhi from October to February, when the air itself is the problem.
+- beat: The case for it is running cost and filtration together: a five-week tested review of the 1.5 ton five-star Panasonic convertible measured the highest ISEER in its group at about 5.80 and the lowest running cost of the six units at a settled 24 degrees, and it carries a PM 0.1 filter and nanoe-X, which is the part that matters in Delhi from October to February. What it is not: quick to service. The same review scored after-sales at 5.4 out of 10, with slow installation and repair in some cities, and found cooling slower than the LG at 45 degrees. It also costs more than the Carrier for similar cooling.
+- why: Holds a bedroom at temperature without the on-off swing, with a finer filter for Delhi.
+
+### Large appliances / air-conditioners / window
+- **branch gate** — Tonnage and star rating, with the cooling capacity in watts and the window opening it needs.
+
+**Carrier ESTRELLA GXi 1.5 Ton 5 Star Inverter Window AC**
+- what: A 1.5 ton window AC with an inverter compressor, a 5-star 2026 BEE label at ISEER 3.8, R32 refrigerant and a dust filter.
+- does: It cools a bedroom from a window opening and holds the temperature by slowing the compressor instead of switching it off and on, which is the part you hear at night and see in the bill.
+- beat: A window unit is the right answer when the room has a window and nowhere to hang a split, and this is the cheapest 5-star inverter one I could stand behind: ISEER 3.8 on Carrier's own spec sheet, R32 refrigerant, and a stated working range to 52 degrees, which matters in a Delhi summer when the wall behind the unit is in direct sun. It also lists a blue anti-corrosion coating on the coil, which is the thing that rusts first on a window machine. What it is not: quiet. Carrier's own spec gives 56 dB on high and 54 on low, which is loud for a bedroom, and the only filter is a dust filter, with no carbon or electrostatic stage, so it does nothing for smell or smoke. It takes the window, and no independent test of this exact model exists that I could find.
+- why: Cools a bedroom and holds it by slowing the compressor instead of stopping.
+
+### Large appliances / air-conditioners / cassette
+- **branch gate** — Capacity in tonnes with the ceiling cut-out dimensions and the airflow pattern printed.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — No cassette unit on any marketplace carries a rating and a count I can point at, so this branch is empty. Cassette ACs are sold through installers rather than listed, and the split units that do carry counts are not cassette machines.
+
+### Large appliances / air-conditioners / portable
+- **branch gate** — Cooling capacity in watts or BTU with the exhaust kit included, and a drain route for the condensate.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What sells as a portable AC in India is mostly a personal air cooler: the best-rated is a 4-litre cooler at 3.4 from 22 ratings, and the rest sit under 3.4 with a handful of ratings each.
+
+### Large appliances / microwaves-and-ovens / solo
+- **branch gate** — Cavity litres, microwave wattage and the turntable diameter printed, with no grill or convection claimed.
+- **rejected: LG 20 L Solo (MS2043BP)** — 4.3 from 14,096 ratings at Rs 7,690: no clean maker frame yet
+- **rejected: Samsung 23 L Solo (MS23A3513AK)** — 4.4 from 3,333 ratings at Rs 8,250: Samsung's frames are black-ground renders
+
+**Panasonic NN-ST26JMFDG 20 L Solo Microwave Oven**
+- what: A 20 litre solo microwave with 800 W of power, 51 auto cook menus written for Indian food, a vapor-clean cycle and a child lock.
+- does: It reheats, defrosts, warms milk and boils, and the auto cook menus take the guesswork out of dal, rice and sabzi, which is what most kitchens actually use a microwave for.
+- beat: The reason to pick this one over the cheaper solos is power and the menu: 800 W against the 700 W of the LG that used to sit here, which is the difference between a plate that is hot at the edges and cold in the middle, and 51 auto cook menus against LG's 45. The vapor-clean cycle is the other part worth having, because the inside of a microwave is the thing nobody wants to scrub. What it is not: a second oven. It cannot grill or bake, 20 litres is tight if you cook for four, and the warranty is one year on the machine with one year on the magnetron, which is the part that fails.
+- why: Reheats, defrosts and boils, with auto menus for dal, rice and sabzi.
+
+### Large appliances / microwaves-and-ovens / grill
+- **branch gate** — Grill wattage and microwave wattage printed separately, with the cavity litres.
+- **rejected: Samsung 23 L Grill (MG23A3515AK)** — 4.3 from 2,754 ratings at Rs 9,350: frame is a black-ground render
+- **rejected: LG 21 L Tandoor Grill** — 4.4 from 4,255 ratings at Rs 12,990: no clean frame found
+
+**Samsung MG23A3515AK Grill Microwave Oven, 23 L**
+- what: Samsung's 23-litre grill microwave in black, with a ceramic enamel cavity, 800 W of microwave power and an 1100 W sheath grill, run by a button panel and a dial. It is the machine for a kitchen that wants to brown as well as heat: grilled sandwiches, tikka, paneer, chicken pieces, cheese on toast.
+- does: The ceramic enamel cavity is the real difference from a Rs 7,000 solo. It does not scratch or discolour the way painted steel does, Samsung warrants it for ten years, and splatter wipes off with a damp cloth instead of soaking. 800 W against the solos' 700 W takes a minute off a full plate, and the grill element browns the top of a dish instead of steaming it, which is the whole point of the branch. Browning Plus and keep-warm are the two functions that keep being used after the novelty passes.
+- beat: It loses on money and on counter space: Rs 9,350 buys a solo and change, and 23 litres is a big box - measure the shelf before you commit. It is also not a convection oven, so no baking; a four-week tested review scores it 7.7 out of 10 and says plainly that cakes, cookies and pizza bases are off the table. The other thing that test found is worth knowing before you buy: the grill is a single heater, so anything you want browned on both sides has to be flipped by hand, and the wattage printed on the sticker and the wattage in the retailer listing do not agree, so trust the sticker. It measured 54 dB, which is normal for a microwave and noticeable in a small kitchen. Cost to own is electricity plus, eventually, a grill element, and the ceramic cavity means no re-coating later.
+- why: A ceramic cavity that does not scratch or discolour the way painted steel does.
+
+### Large appliances / microwaves-and-ovens / convection
+- **branch gate** — Convection temperature range and microwave wattage both printed, with the accessories listed.
+
+**LG 28 L Convection Microwave Oven, MC2886BRUM**
+- what: A 28 litre convection microwave with a quartz heater, LG's 251 auto-cook menu tuned to Indian food, and a ghee-setting program that works in about twelve minutes. This is the oven for a kitchen that wants to bake, grill and reheat from one box rather than buy a microwave and an OTG.
+- does: Convection means it moves hot air, so it bakes - cakes, biscuits, tandoori, a whole chicken - where a solo microwave only heats water inside food and a grill only browns a surface. This one adds a motorised rotisserie that turns the bird in front of the element so it browns all round without you opening the door, and Diet Fry, LG's name for cooking with little or no oil on the same hot-air fan. The stainless cavity wipes clean instead of staining, and 28 litres takes a full tray, which the 20 litre boxes cannot.
+- beat: A convection microwave is two appliances in one box: a microwave for the everyday reheat and a fan-driven oven for baking and grilling, which is why it costs more than a solo and less than an oven plus a microwave. This one adds a rotisserie, so a whole chicken turns under the element. An independent index scores it 84 out of 100, fifth of the fifteen ovens it lists and third of the three rotisserie convection models, which is a fair placing rather than a triumph. Its weakness is the warranty and the price of the extra: one year, where a solo from the same brand gets the same single year, and the rotisserie model costs about 2,500 more than LG's own 28 L convection without one for the same score, so the rotisserie has to be something you will actually use.
+- why: Moves hot air, so it bakes a cake or a chicken, which a solo microwave cannot.
+
+### Large appliances / microwaves-and-ovens / built-in-ovens
+- **branch gate** — Cavity litres, the cabinet cut-out and the total wattage, plus the ventilation gap needed.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The ovens worth buying here are countertop units, like the IFB 28 L at 4.4 from 83,293. The built-in ovens on the marketplaces sit at 4.2 with a few hundred ratings, not yet enough of a record to recommend.
+
+### Large appliances / dishwashers / freestanding
+- **branch gate** — Place settings and litres per cycle printed, with the drying method named.
+
+**Bosch SMS66GW01I Free Standing Dishwasher, 14 Place Settings**
+- what: A 13 place setting free standing dishwasher with a kadhai cycle built for Indian cooking and no pre-rinse step. This is the machine for a household that cooks with oil and masala daily and wants the vessels, not just the plates, to come out clean.
+- does: The kadhai and intensive programs run hotter for longer, which is what lifts burnt-on masala and oil film that a European eco cycle leaves behind, and no pre-rinse step means you scrape and load instead of standing at the sink first. Bosch's own sheet puts it at 14 place settings, 9.5 litres of water on the eco cycle and 228 kWh a year at 220 washes - less water than washing the same load by hand. It has a built-in water softener, so hard water does not scale the elements the way it does on machines without one, and Bosch warrants the tub against rust-through for ten years.
+- beat: Fourteen place settings is the size that makes a dishwasher worth having: a day of dishes for four people fits in one load, so it runs once, at night, on the cheap tariff. Bosch's own build is the reason it is here rather than the price: the spray arms and the filter are serviceable, and the salt and rinse-aid dosing is adjustable, which is what a hard-water city needs. What it is not: free. Detergent, salt and rinse aid come to 200 to 400 rupees a month for a family, and the machine only pays that back against running a tap. Service is the other cost: Bosch is better than most, but parts for a rare breakdown can take a week outside the big cities, and owners of older machines describe the service as good at first and less attentive later.
+- why: Kadhai and intensive programs run hotter for longer, which lifts burnt-on masala.
+
+### Large appliances / dishwashers / built-in
+- **branch gate** — Place settings with the cut-out width, height and depth, and the water and energy per cycle.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The dishwasher to buy is the Bosch 13-place freestanding at 4.3 from 5,384, and it is in the freestanding branch. The built-in units here carry a few hundred ratings at 4.2 or lower.
+
+### Large appliances / dishwashers / tabletop
+- **branch gate** — Place settings and litres per cycle, and whether it needs a tap or carries its own tank.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The best tabletop listing is 4.1 from 620 ratings at Rs 34,990, and the cheaper 8-place machines sit at 4.0 from 5,314 to 7,467 ratings. The gate asks for place settings and litres per cycle, and whether the machine needs a tap or carries its own tank - the fact that decides whether it can live in a rented kitchen. None of the listings read prints litres per cycle. What would open this is a tabletop machine whose maker prints water consumption per cycle and the tank-or-tap answer.
+
+### Large appliances / chimneys-and-hobs / chimneys
+- **branch gate** — Suction in m3/h with the pressure, the filter type, the duct diameter and the noise figure in dB.
+
+**Faber Hood Coral BLDC HC SC FL BK IN 60-T, 1500 m3/hr**
+- what: A 60 cm wall-mounted chimney with 1500 m3/hr of suction, a BLDC motor and Faber's filterless auto-clean cycle. This is the one for a kitchen that actually fries and tempering that smokes - the suction rating is the number that decides whether the smell leaves the room or settles on the cabinets.
+- does: 1500 m3/hr is the top of the domestic range, and it is the difference between a chimney that clears a tadka and one that merely looks like it is trying. The BLDC motor is the part that matters day to day: it draws noticeably less power than a conventional motor at the same suction and runs quieter, so you can leave it on through a long cooking session without the noise driving you out of the kitchen. Filterless auto-clean means the oil runs into a collector instead of clogging a mesh filter you have to degrease by hand.
+- beat: The case for it is the motor: a BLDC unit at 1,500 m3/hr that pulls hard on the first three speeds and is quiet enough to talk over on them, with auto-clean so the oil does not become a job. An independent score of 86 out of 100 puts it fifth of the 28 chimneys that reviewer lists and second of the nine T-shape wall-mounted ones, which is a real placing rather than a badge. What it is not is the value: the Elica 60 cm 1,500 m3/hr BLDC filterless costs about 1,431 less and scores two points higher on the same scale, so at 17,430 this is the one to buy if you want Faber's service network and the black T-shape look, not if you want the most suction per rupee.
+- why: The top of the domestic range: the difference between clearing a tadka and looking.
+
+**Faber Hood Sydney IN HC SC FL 60, 1200 m3/hr**
+- what: A 60 cm curved-glass chimney with 1200 m3/hr, touch and gesture controls and Faber's auto-clean. This is the buy for a normal Indian kitchen: enough suction for daily cooking, a shape that suits a standard 60 cm hob, and one cup to empty instead of a mesh filter to scrub.
+- does: 1,200 m³/hr is the number that matters in an Indian kitchen: it is enough to pull smoke off two or three burners at once, so frying at high heat does not end with the alarm going off. The hood is filterless, which means there is no mesh to soak and scrub - the oil that would clog a baffle collects in a cup you empty - and the auto-clean cycle runs heat over the blower so what does settle burns off and drains. Touch and gesture controls mean a greasy hand never touches the panel.
+- beat: It loses to the Coral BLDC above on running cost and on motor life: the Coral's brushless motor is the more efficient of the two, and it carries a longer motor warranty. What Sydney wins is price - Rs 11,780 against Rs 17,430 - and a simpler filterless body with one cup to empty. An independent review of this 60 cm 1,200 m3/hr model is honest about the limits: it puts noise at 58 to 65 dB, quiet on low and noticeable on high, says it is a chimney for daily Indian cooking rather than heavy frying, and notes that installation is charged on top and that the noise figure varies between sources. Take it if the kitchen is a normal Indian one that fries daily and you want the smoke gone for the least money; take the Coral if the hood runs for hours, the kitchen is open to the rest of the flat, or you want it quiet. Cost to own is electricity, the occasional auto-clean cycle, and nothing else - no filter to buy.
+- why: Enough to pull smoke off two or three burners, so frying does not smoke you out.
+
+### Large appliances / chimneys-and-hobs / gas-hobs
+- **branch gate** — Burner count with the kW of each, the body material, and auto-ignition with a thermocouple.
+
+**Elica 703 CT VETRO BK, 3 Burner Glass Hob, 70 cm**
+- what: A 70 cm black toughened-glass hob with three brass burners on a steel body, from Elica - the Italian hob brand that has been making these in India for years. Ignition is manual, so a lighter lives beside it. This is the hob for a kitchen that wants a black glass top that wipes down in one pass, real brass burners rather than plated caps, and a brand whose service is reachable in most cities.
+- does: Brass is the part that decides how a hob ages: plated caps flake and rust after a few years of daily cooking, and brass holds its flame pattern for a decade. The burners are sized for Indian vessels - two medium and one small on Elica's own sheet - so a pressure cooker and a tadka pan sit on the right flame instead of everything running on one big burner. The grids are round and eurocoated rather than bare cast iron, which is what keeps them from rusting at the corners, and 70 cm of width takes a kadhai and a pan side by side. The glass top is the daily win: oil and turmeric wipe off in one pass where a steel top needs a scrub.
+- beat: What it loses on is the spark. Ignition is non-auto on this model, so a lighter lives beside it; the auto-ignition versions are different SKUs, not this one. An independent index scores it 86 out of 100, second of the twelve gas stoves it lists, and names the same two limits: no auto ignition, and no large burner, with one small and two medium, so a big kadhai runs on a medium flame. Take it if the build and the wipe-clean top matter more than lighting it with a button, and if you would rather not pay for a spark module, which is the first thing to fail on a cheap hob. Cost to own is LPG and nothing else - no filter, no electricity - with one caution glass asks for: never put a pan straight off the flame onto a cold part of the top, and lift heavy vessels rather than sliding them.
+- why: Brass caps hold their flame pattern for years where plated ones flake.
+
+### Large appliances / chimneys-and-hobs / induction-hobs
+- **branch gate** — Wattage per zone and in total, the pan size range, and the electrical load it needs.
+
+**Philips HD4938/01 Induction Cooktop, 2100 W, sensor touch**
+- what: A 2100 W induction cooktop with a full glass top and sensor-touch keys, from Philips. Ten preset menus built around Indian cooking, a timer that runs to three hours, and a 24-hour preset that starts a dal while you are out. This is the cooktop for a kitchen that cooks on induction every day - a second burner beside the gas, a rented flat with no gas line, or a room where a cylinder is not an option.
+- does: 2100 W is the top of the domestic induction range, so a pressure cooker reaches full whistle on high and a dosa tawa gets hot enough to brown instead of steam. The keys are capacitive and sit under the glass, so there is no membrane to split and no knob for oil to collect in, and the whole top wipes clean in one pass. The presets are what gets used day to day - roti, curry, deep fry, idli, milk, soup - each one setting power and time for you rather than you working out what 1200 W means.
+- beat: It loses on money and on pans. Philips' own store page for this model carries no price and reads out of stock when I looked today, so Flipkart is the only place with a live price; check both before buying, and induction only heats flat-bottomed magnetic cookware - an aluminium kadhai or a copper-bottom pan simply will not work, so budget for one or two induction-ready vessels if the kitchen is not already set up. An independent index scores it 86 out of 100, third of the twenty-three cooktops it lists and second of the twenty-two single-zone ones, and its two complaints are the same as mine: it costs more than the best-selling Philips model below it, and the warranty is only one year. Take it if the kitchen is induction-first and you want the presets and the flush panel; take the Prestige below if you want the same job for less than half the money. Running cost is electricity and nothing else, and the index puts an hour at full power at about 2.1 units, roughly 15 to 17 rupees.
+- why: The top of the domestic range: a cooker reaches full whistle, a dosa browns.
+
+**Prestige Atlas Touch Induction Cooktop, 2000 W**
+- what: Prestige's Atlas Touch: 2000 W, a full glass top, a touch panel with the Indian presets written on it in words, and a timer, in black. It is the induction cooktop most Indian kitchens end up with, and the one to buy if you want a known brand, a service centre you can reach, and a touch panel without paying Philips money.
+- does: 2000 W brings a litre of water to the boil in about six minutes and then holds a simmer without hunting up and down, which is what most cooking here asks for. The presets are labelled curry, pressure cook, deep fry, idle rather than with wattages, so anyone in the house can use it without learning the panel. The real argument is service: TTK Prestige has centres in most tier-two towns, and a cooktop that fails in year three gets repaired rather than thrown out.
+- beat: It loses to the Philips above on power and on the timer: 2000 W against 2100 W is close enough not to matter, but the Philips adds a 24-hour preset and a longer menu list, and its panel is a generation newer. What this wins is money - Rs 2,599 against Rs 5,748, still under half - and reach, with Prestige service centres in most tier-two towns. The listing reads Rs 2,599 today, which keeps it the budget pick by a distance: it stays that until it gets within about a thousand rupees of the Philips, which it is not. There is no independent test of this exact Atlas Touch model that I could find, so its case rests on Prestige's own specification and on 11,492 buyers rather than on a measured score; the index scores Prestige's other 2000 W cooktops at 82 to 84 out of 100, which is a fair expectation and not a figure for this machine. Take it if the cooktop is a second burner or a first buy on a budget; take the Philips if the presets and the flush glass are worth the difference. Cost to own is electricity only, plus induction-ready pans if you do not have them.
+- why: Boils a litre in six minutes, then holds a simmer without hunting up and down.
+
+### Large appliances / chimneys-and-hobs / hobs-and-chimney-sets
+- **branch gate** — Both halves specified to the standard of the single cards, with the suction and the burner kW printed.
+- **branch desc** — When the hob and the chimney are sold as one set, is the set better than the two parts bought separately?
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing to judge yet: the marketplace combo listings bundle a hob and a chimney without publishing a rating or a count for the pair, so there is no number to hold them to.
+
+### Lighting and decor / ceiling-and-pendant-lights / pendants
+- **branch gate** — The bulb base or the built-in wattage stated, with the diameter and how low it hangs.
+- **branch desc** — What hangs over a counter or a table, and what does it take to light it?
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The volume seller is a 500 mm pendant at 4.2 from 13,757 ratings (Rs 407), and the Adwait crystal pendant behind it is 4.2 from 2,289.
+
+**Philips Diffused Pendant Light, 595 mm linear**
+- what: A 595 mm linear pendant with the LED built in, in a black aluminium tube, for hanging over a counter or a table.
+- does: It hangs on its own cable and lights a kitchen counter, a breakfast bar or a dining table with nothing to buy afterwards: the LED sits inside the tube and the diffuser at the end spreads it along the length rather than into one hotspot.
+- beat: What it wins on is being a complete light. There is no bulb to buy, match or replace, one 7 W integrated LED runs it, and the 595 mm body puts light along a counter instead of a pool in the middle of it, in a black aluminium finish that suits a modern kitchen. What it is not good for: anyone who needs to know how bright it is, because Philips prints 7 W and no lumens and no colour temperature for this fitting, so its output is the maker's silence rather than a number; a room where you want to change the colour of the light or swap the lamp when it fades, because the LED is sealed inside the tube and the driver is not dimmable; and a wide table, because the shade is 56 mm across and throws a narrow line, not a wash.
+- why: Lights a counter from above with nothing to buy but the bulb.
+
+### Lighting and decor / ceiling-and-pendant-lights / chandeliers
+- **branch gate** — Lumens printed, or the number of bulbs and their base, with the drop and the diameter.
+- **branch desc** — What lights a room from the ceiling as a centrepiece, and what does it take to keep it lit and clean?
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Chandeliers are 4.2 from 2,289 ratings (Rs 1,389) and 4.1 from 4,415 (Rs 1,769).
+
+**Philips Magnifiq 34H Pendant Light**
+- what: A 34-head chandelier in shiny gold with matte white opal glass, 1.2 m across, for a room with the height to hang it in.
+- does: It fills a double-height living room, a stairwell or a large foyer with 11,800 lumens from 34 small G9 lamps on gold arms, and the drop adjusts from 1,310 mm to 3,100 mm so it can hang down into the void rather than sit against the ceiling.
+- beat: What it wins on is scale with a stated output. At 1,200 mm square it is a piece for a room with height, the drop covers 1.8 m of adjustment, and of the chandeliers Philips sells in India it is the one that prints its lumen figure, 11,800 lm from the 34 bulbs in the box, where the rest state a bulb holder and leave the light to you. What it is not good for: an ordinary 2.7 m flat ceiling, where it hangs in the way; a ceiling that cannot take a 12.49 kg fixing plus its bracket; a room where the colour of the light matters, because no colour temperature or CRI is printed for the G9 bulbs; and a dimmer circuit, because nothing on the page promises dimming.
+- why: Thirty-four small lamps that light a stairwell rather than spot it.
+
+### Lighting and decor / ceiling-and-pendant-lights / ceiling-panels
+- **branch gate** — Lumens and colour temperature printed, with the cut-out size for a false ceiling.
+- **branch desc** — What fits into a false ceiling, and how much light does it put into the room?
+- **branch emptyHead** — Held on a photograph
+- **branch empty** — The maker's own page is the better source here, and it is where this branch should be judged. Havells sells the LED Trim NXT 10 W round panel at 4000 K direct: 950 lumens from 10 W, 220-240 V, a two-year warranty, non-dimmable, Rs 311 against an MRP of 729, and no reviews on its own page at all - Havells prints "be the first to review" under the price. The marketplace panels the branch was judged on before are MVL's 10 W at 4.1 from 2,440 ratings and Orient's 12 W at 4.1 from 2,152, neither of which is a record that settles a lighting decision. What holds this branch is the photograph: Havells' page does not expose a usable product image to a reader, and the marketplace frames are claim graphics. It also needs one more check before a card: a 10 W panel at 950 lumens is a bathroom, corridor or kitchen-task light, not a room light, so the larger panels in the same range have to be read the same way on Havells' page and the lumens put in the title.
+
+### Lighting and decor / ceiling-and-pendant-lights / surface-mounted
+- **branch gate** — Screws flat where there is no false ceiling, with lumens and colour temperature stated.
+
+**Philips Full Glow LED Surface Light 18 W round, 20 cm**
+- what: A surface-mounted ceiling light, 20 cm across and under three centimetres deep, that screws flat to the ceiling where there is no false ceiling to recess a panel into.
+- does: It lights a kitchen, a corridor, a bathroom or a balcony at 1,800 lumens from 18 W, in warm white, neutral or cool day light, and because it sits on the surface rather than inside a cavity it needs no cut-out and no false ceiling to hold it.
+- beat: What it wins on is the fit: a recessed panel needs a false ceiling and a hole cut to size, and this screws to whatever ceiling the flat already has, at 2.9 cm deep it barely shows, and the rimless face gives the even wash a panel gives without the carpentry. The maker's numbers are the maker's: 1,800 lm printed on the pack, 100 lm/W, CRI 80, 15,000 hours, two-year warranty. What it is not good for: a room where you want the light to disappear into the ceiling, because it does not; a dimmable circuit, because this one is not dimmable; and anyone who needs more than about 1,800 lumens from a single fitting should be looking at two of these rather than one bigger unit.
+- why: Even light in warm or neutral white, and flush, so nothing catches dust.
+
+### Lighting and decor / ceiling-and-pendant-lights / track-lights
+- **branch gate** — Lumens per head, the track standard, and a CRI figure, with the number of heads per metre.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp behind them carries 928 - both under the floor. The gate asks for lumens per head, the track standard and a CRI figure, with the number of heads printed. None of the listings read prints lumens per head or a CRI, which is what decides whether a track light flatters a room or makes it look like a shop. What would open this is a branded track head with its lumens, beam angle and CRI printed, sold with a stated track standard.
+
+### Lighting and decor / lamps / table-lamps
+- **branch gate** — The bulb base or built-in wattage stated, with the height and whether it dims.
+- **branch desc** — What sits on a side table and lights a corner that has no ceiling point?
+
+**Havells LTS Moderna Plus 3 IN 1 Rechargeable Table Lamp, 6 W**
+- what: A rechargeable table lamp on a flexible neck, 302 mm tall, that runs for five hours off its own battery and changes colour temperature.
+- does: It sits on a bedside table or a study desk and keeps working when the power goes, dims in three steps, moves between warm and cool white, and turns into a torch off the same battery.
+- beat: What it wins on is the power cut. A 2,200 mAh battery with up to five hours at full brightness for Rs 1,110 is the thing a bedside lamp in this city actually has to do, and the tunable white plus three dimming steps let the same lamp read at night and work in the day. What it is not good for: a room where you need to know how much light you are getting, because Havells prints 6 W and no lumens and no beam angle, so the brightness is unstated; a lamp you plan to keep, because the warranty is six months on a thing that will be charged every day; a bulb you can replace, because the LED is sealed into the head; and anything that needs a switch you can find in the dark, because the touch control sits on the base. One thing to check before you buy: Havells lists three dimming steps in its key features and prints "Non Dimmable" in the specification table on the same page, so if dimming is the reason you are choosing this lamp, confirm it with the seller first.
+- why: Keeps working in a power cut, dims in three steps, needs no cable.
+
+### Lighting and decor / lamps / floor-lamps
+- **branch gate** — Lumens and colour temperature, the height, and a base heavy enough to survive a knock.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The tripod floor lamps all come from the same handful of sellers under different names, and the counts behind them have thinned: the Perfect Homes tripod reads 4.6 from 696 ratings at Rs 1,699, a Feixe at 4.5 from 64, a Crosscut at 4.6 from 49, a Trinkets at 4.3 from 4. The lamp is a fair buy at that price - a three-legged metal stand, a fabric drum shade, a warm bulb - but with a few hundred owners at most there is not enough to stand behind it, and the frames published for them are living-room scenes with a printed callout over the shade rather than the lamp alone. Nothing here has earned a place yet.
+
+### Lighting and decor / lamps / lamps-study-lamps
+- **branch gate** — Wattage and lumens stated, with the colour temperatures and how the head adjusts.
+- **branch desc** — What do you read or work under at a desk, and does it last an evening without tiring your eyes?
+
+**Wipro Aries 6W Rechargeable LED Table Lamp**
+- what: A rechargeable LED desk lamp on a flexible neck, 36.3 cm tall, with three brightness steps and a touch control on the base.
+- does: It lights a study table for three hours at a stretch on its own battery, dims in three steps, and folds down to the desk when the work is done, so it keeps working through a power cut and does not need a socket beside the books.
+- beat: What it wins on is being the rechargeable desk lamp with a record behind it: 4.3 from 5,683 ratings, brightness rated 4.4 by the people who own it, three dimming steps and a glare-free head at Rs 860 from Wipro rather than from a name made up for the listing. What it is not good for: a long evening of study, because Wipro claims five hours of backup and the reviews under the listing report about two and a half at full brightness; anyone who needs to know the light output in lumens or the colour rendering, because neither Wipro nor Flipkart prints either, and the brightness figure above is the buyers' rating rather than a measurement; a desk you share, because the body is light ABS and the reviewers say so; and a socket-free desk lamp with a replaceable battery, because this one is sealed in.
+- why: Lights a study table for three hours on its own battery, dims in three steps, and folds flat.
+
+### Lighting and decor / lamps / lamps-monitor-light-bars
+- **branch gate** — Lumens, colour temperature range and CRI, with the monitor thickness it clamps to and how it is powered.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — What comes back as a monitor light bar is a clip-on fill light at 4.0 from 3,710 ratings; no proper bar with a rating and a count to point at appears.
+
+### Lighting and decor / smart-lighting / smart-bulbs
+- **branch gate** — The protocol named, lumens and colour temperature printed, and it works when the internet does not.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Havells' 9 W Wi-Fi bulb is 4.1 from 1,338 ratings at Rs 703 and TP-Link's Tapo is 4.0 from 642 at Rs 970 - both below the standard this shelf holds bulbs to, which for a device you fit once and forget is unforgiving. Checked again on 29 December: Wipro's smart bulbs show out of stock on both of their listings, and Philips' WiZ is 3.7 from 24 ratings on the E27 and 3.9 from 345 on the B22. Nothing here has earned a place yet, and a smart bulb that needs an app, an account and a working router had better be excellent before it goes on a shelf like this.
+
+### Lighting and decor / smart-lighting / strips
+- **branch gate** — Lumens per metre, the LED density and the colour range, with the driver and the adhesive included.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. What sells as an LED strip here is a rice-light string: 4.1 from 11,517 ratings at Rs 298 and 4.1 from 6,498 at Rs 187. Philips' WiZ 2-metre smart strip prints its 20 W, its 16 million colours and its warm-to-cool white range, and prints no lumens per metre - which is the gate's first fact. What would open this is a strip that prints lumens per metre and LED density; the nearest thing read, Wipro's Garnet 25 W 5 m warm white, does print 2,250 lumens and 60 LED per metre at Rs 451, and it is a plain single-colour strip with no driver in the box, so it belongs to a lighting branch rather than this smart one.
+
+### Lighting and decor / smart-lighting / panels
+- **branch gate** — Lumens and colour range with the protocol, and a local control path that survives an outage.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6. The gate asks for lumens, colour range, the protocol and a local control path that survives the cloud going down. Nothing read prints lumens or names a protocol. What would open this is a panel from a lighting brand - Philips Hue, Wipro, Syska - with lumens and the protocol printed and a local fallback described.
+
+### Lighting and decor / mirrors / wall-mirrors
+- **branch gate** — Glass thickness and the mounting hardware, with the size in centimetres rather than a guess.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Wall mirrors here are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969. The gate asks for glass thickness and the mounting hardware with the size in centimetres, because an acrylic sheet is not a mirror and a sticker is not a mounting. What would open this is a glass mirror that prints its thickness, its size and the brackets, which in this market means a mirror sold by a glass or bathroom brand rather than a marketplace sheet.
+
+### Lighting and decor / mirrors / full-length
+- **branch gate** — Height and width in centimetres, the mounting type, and glass that does not distort at the edge.
+
+**ARTMENT Vista floor mirror, 160 x 50 cm**
+- what: A 160 x 50 cm floor mirror with an aluminium frame and hardware for both leaning and wall mounting.
+- does: It gives a full-length reflection in 50 cm of width, which fits a bedroom wall without a wardrobe's worth of space, and it can lean or be hung - the maker ships the wall hardware rather than selling it separately. The frame is aluminium rather than the painted MDF most mirrors at this price use, so the edge does not swell in a bathroom-adjacent room. What is not printed is the glass thickness.
+- beat: Full-length mirrors in this branch are sold by the photograph, and the two facts that decide one - the mounting and the frame material - are usually missing. This prints both, with the hardware in the box, at a price that is not the cheapest sheet of acrylic on the market. It is carded on a thin sample: 70 ratings is the whole count on this variant, so the score is on the face rather than presented as a crowd. The maker's own copy claims distortion-free glass, and the card says that is a claim, not a measurement.
+- why: 160 x 50 cm, aluminium frame, and hardware for both leaning and wall mounting.
+
+### Lighting and decor / mirrors / bathroom
+- **branch gate** — A demister or fog resistance named, an IP rating, and mounting that holds on a wet wall.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Bathroom mirrors here are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411. The gate asks for a demister or a named fog resistance, an IP rating, and mounting that holds on a wet wall - an acrylic sheet has none of the three. What would open this is a mirror with an IP rating and a demister printed, which is a bathroom-brand product rather than a marketplace accessory.
+
+### Lighting and decor / mirrors / with-storage
+- **branch gate** — The shelf depth or litres printed, the mirror's thickness, and hinges that carry the door's weight.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet. The mirror cabinets that sell are plastic wall units: 4.3 from 8,890 ratings at Rs 863, and 4.3 from 15,174 for the shelf version behind it.
+
+### Lighting and decor / wall-art-and-frames / wall-art
+- **branch gate** — The print size in inches, the paper or canvas named, and a frame with glass or acrylic stated.
+- **branch emptyHead** — Not built yet
+- **branch empty** — Sizing is where most walls go wrong. A single frame wants to be about two thirds the width of the furniture under it, hung so its centre sits at eye level, roughly 145 to 155 cm off the floor. A gallery wall gets laid out on the floor first, 5 to 8 cm between frames, before anything goes on a nail. Print quality shows at size: a 3,000 px image is sharp at A3 and soft at A1, so ask for the pixel size before ordering a canvas. A mount makes a cheap print look considered, and glass over a canvas is a waste of money.
+
+### Lighting and decor / rugs-and-carpets / hand-knotted
+- **branch gate** — Knots per square inch, the wool or silk content, and the size in feet.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet as a hand-knotted rug. The one listing that comes closest is a 3x3 ft jute area rug at 4.4 from 1,323 ratings (Rs 485), which is a machine-finished jute mat, not a hand-knotted carpet.
+
+### Lighting and decor / rugs-and-carpets / machine-made
+- **branch gate** — Pile height and material, the size in feet, and whether it is tufted or woven.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Machine-made carpets are 4.0 from 28,977 ratings at Rs 338 for a 5x7 and 3.8 from 25,748 - a huge crowd for a cheap object, and the scores say what the buyers think of it. The gate asks for pile height and material, the size in feet, and whether it is tufted or woven. None of the listings read prints pile height. What would open this is a carpet that prints its pile height, its material and its construction, which in India means a carpet brand with a range rather than a marketplace roll.
+
+### Lighting and decor / rugs-and-carpets / dhurries
+- **branch gate** — The material and weave named, the size in feet, and a care route that survives a wash.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750. The gate asks for the material and weave named, the size in feet, and a care route that survives a wash. The listings read print none of the three. What would open this is a dhurrie from a weaving house or a state handicrafts outlet that names the cotton, the weave and the size.
+
+### Lighting and decor / curtains-and-blinds / curtains-and-blinds-blackout
+- **branch gate** — The blackout percentage or the lining named, and the size in centimetres with the header type.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet. The room-darkening curtain that sells in volume is 4.3 from 49,051 ratings, but it is an unbranded polyester panel and the velvet ones behind it carry 344 to 712 ratings.
+
+### Lighting and decor / curtains-and-blinds / sheer
+- **branch gate** — The fabric and how much light it passes, in a width that gathers to twice the window.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet as a sheer curtain. The one listing that comes closest is a 7 ft transparent door net at 4.3 from 2,117 ratings (Rs 339), which is a mosquito net, not a sheer.
+
+### Lighting and decor / curtains-and-blinds / roller-blinds
+- **branch gate** — The fabric's opacity, the width and drop in centimetres, and the mounting brackets included.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1 and the next is 4.6 from 23, so there is no crowd to judge. The gate asks for the fabric's opacity, the width and drop in centimetres, and the mounting bracket. None of the listings read prints opacity. What would open this is a blind from a made-to-measure supplier that prints the fabric's opacity and the exact bracket, which is a different kind of seller from a marketplace listing.
+
+### Lighting and decor / curtains-and-blinds / roman-blinds
+- **branch gate** — The fabric weight, the fold type, and the exact width and drop with the mounting.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Roman blinds are 4.1 from 171 ratings and 4.0 from 117, with a 4.7 listing carrying 16 - thin at every price. The gate asks for fabric weight, the fold type and the exact width and drop with the mounting. Nothing read prints fabric weight. What would open this is a made-to-measure roman blind that prints its fabric weight and fold type.
+
+### Lighting and decor / curtains-and-blinds / motorised
+- **branch gate** — The motor's protocol and whether it runs without a hub, with the width it can carry.
+
+**SwitchBot Curtain 3 Rod, retrofit motor for existing curtain rods**
+- what: A motor that clamps onto the curtain rod you already have and pulls the curtain along it. Two of them meet in the middle for a centre-opening pair, and it runs off its own rechargeable battery, so there is no wire to the window.
+- does: It solves the problem without a renovation: no new track, no electrician, no channel cut into the ceiling. The QuietDrift mode moves the curtain slowly and quietly enough to wake you with light instead of noise, and a gentle pull on the fabric starts it, which is the feature that makes it usable by someone who has not opened the app. With a SwitchBot Hub it joins Alexa, Google and Siri; with Hub 2 specifically it joins Matter, so it can sit inside Apple Home or Home Assistant alongside everything else.
+- beat: Nothing on the market reads a hand gesture at the window. On Aqara's motor the hand gestures are the Apple Watch's - clench a fist or double tap - and the Watch fires an Apple Home scene; a presence sensor detects a person in the room, not a wave; and SwitchBot's Touch & Go is a tug on the fabric. What this one gives you instead is the least invasive way into a curtain that opens itself, with two catches printed rather than buried: the hub is a separate purchase, and Matter needs Hub 2 specifically, not any SwitchBot hub. It is also a rod motor for up to 15 kg - a heavy lined curtain or a long span wants the rail version or a mains motor.
+- why: Opens the curtains from bed with no new track and no electrician.
+
+### Lighting and decor / fragrance-for-the-home / home-fragrance
+- **branch gate** — The format with its burn or life hours and the notes named, not a mood word.
+- **branch emptyHead** — Not built yet
+- **branch empty** — What lasts and what does not. A candle burns for the hours on its label only if the wax is soy or a soy blend and the wick is trimmed to about 5 mm before each burn; a cheap paraffin candle smells of soot once it is half down. Reed diffusers run two to three months and are the safest thing to leave out in a room. Incense and room sprays are the ones that read synthetic, because they hit hard for a minute and then vanish. Anything with an open flame goes on something that will not burn, away from a curtain, and never stays lit in a room nobody is in.
+
+### Lighting and decor / wall-clocks / wooden-case
+- **branch gate** — A wooden case named by species, a quiet sweep movement named, and a dial at least 30 cm across.
+- **branch emptyHead** — No wooden quiet-sweep clock sold in India
+- **branch empty** — Checked at the makers on 30 Dec 2026. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep movement has a plastic case: QXA791A, QXA812K and QXA815K all read 'Plastic case' with 'Quiet sweep second hand' in Seiko's clocks catalogue, and the one wooden model on the store, QXA800B at Rs 15,500, is a 49.6 cm wooden case with 3D numerals and no quiet sweep named at all. The wooden quiet-sweep models do exist in the catalogue - QXA432BN in oak at 30 cm with MRP Rs 9,200, and QXA389BN in alder at 38 x 31.2 cm with a glass dial at MRP Rs 7,800 - but neither is on Seiko's India store, and the one Indian retailer naming QXA389BN shows it out of stock at Rs 6,200. What would open this: a maker or an authorised distributor selling a wooden-case clock with a named quiet sweep movement in India, with a price on a page that names the model.
+
+### Lighting and decor / wall-clocks / metal-case
+- **branch gate** — A metal case named, a quiet sweep movement named, and a dial at least 30 cm across.
+
+**Titan Metallic wall clock, 30 x 30 cm, silent sweep**
+- what: A 30 cm metal-framed wall clock whose maker names the movement as a silent sweep.
+- does: It runs without the tick that makes a wall clock audible in a quiet room, and at 30 cm the dial is readable across a room rather than from a metre away. The frame is metal, which is the point at this price: the plastic-cased clocks that dominate the market yellow and crack, and the quiet ones are almost all plastic.
+- beat: Wall clocks are where the two facts that matter - a case that is not plastic and a movement that does not tick - are almost never printed together. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep has a plastic case; this is the metal-cased one that names its movement. It is carded on the maker's page, with no marketplace score because the model could not be matched to a listing, and with the alloy and the warranty named as unprinted rather than guessed.
+- why: A metal case, a silent sweep movement, and a 30 cm dial.
+
+### Personal care / oral-care / toothpaste
+- **branch gate** — A paste that prints its fluoride and names its abrasive; a thousand ppm is the line that protects teeth.
+- **branch desc** — Judged on the printed ppm and the printed abrasive. 1000 ppm or above prevents caries on moderate-to-high-certainty evidence (Delivering Better Oral Health, chapter 9, updated September 2025); 1350 to 1500 is advocated for higher-risk patients and from age 7. In India that tier cannot be bought: Cosmetics Rules 2020, rule 38(i), G.S.R. 763(E) of 15 December 2020, caps fluoride in toothpaste at 1000 ppm, so the only thing above it is a dentist-directed 5000 ppm paste. Safety, once: EFSA's 2025 tolerable daily intake is 3.3 mg of fluoride for adults and children over 8, and a gram of 1450 ppm paste carries 1.45 mg of which most is spat out - normal use is nowhere near the ceiling.
+
+**Curaprox Be You toothpaste, 60 ml**
+- what: The gentle option in this branch: 950 ppm fluoride with a printed RDA of 50 and no SLS, in a 60 ml tube, for a mouth that reacts rather than a mouth that needs more fluoride.
+- does: This is the paste for sensitive gums, enamel erosion or a reaction to foaming agents - the printed RDA of 50 is low enough for twice-daily use on worn enamel, the abrasive is silica-led rather than calcium carbonate so the fluoride it does carry stays available, and it is SLS-free. It is the only paste in the branch that prints its abrasivity at all, which is the figure a person with erosion actually needs.
+- beat: The numbers are the evidence for that: RDA 50.0 is low abrasivity, printed on the maker's Swiss page, and 950 ppm fluoride is a real figure rather than a maximum. At 950 ppm it sits under the 1000 ppm line that caries prevention turns on, so it is not the paste to choose for decay risk; that is the lead card's job. At Rs 1,200 for 60 ml it is roughly twenty times the price per gram of a supermarket paste, and the reasons to pay it are the printed RDA, the silica system and the SLS-free formula rather than the fluoride figure. Anyone who needs the high band needs a dentist's 5000 ppm paste, which is a clinical decision rather than a purchase.
+- why: Mild enough to use twice a day, with no foaming agent to sting a sensitive mouth.
+
+### Personal care / oral-care / toothbrush
+- **branch gate** — A brush that prints how fine its bristles are, because soft is a measurement and not a word on the box.
+- **branch desc** — Judged on the printed filament diameter. 0.09 to 0.12 mm is what extra soft means; a brush that prints no diameter rests on nothing.
+- **branch fieldNote** — Swept on 29 Dec 2026: Curaprox's Indian store and its whole manual range, TePE through the Indian listings, and the supermarket brushes at Colgate, Oral-B and Sensodyne. Only Curaprox prints the filament diameter at all - 0.1 mm on the CS 5460 - which is why this branch has one card and why the rest of the shelf's brushes are recorded as rejects rather than carded.
+- **rejected: Curaprox CS 1560 soft, Rs 625** — same maker, same price, a softer and smaller head for a smaller mouth, but its Indian page prints no filament diameter, so it cannot be compared on this branch's fact
+- **rejected: TePE Select extra soft, imported** — names its bristles extra soft and tapered but prints no diameter, and the Indian listings are imports with no consistent route
+- **rejected: Colgate Gentle Enamel, Oral-B and Sensodyne brushes** — call their bristles soft or extra soft and print no measurement, which is the word this branch exists to replace with a number
+
+**Curaprox CS 5460 ultra soft toothbrush**
+- what: The ultra-soft brush that the word soft is actually a measurement for: 5,460 Curen filaments, each 0.1 mm across, packed densely enough that the pressure comes down without the cleaning going with it.
+- does: This is the brush for gums that bleed or a mouth that has been brushed too hard for years: 0.1 mm filaments sit in the range that makes a brush genuinely soft, the density means plaque still comes off with light pressure, and Curen holds its stiffness when wet instead of going floppy the way nylon does after a few weeks. The compact head reaches the back molars without forcing the jaw open.
+- beat: It is Rs 625 for one brush, against roughly Rs 50 for a supermarket brush, and it lasts the same two to three months - so the cost is the point of the card, not a detail. The maker prints no head measurement, so head size is a judgement from the photographs rather than a figure. Anyone who wants a brush they can replace without thinking about the price is better served by the mass-market ones, as long as they print a diameter.
+- why: Soft enough for bleeding gums, dense enough that plaque lifts with light pressure.
+
+### Personal care / oral-care / interdental
+- **branch gate** — A brush sized by the class a dentist specifies, for the gap a toothbrush cannot reach.
+- **branch desc** — For the gaps between teeth. The ISO class is the printed fact; where the maker publishes the millimetre equivalent it is stated, and where they do not, the card says the class is all there is.
+
+**STIM Interdental Angular brushes, ISO 2 narrow gap, pack of 10**
+- what: A reusable interdental brush in the ISO 2 class - the middle of three sizes - for the gaps between teeth that a toothbrush cannot reach, with an angled head for the back ones.
+- does: This is the piece of oral care that a brush and floss both miss: the space just under the gum line between two teeth, where the plaque that causes bleeding starts. The ISO class is how a dentist specifies the size, and buying by class rather than by guesswork is what stops a person forcing a brush that is too wide through a tight gap. The angular head reaches the molars without the contortions a straight brush needs, and the brushes are reusable until the filaments splay.
+- beat: The maker prints no millimetre figure, so the class is the only size fact on the pack - if your dentist has told you a diameter, you are translating. The price is Rs 230 for ten, and they are consumables: used daily, a pack lasts a couple of months, so the real cost is a few hundred rupees a year. Anyone with very tight contacts may need the ISO 1, and anyone with bridges or implants should be sized by their dentist rather than from a shelf.
+- why: Cleans the gap under the gum line, where bleeding starts and a brush cannot reach.
+
+### Personal care / oral-care / electric
+- **branch gate** — A brush whose cleaning action and pressure feedback are worth the heads it needs every three months.
+- **branch desc** — For anyone who wants the best clean rather than the cheapest brush. The Cochrane review of powered versus manual brushing (CD002281, 2014, 56 trials) found oscillating-rotating brushes remove more plaque and reduce gingivitis more than manual in the short term, with the effect smaller in longer studies. Two brushes clear the shelf: one prints its frequency, the other is far cheaper to keep in heads. The card gives the annual head cost beside the purchase price, because that is the number nobody prints.
+
+**Philips Sonicare ProtectiveClean 4300 (HX6807) electric toothbrush**
+- what: A sonic brush that vibrates its head 31,000 times a minute, with a pressure sensor that tells you when you are pressing too hard, and a head that costs about as much per year as the handle did.
+- does: This is the electric that prints the number: 31,000 vibrations a minute is the maker's own figure, and sonic action of that order is what shifts plaque from the gum line without the scrubbing a manual needs. The pressure sensor is the part that matters for a person who has been brushing hard for years - it lights up before the enamel is worn, which is the failure a manual brush cannot warn you about.
+- beat: The heads decide it: Rs 1,220 for one, replaced every three months, is about Rs 4,880 a year - within a few hundred rupees of the brush itself, every year, for as long as you own it. That is the cost nobody prints on the box. The handle is the cheaper of the two electrics here and the only one that publishes its frequency; it is not the one with the cheaper running cost.
+- why: Buzzes when you press too hard, which is the habit that wears the gum away.
+
+**Oral-B iO9 electric toothbrush**
+- what: The expensive electric: a magnetic-drive oscillating-rotating brush with a pressure sensor and a display, whose heads cost about Rs 476 each instead of Rs 1,220.
+- does: This is the one to buy if the running cost is the deciding fact. At Rs 476 a head against the Sonicare's Rs 1,220, the heads cost about two-fifths as much per change - which over three years is more than the difference in purchase price. The oscillating-rotating action is also the one the Cochrane review found reduces plaque and gingivitis more than manual brushing in the short term, with the effect smaller in longer studies.
+- beat: It prints no frequency. Oral-B describes oscillating-rotating movement with micro-vibrations and never says how fast, on the page or in the manual, so the one number that compares it with the Sonicare is missing - and the heads it takes are rated 9.6 from 197 ratings, which is the weakest buyer record in this branch. At Rs 10,898 it costs twice the Sonicare before a single head is bought.
+- why: Shows on screen which quarter of your mouth you keep missing.
+
+### Personal care / dental / electric-toothbrush
+- **branch gate** — A rechargeable brush whose cleaning and pressure feedback are worth the heads it needs.
+
+**Philips Sonicare 2100 series, HX3661/04, rechargeable sonic toothbrush**
+- what: A sonic brush: the head vibrates side to side at high speed and pushes fluid between the teeth rather than scrubbing at them. Two intensity settings, a 2-minute timer with a quadrant pulse, a pressure sensor that stutters when you push too hard, and about two weeks per charge. One C1 head and a USB charger in the box, no wall plug and no travel case.
+- does: The pressure sensor is the part that earns the money. Almost everyone who switches to an electric brush presses harder than they did with a manual one, and this is the model in the range that tells you when you are doing it. The two intensities matter for the first fortnight, when the vibration feels like too much. Brushing with it is quiet and the head is small enough to get behind the last molar without gagging.
+- beat: It is the best-cleaning brush here and the most expensive to keep. Where it loses is India: the handle is easy to buy, the genuine C1 heads are not. Philips' own 4-pack is listed on Amazon but has been out of stock when I checked, and what is actually in stock on Flipkart is third-party compatible heads at Rs 328 to Rs 483 for a pack, which is not the same bristle. Cost to own: Rs 4,751 up front with a head in the box, then the head price each time you change one, and Philips prints the interval for its own heads rather than for these. Suits someone who will hunt the heads down and wants the most forgiving brush for gums that bleed; if you want a brush you can feed without thinking, take the AGARO below.
+- why: One button, one mode, and a timer that stops you quitting at forty seconds.
+
+### Personal care / dental / purple-toothpaste
+- **branch gate** — A paste that makes teeth look whiter for a day that matters, without pretending it changes the enamel.
+
+**Colgate Visible White Purple color correcting toothpaste, 120 g**
+- what: A fluoride toothpaste with a purple film that cancels the yellow look of teeth, at Rs 237 for 120 g, for the moment before a photo rather than for the long run.
+- does: The purple is optical: violet opposite yellow on the colour wheel, so a thin film over the enamel makes teeth read whiter under most light for a few hours. It also does the ordinary toothpaste job, with fluoride and a mild abrasive, so it cleans as well as a normal paste. That makes it genuinely useful the morning of a wedding or a video call.
+- beat: It removes no stain, so coffee and tea marks stay exactly where they were, and the effect washes off with the next brush or a meal. It sits at 4.0 from 18,766, the lowest score on this page, and it keeps its card because nothing else here does the colour-correcting job at all. Anyone expecting it to whiten should buy nothing in a toothpaste aisle and go to a dentist instead. Suits a man who wants his teeth to look better for a specific day, not one chasing a whiter smile in general.
+- why: The purple film cancels yellow so teeth read whiter. It washes off at the next meal.
+
+### Personal care / dental / manual-toothbrush
+- **branch gate** — Soft bristles, a head small enough to reach the back molars, and a pack that makes sense to rebuy.
+
+**Colgate Gentle Enamel Ultra Soft Toothbrush, pack of 4**
+- what: Four manual toothbrushes with ultra-soft bristles, aimed at enamel that has already been worn by hard brushing or acid.
+- does: Soft bristles are the single most under-bought thing in oral care: most people brush too hard with a medium brush and wear a groove at the gum line. This is the cheap correction, and at Rs 45 a brush it is also the one you can replace every three months without thinking about it.
+- beat: It wins on the score and on price: 4.5 with 31,226 ratings at under Rs 50 a brush. Where it loses is cleaning power against a firmer brush if you have heavy plaque and healthy gums, and against an electric brush for anyone who will not brush for two minutes by hand. Cost to own: about Rs 45 a brush; four changes a year is the usual dental advice, not a figure the maker prints. Suits anyone with sensitive teeth, receding gums or a habit of brushing hard; a heavy plaque builder with healthy gums should take a medium brush instead.
+- why: Soft bristles for enamel worn thin at the gum line, and four, so one is always dry.
+
+### Personal care / dental / kids-toothpaste
+- **branch gate** — A paste a child will actually use, at a strength that suits the age on the carton.
+
+**Colgate For Kids 2-5 Years anticavity toothpaste, Bubble Fruit, 500 ppm fluoride, 50 ml (65 g)**
+- what: A 500 ppm fluoride toothpaste for a child of two to five, in a bubble fruit flavour, with the age band printed on the tube so it cannot be confused with the adult paste in the same bathroom.
+- does: It is the paste the guidance actually asks for at this age: fluoride at child strength rather than none, which is the difference between a paste that protects new teeth and one that only tastes nice. 500 ppm is the right dose for a child who cannot spit reliably, because a small swallow at that strength is harmless, and the flavour is mild enough that a two-year-old does not fight the brush.
+- beat: The count is small on purpose: 4.3 comes from 292 ratings, because parents buy this in a shop rather than online, so 292 is the internet's sample and not the product's. It does nothing for a child over five, who wants 1,000 ppm and a different flavour, and it will not help a child who already has decay - that is a dentist. A pea-sized amount is the dose, and a child who swallows the whole tube still needs a call to the doctor. Suits a household with a two to five year old who is learning to brush and cannot yet spit.
+- why: Fluoride at a child's strength, in a taste a two-year-old will accept.
+
+### Personal care / dental / kids-toothbrush
+- **branch gate** — A head small enough for a child's mouth and bristles soft enough that they do not scrub the gum line.
+
+**Colgate Gentle Kids Fluffy Paw toothbrush, 5+ years, set of 2**
+- what: Two manual brushes in a blister pack, aimed at five-year-olds and up: a small head, ultra-soft bristles and a fat rubbery handle a child can grip with a fist. The paw print on the handle is the only decoration.
+- does: The head is the point. A five-year-old has a mouth roughly two-thirds the size of an adult's, and an adult brush misses the back molars and makes them gag. This one fits, and the soft bristles matter because children brush hard and fast rather than gently.
+- beat: Where it loses is longevity and grip. Soft bristles splay within about three months of a child chewing on them, so the two-pack is really a six-month supply, and the handle is fat enough that a seven- or eight-year-old will find it babyish and start asking for an adult brush. There is also nothing here for a child who refuses to brush: no timer, no light, no character they care about. Cost to own: Rs 225 for two brushes, about Rs 112 each, with the change interval a matter of dental advice rather than a printed one. Suits a five- or six-year-old brushing on their own; under five, take a smaller head, and past eight, move to an adult soft brush.
+- why: A small head that fits a child's mouth, so the back teeth get brushed.
+
+### Personal care / dental / sensitive-teeth
+- **branch gate** — A paste that blocks the nerve at the dentine, not one that just tastes mild.
+
+**Sensodyne Repair & Protect Toothpaste (pack of 2 x 100 g)**
+- what: A fluoride toothpaste for sensitive teeth, sold as a two-tube pack of 100 g each.
+- does: It is the paste you keep using rather than the one you reach for when it hurts: the pack claims daily sensitivity protection alongside strong teeth and healthy gums, so it covers the everyday job instead of only the flare-up.
+- beat: It has the deepest rating base of any sensitivity paste here, 15,480 ratings at 4.4, and the two-tube pack works out at about Rs 209 per 100 g against Rs 237 for the 80 g single tubes. Know that it is a maintenance paste, not a fast fix: Sensodyne's Rapid Relief is the one for pain right now.
+- why: For the wince on cold water: twice a day and the patches settle in a fortnight.
+
+### Personal care / dental / gum-care
+- **branch gate** — An active aimed at bleeding gums and plaque at the gumline.
+
+**Colgate Total Advance Health Toothpaste (pack of 4 x 120 g)**
+- what: Colgate's antibacterial fluoride paste in four 120 g tubes for Rs 684, the buy that puts one in every bathroom and leaves you nothing to think about for most of a year.
+- does: It is the one paste that goes after the whole mouth: the pack lists germs, gum problems, plaque, tartar, stains, sensitivity and bad breath, and the seller answers that it contains fluoride.
+- beat: Where it loses: it is a strong mint paste and that is all the flavour there is, so anyone who finds mint harsh, or who reacts to sodium lauryl sulphate, should take a sensitive or an SLS-free paste instead. The gum claim is stannous-fluoride territory and Total's own line has moved between formulations, so buy it for a plain effective fluoride paste and not for a gum cure. Cost to own is about Rs 170 a tube; how many tubes a year is brushing habit, which no pack prints.
+- why: One paste for plaque, tartar, stains and breath. Strong mint, so not for everyone.
+
+### Personal care / dental / enamel-repair
+- **branch gate** — A paste that puts back the minerals acid takes out.
+
+**Colgate Strong Teeth Calcium Boost with Arginine (pack of 2 x 200 g)**
+- what: An anticavity fluoride paste with a calcium boost and arginine, sold as two 200 g tubes.
+- does: It works on the enamel side rather than the sensitivity side: the pack claims two times stronger teeth, with arginine and calcium named in the formula.
+- beat: Where it loses: arginine is a real sensitivity active but it does not rebuild enamel that has already gone - nothing you can buy does - so a card that promises repair would be selling you a dentist's job in a tube. It has no whitening action at all, and the two 200 g tubes are about a year of toothpaste for one person, which is a long commitment to a paste you have not tried. Anyone with sensitive teeth should be on a stannous-fluoride or potassium-nitrate paste instead; this is the everyday cavity paste.
+- why: Puts mineral back where acid has taken it. Surface only, not a cavity.
+
+### Personal care / dental / fluoride-free
+- **branch gate** — A fluoride-free paste with a real cleaning agent in it, not just flavoured chalk.
+- **branch emptyHead** — No fluoride-free paste here prints its hydroxyapatite percentage
+- **branch empty** — Checked on 29 Dec 2026. The Himalaya Botanique Whitening+ card came off: its own product record prints no percentage of hydroxyapatite, no fluoride figure, no abrasive and no RDA, and its "clinically tested, four shades whiter in two weeks" carries no study or number behind it, so there was nothing quantitative for a card with no owner count to stand on. OraCura's own store does print the figure - 10% nano-hydroxyapatite - plus its abrasives and its fluoride-free status, so the branch is carded on that. What is still missing is owners.
+
+**OraCura 10% nHA toothpaste, fluoride-free, 145 g**
+- what: A fluoride-free paste with 10% nano-hydroxyapatite stated on the pack, at Rs 375 for 145 g.
+- does: Ten per cent is the number that matters here: nano-hydroxyapatite is the mineral enamel is made of, and the published work on it uses roughly a tenth of the paste by weight, so a paste that prints its percentage can be compared with the studies and one that does not cannot. The abrasives are named too - hydrated silica with calcium carbonate - which is what a paste needs to clean without being chalk in a tube.
+- beat: Fluoride still has the stronger evidence for preventing cavities, and OraCura says so on its own page; this is the paste for someone who has decided against fluoride, not a better cavity paste. No owner count anywhere, so nothing rests on other buyers. Rs 375 for 145 g is about Rs 2.6 a gram, roughly twice a mainstream fluoride paste.
+- why: Hydroxyapatite instead of fluoride, at the strength the studies use.
+
+### Personal care / dental / everyday-toothpaste
+- **branch gate** — A plain fluoride paste in a pack big enough that nobody is rationing it.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card that stood here argued that it was the paste most people already know, which is popularity, not merit. An everyday fluoride paste is a commodity aisle and nothing in it has yet cleared the bar on merit; what would open this is a paste that prints a clinical measure of its own - a remineralisation or plaque trial on the formula, not the brand.
+
+### Personal care / dental / dental-floss
+- **branch gate** — The thing that cleans between the teeth, in a length that keeps you doing it.
+
+**Oral-B Essential Floss, waxed, 50 m dispenser**
+- what: A 50 m spool of waxed floss in a plastic dispenser at Rs 129, for the gap between the teeth that no brush reaches.
+- does: Waxed floss slides between tight contacts without fraying into strings, which is what makes flossing something you keep doing rather than abandon after a week. Fifty metres is the printed length and the price is the price; how fast it goes is your flossing habit, and at any rate it costs less than one cartridge for a razor.
+- beat: Floss does nothing for the back of the last molar or under a bridge, and it takes two hands and a mirror if your contacts are tight; a water flosser reaches further but costs ten times as much and needs a socket. The dispenser is plastic and the lid is the part that breaks. Suits anyone whose dentist has said the word floss; if you have never managed the habit, the floss picks in the same aisle are easier to start with.
+- why: Waxed, so it slides between tight teeth instead of fraying into strings.
+
+### Personal care / dental / mouthwash
+- **branch gate** — A rinse whose active ingredient is named and that does not stain teeth, with the alcohol content stated.
+
+**Himalaya Active Fresh Miswak mouthwash, 215 ml**
+- what: A 215 ml alcohol-free mouthwash built on miswak rather than on chlorhexidine, in a bottle with a measuring cap.
+- does: Miswak is the reason this is worth a card rather than the mint rinses beside it. The stick it comes from is a mechanical cleaner that has been used on teeth for centuries, and the mouthwash carries its extract rather than only a flavour - the maker states it inhibits plaque build-up, which is the job a mouthwash can actually do. No alcohol means no burning and no dry mouth afterwards, and it is the version a person with a dry mouth or a sensitive gum line can use twice a day without paying for it later.
+- beat: Where it loses: it is not a medicated rinse. Chlorhexidine, the one mouthwash ingredient with a clinical claim behind it, is a prescription-strength product sold through dentists, and it stains teeth with long use - which is why this branch's gate rules it in only when a rinse does something beyond mint without staining. Miswak extract is a botanical, so the evidence behind it is traditional rather than trial-based, and the brand store publishes no rating at all, so this card rests on the printed ingredients and the label rather than on owners.
+- why: Alcohol-free, so it does not burn, and it slows plaque rather than flavouring water.
+
+### Personal care / dental / tongue-cleaner
+- **branch gate** — A cleaner that reaches the back of the tongue without making you gag, in a pack you can share out.
+
+**Nurpi Copper Tongue Cleaner, pack of 5**
+- what: Five plain copper tongue scrapers, the U-shaped kind that sit flat on the tongue and are pulled forward. No handle, no plastic, nothing to come loose.
+- does: The job is mechanical: you draw the edge from the back of the tongue forward two or three times and the coating that causes morning breath comes off on the metal. It takes about ten seconds and it does more for breath than mouthwash does, because mouthwash masks what this removes. Copper is the traditional choice and it rinses clean under a tap.
+- beat: Where it loses is comfort and upkeep. A U-shaped scraper with no handle puts your fingers near your mouth, and anyone with a strong gag reflex will prefer a handled steel scraper. Copper also needs drying after use or it goes dull and green at the edges, which is why this is a five-pack - you use one while the others dry. At Rs 238 for five it is under Rs 50 each, so the cost of owning it is a one-off and then nothing: no refills, no heads, no batteries. Suits a household that will split a pack; if you want one good tool rather than five cheap ones, take a handled steel scraper instead.
+- why: Two passes and the morning coating comes off on the metal. Ten seconds.
+
+### Personal care / dental / water-flosser
+- **branch gate** — A tank and a jet that reach under a bridge where floss cannot.
+
+**Oracura FamilyCare OC450 Pro water flosser, 450 ml, with eight nozzle tips**
+- what: A larger water flosser with a 450 ml tank, two modes, five pressure settings, a 6 mm jet and a carry pouch, sized for a household rather than a handbag.
+- does: 450 ml is the whole point: it is more than two full mouths at a moderate setting, so two people can floss one after the other without refilling, which is what makes a shared unit actually get used. The 6 mm jet is stated, which is the number that decides whether the stream reaches under a bridge rather than splashing the gum.
+- beat: Where it loses: fewer settings than the OC200 - two modes and five pressures against four and eight - so a person with sensitive gums has less room to start low and climb. It is also the household unit rather than the travel one: bigger tank, bigger body, and the pouch is for storage rather than for a suitcase. If one person is the only user, the OC200 does the same job for Rs 2,200 less and with finer control.
+- why: 450 ml is two full mouths, with eight tips so each person keeps their own.
+
+**Oracura Optimal Care OC200 water flosser, 200 ml**
+- what: A rechargeable water flosser with a 200 ml tank, four modes and eight pressure settings, a nozzle that rotates through 360 degrees, and two tips: a standard one and a tongue scraper.
+- does: The pressure settings are the reason to buy this over the Rs 800 pocket flossers. A water flosser is only useful if you can start at a pressure that does not make your gums bleed and move up as they toughen; eight steps gives you somewhere to start. Four modes including a pulse mode is the other half: a steady jet rinses, a pulsed jet lifts, and the difference matters most around a crown or a bridge where the food actually sits. 200 ml is about one full mouth at a moderate setting, so it is a flosser you refill once rather than carry a reservoir around.
+- beat: Where it loses: 200 ml is small for two people, and the tank is not the 450 ml the family model carries, so a household sharing one unit refills between users. The brand store publishes no rating at all, so this card rests on the printed spec rather than on anyone's experience of the motor lasting. And a flosser is not a substitute for floss where teeth touch - it cleans under a bridge and around a brace, which is the job in the gate, not the job between two tight molars.
+- why: Eight pressure steps, so you can start where your gums do not bleed.
+
+### Personal care / skincare / salicylic-acid-face-wash
+- **branch gate** — The printed salicylic strength, the surfactant system, no parfum, and a stated price per 100 ml.
+- **branch desc** — A wash that keeps pores clear on a face that is dry rather than oily, so the acid has to come with something that puts moisture back.
+- **branch fieldNote** — A reader comparing percentages gets this backwards. A wash is on the skin for thirty seconds, so 0.5% salicylic acid with ceramides beats 2% with none on a dry face. Read 30 Dec 2026.
+
+**CeraVe SA Smoothing Cleanser, 236 ml**
+- what: A fragrance-free exfoliating wash with 0.5% salicylic acid, three ceramides and niacinamide, for dry, rough and bumpy skin.
+- does: Salicylic at 0.5% is the wash strength that clears pore debris without stripping a dry face, and it comes with gluconolactone, niacinamide and the ceramide-and-cholesterol set, so the exfoliation does not leave the barrier worse. Mild surfactants throughout.
+- beat: The Minimalist below carries 2% salicylic plus LHA for Rs 299, but it is built for oily skin and carries no ceramide. On a dry face washed twice a day the 0.5% with ceramides is the better trade, and the card says so rather than chasing the bigger number. CeraVe sells this one for face and body both, so it is also the body-wash pick.
+- why: 0.5% salicylic with ceramides: clears pores without stripping dry skin.
+
+**Minimalist Salicylic + LHA 2% Face Cleanser, 100 ml**
+- what: A 100 ml gel cleanser with salicylic acid, LHA and lactic acid at 2% combined, zinc PCA and panthenol, unscented.
+- does: It is the stronger pore wash of the two: salicylic acid with LHA, which is oil-soluble and stays in the pore longer, plus lactic acid and zinc PCA for oil. It cleans with mild glucosides and betaines and carries no fragrance.
+- beat: It beats the CeraVe on price and on acid strength, and loses on the barrier: no ceramide, no cholesterol, and a formula aimed at oily skin. Take it if the pimples are the bigger problem than the dryness; take the CeraVe if the face is tight after washing.
+- why: 2% salicylic and LHA for Rs 299, fragrance-free: the stronger pore wash.
+
+### Personal care / skincare / gentle-face-wash
+- **branch gate** — The printed surfactant system, no parfum and no sulphate, and a stated price per 100 ml.
+- **branch desc** — A wash for a dry face that takes off sunscreen and the day's oil without leaving it tight.
+
+**CeraVe Hydrating Cleanser, 473 ml**
+- what: A non-foaming cream cleanser for dry and normal skin, with three ceramides, cholesterol and hyaluronic acid in a 473 ml pump.
+- does: It lifts sunscreen and oil with a very mild, low-foam system and leaves the barrier lipids behind rather than rinsing them off: ceramides NP, AP and EOP with cholesterol and phytosphingosine, plus glycerin and hyaluronic acid. Twenty-four ingredients, no fragrance, no sulphate.
+- beat: Cetaphil's Gentle Skin Cleanser is the shorter formula at ten ingredients and the bigger record, but it carries no ceramide and costs Rs 319 per 100 ml against Rs 215 here. For a dry face washed twice a day, the one that puts ceramides back is the better pick, and it is the cheaper of the two per millilitre.
+- why: Ceramides and no fragrance in a non-foaming wash that leaves dry skin un-stripped.
+
+**Cetaphil Gentle Skin Cleanser, 118 ml**
+- what: A ten-ingredient cream cleanser, fragrance-free, that can be wiped off or rinsed, for dry and sensitive skin.
+- does: It cleans with one mild surfactant, sodium cocoyl isethionate, and leaves glycerin, panthenol and niacinamide on the skin. Ten ingredients is the shortest list of any face wash read here, which is the point of it on skin that reacts.
+- beat: It loses to the CeraVe above on barrier lipids, since it has no ceramide, and it costs more per millilitre. It stays as the one to take if a wash has ever stung: ten ingredients and no fragrance is as little as a cleanser can be.
+- why: Ten ingredients, no fragrance, no sulphate: the mildest wash on the shelf.
+
+### Personal care / skincare / salicylic-acid-serum
+- **branch gate** — A leave-on acid that keeps pores clear between washes.
+
+**Minimalist 2% Salicylic Acid Face Serum, 10 ml**
+- what: A 2% salicylic acid serum in a 10 ml dropper bottle. Salicylic acid is oil-soluble, so it works inside the pore lining where blackheads and closed bumps actually form, rather than on the surface of the skin.
+- does: It is the strength that does something. Two per cent is the concentration the dermatology literature settles on for over-the-counter use, and the label states the number rather than hiding an acid behind a blend name. It is fragrance-free and thin, so it goes under a moisturiser without pilling, and it is the one serum here aimed at texture and clogs rather than at colour.
+- beat: It wins on honesty and price of entry: a named 2% active, no fragrance, and a bottle price that carries you a couple of months at three drops a night, a rate the label does not print. Where it loses is coverage: it does nothing for pigmentation or old marks, and it makes skin sun-sensitive, so a sunscreen every morning is part of what it costs to own. It is not a spot treatment either - on an inflamed pimple a benzoyl peroxide gel works faster. Suits oily and combination skin with blackheads and closed bumps; dry or already-flaking skin should take the vitamin B5 moisturiser instead.
+- why: Clears the blocked pore that becomes a spot, at a strength that works.
+
+### Personal care / skincare / vitamin-c-serum
+- **branch gate** — A stable vitamin C at a strength that brightens without stinging.
+
+**Plum 15% Vitamin C Face Serum, 20 ml**
+- what: A 20 ml dropper bottle of the stronger of the two vitamin C serums here, sold on glow, brightness and dark spots. Two months of nightly use at four or five drops.
+- does: Vitamin C is the one active here with a job you can see: it fades the mark a pimple leaves and evens out the tone a Delhi summer and a Delhi winter both make worse. At 15% it is the stronger of the two doses here, and the 58,744 ratings behind it are the larger base of the two.
+- beat: It wins on strength and on evidence: 15% against the 10% the other carries, 58,744 ratings, and 2,010 rupees per 100 ml, which is the dearer of the two per millilitre despite being the stronger. Where it loses is in what the label does not say. The listing names a percentage and not the form of the vitamin C, and that is the thing that decides whether a serum works: L-ascorbic acid at a low pH is the one with the trials behind it and it stings and oxidises, while a derivative is gentler and slower. A serum that will not name its form is asking you to trust the number. Suits someone chasing marks and tone who will use it every night and keep the bottle in a drawer, not on a sunny shelf.
+- why: Fades the brown mark a pimple leaves and evens the tone a Delhi summer worsens.
+
+**Chemist at Play 10% Vitamin C Face Serum, 30 ml**
+- what: A 30 ml bottle at 10%, the lower of the two doses here, in the larger bottle: three months of nightly use rather than two.
+- does: It does the same job as the Plum at a lower dose, which for a first vitamin C serum is the sensible place to start, and the 30 ml bottle makes it the cheaper of the two per millilitre at 1,897 rupees per 100 ml.
+- beat: It wins on cost per millilitre and on bottle size, and a 10% is the dose most people should begin at. Where it loses is evidence: 10,526 ratings against 58,744, and the same silence on which form of vitamin C it uses. Suits a first serum, or someone whose skin stung under a 15%.
+- why: The sensible first vitamin C: a lower dose that is less likely to sting.
+
+### Personal care / skincare / niacinamide-serum
+- **branch gate** — Oil control and barrier repair in one bottle.
+
+**Minimalist 10% Niacinamide with Zinc Face Serum, 20 ml**
+- what: A 20 ml bottle of 10% niacinamide with zinc, the pair that cuts oil and calms the redness a spot leaves behind. This is the one serum on the shelf with an owner base in six figures.
+- does: Niacinamide at 10% is a real dose for sebum and for the dark mark left after a spot, and zinc is there to take the shine off by morning. It layers under a sunscreen without pilling, which is more than most serums manage.
+- beat: It wins on evidence: 1,03,833 ratings, the base that makes the dose worth trusting, on a formula whose two actives are printed on the front. Where it loses is that 10% niacinamide is a strong dose and stings on skin that is already irritated, the bottle is small at 20 ml for 426 rupees, and the zinc makes it chalky on a dry cheek. Suits oily, acne-prone skin and anyone fighting marks rather than tone; a first-time niacinamide user should start with the 5%.
+- why: Takes the shine off by morning and fades the mark a spot leaves behind.
+
+### Personal care / skincare / sunscreen-oily-skin
+- **branch gate** — SPF that does not turn shiny or pill under a shirt collar.
+
+**Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50 PA++++, 50 g**
+- what: A sunscreen gel at SPF 50 and PA++++ that uses mineral and modern chemical filters together.
+- does: It dries down matte and stays put through a hot, sweaty day, and it layers under makeup without turning greasy, which is what oily and combination skin needs from a daily sunscreen.
+- beat: The filters are the reason it wins: zinc oxide and titanium dioxide alongside Uvinul A Plus, Tinosorb S and Iscotrizinol, a more stable set with better UVA cover than the older filters most Indian sunscreens still use, and the PA++++ is measured rather than claimed. Know that it is thick and pasty rather than a light gel, it pills if you put a hyaluronic serum underneath, and it leaves a white cast for about ten minutes.
+- why: Dries down matte, stays through a sweaty day, and makeup goes over it.
+
+**Fixderma Shadow Sunscreen SPF 50+ PA+++ Gel, 40 g**
+- what: A gel sunscreen at SPF 50+ and PA+++, 40 g, from a pharmacy-facing brand that sells through dermatologists as well as marketplaces.
+- does: It is the tube you can replace without thinking about the money: Rs 404 for 40 g, about Rs 1,010 per 100 g against Rs 1,162 for the Re'equil above, and the gel goes on clear. The listing claims no white cast and the tube prints non-comedogenic, which is the pair of claims oily and acne-prone skin is actually shopping for. It is also the lighter of the two on the skin: a gel that sinks in rather than the dry-touch paste above.
+- beat: Where it loses is one grade of UVA cover. This is PA+++ and the Re'equil card above is PA++++, and that grade is about the UVA that drives pigmentation and ageing rather than the UVB that burns you, so if you use a retinoid, have melasma, or are outdoors through the afternoon, the extra Rs 177 on the 50 g Re'equil is buying the thing this tube does not have. The saving is smaller than it looks, about 13 per cent per gram, and you get 40 g here against 50 g there, so at a gram a day this is about six weeks and the Re'equil is about seven. Know that neither is a measured comparison: the grades are what the packs print. Not good for anyone who wants the highest UVA grade, or who wants a finish that stays matte into a Delhi evening - a gel is lighter than a paste but it is not matte.
+- why: Goes on clear with no white cast, one UVA grade under the Re'equil.
+
+### Personal care / skincare / oil-free-moisturiser
+- **branch gate** — Water-based hydration that sinks in before you leave the bathroom.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The card here was the Minimalist Vitamin B5 10% gel at Rs 349, 4.3 from 79,339 ratings, a good product written for oily and combination skin. This face is dry with recurring pimples, so an oil-free gel is the wrong step and the branch is closed rather than kept for a customer he is not. What would open it is a gel that prints a barrier lipid alongside its humectant, unscented, at a stated price per 100 g.
+
+### Personal care / skincare / dark-spot-serum
+- **branch gate** — An active aimed at pigment left behind by old breakouts.
+
+**Minimalist Alpha Arbutin 2% Face Serum, 10 ml**
+- what: A 2% alpha arbutin serum with hyaluronic acid. Alpha arbutin is a tyrosinase inhibitor: it slows the enzyme that makes new pigment instead of bleaching what is already there.
+- does: It is the slow, gentle route to fading melasma and old acne marks, and 2% is the top of the range that is sold without a prescription. It is fragrance-free, it layers under sunscreen without balling up, and it does not thin the skin the way an acid does, so it can be used every night for months.
+- beat: It wins on evidence and on label honesty: a named 2% active with no fragrance or essential oils, at a bottle price that runs a few months at three drops a night. Where it loses is speed and scope: alpha arbutin takes eight to twelve weeks to show, it will not touch active acne, and it is not in the same league as prescription tretinoin or hydroquinone for melasma. It also only works if a sunscreen goes on every morning - without that the pigment comes straight back. Suits melasma and post-acne marks on settled skin; if the marks are actually blocked pores, the salicylic serum is the right one.
+- why: The slow, gentle way to fade old marks: no acid, no sting.
+
+### Personal care / skincare / acne-treatment
+- **branch gate** — Something that treats the spot, not just the skin around it.
+- **branch emptyHead** — Acne treatment is a pharmacy product, not a shelf pick
+- **branch empty** — The actives that actually treat acne are the problem. Benzoyl peroxide and adapalene are sold here as pharmacy products with rating counts in the hundreds, and the high-volume acne listings on Flipkart are cleansers and moisturisers for acne-prone skin - The Derma Co Sali-Cinamide wash at 4.2 with 2,50,895 ratings, Dot & Key Cica at 4.3 with 21,822 - which do a different job and belong in their own branches. There is no treatment here with the ratings to stand behind, so the branch stays empty rather than taking a wash and calling it a treatment.
+
+### Personal care / skincare / fragrance-free-moisturiser
+- **branch gate** — A cream that prints a barrier lipid and a humectant, no parfum, and a price per 100 g.
+- **branch fieldNote** — Gate rewritten on 30 Dec 2026 for a dry face with recurring pimples. It used to ask for an oil-free product, which is the wrong step for this skin. The bar is now a printed barrier lipid with a humectant, unscented.
+
+**CeraVe PM Facial Moisturizer, 50 g**
+- what: A light unscented night cream with niacinamide fourth in the list, three ceramides, cholesterol and hyaluronic acid.
+- does: Niacinamide at that position does the two jobs his skin needs at once: it calms the inflammation behind a pimple and it reduces water loss, while the ceramides and cholesterol replace the lipids a dry face is short of. It is light enough to sit under nothing and carries no fragrance.
+- beat: The aloe gel in his routine is water and a humectant with no lipid at all, so it adds water and lets it evaporate. This is the step that stops the evaporation; at Rs 2,210 per 100 g it is the dearest thing per gram in this batch, and it is a face product used in pea-sized amounts, not a body cream. The crowd is the thinnest in this batch, 1,567 against the Cetaphil cleanser's 459,889 next door; the pick is the formula, not the count.
+- why: Niacinamide and three ceramides, unscented: the night cream for dry, spotty skin.
+
+### Personal care / hair / anti-dandruff
+- **branch gate** — An active at a printed strength, on a wash mild enough for a scalp that is already sore.
+- **branch desc** — For flaking, itching and seborrheic scalp - a mild one with printed actives for ordinary dandruff, and the prescription strength for the case that will not settle.
+
+**Minimalist Anti-Dandruff Shampoo 3.5%, 200 ml**
+- what: An anti-dandruff shampoo with three actives and a mild detergent base: piroctone olamine and climbazole against the fungus, salicylic acid to lift the flakes, and a sulfosuccinate and glutamate system doing the washing.
+- does: This is the anti-dandruff shampoo you can use like a shampoo. The actives are the two modern fungistats plus the exfoliant, which is the combination a dermatologist lists first for ordinary flaking, and the detergent base is mild enough that the scalp is not being stripped at the same time as it is being treated - no SLS, no SLES, pH printed at 5.0 to 6.0, which is where a healthy scalp sits.
+- beat: It is not the strongest thing in the branch and it is not meant to be: for persistent, treatment-resistant dandruff a doctor goes to ketoconazole at 2%, which this is not. It also publishes no average score, so the card rests on the printed formula and the doctor's assessment rather than on a buyer number. Cost to own is Rs 374 for 200 ml, roughly two months at twice a week.
+- why: Clears ordinary flaking without wrecking the hair, so it can be everyday.
+
+**Nizral 2% ketoconazole solution, 50 ml**
+- what: Ketoconazole at 2%, the strength a dermatologist reaches for when ordinary anti-dandruff shampoos have stopped working. Sold on a prescription.
+- does: This is the stubborn case answered: ketoconazole is the antifungal a dermatologist names first for dandruff, and at 2% it is the treatment strength rather than the maintenance one. Two to four weeks of it, used as directed on the slip, is what clears a scalp that has shrugged off a shop-bought shampoo.
+- beat: It is a medicine, not a shampoo to keep in the shower: the pharmacy marks it prescription-only, the dermatologist on the record says the 2% strength should be used on a doctor's advice, and using it long-term on your own is how a scalp ends up irritated rather than clear. Try the mild anti-dandruff shampoo above first, and go to a doctor if the flakes come back within weeks of stopping. Rs 286.70 for 50 ml is the cheapest thing in the branch and the only one you cannot simply buy.
+- why: The treatment strength for flaking that has not budged: weeks, then back to normal.
+
+### Personal care / hair / hair-fall
+- **branch gate** — What the label actually claims, on a wash that does not strip the scalp it is meant to help.
+- **branch desc** — For shedding and breakage, where the shelf has to say plainly that no shampoo on the market carries evidence for it.
+- **branch emptyHead** — No shampoo carries evidence for this
+- **branch empty** — Hair fall is not a shampoo job. D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) describe a shampoo's role as cleaning, conditioning and acting as an adjunct in scalp disorders; neither that paper nor the 2025 multicentre review (Int J Trichology 2025;17(6):450-457) supports a shampoo changing shedding, and the patients in that review were on minoxidil or antifungal treatment, not on a shampoo alone. So this branch stays empty on purpose rather than filled with bottles whose front label names onion, biotin or caffeine and whose ingredient list starts with a lauryl sulfate. What to do instead: treat the scalp if it is flaking or itching - that is the anti-dandruff branch, and it is the one case where a shampoo does something measurable - and if the shedding is real, diffuse or lasting more than a few weeks, that is a doctor's question, not a shelf's.
+
+### Personal care / hair / sulphate-free
+- **branch gate** — Mild surfactants and no heavy fragrance, because sulphate-free alone does not mean gentle.
+- **branch desc** — For treated, coloured or reactive scalps, where the whole formula matters. This card rests on the printed list alone: no dermatologist assessment of this product was found and none is claimed, because sulphate-free is a fact about the bottle rather than an effect. Just Herbs stays off the shelf for the opposite reason - it publishes no ingredient list anywhere, which is an answer in itself.
+
+**SoulTree Licorice Hair Repair Shampoo, 250 ml**
+- what: A glucoside-washed herbal shampoo with licorice and bhringraj, 250 ml, for hair that has gone dull or brittle rather than a scalp that is misbehaving.
+- does: This is what sulphate-free looks like when it is real: every surfactant in the list is a glucoside or a glutamate, which are the mildest class in the dermatology literature, and the fragrance sits well below the herbal extracts rather than at the top where a cheap formula hides it. Licorice and bhringraj are the printed actives, and henna, hibiscus and methika are in the infusions.
+- beat: Rs 1,400 for 250 ml is the most expensive wash in this category by a wide margin, and that is what the formula costs to make: an all-glucoside surfactant system is dearer than a lauryl sulfate one, so the price is the formula rather than the label. The maker prints no pH, which is the one number that would tell you how kind it is to a scalp that is already irritated, and a glucoside system lathers less than people expect, so it takes a couple of washes to stop reaching for more. Suits treated, coloured or dry hair that reacts to a lauryl sulfate; a flaking scalp needs the anti-dandruff branch instead.
+- why: Washes without the stripping feeling, for hair gone dry on ordinary shampoo.
+
+### Personal care / hair / everyday
+- **branch gate** — Mild enough to use as often as you actually wash, at a pH close to the scalp's.
+- **branch desc** — The one bottle for someone with no scalp complaint who washes several times a week - mild surfactants, no added fragrance, a printed pH.
+
+**Minimalist Maleic Bond Repair Complex 3.5% shampoo, 100 ml**
+- what: A fragrance-free everyday shampoo with a mild anionic base at pH 5.0, built around a maleic acid bond-repair complex with amino acids, panthenol and ceramide.
+- does: This is the bottle for someone with no scalp complaint who washes three or four times a week: the detergent system is mild anionics rather than a lauryl sulfate, there is no added fragrance, and the pH is printed at 5.0 rather than left to the imagination. The bond-repair part is for hair that is coloured, heat-styled or simply long enough to have worn ends - maleic acid and the amino acid blend are what the maker prints on the front of the bottle, and the doctor on the record reads that list and says she would use it herself.
+- beat: It is not an anti-dandruff shampoo and it will not treat a flaking scalp - that is the branch above. At Rs 198 for 100 ml it is roughly double the cost per wash of a supermarket bottle, and the bond-repair claim is a maker's claim with no percentage attached to the repair itself, only the 3.5% name on the front. No average score is published, so the card rests on the printed formula and the doctor's read of it.
+- why: For hair with no complaint that just needs washing three or four times a week.
+
+### Personal care / hair / conditioner
+- **branch gate** — Smooths the mid-lengths and ends without weighing the root down.
+
+**L'Oreal Paris Hyaluron Moisture 72H conditioner, 175 ml**
+- what: A hyaluronic-acid conditioner for dry and frizzy hair, sold in a 175 ml tube. Meant to be left on for a minute and rinsed, not used as a leave-in.
+- does: It is the conditioner that makes the most difference for the least money on hair that frizzes in Delhi air: a small amount through the mid-lengths and ends, a minute, rinse, and combing stops being a fight. It does not weigh fine hair down the way a keratin conditioner can.
+- beat: It is silicone-based, so it coats the hair shaft and smooths it rather than repairing it; stop using it and the frizz comes back. Cost to own is the sachet or bottle price against what you use a wash; the maker prints no dose, so a per-wash figure would be this card's guess. Suits fine to medium hair that frizzes; coarse hair needs something heavier.
+- why: Turns combing after a wash into a minute's work. Ends only, rinse.
+
+### Personal care / hair / hair-oil
+- **branch gate** — A scalp oil you will actually use often enough to matter.
+
+**Pilgrim Spanish Rosemary and Biotin anti-hairfall hair oil, 100 ml, comb applicator**
+- what: A rosemary and biotin oil in a 100 ml bottle with a comb nozzle, made to go on the scalp rather than the length, and to be washed out after an hour.
+- does: It is the modern version of the hair-oil habit: thin, rosemary-scented, and delivered straight to the scalp by the comb nozzle instead of poured into a palm, which is the part that makes it usable on a weekday. The rosemary is there because one small trial put it near minoxidil over six months, and biotin is there because the label says so; what the oil reliably does is condition the scalp and make the hair you have look denser while it is in.
+- beat: No oil grows hair, and this one's own buyers say so: the hair-growth sub-rating on the listing is 3.9 against 4.2 overall, which is the most honest number on the page. The rosemary trial behind the claim was small, and the effect, if any, takes months of use. It is a wash-out oil, so it is a twenty-minute job plus a shampoo, twice a week at best, and at Rs 336 for 100 ml it costs more than four times what a plain coconut oil does. Suits someone who wants a scalp treatment that does not leave them looking oiled, not someone hoping to regrow a hairline.
+- why: A comb nozzle puts oil on the scalp, not the palm, so it takes seconds.
+
+### Personal care / hair / leave-in-serum
+- **branch gate** — Something left in the hair that takes frizz out without weighing it down.
+
+**Livon Anti-Frizz Hair Serum with argan oil and vitamin E, 200 ml (2 x 100 ml)**
+- what: Two 100 ml pump bottles of a clear serum with argan oil and vitamin E on the label, sold as a 200 ml twin pack.
+- does: The first four ingredients are silicones - cyclopentasiloxane, dimethiconol, C10-11 isoparaffin and dimethicone - and that is exactly what a leave-in serum is for: a light film over the shaft so a humid morning cannot swell the hair and lift the cuticle. Two pumps through damp hair before you comb it, and the flyaways lie down and stay down. Argan oil and vitamin E are in the formula, but they sit behind three silicones, so treat them as label company rather than treatment.
+- beat: It is a coating, not a repair: wash it out and the hair is exactly as it was, and over-applied it builds up and drags fine hair flat. Silicone belongs on the hair, not the scalp, so keep it below the ears if your scalp is oily or flaky. Cost to own is the price per millilitre; how many uses a bottle gives is your own rate, and the twin pack means buying two bottles whether you want them or not. The listing files it under women's products, though the label says all hair types.
+- why: A light film so a humid morning cannot swell the hair into frizz.
+
+**Beardo Hair Serum with argan oil, 50 ml**
+- what: A 50 ml pump bottle of clear serum with argan oil, sold in a kraft box, made and marketed for men.
+- does: The small bottle is the point: 50 ml fits a wash bag, and one pump covers short hair, so it is the bottle you finish before it turns. It takes the frizz out of a grown-out cut and puts a little shine on short hair without the wet look a pomade leaves.
+- beat: Its own buyers rate hair growth 3.6 out of 5 against 4.2 for the serum overall, so the growth line on the box is the weakest claim it makes - buy it for frizz and finish, not for regrowth. At 50 ml it is the dearest per millilitre here, several times the Livon's price for the same volume, though short hair uses less, so the two even out over a few months. Suits someone who wants one small bottle in a bag rather than a twin pack in the bathroom.
+- why: A small bottle for a wash bag, one pump for short hair, so it finishes before it turns.
+
+### Personal care / hair / colour
+- **branch gate** — A colour you apply at home that covers grey without wrecking the hair you have.
+
+**Bigen B-102 Brown Black men's beard colour, 40 g colour plus 40 g developer**
+- what: A no-ammonia cream colour in two tubes with a comb applicator, sold for beard and hair grey coverage rather than for changing your shade.
+- does: The cream is thick enough not to run, which is what makes it usable on a beard you are doing yourself in front of a mirror, and the comb gets it down to the skin between short hairs. Brown Black reads as natural rather than flat black, so a first grey patch does not announce itself. No ammonia means the smell is mild enough to sit through at home. Two 40 g tubes mix one-to-one, which is several beard applications to a pack.
+- beat: The pack is small for the money: reviewers on the listing say the quantity is less and call it over-priced for what arrives, so a full beard needs a second pack on the shelf. At Rs 459 a pack it is the dearer way to cover grey than a Garnier box, and it is slower to apply because you work it in with the comb rather than brushing a cream on. If you want to shift your shade rather than cover grey, this is the wrong product. Suits someone touching up a beard or sideburns every few weeks and willing to pay for no drip, no ammonia and a shade that does not look dyed.
+- why: A thick cream that does not run, for a beard you are colouring in a mirror.
+
+**Garnier New Naturals ammonia-free keratin hair colour, Shade 3 Darkest Brown, 70 ml + 60 g**
+- what: A permanent cream colour with no ammonia, in a dark brown dark enough to cover grey without reading as black, one application to a box.
+- does: This is the shade that does the job a man with a fixed routine actually has: grey at the temples and in the beard shadow, covered without a colour that announces itself. Darkest Brown lands close to natural Indian hair rather than the flat black most men's dyes give, and with no ammonia the smell and the sting on the scalp are both milder, which is what makes doing it at home on a Sunday tolerable. Mixes one to one, thirty minutes, rinse.
+- beat: It is still a permanent dye with a developer, so the grey comes back in four to five weeks and the root line is the thing you keep paying for: about Rs 240 a box, and five touch-ups a year is the habit this assumes rather than anything Garnier prints. It will not lift your hair lighter - going up in lightness needs bleach and a salon - and one box covers short hair only. Suits covering grey or even-ing out the beard shadow at home, not a visible shade change.
+- why: Covers grey at the temples without the flat, inky look that says dyed.
+
+### Personal care / hair / styling
+- **branch gate** — A product that holds a short cut in shape through a working day and still looks like hair.
+
+**Arata Medium Hold Styling Cream, 100 ml**
+- what: A styling cream: a leave-in that holds shape with polymers instead of wax, so the hair stays soft and can be re-run with the fingers through the day.
+- does: Medium hold with a natural finish is the pair a short cut actually needs. It keeps the shape without the hair reading as coated, and the maker prints a humidity claim, which is the thing that flattens a style in a Delhi summer by two in the afternoon. It is water-soluble, so shampoo takes it out and it does not build up along the hairline.
+- beat: It will not hold a slicked wet look or a spike that has to survive a helmet - that is the gel below. No rating is claimed, because the brand store publishes none, so this rests on printed claims rather than on owners. At a fingertip a day, 100 ml is roughly two months of use, which is the cost to own.
+- why: Holds the shape through a working day and the hair still moves. For flop by lunchtime.
+
+**Arata Strong Hold Styling Gel, 100 ml**
+- what: A strong-hold gel for a set, slicked or spiked style: the polymer film is the hold, and the wet look is the point.
+- does: This is the one that keeps a shape through a full working day and past it - 72 hours of hold and a humidity claim on the pack, with enough flexibility that the hair does not crack when it moves. At Rs 449 for 100 ml it is the cheaper of the two Arata products.
+- beat: The glossy wet look is the trade: at six in the evening the hair reads as product, which is exactly what this branch's gate asks a card not to do. Take the cream above when the hair has to look like hair; take this when the shape matters more than the finish. No rating is claimed, because the brand store publishes none.
+- why: A firmer hold than the cream, still not stiff: for hair that falls flat by noon.
+
+### Personal care / hair / tools
+- **branch gate** — Something that gets short hair dry and pointed the right way before product goes in.
+
+**Nova NHP 8232 Professional hair dryer, 2000 W, with concentrator, comb and diffuser**
+- what: A 2000 W dryer with a concentrator, a comb attachment and a diffuser, at Rs 1,799, for a man who wants his hair dry and sitting where he put it before the clay goes in.
+- does: The concentrator is the part that matters: it aims the air at the roots and along the direction you want the hair to lie, which is how you get volume at the front and a flat side without a brush and ten minutes. Two thousand watts dries short hair in under two minutes, and the cool shot sets the shape so it holds longer than it would after hot air alone. The comb attachment is useful for longer hair, the diffuser for anyone with any curl.
+- beat: It is a salon-shaped dryer, so it is bulky and it wants a 15 A socket at full power; on a shared extension it will trip a 6 A circuit. The same brand's NHP 8215 is Rs 1,398 with 1800 W and 1,02,451 ratings, and for short hair it does nearly the same job for Rs 400 less. There is no ionic or brushless claim here, so it is a plain hot-air dryer, not the fast modern kind. Suits someone who blow-dries most days and wants attachments and a cool shot rather than the cheapest thing that blows hot air.
+- why: The concentrator aims air where you want it, for volume at the front without a brush.
+
+**Winston Ionic foldable hair dryer, 1400 W, with snap-on concentrator**
+- what: A 1400 W dryer with a folding handle, ionic claim and a magnetic snap-on concentrator, at Rs 949, for a small bathroom shelf or a bag.
+- does: It folds into roughly the size of a paperback, which is the whole reason to own it: it goes in a cabin bag and does not need shelf space. The snap-on concentrator gives enough direction for short hair, the cool shot sets the shape, and the ionic claim is meant to cut frizz on hair that goes fluffy in Delhi humidity.
+- beat: At 1400 W it is slower: thick or long hair takes a few minutes more than the Nova, and the motor is a small one, so it will not last as long as a salon dryer under daily use. The plastic body and the hinge are the parts that fail first, and the ionic label on a Rs 949 dryer is a claim rather than something you will feel. Suits short hair, a shared bathroom, or a dryer that lives in a bag; anyone drying daily should spend the extra on the Nova.
+- why: Folds to the size of a paperback, with enough power for short hair.
+
+### Personal care / shaving-and-grooming / razors-and-blades
+- **branch gate** — A razor that shaves close and edges a beard line without a second tool, on blades you can keep buying.
+
+**Gillette Fusion 5 manual razor with one cartridge and a stand, five blades plus a back trimmer**
+- what: A five-blade manual razor with a single blade on the back for edging a beard or a sideburn, sold with one cartridge and a stand for Rs 399.
+- does: The back blade is the part that earns this over a cheaper razor: it edges a beard line and gets under the nose without a second tool, which is what a man who keeps a beard actually needs. Five blades with a lubricating strip give a close shave on the neck with fewer passes, and the metal handle has enough weight that you are not pressing to make it cut.
+- beat: The handle is cheap and the cartridges are not: a ten-pack is Rs 1,709, about Rs 171 a cartridge, and at two to three weeks a cartridge that is roughly Rs 250 to 350 a month for as long as you shave. A Mach3 costs less per cartridge and shaves nearly as well; a double-edge safety razor costs almost nothing per blade and takes a month to learn. It is also the wrong tool for anyone who shaves once a week, because five blades and a strip clog on long stubble. Suits a daily or every-other-day shave with a beard to edge, where the back blade saves a second tool.
+- why: The back blade edges a beard line and gets under the nose without a second tool.
+
+### Personal care / shaving-and-grooming / trimmers
+- **branch gate** — A cordless trimmer that keeps a beard even and does body hair without a second device.
+
+**Philips Multigroomer MG3724/30, 7-in-1 trimmer**
+- what: One cordless body with seven heads: a beard trimmer, a body groomer, a nose and ear trimmer, a detailer and combs. Fully waterproof, sixty minutes of runtime, and a five-year warranty if you register it.
+- does: It is the one-tool answer for a man who keeps a beard and does not want three devices in the bathroom. The body groomer head is the part that earns its place, because body hair is where a beard trimmer alone leaves you; the waterproof body means the whole thing goes under the tap afterwards instead of being picked at with a brush. Sixty minutes is about two months of beard trims on one charge.
+- beat: Charging is the weak point and the buyers say so: about sixteen hours on the plug, so it is a charge-overnight tool and a flat battery is a day, not an hour. The sub-ratings are the honest read: battery backup 3.9 and precision 3.9 against 4.2 overall, which means it trims a beard well and does not cut a sharp fade line the way a barber's clipper does. It is not a shaver - it will not take you to bare skin - and the heads are small, so a full body groom takes a while. Suits one tool for beard, body and nose on a budget, not someone chasing a fade.
+- why: One tool for beard, stubble and body, so the shelf stops filling with gadgets.
+
+### Personal care / shaving-and-grooming / shaving-gel-and-cream
+- **branch gate** — Something between the blade and the skin that stops razor burn without hiding the jaw line.
+
+**Gillette Series shave gel for sensitive skin with aloe, 60 g tube**
+- what: A 60 g tube of shave gel with aloe, sold for skin that stings after a shave, at a price that makes it the cheap way to stop razor burn.
+- does: Gel rather than foam is the point: it goes on thin, stays where you put it and lets the blade run over the jaw and neck without the cushion collapsing, which is where most razor burn comes from. Aloe does the soothing rather than the shaving, and the tube means no aerosol and no can to throw away. At Rs 99 a tube it costs less than one Fusion cartridge, which is Rs 171 in a ten-pack.
+- beat: Sixty grams is small: at Rs 165 per 100 g it is dearer by weight than a shaving cream in a bigger tube, so a daily shaver will be buying it often, roughly a tube a month. It does not lather like a soap or a cream, which some people miss, and it will not fix a blade that is past its life - most razor burn is a blunt blade, not the gel. Suits a sensitive neck and a cheap trial of whether gel suits you at all; anyone shaving daily should price the larger tube or a cream before settling on this one.
+- why: Goes on thin and stays put, so the blade runs over the jaw without the cushion collapsing.
+
+### Personal care / shaving-and-grooming / aftercare
+- **branch gate** — What goes on the skin after the blade stops: a scent to finish with, or something that calms the redness.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. Both cards failed. The Bombay Shaving Company turmeric and sandalwood after shave lotion has alcohol as its first ingredient and denatured alcohol as its last, perfume third, menthol sixth and a yellow dye: on freshly shaved skin that stings, dries, and hides the sting with cold, which is a scented toner wearing the word lotion. The LetsShave after shave balm publishes no full ingredient list anywhere reachable, and a brand that will not print its list has answered the question by refusing to. What would open this is an aftercare product with a printed list, no alcohol high in it and no fragrance; if nothing in the Indian market meets that, the branch stays empty.
+
+### Personal care / shaving-and-grooming / deodorant
+- **branch gate** — Something that keeps the underarm from smelling through a working day, without stinging.
+
+**Nivea Men Fresh Active deodorant roll-on, alcohol-free, 50 ml**
+- what: A 50 ml roll-on deodorant with no alcohol and an ocean-clean smell, at Rs 161, for the everyday job of not smelling at the end of a day in Delhi.
+- does: It goes on dry from a roll-on, so nothing lands on a shirt, and the antibacterial part works on the smell rather than covering it with a stronger smell. No alcohol means it does not sting freshly shaved skin, which matters if you shave your underarms or your neck. Fifty ml sits in a bag without leaking, and one pass under each arm is enough.
+- beat: It is a deodorant, so it will not stop you sweating - nothing without aluminium does, and this has none. The 72-hour claim is a lab number; in a Delhi summer you will want it again the next morning. The ocean smell is pleasant and forgettable, which is the point, but it is not a fragrance anyone will notice in a good way. Suits daily wear under a shirt, hot commutes and a man who wants the cheapest thing that reliably works.
+- why: Goes on dry, so nothing lands on a shirt, and it works on the smell itself.
+
+**Chemist at Play 5% AHA underarm roll-on with lactic acid, aqua fragrance, 40 ml**
+- what: A 40 ml roll-on that puts 5% lactic acid under the arm instead of perfume, at Rs 359, for someone whose problem is smell that comes back by afternoon and dark, irritated underarm skin.
+- does: This is the modern answer in the branch: an AHA exfoliates the dead skin and the bacteria that turn sweat into smell, so the odour is reduced at the source rather than masked for a few hours. No alcohol, so no sting, and the aqua smell is light. Used daily it also fades the darkened skin that years of shaving and old deodorants leave behind.
+- beat: It costs nearly double the Nivea per millilitre - Rs 897 per 100 ml against Rs 322 - and 40 ml goes quickly at daily use. The pigmentation results come from a consumer study, not a dermatology trial, and an AHA can sting if you have just shaved or have broken skin, so it is not a post-shave product. Like every deodorant here it does not stop sweat. Suits a man who has tried ordinary roll-ons and still smells by evening, or who wants the dark patches under his arms to fade.
+- why: Exfoliates where the smell starts, so it lasts into the evening rather than hours.
+
+### Personal care / body-and-bath / body-wash
+- **branch gate** — A wash for the body that cleans without stripping, in a size that survives daily showers.
+
+**CeraVe SA Smoothing Cleanser, 236 ml**
+- what: A fragrance-free salicylic cleanser with three ceramides, mild surfactants and a published full ingredient list.
+- does: It clears the blocked pores on upper arms, back and chest over weeks rather than in one wash, and it does it without stripping - the surfactants are the mild ones, and the ceramides and niacinamide are there to leave the barrier better than they found it. It works on the face as well, which is why one bottle covers both.
+- beat: This is the card the new bar asks for: the full ingredient list is published, the actives are named with their partners, and the surfactants are the gentle class rather than SLS. The card it replaces, Be Bodywise's 1% salicylic wash at Rs 349, named its active and no complete formula, and on a rinse-off the surfactant system is most of what touches the skin. Price is not the reason either way: at Rs 1,169 for 236 ml this costs more per wash than the D2C bottle, and it earns the place on what is in it. It is a face wash as much as a body one, and it is the pick in the salicylic face wash too.
+- why: Salicylic acid with three ceramides and niacinamide, in a fragrance-free mild base.
+
+### Personal care / body-and-bath / body-lotion
+- **branch gate** — A cream that prints its ceramides and its petrolatum, no parfum, and a per-100 g price you can keep paying.
+- **branch desc** — A cream or lotion for dry skin that carries barrier lipids and no fragrance, at a price a daily user can keep paying.
+
+**CeraVe Moisturising Cream, 454 g**
+- what: A rich, unscented cream for dry to very dry skin, face and body, built on three ceramides, cholesterol and petrolatum in a 454 g tub.
+- does: It puts back the lipids dry skin is short of rather than only sealing water in: ceramides NP, AP and EOP with cholesterol and phytosphingosine, petrolatum as the occlusive, glycerin and sodium hyaluronate holding water. Twenty-four ingredients, none of them fragrance.
+- beat: Cetaphil's cream costs Rs 401 per 100 g and carries no ceramide or cholesterol at all, only petrolatum and glycerin; Bioderma's Atoderm costs Rs 805 per 100 ml. This is the only cream in the set that carries the full ceramide-and-cholesterol pair at a price a daily full-body user can keep.
+- why: Ceramides, cholesterol and petrolatum in one unscented cream, at Rs 393 per 100 g.
+
+**Cetaphil Moisturising Cream, 453 g**
+- what: A thick unscented cream of petrolatum, glycerin and dimethicone with panthenol, niacinamide and two seed oils, in a 453 g tub.
+- does: It seals water in and holds it there: petrolatum third, glycerin second, dimethicone smoothing the finish, with panthenol and niacinamide for comfort. Twenty-six ingredients and no fragrance, which is the whole of what most dry skin needs.
+- beat: It loses to the CeraVe above on the one thing that decides a barrier cream, since it carries no ceramide and no cholesterol, and it is eight rupees dearer per 100 g. It wins on the sample: 175,707 ratings against 12,116, and it is the cream to take if petrolatum alone has always been enough.
+- why: The unscented workhorse: petrolatum, glycerin and panthenol, and the largest buyer record here.
+
+### Personal care / body-and-bath / body-lotion-very-dry
+- **branch gate** — A cream that prints a ceramide with cholesterol or a named anti-itch agent, no parfum, price per 100 ml.
+- **branch desc** — For shins and arms that flake and itch through a Delhi winter, and for skin that has had eczema flares.
+
+**Bioderma Atoderm Intensive Baume, 200 ml**
+- what: An unscented balm for very dry to atopic-prone skin, with three ceramides and cholesterol for the barrier and PEA for the itch.
+- does: It does two jobs at once: rebuilds the lipid barrier with the ceramide-and-cholesterol set, and quiets the itch with palmitamide MEA, which is the ingredient most lotions for dry skin do not carry at all. Mineral oil sits third as the occlusive and glycerin second as the humectant.
+- beat: Aveeno's Dermexa below is the shorter formula and the cheaper-looking tube, but it carries one ceramide and no cholesterol and costs more per millilitre, Rs 837 against Rs 805. This is the one for skin that scratches at night rather than skin that is merely tight.
+- why: Ceramides plus PEA for the itch, unscented: the one for skin that scratches at night.
+
+**Aveeno Dermexa Daily Emollient Cream, 200 ml**
+- what: An unscented cream for very dry, atopic-prone skin, built on colloidal oatmeal and one ceramide in a 19-ingredient formula.
+- does: Oat does what a lipid cannot: the avenanthramides in colloidal oatmeal calm the inflammation and the histamine release behind the itch, while petrolatum and ceramide NP seal and patch the barrier. Eighteen ingredients is the shortest list of any cream here.
+- beat: It loses to Bioderma on the barrier - one ceramide, no cholesterol - and costs more per millilitre, so it is not the first pick for very dry skin. It stays because oat is a different mechanism and the formula is the least likely of the set to react on skin that has already flared.
+- why: Colloidal oatmeal and one ceramide in 19 ingredients, unscented, for flaky atopic skin.
+
+### Personal care / body-and-bath / body-lotion-rough-bumpy
+- **branch gate** — A cream that prints its keratolytic and its strength, urea or salicylic or lactic acid, with no parfum.
+- **branch desc** — For the hard bumps on the back of the arms and the fronts of the thighs, and for shins that stay scaly however much cream goes on.
+
+**CeraVe SA Smoothing Cream, 177 ml**
+- what: An unscented cream that exfoliates and repairs at once: 10% urea with salicylic and lactic acids, three ceramides and cholesterol in a 177 ml tube.
+- does: Urea at 10% both holds water and breaks down the hard keratin that makes a bump feel like a bump, and the salicylic and lactic acids loosen the plugs on the arms and thighs. The three ceramides and cholesterol are there so the exfoliation does not leave the barrier worse than it started.
+- beat: Be Bodywise below does the urea for a third of the price but publishes no ingredient list to check, and carries no acid and no ceramide that can be read. This is the only carded product in the branch that exfoliates and repairs from one printed list; its weakness is that it is an imported 177 ml tube with 167 ratings behind it.
+- why: 10% urea and salicylic acid with ceramides: the one that smooths bumpy arms.
+
+**Be Bodywise 10% Urea Body Lotion, 300 ml**
+- what: A 300 ml lotion built on 10% urea with shea, mango and kokum butters, for very dry and flaky skin.
+- does: Urea at 10% is the right strength for flaky shins and hard bumps, and it costs Rs 183 per 100 ml, which makes it the cheapest way to find out whether urea works on his skin before spending on the CeraVe SA.
+- beat: It is here as the value option and not as the pick: the urea percentage is printed, but the brand publishes no ingredient list, so what sits beside the urea cannot be judged, and it carries no acid to go at the bumps. At a third of the CeraVe SA's price that is a fair trade for someone trying urea for the first time.
+- why: 10% urea for Rs 183 per 100 ml: the cheap way to try urea on flaky shins.
+
+### Personal care / body-and-bath / body-lotion-scented
+- **branch gate** — A cream whose fragrance is named and placed in the list, and whose price buys more than the scent.
+- **branch desc** — Where the reason to buy is how it smells, and the question is whether the formula underneath earns the price.
+
+**L'Occitane Almond Smoothing Milk Concentrate, 200 ml**
+- what: A scented almond body cream, 200 ml, sold as firming and smoothing, in a jar that costs Rs 2,800 per 100 ml.
+- does: It moisturises with glycerin fourth and sweet almond oil eighth, and it smells like almond marzipan because of a fragrance built from nine named components plus bergamot peel oil. It is pleasant to use, which is the point of it.
+- beat: It does not beat anything on formula: no ceramide, no cholesterol, no urea, no petrolatum, and a fragrance load that the patch-test data names as the commonest cosmetic allergen family. Against the CeraVe cream it costs seven times as much per 100 ml for less barrier repair. Buy it if the scent is what he wants, not as a treatment for dry skin.
+- why: A scent, not a treatment: nine fragrance components, no barrier lipid, Rs 2,800 per 100 ml.
+
+### Personal care / body-and-bath / foot-care
+- **branch gate** — A cream that prints its urea strength and a keratolytic, with no parfum, and a price per 100 g.
+- **branch fieldNote** — Swept on 30 Dec 2026 against the new bar, which is printed strength rather than a scent. The reference product for a split heel is Flexitol Heel Balm at 25% urea, and in India it is an import: Rs 1,919 for 56 g from one reseller and Rs 2,099 from another, no Indian marketplace listing and no local buyer count, so there is no price or crowd to read. The Indian 25% and 40% products all print a defensible strength and none of them has a crowd: Clensta 25% urea roll-on Rs 249 on Amazon at 4.5 from 23 reviews, smartdrops 25% roll-on Rs 158 on Flipkart with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. A 40% urea cream is the right answer for a cracked heel and none of those is a product a person can buy on a stranger's say-so, so the branch keeps the one card that has both a printed strength and 1,985 ratings, and the note says what would open a second card: any of those brands reaching a four-figure rating count.
+
+**Fixderma Foobetik 20% Urea Foot Roll On with 5% Lactic Acid, 60 ml**
+- what: A 60 ml roll-on with 20 per cent urea claimed and 5 per cent lactic acid, shea butter, tea tree leaf oil and camphor, with no parfum.
+- does: Lactic acid sits second and urea fourth, so the acid does the exfoliating and the urea holds water in. For a heel that has actually cracked, 20 per cent urea is treatment strength, where the 10 per cent cream it replaces is maintenance.
+- beat: The 10 per cent urea cream it replaces carries 48 ingredients with parfum among them, so this is stronger and unfragranced both. Three things weigh against it: urea sits fourth, so the 20 per cent is the label's claim and the order does not support it; 251 ratings is a thin crowd; and tea tree with camphor can sting skin that is already broken.
+- why: 20% urea claimed, 5% lactic, no parfum: treatment strength, not maintenance.
+
+### Personal care / body-and-bath / intimate-wash
+- **branch gate** — A wash that prints its pH number, carries lactic acid, and names where the fragrance sits.
+
+**i-feel Gentle Intimate Hygiene Wash with Tea Tree, Neem and Tulsi, 100 ml**
+- what: A 100 ml wash for the vulva, printed at pH 3.5 and built on glucoside surfactants with lactic acid, no sulphate and no alcohol.
+- does: The base is the point: lauryl, decyl and coco glucoside with cocamidopropyl betaine clean without the soap and sulphate that strip that skin, and lactic acid at a printed 3.5 holds the acidity the area keeps on its own. Sixteen ingredients, all printed, and no alcohol or paraben among them.
+- beat: Where it loses is the fragrance: parfum sits twelfth of sixteen and the tea tree oil perfumes as well, so it is not the wash for skin that has already reacted. What it beats is the shelf's default, a scented shower gel on a soap base with no pH printed at all. Cost to own is about 700 rupees a year at daily use, Rs 94 per 100 ml in the 300 ml.
+- why: A 3.5 wash on sugar surfactants, with lactic acid and the fragrance named at 12 of 16.
+
+### Personal care / fragrance / discovery-sets
+- **branch gate** — A set that says which scents, what volume and what strength, so you can try before committing.
+- **branch desc** — A discovery set is not judged like the bottle it samples, and the difference is the point. The bar exists to stop a bad product being recommended; a sampling set produces information, the money at risk is small and bounded, and the buyer is deliberately buying an experiment. So the gate here is composition, concentration, price per millilitre and an authorised channel, and the buyer score is reported rather than used as the door. This set prints all three: 13 named fragrances, 2 ml each, extrait de parfum at over 20 per cent oil, from the house own site.
+
+**NEESH Discovery Set, 13 x 2 ml extrait de parfum**
+- what: A box of 13 two-millilitre vials of NEESH extrait de parfum, 26 ml in all for Rs 2,950, which is the cheapest honest way to find out which of a house fragrances you actually want to wear.
+- does: Each vial is two millilitres, which is around twenty sprays, enough to wear a fragrance for two or three days rather than sniff it once on a paper strip. That is the difference between a sample and an experiment: you find out how it behaves on your skin at hour six, not just what it smells like in the first minute. The house prints all 13 names and their families, so you know what you are getting, and the extrait concentration at over 20 per cent oil is why 2 ml goes as far as it does.
+- beat: Where it loses: Rs 113 a millilitre is more than a designer eau de toilette costs per millilitre at retail, so this is not a cheap way to buy perfume, it is a cheap way to avoid buying the wrong bottle. Thirteen is a lot of vials and some will be wasted on you; the house prints the families, not a way to choose only the ones you want. It is an Indian house rather than a French one, which matters if you want a known name on the bottle. Suits anyone about to spend Rs 10,000 or more on a full bottle, and anyone who wants to wear something nobody at the office has.
+- why: Each vial is about twenty sprays: two or three days of wearing, not a paper strip.
+
+### Personal care / fragrance / bottles
+- **branch gate** — A house that prints its strength, its ageing and its notes, with a nose named and a channel into India.
+
+**Amouage Amouage Reflection Man, 100 ml eau de parfum**
+- why: 25% oil and eight weeks of ageing, printed by the house, composed by Lucas Sieuzac.
+
+### Personal care / fragrance / indian-houses
+- **branch gate** — An Indian house selling direct, that prints its concentration and its notes and names its perfumer.
+
+**Bombay Perfumery Bombay Perfumery Calicut, 100 ml eau de parfum**
+- why: A 100 ml eau de parfum by Jacques Chabert, with the whole pyramid printed.
+
+### Pets / dog-food / dog-food-dry
+- **branch gate** — Complete food a healthy adult dog can eat every day, with meat first instead of grain.
+- **branch fieldNote** — Seven dog foods sold in India were opened at their own pages for a printed protein and fat figure with a named first ingredient. Four print one and are carded or recorded here; Pedigree and Purepet were carded before this pass and come off because each loses the printed fact to the two cards above, and their only case was cost. Drools prints no figure on its own page at all, Kennel Kitchen prints its analysis only in a retailer's description, and Orijen's Indian page prints its ingredient split but no percentage.
+- **rejected: Royal Canin Medium Adult** — Rs 820 a kilo, the cheaper card in the branch. Complete feed for an adult medium breed, crude protein 25.0%, and the composition opens on maize, maize flour and wheat - a cereal-led recipe at 25% protein against Farmina's 33% on dry matter with 46% named chicken. It loses on the branch's own gate, which asks for meat first instead of grain, not on price.
+- **rejected: Orijen Original** — The other plausible challenger at the top end: named fresh chicken and turkey with wild-caught fish, sold in India through Orijen's own store and the specialist pet retailers. Its protein figure has not been read from the maker's page yet, so it is recorded here as a candidate that is still open rather than as a food that lost.
+
+**Farmina N&D Pumpkin chicken and pomegranate, adult medium and maxi, 2.5 kg**
+- beat: What it wins on is the recipe. Chicken is the first ingredient by weight at 24% and a further 22% is dehydrated chicken protein, so 46% of the bag is named chicken before cooking, and the protein lands at about 33% on a dry-matter basis - which is what a dog food is actually judged on, since the as-fed figure is diluted by moisture. It is a complete food for the adult life stage printed on the bag, with no cereals and no artificial preservatives, and its vitamin and mineral additions are printed rather than implied. What it is not: a food with an independent Indian test behind it, and the maker's page does not print the country of manufacture, so the card says that rather than assuming Italy. What it costs: Rs 1,054 a kilo against the Royal Canin card's Rs 820, which is a real premium for a named-protein recipe rather than a badge.
+- why: Chicken is 24% of the recipe and dehydrated chicken another 22%: named animal protein.
+
+**Royal Canin Medium Adult dry dog food, 4 kg**
+- why: Sized for a dog of 11 to 25 kg; dogs loose on grain food often settle on it.
+
+### Pets / cat-food / cat-food-dry
+- **branch gate** — Complete dry food a cat will finish, with the taurine it cannot make itself.
+
+**Farmina N&D Prime adult cat food, chicken and pomegranate, 1.5 kg**
+- what: A grain-free adult cat food whose protein is animal protein, not a cereal blend.
+- does: It prints the animal share of its protein and the two chicken fractions at the head of the ingredient list, which is what separates it from a supermarket bag.
+- beat: Whiskas, the card that stood here, argued from kibble size and a fish smell, which says nothing about what is in the bag. Farmina prints 98% of protein animal origin, no grain, and chicken as its first two ingredients.
+- why: 98% of its protein is animal and there is no grain in the bag.
+
+### Pets / grooming / clippers
+- **branch gate** — Clippers that cut a coat without pulling, for a dog that needs a trim between groomer visits.
+- **branch emptyHead** — The store is readable now; the decibel figure is not printed
+- **branch empty** — Re-read on 29 Dec 2026. The maker route that was dead is not the only one: VGR's own store (vgrofficial.in) is readable and sells the V-209 pet clipper at Rs 4,199, and its record prints more than any marketplace listing here - a ceramic blade, five RPM steps from 5,000 to 7,000, a zoom wheel from 0.8 to 1.8 mm, IPX7 waterproofing and a 200-minute runtime. What it still does not print is the noise level in dB and whether the blade is replaceable, which are the two facts this branch is closed on: a clipper that frightens the dog is the failure mode, and a blade you cannot replace makes a Rs 4,199 tool disposable. Wahl's Indian sites still do not resolve. What would earn the place: a clipper whose own record prints its noise in dB and a replaceable blade.
+
+### Pets / litter-and-hygiene / litter
+- **branch gate** — Litter that clumps so the tray lasts, and does not track across the floor.
+
+**Meowsi by HUFT OdourShield unscented clumping cat litter, 5 kg**
+- what: Five kilos of unscented clumping clay litter with activated carbon blended in, enough for one cat for about a month of full changes with daily scooping.
+- does: It clumps hard and fast, so the tray is scooped rather than emptied: the clump lifts out whole and the clean litter around it stays dry, which is what makes a bag last. The carbon is the part that matters in a small flat, because it adsorbs the ammonia instead of perfuming over it, and unscented means a cat with a sensitive nose does not refuse the tray.
+- beat: Where it loses: clay is heavy and it tracks, so a mat at the tray mouth is part of the cost, and 99% dust-free still means dust when you pour a fresh bag. A bag of this size is also awkward to store in a small bathroom. Nobody has rated this litter anywhere I can reach, so the case rests on the spec and on HUFT making it themselves rather than on owners. Suits one cat in a flat where the tray sits in a room people use.
+- why: The clump lifts out whole, so you scoop the tray instead of emptying it.
+
+**Drools Clumping bentonite cat litter, lavender, 5 kg in 2 refills**
+- what: A clumping bentonite litter with a lavender scent, 5 kg in two refills, at Rs 323 - about Rs 65 a kilo.
+- does: Clumping bentonite is the type that holds a clump together on the scoop, which is what decides whether a tray lasts a fortnight or a week, and this is the cheapest per kilo of the litters with a real sample behind them. The lavender is doing work in a small flat: the reviews that complain about it are the ones that wanted it to cover more smell, not the ones that found it too strong.
+- beat: Scented, so a cat that avoids a perfumed tray will avoid this one - take the unscented Meowsi if that is your cat. The listing's own reviews run back three years, which says the product is established rather than fresh, and one of the visible reviews asks for more quantity at the price, so a 5 kg pack is about a month for one cat. Dust-free is the bag's claim, not a tested figure.
+- why: Clumps hold on the scoop, so the tray lasts longer. Lavender takes the edge off.
+
+### Pets / carriers-and-travel / soft-carriers
+- **branch gate** — A carrier the animal fits in, the airline will take, and you can carry with one hand.
+
+**Trixie Capri 2 carrier, 55 x 37 x 34 cm, up to 8 kg**
+- what: A hard-plastic carrier for a cat or a small dog, 55 cm long and 34 cm tall, rated for animals up to 8 kg, with a metal grid door at the front and a hatch in the top.
+- does: The top hatch is the thing that makes this worth the money over a soft bag. A frightened cat can be lowered in from above rather than pushed through a door it can see through, which is the difference between a two-minute job and a chase round the room. The hard shell also means the carrier does not fold onto the animal when it is squeezed under a seat or into a car footwell, and the 8 kg rating covers a big adult cat or a small beagle.
+- beat: Where it loses: 34 cm of height is taller than the under-seat space on most narrow-body flights, and 55 cm is exactly the length airlines allow for a cabin bag, so this is a car-and-train carrier that may not go in the cabin - check the specific airline's under-seat measurement before you plan on it. It is also 3.4 kg empty, which is weight you carry rather than weight the animal uses. For a cat that travels twice a year, the Savic below is smaller and lighter for less money.
+- why: The top opens, so a frightened cat goes in from above, not through the door.
+
+**Savic Trotter 1 carrier, 49 x 33 x 30 cm, up to 5 kg**
+- what: A smaller hard carrier, 49 cm long and 30 cm tall, rated to 5 kg, in a two-tone shell with a metal grid door and a top handle.
+- does: 30 cm of height is the number that matters here: it is low enough to go under more seats than the Trixie's 34 cm, and 49 cm of length sits inside the cabin-bag allowance rather than exactly at it. For a cat up to about 5 kg that is the whole case - a carrier that is small enough to be allowed in the cabin and rigid enough that the animal is not squashed when it is stowed.
+- beat: Where it loses: 5 kg is a cat or a very small dog and nothing more, and the shell is thin enough that a determined animal can rattle it. There is no top opening, so a reluctant cat goes in through the front door, which is the harder of the two ways. It also has no ventilation on more than one side, so a long summer car journey will be warmer inside than the Trixie's shell.
+- why: Low enough for an airline seat, light enough to carry one-handed.
+
+### Tools and hardware / drills-and-drivers / cordless-drills
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The Bosch GSR 120-Li is the 12 V drill to start from, but the Flipkart kits price and rate differently. The one-battery kit with charger and case is Rs 4,290 and carries only 4.0 from 46 ratings; the kit with the GL 1220 charger is 4.1 from 338 at Rs 3,829; the two-battery 21-piece kit is 4.3 from 1,162 at Rs 6,602. The best-rated kit costs half as much again as the cheapest, and none of them has the volume of owners behind it that a recommendation needs. Nothing here has earned a place yet.
+
+### Tools and hardware / drills-and-drivers / impact-drivers
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Searched as impact drivers, the listings that come back are cordless drill-drivers and corded impact drills: Bosch's GSB 500 RE kit is 4.4 from 93,781 ratings but it is a drill, and the 4 V cordless screwdrivers top out at 4.3 from 5,365. No true impact driver in the results has a rating worth pointing at.
+
+### Tools and hardware / drills-and-drivers / hammer-drills
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet. The Bosch GBH 220 is 4.2 from 4,206 ratings at Rs 4,999 and the Hillgrove 26 mm is 4.1 from 6,656 at Rs 2,899. A 4.2 sits, so the branch stays empty.
+
+### Tools and hardware / drills-and-drivers / rotary-hammers
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The volume seller is the Foster FHD 2-26DRE at 4.1 from 16,022 ratings at Rs 3,015; the Bosch GBH 220 and the INGCO 1500 W are both 4.2, from 4,206 and 1,998. None of them does better.
+
+### Tools and hardware / hand-tools / screwdriver-sets
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The sets that sell in volume are precision bit kits at 4.1 from 16,639 ratings (Rs 350) and 4.2 from 814 for an 8-in-1; the 8-piece cabinet sets in the results carry a few hundred ratings each and sit at 4.0 or below.
+
+### Tools and hardware / hand-tools / spanners
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — A spanner set has come off this shelf, and it was the Taparia CSS12 that used to be here: 4.4 from 2,911 owners at Rs 845, drop-forged chrome vanadium, the right sizes for Indian fittings. None of that is in question. What is in question is whether it earns a card. A set that does not age is not the same as a set that makes a day better, and when you need one you need it that afternoon from the hardware shop on the corner, not delivered from a marketplace. The trade price is the only thing worth knowing and it is worth knowing here: Toolbuy sells the same CSS12 set at Rs 544 including tax against an MRP of Rs 678, which is a third less than the marketplace price. Buy it there if you need it. Nothing here has earned a place.
+
+### Tools and hardware / hand-tools / pliers
+- **alternative 70-482 Lineman Plier, 200 mm** — Rs 181 more than the Taparia and the better-finished tool: full-body hardened, black phosphate finish and a limited lifetime warranty. Worth the difference if the plier is used daily; the Taparia is the one to buy for a drawer.
+
+**Taparia 1621-8 Lineman Plier, 200 mm**
+- what: An eight-inch lineman plier from Taparia, the Indian hand-tool maker most electricians here grew up on: forged body, induction-hardened jaws and cutter, red PVC-dipped handles.
+- does: It does the three things a plier is bought for - grip a screw head, twist and bend wire, cut copper - and it does them with a joint that stays tight because the body is forged rather than pressed. The owner base is the argument: 95,865 ratings, more than any other hand tool in this shelf, and an average of 4.3 that has not moved. That is not a rating curve a bad plier survives. It is still the cheap one of the pair at Rs 378 against the Stanley's Rs 453, though it is no longer the bargain it was - the price has risen 39 per cent since this card was first written, and at Rs 378 the gap to the Stanley is Rs 75 rather than Rs 181.
+- beat: Where it loses: the handles are dipped PVC, not cushioned, so a long pull on thick cable digs into the palm. The cutter is for copper and aluminium, not hardened screws or piano wire. Taparia's plating is the known weak point across its range: owners report surface rust on tools kept in a bag in a humid room, so wipe it down and keep it dry. There is no lifetime warranty on it either. And at Rs 378 the price case is thinner than it was: the Stanley is Rs 75 more with the better finish and a limited lifetime warranty, so at that gap the Stanley is the better buy for anyone who uses a plier weekly. It suits household wiring and a toolbox that gets used a few times a month, and anyone who wants the standard Indian plier rather than a premium one.
+- why: Grips a screw head, twists wire and cuts copper, with a joint that stays tight.
+
+### Tools and hardware / hand-tools / claw-hammers
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The claw hammers that sell in volume are 4.2 from 3,127 ratings and 4.2 from 2,863, with a 300 gm mallet at 4.1 from 1,979. None of them is a hammer you would hand someone and expect to hear nothing more about it. Nothing here has earned a place yet.
+
+### Tools and hardware / hand-tools / club-hammers
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Club and sledge hammers are thin on the ground here. The best reviewed is a 2 lb sledge with a fibre glass handle at 4.4 from 150 ratings, and a mason's hammer at 4.3 from 251. That is too few owners to judge a tool that takes a beating every time it is used. Nothing here has earned a place yet.
+
+### Tools and hardware / ladders-and-steps / step-ladders
+
+**Plantex Apex 6-Step Foldable Steel Ladder**
+- what: A six-step folding steel step ladder, 190 cm tall open with a 135 cm platform height and a padded arch handrail, sold by Plantex direct at Rs 3,699.
+- does: The number that matters is 135 cm: it puts your feet above the top shelf of a standard Indian kitchen cupboard and above a ceiling fan blade without your standing on the top tread, which is the thing that actually hurts people on a cheaper ladder. The treads are 30 x 20 cm - wide enough for a whole foot rather than a toe - the spacing is 20.5 cm, and Plantex publishes a 150 kg load and a five-year warranty, which at this price most ladder listings do not publish at all. It folds to 6 cm, so it goes behind a door, and the maker sells it Rs 290 under the Flipkart price.
+- beat: Where it loses: it is a step ladder, not a platform ladder. You stand on a 20 cm tread, so a job that keeps you up there - painting a ceiling, cleaning a fan - has you shifting your weight from step to step instead of standing on a tray, and for that work a platform ladder is the right tool. Folded it is 207 cm tall and open it needs 116 cm of clear floor, so it lives in a corner and it does not go in a cupboard; the handrail arch is fixed, so it will not slide under a bed or into a loft hatch. The steel is powder-coated rather than stainless, and the coat chips at the joints if it lives outdoors or in a damp store. Cost to own is nothing: no consumable, no service, and the five-year warranty covers the frame. It suits a household with 2.7 m ceilings and high cupboards; a flat with a loft or a site that needs a platform wants something else.
+- why: Puts your feet above the top kitchen shelf, and folds flat behind a door.
+
+### Tools and hardware / ladders-and-steps / extension-ladders
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — The telescopic ladders that sell in volume are 4.2 from 2,967 ratings (Smarty, 13 ft, Rs 7,953) and the better-rated Aardwolf is 4.3 from 617, on a thin count.
+
+### Tools and hardware / ladders-and-steps / platform-ladders
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Nothing here has earned a place yet as a platform ladder. The listings that hold up in this search are household folding step ladders - ProHome at 4.3 from 54,870 and Plantex at 4.4 from 12,536 - and they are answered in step ladders. A ladder with a standing platform and a guard rail does not come back with a rating and a count to point at. The maker was read as well: Plantex's own store sells the Secura 4, 5, 6, 7 and 8 step folding ladders with hand rails, which are step ladders again, and no model with a standing platform and a guard rail appeared in its listings. So this is not a marketplace gap - at these prices the Indian market sells step ladders and calls the hand rail the safety feature, and a true platform ladder starts where this branch's price range ends.
+
+### Tools and hardware / fasteners-and-fittings / fittings
+- **branch emptyHead** — Not built yet
+- **branch empty** — Nothing here is a decision worth researching. Buy a branded box from a hardware shop: the steel and the thread are what fail, and an unbranded bulk pack off a marketplace is where the soft screws come from. Match the screw to the material and the load - a wood screw for timber, a bugle-head drywall screw for plasterboard over a stud, a masonry anchor for brick or concrete - and pick the length so it reaches the stud rather than sitting in the plaster. Hinges and drawer channels follow the same rule: a named brand, a weight rating that covers the door or the drawer, and soft-close only if you will keep adjusting it. The money saved on a cheap box gets spent on stripped heads and a screw extractor.
+
+### Tools and hardware / measuring-tools / laser-measures
+
+**Bosch GLM 400 Laser Distance Meter, 40 m**
+- what: A handheld laser measure that shoots a red dot at a wall and reads the distance back on a colour screen, good to 40 metres, with a 1/4-inch thread underneath so it can sit on a tripod.
+- does: It replaces the part of a tape measure that is worst: the long measurement taken alone. Stand at one wall, put the unit against the other, press once, and the number is on the screen, with no second person, no blade folding at four metres and no writing down a number you will forget by the time you reach the other side. It adds and subtracts readings, works out area and volume, and measures height indirectly by shooting two points, which is how you get a ceiling height without a ladder. Fifteen readings stay in memory so you can walk the room and write them all down at the end. IP54 and a rubberised body mean it survives being set down on a dusty floor, and the colour screen stays readable in daylight where a grey LCD washes out.
+- beat: Where it loses: it needs a clear line of sight, so it cannot measure round a corner, through a window, or in direct sun across a courtyard where the dot disappears. It is not a precision instrument for cabinet work: the dot is a few millimetres wide at ten metres, so anything being cut to fit still gets checked with a tape. The two AAAs are the only running cost, and there is nothing to service. At Rs 5,889 it costs more than twenty of the tapes in that branch. It suits anyone measuring rooms to quote work, buy furniture or plan a fit-out, and anyone who measures alone; for the drawer that needs a tape twice a year, the Rs 258 Freemans in Tape measures is the right tool.
+- why: Measures a room on your own in one press, no tape to slip across the floor.
+
+### Tools and hardware / measuring-tools / tape-measures
+- **alternative STHT36067 measuring tape** — Rs 51 more than the Freemans and 4.4 from 499 owners - a heavier case and a stronger lock, so at this gap it is the better tape if it is used weekly. It stays an alternative only because 499 owners is not enough to put a card behind.
+
+**Freemans GR519 GRIPP Measuring Tape, 5 m**
+- what: A 5 metre pocket tape with a 19 mm steel blade in a rubber-jacketed ABS case, a front thumb lock and a belt clip.
+- does: The blade is the part you live with, and the coating on this one keeps the markings readable after a year in a drawer where cheap tapes have gone grey. The front lock sits under the thumb, so you lock the blade at a measurement with the same hand that holds the case instead of turning it over. The rubber jacket is doing real work: a bare plastic case that gets dropped cracks at the mouth, the blade starts catching on the split, and the tape is finished. The case for it at this price is the guarantee and the owner base rather than the number on the tag: Freemans replaces a tape found defective in material or workmanship free of charge, for life, and 12,311 owners have rated this one 4.3.
+- beat: Where it loses: five metres of 19 mm blade does not stand out far on its own, so measuring a room by yourself means walking the tape back rather than stretching it across. There is no magnetic hook, so nothing holds the end on a steel stud. The belt clip is thin spring steel and bends out after a few months in a jeans pocket, and nothing here is serviceable - when the blade kinks, the tape is replaced. At Rs 258 it is also no longer the cheap tape, and the price argument that used to carry this card is gone: Stanley's is Rs 309, Rs 51 more, with a heavier case and a stronger lock, so at that gap the Stanley is the better buy if the tape comes out of the drawer every week. It still suits a household that measures a shelf, a wall or a piece of furniture a few times a year, and the second tape that stays in the car.
+- why: The coating keeps the markings readable after a year in a drawer.
+
+### Tools and hardware / measuring-tools / spirit-levels
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Read on 30 Dec 2026. The levels that sell in volume are 4.0 from 2,123 ratings for a 12-inch magnetic level at Rs 189, and Taparia's SL 1012 is 4.1 from 436. The gate asks for the vials' accuracy in millimetres per metre, the body material and the length printed. Taparia is the one brand in the branch with a maker page, and its listing does not print an accuracy figure. What would open this is a level that states its accuracy per metre - Stabila and Stanley print it - sold here with a price.
+
+### Tools and hardware / safety-gear / riding-helmets
+- **branch gate** — The certification printed on the shell: ISI is the floor, ECE 22.06 above it, an independent test decides.
+- **branch fieldNote** — Swept on 29 Dec 2026: SMK's and LS2's own Indian sites, the marketplaces, the specialist riding-gear retailers (Open Road, Route of Dreams, Throttlerz, Wroom), and SHARP's published results for every model that has one. The independent test is what separated this field: the two helmets that print the most standards, Axor's Apex and the LS2 FF320, score 1 star and 3 stars there, and the MT Thunder 4 SV has no SHARP listing at all.
+- **rejected: Studds Raider Street, Rs 1,099** — removed on Harsh's instruction. It prints IS 4151 and a BIS licence and nothing above it, so it cannot answer this branch's fact
+- **rejected: Axor Apex, Rs 5,498** — prints ECE 22.06, DOT and ISI with an ABS shell, but SHARP rates it 1 star out of 5 in its own impact tests
+- **rejected: LS2 FF320 Stream II, Rs 7,800** — prints ECE 22.06 and ISI with a KPA shell and is the lightest here at about 1,450 g, but SHARP rates the FF320 Stream 3 stars and the Pinlock sheet is not supplied
+- **rejected: MT Thunder 4 SV, Rs 13,999** — prints ECE 22.06, DOT and ISI with its HIRP shell at about 1,700 g, but SHARP has no listing for it, so the one independent test in this field has not been run on it
+
+**SMK Typhoon full-face helmet, ECE 22.06 and ISI**
+- why: Four stars from SHARP and a fog-free Pinlock in the box, with a washable liner.
+
+### Tools and hardware / safety-gear / site-helmets
+- **branch gate** — Certified for a site, IS 2925 and EN 397, and not legal on a motorcycle.
+- **branch emptyHead** — Nothing cleared the bar
+- **branch empty** — Karam PN 581(T) safety helmet shows 3.7 from 784 ratings on the listing that carries it - under the 4.0 floor with real volume. Pulled the same day the floor was set, rather than waiting for its category's turn, because the shelf is live. What would open the branch: a replacement that clears 4.0 on real volume and has a maker's own document behind it, read when this category comes up in the re-read.
+
+### Tools and hardware / safety-gear / safety-gear-gloves
+- **branch gate** — The printed code tells you what it resists; EN 388 is the standard to read.
+
+**Ansell HyFlex 11-840 work glove, EN 388 4131**
+- what: A palm-coated work glove with a printed EN 388 code rather than a hardware-shop PU glove with none.
+- does: Keeps a grip when the work is wet or oily, and takes abrasion better than anything else at the price.
+- beat: This branch is the one where the number and the product are the same thing: an EN 388 code is a measured result of what the glove did to an abrasive, a blade, a tear and a point, so a glove that prints 4131 has been tested rather than described. What it wins on is the printed code and what the code says. EN 388 4131 reads abrasion 4 of 4, cut 1 of 5, tear 3 of 5, puncture 1 of 4: it is a glove for handling, carrying and wet work, and it is the best of that kind here. What it is not: a cut-resistant glove. Cut 1 is the lowest grade, so glass, sheet metal and blades want a D or F rated pair, which is a different glove and a different branch. What it costs against the alternative it replaced: the Karam Frontier FT406 at Rs 34 is a PU palm glove with no EN 388 code printed on its listing, so there was nothing to compare - a cheaper glove that proves nothing is not the best glove. Spares and sizes: sold per pair in sizes, and the liner is washable; the coating is what wears first, so buy two pairs if the work is daily.
+- why: Keeps its grip when wet and shrugs off abrasion: EN 388 4131 is the proof.
+
+### Tools and hardware / safety-gear / goggles
+- **branch gate** — Sealed against a splash, with the lens marking that says which protection you have.
+
+**Karam Frontier FT161 Chemical Splash Goggles**
+- what: A chemical splash goggle from Karam certified to EN 166:2001, with an optical grade polycarbonate lens, an adjustable elastic headband and a lens scale of 3-1.2, at Rs 739 direct from the maker.
+- does: EN 166 is the standard that governs protective eyewear, and the maker names it on its own page, which is what decides this branch rather than the marketplace's 3.7 from 784 on an unbranded goggle. The marking on the lens is 3-1.2, printed as the standard prints it: the 3 is the impact grade and the 1.2 is the optical class, so this is a lens meant to stop a splash and still let you see straight through it, not a tinted fashion lens. The frame is a sealed goggle rather than a spectacle, which is what you want for a chemical splash because it closes the gap at the side, and the elastic headband adjusts to fit over a head rather than pinching at the temples.
+- beat: Where it loses: nobody has reviewed it, so there is no record of how it fogs or how the strap holds after a season, and on goggles fogging is the thing that decides whether you wear them. The maker's page does not claim an anti-fog coating, so assume it will fog in a hot room and keep a cloth in your pocket. It is also a goggle and not a face shield: a splash that comes from above or from the side of the neck is outside what it covers, and for handling a full carboy a face shield is the right kit. The lens is clear, so it is not for grinding or welding. Cost to own is a replacement when the lens scratches. It suits a lab, a workshop or a home chemistry set where the alternative is nothing at all.
+- why: Sealed against a chemical splash, with an optical-grade lens that does not distort.
+
+### Tools and hardware / safety-gear / dust-masks
+- **branch gate** — The standard and the filter class printed, with the valve, the size and the spare part number.
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Reusable half-mask respirators are the only dust masks here with real owners behind them: 4.2 from 1,390 ratings for a general sanding and spraying mask, and 4.3 from 967 for one sold with A1P2 filters. Both are unbranded imports, and the cartridges are the part you keep buying, so the cost of owning one depends on a filter supply that may not exist in a year. Not good enough to recommend yet. What a card in this branch turns on is the standard rather than the count: a half mask that prints its certification and the filter class is a respirator, and one that prints neither is a dust cloth with straps, however many owners it has.
+
+### Tools and hardware / safety-gear / surgical-masks
+- **branch emptyHead** — No product clears the bar
+- **branch empty** — Disposable 3-ply masks sell in enormous numbers, 4.2 from 29,840 ratings and 4.1 from 76,229, but these are commodity boxes where the listing changes hands and the mask inside is not the one that was reviewed. Nothing here has earned a place yet.
+
+### Tools and hardware / adhesives / wood-adhesive
+- **branch gate** — A glue whose coverage and press time are printed, so you know how far a pack goes.
+- **branch desc** — For furniture, laminate and anything with two porous faces that can be clamped.
+
+**Fevicol SH woodworking adhesive, 500 g**
+- what: The white wood glue every carpenter in the country uses, in a 500 g jar: a synthetic resin emulsion that grabs while it is wet and holds once it has dried under pressure.
+- does: This is the one adhesive in the aisle whose maker prints how far a jar goes: 45 to 50 square feet per kilo at 150 grams per square metre, which makes a 500 g jar worth roughly 22 to 25 square feet of glued joint - a chair, a shelf, a repaired drawer. It is also the one that tells you what to do with it: thin coat on both faces for hardwood, press for 24 hours, and you can take the clamps off after two or three.
+- beat: It is a wood glue, not a general one: it needs porous faces and pressure, so it will not fix a broken mug, a metal bracket or anything that cannot be clamped overnight. The 24-hour press is the part people skip and then blame the glue for. A 500 g jar is Rs 180 and lasts a household years if the lid is kept on; the same maker's epoxy is the one to reach for when the joint has to hold without clamps.
+- why: The maker prints how far a jar goes, and the joint holds longer than the wood around it.
+
+### Tools and hardware / adhesives / epoxy
+- **branch gate** — An epoxy whose maker prints a bond strength, in a pack small enough to use before it goes off.
+- **branch desc** — For joints that cannot be clamped and materials a wood glue will not hold.
+
+**Araldite Standard epoxy adhesive, 36 g twin tube**
+- what: The two-tube epoxy: resin and hardener mixed one to one, for a joint that has to hold without clamps and on materials a wood glue cannot touch.
+- does: This is the adhesive for the jobs the rest of the shelf cannot do - a metal bracket, a broken ceramic, glass, a stone chip - and it is the only one in the aisle whose maker prints a bond strength: 120 kg per square centimetre, with the metal and glass figures alongside it. Mixed one to one and left alone, it sets hard and can be sanded and drilled afterwards.
+- beat: It is a 4.0 on Flipkart from 744 ratings, which is under the door this shelf sets, and the card does not pretend otherwise: the reason it is here is that the maker prints the number that decides an epoxy and no other epoxy in the aisle has a real sample behind it. The 36 g pack is small - a few repairs, not a project - and the mix has to be right or it stays tacky. For wood, the Fevicol above is cheaper and easier.
+- why: For metal, ceramic, glass, a stone chip: mix two parts, clamp, and it holds.
+
+### Traditional and wellness / dosa-batter / fresh-batter
+- **branch gate** — A batter that names the dal and the grind and prints how many days it keeps in the fridge.
+- **branch emptyHead** — Nothing cleared the bar
+- **branch empty** — Surveyed on 30 Dec 2026 and left empty. The card that stood here was Rishta Fresh & Tasty at Rs 74.1 for 1 kg on BigBasket: stone ground, no preservatives, eleven days from packing, five clean ingredients - and 3.8 from 3,916 ratings with 279 reviews on the same page, which is under the floor this shelf now holds a card to. iD's 1 kg pouches read better on volume (4.5 from 17,000 on Zepto) but their ingredient list puts water at 55% and rice at 33%, then fills the rest with flattened rice and puffed rice, and their protein line is added protein rather than a better dosa. A fresh batter ground the same day at a neighbourhood shop beats every sealed pouch on the facts that matter - it has no keeping time to design around - and no shop publishes a price a reader can check. What would open this branch: a packaged batter clearing 4.0 on real volume that still prints stone-ground, no preservative and a keeping time in days, or a named local grinder with a printed price.
+
+### Traditional and wellness / hing / compounded-hing
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Compounded hing is where the market hides: the pack usually says asafoetida and prints a percentage of resin nowhere, so a buyer cannot tell a 10 per cent compound from a 50 per cent one. What would card this is a maker who prints the resin percentage and the flour it is cut with, at a price that makes the two comparable - which in India means a branded spice house with a lab-backed label rather than a loose packet.
+
+### Traditional and wellness / hing / pure-hing
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Pure hing is sold by grade and origin, and the listings print neither - the difference between a Kandhari and a Hing Lal is the whole price. What would card this is a pure resin sold here with its origin and grade printed on the pack, which in practice means an importer selling under its own label rather than a marketplace sachet.
+
+### Traditional and wellness / jaggery / block-jaggery
+- **branch emptyHead** — Not read yet
+- **branch empty** — Not read yet. What would card this is a maker who prints the cane, the clarifier and the boiling, which is the difference between jaggery and a sweetened block.
+
+### Traditional and wellness / millets-and-flours / millet-flour
+- **branch emptyHead** — Not read yet
+- **branch empty** — Not read yet. Most of this aisle is sourcing and packing; what would card it is a miller who prints the grain's origin, the milling date and the extraction.
+
+### Traditional and wellness / millets-and-flours / atta
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Atta is sold on the word 'chakki' and nothing else: the wheat variety, the extraction rate and the milling date are the three facts that decide how it behaves in a dough, and no listing read so far prints them. What would card this is a miller who prints the variety, the extraction rate and the milling date on the pack - a stone-mill brand with a date code rather than a national flour pack.
+
+### Traditional and wellness / copper-and-brass-ware / copper-bottle
+- **branch gate** — A bottle whose inside is bare copper and whose metal figure arrives with a lab report, not a seller's claim.
+- **branch desc** — Judged on two things a reader can compare without a metallurgy degree: whether the water touches bare copper or a lacquer coat, and whether the maker prints a metal figure with a test behind it rather than a reseller printing 99.7% in a product title. Weight per capacity is the third - grams per 100 ml - because for the same volume a lighter vessel is a thinner wall, and the spread in this market is wide. Most of what sells online is lacquered inside, which makes it a copper-coloured bottle rather than a copper one. A food-contact claim with an FSSAI number would be better evidence than any percentage; nobody in this set prints one.
+
+**Copper Master Pure Copper Water Bottle, hammered cylindrical, 1 litre**
+- what: A one-litre hand-hammered copper bottle, bare copper inside, with the metal figure backed by a NABL lab report the maker links on the page.
+- does: It is the bottle for the copper-water habit done properly: fill it at night, drink it in the morning, keep it to plain room-temperature water, and rinse the inside with lemon and salt when it darkens. The lacquer keeps the outside from tarnishing in the hand while the inside stays bare, which is the whole point of buying copper.
+- beat: Against Isha Life's hammered bottle, the other real one in this set: Rs 1,290 for 950 ml at 325 g, which is 34 g per 100 ml against this one's 27 - a thicker wall for less water - and Isha prints no purity figure and links no test. Against the rest of the market, which is unbranded handicraft on Amazon and Flipkart, the difference is the two facts that decide a copper bottle: the inside is bare rather than lacquer-coated, and the metal figure has a lab report with a ULR number behind it rather than a reseller's product title. The honest limit: no FSSAI licence number is printed anywhere on the page, and the NABL report is a composition and heavy-metal screen, not a food-contact migration test - the maker says so itself rather than letting a reader assume more.
+- why: Bare copper inside, and a metal figure backed by a lab report with a number on it.
+
+### Traditional and wellness / copper-and-brass-ware / brass-utensils
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Brass is an alloy, and the listings sell it as a colour: the zinc content is what decides whether a vessel is food-grade brass or a decorative mix, and nobody prints it. What would card this is a maker who prints the alloy, the weight and how the vessel was formed - spun, cast or hand-raised - which is what separates a usable kadai from a showpiece.
+
+### Traditional and wellness / camphor / camphor-tablets
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Camphor tablets are mostly filler: the pack prints a weight and not the camphor content against it, so two packs at the same price can differ several times over in what actually burns. What would card this is a maker who prints the camphor content against the filler and a burn time, which in India means a pooja brand with a proper label.
+
+### Traditional and wellness / cotton-clothing / handloom-cotton
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Handloom is sold as a story and not a specification: the cotton count, the weave and where it was woven are the three facts that decide whether a shirt survives a summer, and the listings print none of them. What would card this is a maker or a co-operative that prints the count, the weave and the weaving centre, which is how handloom sarees are already sold.
+
+### Traditional and wellness / protein-powders / whey
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet, and this is the branch where the bar matters most. Protein powder is the category with the widest gap between the label and the tub: the number that matters is protein per scoop measured by a lab, plus a heavy-metal screen, and almost nothing sold here publishes either. What would card this is an accredited lab result on protein content per scoop and heavy-metal screening for a brand sold in India - a certificate of analysis, not a nutrition table.
+
+### Traditional and wellness / makhana-and-roasted-snacks / makhana
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Makhana is graded by count per kilo - the smaller the count the bigger the pop - and the packs sell by weight without the grade, so a 100 g pack can be two very different products. What would card this is a packer who prints the grade and the roast at a price that makes the grade comparable, which in India means a Bihar-sourced brand rather than a mixed marketplace listing.
+
+### Traditional and wellness / kombucha-and-fermented-drinks / kombucha
+- **branch emptyHead** — Not read yet
+- **branch empty** — Nothing has been read for this branch yet. Kombucha is a live drink and the listings treat it as a soft drink: the sugar at bottling and whether the bottle is unpasteurised and cold-chain are the two facts that decide whether it is kombucha or flavoured tea, and no pack read so far prints either. What would card this is a brewer that prints both, which means a small brewery selling through its own store with a batch date rather than a shelf-stable bottle in a supermarket.
+
+### Travel and outdoor / luggage / hardshell
+- **branch gate** — A shell that takes the belt without cracking, in the size that holds a week.
+
+**American Tourister Circurity check-in hardshell suitcase, 68 cm, 4 wheels**
+- what: A 68 cm hardshell check-in at Rs 5,390, for a week's clothes and the trip where the bag goes in the hold.
+- does: Sixty-eight centimetres is the size that takes a week of clothes plus shoes, and it is the largest that most airlines still call medium, so it avoids the oversized-bag fee on a domestic flight. The polypropylene shell takes baggage-handler treatment better than the thin ABS that most Rs 2,000 check-in bags use, and the four wheels roll it loaded without the wobble that eight small wheels get on carpet.
+- beat: Four wheels rather than eight means it will not spin in a tight aisle, and at 5,390 it costs twice the Kamiliant medium, which is rated 3.8 from 236 - so the money is buying the record as much as the shell. 989 ratings sits a hair under this shelf's thousand, stated rather than rounded up. Suits one or two hold trips a year where the bag has to survive the belt; anyone flying monthly should look at a soft bag with a lifetime warranty instead.
+- why: A week of clothes in a size airlines still call a check-in, on wheels that roll straight.
+
+### Travel and outdoor / luggage / soft
+- **branch gate** — A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.
+- **branch emptyHead** — No soft bag has both a buyer base and a printed denier
+- **branch empty** — No soft bag here has both a buyer base and a printed denier. VIP's Tuscany II is the one on sale with a record, and VIP prints no denier, no zip specification and no wheel specification for it. That is the finding for this branch rather than a gap to keep searching: if none of the Indian soft-luggage brands print their fabric, the branch says so and stays empty.
+
+### Travel and outdoor / luggage / cabin
+- **branch gate** — Fits the IndiGo cabin allowance with the wheels counted in, at a weight a 7 kg limit can live with.
+- **branch desc** — The cabin allowance is the fact this branch turns on, and it is tighter than most bags sold as cabin luggage. IndiGo takes one piece up to 55 by 35 by 25 cm, sum 115 cm, and the measurement includes handles and wheels, so a bag has to be measured as it stands, not as its shell. The first card fits with 1.5 cm to spare; the Mokobara Transit lands on exactly 115 cm, which is a fit with no margin at all. The trap to know about: Mokobara best-known bag, sold simply as The Cabin, measures 57.8 cm and 41 litres, which is 2.8 cm over IndiGo maximum and 2.6 cm over the sum. A bag sold as cabin luggage can still be a bag that gets checked, and the litre figure will not tell you. The litre figure matters less than it looks anyway: at 47 litres a cabin bag holds more than the 7 kg allowance lets you carry, so the weight, not the volume, is what stops you filling it.
+
+**uppercase Cargo hardshell cabin trolley, 47 litres, teal**
+- what: A hardshell cabin trolley at Rs 2,280 that measures 25 by 36.5 by 52 cm and holds 47 litres, which is the size that goes in an IndiGo cabin without an argument at the gate.
+- does: It fits, and that is the whole job. IndiGo allows 55 by 35 by 25 cm with a 115 cm sum including handles and wheels; this bag is 52 cm at its longest and sums to 113.5 cm, so it clears both with 1.5 cm of slack on the sum. The 47 litres is more than a 7 kg allowance can fill with clothes, so the bag will feel empty before it feels small. The warranty is the other half: wheels, handles, telescopic handle and lock are shipped to you as parts, which is how a bag gets fixed without a trip to a service centre.
+- beat: Where it loses: no buyer rating is published on the maker page, so nothing here rests on other buyers. At Rs 2,280 it is the cheapest way into a fitting cabin bag, and the shell feels it: this is a moulded hardshell with a printed recycling licence rather than a premium polycarbonate, and the 2000-day warranty covers parts and repairs rather than the bag being replaced outright. The 47 litres is generous to the point of being beside the point under a 7 kg cap. Suits the traveller who flies IndiGo often and wants a bag that never gets gate-checked.
+- why: Fits the cabin rules with the handles and wheels counted in, so it never goes in the hold.
+
+**American Tourister Hemis hardshell cabin suitcase, 55 cm, 8 wheels, combination lock**
+- what: A 55 cm hardshell cabin bag on eight wheels at Rs 2,799, the size that goes in the overhead bin on an Indian domestic flight.
+- does: Fifty-five centimetres is the number that matters: it clears the cabin limits of IndiGo, Air India and Vistara, so it never goes to the belt and never gets lost. Eight wheels let it roll upright beside you in a queue and spin in a tight aisle, which four wheels cannot do. The shell takes the knocks of a cabin bag without cracking, the lock is built in rather than a padlock to lose, and three years of international warranty covers the handles and wheels, which are what fail first.
+- beat: Hardshell means no give: it will not squeeze into a full overhead bin the way a soft bag does, and it scratches visibly. At Rs 2,799 it costs Rs 1,100 more than the Kamiliant below for the same cabin size, and the difference is the shell thickness and the warranty rather than the space. Suits a frequent flyer who only travels cabin and wants one bag that survives a year of it.
+- why: Clears the cabin limits of IndiGo, Air India and Vistara, so it flies with you.
+
+**Mokobara The Transit Cabin hardshell trolley, 40 litres**
+- what: A polycarbonate cabin trolley at Rs 6,999 that prints 54 by 37.5 by 23.5 cm, 40 litres and 3.23 kg, and lands exactly on the IndiGo cabin allowance rather than under it.
+- does: The numbers are all printed, which is rare in this branch: 54 cm long against IndiGo 55 cm limit, and a sum of 115 cm against a 115 cm limit. It fits, and it fits with nothing to spare, so a soft tape at the gate and a packed front pocket are the difference between the cabin and the hold. The shell is Makrolon polycarbonate rather than the moulded plastic on the cheaper card, which is what the extra Rs 4,700 buys, and the warranty ships parts to you.
+- beat: Where it loses: it sits exactly on the IndiGo limit, so it is the bag most likely to be measured and the one with no slack if it is. The warranty is 3 years on the Transit series, while Mokobara gives 6 years on its main luggage line, so this is the shorter cover of the same brand. At Rs 6,999 it costs three times the uppercase card, which fits with 1.5 cm to spare; the money buys the polycarbonate shell and the part-shipping warranty, not more room. No rating is published, so nothing here rests on other buyers.
+- why: Every cabin limit printed and measured, so you know it boards before you buy.
+
+### Travel and outdoor / travel-adapters / universal
+- **branch gate** — What it is rated to carry on the mains, and whether it earths: half a socket will not run a hair dryer.
+- **branch fieldNote** — Swept on 29 Dec 2026: Ugreen's and Zebronics' Indian stores, Ambrane's store, Tanotis for the Swiss Skross, the marketplaces and the specialist travel-gear listings. Three candidates print the full mains rating this branch turns on - Zebronics' 150 and 650 and UGREEN's 55001 all carry 10 A / 2,500 W with a 10 A fuse. What separates them is the earth: only the UGREEN's plug is grounded, so only it passes an earth through to a three-pin appliance. Skross, the premium name here, is rated 5 A, which is half a socket.
+- **rejected: Zebronics Travmate 650, Rs 2,499** — prints the same 10 A / 2,500 W AC output and the same 65 W USB-C as the UGREEN, but its plug is not grounded, so a three-pin appliance loses its earth
+- **rejected: Skross Combo World to India, Rs 3,083** — earths properly and takes plugs from eight countries, but it is rated 5 A / 250 V, which is half an Indian socket: a hair dryer will trip it or blow its fuse
+- **rejected: Ceptics universal adapters** — print no mains amperage on their Indian listings, so the one number this branch turns on cannot be read
+- **rejected: Marketplace universal adapters (Tukzer and the like)** — print neither an amperage nor an earth, and several are two-pole only
+
+**UGREEN 55001 universal travel adapter, 65W GaN, with AC outlet**
+- why: Carries the full load an Indian socket gives, so a hair dryer runs off it, earthed.
+
+### Travel and outdoor / rain-gear / umbrellas
+- **branch gate** — Something that keeps the sun off in May and does not turn inside out in July.
+
+**Popy Cherry 3-fold umbrella with silver coating, auto open**
+- what: A compact three-fold umbrella with a silver-coated canopy at Rs 593, for a Delhi summer that is 45 degrees at four in the afternoon and raining by seven.
+- does: The silver coating is the part that earns it: it reflects the sun instead of soaking it, so the inside of the umbrella is measurably cooler to stand under than a plain black one, and it does not fade the canopy in one season. Three folds means it goes in a bag, the steel ribs hold shape in wind that turns cheap umbrellas inside out, and it opens with one hand.
+- beat: It is not a storm umbrella - a three-fold canopy is small, so shoulders get wet in heavy rain, and the silver coating scuffs off the folds after a year or two of daily use. 481 ratings is a thin record next to a mass-market umbrella, because this category is still bought in shops. Suits a commute bag; anyone walking a distance in monsoon rain wants a large two-fold instead.
+- why: The silver coating reflects the sun, so the inside stays cooler on a Delhi May afternoon.
+
+### Travel and outdoor / rain-gear / raincoats
+- **branch gate** — A jacket that keeps a commute dry and states the waterproofing it claims.
+
+**Decathlon MH500 men's hiking waterproof jacket**
+- what: A three-layer waterproof shell at Rs 7,999, and the only raincoat on this shelf that prints the hydrostatic head it claims.
+- does: Twenty thousand millimetres is the number that matters in a Delhi monsoon: a jacket needs about 5,000 mm to keep a commute dry and anything under 1,500 mm wets through in ten minutes of real rain. The three-layer build bonds the membrane to both the outer fabric and a thin inner scrim, so there is no loose lining to soak up water and the jacket packs to the size of a paperback. The hood adjusts in height and has a semi-rigid peak that keeps rain off glasses, and the pockets close with zips rather than flaps.
+- beat: It wins on being the only card here that answers the gate with a figure instead of the word waterproof, and 20,000 mm with 15,000 g breathability is a mountain shell's spec, not a commute coat's. Where it loses is price and cut: Rs 7,999 is three times the green Decathlon below it, and a fitted hiking cut with raglan sleeves sits under a backpack well but covers less of the thigh than a long commute coat. Cost to own is the jacket and nothing else - the membrane needs no re-proofing spray if it is washed in the right detergent. Suits someone who walks or cycles to work through the monsoon and wants a jacket that also does a hill trip.
+- why: Twenty thousand millimetres of waterproofing: monsoon-proof, not shower-proof.
+
+**Decathlon Raincoat, men's hiking lightweight waterproof jacket, green**
+- what: A 5,000 mm coated rain shell at Rs 2,499, cut for a walk or a scooter ride rather than a mountain.
+- does: Five thousand millimetres is the figure that keeps a commute dry - the rain that soaks a rider on a scooter in ten minutes does not get through it - and it is stated on the page rather than implied by the word waterproof. The coating is lighter and stiffer than a membrane, which is why the jacket costs a third of the one above, and the two pockets close with a rip tab over a zip so a phone stays dry.
+- beat: It wins on price and on the sample: 4,182 reviews is the largest owner base of any raincoat here, and at Rs 2,499 it costs less than half the MH500. Where it loses is the build - a coating rather than a membrane, no breathability figure printed, so a fast walk in warm rain gets clammy, and 5,000 mm is a commute number, not a hill number. Cost to own: the jacket, and a re-proofing wash every season or two. Suits a daily two-wheeler or pedestrian commute in a city monsoon.
+- why: Five thousand millimetres is enough for a scooter commute, and it folds under the seat.
+
+### Travel and outdoor / rain-gear / shoe-covers
+- **branch gate** — Covers that stay on through a puddle and grip on a wet floor, not plastic bags for one walk.
+- **branch emptyHead** — Shoe covers are a disposable, and nothing here is more
+- **branch empty** — Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them.
+
+### Travel and outdoor / car-care / cleaning
+- **branch gate** — Something that lifts road film without dulling the clear coat, with the dilution stated.
+
+**Wavex Wash and Wax car shampoo, 1 L**
+- what: A pH-balanced wash shampoo with wax polymers in it, one litre, dosed at 20 ml a bucket.
+- does: At 20 ml a bucket a litre is about fifty washes, so the cost per wash is nearer eleven rupees than the price on the bottle suggests, and the wax polymers leave a slick surface that water beads off until the next wash. Being pH balanced matters on a car because a harsh alkaline shampoo strips whatever wax or sealant is already on the paint, and then you are re-waxing every month instead of every third.
+- beat: Against the wax it promises: the complaint that repeats across the seven written reviews on Flipkart is that it foams but leaves no wax finish - one owner writes that it generates foam but no wax-slick surface - and three of those seven reviews are one or two stars. Four of 81 ratings are one star and nine are at or below two. The dilution is the honest part of the card: 20 ml for a bucket, 100 ml for a foam wash, so a litre is roughly fifty bucket washes. What it is not: a wax. A reader who wants the beading wants the polish card next door.
+- why: Twenty millilitres a bucket, so a litre does about fifty washes.
+
+### Travel and outdoor / car-care / polish
+- **branch gate** — A wax that beads water for weeks and does not leave the paint streaky.
+
+**3M Cream Wax paste car polish, 220 g tin**
+- what: A 220 g tin of 3M paste wax at Rs 580, for the afternoon you decide the car's paint has gone dull.
+- does: Paste wax does what a spray does not: it fills the fine swirls, lays down a layer that beads water for weeks, and makes the next wash easier because dirt sits on the wax rather than the paint. One tin does six to eight full applications, so a year of waxing twice costs Rs 580 plus the cloths.
+- beat: Against Formula 1 Carnauba, the obvious alternative at a fifth of the price: Rs 2.64 a gram against Rs 0.85. That is not the whole comparison - the cheaper one carries 1,399 ratings with 5.8 per cent one-stars against this one's 3.9 per cent on 565 - so a buyer is choosing between a lower complaint rate on a smaller sample and a lower price on a bigger one, not between good and bad. What is not established: no 3M maker page was read for this pass, so the card rests on the marketplace alone, and the negative review text was not reachable on the default sort, so this product's complaint theme is unestablished rather than absent.
+- why: A cream wax that fills fine swirls and leaves a slick barrier against mud and tar.
+
+### Travel and outdoor / car-care / accessories
+- **branch gate** — An accessory that solves a problem the car actually has, not one the listing invented.
+
+**Wavex Edgeless microfiber towel, 400 GSM, 40 x 40 cm**
+- what: A 40 by 40 cm plush microfiber towel at 400 GSM with no sewn border, the weight and the edge that decide whether a towel dries a car or scratches it.
+- does: It lifts water off paint in one pass and holds it, so you dry a panel with one stroke instead of rubbing the same spot, and the edgeless construction means there is no stitched hem to drag a line through the clear coat. At 400 GSM it is dense enough to buff polish off without pressure, which is where swirl marks come from.
+- beat: It is the edgeless single towel, and that is the whole case: one 400 GSM towel that lifts water in a pass and cannot scratch because there is no hem. It is not the better-evidenced one in this branch - Greensify's five-pack at 4.0 from 155 ratings is the towel with a real sample, and a reader who wants the evidence should take that. The choice here is single versus pack, not good versus bad.
+- why: Lifts water off paint in one pass, and the edgeless edge cannot scratch.
+
+### Travel and outdoor / bags / everyday-tote
+- **branch gate** — Leather grade named, measurements given, closure named, warranty where the maker gives one.
+
+**Craft & Glory Alyssa tote, full-grain leather, 13-inch laptop**
+- what: A full-grain leather tote that takes a 13-inch laptop and a working day, with the leather, the brass and the warranty all printed by the maker.
+- does: It names the tannery's certification, the metal of its fittings and a two-year warranty that covers the stitching, which is where a cheap tote opens up first.
+- beat: Outback Dublin states full-grain leather and solid metal but warrants for one year, and does not name the metal. Carmanyaa states vegetable-tanned full grain and solid brass but prints no warranty at all.
+- why: Full-grain leather from a gold-rated tannery, solid brass, two-year warranty on stitching.
+
+**Outback Dublin leather tote, zip top, 21 litres**
+- what: A full-grain leather tote with a zip top, a measured 21 litres and a 780 g empty weight.
+- does: It is the only bag found that prints litres, centimetres and weight together, so the size is a fact rather than a photograph.
+- beat: Craft & Glory wins on the warranty: 24 months covering stitching and hardware against one year here, and it names its metal as solid brass where Outback says only solid metal.
+- why: Full-grain Dublin leather with a zip across the top of 21 litres.
+
+**Carmanyaa Mihira tote, vegetable-tanned full grain**
+- what: A vegetable-tanned full-grain leather tote with solid brass, measured to the centimetre.
+- does: It prints the leather grade, the brass and the full size, and leaves the hide unsealed so it darkens with use instead of peeling.
+- beat: It has no warranty printed at all, which is the one thing both bags above it do state, so it cannot lead the branch however good the leather is.
+- why: Vegetable-tanned full grain with solid brass, sized to the centimetre, no warranty printed.
+
+### Travel and outdoor / bags / work-backpack
+- **branch gate** — A pack that carries a laptop and a day, with the fabric, zips and warranty printed by the maker.
+- **rejected: Mokobara Transit 20L, Rs 5,499** — prints 20 litres and a 15-inch laptop compartment but names its materials only as durable water-resistant, names no zipper maker and no warranty
+- **rejected: Uppercase, backpack range** — the store's product feed returns luggage first and no technical backpack with a printed fabric weight or zipper maker could be read
+- **rejected: Peak Design Everyday Backpack, 20 L and 30 L** — names its own UltraZips and MagLatch hardware but the page read prints no warranty term and no fabric weight, so two of the four facts are missing
+- **rejected: Uppercase Ryder, Rs 1,599** — prints a 750-day warranty and GRS recycled content but no fabric weight, no zipper maker and no dimensions
+
+**Eleven Theory Daily Dash 24L, 1680D Cordura, YKK zips**
+- what: A 24-litre backpack in 1680D Cordura with YKK zips and a suspended laptop sleeve, carrying a lifetime warranty.
+- does: It prints every fact that decides a technical bag: the fabric weight, the zipper maker, the litres measured rather than claimed, and a warranty that lasts.
+- beat: Mokobara's Coupe prints its size and 28 litres but names its fabric only as premium nylon, names no zipper maker and prints no warranty term.
+- why: 1680D Cordura, YKK zips, 24 litres measured, and a lifetime warranty.
+
+**Bellroy Venture Ready Pack 26L, Baida nylon**
+- what: A 26-litre commuter backpack in recycled Baida nylon with a measured capacity and a six-year warranty.
+- does: It prints the capacity by the filling method, the full composition percentages, the external dimensions and the strap range, so both the fit and the fabric are facts.
+- beat: It is behind the Cordura bag only because it does not name its zipper maker, and its warranty runs six years against a lifetime.
+- why: 26 litres measured by filling, recycled Baida nylon, six-year warranty on the maker's spec.
+
+**Quechua MH500 Light 22 L hiking backpack**
+- what: A 22-litre hiking backpack with a ten-year warranty and a large buyer sample behind it.
+- does: It is the only bag in this branch with a ten-year warranty, and the only one whose rating rests on a product-level sample of 921 reviews rather than a store average.
+- beat: On the warranty it is the strongest of the four: ten years against Eleven Theory's lifetime registration and Bellroy's six, on a pack that costs a fifth of either. What it does not print is the fabric weight, the zip maker and the dimensions, which the other three do, so it cannot be compared on construction - only on the promise. Satisfaction, as a footnote rather than a reason: 4.8 from 921 ratings on the listing, a large sample for this category. The fabric and the zipper maker are not readable on the page, so it cannot lead a branch whose first question is what the bag is made of, however good its warranty is.
+- why: A ten-year warranty on a 22 litre pack: a decade behind the seams, not a season.
+
+### Travel and outdoor / bags / compact-carry
+- **branch gate** — Leather grade named, measurements given, closure named, warranty where the maker gives one.
+- **rejected: Coach Charter crossbody bag 19** — the lead of this branch until it sold out at the maker on 30 Dec 2026, Black its only colour; it was right on the facts and comes back on the sweep if stock returns
+- **rejected: Mokobara sling range** — the store's product feed truncates before its slings and no printed size, weight or warranty could be read
+- **rejected: Da Milano crossbody range** — the house prints measurements and a leather name but no hardware metal and no warranty, the same two gaps that put its shopper third on the handbag branch
+
+**Coach Radio camera bag, natural grain leather**
+- what: A camera-shaped crossbody in natural grain leather, with its size and weight printed.
+- does: It carries the same printed measurements and weight as the bag above at a larger size, in natural grain rather than pebbled leather.
+- beat: It loses on the two facts Coach does not print for any bag here: the hardware metal and a warranty. Hidesign's Marina below names solid brass and a lock-and-key closure but prints no size at all, which is the fact a buyer needs first.
+- why: Natural grain leather that shows its own texture, in a shape that keeps phone and camera apart.
+
+**Hidesign Marina crossbody, natural grain Soweto leather**
+- what: A small crossbody in natural grain leather with solid brass and a lock-and-key closure.
+- does: It names its metal as solid brass and lines the flap in leather, which is more than the two bags above say about their fittings.
+- beat: It prints no size at all, so a reader cannot tell whether it fits what they carry, and it prints no warranty.
+- why: Natural grain leather with solid brass and a lock: a small bag built like a case.
+
+### Travel and outdoor / bags / handbag
+- **branch gate** — Leather grade named, measurements given, closure named, warranty where the maker gives one.
+- **rejected: Michael Kors Jet Set Travel Large Tote, Rs 14,000 on Tata CLiQ** — the maker's own page prints the composition as bonded leather blend, 55% bonded leather with 40% polyester, which is leather fibre glued to a backing and the bottom of the grade ladder
+- **rejected: Charles & Keith Ivette Woven Shoulder Bag, Rs 10,999** — the product page prints no material, no measurement and no hardware anywhere in the text, so the bag cannot be judged on any of the four facts
+- **rejected: Esbeda croco-stripe handbag** — prints a six-month warranty, the only mid-market house here that does, but no material and no measurements, so grade and fit cannot be judged
+- **rejected: Kate Spade, India store** — katespade.in is unreachable from here, tunnel failure, so no maker record could be read at all
+
+**Coach Brooklyn shoulder bag 39, natural grain leather**
+- what: A large natural grain leather shoulder bag with a printed size and room for a 15-inch laptop.
+- does: It prints its measurements, its handle drop and what fits inside, which is more than most handbag pages give.
+- beat: Hidesign names its fittings as solid brass but prints no measurements and no warranty; Da Milano prints its size but not its metal. Coach answers three of the four facts and loses only on the metal.
+- why: Takes a 15-inch laptop in natural grain leather, on a drop that sits under the arm.
+
+**Hidesign Moon 04 leather tote, vegetable-tanned, 15-inch laptop**
+- what: A vegetable-tanned leather tote with solid brass fittings and room for a 15-inch laptop.
+- does: It names how the hide was tanned and what its fittings are made of, which is more than the rest of this branch prints.
+- beat: It names the metal, which neither bag above it does, but it prints no measurements in centimetres and no warranty, so it answers two of the four facts.
+- why: Vegetable-tanned leather, solid brass, room for a 15-inch laptop: ages rather than wears.
+
+**Da Milano Saffiano leather shopper, 32.5 cm, zip top**
+- what: A saffiano leather shopper with a zip top, two compartments and its measurements printed.
+- does: It prints its full size and its pocket layout, which most handbags do not.
+- beat: It prints its measurements but not its metal and not a warranty, so it answers two of the four facts, the same two as the Hidesign above it.
+- why: Saffiano resists scuffs and rain, in a shopper wide enough for a laptop and zipped.
+
+**Longchamp Le Pliage Xtra S handbag, cowhide leather**
+- what: A small cowhide leather handbag with its measurements printed and a zip-and-snap closure.
+- does: It prints its size in centimetres and what the lining is made of, and leaves the hide unnamed beyond cowhide.
+- beat: It answers fewer of the four facts than any bag above it: no grade, no metal and no warranty, where Coach prints its size and fit and Hidesign prints its metal.
+- why: Cowhide that softens with use, in a shape that folds flat but still zips shut.
+
+### Travel and outdoor / packs / multi-day-trekking
+
+**Deuter Futura Air Trek 50+10, spring-steel frame, 8-15 kg**
+- what: A multi-day trekking pack that prints the load it carries and the back it fits.
+- does: It answers the two questions a pack buyer cannot judge from a photograph - how much weight it is built for, and whether it will sit on your back - and then carries that load on a spring-steel frame with a harness that adjusts to your torso.
+- beat: No pack was on this shelf before, and the litre count is what packs are sold on. This one is built for 8 to 15 kg, so anything heavier belongs in a different pack whatever the litres say, and the 42 to 62 cm back range says who it fits. It was out of stock at the brand's India store on 30 Dec 2026 at Rs 20,999, which is the stock position rather than a reason to leave the branch blank.
+- why: Prints the load it carries, 8-15 kg, and the back it fits, 42-62 cm.
+
+### Travel and outdoor / packs / daypack
+- **branch gate** — A pack that prints its recommended load, its back-length range and its weight.
+
+**Deuter AC Lite 24 daypack, 24 L**
+- what: A 930-gram daypack that prints what it is built to carry and who it fits, rather than describing its pockets.
+- does: It carries three to six kilos on a ventilated back for a day out, with the rain cover detachable and a sleeve for two litres of water. It is the pack for a long day rather than a laptop commute, and the printed back-length range is what makes the fit a measurement instead of a guess.
+- beat: The comparison here is against the Wildcraft Daypack 30, the one a reader is most likely to see first: Wildcraft shows 4.2 from 70 buyers and prints no fabric, no denier and no weight at all. That is a crowd without a product. Deuter is the mirror image - a product without a crowd, because the Indian listing has no ratings yet - and of the two absences only this one can be carded, because the specification is the reason to buy a pack and it is all here. What it does not have: no warranty term is printed, and no buyer record exists in India, so a reader is buying on the maker's specification alone.
+- why: Prints its load, 3-6 kg, and the back it fits, 44-54 cm, at 930 g.
+
+### Travel and outdoor / packs / travel-pack
+- **branch gate** — A travel pack that prints its volume, its loaded dimensions and its carry system, with a price in India.
+- **branch emptyHead** — Read, but no Indian price
+- **branch empty** — Read on 30 Dec 2026. Osprey's Farpoint 40 is the right object for this branch - 40 litres, 1.48 kg, a printed load range of 7-16 kg, bluepass-certified recycled 210D and 420D nylon - and it cannot be carded for one reason: no Indian retailer has it in stock at a buyable price. adventurepoint.in lists it at Rs 12,600 and addventureindia.com at Rs 17,900, both out of stock the same day, and Flipkart carries no Farpoint 40 at all. A price on an out-of-stock listing is not a price. What would open it is any Indian listing in stock, or Amazon.in readable for a score, which the browser refuses.
+

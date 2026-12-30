@@ -10,17 +10,12 @@
     {
      "slug": "multivitamins",
      "name": "Multivitamins",
-     "gate": "A men's formula with a printed vitamin panel, D3 not D2, B12 and folate near the RDA, no iron.",
      "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Two cards came off. Revital H Women Complete is a women's formula with 21 mg of iron and 250 mg of calcium, vitamin D printed as D2 at 300 IU, folate at 80 mcg and B12 at 0.8 mcg: the wrong customer, not a failed gate. MuscleBlaze MB-Vite passed a Trustified mineral assay, iodine testing 112.88 mcg against a 140 claim, but no vitamin panel with doses could be read on a rendered page, and the vitamins are the reason it exists, so nothing honest could be written for why it and not another. What opens this: a men's formula with the vitamin panel printed with doses, D3 rather than D2, B12 and folate near the RDA, no iron without a reason. Note for the reader: ingredient counts are coverage, and coverage is not proof.",
-     "fieldNote": "The branch standard is set on what the panel prints, not on how many ingredients it lists. A 51-ingredient formula with six blends is a coverage number: it says how much is in the bottle, not whether any of it is dosed to do anything. Same mistake as a rating with no reviews behind it."
+     "state": "read"
     },
     {
      "slug": "omega-3",
      "name": "Omega-3",
-     "gate": "The EPA and DHA printed in milligrams, not a big omega-3 number and nothing else.",
      "picks": [
       {
        "brand": "MuscleBlaze",
@@ -49,12 +44,8 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.3 from 84,353 ratings for this bottle, where the pooled count across sizes reads 84,337. Rs 629 on the listing that carries it, read 28 Dec 2026. 4.3 with 84,337 ratings on the Flipkart listing that carries the price, Rs 429 for 60 softgels",
-       "what": "A fish oil capsule with 1,000 mg of oil carrying 180 mg EPA and 120 mg DHA. That ratio matters more than the headline 1,000 mg, which is mostly the oil the actives sit in.",
-       "does": "It gives a standard daily dose of the two omega-3 fats, which is what the evidence is for - triglycerides, and a small effect on blood pressure. It is the cheapest way to take them without eating oily fish twice a week.",
-       "beat": "It wins on the numbers being on the label: 180 and 120 mg are declared per capsule, so you know the dose, and 84,337 ratings at 4.3 back the batch consistency. Where it loses is potency per capsule against a concentrated omega-3, where 500 mg of EPA and DHA fits in one softgel instead of two, and to Tata 1mg's brand if you would rather buy from a pharmacy label. Cost to own: one capsule a day is the printed dose, so the bottle price against its 60-count is the whole sum. Suits anyone told to take omega-3; if a doctor wants a high dose for triglycerides, a concentrated prescription product is the right route.",
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 84,353 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "A standard daily dose of EPA and DHA at the strength the evidence is for.",
        "countLabel": "ratings",
        "distinct": "180 mg EPA and 120 mg DHA in a 1,000 mg fish oil capsule"
       },
@@ -85,12 +76,8 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 345 unchanged, 4.4 from 23,634 ratings for the 60-capsule pack. 4.4 with 23,612 ratings on the Flipkart listing that carries the price, Rs 345 for 60 softgels. Read 28 Dec 2026.",
-       "what": "Tata 1mg's own fish oil, the pharmacy chain's label rather than a sports-nutrition one, in a 60-count bottle.",
-       "does": "It does the same job as the MuscleBlaze capsule - a daily omega-3 dose - from a company whose business is dispensing medicines, which is a reasonable thing to want from a supplement.",
-       "beat": "It wins on trust and on price: the highest score in the branch at 4.4, 23,612 ratings, and a rupee or two cheaper per capsule than the MuscleBlaze bottle. Where it loses is disclosure - the EPA and DHA numbers are not as prominent as MuscleBlaze's, so you have to read the pack to know the dose - and the bottle is smaller. Cost to own: Rs 345 a bottle against its count at the printed dose. Suits someone who wants a pharmacy brand and does not care about the sports-nutrition shelf; if you are counting EPA and DHA grams, take the MuscleBlaze.",
        "checked": "2026-12-29",
        "ratingsNote": "4.4 from 23,634 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "The same daily omega-3 dose, from a company that dispenses medicines.",
        "countLabel": "ratings",
        "distinct": "1,000 mg fish oil per softgel, 60 softgels"
       }
@@ -99,7 +86,6 @@
     {
      "slug": "vitamin-d",
      "name": "Vitamin D",
-     "gate": "The strength printed in IU, from a maker who shows the assay.",
      "picks": [
       {
        "brand": "hk vitals",
@@ -128,12 +114,8 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 389 unchanged, 4.3 from 12,006 ratings for the 60-capsule bottle. 4.3 with 12,003 ratings on the Flipkart listing that carries the price, Rs 389 for 60 capsules. Read 28 Dec 2026.",
-       "what": "A daily vitamin D3 capsule paired with vitamin K2 in the MK-7 form, 600 IU of D3 each.",
-       "does": "It keeps vitamin D topped up day to day, and the K2 is there because D3 raises calcium absorption - K2 is supposed to steer that calcium into bone rather than artery. It is a maintenance dose, not a correction dose.",
-       "beat": "It wins on the pairing and on the form: MK-7 is the K2 with the better half-life, and most cheap D3 tablets leave K2 out entirely. Where it loses is strength - 600 IU is a maintenance dose, and anyone with a diagnosed deficiency needs 60,000 IU a week under a doctor, which this cannot do - and it is the smallest review base in the branch. Cost to own: the bottle price against its count at the one-capsule dose the label prints. Suits someone whose levels are already fine and who wants to stay there; if you have not had a test, get one before buying any of these.",
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 12,006 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Vitamin D topped up with K2, which steers the calcium into bone, not artery.",
        "countLabel": "ratings",
        "distinct": "600 IU of D3 with K2 as MK-7"
       }
@@ -142,7 +124,6 @@
     {
      "slug": "protein",
      "name": "Protein",
-     "gate": "Protein per scoop with the source named, and a lab test rather than a blend.",
      "picks": [
       {
        "brand": "Optimum Nutrition",
@@ -171,12 +152,8 @@
         }
        ],
        "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 6,399 unchanged, 4.2 from 91,236 ratings for the 1.5 kg. 4.2 with 91,230 ratings on the Flipkart listing that carries the price, Rs 6,399 for 1.5 kg. Read 28 Dec 2026.",
-       "what": "The default whey: a blend of isolate, concentrate and peptides at 24 g of protein a scoop, in the 1.5 kg tub. It is the tub a gym has been selling for twenty years, which is the point of it.",
-       "does": "It delivers protein at a cost per gram that is hard to beat from real food in India, and it does it with a label that has been independently assayed for years rather than a claim printed on the side. For anyone training seriously, that consistency is the whole product.",
-       "beat": "It wins on verification: Optimum's batches are tested for banned substances and for protein content, and 91,230 ratings at 4.2 mean the tubs that arrive are what the label says. Where it loses is price against the Indian brands - the AS-IT-IS tub below costs less than half per kilo - and the 1.5 kg size is a commitment if you have never used whey before. Cost to own: a 1.5 kg tub is roughly 45 to 50 scoops, so about Rs 130-140 a scoop, and it is a monthly bill if you train five days a week. Suits someone who trains hard and wants a tested product; a beginner, or anyone who just needs protein cheaply, should start with a smaller tub of an Indian brand.",
        "checked": "2026-12-29",
        "ratingsNote": "4.2 from 91,236 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "24 g of protein a scoop, from a label independently assayed for years.",
        "countLabel": "ratings",
        "bar": "2026-12-30",
        "distinct": "24 g per scoop"
@@ -195,25 +172,18 @@
     {
      "slug": "kits",
      "name": "Kits",
-     "gate": "A box whose contents are listed and dated, with the sizes you actually use.",
-     "empty": "A kit is only worth having if its contents are complete and in date. The most-rated first aid kit on Flipkart is Nitron's medicine box at 4.1 with 2,739 ratings, and the better-scored ones have very few reviews: 1mg's kit at 4.5 with 476 ratings, Sonal's at 4.4 with 692. There is nothing here with both a good score and enough buyers behind it, so the branch stays empty rather than recommending a box whose contents nobody can check.",
-     "emptyHead": "The best-scored kits have the fewest buyers",
      "state": "read",
      "picks": []
     },
     {
      "slug": "bandages",
      "name": "Bandages",
-     "gate": "Sterile, individually wrapped, with the size printed, and adhesive that holds on skin that moves.",
-     "empty": "The elastic and crepe bandages on Flipkart top out at 4.1 with 3,711 ratings, and the better-scored rolls have few reviews: FIXAID at 4.3 with 973 ratings, Bright Aid at 4.3 with 902. The same roll is also sold under a dozen names, so a rating count here says very little about what arrives. The branch stays empty.",
-     "emptyHead": "No bandage has both a score and a sample",
      "state": "read",
      "picks": []
     },
     {
      "slug": "antiseptics",
      "name": "Antiseptics",
-     "gate": "The active and its strength printed, in a bottle that does not leak in a cabinet.",
      "picks": [
       {
        "brand": "Dettol",
@@ -242,12 +212,8 @@
         }
        ],
        "proof": "4.5 with 1,21,351 ratings on the Flipkart listing that carries the price, Rs 537 for 1.3 L. Read 28 Dec 2026.",
-       "what": "The brown bottle every Indian house already has: a chloroxylenol antiseptic for cleaning a cut, a bite or a surface, sold here in the 1.3 litre size.",
-       "does": "It disinfects. Diluted, it is what you put on a graze before a plaster, and it is the same liquid for the bathroom floor and the laundry, which is why one bottle covers the whole house instead of a shelf of single-purpose sprays.",
-       "beat": "It wins on evidence and on price per litre: 1,21,351 ratings at 4.5 is the largest base in the category by a wide margin, and the big bottle costs less per use than any small antiseptic spray. Where it loses is on a cut that needs a gel or a cream that stays put - a liquid runs off - and it is not for a deep wound, which needs a doctor rather than a bottle. Cost to own: a 1.3 L bottle is years of use at normal dilution, and it does not expire quickly. Suits every household; a first-aid kit for a car or a bag should carry a small bottle instead of this size.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "One bottle for a graze, the bathroom floor and the laundry. Diluted, it does all three jobs.",
        "distinct": "Chloroxylenol antiseptic"
       }
      ]
@@ -255,11 +221,8 @@
     {
      "slug": "instant-ice",
      "name": "Instant ice",
-     "gate": "A hot-and-cold pack that prints how it is filled and has a real sample of owners behind it.",
      "picks": [],
-     "state": "read",
-     "empty": "Read on 30 Dec 2026. The card that stood here rested on the brand having owners behind it, which is popularity. Nothing in the aisle prints what a cold pack has to print - how long it holds a temperature, and how cold. What would open this is a maker page with a hold time and a temperature, sold here.",
-     "emptyHead": "No product clears the bar"
+     "state": "read"
     }
    ],
    "blurb": "What you reach for when something happens at home: a kit, an antiseptic, a cold pack."
@@ -273,7 +236,6 @@
     {
      "slug": "topical-gels",
      "name": "Topical gels",
-     "gate": "A gel that prints its active and its percentage, so the strength can be compared before you buy.",
      "picks": [
       {
        "brand": "Voltaren",
@@ -300,16 +262,12 @@
         }
        ],
        "proof": "Rs 87.2 for the 30 g tube on 1mg, MRP Rs 140.62, read 29 Dec 2026. The pack prints diclofenac diethylamine gel I.P. 2.32% w/w, equivalent to diclofenac sodium I.P. 2% w/w, on the carton flap and in the listing.",
-       "what": "A topical anti-inflammatory gel: diclofenac diethylamine at 2.32% w/w, equivalent to diclofenac sodium 2% w/w, which is the strongest diclofenac sold over the counter here. The diethylamine is the salt the gel is built on; the 2% is the figure to compare with, because Volini and the 1% Emulgel are both quoted as diclofenac sodium.",
-       "does": "For a joint that is hot and swollen, or a shoulder that has been sore for days. A thin layer on the joint, not a handful worked into a muscle: this is a medicine, not a rub. Twice a day is the maker's interval, which is where the 12 hours on the carton comes from.",
-       "beat": "There are two Voltaren gels sold here and the brand does not tell them apart, the percentage does. This is the 2.32% one at Rs 87.2 for 30 g. The other, Voltaren Emulgel, is diclofenac 1% w/w at Rs 140.50 for the same 30 g on Apollo, so the weaker one costs more. Against Volini: this tube carries 0.6 g of diclofenac for Rs 145 a gram of the drug, Volini's 75 g carries 0.87 g at Rs 297 a gram. What the numbers say is strength and cost, and that is all they say; they do not say it will relieve your pain better than the 1.16% gel would. The cautions are the ones for any topical NSAID: not if you are allergic to aspirin or any NSAID, not on broken or infected skin, not under a bandage or a heat pad, not alongside oral ibuprofen or diclofenac without a doctor, and not in the third trimester of pregnancy.",
        "checked": "2026-12-29",
        "evidenceNote": "Composition read off the pack and the 1mg listing on 29 Dec 2026: diclofenac diethylamine gel I.P. 2.32% w/w equivalent to diclofenac sodium I.P. 2% w/w, 30 g tube. The price is 1mg's displayed price for the 30 g pack on the rendered page that day, MRP Rs 140.62. The photograph is 1mg's product image of the Indian pack, the 30 g tube. No rating is claimed because no count was read, and none was needed: this card earns its place on the percentage. The card replaced Moov as this branch's pick on 29 Dec 2026, because Moov is a counterirritant rub with no diclofenac in it and the branch had no 2% option. Volini stays as the weaker option in the same family.",
        "images": [
         "photos/p15/gel-voltaren-30g-1.jpg"
        ],
        "image": "photos/p15/gel-voltaren-30g-1.jpg",
-       "why": "Twice the diclofenac of Volini's gel, 2% against 1.16%.",
        "bar": "2026-12-30",
        "distinct": "2.32% diclofenac diethylamine, equal to 2% diclofenac sodium"
       }
@@ -318,7 +276,6 @@
     {
      "slug": "rubs",
      "name": "Rubs",
-     "gate": "A rub whose label names every active it carries, so you know what is going on your skin.",
      "picks": [
       {
        "brand": "Moov",
@@ -351,9 +308,6 @@
         }
        ],
        "proof": "Counterirritant rub for backs and muscles, 3 x 50 g tubes, Rs 512 the pack, 4.5 from 5,078 on the Flipkart listing that carries the price. Read 28 Dec 2026.",
-       "what": "A counterirritant rub, not an anti-inflammatory: oil of wintergreen, which is methyl salicylate, mint extract, eucalyptus oil and turpentine oil at 11% w/w, with no diclofenac in it at all. What it does is the counterirritant job, working on the nerve endings in the skin over the muscle, cooling and then warming them, which is why a stiff back loosens within minutes.",
-       "does": "For the ordinary stiff back after a day of lifting, or a bruise coming out, that is enough, and it is what most people actually need. It is not doing anything to a joint underneath: nothing is reduced, nothing is repaired, the pain signal is just quieter while you move.",
-       "beat": "Its place is the muscle. A joint that is hot and swollen needs the gels branch, which carries diclofenac at 2% and at 1.16%; this has none. The price is Rs 512 for three 50 g tubes, Rs 3.41 a gram of rub. What the label does not print is a percentage for anything except the turpentine, so what you are getting per gram of the actives is not stated. The limit worth saying plainly: if the pain has lasted weeks, or runs down an arm or a leg, or comes with numbness, this is not the thing to buy, and a doctor is.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is the Flipkart listing's, 5,076 at 4.5. The composition is as listed by the pharmacy that sells it, oil of wintergreen, mint extract, eucalyptus oil and turpentine oil at 11% w/w, and the pack does not print a percentage for the rest. Volini's percentages are read off the pack label as sold in India: diclofenac sodium 1.16% w/w, methyl salicylate 10% w/w, menthol 5% w/w, linseed oil 3% w/w.",
@@ -361,7 +315,6 @@
         "photos/p14/gel-moov-3x50g-1.jpg"
        ],
        "image": "photos/p14/gel-moov-3x50g-1.jpg",
-       "why": "Warms and settles an ordinary stiff back. Nothing for a hot, swollen joint.",
        "distinct": "present, % not printed"
       }
      ]
@@ -369,7 +322,6 @@
     {
      "slug": "sprays",
      "name": "Sprays",
-     "gate": "Reaches where a hand cannot, with the active named on the label.",
      "picks": [
       {
        "brand": "Volini",
@@ -398,13 +350,9 @@
         }
        ],
        "proof": "4.4 with 5,083 ratings on the Flipkart listing that carries the price, Rs 395 for two 60 g cans. Read 29 Dec 2026. The listing labels this pack \"120 g Bottle\"; it is the same two 60 g cans the card names, read 29 Dec 2026.",
-       "what": "A spray rather than a rub, in two 60 g cans: diclofenac diethylamine with methyl salicylate at 10% w/w, menthol at 5% w/w and virgin linseed oil at 3% w/w, which is the same set of actives as the gel in a form you can aim. The can sprays at any angle, upside down included, which is the one thing it does that a tube cannot.",
-       "does": "For a shoulder you cannot reach, a calf, or a back you cannot twist to rub, it puts an anti-inflammatory on the spot without help and without touching the skin. The trade is dose: a spray lays down less per application than a measured rub, so a broad lower back takes more of it and the can empties faster.",
-       "beat": "The cautions matter more than the convenience. It is flammable, it does not go on broken skin, and heat must not go on top of it: no hot water bottle and no heating pad over the sprayed area, because the methyl salicylate is already warming the skin and stacking heat on that is how people burn themselves. It is not for under-12s without a doctor. Its weakness: for a large area, or for anyone who can reach the spot, the gel is cheaper per gram and puts down more per application.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The composition is read off the pack label as sold in India: diclofenac diethylamine, methyl salicylate 10% w/w, menthol 5% w/w, virgin linseed oil 3% w/w. The price, rating and count are the Flipkart listing's - Rs 395 for two 60 g cans, 4.4 from 5,083 - re-read on the rendered product page today with this pack's product id pinned; the page also shows Rs 375 with a bank offer, so the figure here is the plain price. The heat caution is on the label and repeated by the pharmacy that sells it.",
-       "why": "Reaches a shoulder you cannot twist to rub, and puts the gel on without touching the skin.",
        "distinct": "Topical spray"
       }
      ]
@@ -412,7 +360,6 @@
     {
      "slug": "heat-and-cold-packs",
      "name": "Heat and cold packs",
-     "gate": "Steady heat that needs no boiling water, with a thermostat and a cover against the skin.",
      "picks": [
       {
        "brand": "CRETO",
@@ -441,13 +388,9 @@
         }
        ],
        "proof": "4.3 with 39,735 ratings on the Flipkart listing that carries the price, Rs 216. Read 29 Dec 2026.",
-       "what": "A gel-filled electric pad sold as a hot water bag replacement: it heats from the mains, the gel holds the warmth, and one litre of it gives steady dry heat over a back or a shoulder. The listing says it cuts off automatically; that claim is the maker's and I could not verify it against a spec sheet.",
-       "does": "It stays warm far longer than a bottle filled from a kettle, and there is no boiling water to carry, which is the part that burns people. The published case series on body heating devices counted 1,343 burn patients from hot water bottles, hot wheat bags and heating pads, mostly on the legs and feet, so the whole point of a pad like this is that it removes the kettle from the routine rather than the heat.",
-       "beat": "Treat the cut-off as unproven: never sleep on it, never use it over an area you cannot feel, and keep the cover between it and bare skin. That is the weakness, and it is the one that matters, because a heat pad used past the point of comfort is how the burns in that case series happened. It also needs a socket while it heats, so it is not the thing for a hotel or a sofa away from a plug, and for cold therapy after an injury a gel pack kept in the freezer is the right tool instead.",
        "checked": "2026-12-29",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating and price are the Flipkart listing's, 4.3 from 39,735 at Rs 216, re-read on the rendered search page today. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices. On the modern shape: CRETO also sells a cordless rechargeable version of this pad at Rs 225, and it has 18 ratings, while a second cordless model has 13. The cordless idea is the better one - you are not tethered to a socket - but with eighteen owners behind it there is nothing to judge, so the corded pad with 39,735 owners carries the card and the beat says the cord is the trade.",
-       "why": "Stays warm far longer than a hot-water bottle, with no boiling water to carry.",
        "distinct": "Mains, with cord"
       }
      ]
@@ -455,7 +398,6 @@
     {
      "slug": "supports",
      "name": "Supports",
-     "gate": "A support sized in centimetres with the indications it is made for printed, not five letters and a promise.",
      "picks": [
       {
        "brand": "Bauerfeind",
@@ -493,12 +435,8 @@
         }
        ],
        "proof": "Rs 14,800 on maxwellcart.com, the store of Maxwell India, a distributor of medical devices, read 30 Dec 2026 - the same price in every size and in stock in sizes 1 to 3. The indications, the seven-band size chart in centimetres and the friction-pad mechanism are read on the maker's own site, bauerfeind.ie/products/lumbotrain-back-support, on the same day, where the maker states its indications and warns that between two sizes the smaller one is right because the support has to sit snug. The same size 3 is listed on Amazon.in at Rs 36,835 to Rs 44,391, an import price rather than the Indian one, so the card uses the distributor's figure.",
-       "what": "A knitted compression support for the lower back with a viscoelastic pad over the spine, built in seven size bands measured in centimetres rather than five letters.",
-       "does": "It is for the weeks when a lower back hurts to move and the muscles around it have stopped doing their share. The knit compresses, the pad presses on the spine, and the maker's stated mechanism is that the two together relieve pain during movement and sharpen proprioception so the muscles switch back on. It is worn during activity rather than instead of it, which is the difference between this and a stiff belt that does the work for you.",
-       "beat": "Against the Tynor A05 that was here, and against the mass market generally. Tynor's belt is an elastic panel with flexible splints, five waist sizes, Rs 1,057, and its job is to hold the back still. This is the object a physiotherapist names when the problem is a back that hurts while you move: seven size bands in centimetres, an indications list that says which conditions it is made for, and a stated mechanism instead of the word support. It costs about fourteen times as much, and the price is not the reason it is here - the reason is that it is built for movement and prescribes itself by measurement. What it does not do: it is not for a leg that is numb or weak, which is a doctor's question, and the same is true of any belt. Limits worth knowing: sizes 4 to 7 were out of stock in India on the day of the read, and the evidence here is the maker's printed sizing, indications and construction plus the fact that clinics prescribe it - not a trial I have read.",
        "checked": "2026-12-30",
        "evidenceNote": "The maker's own document, not a retailer's copy of it: indications, the centimetre size chart and the friction-pad mechanism are read on Bauerfeind's own site, bauerfeind.ie/products/lumbotrain-back-support, 30 Dec 2026, and the Indian price is the distributor Maxwell India's own page, same day. No buyer count is published on the Indian page, and the Amazon.in listings for the same size carry an import price, which is why the card does not use them.",
-       "why": "Seven size bands in centimetres, with the indications it is made for printed by the maker.",
        "bar": "2026-12-30",
        "distinct": "Seven sizes by waist, 70-80 to 130-145 cm, friction pad over the spine"
       }
@@ -516,7 +454,6 @@
     {
      "slug": "bp-monitors",
      "name": "BP monitors",
-     "gate": "A cuff that fits an adult arm, a validated model, and memory for two people.",
      "picks": [
       {
        "brand": "Omron",
@@ -545,12 +482,8 @@
         }
        ],
        "proof": "Rs 1,670 and 4.3 with 67,625 ratings on the Flipkart listing that carries the price, read 28 Dec 2026 and not re-openable today; HEM-7124 confirmed on omronhealthcare-ap.com, read 29 Dec 2026, where the maker prints a Rs 2,166 recommended retail price and 4.9 from 323 reviews of its own. The card carries the larger marketplace count and records the maker's smaller, higher-scoring one beside it, because the two are different groups of buyers.",
-       "what": "Omron's standard upper-arm monitor, model HEM-7124, sold with the cuff in the box. It measures on the upper arm, which is the site clinical practice uses, rather than at the wrist.",
-       "does": "It is the one most people should buy. IntelliSense inflates only to the pressure the reading needs instead of squeezing to a fixed high point, so it is easier to sit through, and a hypertension indicator flags a reading in the high range instead of leaving you to interpret the numbers. There is nothing to configure: one button, one reading.",
-       "beat": "It wins on the two things that decide whether a home monitor is any use - a big review base behind its accuracy, 67,625 ratings at 4.3, and the lowest price of the three here at Rs 1,670 against a Rs 2,166 maker list. Where it loses is memory: it holds the reading on screen but not a history, so if you need a month of readings to show a doctor, the Bluetooth model is the one above. Cost to own is close to nothing: four AA cells about once a year, no strips, no filters, and the cuff is the only part that wears. Suits one person taking a reading a few times a week; a household tracking two people, or anyone whose doctor wants a log, should take the 7140T1.",
        "checked": "2026-12-29",
        "ratingsNote": "4.3 from 67,625 on Flipkart, the platform the link goes to; the maker's own site shows 4.9 from 323 reviews of its own",
-       "why": "Inflates only as far as the reading needs, so it is easier to sit through.",
        "bar": "2026-12-30",
        "distinct": "Upper arm, automatic"
       },
@@ -581,12 +514,8 @@
         }
        ],
        "proof": "4.3 with 50,650 ratings on the Flipkart listing that carries the price, Rs 1,898; HEM-7120 confirmed on omronhealthcare-ap.com at a Rs 2,334 list price. Read 28 Dec 2026.",
-       "what": "The next step up Omron's standard line, model HEM-7120, with the same upper-arm measurement and the same one-button operation.",
-       "does": "It adds the checks that stop a wrong reading before you believe it. A cuff wrapping guide tells you when the cuff is sitting badly, body movement detection warns that you moved, and an irregular heartbeat indicator flags an uneven rhythm. For a first-time user, or a parent who will not read an instruction book, that is worth more than any extra feature.",
-       "beat": "It wins on guidance: the cuff guide and movement detection catch the two mistakes that produce a wrong number at home. Where it loses is price against the 7124, roughly Rs 230 more for those guides and no more accuracy, and it still keeps no history. Cost to own is the same as the 7124 - batteries once a year, nothing consumable. Suits a first-time user or an older parent; if you already know how to sit and wrap a cuff, the 7124 does the same job for less.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Tells you when the cuff sits badly or you moved, so you can trust the number.",
        "bar": "2026-12-30",
        "distinct": "Upper arm, automatic"
       },
@@ -617,12 +546,8 @@
         }
        ],
        "proof": "4.3 with 7,158 ratings on the Flipkart listing that carries the price, Rs 1,869; HEM-7140T1 confirmed on omronhealthcare-ap.com. Read 28 Dec 2026.",
-       "what": "The same upper-arm measurement with Bluetooth, model HEM-7140T1, so every reading goes into Omron's app instead of onto a scrap of paper.",
-       "does": "It keeps the history. Readings sync to the phone, which means a month of morning and evening numbers you can hand a doctor, and two people can be tracked separately. It also carries the cuff wrapping guide and the hypertension indicator.",
-       "beat": "It wins on the one thing the cheaper two cannot do: a record. Where it loses is price and simplicity - it is the most expensive of the three and it depends on an app that has to keep working, so a phone-averse user gets nothing from it. Cost to own is the same batteries plus a phone that stays paired; nothing expires. Suits anyone whose doctor asked for a log, or a household where two people both need tracking; a single occasional reading is better served by the 7124.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Keeps a month of readings on your phone, two people tracked separately.",
        "bar": "2026-12-30",
        "distinct": "Upper arm, automatic"
       }
@@ -631,7 +556,6 @@
     {
      "slug": "glucometers",
      "name": "Glucometers",
-     "gate": "A meter whose strips are in date and easy to keep buying, with the strip code printed.",
      "picks": [
       {
        "brand": "Dr. Morepen",
@@ -660,12 +584,8 @@
         }
        ],
        "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 779 for the kit with 50 strips. Read 28 Dec 2026.",
-       "what": "A blood glucose meter sold as a starter kit: the BG-03 meter, 50 strips, a lancing device and lancets. It reads a finger-prick drop and gives a number in seconds.",
-       "does": "It is the cheap, reliable way to know what a meal did to your sugar. It needs a small drop rather than a smeared one, it codes itself so there is no matching step to get wrong, and it keeps the last readings so you can see a pattern rather than a single number.",
-       "beat": "It wins on the thing that decides what a glucometer costs you: the strips. The meter is the cheap part of every glucometer, and this kit lands with 50 strips included at Rs 779, where the OneTouch kit starts with 10. Where it loses is the record: no Bluetooth and a small memory, so a doctor who wants a download will not get one. Cost to own is strips and lancets, not the meter - at two tests a day that is about 700 strips a year, so price the strips for your area before you settle on a platform, because they are the recurring bill. Suits one person testing at home a few times a week; anyone whose doctor asked for a log should pay for a Bluetooth meter instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Needs a small drop and codes itself, so there is no matching step to get wrong.",
        "distinct": "Meter, 50 strips, lancing device"
       }
      ]
@@ -673,7 +593,6 @@
     {
      "slug": "thermometers",
      "name": "Thermometers",
-     "gate": "An accuracy figure in the mode you will use, and a reading in seconds rather than a contact guess.",
      "picks": [
       {
        "brand": "Dr Trust",
@@ -702,12 +621,8 @@
         }
        ],
        "proof": "4.2 with 48,707 ratings on the Flipkart listing that carries the price, Rs 300. Read 28 Dec 2026.",
-       "what": "A digital stick thermometer with a flexible, waterproof tip, model DT-025, for under the tongue or under the arm.",
-       "does": "It reads in seconds and beeps when the number has settled, which is the whole job. The flexible tip is the part that matters with a child who will not hold still, and being waterproof means it can be washed rather than wiped.",
-       "beat": "It is the only thermometer in the branch with both a real review base and a score over 4.2 - 48,707 ratings at 4.2 - and the Omron alternative sits at 4.1 with 10,946. Where it loses is speed and memory against an ear or forehead thermometer: this is a contact reading that takes longer, and it keeps only the last one. Cost to own is one button cell every year or two, and nothing else. Suits a household that wants one cheap, accurate reading; a parent taking temperatures on a sleeping child should look at an ear thermometer instead.",
        "checked": "2026-12-28",
        "ratingsNote": "on Flipkart",
-       "why": "Reads in seconds and beeps when settled. A flexible tip for a child who will not sit still.",
        "distinct": "DT-025 (604)"
       }
      ]
@@ -715,7 +630,6 @@
     {
      "slug": "pulse-oximeters",
      "name": "Pulse oximeters",
-     "gate": "Prints what it measures and how accurate it is, on a screen you can read in the dark.",
      "picks": [
       {
        "brand": "Contec",
@@ -753,12 +667,8 @@
         }
        ],
        "proof": "Rs 859 on Contec's own Indian store, read 29 Dec 2026, with the full accuracy specification printed on the same record: ±2 per cent SpO2 from 70 to 100 per cent, ±4 per cent below 70 and under low perfusion, and pulse rate ±2 bpm or ±2 per cent across 30 to 250 bpm. That printed specification is why it leads: none of the Dr Trust cards in this branch prints an accuracy figure at all.",
-       "what": "A fingertip oximeter that prints its accuracy the way a measuring instrument should, and shows the pulse waveform beside the number so a reading that is not settled can be seen rather than trusted.",
-       "does": "The number on an oximeter is only worth what its accuracy figure says. This one prints ±2 per cent in the useful band and, unusually, also prints the worse figure below 70 per cent and under low perfusion, which is where a cheap oximeter quietly stops being a measurement.",
-       "beat": "Where it loses: it is a fingertip device, so it is a spot check and not a monitor, and there is no clinical validation study behind the figures, only the maker's specification. The Dr Trust 201 and 202 cost more and may print their own accuracy; until that is read, this is the only card in the branch whose claim can be checked.",
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "why": "Prints its accuracy, including the worse figure for cold hands.",
        "distinct": "±2 per cent from 70 to 100 per cent saturation, printed by Contec"
       },
       {
@@ -796,33 +706,10 @@
         }
        ],
        "proof": "4.4 from 11,254 ratings at Rs 1,699 on Flipkart on 29 Dec 2026, pid POXF2BHUCP3BXH7S; the photograph is Dr Trust's own frame of the same device, which the maker lists at Rs 1,699, and its record prints the IP22 splash resistance, the audio-visual alarm, the respiratory rate and the six-month warranty.",
-       "what": "The Professional 202: the same fingertip reading with respiratory rate on the screen and an alarm that sounds when a reading leaves its band.",
-       "does": "Respiratory rate is the addition that earns it: breaths per minute is the number a doctor asks for first in a fever, and it is what a home oximeter usually cannot give. The audio-visual alarm is what you want on a night when someone is ill and everyone else is asleep, and the IP22 rating means a splash will not end it. It costs Rs 100 more than the Signature.",
-       "beat": "The sample behind it is 11,254 ratings against the Signature's 20,214, so at almost the same price the better-proven device is the one above. It is also the dearest card here, and like both others it prints no accuracy band.",
        "checked": "2026-12-29",
-       "why": "Adds breathing rate, which a home oximeter usually cannot give you.",
        "distinct": "SpO2, pulse rate, respiratory rate and perfusion index"
       }
-     ],
-     "more": [
-      {
-       "name": "Dr Trust Pulse Oximeter 217, Rs 937",
-       "why": "prints no accuracy figure on its own product record, so it cannot be judged on the branch's deciding fact; a Contec at Rs 859 prints ±2 per cent in the same band"
-      },
-      {
-       "name": "Contec CMS50-Pro, Rs 859",
-       "why": "same maker, same price and the same printed accuracy as the D1, but its own record marks the perfusion index and the battery indication as optional, so the base unit's specification is less certain than the D1's, which prints every figure without qualification"
-      },
-      {
-       "name": "Contec CMS50Q1 pediatric, Rs 938",
-       "why": "built for children, so it does not answer an adult spot check; its accuracy figures are the same ±2 per cent band"
-      },
-      {
-       "name": "BPL Smart Oxy",
-       "why": "no accuracy figure is printed on the listings or the specification sheet found for it, so it cannot be judged on this branch's deciding fact"
-      }
-     ],
-     "fieldNote": "Seven candidates were opened for this branch: Contec's CMS50D1, CMS50-Pro and CMS50Q1 on the maker's Indian store, BPL's Smart Oxy, and Dr Trust's 217, 201 and 202. Only Contec prints an accuracy figure, and only Contec's store sells direct to a buyer in India."
+     ]
     }
    ],
    "blurb": "The numbers you can take at home: blood pressure, blood sugar, temperature, oxygen and breathing rate."
@@ -836,7 +723,6 @@
     {
      "slug": "the-cup",
      "name": "The cup",
-     "gate": "A cup with its silicone grade and its capacity printed by the maker, in stock, sold by the maker.",
      "picks": [
       {
        "name": "Sirona reusable menstrual cup",
@@ -848,7 +734,6 @@
        "images": [
         "photos/p19/periods-sirona-cup-1.jpg"
        ],
-       "why": "Silicone grade and capacity both printed: 15, 25 and 30 ml by size.",
        "proof": "The maker's own store, read 30 Dec 2026, prints 100% medical-grade silicone, up to 8 hours of wear, a 10-year life and three sizes at one price, Rs 345.51, all in stock. The maker's own size chart prints what the product page does not: Small about 15 ml, Medium about 25 ml, Large about 30 ml, with what each usually suits. Capacity is the fact that decides whether a cup works for a heavy day, and this is the one cup in the field that prints it per size on the maker's page rather than in a marketplace title. Boondh, the Indian social-enterprise cup, was the other candidate and is Rs 500, but its store showed every colour out of stock the same day. What is deliberately not used: the marketplace listing for this cup carries 'US FDA Registered' and 'Gynaecologist & Clinically-Approved' badges. No register entry was checked for either, so neither is claimed here - the card rests on the material grade and the capacity, which the maker prints and a buyer can compare. This is general product information, not medical advice; a cup is not right for everyone and a doctor is the person to ask about fit or pain.",
        "checked": "2026-12-30",
        "specs": [
@@ -881,29 +766,20 @@
     {
      "slug": "cramps-and-heat",
      "name": "Cramps and heat",
-     "gate": "A heat source that prints the temperature it holds and the time it switches itself off.",
      "picks": [],
-     "state": "unread",
-     "emptyHead": "Not checked yet",
-     "empty": "Sustained heat at a steady temperature is what helps cramps, so the product that belongs here is a heat pad that prints the temperature it holds and the time it switches itself off. What is sold instead is a Rs 1,299 belt claiming 'FDA Registered', 'ISO Certified' and 'Gynaecologist Approved' with no register entry behind any of the three - that is exactly the kind of product this category exists to keep off the shelf. Nothing has been read at a maker yet."
+     "state": "unread"
     },
     {
      "slug": "overnight-protection",
      "name": "Overnight protection",
-     "gate": "A product that prints its absorbency in millilitres and the hours it is rated for.",
      "picks": [],
-     "state": "unread",
-     "emptyHead": "Not checked yet",
-     "empty": "The honest answer overnight is absorbency that matches the flow plus a backup layer, not a longer daytime product. What would open this branch: a maker printing absorbency in millilitres and the hours the product is rated for. Nothing has been read yet."
+     "state": "unread"
     },
     {
      "slug": "period-underwear",
      "name": "Period underwear",
-     "gate": "A maker printing the layers, the millilitres absorbed and the fibre content.",
      "picks": [],
-     "state": "unread",
-     "emptyHead": "Not checked yet",
-     "empty": "Period underwear is the product most often sold on adjectives and least often on numbers. What would open this branch: a maker printing the layers, the millilitres it absorbs and the fibre content. Nothing has been read yet."
+     "state": "unread"
     }
    ]
   }
