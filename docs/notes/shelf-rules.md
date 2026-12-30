@@ -595,3 +595,14 @@ The browser refuses amazon.in outright - "temporarily unavailable in Instinct wh
 - **Do not treat an Amazon count without a score as a rating.** It is half a fact and it does not clear anything.
 
 Flipkart reading recipe, working: navigate in the cloud browser, then evaluate `document.body.innerText`, search for "Ratings and reviews", and take the score and the count that follows. The text fetch of a Flipkart page returns no rating at all, so the browser is the only route there.
+
+## A flag has a deadline (30 Dec 2026)
+
+A card held back because the marketplace listing does not print the card's model name is in limbo, and limbo is not allowed to be permanent.
+
+- **Every flagged card carries its flag date and a pull date two days later**, in its rating line.
+- **Within those two days, confirm the SKU**: the maker's page usually prints the exact model or variant name, and matching that against the listing settles it without a judgement call.
+- **If the maker's page prints no model name either, the two cannot be matched** - that is a pull with the reason stated, not a flag held open.
+- **At the deadline with no confirmation, the card comes down.** A card that might be about a different product is not a recommendation.
+
+Open flags at 30 Dec 2026, both pull-by 1 Jan 2027: SleepyCat's GOLS latex topper (Flipkart 2.8 from 6 on a listing that does not name GOLS) and The Sleep Company's Smart Ortho cervical pillow (Flipkart 3.7 from 64 on a SmartGrid listing that does not print the model).
