@@ -1735,3 +1735,11 @@ The laptops branches carried no gate at all, which means nothing in them could b
 "Chip and memory printed, battery hours and weight printed, and a screen figure in nits and pixels."
 
 **Apple MacBook Air 13in, M5, 16 GB / 512 GB, Rs 1,36,990 on Flipkart** against a list price of Rs 1,49,900. Apple prints the M5's 10-core CPU and GPU, 16 GB unified at 153 GB/s, 18 hours of video on a 53.8 Wh battery, a 13.6-inch 2560 x 1664 screen at 500 nits and 1.23 kg. The Flipkart listing carries no rating yet - the 2026 model is new - so the card says that rather than borrowing the M4's crowd.
+
+## Laptops: the other three branches get their gates, 30 Dec 2026
+
+The branch had no gate anywhere, so the three remaining branches are now judgeable from the reads already in their notes:
+
+- **Gaming**: "Chip and GPU printed with the graphics power in watts, the screen's refresh rate, and the price." The Lenovo LOQ on a 13th-gen i5 HX reads 4.4 from 3,024, ASUS TUF A15 4.4 from 1,203 and HP Victus 4.2 from 1,347; none of the three listings prints the graphics power in watts, which is the number that separates a 4050 at 60 W from the same chip at 140 W. Lenovo's PSREF sheet does print it, so the card waits on a listing that does too.
+- **Business**: "Chip, memory, battery hours and weight printed, with a warranty and an on-site service term."
+- **Refurbished**: "The grade named, the battery's health stated, and a warranty written on the listing itself."

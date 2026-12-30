@@ -396,7 +396,7 @@
     {
      "slug": "laptops-gaming",
      "name": "Gaming",
-     "gate": "",
+     "gate": "Chip and GPU printed with the graphics power in watts, the screen's refresh rate, and the price.",
      "emptyHead": "Waiting on a clean frame of the Lenovo LOQ",
      "empty": "The Lenovo LOQ on a 13th-gen i5 HX is rated 4.4 from 3,024 ratings, the ASUS TUF A15 4.4 from 1,203, and the HP Victus 4.2 from 1,347. The LOQ is the one worth a card; it is waiting on a clean frame and a same-day price.",
      "state": "working"
@@ -404,7 +404,7 @@
     {
      "slug": "business",
      "name": "Business",
-     "gate": "",
+     "gate": "Chip, memory, battery hours and weight printed, with a warranty and an on-site service term.",
      "empty": "What sells as a business laptop is a consumer machine - the Galaxy Book4 at 4.4 from 6,382 - while the actual ThinkPad E14 in the branch is 4.0 from 139 ratings. There is nothing here with both the build and the record.",
      "emptyHead": "No product clears the bar",
      "state": "read"
@@ -412,7 +412,7 @@
     {
      "slug": "laptops-refurbished",
      "name": "Refurbished",
-     "gate": "",
+     "gate": "The grade named, the battery's health stated, and a warranty written on the listing itself.",
      "empty": "Refurbished laptops come back as the same consumer models at a discount plus a MediaTek-based machine at 4.4 from 2,361; refurbished stock and warranty vary by seller, so there is no single model to stand behind.",
      "emptyHead": "No product clears the bar",
      "state": "read"
