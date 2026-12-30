@@ -70,7 +70,56 @@
      "slug": "recliner",
      "name": "Recliner",
      "gate": "The upholstery weight, the mechanism named, and a warranty that names the frame and the mechanism.",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "SleepyCat",
+       "name": "Seika manual recliner, leatherette, 50,000 rub count",
+       "price": 20899,
+       "store": "SleepyCat",
+       "url": "https://sleepycat.in/products/seika-recliner",
+       "image": "photos/p20/sofa-sleepycat-seika-recliner-2.jpg",
+       "images": [
+        "photos/p20/sofa-sleepycat-seika-recliner-2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Mechanism",
+         "v": "Branded manual R1, no power"
+        },
+        {
+         "k": "Upholstery",
+         "v": "540 GSM leatherette, 50,000 rub count"
+        },
+        {
+         "k": "Cushioning",
+         "v": "32D edge-support foam, 75 mm pocket springs, 25 mm 32D hard and 25 mm 32D soft"
+        },
+        {
+         "k": "Frame",
+         "v": "Ply and solid wood, rated to 125 kg"
+        },
+        {
+         "k": "Size",
+         "v": "40.2 x 38.9 x 29.9 inches"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months, structure and mechanism"
+        },
+        {
+         "k": "Colours",
+         "v": "Pebble Grey, Jade Green, Mocha Brown, Hazelnut Tan"
+        }
+       ],
+       "proof": "Read on SleepyCat's own store on 30 Dec 2026: Rs 20,899 for every colour, all four in stock, a branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, cushioning of 32D edge-support foam over 75 mm pocket springs and 25 mm each of 32D hard and 32D soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, and a 12-month warranty that covers the structure and the mechanism. The page prints no buyer rating or count.",
+       "what": "A compact manual recliner that names its mechanism, its rub count and what its frame holds.",
+       "does": "It prints the three things that decide whether a recliner lasts - the mechanism's make, the upholstery's rub count and the frame's load rating - and it reclines without power, so there is nothing to fail in a socket.",
+       "beat": "The recliner branch had no card: what stood here was chosen for foam density and a warranty, with no mechanism named at all. Above it sits Stressless, the Norwegian recliner sold in India through dealers - Simply Sofas in Bangalore, Kochi, Chennai and Coimbatore - with no published Indian price, so it cannot be carded at a number a reader can check. The Seika is the one that prints the part that fails.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Maker's own store, product page read 30 Dec 2026.",
+       "why": "It prints the part that fails: a branded R1 mechanism, 50,000 rub count and a 125 kg frame."
+      }
+     ],
      "more": [
       {
        "name": "Wooden Street Blacksburg Luxe electric recliner (Rs 84,999)",
@@ -81,10 +130,7 @@
        "why": "Half leather, motorised, 2.20 m wide, 144.2 kg, twelve-month warranty. No upholstery weight and a warranty that does not name the mechanism."
       }
      ],
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Rs 1,10,999 for 480 GSM microfibre, which is not leather, with no mechanism maker named beyond a cycle count. What would open this is a recliner with a named leather or a fabric rub count and a mechanism rating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "desc": "The test is the upholstery weight, the mechanism by name and a warranty split by part, because the frame and mechanism outlive the fabric on a recliner.",
-     "state": "read"
+     "desc": "The test is the upholstery weight, the mechanism by name and a warranty split by part, because the frame and mechanism outlive the fabric on a recliner."
     },
     {
      "slug": "modular",

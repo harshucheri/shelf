@@ -1449,3 +1449,12 @@ Seventeen branches carried an older note written when the branch was empty; a ca
 **coffee-and-side-tables / coffee-and-side-tables-metal** - The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.
 
 **coffee-and-side-tables / nest-of-tables** - Nesting table sets are 4.2 from 777 ratings and 4.2 from 473.
+
+### Rule for every sweep from here: archive a branch note before replacing it
+
+A sweep that writes a new branch note must first copy the old one out, even when the branch is dormant behind a card. Seventeen dormant notes were replaced on 30 Dec; all are preserved in this file, and one of them - the SleepyCat Seika recliner with its R1 mechanism, 50,000 rub count and 12-month warranty - turned out to be the only furniture candidate in the block that printed the part that fails. That was found by reading, not by process, and reading does not scale. Archive first, then write.
+
+### Furniture, half two, first card: the SleepyCat Seika recliner (30 Dec)
+
+**SleepyCat Seika manual recliner, Rs 20,899, all four colours in stock on the maker's own store.** Verified fresh rather than taken from the old note: branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, 32D edge-support foam over 75 mm pocket springs with 25 mm each of 32D hard and soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, 12-month warranty covering structure and mechanism.
+Stressless is the better recliner and sells in India through dealers (Simply Sofas in Bangalore, Kochi, Chennai and Coimbatore) with no published Indian price, so it is named on the card rather than carded - the same shape as the watches.
