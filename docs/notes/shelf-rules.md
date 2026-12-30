@@ -573,3 +573,15 @@ The re-read batches by category, so the cost is the fetching. What each route ac
 - **Marketplace listing pages** (Amazon.in, Flipkart, BigBasket, Zepto): the text fetch returns the price and, on BigBasket and Zepto, the rating and count. Flipkart's fetch has so far come back without the rating text even where the page carries one, and Amazon's is hit and miss, so a rating that must be verified is read in the browser when the fetch is silent.
 - **Shopify maker stores** (oracura.in, himalayawellness.in, hyggelife.in, rforrabbit.com, mothercare.in): the fetch returns "Pricing & Reviews", the price and the variants, and no rating at all - even where a reviews widget is on the page. A silent fetch here is not evidence of no rating; the page has to be opened.
 - **So the rule for the batch**: fetch every URL in the category in one pass, take the ratings the fetch gives, and put only the still-silent ones through the browser in a second pass. Record which platform needed the browser, because the same platform will need it every time.
+
+## Which rating governs (30 Dec 2026)
+
+A maker's own store rating is a self-selected sample: the people who bought direct from the brand, the most loyal slice of its customers. A marketplace aggregate is a broader crowd, including people who bought on price and people who returned it. So:
+
+- **The governing rating is the marketplace aggregate**, and it is the number the 4.0 floor is judged against. Where the link goes to the maker's own store, the marketplace figure still governs if one exists.
+- **The maker's own figure is shown labelled and never governs** - "SleepyCat's own store shows 4.75 from 1,827" is context, not a pass.
+- **Where no marketplace aggregate exists**, the card says so and the maker's figure carries the weight, with that stated in the same line.
+
+Worked on the two SleepyCat cards: the pillow now carries 4.3 from 3,220 on Flipkart as its rating, with the direct-store 4.75 from 1,827 labelled as secondary; the Hybrid Latex carries 4.2 from 6,181 on Flipkart against 4.77 from 3,076 direct. Omron the other way: 4.3 from 67,625 on Flipkart governs, and the maker's 4.9 from 323 does not.
+
+**The typo check that found the one real error**: the same count printed twice with two different scores means one of the two is wrong. Wakefit's 4.3 against 4.4 on 8,173 was that, and the card now shows the lower pending a browser read.
