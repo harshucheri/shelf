@@ -839,8 +839,8 @@
   {
    "slug": "watches",
    "name": "Watches",
-   "gate": "A watch is judged by its movement, its case and what the maker prints about both, because those decide how it keeps time and how it survives a wrist.",
-   "blurb": "A watch splits by kind before it splits by price: a mechanical dress watch, a dive watch, a daily quartz and a smartwatch are four different questions.",
+   "gate": "The deciding facts are the movement, the case and the finishing - what the watch is, not what it costs. A mechanical watch earns its card by being the best made, and a smartwatch by being the best at what a smartwatch does.",
+   "blurb": "One question, answered on merit: the best mechanical watch sold here, with the best quartz and the two smartwatches beside it as different instruments.",
    "branches": [
     {
      "slug": "mechanical-dress",
