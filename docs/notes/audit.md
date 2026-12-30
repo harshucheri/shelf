@@ -1757,3 +1757,19 @@ Gate: "Screen and brightness printed, battery days at typical use, a water ratin
 **Carded in its place: CeraVe SA Smoothing Cleanser, 236 ml, Rs 1,169 on Nykaa, 4.4 from 2,978 ratings.** The maker publishes the full ingredient list: salicylic acid and gluconolactone, ceramides NP, AP and EOP, niacinamide, hydrolysed hyaluronic acid, mild surfactants (cocamidopropyl hydroxysultaine, sodium lauroyl sarcosinate) and no fragrance. Face and body, non-comedogenic, allergy tested. It costs more per wash than the bottle it replaced and earns the place on what is in it, not on price.
 
 **Left alone: body-lotion.** That branch is with the separate deep-research task and nothing there was touched, including the NIVEA Body Milk at Rs 359 that prompted the bar.
+
+## Re-audit against the new bar: body-and-bath / body lotion, 30 Dec 2026
+
+The deep-research task reported and the branch is carded again, in four parts. Branch gates, all new or rewritten: "A cream that prints its ceramides and its petrolatum, no parfum, and a per-100 g price you can keep paying." For very dry skin: a ceramide with cholesterol or a named anti-itch agent, no parfum, a per-100 ml price. For rough and bumpy skin: the keratolytic printed with its strength, urea or salicylic or lactic acid, no parfum. For the scented one: the fragrance named and placed in the list, and the price buying more than the scent.
+
+**Pulled: NIVEA Body Milk, 400 ml, Rs 359.** Its printed list carries mineral oil second, denatured alcohol fifth and perfume tenth, with five fragrance allergens, and the hyaluronic acid it advertises is the twenty-fifth of twenty-five ingredients. It fails the branch gate on both counts - no barrier lipid, parfum present - and the pull is the gate, not the price: at Rs 90 per 100 ml it was the cheapest card on the shelf.
+
+**Carded: CeraVe Moisturising Cream, 454 g, Rs 1,784 on Nykaa, 4.5 from 12,116 ratings.** Ceramides NP, AP and EOP with cholesterol and phytosphingosine, petrolatum as the occlusive, 24 ingredients, no parfum, Rs 393 per 100 g. Cetaphil's cream costs Rs 401 per 100 g and carries no ceramide or cholesterol at all.
+
+**Carded: Cetaphil Moisturising Cream, 453 g, Rs 1,819 on Nykaa, 4.5 from 1,75,707 ratings.** Petrolatum and glycerin, no ceramide: the larger buyer record and the cheaper route to an occlusive, kept as the second card.
+
+**Three branches opened.** Very dry and itchy: Bioderma Atoderm Intensive Baume, 200 ml, Rs 1,609, and Aveeno Dermexa, 200 ml, Rs 1,674. Rough and bumpy: CeraVe SA Smoothing Cream, 177 ml, Rs 1,079, with the Be Bodywise 10% Urea moved down from the plain branch as the value position. Scented: L'Occitane Amande Sublime Smoothing Milk Concentrate, 200 ml, Rs 5,600, carded as a scent and not a treatment, with nine fragrance components and no barrier lipid.
+
+**The CeraVe trap.** CeraVe's own India cream page and its UK SA page both print the ingredient block of the AM Facial Moisturising Lotion SPF 50. No maker page was cited for composition; the list came from two independent pack transcriptions that agree item for item (1mg and INCIDecoder).
+
+**La Roche-Posay Lipikar AP+M is uncardable in India** on the same rule as the Farpoint 40: Flipkart shows Notify Me and Nykaa does not carry it, so there is no price to read.

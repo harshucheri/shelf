@@ -2512,16 +2512,268 @@
     {
      "slug": "body-lotion",
      "name": "Body lotion",
-     "gate": "A moisturiser that keeps shins and arms from flaking through a Delhi winter, in a size you use.",
+     "gate": "A cream that prints its ceramides and its petrolatum, no parfum, and a per-100 g price you can keep paying.",
+     "desc": "A cream or lotion for dry skin that carries barrier lipids and no fragrance, at a price a daily user can keep paying.",
      "picks": [
       {
+       "brand": "CeraVe",
+       "name": "Moisturising Cream, 454 g",
+       "price": 1784,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 12116,
+       "url": "https://www.nykaa.com/cerave-moisturizing-cream-for-dry-to-very-dry-skin-with-ceramides-hyaluronic-acid/p/14509764",
+       "image": "photos/p14/bodylotion-cerave-cream.jpg",
+       "images": [
+        "photos/p14/bodylotion-cerave-cream.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "454 g tub"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "Rs 393"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramide NP, AP and EOP with cholesterol and phytosphingosine"
+        },
+        {
+         "k": "Occlusive",
+         "v": "Petrolatum"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None: no parfum, no essential oil, no alcohol"
+        },
+        {
+         "k": "Ingredients",
+         "v": "24 in the printed list"
+        }
+       ],
+       "proof": "Rs 1,784 for the 454 g tub on Nykaa, read 30 Dec 2026 with 454 g selected (MRP Rs 2,099); the 340 g is Rs 1,529. 4.5 from 12,116 ratings and 894 reviews on the same listing, which pools its 340 g and 454 g sizes. INCI from two independent transcriptions of the pack that agree item for item (1mg and INCIDecoder): 24 ingredients. CeraVe's own site prints a different block, the AM SPF 50 lotion's, on both its India cream page and its UK SA page, so the pack list is the source.",
+       "what": "A rich, unscented cream for dry to very dry skin, face and body, built on three ceramides, cholesterol and petrolatum in a 454 g tub.",
+       "does": "It puts back the lipids dry skin is short of rather than only sealing water in: ceramides NP, AP and EOP with cholesterol and phytosphingosine, petrolatum as the occlusive, glycerin and sodium hyaluronate holding water. Twenty-four ingredients, none of them fragrance.",
+       "beat": "Cetaphil's cream costs Rs 401 per 100 g and carries no ceramide or cholesterol at all, only petrolatum and glycerin; Bioderma's Atoderm costs Rs 805 per 100 ml. This is the only cream in the set that carries the full ceramide-and-cholesterol pair at a price a daily full-body user can keep.",
+       "why": "Ceramides, cholesterol and petrolatum in one unscented cream, at Rs 393 per 100 g.",
+       "ratingsNote": "on Nykaa, pooled across the 340 g and 454 g sizes",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Cetaphil",
+       "name": "Moisturising Cream, 453 g",
+       "price": 1819,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 175707,
+       "url": "https://www.nykaa.com/cetaphil-moisturising-cream/p/392484",
+       "image": "photos/p14/bodylotion-cetaphil-cream.jpg",
+       "images": [
+        "photos/p14/bodylotion-cetaphil-cream.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "453 g tub"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "Rs 401"
+        },
+        {
+         "k": "Base",
+         "v": "Petrolatum 3rd, glycerin 2nd, dimethicone"
+        },
+        {
+         "k": "Added",
+         "v": "Panthenol, niacinamide, sunflower seed oil, sweet almond oil"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None: no parfum, no essential oil"
+        },
+        {
+         "k": "Ingredients",
+         "v": "25 in the printed list"
+        }
+       ],
+       "proof": "Rs 1,819 for the 453 g tub on Nykaa, read 30 Dec 2026 with 453 g selected (MRP Rs 1,999); the 100 g is Rs 719 and the 250 g sits between. 4.5 from 175,707 ratings and 7,973 reviews on the same listing, which pools all three sizes - the largest buyer record in this branch and not this size's own count. INCI read from cetaphil.in: 25 ingredients.",
+       "what": "A thick unscented cream of petrolatum, glycerin and dimethicone with panthenol, niacinamide and two seed oils, in a 453 g tub.",
+       "does": "It seals water in and holds it there: petrolatum third, glycerin second, dimethicone smoothing the finish, with panthenol and niacinamide for comfort. Twenty-six ingredients and no fragrance, which is the whole of what most dry skin needs.",
+       "beat": "It loses to the CeraVe above on the one thing that decides a barrier cream, since it carries no ceramide and no cholesterol, and it is eight rupees dearer per 100 g. It wins on the sample: 175,707 ratings against 12,116, and it is the cream to take if petrolatum alone has always been enough.",
+       "why": "The unscented workhorse: petrolatum, glycerin and panthenol, and the largest buyer record here.",
+       "ratingsNote": "on Nykaa, pooled across the 100 g, 250 g and 453 g sizes",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "slug": "body-lotion-very-dry",
+     "name": "Body lotion for very dry, itchy skin",
+     "gate": "A cream that prints a ceramide with cholesterol or a named anti-itch agent, no parfum, price per 100 ml.",
+     "desc": "For shins and arms that flake and itch through a Delhi winter, and for skin that has had eczema flares.",
+     "picks": [
+      {
+       "brand": "Bioderma",
+       "name": "Atoderm Intensive Baume, 200 ml",
+       "price": 1609,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 12204,
+       "url": "https://www.nykaa.com/bioderma-atoderm-intensive-baume/p/68494",
+       "image": "photos/p14/bodylotion-bioderma-atoderm.jpg",
+       "images": [
+        "photos/p14/bodylotion-bioderma-atoderm.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "200 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 805"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramides NP, AP and EOP with cholesterol and phytosphingosine"
+        },
+        {
+         "k": "Anti-itch",
+         "v": "Palmitamide MEA (PEA)"
+        },
+        {
+         "k": "Base",
+         "v": "Glycerin 2nd, mineral oil 3rd"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        }
+       ],
+       "proof": "Rs 1,609 for the 200 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,849). 4.5 from 12,204 ratings and 1,067 reviews on that listing. INCI read in full from bioderma-india.in, 36 ingredients; the maker's own clinical line is 76% with no flare-ups for six months in 130 patients aged six months to 15 years, twice daily.",
+       "what": "An unscented balm for very dry to atopic-prone skin, with three ceramides and cholesterol for the barrier and PEA for the itch.",
+       "does": "It does two jobs at once: rebuilds the lipid barrier with the ceramide-and-cholesterol set, and quiets the itch with palmitamide MEA, which is the ingredient most lotions for dry skin do not carry at all. Mineral oil sits third as the occlusive and glycerin second as the humectant.",
+       "beat": "Aveeno's Dermexa below is the shorter formula and the cheaper-looking tube, but it carries one ceramide and no cholesterol and costs more per millilitre, Rs 837 against Rs 805. This is the one for skin that scratches at night rather than skin that is merely tight.",
+       "why": "Ceramides plus PEA for the itch, unscented: the one for skin that scratches at night.",
+       "ratingsNote": "on Nykaa",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Aveeno",
+       "name": "Dermexa Daily Emollient Cream, 200 ml",
+       "price": 1674,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 857,
+       "url": "https://www.nykaa.com/aveeno-dermexa-emollient-cream/p/272885",
+       "image": "photos/p14/bodylotion-aveeno-dermexa.jpg",
+       "images": [
+        "photos/p14/bodylotion-aveeno-dermexa.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "200 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 837"
+        },
+        {
+         "k": "Active",
+         "v": "Colloidal oatmeal: kernel flour, oil and extract"
+        },
+        {
+         "k": "Barrier lipid",
+         "v": "Ceramide NP, with petrolatum"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Ingredients",
+         "v": "18 in the printed list, the shortest here"
+        }
+       ],
+       "proof": "Rs 1,674 for the 200 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,800). 4.5 from 857 ratings and 165 reviews on that listing - a thin sample, and the only one in this branch. INCI read off the back of the 200 ml tube itself: 18 ingredients.",
+       "what": "An unscented cream for very dry, atopic-prone skin, built on colloidal oatmeal and one ceramide in a 19-ingredient formula.",
+       "does": "Oat does what a lipid cannot: the avenanthramides in colloidal oatmeal calm the inflammation and the histamine release behind the itch, while petrolatum and ceramide NP seal and patch the barrier. Eighteen ingredients is the shortest list of any cream here.",
+       "beat": "It loses to Bioderma on the barrier - one ceramide, no cholesterol - and costs more per millilitre, so it is not the first pick for very dry skin. It stays because oat is a different mechanism and the formula is the least likely of the set to react on skin that has already flared.",
+       "why": "Colloidal oatmeal and one ceramide in 19 ingredients, unscented, for flaky atopic skin.",
+       "ratingsNote": "on Nykaa, a thin sample",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "slug": "body-lotion-rough-bumpy",
+     "name": "Body lotion for rough and bumpy skin",
+     "gate": "A cream that prints its keratolytic and its strength, urea or salicylic or lactic acid, with no parfum.",
+     "desc": "For the hard bumps on the back of the arms and the fronts of the thighs, and for shins that stay scaly however much cream goes on.",
+     "picks": [
+      {
+       "brand": "CeraVe",
+       "name": "SA Smoothing Cream, 177 ml",
+       "price": 1079,
+       "store": "Nykaa",
+       "rating": 4.5,
+       "ratings": 167,
+       "url": "https://www.nykaa.com/cerave-sa-smoothing-cream-for-exfoliating-rough-bumpy-skin-with-salicylic-acid/p/24746983",
+       "image": "photos/p14/bodylotion-cerave-sa.jpg",
+       "images": [
+        "photos/p14/bodylotion-cerave-sa.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "177 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 610"
+        },
+        {
+         "k": "Actives",
+         "v": "Urea 10% (second in the list), salicylic acid, capryloyl salicylic acid, lactic acid"
+        },
+        {
+         "k": "Barrier lipids",
+         "v": "Ceramides NP, AP and EOP with cholesterol"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Note",
+         "v": "An imported SKU, not in CeraVe India's own range"
+        }
+       ],
+       "proof": "Rs 1,079 for the 177 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,199). 4.5 from 167 ratings and 32 reviews on that listing: a thin sample, stated on the card because it is the whole sample the product has here. INCI from the UK pack via INCIDecoder, 32 ingredients; the maker's UK page states 10% urea.",
+       "what": "An unscented cream that exfoliates and repairs at once: 10% urea with salicylic and lactic acids, three ceramides and cholesterol in a 177 ml tube.",
+       "does": "Urea at 10% both holds water and breaks down the hard keratin that makes a bump feel like a bump, and the salicylic and lactic acids loosen the plugs on the arms and thighs. The three ceramides and cholesterol are there so the exfoliation does not leave the barrier worse than it started.",
+       "beat": "Be Bodywise below does the urea for a third of the price but publishes no ingredient list to check, and carries no acid and no ceramide that can be read. This is the only carded product in the branch that exfoliates and repairs from one printed list; its weakness is that it is an imported 177 ml tube with 167 ratings behind it.",
+       "why": "10% urea and salicylic acid with ceramides: the one that smooths bumpy arms.",
+       "ratingsNote": "on Nykaa, a thin sample",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
+      },
+      {
        "brand": "Be Bodywise",
-       "name": "10% Urea Body Lotion, 200 ml",
-       "price": 359,
-       "store": "Flipkart",
+       "name": "10% Urea Body Lotion, 300 ml",
+       "price": 549,
+       "store": "Nykaa",
        "rating": 4.4,
-       "ratings": 6318,
-       "url": "https://www.flipkart.com/bodywise-10-urea-body-lotion-48-hour-dry-skin-relief-very-flaky/p/itm38483416e694e?pid=BWSH4EAXN89YXZXG",
+       "ratings": 6876,
+       "url": "https://www.nykaa.com/be-bodywise-10percent-urea-body-lotion-with-ceramide-for-very-dry-flaky-skin/p/19640320",
        "image": "photos/p14/bodylotion-bodywise-urea-1.jpg",
        "images": [
         "photos/p14/bodylotion-bodywise-urea-1.jpg"
@@ -2529,7 +2781,7 @@
        "specs": [
         {
          "k": "Pack",
-         "v": "300 ml"
+         "v": "300 ml bottle"
         },
         {
          "k": "Per 100 ml",
@@ -2537,60 +2789,76 @@
         },
         {
          "k": "Active",
-         "v": "10% urea"
+         "v": "10% urea, claimed on the label and the listing title"
         },
         {
-         "k": "Claim",
-         "v": "48-hour hydration"
+         "k": "Added",
+         "v": "Ceramide and shea, mango and kokum butters, per the brand's copy"
+        },
+        {
+         "k": "Composition",
+         "v": "No ingredient list published in text, only label images"
         }
        ],
-       "proof": "4.4 from 6,318 ratings on the 200 ml pid of the Flipkart listing, which carries the Rs 359 price. The same listing sells 100 ml, 300 ml at Rs 549 and 400 ml; the card used to pair the 300 ml price with this pid. Read 28 Dec 2026.",
-       "what": "A 200 ml bottle built around 10% urea, which is a humectant that also softens the thickened outer layer of skin. It is the lotion for shins, elbows and forearms that go scaly in a Delhi winter rather than for a whole body every day.",
-       "does": "Urea at 10% is the one ingredient in this branch that does something a plain emollient cannot: it holds water and breaks down the hard keratin that makes flaky skin flake. The percentage is printed on the label, so the claim is checkable, and 4.4 across 6,318 ratings is a smaller base than the Nivea below but a base on an active ingredient rather than on a scent.",
-       "beat": "It wins on the active, not the price: 10% urea printed on the front, where the Nivea below carries hyaluron and almond oil and no urea at all, so this is the card to take if the skin is actually rough rather than merely dry. Where it loses is cost: Rs 183 per 100 ml against Rs 90 for the Nivea, about double, so a full-body daily user pays twice as much a year without any change of habit. The 48-hour claim is a lab figure, not a day in an Indian winter. Suits very dry or flaky skin, keratosis on the arms, and anyone whose heels and shins crack by January.",
-       "checked": "2026-12-28",
-       "ratingsNote": "on Flipkart",
-       "why": "Holds water in and softens the hard patches on shins and elbows. Takes a fortnight.",
+       "proof": "Rs 549 for the 300 ml on Nykaa, read 30 Dec 2026. 4.4 from 6,876 ratings and 839 reviews there; the brand's own store shows 4.7 from 1,112 reviews at Rs 499, which is a self-selected sample and does not govern. The 10% urea is printed on the label; the full INCI is not published anywhere in text, so the composition cannot be checked the way the others are.",
+       "what": "A 300 ml lotion built on 10% urea with shea, mango and kokum butters, for very dry and flaky skin.",
+       "does": "Urea at 10% is the right strength for flaky shins and hard bumps, and it costs Rs 183 per 100 ml, which makes it the cheapest way to find out whether urea works on his skin before spending on the CeraVe SA.",
+       "beat": "It is here as the value option and not as the pick: the urea percentage is printed, but the brand publishes no ingredient list, so what sits beside the urea cannot be judged, and it carries no acid to go at the bumps. At a third of the CeraVe SA's price that is a fair trade for someone trying urea for the first time.",
+       "why": "10% urea for Rs 183 per 100 ml: the cheap way to try urea on flaky shins.",
+       "ratingsNote": "on Nykaa; the brand's own store shows 4.7 from 1,112 and does not govern",
+       "checked": "2026-12-30",
        "bar": "2026-12-30"
-      },
+      }
+     ]
+    },
+    {
+     "slug": "body-lotion-scented",
+     "name": "Body cream bought for the scent",
+     "gate": "A cream whose fragrance is named and placed in the list, and whose price buys more than the scent.",
+     "desc": "Where the reason to buy is how it smells, and the question is whether the formula underneath earns the price.",
+     "picks": [
       {
+       "brand": "L'Occitane",
+       "name": "Almond Smoothing Milk Concentrate, 200 ml",
+       "price": 5600,
+       "store": "L'Occitane",
+       "rating": 4.7,
+       "ratings": 234,
+       "url": "https://in.loccitane.com/products/smoothing-milk-concentrate-200ml",
+       "image": "photos/p14/bodylotion-loccitane-almond.jpg",
        "images": [
-        "photos/p2/bodylotion-nivea-bodymilk-1.jpg"
+        "photos/p14/bodylotion-loccitane-almond.jpg"
        ],
        "specs": [
         {
-         "k": "Size",
-         "v": "400 ml pump bottle"
+         "k": "Pack",
+         "v": "200 ml jar"
         },
         {
          "k": "Per 100 ml",
-         "v": "Rs 90"
+         "v": "Rs 2,800"
         },
         {
-         "k": "Stated",
-         "v": "Pure hyaluron, almond oil"
+         "k": "Fragrance",
+         "v": "Parfum 32nd, then bergamot peel oil, coumarin, limonene, linalool, linalyl acetate, pinene, tetramethyl acetyloctahydronaphthalenes, vanillin"
         },
         {
-         "k": "Skin",
-         "v": "Dry to very dry, per the label"
+         "k": "No",
+         "v": "No ceramide, no urea, no petrolatum, no niacinamide"
+        },
+        {
+         "k": "Ingredients",
+         "v": "40 in the printed list"
         }
        ],
-       "brand": "NIVEA",
-       "name": "Body Milk nourishing body lotion, 400 ml",
-       "price": 359,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 277031,
-       "url": "https://www.flipkart.com/nivea-body-milk-moisturizer-lotion-deep-moisture-serum-almond-oil-vitamin-e/p/itm3308a667d97d5?pid=MSCET7YRBGWGYYB2",
-       "image": "photos/p2/bodylotion-nivea-bodymilk-1.jpg",
-       "proof": "4.4 from 2,77,031 ratings on the Flipkart listing itself, Rs 359 for the 400 ml pump against a Rs 599 MRP, about Rs 90 per 100 ml. Read 29 Dec 2026.",
-       "what": "A 400 ml pump bottle of everyday body lotion, the plain moisturiser half of this branch: hyaluron and almond oil, no urea, no acid, nothing that treats anything.",
-       "does": "It is the cheapest way to keep a whole body moisturised: Rs 90 per 100 ml against Rs 183 for the urea lotion above, so at any given daily amount it costs about half as much to run. It also has the buyer record nothing else here has, 4.4 from 2,77,031 ratings, which is the number that makes a body lotion safe to buy blind, and the pump is easier to use one-handed after a shower than a flip-cap bottle.",
-       "beat": "Where it loses is that it does not treat anything. Urea at 10 per cent in the card above softens the hard keratin that makes shins and heels flake; hyaluron holds water in skin that is otherwise intact, which is a different job. If your skin is rough rather than dry, this is the wrong bottle and no amount of it will fix a cracked heel. It is also fragranced, which matters if you are layering it under a prescription cream or have had a reaction to a scented lotion before. Know the arithmetic before you compare the two prices: 400 ml at ten millilitres a day is forty days, so a year is nine bottles, not one.",
-       "checked": "2026-12-29",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "What is in it, from the maker's own pack shot and the Flipkart listing: 400 ml pump bottle, pure hyaluron and almond oil named on the label, dry to very dry skin on the label, and the listing's variant selector confirms 400 ml at Rs 90 per 100 ml, Rs 359 against an MRP of Rs 599. The brand is NIVEA, sold here through Flipkart. On independent evidence: no lab test of this lotion that I could find, so the card rests on the label and on the listing's buyer record, 4.4 from 2,77,031 ratings. The photograph is the maker's own pack shot from nivea.in, front of the bottle on white. Conclusion: it earns the second card in this branch as the cheap everyday moisturiser with the largest buyer base, and it is not good for rough or cracked skin, for anyone avoiding fragrance, or for anyone who wants one bottle to last a season.",
-       "why": "Sinks in fast, smells mild, and one bottle covers a whole body for weeks."
+       "proof": "Rs 5,600 for the 200 ml on L'Occitane's own India store, read 30 Dec 2026, the same price on Nykaa. 4.7 from 234 ratings there; MakeupAlley's independent record is 4.0 from 83 reviews. INCI read in full from in.loccitane.com: 40 ingredients, with parfum at 32 and eight named fragrance components after it.",
+       "what": "A scented almond body cream, 200 ml, sold as firming and smoothing, in a jar that costs Rs 2,800 per 100 ml.",
+       "does": "It moisturises with glycerin fourth and sweet almond oil eighth, and it smells like almond marzipan because of a fragrance built from nine named components plus bergamot peel oil. It is pleasant to use, which is the point of it.",
+       "beat": "It does not beat anything on formula: no ceramide, no cholesterol, no urea, no petrolatum, and a fragrance load that the patch-test data names as the commonest cosmetic allergen family. Against the CeraVe cream it costs seven times as much per 100 ml for less barrier repair. Buy it if the scent is what he wants, not as a treatment for dry skin.",
+       "why": "A scent, not a treatment: nine fragrance components, no barrier lipid, Rs 2,800 per 100 ml.",
+       "ratingsNote": "on L'Occitane's own store; MakeupAlley 4.0 from 83",
+       "checked": "2026-12-30",
+       "bar": "2026-12-30"
       }
      ]
     },
