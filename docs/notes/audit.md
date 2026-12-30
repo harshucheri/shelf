@@ -1593,3 +1593,13 @@ Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton
 **Herman Miller Aeron, Indian specs page.** Seat height 366-490 mm across sizes, with full dimension tables per size, and a 12-year warranty the maker states elsewhere. No Indian price is published on the page, and a card cannot be priced, so it cannot be carded yet.
 
 **The gate question this raises.** None of the three chairs read prints a gas-lift class. That is the same shape as the home-gym density gate: a gate whose one component nobody publishes. The branch stays empty for now and the choice is with main - move the gate onto a printed fact (seat height range, back height, mechanism type, warranty) or keep it and keep the branch empty.
+
+## Office-chair gate, as approved by main on 30 Dec 2026
+
+The long form, kept here because the branch line truncates at two lines:
+
+"Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds."
+
+Main's addition, applied to every chair card: where a chair prints no load rating and no warranty, the card names which of the two is missing, because a missing warranty is a two-year risk on the mechanism and a missing load rating is not knowing what the chair holds.
+
+**First card under it: Featherlite Astro medium-back, Rs 9,459.** Prints the seat range (435-535 mm), back height (520 mm), the geometry and a single-lock synchro; prints no warranty term and no load rating, and the card names both gaps individually. Featherlite sells direct, so there is no marketplace aggregate and the card says that rather than borrowing a figure.

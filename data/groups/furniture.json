@@ -510,8 +510,57 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
-     "picks": [],
+     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
+     "picks": [
+      {
+       "brand": "Featherlite",
+       "name": "Astro medium-back chair",
+       "price": 9459,
+       "store": "Featherlite",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: Featherlite sells this through its own store, so the card carries no buyer score rather than a borrowed one.",
+       "url": "https://featherlitestore.com/products/featherlite-astro-medium-back-mesh-chair-with-padded-lumbar-support-cushion-seatblack",
+       "image": "photos/p23/chair-featherlite-astro-1.jpg",
+       "images": [
+        "photos/p23/chair-featherlite-astro-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seat height",
+         "v": "435 to 535 mm, a 100 mm range, printed by Featherlite"
+        },
+        {
+         "k": "Back height",
+         "v": "520 mm from the seat, with a 500 mm maximum back width"
+        },
+        {
+         "k": "Mechanism",
+         "v": "single-lock synchro with a pneumatic gas lift; the class of the lift is not printed"
+        },
+        {
+         "k": "Geometry",
+         "v": "seat depth 420 mm, arm-to-arm 430 mm, overall 950 to 1050 mm high"
+        },
+        {
+         "k": "Build",
+         "v": "mesh back with a padded, knob-adjustable lumbar support; height-adjustable armrests; cushion seat"
+        },
+        {
+         "k": "What the maker does not print",
+         "v": "no warranty term and no maximum load rating - both gaps are named on the face rather than summed up as withheld details"
+        }
+       ],
+       "proof": "Rs 9,459 on Featherlite's own store, read 30 Dec 2026. The dimensions are Featherlite's own from its product page, read the same day: seat height 435-535 mm, backrest 520 mm from the seat, seat depth 420 mm, arm-to-arm 430 mm, overall height 950-1050 mm, a single-lock synchro mechanism on a pneumatic gas lift.",
+       "what": "A mesh-back work chair with a printed 100 mm seat range and a named synchro mechanism, at a price that is not a lifetime purchase.",
+       "does": "It adjusts 100 mm in seat height and 90 mm at the armrests, and the back flexes with a lumbar pad you can move up and down. It arrives knocked down and you assemble it, which is how Featherlite sells direct. What it does not give you is a warranty term or a load rating: Featherlite prints neither, and those are two different risks - no warranty is a two-year exposure on the mechanism, no load rating is not knowing what the chair holds.",
+       "beat": "It is carded on what a maker prints, which in this branch is rare: the seat range, the back height and the mechanism type, all stated, and the two gaps named individually instead of glossed. The chair a furniture person would name first is the Aeron, and its card is not here for one reason - Herman Miller publishes no Indian price, though it prints every dimension and a 12-year warranty. What this is not: an Aeron, and not a chair with a warranty behind it.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (featherlitefurniture.com) read 30 Dec 2026 for the seat range, back height, geometry and mechanism; price read on Featherlite's own store the same day. No marketplace listing carries this chair, so there is no buyer aggregate and the card says so. The warranty and load gaps were checked on both Featherlite pages and are absent from both.",
+       "why": "A printed 100 mm seat range, a 520 mm back and a named synchro mechanism.",
+       "bar": "2026-12-30"
+      }
+     ],
      "more": [
       {
        "name": "Green Soul Zodiac Pro, Rs 15,990",
@@ -537,15 +586,12 @@
        "name": "Wakefit Gravita high back",
        "why": "the listing title names a Class 4 gas lift but the product page would not serve, so no seat height, back height or warranty term could be read."
       }
-     ],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. A Class 4 gas lift and a five-year warranty, with the mechanism and the mesh unnamed. What would open this is a chair a person who sits all day would name - Herman Miller, Steelcase, Featherlite - with the mechanism and the mesh's wear printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     ]
     },
     {
      "slug": "executive",
      "name": "Executive",
-     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
+     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
      "empty": "Read on 30 Dec 2026. Height and four tilt locks, with no mechanism maker and no leather grade. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
      "emptyHead": "No product clears the bar",
      "picks": [],
@@ -564,7 +610,7 @@
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
-     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
+     "gate": "Seat range, back height and mechanism type printed; load and warranty where stated, gaps named on the card.",
      "emptyHead": "No product clears the bar",
      "empty": "Read on 30 Dec 2026. A 180-degree recline and a gas lift class, with the foam density and mechanism unnamed. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
      "picks": [],
