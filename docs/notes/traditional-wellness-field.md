@@ -23,3 +23,9 @@ Nothing read yet for hing, jaggery, millets and flours, copper and brass, campho
 **What is still missing for a card, and why it matters.** Pack size is known (1 kg). Price at a named seller: not yet. Shelf life and storage: not yet, from any source. Without the keeping time the branch cannot say whether a pack is a fresh batter or a heat-treated one, which is the deciding fact.
 
 **Fresh batter as a retail category in Delhi - not established.** The search for a same-day batter shop or grinder returned only quick-commerce listings of packaged batter. That is not proof none exists, but it means the fresh route has no named, checkable seller yet. If it stays that way, the branch's honest content is the packaged comparison plus a line saying a neighbourhood grinder's same-day batter is the better object and why, rather than pretending to card one.
+
+## Next routes (30 Dec, left for the next run)
+
+1. **Back-of-pack images for the batter.** The keeping time is a legal requirement on the pack, so a listing's product photographs usually include the back: Blinkit, Zepto and BigBasket all publish them. Reading the back gets the best-before or "use within X days", the storage condition (keep refrigerated against keep frozen) and the full ingredient list in one pass. That settles fresh-versus-heat-treated without the marketing copy.
+2. **A price at a named seller** for the same pack size, from the seller's own product page rather than a search result.
+3. If neither exists, the branch says so and the fresh-batter line carries the reader.
