@@ -5582,3 +5582,18 @@ Main's instruction after the two pulls: an empty branch is a to-do, not a state 
 **A fact about a maker, recorded as main asked:** SleepyCat prints no model or variant name anywhere on its product pages - its latex topper page is headed "Natural Latex Mattress Topper" and sells by size and thickness only. That makes every SleepyCat product unmatchable against a marketplace listing that is titled by anything other than the product family, which is why its topper could not be confirmed and why its Flipkart listings will keep failing the same test.
 
 **Also fixed today:** the SleepyCat Original Ortho mattress card read 12,339 ratings; the listing reads 12,341 today, so the card now says 12,341. The Wakefit EcoLatex (4.3 from 8,175) and Elevate (4.4 from 5,709) cards were re-read and are correct.
+
+## Candidate for the cervical-contour branch, for main's review (31 Dec 2026)
+
+Main's framing correction taken: the branch is cervical contour pillows, not latex contour pillows, and it was narrowed to latex only because the last occupant happened to be latex. A memory-foam or gel pillow is not disqualified by not being latex; it is disqualified by not being the best option in the branch on what is inside it.
+
+**The candidate: MY ARMOR Cool Gel Memory Foam Cervical Pillow, model MA222-CO, Rs 679 on Flipkart.** Read on the listing today, 31 Dec 2026:
+
+- **Count: 4.1 from 3,983 ratings**, and the page and the tile agree on both figures, so there is no population question on this one.
+- **Price: Rs 679 against an MRP of Rs 999.**
+- **Parts it prints:** padding is memory foam with a cool-gel layer (the model name is "Cool Gel Memory Foam"), the cover is zippered and washable with the foam itself not washable, one pillow, universal size, neck and shoulder support. Model number MA222-CO, part number on the listing, so the listing is matchable to the maker.
+- **What it does not print:** no foam density, no certification, no cover composition. "Premium Memory Foam" is the listing's word and is not a spec.
+
+**The honest case for it**: it is the only cervical pillow in the aisle with a count of this size whose page and tile agree and whose parts are printed at all. The case against: a latex contour pillow is the better material - breathable, resilient, no off-gassing - and the branch's last occupant was latex. Nothing readable in the Indian market ties latex to a crowd, which is why the branch is empty.
+
+**Also read and rejected today:** FOVERA's cervical pillow shows 4 from 1,086 on the tile while the page threw a 4.4 from 8 in the same read, which is exactly the count disagreement the new rule covers, so it carries neither until resolved. Kartona's memory foam pillow is 4.1 from 3,357 but its own spec table lists the type as "Foot Support", so the listing does not describe the product the branch is about.

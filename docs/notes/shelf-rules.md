@@ -657,3 +657,20 @@ Harsh's words tonight, and they override the earlier bar: "every product on shel
 **The test before anything ships:** would he trust it if he opened the page? That question catches a rating with no reviews behind it, a figure read off listing text rather than a rendered page, and a photo that contradicts the spec. All three happened tonight.
 
 **In force now:** a full re-audit of every card at source, removals allowed and additions not, until he lifts the freeze.
+
+## A page and a listing that disagree on a count: neither figure goes on the card (31 Dec 2026)
+
+The Coirfit Biolife 7-Zone latex mattress printed 4.1 from 11 on its product page and 4.1 from 259 on the tile for the same product, in the same session. That is not a rounding difference and it is not a stale cache; it is two populations, and a card that picks one of them is claiming a crowd it cannot see.
+
+- **When the page and the listing disagree on the count for the same product, the card carries neither figure until the disagreement is resolved.**
+- **It never goes up on the higher of the two.** The larger number is the one that flatters the product and the one most likely to be a pooled or borrowed figure.
+- **Resolving it means finding which population the page is counting** - a single variant, the whole family of sizes, or a rating count versus a review count - and saying so on the card, as the cards for the iO9 and the Minimalist shampoos do.
+- **If it cannot be resolved, the card carries no count** and says what the page does, never what the market does.
+
+## Makers that print no model or variant name are unmatchable by construction (31 Dec 2026)
+
+A card has to be followable to a purchase: the maker's page has to print the model or variant, and the listing that carries the count has to print the same name. A maker that prints no model name anywhere cannot pass that test for any of its products, so the branch search should skip it rather than rediscovering it one product at a time.
+
+Known so far, kept as a standing list:
+
+- **SleepyCat.** Its product pages are headed by product family only ("Natural Latex Mattress Topper") and sell by size and thickness. Its Flipkart listings are titled by the family too, so nothing ties a listing to a variant. Read 31 Dec 2026.
