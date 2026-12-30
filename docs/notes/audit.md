@@ -1567,3 +1567,11 @@ Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton
 **Gates written after three reads.** Maker specification page, marketplace listing read live in the browser, and SoundGuys' measurement page - in that order, for each product. No card rests on a retailer's copy of a specification.
 
 **What stays absent.** Bose is not carded: its India listings carry no marketplace aggregate on the listings read, and the branch note already says what would open it. Samsung HW-Q600A stays absent in soundbars for the same reason.
+
+## Carded: electronics / audio, three more, 30 Dec 2026
+
+**JBL Flip 6 (speakers), Rs 7,999, 4.5 from 7,726.** The branch lead. JBL prints a response (63 Hz-20 kHz), a 20 W RMS figure and IP67, and its one-star share is 5.4 per cent, the lowest of any audio product read. Price and rating read live on the Flipkart listing; the figure differs from the research file's capture the same day (Rs 8,549), and the live listing read is the one on the card.
+
+**Marshall Emberton II (speakers), Rs 14,999, 4.6 from 1,613.** Carded second despite the higher score: its 30-hour battery is a claim SoundGuys' own test measured short, and connection trouble repeats in its reviews. The card says both.
+
+**Sony HT-S2000 (soundbars), Rs 51,990, 4.4 from 639.** The first card in a branch that had none. Five-channel S-Master at 250 W, Atmos and DTS:X over eARC, subwoofer built in. 639 is the whole count on the listing, so the thin sample is on the face. Two price reads the same day differed by about Rs 2,600 (Rs 49,390 in the research file, Rs 51,990 on the live listing); the live listing read is the one on the card.
