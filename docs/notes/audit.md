@@ -1603,3 +1603,13 @@ The long form, kept here because the branch line truncates at two lines:
 Main's addition, applied to every chair card: where a chair prints no load rating and no warranty, the card names which of the two is missing, because a missing warranty is a two-year risk on the mechanism and a missing load rating is not knowing what the chair holds.
 
 **First card under it: Featherlite Astro medium-back, Rs 9,459.** Prints the seat range (435-535 mm), back height (520 mm), the geometry and a single-lock synchro; prints no warranty term and no load rating, and the card names both gaps individually. Featherlite sells direct, so there is no marketplace aggregate and the card says that rather than borrowing a figure.
+
+## Read but not carded: beds, three reads, 30 Dec 2026
+
+**Wakefit Taurus hydraulic storage plywood bed (wakefit.co).** Prints 18mm MR plywood with a Colombian Walnut laminate, the outside size (78 x 60 inches), a 3-year manufacturer warranty and Rs 31,731. Prints no cavity dimension and no rated lift capacity, so the storage-beds gate fails on the two facts that decide whether the storage is usable.
+
+**Wakefit Taurus queen box bed (Flipkart).** 4.5 from 12,288 ratings by verified buyers, Rs 13,609, a 1-year manufacturer warranty on the listing, dimensions 156.9 x 209.7 cm. The board is named only as "engineered wood", which is exactly what the engineered-wood gate asks for, so it does not pass either.
+
+**Wakefit's own variant ladder (same page).** The plywood frame variants print 18mm MR plywood and a 3-year warranty at Rs 16,539 non-storage and Rs 17,850 for manual box storage. So the board is printed - for a different SKU than the one carrying the 12,288 ratings. That is the Karam lesson: a family match is not the card's crowd, so nothing was carded rather than borrowing the rated listing's score for a plywood bed.
+
+**What would open both branches:** a listing that names the board on the rated SKU, or a confirmed match between the plywood SKU and a marketplace listing.
