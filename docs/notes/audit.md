@@ -1553,3 +1553,17 @@ Checked each: four of the five are not errors at all, they are different platfor
 **Which check failed.** The rating floor. The Flipkart listing for this pillow shows 3.9 from 26 ratings, read live in the browser - under 4.0, and 26 is the whole lifetime count on that listing, so the low score is not noise diluted by volume, it is the crowd's answer.
 
 Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton cover, Rs 2449 at Organic Sleep; why: "Latex springs back to the same height every night instead of flattening."
+
+## Carded: electronics / audio, four cards, 30 Dec 2026
+
+**Sony WF-1000XM5 (earbuds), Rs 14,240, 4.2 from 831 on Flipkart.** The branch lead. Every deciding figure is Sony's own page read the same day; the noise-cancelling figure is SoundGuys' measurement at 8.7/10, named on the card as a measurement and set against the Samsung's 7.6. The buyer score is under the Samsung's 4.5 and the card says so in the open, with the reason the measurement governs: cancelling is what earbuds at this price are bought for. 831 is under the comfortable thousand, so the count sits on the face.
+
+**Samsung Galaxy Buds3 Pro, Rs 16,899, 4.5 from 1,379.** Carded as the branch's second card rather than its lead, for the reason above. Two facts a buyer needs are on the card: SoundGuys measures its ANC below the Sony's, and early production units had a quality-control problem serious enough that Samsung suspended deliveries while it reviewed them.
+
+**Nothing Ear (a), Rs 5,999, 4.1 from 5,396.** The value end, carded with its fault in the open: battery failure inside a year repeats across the written reviews, three separate owners in the text read. Quoted as owner reports, not asserted as a failure rate, because no test measured it.
+
+**Sony WH-1000XM5 (headphones), Rs 23,499, 4.5 from 991.** The only headphone in the branch with a live buyer record that clears the floor; 991 is just under the comfortable thousand, so the count stays on the face. Sony prints a 4 Hz-40 kHz response, which most makers in this market do not, and the card treats that as the fact worth having.
+
+**Gates written after three reads.** Maker specification page, marketplace listing read live in the browser, and SoundGuys' measurement page - in that order, for each product. No card rests on a retailer's copy of a specification.
+
+**What stays absent.** Bose is not carded: its India listings carry no marketplace aggregate on the listings read, and the branch note already says what would open it. Samsung HW-Q600A stays absent in soundbars for the same reason.

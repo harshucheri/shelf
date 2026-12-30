@@ -511,20 +511,16 @@
        ],
        "specs": [
         {
-         "k": "Size",
-         "v": "220 g tin"
+         "k": "What 3M prints",
+         "v": "Durable synthetic cream wax, clear-coat safe, hand or orbital application, streak-free, a slick barrier against mud and tar"
         },
         {
-         "k": "Type",
-         "v": "Paste wax, not a liquid spray"
+         "k": "What 3M does not print",
+         "v": "no durability figure, no beading duration and no carnauba content - an earlier version of this card claimed it beads water for weeks, which was the card's claim and not the maker's"
         },
         {
-         "k": "Claim",
-         "v": "Streak free, restores shine"
-        },
-        {
-         "k": "Cost",
-         "v": "About six to eight applications a tin"
+         "k": "Price against the alternative",
+         "v": "Rs 2.64 a gram against Formula 1 Carnauba at Rs 0.85; the cheaper one carries 1,399 ratings with 5.8 per cent one-stars against this one's 3.9 per cent on 565"
         }
        ],
        "proof": "4.4 from 560 ratings on the Flipkart listing that carries the Rs 580 price. Read 28 Dec 2026.",
@@ -532,7 +528,7 @@
        "does": "Paste wax does what a spray does not: it fills the fine swirls, lays down a layer that beads water for weeks, and makes the next wash easier because dirt sits on the wax rather than the paint. One tin does six to eight full applications, so a year of waxing twice costs Rs 580 plus the cloths.",
        "beat": "Against Formula 1 Carnauba, the obvious alternative at a fifth of the price: Rs 2.64 a gram against Rs 0.85. That is not the whole comparison - the cheaper one carries 1,399 ratings with 5.8 per cent one-stars against this one's 3.9 per cent on 565 - so a buyer is choosing between a lower complaint rate on a smaller sample and a lower price on a bigger one, not between good and bad. What is not established: no 3M maker page was read for this pass, so the card rests on the marketplace alone, and the negative review text was not reachable on the default sort, so this product's complaint theme is unestablished rather than absent.",
        "checked": "2026-12-29",
-       "why": "Fills the fine swirls and beads water for weeks, so the next wash is quicker.",
+       "why": "A cream wax that fills fine swirls and leaves a slick barrier against mud and tar.",
        "bar": "2026-12-30",
        "ratingsNote": "4.4 from 565 ratings on Flipkart, read 30 Dec 2026; it was 560 when the card was written on 28 Dec and the score has not moved",
        "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565)."

@@ -718,33 +718,365 @@
      "slug": "earbuds",
      "name": "Earbuds",
      "gate": "Driver size, ANC depth with the state it was measured in, codec set and battery hours with ANC on.",
-     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
-     "emptyHead": "No product clears the bar",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "Sony",
+       "name": "WF-1000XM5 earbuds",
+       "price": 14240,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 831,
+       "ratingsNote": "4.2 from 831 ratings and 78 reviews on Flipkart, read 30 Dec 2026 - under the 1,000 comfortable figure, so the count stays on the face",
+       "url": "https://www.flipkart.com/sony-wf-1000xm5-best-noise-cancelling-multi-point-upto-36hrs-battery-bluetooth-headset/p/itm86886b74b3256?pid=ACCGTAGXNBYK6BRZ",
+       "image": "photos/p22/earbuds-sony-wf1000xm5-1.jpg",
+       "images": [
+        "photos/p22/earbuds-sony-wf1000xm5-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Driver",
+         "v": "8.4 mm closed dynamic, 5.9 g an earbud with the M tip"
+        },
+        {
+         "k": "Battery",
+         "v": "8 hours with noise cancelling on, 12 with it off, on Sony's own page"
+        },
+        {
+         "k": "Codecs",
+         "v": "SBC, AAC, LDAC and LC3, with multipoint and Sony's DSEE Extreme"
+        },
+        {
+         "k": "Water",
+         "v": "IPX4 equivalent, in Sony's words"
+        },
+        {
+         "k": "Measured noise cancelling",
+         "v": "SoundGuys measures ANC at 8.7/10 and battery at 8.0/10"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "11.0 per cent one-star; the complaints cluster on fit and on price rather than on failure"
+        }
+       ],
+       "proof": "Rs 14,240 on Flipkart, read 30 Dec 2026, with 4.2 from 831 ratings and 78 reviews on the same page. Every deciding figure is Sony's own, from its India specification page read the same day: 8.4 mm closed dynamic driver, 5.9 g an earbud, 8 hours with noise cancelling on and 12 with it off, SBC/AAC/LDAC/LC3, IPX4, multipoint. The noise-cancelling figure is not Sony's: SoundGuys measures it at 8.7/10.",
+       "what": "Earbuds that cancel the most noise in this branch, measured rather than claimed, with the codecs to keep a high-resolution file intact.",
+       "does": "They cut the room down to near silence on a flight, hold eight hours with the cancelling on, and switch between a laptop and a phone without being re-paired. The fit takes a few days to settle, which is the complaint that repeats in the reviews and in the independent test.",
+       "beat": "The buyer score and the measurement disagree here, and the measurement wins: Flipkart's crowd scores the Samsung Buds3 Pro higher, 4.5 against 4.2, while SoundGuys measures this one's noise cancelling at 8.7/10 against the Samsung's 7.6. Noise cancelling is the thing earbuds at this price are bought for, so the lower-rated pair is the better product at the job. What it is not: the cheapest, and not the one with the biggest buyer record - 831 ratings is a real sample but a smaller one than the Nothing's 5,396.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, battery and codecs; the ANC figure is SoundGuys' measurement, named as a measurement and not as a maker claim. Rating is Flipkart's, read live the same day.",
+       "why": "The best noise cancelling here: SoundGuys measures 8.7/10 against the Samsung's 7.6.",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Samsung",
+       "name": "Galaxy Buds3 Pro",
+       "price": 16899,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 1379,
+       "ratingsNote": "4.5 from 1,379 ratings and 132 reviews on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/samsung-galaxy-buds-3-pro-bluetooth/p/itm13f27472805c8",
+       "image": "photos/p22/earbuds-samsung-buds3pro-1.jpg",
+       "images": [
+        "photos/p22/earbuds-samsung-buds3pro-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Speaker",
+         "v": "two-way: a planar tweeter plus a woofer, independently controlled, with Samsung's first dual amplifier in earbuds"
+        },
+        {
+         "k": "Battery",
+         "v": "6 hours in the buds and 26 with the case with ANC on, on Samsung's own page"
+        },
+        {
+         "k": "Water",
+         "v": "IP57 - the only pair here rated against dust"
+        },
+        {
+         "k": "Codec",
+         "v": "24-bit/96 kHz Samsung Seamless Codec, Bluetooth 5.4"
+        },
+        {
+         "k": "Measured noise cancelling",
+         "v": "SoundGuys measures ANC at 7.6/10, below the Sony's 8.7"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "6.9 per cent one-star, with microphone and call quality the most-mentioned weakness"
+        }
+       ],
+       "proof": "Rs 16,899 on Flipkart, read 30 Dec 2026, with 4.5 from 1,379 ratings and 132 reviews. The construction and battery figures are Samsung's own from its India product page read the same day: two-way planar tweeter and woofer, dual amplifier, 6 hours with ANC on and 26 with the case, IP57, Bluetooth 5.4 and the 24-bit/96 kHz SSC codec. SoundGuys measures its noise cancelling at 7.6/10.",
+       "what": "A two-way earbud with a planar tweeter, rated against dust as well as water, and the highest buyer score in the branch.",
+       "does": "It plays louder and cleaner at the top end than a single-driver earbud, survives a dusty commute at IP57, and gives six hours with the cancelling on. Calls are its weak point - microphone quality is the complaint that repeats in the reviews.",
+       "beat": "It wins the crowd and loses the measurement: 4.5 from 1,379 buyers against the Sony's 4.2 from 831, but SoundGuys measures its noise cancelling at 7.6/10 against the Sony's 8.7. So this is the pair to take if you want the two-way driver, the dust rating and the higher score, and the Sony is the pair to take if cancelling is the job. Two facts a buyer should know: early production units had a quality-control problem serious enough that Samsung suspended deliveries while it reviewed them, and the Silver variant was out of stock on the day of the read.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (samsung.com/in) read 30 Dec 2026 for the two-way speaker, battery in both ANC states, IP57 and the codec; the ANC figure is SoundGuys' measurement, named as one. Rating is Flipkart's, read live the same day.",
+       "why": "A two-way planar tweeter, IP57, and the highest buyer score in the branch.",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Nothing",
+       "name": "Ear (a) earbuds",
+       "price": 5999,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 5396,
+       "ratingsNote": "4.1 from 5,396 ratings and 523 reviews on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth/p/itm2d49dccfaa98b",
+       "image": "photos/p22/earbuds-nothing-eara-1.jpg",
+       "images": [
+        "photos/p22/earbuds-nothing-eara-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "ANC",
+         "v": "up to 45 dB, the maker's claim, adaptive across three levels"
+        },
+        {
+         "k": "Battery",
+         "v": "5.5 hours in the buds and 24.5 with the case with ANC on; 9.5 and 42.5 with it off"
+        },
+        {
+         "k": "Codecs",
+         "v": "AAC, SBC and LDAC"
+        },
+        {
+         "k": "Water",
+         "v": "IP54 earbuds, IPX2 case"
+        },
+        {
+         "k": "Weight",
+         "v": "4.8 g an earbud, 49.2 g with the case"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "Battery failure is the repeating complaint - one owner reports a side draining from full to 5 per cent in ten minutes after three months, another calls the battery 'soo poor' after a year"
+        }
+       ],
+       "proof": "Rs 5,999 on Flipkart, read 30 Dec 2026, with 4.1 from 5,396 ratings and 523 reviews. The ANC depth, battery in both ANC states, codecs, water ratings and weight are Nothing's own from its product page, read the same day: 45 dB claimed ANC, 5.5 hours with ANC on and 24.5 with the case, AAC/SBC/LDAC, IP54 buds and IPX2 case, 4.8 g an earbud.",
+       "what": "The cheap way into LDAC and adaptive noise cancelling, with the biggest buyer record in the branch and a battery that worries its owners.",
+       "does": "It does most of what the expensive pairs do for a third of the price: three levels of cancelling, LDAC for high-resolution files, and a small case that charges in ten minutes for ten hours of listening with the cancelling off. The ChatGPT feature is reported to work only with a Nothing or CMF phone, which is worth knowing before buying it for that.",
+       "beat": "This is the value end and the card says so plainly. Against the Sony and the Samsung it gives up measured cancelling depth and build, and it keeps the codec set and most of the battery life for Rs 5,999 against Rs 14,240. The reason it is not the lead card is durability: battery failure inside a year is the complaint that repeats across the reviews, with three separate owners reporting it in the text read, and that is a worse fault than a weaker ANC curve. A buyer who wants the cheapest pair that does the job should take this one knowing the risk; a buyer who wants it to last should not.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (nothing.tech) read 30 Dec 2026 for ANC claim, battery in both states, codecs, water and weight. Rating is Flipkart's, 4.1 from 5,396, read live. The battery complaint is from the written reviews, not from a test, and the card says so by quoting owners rather than asserting a failure rate.",
+       "why": "Five thousand buyers at 4.1 for a third of the price, and a battery that fails inside a year.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "headphones",
      "name": "Headphones",
      "gate": "Driver size, battery hours with ANC on, and whether the maker prints a measured response.",
-     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
-     "emptyHead": "No product clears the bar",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "Sony",
+       "name": "WH-1000XM5 headphones",
+       "price": 23499,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 991,
+       "ratingsNote": "4.5 from 991 ratings and 50 reviews on Flipkart, read 30 Dec 2026 - just under the 1,000 comfortable figure, so the count stays on the face",
+       "url": "https://www.flipkart.com/sony-wh-1000xm5-wireless-noise-cancellation-ai-reduction-bluetooth-wired/p/itmb7d860129eb21",
+       "image": "photos/p22/headphones-sony-wh1000xm5-1.jpg",
+       "images": [
+        "photos/p22/headphones-sony-wh1000xm5-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Driver",
+         "v": "30 mm closed dynamic, carbon-fibre composite dome, neodymium magnet"
+        },
+        {
+         "k": "Weight",
+         "v": "approx. 250 g"
+        },
+        {
+         "k": "Frequency response",
+         "v": "4 Hz to 40,000 Hz (JEITA), printed by Sony - the maker does publish a response figure"
+        },
+        {
+         "k": "Battery",
+         "v": "30 hours of playback, and three minutes of charge gives three hours on a USB-PD adapter"
+        },
+        {
+         "k": "Bluetooth",
+         "v": "5.2, with multipoint across two devices and LDAC"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "6.3 per cent one-star, and call quality is the repeated criticism - one top review reads 'Excellent for music! Bad for calls'"
+        }
+       ],
+       "proof": "Rs 23,499 on Flipkart, read 30 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC.",
+       "what": "A 250-gram headphone that prints a measured-style frequency response and runs thirty hours on a charge.",
+       "does": "It plays for a long-haul flight without a cable, folds flat into a bag, and takes a three-minute charge for three more hours. Calls are the weak point: microphone quality is the criticism that repeats in the reviews, which matters if the headphones are for meetings.",
+       "beat": "It is the only headphone in this branch with a real buyer record on Flipkart, and it clears the floor at 4.5 from 991 - a count just under the comfortable thousand, which is why it is on the face. Sony prints a frequency response, 4 Hz to 40 kHz, which most makers in this market do not, and that is the fact worth having: a maker who publishes a response expects to be measured. What it is not: the cheapest, and not the best for calls.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, frequency response, battery and Bluetooth. Rating is Flipkart's, read live the same day. The call-quality criticism is from the written reviews.",
+       "why": "250 g, 30 hours a charge, and a frequency response Sony is willing to print.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "speakers",
      "name": "Speakers",
      "gate": "Driver configuration, printed power in watts and battery hours, with the maker's claim marked as a claim.",
-     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
-     "emptyHead": "No product clears the bar",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "JBL",
+       "name": "Flip 6 speaker",
+       "price": 7999,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 7726,
+       "ratingsNote": "4.5 from 7,726 ratings and 863 reviews on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/jbl-flip-6-12hr-playtime-customize-audio-app-ip67-rating-portable-30-w-bluetooth-speaker/p/itm27c3ec950e415",
+       "image": "photos/p22/speaker-jbl-flip6-1.jpg",
+       "images": [
+        "photos/p22/speaker-jbl-flip6-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Drivers",
+         "v": "a 45 x 80 mm racetrack woofer plus a separate tweeter, with two passive radiators"
+        },
+        {
+         "k": "Output",
+         "v": "20 W RMS for the woofer, on JBL's own specification sheet"
+        },
+        {
+         "k": "Response",
+         "v": "63 Hz to 20 kHz, printed by JBL"
+        },
+        {
+         "k": "Battery",
+         "v": "17.28 Wh, up to 12 hours, 2.5 hours to charge at 5V/3A"
+        },
+        {
+         "k": "Water and dust",
+         "v": "IP67"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "5.4 per cent one-star, the lowest one-star share among the audio products read; complaints are about bass-heavy tuning and pairing, not failure"
+        }
+       ],
+       "proof": "Rs 7,999 on Flipkart, read 30 Dec 2026, with 4.5 from 7,726 ratings and 863 reviews. The acoustic and battery figures are JBL's own from its specification sheet read the same day: a racetrack woofer with a separate tweeter and two passive radiators, 20 W RMS, 63 Hz-20 kHz, a 17.28 Wh battery for up to 12 hours, IP67.",
+       "what": "A two-way portable speaker with a real tweeter, a printed frequency response and the fewest one-star ratings in the branch.",
+       "does": "It plays loud enough for a room or a terrace, survives rain and dust at IP67, runs twelve hours, and pairs with a second JBL for stereo. It is not the lightest or the prettiest; what it is, is the one whose buyers complain least.",
+       "beat": "It leads on the evidence rather than on the buyer score: the Marshall scores higher, 4.6 against 4.5, but the Marshall's headline 30-hour battery is a claim SoundGuys measured short, and connection trouble repeats in its reviews. Here the claims hold - a printed response, a printed 20 W, and the lowest one-star share of any audio product read, 5.4 per cent - so the cheaper, lower-scored speaker is the better object. What it is not: a hi-fi speaker. It is a portable that survives a bag.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's specification sheet (jbl.com) read 30 Dec 2026 for drivers, output, response, battery and IP rating. Price and rating read live on the Flipkart listing the same day.",
+       "why": "IP67, 20 W of real output, and the fewest one-star ratings in the branch.",
+       "bar": "2026-12-30"
+      },
+      {
+       "brand": "Marshall",
+       "name": "Emberton II speaker",
+       "price": 14999,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 1613,
+       "ratingsNote": "4.6 from 1,613 ratings on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/marshall-emberton-ii-portable-30-hour-playtime-360degree-sound-waterproof-20-w-bluetooth-speaker/p/itm06302ab2f194c",
+       "image": "photos/p22/speaker-marshall-emberton2-1.jpg",
+       "images": [
+        "photos/p22/speaker-marshall-emberton2-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Drivers",
+         "v": "two 2-inch 10 W full-range drivers plus two passive radiators, two 10 W class-D amplifiers"
+        },
+        {
+         "k": "Response",
+         "v": "60 Hz to 20 kHz, printed by Marshall"
+        },
+        {
+         "k": "Battery",
+         "v": "30+ hours claimed; SoundGuys' own battery test falls short of the claim"
+        },
+        {
+         "k": "Water and dust",
+         "v": "IP67"
+        },
+        {
+         "k": "Weight",
+         "v": "0.7 kg, Bluetooth 5.1"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "5.0 per cent one-star; connection issues are frequent in the reviews, and an owner quoted by SoundGuys says the same"
+        }
+       ],
+       "proof": "Rs 14,999 on Flipkart, read 30 Dec 2026, with 4.6 from 1,613 ratings. The driver, amplifier, response, battery and IP67 figures are Marshall's own from its product page read the same day: two 2-inch 10 W full-range drivers with two passive radiators, two 10 W class-D amplifiers, 60 Hz-20 kHz, 30+ hours, 0.7 kg.",
+       "what": "Marshall's 360-degree sound in 0.7 kg, with a 30-hour battery claim that does not survive a measurement.",
+       "does": "It fills a room from any side, lasts a long weekend on one charge in practice, and takes rain at IP67. It connects over Bluetooth 5.1, which is the older standard here, and the reviews say the connection drops more than it should.",
+       "beat": "It has the highest buyer score in the branch, 4.6 from 1,613, and it does not lead for one reason: the 30-hour figure on the box is a claim, and SoundGuys' own battery test measured short of it. Marshall prints a response and a driver count, which is more than most, but a maker whose headline number fails a measurement does not get the lead card while a cheaper speaker with a printed 20 W and a 12-hour figure that holds is sitting next to it. Buy this one for the sound and the look; do not buy it for the battery.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (marshall.com) read 30 Dec 2026 for drivers, amplifiers, response, battery claim and IP rating. The battery measurement is SoundGuys', named on the card as a measurement and not as a maker claim. Price and rating read live on Flipkart the same day.",
+       "why": "Marshall's 360-degree sound in 0.7 kg, with a 30-hour claim measured short.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "soundbars",
      "name": "Soundbars",
      "gate": "Driver configuration, printed power, channel count, and whether a measurement exists beyond the spec sheet.",
-     "emptyHead": "Waiting on a clean frame of the Aavante 1550 Plus",
-     "empty": "Read on 30 Dec 2026 through the maker specification pages of eleven products across this category. This branch has no card yet; the reads and their verdicts are in the audio dossier and the cards follow.",
-     "state": "working"
+     "picks": [
+      {
+       "brand": "Sony",
+       "name": "HT-S2000 soundbar",
+       "price": 51990,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 639,
+       "ratingsNote": "4.4 from 639 ratings and 95 reviews on Flipkart, read 30 Dec 2026",
+       "url": "https://www.flipkart.com/sony-ht-s2000-dolby-atmos-home-theatre-subwoofer-powerful-bass-dtsx-hec-app-bluetooth-soundbar/p/itm14aa1630e0a67",
+       "image": "photos/p22/soundbar-sony-hts2000-1.jpg",
+       "images": [
+        "photos/p22/soundbar-sony-hts2000-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Amplifier",
+         "v": "five channels, digital S-Master, 250 W total, with the subwoofer built into the bar"
+        },
+        {
+         "k": "Formats",
+         "v": "Dolby Atmos, Dolby TrueHD, Dolby Digital Plus, DTS:X and DTS-HD MA over eARC"
+        },
+        {
+         "k": "Connections",
+         "v": "one HDMI output with eARC/ARC, CEC and BRAVIA Sync; Bluetooth 5.2; 802.11ac"
+        },
+        {
+         "k": "Size",
+         "v": "800 x 64 x 124 mm, 3.7 kg"
+        },
+        {
+         "k": "Processing",
+         "v": "S-Force PRO Front Surround, Vertical Surround Engine, DTS Virtual:X"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "5.6 per cent one-star; owners describe it as suiting small and medium rooms, which matches the independent verdict"
+        }
+       ],
+       "proof": "Rs 51,990 on Flipkart, read 30 Dec 2026, with 4.4 from 639 ratings and 95 reviews. Every technical figure is Sony's own from its specification page read the same day: five-channel S-Master amplification at 250 W total, a built-in subwoofer, Atmos/TrueHD/DD+/DTS:X/DTS-HD MA over eARC, one HDMI out, Bluetooth 5.2, 800 x 64 x 124 mm at 3.7 kg.",
+       "what": "A bar that decodes Dolby Atmos and DTS:X and carries its own subwoofer, so there is no second box to place.",
+       "does": "It gives a small or medium room real height and rear cues from one 800 mm bar, takes a console and a TV through one eARC port, and needs no separate sub. Owners and the independent verdict agree on the room size it suits, which is the useful fact: it is not a large-room system.",
+       "beat": "This branch had nothing carded, and this is the first bar with a live buyer record that clears the floor: 4.4 from 639, and 639 is the whole count on the listing, so it is a thin sample and the count is on the face. What it is not: a bar with a separate subwoofer, and not one for a big room. The card says both.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for amplification, formats, ports and dimensions; the price read live on the Flipkart listing the same day, where a text read and an earlier browser read the same day differed by about Rs 2,600 and the later live read is the one on the card.",
+       "why": "Dolby Atmos and DTS:X with the subwoofer built into the bar.",
+       "bar": "2026-12-30"
+      }
+     ]
     }
    ],
    "blurb": "Audio by the fit in your ear and the codec your phone supports, because the driver on the box is the last thing you hear."
