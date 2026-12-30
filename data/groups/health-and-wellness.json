@@ -10,80 +10,12 @@
     {
      "slug": "multivitamins",
      "name": "Multivitamins",
-     "gate": "A label that lists every vitamin and mineral with its %RDA, at a dose of one tablet.",
-     "picks": [
-      {
-       "brand": "MuscleBlaze",
-       "name": "MB-Vite Daily Multivitamin, 30 tablets",
-       "price": 359,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 76636,
-       "url": "https://www.flipkart.com/muscleblaze-multivitamin-immunity-boosters-digestive-enzymes-100-rda-vitamin-c/p/itmf76931a396842?pid=VSLG6QJNYGYR3RQX",
-       "image": "photos/p2/multivit-muscleblaze-1.jpg",
-       "images": [
-        "photos/p2/multivit-muscleblaze-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Count",
-         "v": "30 tablets"
-        },
-        {
-         "k": "Coverage",
-         "v": "Vitamins and minerals at 100% RDA"
-        },
-        {
-         "k": "Extras",
-         "v": "Digestive enzymes"
-        }
-       ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: 4.3 from 76,636 ratings for the 30-tablet pack, where the pooled count across packs reads 76,631. 4.3 with 76,631 ratings on the Flipkart listing that carries the price, Rs 359 for 30 tablets. Read 28 Dec 2026.",
-       "what": "A daily multivitamin tablet with the vitamins and minerals at 100% RDA, plus digestive enzymes so it does not sit badly. Thirty tablets is a month.",
-       "does": "It covers the gaps a normal Indian diet leaves - vitamin D, B12, zinc - without megadoses that do nothing but make expensive urine. The enzymes are the practical addition: most people who stop a multivitamin stop because it upset their stomach.",
-       "beat": "It wins on the balance of dose and tolerance: a full RDA rather than a token sprinkle, enzymes that make it easier to keep taking, and the largest review base in the branch at 76,631 ratings. Where it loses is to Revital H if you want a brand that has been through clinical trials and is sold in every pharmacy, and to a single-ingredient supplement if a blood test showed one specific deficiency - a multivitamin covers the gaps, it does not correct a deficiency. Cost to own: the bottle price against its count, with the one-a-day dose printed on the label and nothing else to buy. Suits anyone who eats reasonably but not perfectly; if a test showed low D or low B12, take that on its own instead.",
-       "checked": "2026-12-29",
-       "ratingsNote": "4.3 from 76,636 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Covers vitamin D, B12 and zinc at doses the body can use, not megadoses.",
-       "countLabel": "ratings"
-      },
-      {
-       "brand": "Revital H",
-       "name": "Women Complete Multivitamin with Natural Ginseng, 30 tablets",
-       "price": 331,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 35057,
-       "url": "https://www.flipkart.com/revital-h-women-23-nutrients-vitamin-b12-folic-acid-calcium-ginseng-clinically-proven/p/itm1dbe985a1d5e2?pid=VSLFUCNZ74TDDANJ",
-       "image": "photos/p2/multivit-revital-bottle.jpg",
-       "images": [
-        "photos/p2/multivit-revital-bottle.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Count",
-         "v": "30 tablets"
-        },
-        {
-         "k": "Nutrients",
-         "v": "23, including B12, folic acid, calcium"
-        },
-        {
-         "k": "Extra",
-         "v": "Ginseng"
-        }
-       ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 331 and 4.4 from 35,057 ratings for this pack, where the pooled count reads 35,051. 4.4 with 35,051 ratings on the Flipkart listing that carries the price, Rs 337 for 30 tablets. Read 28 Dec 2026.",
-       "what": "The pharmacy-shelf multivitamin, in its women's formula: 23 nutrients including B12, folic acid and calcium, with ginseng for the energy claim on the pack.",
-       "does": "It is the one here with clinical trials behind the formula rather than only a label, and it is the one a doctor is least likely to raise an eyebrow at. The calcium and folic acid matter for women in a way a generic sports multivitamin does not cover.",
-       "beat": "It wins on provenance and on the specific nutrients women are usually short of - calcium and folate at a real dose, not a token one. Where it loses is on the ginseng, which is a stimulant claim rather than a nutrient, and on price per nutrient against the MuscleBlaze tablet. Cost to own is the bottle price against its count at the one-a-day dose the label prints. Suits a woman who wants one tablet from a brand with trial data; a man should take the men's Revital or the MuscleBlaze instead of this one.",
-       "checked": "2026-12-29",
-       "ratingsNote": "4.4 from 35,057 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "evidenceNote": "The rating is the Flipkart listing's, 4.4 from 35,051 ratings. The price is Rs 337 for the 30-count pack, read on that listing today; the page's default pin was 400020 because 110022 could not be set, so the figure is a Mumbai reading and a Delhi pin may differ by a few rupees. Two things about the pack word, which the listing gets wrong and the card does not: the seller's selection label says capsules, but the pack photograph prints 30 TABLETS, Tata 1mg sells the same 30-count as tablets at Rs 375, and Flipkart's own MRP for the 30-count is Rs 375, which is the tablets price. Three sources agree on tablets against one label, so the card describes the box: 30 tablets. The listing also carries a 60-count pack at Rs 518, which is not the pack this card prices. Amazon is unreachable for a read and is treated as closed.",
-       "why": "Trials behind the formula, not just a label: the one a doctor will not query.",
-       "countLabel": "ratings"
-      }
-     ]
+     "gate": "A men's formula with a printed vitamin panel, D3 not D2, B12 and folate near the RDA, no iron.",
+     "picks": [],
+     "state": "read",
+     "emptyHead": "No product clears the bar",
+     "empty": "Read on 30 Dec 2026. Two cards came off. Revital H Women Complete is a women's formula with 21 mg of iron and 250 mg of calcium, vitamin D printed as D2 at 300 IU, folate at 80 mcg and B12 at 0.8 mcg: the wrong customer, not a failed gate. MuscleBlaze MB-Vite passed a Trustified mineral assay, iodine testing 112.88 mcg against a 140 claim, but no vitamin panel with doses could be read on a rendered page, and the vitamins are the reason it exists, so nothing honest could be written for why it and not another. What opens this: a men's formula with the vitamin panel printed with doses, D3 rather than D2, B12 and folate near the RDA, no iron without a reason. Note for the reader: ingredient counts are coverage, and coverage is not proof.",
+     "fieldNote": "The branch standard is set on what the panel prints, not on how many ingredients it lists. A 51-ingredient formula with six blends is a coverage number: it says how much is in the bottle, not whether any of it is dosed to do anything. Same mistake as a rating with no reviews behind it."
     },
     {
      "slug": "omega-3",
