@@ -1535,3 +1535,15 @@ Card as it stood: Frontier FT161 Chemical Splash Goggles, Rs 739 at Karam Online
 **Which check failed.** The Borosil Klip n Store container shows 3.9 from 51 ratings on the listing that carries it - under the 4.0 floor, and on a count small enough that the low score is not noise either.
 
 Card as it stood: Colors Kube Blue Round Klip n Store set, 3 x 400 ml, Rs 1136 at Borosil; why: "Takes microwave, fridge and dishwasher without clouding or holding a smell."
+
+## The five field-versus-prose rating gaps, 30 Dec 2026
+
+Checked each: four of the five are not errors at all, they are different platforms and one is a different variant.
+
+- **SleepyCat SoftTouch pillow** - field 4.75 from 1,827 on SleepyCat's own store; the prose's 4.3 from 3,220 is Flipkart's listing for the same pillow, and that count is shared across its variants. Both true, different crowds.
+- **SleepyCat Hybrid Latex** - field 4.77 from 3,076 buying direct; prose 4.2 from 6,181 on Flipkart. Same pattern.
+- **Omron HEM-7124** - field 4.3 from 67,625 on Flipkart, the platform the link goes to; prose 4.9 from 323 on the maker's own site.
+- **Re'equil sunscreen** - field 4.4 from 16,517 on the 50 g listing; the prose's 4.2 from 6,172 belongs to the 20 g variant, a mix-up the card had already recorded fixing.
+- **Wakefit EcoLatex** - the one real error: field 4.3 and note 4.4, same count of 8,173. A typo either way. The card now shows 4.3 in both places, the lower of the two, pending a browser read of the Flipkart page since Flipkart's text fetch returns no rating.
+
+**What this says about the field rather than the cards.** The gaps do not share a platform. They split cleanly into "maker's own store against Flipkart", where the direct figure is higher because the crowd is smaller and self-selected, and "two variants of one product". So the rule that follows is not about a bad platform, it is about labelling: where a card's rating comes from the maker's own store, the card must say so on the face, because a direct-store 4.77 next to a marketplace 4.2 reads as agreement when it is the opposite. All three direct-store cards now carry that in the rating line.
