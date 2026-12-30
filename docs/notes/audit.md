@@ -1470,3 +1470,11 @@ The owner added scope: trekking and travel gear, packing bags, headphones and ea
 **Packs is opened with one card: the Deuter Futura Air Trek 50+10, Rs 20,999 at deuter.in.** The maker's own page prints what this category has to print - a recommended load of 8 to 15 kg, a back length of 42 to 62 cm for a body height of 170 to 205 cm, 2,050 g, 50 litres plus a 10-litre lid, a round profile frame in permanently elastic spring steel, VariSlide adjustment, VariFlex and pull-forward hip fins. deuter.in, the brand's India store, showed it out of stock on 30 Dec 2026, and the card says so rather than hiding it: stock moves in weeks, and a named model at a checkable price is what a reader needs. The button reads "Deuter India price and stock" rather than "Buy", because there is nothing to buy today.
 The litre count is the number packs are sold on and the least useful one: a pack built for 8 to 15 kg is a different object from one built for 25, whatever the litres say. The gate and blurb are written to that.
 Daypack and travel pack are open and empty, each with what it needs - the same three facts at a price a named Indian seller shows.
+
+### Two rules added 30 Dec: lab evidence, and settled captures
+
+**Lab results carry their date and their lab.** A measured figure on a card is a fact about a batch on a day, not about the tub on the shelf now, so the card names the lab and the test date beside the number. A result more than about a year old is said to be old on the card, and a result that names a variant the maker has since changed is not used as if it were current.
+
+**"Tested and found wanting" is not "not tested".** A lab that measured a product and found it short is a finding, and the empty branch states it. A category nobody has measured is a different empty, and the branch says nobody has measured it. The two must never read the same on the page.
+
+**Captures: use docs/notes/shot.sh.** The page fades in over 0.3s with fill-mode both, and headless Chrome screenshots on load, so a capture can record the page at forty per cent opacity - which cost a false styling bug report on 30 Dec. The script retries until a dark pixel appears in the content area (y 140-330, not the masthead, which does not fade) and only then keeps the frame.
