@@ -483,6 +483,30 @@
     }
    ],
    "blurb": "Scent for a room, by how long it lasts and what it actually smells of."
+  },
+  {
+   "slug": "wall-clocks",
+   "name": "Wall clocks",
+   "gate": "A clock whose movement is named as quiet or sweeping by the maker, in a case of real metal or wood, with a dial readable from across a room.",
+   "blurb": "A wall clock is looked at from across a room and heard in a quiet house, so the two things that matter are the dial and the tick.",
+   "branches": [
+    {
+     "slug": "wooden-case",
+     "name": "Wooden case",
+     "gate": "A wooden case named by species, a quiet sweep movement named, and a dial at least 30 cm across.",
+     "picks": [],
+     "emptyHead": "No wooden quiet-sweep clock sold in India",
+     "empty": "Checked at the makers on 30 Dec 2026. Seiko's own India store sells ten wall clocks and every one whose listing names a quiet sweep movement has a plastic case: QXA791A, QXA812K and QXA815K all read 'Plastic case' with 'Quiet sweep second hand' in Seiko's clocks catalogue, and the one wooden model on the store, QXA800B at Rs 15,500, is a 49.6 cm wooden case with 3D numerals and no quiet sweep named at all. The wooden quiet-sweep models do exist in the catalogue - QXA432BN in oak at 30 cm with MRP Rs 9,200, and QXA389BN in alder at 38 x 31.2 cm with a glass dial at MRP Rs 7,800 - but neither is on Seiko's India store, and the one Indian retailer naming QXA389BN shows it out of stock at Rs 6,200. What would open this: a maker or an authorised distributor selling a wooden-case clock with a named quiet sweep movement in India, with a price on a page that names the model."
+    },
+    {
+     "slug": "metal-case",
+     "name": "Metal case",
+     "gate": "A metal case named, a quiet sweep movement named, and a dial at least 30 cm across.",
+     "picks": [],
+     "emptyHead": "Not checked yet",
+     "empty": "Nothing has been read for a metal-cased wall clock in India yet. What it needs: a maker page naming the case metal, naming the movement as quiet or sweeping, and printing a price for a model sold here."
+    }
+   ]
   }
  ]
 }

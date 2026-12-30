@@ -411,7 +411,13 @@
       const head = `<div class="branch-head"><h2>${esc(b.name)}</h2><span class="micro">${String(i + 1).padStart(2, '0')}</span></div>`;
       const intro = bg ? `<p class="intro">${esc(bg)}</p>` : '';
       if (!pl.length) {
-        return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}<p class="bs-wait micro">Not checked yet</p></article>`;
+        /* A closed branch says what it is waiting for. The note was written for
+           every closed branch from the start and never rendered: the page said
+           "Not checked yet" and nothing else, so a branch closed on a real
+           finding read the same as one nobody had opened. */
+        const head2 = b.emptyHead ? `<p class="bs-wait micro">${esc(b.emptyHead)}</p>` : '<p class="bs-wait micro">Not checked yet</p>';
+        const note = b.empty ? `<p class="bs-empty">${esc(b.empty)}</p>` : '';
+        return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${head2}${note}</article>`;
       }
       return `<article class="branch" id="b-${esc(b.slug)}">${head}${intro}${pl.map((p, k) => bsCard(p, i === 0 && k === 0, k === 0 ? b.more : null)).join('')}</article>`;
     }).join('');

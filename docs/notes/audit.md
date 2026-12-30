@@ -1265,3 +1265,19 @@ Cloud browser: one lease on samsung.com (config-b), the buy page read for the pr
 The battery clause, on the face (30 Dec, parent's instruction): the card now says "its 445 mAh is capacity, not runtime" in the reason line itself, not only in the proof, because
 the Android card and the Apple card sit in the same category and a reader will compare 445 mAh with 50 hours unless told not to. The proof says it in full: capacity, not runtime,
 not comparable with the hours quoted for other watches.
+
+### Wall clocks opened, and the closed branches finally say why (30 Dec)
+
+**Wall clocks** is a new category under lighting and decor, two branches, both closed, and that is the finding rather than a failure to fill them.
+
+Seiko's own India store sells ten wall clocks. Every one whose listing names a quiet sweep movement has a plastic case - QXA791A, QXA812K and QXA815K all read "Plastic case"
+with "Quiet sweep second hand" in Seiko's clocks catalogue - and the only wooden model on the store, QXA800B at Rs 15,500, is a 49.6 cm wooden case with 3D numerals and
+no quiet sweep named at all. The wooden quiet-sweep models do exist in Seiko's catalogue: QXA432BN in oak at 30 cm with MRP Rs 9,200, and QXA389BN in alder at 38 x 31.2 cm
+with a glass dial at MRP Rs 7,800. Neither is on the India store, and the one Indian retailer naming QXA389BN shows it out of stock at Rs 6,200. The metal-case branch has
+not been read at all. A card here would need a wooden or metal case with a named quiet sweep movement and a price on a page that names the model; nothing sold in India
+has all three yet.
+
+**The rendering fix this exposed.** The `empty` note has been written for every closed branch since the standard changed, and the site never showed it: a closed branch
+rendered its heading and the words "Not checked yet" and nothing else, so a branch closed on a real finding looked exactly like one nobody had opened. 144 branches are
+closed. The category page now prints the branch's own heading and the note under it - see the fridges side-by-side note, the cribs note and the clocks note, all of which
+were invisible until now. Checked at 390 px on the clocks page: heading, gate, note, nothing clipped; overflow 510 routes 0 clipped.

@@ -410,3 +410,6 @@ body.bs .bs-specs dd { margin: 0; }
 @media (min-width: 720px) {
   body.bs .foot-in { max-width: 940px; margin: 0 auto; padding: 0 var(--bs-gutter) 72px; }
 }
+
+/* A closed branch carries the finding that closed it, not a bare "not checked yet". */
+body.bs .bs-empty { font: 400 13.5px/1.6 var(--bs-sans); color: var(--bs-ink2); max-width: 62ch; margin-top: 10px; }
