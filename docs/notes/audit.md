@@ -1773,3 +1773,5 @@ The deep-research task reported and the branch is carded again, in four parts. B
 **The CeraVe trap.** CeraVe's own India cream page and its UK SA page both print the ingredient block of the AM Facial Moisturising Lotion SPF 50. No maker page was cited for composition; the list came from two independent pack transcriptions that agree item for item (1mg and INCIDecoder).
 
 **La Roche-Posay Lipikar AP+M is uncardable in India** on the same rule as the Farpoint 40: Flipkart shows Notify Me and Nykaa does not carry it, so there is no price to read.
+
+**Photo fix, same day.** The CeraVe cream frame first went up as the maker's 700 px US packshot upscaled to clear the 800 px floor, which is the floor gamed rather than met and printed 16 OZ (453 g) against an Indian 454 g card. Replaced with the Indian packshot from 1mg's own image server at native 1121 x 1208, which prints 16 OZ/454 g and matches the spec. No upscaling anywhere on this batch now.
