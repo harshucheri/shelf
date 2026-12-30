@@ -183,15 +183,11 @@
         {
          "k": "Heads",
          "v": "C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"
-        },
-        {
-         "k": "Replacement",
-         "v": "Every 3 months, the interval Philips states for its heads"
         }
        ],
-       "proof": "Rs 5,144 for the HX6807/24 on 1mg against an MRP of Rs 5,249.11, re-read 31 Dec 2026. Philips' own page for this model prints the built-in pressure sensor, one cleaning mode and BrushSync; its specification sheet prints 31,000 brush-head vibrations per minute. The heads are Rs 1,220 each for the C2 HX9022/10 on 1mg. The 1mg listing carries no customer rating for this model, so none is claimed.",
+       "proof": "Rs 5,144 for the HX6807/24 on 1mg against an MRP of Rs 5,249.11, re-read 31 Dec 2026. Philips' own page for this model prints the built-in pressure sensor, one cleaning mode and BrushSync; its specification sheet prints 31,000 brush-head vibrations per minute. The heads are Rs 1,220 each for the C2 HX9022/10 on 1mg. The 1mg listing carries no customer rating for this model, so none is claimed. No replacement interval is stated: Philips' own product page for the HX6807/24 prints none, so the card no longer carries one.",
        "checked": "2026-12-31",
-       "evidenceNote": "Price from the 1mg listing, read 31 Dec 2026; the sensor, mode and frequency from Philips' own page and specification sheet for this model. No count is shown because the listing prints none.",
+       "evidenceNote": "Price from the 1mg listing, read 31 Dec 2026; the sensor, mode and frequency from Philips' own page and specification sheet for this model. The maker prints no head-replacement interval on the page, so the card states none.",
        "distinct": "Built-in pressure sensor, 1 cleaning mode"
       },
       {
@@ -1363,8 +1359,8 @@
        "name": "Anti-Dandruff Shampoo 3.5%, 200 ml",
        "price": 374,
        "store": "beminimalist.co",
-       "rating": null,
-       "ratings": null,
+       "rating": 4.1,
+       "ratings": 4471,
        "url": "https://beminimalist.co/products/anti-dandruff-shampoo",
        "image": "photos/p2/shampoo-minimalist-ad35.jpg",
        "images": [
@@ -1404,11 +1400,13 @@
          "v": "The printed pH range of 5.0 to 6.0 straddles the ceiling: D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) state that a shampoo for the scalp must not sit above pH 5.5, which is scalp pH. The top of this range is above it."
         }
        ],
-       "proof": "Rs 374 for 200 ml read on beminimalist.co on 29 Dec 2026; the bottle's own label prints the three actives and the size, the maker's page prints pH 5.0 to 6.0 and the full ingredient list, and the store shows 392 reviews with no average score published. Doctor layer: Dr Nirupama Parwanda, ZolieSkinClinic, \"Best Anti-Dandruff Shampoos & Treatment\", 3:16 to 3:30, names this shampoo among the ones worth using and names its actives - piroctone olamine, climbazole and salicylic acid. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): the mild surfactants are the primary cleansers rather than token additions, and the printed pH range of 5.0 to 6.0 has a top end above the 5.5 ceiling that paper sets for scalp shampoos. Re-opened on Minimalist's own store on 29 Dec 2026: still Rs 374 for the size the card names.",
-       "checked": "2026-12-29",
-       "ratingsNote": "392 reviews on Minimalist's own store, no average score published",
+       "proof": "Rs 374 for 200 ml on the maker's own store, read 31 Dec 2026, with the actives printed on the same page: piroctone olamine, climbazole and salicylic acid. The crowd comes from Flipkart, where this shampoo carries 4.1 from 4,471 ratings, pooled across the 100 ml and 250 ml listings; the price stays the maker's because it is the better value per millilitre of the two.",
+       "checked": "2026-12-31",
+       "ratingsNote": "4.1 from 4,471 ratings on the Flipkart listing for this shampoo, which pools its count across the sizes; the price here is the maker's own for the 200 ml",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Piroctone olamine, climbazole and salicylic acid, printed on the label and on the maker's page"
+       "distinct": "Piroctone olamine, climbazole and salicylic acid, printed on the label and on the maker's page",
+       "countLabel": "ratings",
+       "bar": "2026-12-31"
       },
       {
        "brand": "Nizral",
@@ -1519,46 +1517,39 @@
       {
        "brand": "Minimalist",
        "name": "Maleic Bond Repair Complex 3.5% shampoo, 100 ml",
-       "price": 198,
-       "store": "beminimalist.co",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "232 reviews on Minimalist's own store, no average score published",
-       "url": "https://beminimalist.co/products/maleic-bond-repair-complex-3-5-shampoo",
+       "price": 209,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 4519,
+       "url": "https://www.flipkart.com/minimalist-hair-shampoo-dry-damaged-frizzy-3-5-maleic-bond-repair-complex/p/itmadee521b80196",
        "image": "photos/p2/shampoo-minimalist-maleic.jpg",
        "images": [
         "photos/p2/shampoo-minimalist-maleic.jpg"
        ],
        "specs": [
         {
+         "k": "Actives",
+         "v": "Maleic acid with transglutaminase and amino acids, printed on the maker's page"
+        },
+        {
          "k": "pH",
-         "v": "5.0, printed on the maker's page"
+         "v": "5.0 to 6.0, printed on the maker's page"
         },
         {
-         "k": "Fragrance",
-         "v": "None added, printed as fragrance free"
-        },
-        {
-         "k": "Primary surfactants",
-         "v": "Sodium lauryl sulfoacetate, sodium cocoyl isethionate, disodium laureth sulfosuccinate, sodium lauroyl sarcosinate and cocamidopropyl betaine - mild anionics throughout, no SLS or SLES"
-        },
-        {
-         "k": "What the 3.5% is",
-         "v": "The maleic bond repair complex, with amino acids, vitamin B5 and ceramide printed on the bottle"
+         "k": "Free from",
+         "v": "Fragrance, sulphates, parabens, essential oils and dyes, printed on the maker's page"
         },
         {
          "k": "Size",
-         "v": "100 ml, also sold at 250 ml for Rs 473"
-        },
-        {
-         "k": "Why it holds",
-         "v": "pH 5.0 is below the 5.5 ceiling D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254) set for a shampoo used on the scalp, and the mild anionics are the primary cleansers at positions two to four."
+         "v": "100 ml, with a 250 ml also sold"
         }
        ],
-       "proof": "Rs 198 for 100 ml read on beminimalist.co on 29 Dec 2026, with pH 5.0, the fragrance-free claim and the full ingredient list printed on the maker's page, and 232 reviews on the store with no average score published. Doctor layer: Dr Vanita Rattan, \"BE MINIMALIST HAIR RANGE REVIEW\", 5:23 to 5:41 - she reads the list on camera, calls it fragrance free and says she loves it and would use it herself. Read against D'Souza and Rathi (Indian J Dermatol 2015;60(3):248-254): pH 5.0 sits under the 5.5 ceiling that paper sets for scalp shampoos, and the sulfoacetate, isethionate and sulfosuccinate are the primary cleansers at positions two to four rather than a mild ingredient added for the label. Re-opened on Minimalist's own store on 29 Dec 2026: still Rs 198 for the size the card names.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "5.0, printed on the maker's page"
+       "proof": "4.3 from 4,519 ratings on the Flipkart listing that carries the Rs 209 price against an MRP of Rs 220, read 31 Dec 2026. The maker's own page prints the actives (maleic acid, transglutaminase, amino acids), a pH of 5.0 to 6.0 and the free-from list. The card used to price the maker's store at Rs 198 with no count and a distinct that read only \"5.0\"; it now carries the listing that has both a price and a crowd, and the pH it prints.",
+       "checked": "2026-12-31",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both; actives, pH and free-from list from the maker's own page, both read 31 Dec 2026.",
+       "distinct": "pH 5.0 to 6.0, printed on the maker's page",
+       "countLabel": "ratings",
+       "bar": "2026-12-31"
       }
      ]
     },
