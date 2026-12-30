@@ -1412,3 +1412,40 @@ Every card in the eight furniture categories was chosen for printing its dimensi
 The reason on each branch follows the shape settled on the watches: what was there, what a better piece would have to print (joinery and moisture content for wood, runner and hinge makes for wardrobes, the mechanism for recliners and sofa beds, stone thickness for stone, the mechanism and mesh wear for chairs), and what opens the branch - a sweep of the field for a piece that prints those facts at a price sold here. That sweep has not been done: the branch is empty because the card failed the bar, not because the market was read and found wanting, and the note says so.
 
 By category: sofas 5 branches (6 cards), beds and bed frames 4 (4), wardrobes 3 (4), dining tables and chairs 4 (5), study and office desks 3 (3), office chairs 4 (6), coffee and side tables 4 (5), storage and shelving 4 (5). No replacements in this half - a replacement has to come from a field read, not from re-ranking the same cards.
+
+### The dormant notes the furniture sweep replaced, kept for the record (30 Dec)
+Seventeen branches carried an older note written when the branch was empty; a card later arrived and the note stopped rendering. The sweep wrote a new note over each. The old text is kept here because one of them contains facts worth using - the recliner note names a SleepyCat Seika at Rs 21,999 with 540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty, which is the first furniture candidate in this block that prints the mechanism.
+
+**sofas / leather** - Leatherette three-seaters sell in small numbers: the best is 4.2 from 225 ratings at Rs 9,836, and everything behind it is 3.7 from about 106.
+
+**sofas / sofa-cum-bed** - Nothing here has earned a place yet. The one fold-out that comes closest is a 6x3 single jute-fabric sofa bed at 4.3 from 2,550 ratings (Rs 6,549); the rest of the branch is unbranded foam fold-outs with counts in the low hundreds.
+
+**sofas / recliner** - Four SleepyCat recliners were read on 29 Dec 2026 and they clear the bar on the facts: Seika at Rs 21,999 with 540 GSM leatherette, a 50,000 rub count, a branded R1 mechanism and a 12-month warranty; Kairo at Rs 19,999 with 500 GSM, an OKIN mechanism and 40 x 31 x 37 inches printed; Noa at Rs 17,999 with 250 GSM suede; Enso at Rs 32,999 motorised but with no weight, size or warranty printed. Every photograph published for all four, in the maker's gallery and on Flipkart, has advertising copy printed across the chair. The facts wait here until a clean frame exists.
+
+**sofas / modular** - Modular and L-shaped sofas are 3.9 from 3,226 ratings (Rs 14,207) and 4.0 from 1,368 at Rs 24,623; the rest sit at 3.5 with a few hundred.
+
+**beds-and-bed-frames / beds-and-bed-frames-metal** - The metal beds that sell in volume are folding guest beds at 4.2 from 1,842 ratings (Rs 11,999); the iron beds behind them are 4.0 from 731.
+
+**wardrobes / sliding** - Sliding wardrobes come back in ones and twos: the best is 4.5 from 28 ratings at Rs 36,390, the next 3.2 from 13.
+
+**wardrobes / steel-almirah** - The almirah results are dominated by an engineered wood wardrobe at 3.7 from 16,335 ratings, and no steel almirah in them is rated well enough to recommend.
+
+**dining-tables-and-chairs / glass-top** - Glass-top dining sets are 4.1 from 8,104 ratings (Rs 19,999) and 4.2 from 795 at Rs 29,007.
+
+**dining-tables-and-chairs / extendable** - Nothing here has earned a place yet as a dining table. The listing that comes closest is a multipurpose adjustable-height table on wheels at 4.3 from 8,254 ratings (Rs 1,764), which is not a dining table; every extendable dining set is 4.1 or below.
+
+**dining-tables-and-chairs / dining-tables-and-chairs-chairs** - Nothing here has earned a place yet. The one listing that comes closest is a stackable plastic chair set at 4.3 from 1,371 ratings (Rs 9,390); the wooden dining chairs behind it carry 471.
+
+**study-and-office-desks / height-adjustable** - Nothing here has earned a place yet as a standing desk. What sells is a multipurpose adjustable table at 4.1 from 24,711 ratings; the 4.3 from 8,254 is a wheeled utility table, not a desk you stand at.
+
+**office-chairs / executive** - Executive chairs top out at 4.1 from 5,828 ratings (Green Soul Vienna, Rs 8,490) and 4.1 from 3,663 (a leatherette executive chair at Rs 7,398).
+
+**office-chairs / office-chairs-gaming** - A gaming chair is chosen for how it looks, and this shelf is not the place to do that. The case for one here used to rest on the Green Soul Monster Ultimate at Rs 19,990, three long-term owners behind its foam - and even that card ended by sending anyone sitting eight hours a day to the mesh chair in the branch next door, which does the same job for Rs 11,011. A desk chair should be bought on posture, not styling. Nothing here has earned a place.
+
+**office-chairs / stools** - Nothing here has earned a place yet as a bar stool. The one that comes closest is a dual-step ladder stool at 4.3 from 1,805 ratings (Rs 746), which is a kitchen step, not a bar stool; the stools behind it are 4.0 from 1,980.
+
+**coffee-and-side-tables / marble-and-stone** - Marble-look coffee tables are 4.1 from 3,016 ratings (Rs 2,183), 4.2 from 1,183 (Rs 869) and 4.3 from 401 (Rs 882).
+
+**coffee-and-side-tables / coffee-and-side-tables-metal** - The metal coffee tables that sell in volume sit at 4.2 or under, and the ones that do better carry a few hundred ratings.
+
+**coffee-and-side-tables / nest-of-tables** - Nesting table sets are 4.2 from 777 ratings and 4.2 from 473.
