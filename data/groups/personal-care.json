@@ -1825,9 +1825,9 @@
       {
        "brand": "Arata",
        "name": "Medium Hold Styling Cream, 100 ml",
-       "price": 499,
-       "store": "arata.in",
-       "url": "https://arata.in/products/medium-hold-styling-cream-100ml",
+       "price": 449,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/arata-meduim-hold-styling-hair-cream/p/itm431b2ba817029",
        "image": "photos/p3/hair-arata-medium-hold-cream.jpg",
        "images": [
         "photos/p3/hair-arata-medium-hold-cream.jpg"
@@ -1854,17 +1854,21 @@
          "v": "Yes, water-soluble"
         }
        ],
-       "proof": "Rs 499 for 100 ml read on Arata's own store on 29 Dec 2026; the tube itself prints medium hold up to 48 hours, 92% moisture lock, 24-hour softness, natural finish and humidity resistance, and the maker's page names the Luviquat Supreme polymer system. No rating is claimed - the brand store publishes none. Re-opened on Arata's own store on 29 Dec 2026: still Rs 499, the only variant on its record.",
-       "checked": "2026-12-29",
+       "proof": "4.1 from 1,332 ratings on the Flipkart listing that carries the Rs 449 price against an MRP of Rs 499, read 31 Dec 2026. The maker's own page prints the formula: Luviquat Supreme polymers with niacinamide, panthenol, hyaluronic acid and UV filters, and describes the finish as natural with no stiffness. The card used to price the maker's store at Rs 499 with no count; it now prices and rates the listing that carries both.",
+       "checked": "2026-12-31",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Luviquat Supreme polymers, niacinamide and panthenol"
+       "distinct": "Luviquat Supreme polymers, niacinamide and panthenol",
+       "rating": 4.1,
+       "ratings": 1332,
+       "countLabel": "ratings",
+       "bar": "2026-12-31"
       },
       {
        "brand": "Arata",
        "name": "Strong Hold Styling Gel, 100 ml",
-       "price": 449,
-       "store": "arata.in",
-       "url": "https://arata.in/products/arata-hair-styling-gel-100ml",
+       "price": 404,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/arata-hair-styling-gel-men-daily-use-strong-hold-with-organic-flaxseed/p/itm8783ad0416a8b",
        "image": "photos/p3/hair-arata-strong-hold-gel.jpg",
        "images": [
         "photos/p3/hair-arata-strong-hold-gel.jpg"
@@ -1891,10 +1895,14 @@
          "v": "100 ml"
         }
        ],
-       "proof": "Rs 449 for 100 ml read on Arata's own store on 29 Dec 2026; the tube prints strong hold up to 72 hours, 24-hour humidity resistance, 24-hour wet look and a glossy zero-crunch finish. No rating is claimed - the brand store publishes none. Re-opened on Arata's own store on 29 Dec 2026: still Rs 449, the only variant on its record.",
-       "checked": "2026-12-29",
+       "proof": "4.2 from 831 ratings on the Flipkart listing that carries the Rs 404 price against an MRP of Rs 449, read 31 Dec 2026. The maker's own page prints the formula: Luviquat Supreme with flaxseed extract, niacinamide, panthenol and UV filters. The card used to price the maker's store at Rs 449 with no count; it now prices and rates the listing that carries both.",
+       "checked": "2026-12-31",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "Luviquat Supreme with flaxseed extract"
+       "distinct": "Luviquat Supreme with flaxseed extract",
+       "rating": 4.2,
+       "ratings": 831,
+       "countLabel": "ratings",
+       "bar": "2026-12-31"
       }
      ]
     },

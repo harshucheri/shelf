@@ -5520,3 +5520,10 @@ Six cards carried a distinct that was not a printed spec of the product. Each is
 - **Bombay Perfumery Calicut**: was the perfumer's career (Chanel, Givaudan, Firmenich), which is a credential rather than a fact about the bottle; now "Eau de parfum, elemi and bergamot over vetiver and oakmoss".
 
 The maker's hold-time claims stay in the specs where they belong, labelled as claims, and no longer stand in for the product's identity.
+
+## Hair, the crowd question on the rest of the branch (31 Dec 2026)
+
+- **Arata's two styling products - fixed rather than noted.** Both are on Flipkart with real counts: the Medium Hold cream at 4.1 from 1,332 ratings, Rs 449 against an MRP of Rs 499, and the Strong Hold gel at 4.2 from 831, Rs 404 against an MRP of Rs 449, both read today. The cards were pricing the maker's store at Rs 499 and Rs 449 with no count; both now price and rate the listing that carries both.
+- **SoulTree's Licorice shampoo** has no marketplace count I could read today and no Flipkart listing surfaced for it; the card stays on the maker's store at Rs 1,400 with its printed surfactant system as the evidence.
+- **Nizral 2% ketoconazole** is a pharmacy line: a Flipkart search returns no listing for it, and Apollo Pharmacy, which carries the price, prints no count. No crowd-rated alternative exists in this branch, and the card says nothing about one.
+- **Fragrance**: the Amouage and Bombay Perfumery cards are maker-house bottles with no marketplace aggregate, and NEESH's discovery set carries 4.7 from 115 on the house's own store. No crowd-rated alternative exists for either branch, and the shelf is frozen against adding one.
