@@ -743,8 +743,8 @@
     {
      "slug": "fitness-bands",
      "name": "Fitness bands",
-     "gate": "",
-     "empty": "Fitness bands are the Mi Band line at 4.2 from 181,086 ratings, with the Fitbit Air at 4.6 from 2,904. The Mi Band is the one with a crowd behind it and it is a commodity tracker, not something worth a card.",
+     "gate": "Screen and brightness printed, battery days at typical use, a water rating, and the sensors named.",
+     "empty": "Read on 30 Dec 2026. Xiaomi's own spec sheet for the Smart Band 9 prints the facts this gate asks for - a 1.62-inch AMOLED at 192 x 490 and up to 1200 nits, up to 21 days of typical use on a 233 mAh battery, 5ATM water resistance, and the accelerometer, gyroscope, optical heart rate and ambient light sensors. It cannot be carded yet: Flipkart shows the Band 9 at Rs 2,148 but no listing could be matched to the model to read its rating, and the Mi Band figures already on file (4.2 from 181,086) belong to the line rather than this model. What would open this is the Band 9's own listing with its rating, or a maker price with a marketplace figure beside it.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },

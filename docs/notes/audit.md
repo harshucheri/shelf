@@ -1743,3 +1743,9 @@ The branch had no gate anywhere, so the three remaining branches are now judgeab
 - **Gaming**: "Chip and GPU printed with the graphics power in watts, the screen's refresh rate, and the price." The Lenovo LOQ on a 13th-gen i5 HX reads 4.4 from 3,024, ASUS TUF A15 4.4 from 1,203 and HP Victus 4.2 from 1,347; none of the three listings prints the graphics power in watts, which is the number that separates a 4050 at 60 W from the same chip at 140 W. Lenovo's PSREF sheet does print it, so the card waits on a listing that does too.
 - **Business**: "Chip, memory, battery hours and weight printed, with a warranty and an on-site service term."
 - **Refurbished**: "The grade named, the battery's health stated, and a warranty written on the listing itself."
+
+## Wearables: fitness-bands gate written, Band 9 read but not carded, 30 Dec 2026
+
+Gate: "Screen and brightness printed, battery days at typical use, a water rating, and the sensors named." Written from three reads - the Mi Band line at 4.2 from 181,086 and the Fitbit Air at 4.6 from 2,904 already on file, plus Xiaomi's own spec sheet for the Smart Band 9.
+
+**Xiaomi Smart Band 9** prints every fact the gate wants: a 1.62-inch AMOLED at 192 x 490 and up to 1,200 nits, up to 21 days typical on a 233 mAh battery, 5ATM, and accelerometer, gyroscope, optical heart rate and ambient light sensors. It is uncarded for one reason: Flipkart shows it at Rs 2,148 but no listing could be matched to the model to read its rating, and the 4.2 from 181,086 on file is the line's figure rather than this model's. A family figure is not this card's crowd.
