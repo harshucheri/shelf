@@ -1659,3 +1659,13 @@ Main moved this gate on 30 Dec: a hand crank is how a desk is adjusted, not a re
 Gate as it prints on the branch: "Height adjustable, drive named plainly (electric, gas or hand crank), plus range, load and warranty."
 
 **IKEA TROTTEN desk sit/stand, 160 x 80 cm, Rs 21,990.** 70-120 cm on a hand crank, 50 kg printed load, 10-year warranty, particleboard top with melamine foil on a powder-coated steel frame. The card says "hand crank, not electric" in the specifications so nobody buys it expecting a button. MITTZON stays uncarded: both of its product URLs redirect to the products index on ikea.in, and a description is not a specification.
+
+## Carded: furniture / storage-and-shelving / tv-units, IKEA BESTÅ, 30 Dec 2026
+
+**IKEA BESTÅ TV bench, 180 x 40 x 64 cm, Rs 10,000, no marketplace aggregate.** Particle- and fibreboard with honeycomb paper filling, paper foil and plastic edging; three open sections drilled for doors, drawers and shelves; 10-year warranty. The card says what arrives is a frame - legs, doors and drawers are bought separately - and carries IKEA's own complaint about gaps around added doors.
+
+## Read but not carded: chest of drawers and coffee tables, 30 Dec 2026
+
+**IKEA MALM chest of 6 drawers, 80 x 48 x 123 cm, Rs 16,990.** Board named (particleboard, acrylic paint), all three dimensions printed, and no warranty term anywhere on the page, so the chest-of-drawers gate fails on the term.
+
+**IKEA LISABO coffee table, 70 x 70 x 50 cm.** Ash veneer over particleboard and birch plywood with solid birch legs - the wood is named properly and the dimensions are printed - and again no warranty term, so the coffee-table gate fails on the same clause. Both gates stay: IKEA prints ten-year terms on BESTÅ, PAX and BILLY, so this is a maker choosing which products to back, not an impossible fact.

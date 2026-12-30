@@ -978,10 +978,56 @@
      "slug": "tv-units",
      "name": "TV units",
      "gate": "Board, three dimensions and warranty printed. Nilkamal's newer listings print them; older ones print nothing.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Dimensions and a warranty. What would open this is a unit that prints the board grade and the fittings. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "BESTÅ TV bench, 180 x 40 x 64 cm",
+       "price": 10000,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. IKEA's own reviews on this page include a complaint that doors and drawers leave gaps and the legs are sold separately.",
+       "url": "https://www.ikea.com/in/en/p/besta-tv-bench-white-50299880",
+       "image": "photos/p23/tvunit-ikea-besta-1.jpg",
+       "images": [
+        "photos/p23/tvunit-ikea-besta-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "particle- and fibreboard with honeycomb paper filling of recycled paper, paper foil and plastic edging"
+        },
+        {
+         "k": "Size",
+         "v": "180 cm wide, 40 cm deep, 64 cm tall"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Build",
+         "v": "a frame with three open sections, drilled for doors, drawers and shelves; legs and doors are bought separately"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 10,000 including tax; delivery and assembly charged separately"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "IKEA's own reviews include one complaint that the gaps around doors and drawers are large and the legs are not included"
+        }
+       ],
+       "proof": "Rs 10,000 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: a particle- and fibreboard frame with honeycomb paper filling, paper foil and plastic edging, 180 x 40 x 64 cm, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate, and the card says that in the open rather than borrowing IKEA's own stars.",
+       "what": "A 180 cm TV bench that prints its board, its three dimensions and a ten-year warranty, and is priced as a frame to build on.",
+       "does": "It holds a large television across 180 cm, and the interior is drilled so doors, drawers and shelves can be added later - which is the point of the series, and also the catch: what arrives is a frame. The board is particleboard with paper foil, not veneer, and IKEA's own reviews note gaps around added doors.",
+       "beat": "TV units are the branch where every Indian listing prints a length and a colour, and the two facts that decide whether the thing survives a move - the board and a warranty - are missing. This is the only unit read that prints both, with a ten-year term. It is not a solid-wood unit and it is not a finished piece: legs, doors and drawers cost extra, which the card says rather than hides. A buyer who wants a closed cabinet should price those in before comparing it with a Rs 15,000 closed unit.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the frame material, dimensions, warranty and what is sold separately. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
+       "why": "Board named, 180 x 40 x 64 cm, and a printed ten-year warranty.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "shoe-racks",
