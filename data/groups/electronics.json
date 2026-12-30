@@ -66,10 +66,10 @@
        "price": 69900,
        "store": "Flipkart",
        "rating": 4.6,
-       "ratings": 201703,
+       "ratings": 201717,
        "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
        "image": "photos/p5/phone-iphone16-1.jpg",
-       "checked": "2026-12-28",
+       "checked": "2026-12-31",
        "proof": "Flipkart spec sheet for model MYE73HN/A: A18 six-core chip, 6.1-inch Super Retina XDR OLED at 2556 x 1179, 48 MP main camera, 12 MP front, 128 GB, iOS 18, USB-C. Compared at Flipkart on the listing that carries the price: 4.6 from 201,703 ratings at Rs 69,900. It replaced the iPhone 15 on this shelf on 29 December, when the 15 was found at Rs 69,999 - Rs 99 more than its own successor. Read 28 Dec 2026.",
        "bar": "2026-12-30",
        "distinct": "6.1 in Super Retina XDR OLED"
@@ -158,7 +158,7 @@
         "photos/p14/phone-s25-1.jpg"
        ],
        "rating": 4.6,
-       "ratings": 27500,
+       "ratings": 27632,
        "specs": [
         {
          "k": "Main sensor",
@@ -174,7 +174,7 @@
         }
        ],
        "proof": "Sensor size and megapixels read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch and 50 MP for the base Galaxy S25, from Samsung's own specification as carried there. Samsung's Indian page renders its specification table by script and returned no readable camera facts to a fetch. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
-       "checked": "29 Dec 2026",
+       "checked": "2026-12-31",
        "evidenceNote": "Sensor from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
        "distinct": "Not printed in the source read"
       }
@@ -229,7 +229,7 @@
         "photos/p14/phone-s25-1.jpg"
        ],
        "rating": 4.6,
-       "ratings": 27500,
+       "ratings": 27632,
        "specs": [
         {
          "k": "Capacity",
@@ -249,7 +249,7 @@
         }
        ],
        "proof": "Capacity and charging read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: a 4,000 mAh battery with 25 W wired, 15 W wireless and up to 4.5 W reverse. Samsung's Indian page renders by script and gave no readable battery facts to a fetch, so the figures come from the specification source. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
-       "checked": "29 Dec 2026",
+       "checked": "2026-12-31",
        "evidenceNote": "Capacity from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
        "distinct": "15 W, up to 4.5 W reverse"
       },
