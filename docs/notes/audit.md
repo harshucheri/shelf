@@ -1749,3 +1749,11 @@ The branch had no gate anywhere, so the three remaining branches are now judgeab
 Gate: "Screen and brightness printed, battery days at typical use, a water rating, and the sensors named." Written from three reads - the Mi Band line at 4.2 from 181,086 and the Fitbit Air at 4.6 from 2,904 already on file, plus Xiaomi's own spec sheet for the Smart Band 9.
 
 **Xiaomi Smart Band 9** prints every fact the gate wants: a 1.62-inch AMOLED at 192 x 490 and up to 1,200 nits, up to 21 days typical on a 233 mAh battery, 5ATM, and accelerometer, gyroscope, optical heart rate and ambient light sensors. It is uncarded for one reason: Flipkart shows it at Rs 2,148 but no listing could be matched to the model to read its rating, and the 4.2 from 181,086 on file is the line's figure rather than this model's. A family figure is not this card's crowd.
+
+## Re-audit against the new bar: body-and-bath / body-wash, 30 Dec 2026
+
+**Pulled: Be Bodywise 1% Salicylic Acid Exfoliating Body Wash, Rs 349, 250 ml.** The card named its active and no complete formula. On a rinse-off the surfactant system is most of what touches the skin, and the card could not say what that system was, let alone defend it.
+
+**Carded in its place: CeraVe SA Smoothing Cleanser, 236 ml, Rs 1,169 on Nykaa, 4.4 from 2,978 ratings.** The maker publishes the full ingredient list: salicylic acid and gluconolactone, ceramides NP, AP and EOP, niacinamide, hydrolysed hyaluronic acid, mild surfactants (cocamidopropyl hydroxysultaine, sodium lauroyl sarcosinate) and no fragrance. Face and body, non-comedogenic, allergy tested. It costs more per wash than the bottle it replaced and earns the place on what is in it, not on price.
+
+**Left alone: body-lotion.** That branch is with the separate deep-research task and nothing there was touched, including the NIVEA Body Milk at Rs 359 that prompted the bar.

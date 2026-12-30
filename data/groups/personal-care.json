@@ -2464,42 +2464,48 @@
      "gate": "A wash for the body that cleans without stripping, in a size that survives daily showers.",
      "picks": [
       {
-       "brand": "Be Bodywise",
-       "name": "1% Salicylic Acid Exfoliating Body Wash, 250 ml",
-       "price": 349,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 46601,
-       "url": "https://www.flipkart.com/bodywise-1-salicylic-acid-exfoliating-body-wash/p/itm44e791eaca057?pid=BWSGBFXM9UX4QDYN",
-       "image": "photos/p9/bodywash-bodywise-salicylic.jpg",
+       "brand": "CeraVe",
+       "name": "SA Smoothing Cleanser, 236 ml",
+       "price": 1169,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 2978,
+       "ratingsNote": "4.4 from 2,978 ratings on Nykaa, read 30 Dec 2026 - a marketplace aggregate above the floor and above the thousand",
+       "url": "https://www.nykaa.com/cerave-sa-smoothing-cleanser-for-dry-rough-bumpy-skin-face-wash-with-salicylic-acid-ceramides/p/24898971",
+       "image": "photos/p23/bodywash-cerave-sa-1.jpg",
        "images": [
-        "photos/p9/bodywash-bodywise-salicylic.jpg"
+        "photos/p23/bodywash-cerave-sa-1.jpg"
        ],
        "specs": [
         {
-         "k": "Active",
-         "v": "Salicylic acid 1% w/w"
+         "k": "Actives",
+         "v": "salicylic acid and gluconolactone to exfoliate, with three ceramides (NP, AP, EOP), niacinamide and hydrolysed hyaluronic acid"
         },
         {
          "k": "Base",
-         "v": "Sulphate-free cleansing gel, 250 ml pump"
+         "v": "cocamidopropyl hydroxysultaine and sodium lauroyl sarcosinate - mild surfactants, not SLS"
         },
         {
-         "k": "Price",
-         "v": "Rs 349 for 250 ml, about Rs 140 per 100 ml"
+         "k": "Free of",
+         "v": "fragrance; the maker also states non-comedogenic and allergy tested"
         },
         {
-         "k": "Maker's claims",
-         "v": "Chamomile extract and pentavitin; 95.33% reduction in acne bacteria, from the brand's own material and not independently verified"
+         "k": "Use",
+         "v": "face and body, which is what makes it a body wash and not only a face wash"
+        },
+        {
+         "k": "Size and price",
+         "v": "236 ml at Rs 1,169 on Nykaa against an MRP of Rs 1,299"
         }
        ],
-       "proof": "4.3 from 46,601 ratings read on the Flipkart listing itself, Rs 349 for the 250 ml pump. The 1% salicylic acid is on the label; the bacteria-reduction figure is the brand's own claim and is stated here as a claim. Read 29 Dec 2026.",
-       "what": "A salicylic acid body wash: a sulphate-free cleansing gel with 1% salicylic acid, sold in a 250 ml pump, meant for the back, shoulders and chest where a face cleanser does not reach. The maker adds chamomile extract and pentavitin for soothing and moisture.",
-       "does": "It is the one body wash in this branch whose label states an active at a percentage you can read, and 1% salicylic is a sensible strength for a wash rather than a treatment. As a daily shower gel for someone with bumpy upper arms, a congested back or oily shoulders it does the job a plain gel does, plus a mild keratolytic effect, and the 46,601 ratings at 4.2 say people keep buying it.",
-       "beat": "What it cannot do is what the marketing implies. Salicylic acid needs contact time to unclog a pore, and a wash is on your skin for thirty seconds before it goes down the drain, so treat the body-acne claim as a mild help and not a treatment - a leave-on spray or a benzoyl peroxide wash is the thing for actual back acne. The 95.33% bacteria figure is the brand's own, from its own testing, and no independent source repeats it. Suits someone who wants a better everyday gel, not someone treating acne.",
-       "ratingsNote": "on Flipkart",
-       "checked": "2026-12-29",
-       "why": "Clears the blocked pores on upper arms and back in the shower, over weeks."
+       "proof": "Rs 1,169 on Nykaa for 236 ml, against an MRP of Rs 1,299, read 30 Dec 2026, with 4.4 from 2,978 ratings on the same page. The formula is the maker's own, read from CeraVe's product page the same day, including the full ingredient list: salicylic acid and gluconolactone, ceramides NP, AP and EOP, niacinamide, hydrolysed hyaluronic acid, mild surfactants and no fragrance.",
+       "what": "A fragrance-free salicylic cleanser with three ceramides, mild surfactants and a published full ingredient list.",
+       "does": "It clears the blocked pores on upper arms, back and chest over weeks rather than in one wash, and it does it without stripping - the surfactants are the mild ones, and the ceramides and niacinamide are there to leave the barrier better than they found it. It works on the face as well, which is why one bottle covers both.",
+       "beat": "This is the card the new bar asks for: the full ingredient list is published, the actives are named with their partners, and the surfactants are the gentle class rather than SLS. The card it replaces, Be Bodywise's 1% salicylic wash at Rs 349, named its active and no complete formula, and on a rinse-off the surfactant system is most of what touches the skin. Price is not the reason either way: at Rs 1,169 for 236 ml this costs more per wash than the D2C bottle, and it earns the place on what is in it.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's product page (cerave.com) read 30 Dec 2026 for the full ingredient list, the actives, the surfactant class and the fragrance-free and non-comedogenic statements; price and rating read live on Nykaa the same day. The card replaces Be Bodywise 1% Salicylic Acid Body Wash under the 30 Dec standing bar on best ingredients.",
+       "why": "Salicylic acid with three ceramides and niacinamide, in a fragrance-free mild base.",
+       "bar": "2026-12-30"
       }
      ]
     },
