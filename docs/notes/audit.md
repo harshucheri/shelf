@@ -5458,3 +5458,14 @@ Harsh, 30 Dec 2026: "don't write reason just list product when it's time". The r
 **Chemist at Play: the maker's tab exists, it is just not chemistatplay.com.** That domain is a parked placeholder - it answered "hello." after a browser check - which is why the composition had been read off a decoder. The brand's own store is innovist.com, which sells the same 5% AHA underarm roll-on and prints "No Aluminium & No Alcohol", 24 hour odour protection, 5% AHA, 4.7 from 11.9K reviews, at Rs 483 for 75 ml. The card's alcohol and aluminium claims now rest on the maker's own store, not a decoder, and the card prices the 40 ml Flipkart box it names. Count re-read today: 4.3 from 57,452.
 
 **Standing note for the rest of this re-audit**: a brand's store may sit on a domain that is not the brand name. Chemist at Play's is innovist.com. Finding the maker's tab is part of the read, not a reason to fall back on a decoder.
+
+## Personal care, open: the iO9 card contradicts itself (found 31 Dec 2026, not yet fixed)
+
+Read while starting the dental pass. The card is "Oral-B iO9 electric toothbrush, Rs 10,898, Flipkart, 4.4 from 9 ratings". Four things are wrong with it and none of them is the price:
+
+- **The replacement interval contradicts the proof.** The spec says "Every 3 months, the interval Oral-B states"; the proof says "Oral-B prints no replacement interval, so three months a head is dental advice rather than a maker figure". One of the two is false and I will not guess which until the maker's manual is read again.
+- **The head count carries a number nobody can read.** "rated 9.6 from 197 ratings" appears in the proof; 9.6 is not on a five-star scale and no page is named for it.
+- **The distinct spec is about the heads, not the brush.** It reads "iO Ultimate Clean, Rs 952 for a pack of two on Flipkart, about Rs 476 a head". The card face is supposed to carry one printed spec of the product itself.
+- **The specs argue.** "About Rs 1,904 a year in heads - roughly two-fifths of the Sonicare's running cost" is a comparison, which belongs in this file, not on the card.
+
+The card also sits on 9 ratings, which makes it the first no-crowd case in the dental pass: the branch must either name a crowd-rated alternative on the page or record here that none exists. This is the first item of the next run.
