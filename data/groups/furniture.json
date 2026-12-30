@@ -510,7 +510,7 @@
     {
      "slug": "ergonomic-mesh",
      "name": "Ergonomic mesh",
-     "gate": "Seat height range, back height, gas-lift class and a warranty term printed by the maker.",
+     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
      "picks": [],
      "more": [
       {
@@ -545,7 +545,7 @@
     {
      "slug": "executive",
      "name": "Executive",
-     "gate": "The seat height and the overall height printed, a warranty term, and the gas lift described.",
+     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
      "empty": "Read on 30 Dec 2026. Height and four tilt locks, with no mechanism maker and no leather grade. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
      "emptyHead": "No product clears the bar",
      "picks": [],
@@ -564,7 +564,7 @@
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
-     "gate": "The recline range, the gas-lift class, the weight it holds and a warranty term.",
+     "gate": "Seat height range and back height from the seat printed, the mechanism named by type (synchro, tilt lock, knee tilt), the load rating where the maker states one, and the warranty term where the maker states one. A chair that prints the range and the mechanism is cardable; a chair that prints neither is not, and the card says what the maker withholds.",
      "emptyHead": "No product clears the bar",
      "empty": "Read on 30 Dec 2026. A 180-degree recline and a gas lift class, with the foam density and mechanism unnamed. What would open this is a chair that prints both. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
      "picks": [],
