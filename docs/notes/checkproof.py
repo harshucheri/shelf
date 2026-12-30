@@ -85,6 +85,16 @@ for f in sorted(set(r[0] for r in rows)):
             if len(g) > 110:
                 fails.append(('%s %s/%s' % (f.split('/')[-1], c['slug'], b['slug']), 'branch gate is %d characters and will truncate at two lines' % len(g)))
 
+# The card face holds three plain lines at phone width (Harsh, 30 Dec 2026: two or
+# three sentences, what the thing is and what it does, no essay). 150 characters is
+# where a line truncates; about 95 is where a fourth line starts. This is a report,
+# not a failure, so the count stays visible while the pass runs.
+LONG = [r for r in rows if len(r[3].get('why') or '') > 95]
+if LONG:
+    print('\nReason runs past three lines (target 95 characters): %d' % len(LONG))
+    for f, cslug, bslug, p in LONG[:12]:
+        print('  %-70s %d chars' % ((p.get('brand') or '') + ' ' + (p.get('name') or '')[:34], len(p['why'])))
+
 for w, why in fails:
     print('FAIL %-95s %s' % (w, why))
 if photo_less:

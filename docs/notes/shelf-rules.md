@@ -516,3 +516,23 @@ that cleared the bar is now a candidate for replacement, not a safe default.
 The dosa batter category caught itself twice on the same fault. The gate was written from expectation - "whether it is a fresh batter with days of shelf life or a heat-treated one that keeps for months" - and the first three reads showed that no such choice exists in India: every batter sold online is a refrigerated pouch with about a week of keeping. The card was right and the page argued with itself, in the lede, before a reader reached the card.
 
 The rule: read three products in the category first, then write the gate from what the market actually is. A gate written before the reads is provisional and must be rewritten once they land; a category with a gate and no cards is carrying an untested claim about the market, and the reader sees it as one. Applied to hing, jaggery, millets, copper, camphor, cotton, protein powders, makhana and kombucha: each gate gets rewritten after its first three reads, and the rewrite is reported rather than done quietly.
+
+## Slow down: three reads, and the third is the maker's own document (30 Dec 2026)
+
+Harsh's instruction, relayed by main: do not be in a rush, research properly, then put up a product. It changes the standard of evidence, not just the amount of it.
+
+- **Three reads before a gate, and the third read is the maker's own technical or clinical document** - the instructions for use, the spec sheet, the lab report, the clinical indications page - not a retailer's copy of the marketing line. If the maker publishes nothing, the card says that in the open and the branch stays empty.
+- **No card goes up on a single retailer page plus a reason.** A category without its three reads stays empty and says so.
+- **The 175-card re-read is not a patch pass.** Removing a clause from a reason is fine. Where a card stands on value, the category gets re-read and re-gated properly before anything replaces it. It takes the days it takes.
+- **The LumboTrain is the shape**: maker's printed indications, a stated mechanism, sizing by measurement in centimetres, and a price at a distributor rather than an import markup. The same standard applies to a Rs 200 object.
+
+Reporting stays fast: each replacement goes to main as it lands.
+
+## The card face is three plain lines (30 Dec 2026)
+
+Harsh: "its fine if you briefly describe what its features are in simple language in 2-3 line max dont waste lot of time of anyone app should be simple to use".
+
+- **The reason on the card face is at most two or three plain sentences** - what the thing is and what it actually does. No essay, no mechanism explained twice, no paragraph a reader has to work through.
+- **The depth moves, it does not disappear.** The reads, the sources, the lab report number and the evidence class stay behind "How this was checked", collapsed. The card stays simple; the proof stays available.
+- **This is not permission to card something unread.** A properly read card should still read as three plain lines; the work is in the panel, not the face.
+- **Applied backwards.** Any reason that would run past three lines gets cut to what the object is and does, with the rest moved into the panel. `checkproof.py` now reports the count of reasons over 95 characters (about where a fourth line starts) so the pass has a number attached; 150 characters remains the hard truncation failure.
