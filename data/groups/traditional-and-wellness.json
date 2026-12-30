@@ -33,7 +33,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the percentage of asafoetida resin in the compound and the flour it is cut with."
+     "empty": "Nothing has been read for this branch yet. Compounded hing is where the market hides: the pack usually says asafoetida and prints a percentage of resin nowhere, so a buyer cannot tell a 10 per cent compound from a 50 per cent one. What would card this is a maker who prints the resin percentage and the flour it is cut with, at a price that makes the two comparable - which in India means a branded spice house with a lab-backed label rather than a loose packet."
     },
     {
      "slug": "pure-hing",
@@ -41,7 +41,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a pure resin sold here with its origin and grade printed."
+     "empty": "Nothing has been read for this branch yet. Pure hing is sold by grade and origin, and the listings print neither - the difference between a Kandhari and a Hing Lal is the whole price. What would card this is a pure resin sold here with its origin and grade printed on the pack, which in practice means an importer selling under its own label rather than a marketplace sachet."
     }
    ]
   },
@@ -83,7 +83,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a miller who prints the wheat variety, the extraction rate and the milling date."
+     "empty": "Nothing has been read for this branch yet. Atta is sold on the word 'chakki' and nothing else: the wheat variety, the extraction rate and the milling date are the three facts that decide how it behaves in a dough, and no listing read so far prints them. What would card this is a miller who prints the variety, the extraction rate and the milling date on the pack - a stone-mill brand with a date code rather than a national flour pack."
     }
    ]
   },
@@ -160,7 +160,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the alloy, the weight and the forming."
+     "empty": "Nothing has been read for this branch yet. Brass is an alloy, and the listings sell it as a colour: the zinc content is what decides whether a vessel is food-grade brass or a decorative mix, and nobody prints it. What would card this is a maker who prints the alloy, the weight and how the vessel was formed - spun, cast or hand-raised - which is what separates a usable kadai from a showpiece."
     }
    ]
   },
@@ -177,7 +177,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the camphor content against the filler, and the burn time."
+     "empty": "Nothing has been read for this branch yet. Camphor tablets are mostly filler: the pack prints a weight and not the camphor content against it, so two packs at the same price can differ several times over in what actually burns. What would card this is a maker who prints the camphor content against the filler and a burn time, which in India means a pooja brand with a proper label."
     }
    ]
   },
@@ -194,7 +194,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the cotton count, the weave and where it was woven."
+     "empty": "Nothing has been read for this branch yet. Handloom is sold as a story and not a specification: the cotton count, the weave and where it was woven are the three facts that decide whether a shirt survives a summer, and the listings print none of them. What would card this is a maker or a co-operative that prints the count, the weave and the weaving centre, which is how handloom sarees are already sold."
     }
    ]
   },
@@ -211,7 +211,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is an accredited lab result on protein content per scoop and heavy-metal screening for a brand sold here."
+     "empty": "Nothing has been read for this branch yet, and this is the branch where the bar matters most. Protein powder is the category with the widest gap between the label and the tub: the number that matters is protein per scoop measured by a lab, plus a heavy-metal screen, and almost nothing sold here publishes either. What would card this is an accredited lab result on protein content per scoop and heavy-metal screening for a brand sold in India - a certificate of analysis, not a nutrition table."
     }
    ]
   },
@@ -228,7 +228,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a packer who prints the grade (the count per kilo) and the roast, at a price that makes the grade comparable."
+     "empty": "Nothing has been read for this branch yet. Makhana is graded by count per kilo - the smaller the count the bigger the pop - and the packs sell by weight without the grade, so a 100 g pack can be two very different products. What would card this is a packer who prints the grade and the roast at a price that makes the grade comparable, which in India means a Bihar-sourced brand rather than a mixed marketplace listing."
     }
    ]
   },
@@ -245,7 +245,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a brewer who prints the sugar at bottling and whether the bottle is live, unpasteurised and cold-chain."
+     "empty": "Nothing has been read for this branch yet. Kombucha is a live drink and the listings treat it as a soft drink: the sugar at bottling and whether the bottle is unpasteurised and cold-chain are the two facts that decide whether it is kombucha or flavoured tea, and no pack read so far prints either. What would card this is a brewer that prints both, which means a small brewery selling through its own store with a batch date rather than a shelf-stable bottle in a supermarket."
     }
    ]
   }

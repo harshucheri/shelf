@@ -150,7 +150,7 @@
      "slug": "track-lights",
      "name": "Track lights",
      "gate": "Lumens per head, the track standard, and a CRI figure, with the number of heads per metre.",
-     "empty": "Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp behind them carries 928.",
+     "empty": "Read on 30 Dec 2026. Track and spot lights are 3.9 from 1,358 ratings, and the wall lamp behind them carries 928 - both under the floor. The gate asks for lumens per head, the track standard and a CRI figure, with the number of heads printed. None of the listings read prints lumens per head or a CRI, which is what decides whether a track light flatters a room or makes it look like a shop. What would open this is a branded track head with its lumens, beam angle and CRI printed, sold with a stated track standard.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     }
@@ -291,7 +291,7 @@
      "slug": "strips",
      "name": "Strips",
      "gate": "Lumens per metre, the LED density and the colour range, with the driver and the adhesive included.",
-     "empty": "What sells as an LED strip is a rice-light string: 4.1 from 11,517 ratings (Rs 298) and 4.1 from 6,498 (Rs 187).",
+     "empty": "Read on 30 Dec 2026. What sells as an LED strip here is a rice-light string: 4.1 from 11,517 ratings at Rs 298 and 4.1 from 6,498 at Rs 187. Philips' WiZ 2-metre smart strip prints its 20 W, its 16 million colours and its warm-to-cool white range, and prints no lumens per metre - which is the gate's first fact. What would open this is a strip that prints lumens per metre and LED density; the nearest thing read, Wipro's Garnet 25 W 5 m warm white, does print 2,250 lumens and 60 LED per metre at Rs 451, and it is a plain single-colour strip with no driver in the box, so it belongs to a lighting branch rather than this smart one.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -299,7 +299,7 @@
      "slug": "panels",
      "name": "Panels",
      "gate": "Lumens and colour range with the protocol, and a local control path that survives an outage.",
-     "empty": "Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6.",
+     "empty": "Read on 30 Dec 2026. Smart panels come back in ones and twos: the best is 4.1 from 26 ratings, and the rest are motion sensors at 3.4 to 3.6. The gate asks for lumens, colour range, the protocol and a local control path that survives the cloud going down. Nothing read prints lumens or names a protocol. What would open this is a panel from a lighting brand - Philips Hue, Wipro, Syska - with lumens and the protocol printed and a local fallback described.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     }
@@ -316,7 +316,7 @@
      "slug": "wall-mirrors",
      "name": "Wall mirrors",
      "gate": "Glass thickness and the mounting hardware, with the size in centimetres rather than a guess.",
-     "empty": "Wall mirrors are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969.",
+     "empty": "Read on 30 Dec 2026. Wall mirrors here are sticker mirrors: 4.2 from 6,070 ratings at Rs 243 for a 24 cm acrylic strip, and the next is 3.8 from 2,969. The gate asks for glass thickness and the mounting hardware with the size in centimetres, because an acrylic sheet is not a mirror and a sticker is not a mounting. What would open this is a glass mirror that prints its thickness, its size and the brackets, which in this market means a mirror sold by a glass or bathroom brand rather than a marketplace sheet.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -324,7 +324,7 @@
      "slug": "full-length",
      "name": "Full length",
      "gate": "Height and width in centimetres, the mounting type, and glass that does not distort at the edge.",
-     "empty": "The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349, and nothing else in the branch is close.",
+     "empty": "Read on 30 Dec 2026. The ARTMENT arched floor mirror is 4.5 from 997 ratings at Rs 4,349 and nothing else in the branch is close - which is a good product with a sample just under a thousand. The gate asks for height and width in centimetres, the mounting type and glass that does not distort. What would open this is the same mirror with its dimensions and glass spec printed, or a second full-length mirror from a furniture brand that prints them, so the branch can compare rather than present one.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -332,7 +332,7 @@
      "slug": "bathroom",
      "name": "Bathroom",
      "gate": "A demister or fog resistance named, an IP rating, and mounting that holds on a wet wall.",
-     "empty": "Bathroom mirrors are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411.",
+     "empty": "Read on 30 Dec 2026. Bathroom mirrors here are stick-on acrylic sheets: 3.8 from 34,269 ratings at Rs 298 and 4.0 from 11,239 at Rs 411. The gate asks for a demister or a named fog resistance, an IP rating, and mounting that holds on a wet wall - an acrylic sheet has none of the three. What would open this is a mirror with an IP rating and a demister printed, which is a bathroom-brand product rather than a marketplace accessory.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -382,7 +382,7 @@
      "slug": "machine-made",
      "name": "Machine-made",
      "gate": "Pile height and material, the size in feet, and whether it is tufted or woven.",
-     "empty": "Machine-made carpets are 4.0 from 28,977 ratings (Rs 338 for a 5x7) and 3.8 from 25,748.",
+     "empty": "Read on 30 Dec 2026. Machine-made carpets are 4.0 from 28,977 ratings at Rs 338 for a 5x7 and 3.8 from 25,748 - a huge crowd for a cheap object, and the scores say what the buyers think of it. The gate asks for pile height and material, the size in feet, and whether it is tufted or woven. None of the listings read prints pile height. What would open this is a carpet that prints its pile height, its material and its construction, which in India means a carpet brand with a range rather than a marketplace roll.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -390,7 +390,7 @@
      "slug": "dhurries",
      "name": "Dhurries",
      "gate": "The material and weave named, the size in feet, and a care route that survives a wash.",
-     "empty": "Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750.",
+     "empty": "Read on 30 Dec 2026. Cotton dhurries sell as 4x6 floor coverings at 4.0 from 22,674 ratings, and the silk-blend ones behind them carry 750. The gate asks for the material and weave named, the size in feet, and a care route that survives a wash. The listings read print none of the three. What would open this is a dhurrie from a weaving house or a state handicrafts outlet that names the cotton, the weave and the size.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     }
@@ -423,7 +423,7 @@
      "slug": "roller-blinds",
      "name": "Roller blinds",
      "gate": "The fabric's opacity, the width and drop in centimetres, and the mounting brackets included.",
-     "empty": "Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1, and the next is 4.6 from 23.",
+     "empty": "Read on 30 Dec 2026. Roller blinds sell in ones and twos: the best carries 41 ratings at 4.1 and the next is 4.6 from 23, so there is no crowd to judge. The gate asks for the fabric's opacity, the width and drop in centimetres, and the mounting bracket. None of the listings read prints opacity. What would open this is a blind from a made-to-measure supplier that prints the fabric's opacity and the exact bracket, which is a different kind of seller from a marketplace listing.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -431,7 +431,7 @@
      "slug": "roman-blinds",
      "name": "Roman blinds",
      "gate": "The fabric weight, the fold type, and the exact width and drop with the mounting.",
-     "empty": "Roman blinds are 4.1 from 171 ratings and 4.0 from 117; the 4.7 listing carries 16.",
+     "empty": "Read on 30 Dec 2026. Roman blinds are 4.1 from 171 ratings and 4.0 from 117, with a 4.7 listing carrying 16 - thin at every price. The gate asks for fabric weight, the fold type and the exact width and drop with the mounting. Nothing read prints fabric weight. What would open this is a made-to-measure roman blind that prints its fabric weight and fold type.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },

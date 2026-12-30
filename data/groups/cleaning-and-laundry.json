@@ -541,7 +541,7 @@
      "slug": "sensor-bins",
      "name": "Sensor bins",
      "gate": "Litres, the sensor's range and the power source, with a manual override for when the battery dies.",
-     "empty": "Sensor bins sit at 4.1 from 223 and 4.1 from 20. The category is small, and a bin whose lid stops sensing is a bin you throw away rather than repair.",
+     "empty": "Read on 30 Dec 2026. The branch is thin at both ends: sensor bins sit at 4.1 from 223 ratings and 4.1 from 20, so the best-selling sensor bin has a sample too small to be a verdict. The gate asks for litres, the sensor's range and the power source, with a manual override for when the battery dies - and a bin whose lid stops sensing is a bin you throw away rather than repair. What would open this is a bin that prints all four, which in India means a branded kitchen bin rather than the no-name listings that dominate the search.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },

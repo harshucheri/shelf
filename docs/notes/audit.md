@@ -1709,3 +1709,7 @@ Main asked that an empty garden branch say what it would take to fill it and whi
 ## Garden branch finished as a decision: seeds / vegetables, 30 Dec 2026
 
 **Ugaoo tomato seeds, Rs 99 for 600 mg.** No variety name, no germination percentage, no packed-on date - all three are what the gate asks for and all three are absent from the page. What would open the branch is an agricultural seed brand (Indo-American, VNR, Known-You) sold through agri retail, where the packet is legally required to print germination and packing date.
+
+## The 24 short notes finished as decisions, 30 Dec 2026
+
+Main's evening instruction: every empty branch ends with the same full reason as the other 155. Twenty-four had a short note; all 24 now carry what sells, which gate fact is missing, and what would open the branch. None of them invented a read: where nothing had been read, the note says "nothing has been read for this branch yet" and names the fact a maker would have to print. Where a near-miss exists it is named - Taparia's SL 1012 at 4.1 from 436 in spirit levels, ARTMENT's arched mirror at 4.5 from 997, Wipro's Garnet strip printing 2,250 lumens and 60 LED/m at Rs 451 against Philips' WiZ strip which prints no lumens per metre.
