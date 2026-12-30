@@ -1783,3 +1783,13 @@ The deep-research task reported and the branch is carded again, in four parts. B
 **Gate rewritten** from "something that softens a cracked heel rather than perfuming it" to "a cream that prints its urea strength and a keratolytic, with no parfum, and a price per 100 g", because the old one could be cleared by a perfumed balm.
 
 **Nothing higher-strength could be carded, and the branch note says so.** Flexitol Heel Balm at 25% urea is the reference product and in India it is an import at Rs 1,919 to Rs 2,099 for 56 g from resellers, with no Indian listing and no local buyer count. The Indian 25% and 40% products print a defensible strength and have no crowd: Clensta 25% roll-on Rs 249 at 4.5 from 23 reviews, smartdrops 25% Rs 158 with no rating, NMF e 40% Rs 490 at 4.1 from 2 reviews, HALPERN 40% with 2% salicylic Rs 197 and NOXUVO 40% with 2% salicylic Rs 298 with none. What would open a second card is any of those reaching a four-figure rating count.
+
+## Re-audit against the new bar: body-and-bath / intimate wash, 30 Dec 2026
+
+**Kept, with the card corrected: i-feel Gentle Intimate Wash, 100 ml, Rs 175 on Flipkart, 4.3 from 3,985 ratings (read 28 Dec; the page returns the seller's 4.1 rather than the product's figure to a text fetch today).** The card used to say the pH was "balanced, printed on the pack - the listing gives no number". That was wrong: the number is 3.5, printed in the product's own name on 1mg, and the full sixteen-item list is published on 1mg and on INCIDecoder, agreeing item for item - lauryl, decyl and coco glucoside with cocamidopropyl betaine, lactic acid, glycerin, phenoxyethanol, fragrance, tea tree, aloe, tulsi, neem. On that list the card now rests: sugar surfactants rather than soap or sulphate, lactic acid at a printed 3.5, no alcohol, no paraben.
+
+The fragrance is stated rather than glossed: parfum is twelfth of sixteen and the tea tree oil perfumes too, which is the one thing that would send a reader with reactive skin elsewhere.
+
+**Gate rewritten** from "a wash for that skin that does not sting, pH balanced rather than a scented shower gel" to "a wash that prints its pH number, carries lactic acid, and names where the fragrance sits", because "pH balanced" is the phrase every bottle prints and none of them means anything by it.
+
+**Read and not carded:** Sebamed Feminine Intimate Wash 3.8, Rs 650 on Flipkart, out of stock at the read and 4.3 from 2 reviews - a price on an out-of-stock listing is not a price. Lactacyd Feminine Hygiene Wash, 100 ml at Rs 329 on 1mg, whose printed list carries SLS and perfume and whose pH is not printed on the Indian listing.

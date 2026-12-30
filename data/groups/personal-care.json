@@ -2911,7 +2911,7 @@
     {
      "slug": "intimate-wash",
      "name": "Intimate wash",
-     "gate": "A wash for that skin that does not sting, pH balanced rather than a scented shower gel.",
+     "gate": "A wash that prints its pH number, carries lactic acid, and names where the fragrance sits.",
      "picks": [
       {
        "brand": "i-feel",
@@ -2936,20 +2936,24 @@
         },
         {
          "k": "pH",
-         "v": "Balanced, printed on the pack - the listing gives no number"
+         "v": "3.5, printed in the product's own name"
         },
         {
-         "k": "Free from",
-         "v": "Sulphates, parabens, alcohol"
+         "k": "Base",
+         "v": "Glucoside surfactants, no sulphate, no alcohol"
+        },
+        {
+         "k": "Fragrance",
+         "v": "Parfum at 12 of 16, tea tree oil also perfuming"
         }
        ],
-       "proof": "Rs 175 on the listing that carries it, read 28 Dec 2026. 4.3 from 3,985 ratings on the Flipkart listing that carries the 175 price for 100 ml",
-       "what": "A 100 ml bottle of wash made for the vulva rather than for the body: pH balanced, without the sulphates and soap that strip the skin there, with tea tree, neem and tulsi in it for odour and itch.",
-       "does": "The job is a mild cleanser at the right pH, and that is what the label describes: no soap, no sulphate, no alcohol, and a pH stated on the pack. Used externally in the shower it does what a plain water rinse cannot on a hot Delhi day, without the stinging a body wash leaves behind.",
-       "beat": "It wins on evidence: 3,985 ratings at 4.3, and 175 rupees for 100 ml with a 300 ml at 94 rupees per 100 ml behind it. Where it loses is on what the herbs can do: tea tree and neem are the reason for the itch and odour claim, and a wash sits on the skin for twenty seconds before it is rinsed off, so the antiseptic in the name is doing less than the mild base is. It is a cleanser, not a treatment, and a wash will not fix an infection that needs a doctor. Cost to own is about 700 rupees a year at daily use.",
-       "checked": "2026-12-28",
+       "proof": "Rs 175 for the 100 ml on the Flipkart listing today, 30 Dec 2026, Rs 166 with the offer shown; 4.3 from 3,985 ratings on the same listing, read 28 Dec 2026. The pH is 3.5 in the product's own name on 1mg and in INCIDecoder's record, and the sixteen-item list comes from both, agreeing item for item: aqua, lauryl glucoside, cocamidopropyl betaine, decyl glucoside, coco-glucoside, lactic acid, PEG-7 glyceryl cocoate, glycerin, phenoxyethanol, triethylene glycol, citric acid, fragrance, tea tree oil, aloe, tulsi and neem.",
+       "what": "A 100 ml wash for the vulva, printed at pH 3.5 and built on glucoside surfactants with lactic acid, no sulphate and no alcohol.",
+       "does": "The base is the point: lauryl, decyl and coco glucoside with cocamidopropyl betaine clean without the soap and sulphate that strip that skin, and lactic acid at a printed 3.5 holds the acidity the area keeps on its own. Sixteen ingredients, all printed, and no alcohol or paraben among them.",
+       "beat": "Where it loses is the fragrance: parfum sits twelfth of sixteen and the tea tree oil perfumes as well, so it is not the wash for skin that has already reacted. What it beats is the shelf's default, a scented shower gel on a soap base with no pH printed at all. Cost to own is about 700 rupees a year at daily use, Rs 94 per 100 ml in the 300 ml.",
+       "checked": "2026-12-30",
        "ratingsNote": "on Flipkart",
-       "why": "A mild wash at the right acidity, with no soap or sulphate to disturb it."
+       "why": "A 3.5 wash on sugar surfactants, with lactic acid and the fragrance named at 12 of 16."
       }
      ]
     }
