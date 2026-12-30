@@ -675,10 +675,10 @@
       {
        "brand": "Sony",
        "name": "WF-1000XM5 earbuds",
-       "price": 14240,
+       "price": 14990,
        "store": "Flipkart",
        "rating": 4.2,
-       "ratings": 831,
+       "ratings": 832,
        "ratingsNote": "4.2 from 831 ratings and 78 reviews on Flipkart, read 30 Dec 2026 - under the 1,000 comfortable figure, so the count stays on the face",
        "url": "https://www.flipkart.com/sony-wf-1000xm5-best-noise-cancelling-multi-point-upto-36hrs-battery-bluetooth-headset/p/itm86886b74b3256?pid=ACCGTAGXNBYK6BRZ",
        "image": "photos/p22/earbuds-sony-wf1000xm5-1.jpg",
@@ -712,7 +712,7 @@
         }
        ],
        "proof": "Rs 14,240 on Flipkart, read 30 Dec 2026, with 4.2 from 831 ratings and 78 reviews on the same page. Every deciding figure is Sony's own, from its India specification page read the same day: 8.4 mm closed dynamic driver, 5.9 g an earbud, 8 hours with noise cancelling on and 12 with it off, SBC/AAC/LDAC/LC3, IPX4, multipoint. The noise-cancelling figure is not Sony's: SoundGuys measures it at 8.7/10.",
-       "checked": "2026-12-30",
+       "checked": "2026-12-31",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, battery and codecs; the ANC figure is SoundGuys' measurement, named as a measurement and not as a maker claim. Rating is Flipkart's, read live the same day.",
        "bar": "2026-12-30",
        "distinct": "8.4 mm closed dynamic, 5.9 g an earbud with the M tip"
@@ -768,7 +768,7 @@
        "price": 5999,
        "store": "Flipkart",
        "rating": 4.1,
-       "ratings": 5396,
+       "ratings": 5397,
        "ratingsNote": "4.1 from 5,396 ratings and 523 reviews on Flipkart, read 30 Dec 2026",
        "url": "https://www.flipkart.com/nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth/p/itm2d49dccfaa98b",
        "image": "photos/p22/earbuds-nothing-eara-1.jpg",
@@ -802,7 +802,7 @@
         }
        ],
        "proof": "Rs 5,999 on Flipkart, read 30 Dec 2026, with 4.1 from 5,396 ratings and 523 reviews. The ANC depth, battery in both ANC states, codecs, water ratings and weight are Nothing's own from its product page, read the same day: 45 dB claimed ANC, 5.5 hours with ANC on and 24.5 with the case, AAC/SBC/LDAC, IP54 buds and IPX2 case, 4.8 g an earbud.",
-       "checked": "2026-12-30",
+       "checked": "2026-12-31",
        "evidenceNote": "Maker's product page (nothing.tech) read 30 Dec 2026 for ANC claim, battery in both states, codecs, water and weight. Rating is Flipkart's, 4.1 from 5,396, read live. The battery complaint is from the written reviews, not from a test, and the card says so by quoting owners rather than asserting a failure rate.",
        "bar": "2026-12-30",
        "distinct": "up to 45 dB, the maker's claim, adaptive across three levels"
@@ -867,10 +867,10 @@
       {
        "brand": "JBL",
        "name": "Flip 6 speaker",
-       "price": 7999,
+       "price": 8999,
        "store": "Flipkart",
        "rating": 4.5,
-       "ratings": 7726,
+       "ratings": 7731,
        "ratingsNote": "4.5 from 7,726 ratings and 863 reviews on Flipkart, read 30 Dec 2026",
        "url": "https://www.flipkart.com/jbl-flip-6-12hr-playtime-customize-audio-app-ip67-rating-portable-30-w-bluetooth-speaker/p/itm27c3ec950e415",
        "image": "photos/p22/speaker-jbl-flip6-1.jpg",
@@ -904,7 +904,7 @@
         }
        ],
        "proof": "Rs 7,999 on Flipkart, read 30 Dec 2026, with 4.5 from 7,726 ratings and 863 reviews. The acoustic and battery figures are JBL's own from its specification sheet read the same day: a racetrack woofer with a separate tweeter and two passive radiators, 20 W RMS, 63 Hz-20 kHz, a 17.28 Wh battery for up to 12 hours, IP67.",
-       "checked": "2026-12-30",
+       "checked": "2026-12-31",
        "evidenceNote": "Maker's specification sheet (jbl.com) read 30 Dec 2026 for drivers, output, response, battery and IP rating. Price and rating read live on the Flipkart listing the same day.",
        "bar": "2026-12-30",
        "distinct": "a 45 x 80 mm racetrack woofer plus a separate tweeter, with two passive radiators"
