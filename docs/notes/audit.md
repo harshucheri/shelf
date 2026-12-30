@@ -1613,3 +1613,15 @@ Main's addition, applied to every chair card: where a chair prints no load ratin
 **Wakefit's own variant ladder (same page).** The plywood frame variants print 18mm MR plywood and a 3-year warranty at Rs 16,539 non-storage and Rs 17,850 for manual box storage. So the board is printed - for a different SKU than the one carrying the 12,288 ratings. That is the Karam lesson: a family match is not the card's crowd, so nothing was carded rather than borrowing the rated listing's score for a plywood bed.
 
 **What would open both branches:** a listing that names the board on the rated SKU, or a confirmed match between the plywood SKU and a marketplace listing.
+
+## Carded: furniture / wardrobes / hinged, IKEA PAX, 30 Dec 2026
+
+**IKEA PAX wardrobe combination, 150 x 58 x 201 cm, Rs 26,750, no marketplace aggregate.** The board is named in full (particleboard with honeycomb-paper fibreboard, paper foil, laminate, melamine foil, plastic edging), all three dimensions are printed, and the warranty is ten years - the only wardrobe read that prints all three, so it opens the branch.
+
+## Read but not carded: wardrobes, three reads, 30 Dec 2026
+
+**Godrej Interio Slimline 2-door with locker (Flipkart).** 4.2 from 590 ratings by verified buyers, Rs 29,790, 1-year manufacturer warranty. Neither Flipkart's specification block nor interio.com's own product page prints a steel gauge or describes the lock, which are the two facts the steel-almirah gate asks for. That is the third time this week a gate has asked for a component fact that nobody publishes - the same shape as the gas-lift class - but the lock is describable in a way a gas-lift class is not, so the gate stays and the branch stays empty until a maker prints it.
+
+**Godrej Interio Neolite 2-door steel almirah (Flipkart).** No ratings on the listing at all, so it fails the floor before the gate.
+
+**Wakefit Twill 2-door wardrobe.** Engineered wood, three adjustable shelves and one fixed, 1-year warranty, Rs 9,900. "Engineered wood" is not a board grade, so the hinged gate fails on the first clause.

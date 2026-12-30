@@ -296,10 +296,56 @@
      "slug": "hinged",
      "name": "Hinged",
      "gate": "The board named, all three dimensions printed, and a warranty term.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Chosen for board, dimensions and warranty. What would open this is a wardrobe that names the board grade and the hinge maker. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "PAX wardrobe combination, 150 x 58 x 201 cm",
+       "price": 26750,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one.",
+       "url": "https://www.ikea.com/in/en/p/pax-wardrobe-combination-white-s09385673/",
+       "image": "photos/p23/wardrobe-ikea-pax-1.jpg",
+       "images": [
+        "photos/p23/wardrobe-ikea-pax-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "particleboard, with particle- and fibreboard using honeycomb paper filling of 100 per cent recycled paper, paper foil, laminate and melamine foil, plastic edging"
+        },
+        {
+         "k": "Size",
+         "v": "150 cm wide, 58 cm deep, 201 cm tall"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years, printed by IKEA"
+        },
+        {
+         "k": "Inside",
+         "v": "one 100 cm clothes rail section and one shelved section with mesh baskets; the rail holds about 40 shirts on hangers"
+        },
+        {
+         "k": "Assembly",
+         "v": "the frame can be built upright if the ceiling is at least 202 cm; a sliding door needs 205 cm"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 26,750 against an MRP of Rs 53,500, including tax; delivery and assembly are charged separately"
+        }
+       ],
+       "proof": "Rs 26,750 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 53,500, with delivery and assembly charged separately. The facts are IKEA's own from the same page: particleboard with honeycomb-paper fibreboard, paper foil, laminate and melamine foil, 150 x 58 x 201 cm, a 10-year warranty, a rail that holds about 40 shirts, and the 202 cm ceiling the frame needs to be assembled upright. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A wardrobe that prints its board, its three dimensions and a ten-year warranty, in a category where most listings print a colour.",
+       "does": "It gives a 100 cm hanging run and a shelved half with mesh baskets, and the interior is drilled on a system so shelves and rails move. It is bought as a frame and then filled, which is the point: the carcass is the durable part and the fittings are cheap to change. The catch is assembly - it needs a 202 cm ceiling to go up standing, and IKEA charges for fitting.",
+       "beat": "Wardrobes are the emptiest branch in the group and the reason is the same as bookcases: Indian listings print a colour, a board word and a warranty month, and nothing that decides whether the carcass survives a move. This is the only wardrobe read that names the board, all three dimensions and a ten-year term, so it is carded on documentation. It is not the cheapest way to hang clothes - a local carpenter in plywood will cost less - but it is the one whose carcass has a stated life and a stated material, and the ten years is the fact that separates it from a Rs 9,900 engineered-wood wardrobe with a one-year warranty.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, warranty, interior and assembly height. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open. For comparison, Wakefit's Twill 2-door wardrobe prints engineered wood, one year and no board grade, and Godrej Interio's Slimline almirah prints neither a steel gauge nor a lock description - both reads are in audit.md.",
+       "why": "Particleboard named, 150 x 58 x 201 cm, and a printed ten-year warranty.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "walk-in",
