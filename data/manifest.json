@@ -95,6 +95,11 @@
    "slug": "travel-and-outdoor",
    "name": "Travel and outdoor",
    "file": "data/groups/travel-and-outdoor.json"
+  },
+  {
+   "slug": "traditional-and-wellness",
+   "name": "Traditional and wellness",
+   "file": "data/groups/traditional-and-wellness.json"
   }
  ]
 }
