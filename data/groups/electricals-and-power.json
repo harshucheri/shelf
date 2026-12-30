@@ -13,49 +13,44 @@
      "gate": "A board that clamps a spike, holds the plugs you actually own and states its rating.",
      "picks": [
       {
-       "brand": "Havells",
-       "name": "6A Four-Way 4 socket extension board, 1.5 m",
-       "price": 447,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 29314,
-       "url": "https://www.flipkart.com/havells-6a-four-way-4-socket-extension-boards/p/itmf5ge76dmp4pzz",
-       "image": "photos/p3/board-havells-6a-four-way.jpg",
+       "brand": "Belkin",
+       "name": "Economy Series 8-socket surge protector, 700 joules, 2 m",
+       "price": 1898,
+       "store": "Amazon India",
+       "url": "https://www.amazon.in/dp/B0083T23AA",
+       "image": "photos/p20/extension-belkin-8socket-1.jpg",
        "images": [
-        "photos/p3/board-havells-6a-four-way.jpg"
+        "photos/p20/extension-belkin-8socket-1.jpg"
        ],
        "specs": [
         {
-         "k": "Rating",
-         "v": "6 A, 240 V, 1440 VA"
+         "k": "Surge energy",
+         "v": "700 joules, printed by Belkin"
         },
         {
-         "k": "Wire",
-         "v": "0.5 sq mm, 1.5 m, three-pin plug top"
+         "k": "Spike current",
+         "v": "13,000 A maximum"
         },
         {
-         "k": "Surge",
-         "v": "High power MOV"
-        },
-        {
-         "k": "Overload",
-         "v": "Replaceable fuse"
+         "k": "Response",
+         "v": "Under 1 nanosecond"
         },
         {
          "k": "Sockets",
-         "v": "Four universal, one master switch"
+         "v": "8 universal sockets, 2 m cable"
         },
         {
-         "k": "Indicator",
-         "v": "LED for on and off"
+         "k": "Warranty",
+         "v": "5 years, plus connected equipment cover to Rs 20,000"
         }
        ],
-       "proof": "Rs 447 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The price has risen since that read. The card carried Rs 300, read on 28 Dec. ",
-       "what": "A four-socket strip with one master switch, a 1.5 m cord and a replaceable fuse, for a desk or a wall socket that has to feed a laptop, a monitor, a lamp and a charger.",
-       "does": "It is the board with the largest sample in this aisle by a wide margin - 4.4 from 29,314 owners - and it names what protects it: a high-power MOV across the supply and a replaceable fuse for overload, at Rs 300. The 6 A / 1440 VA rating is printed plainly, which is the number that decides whether it can carry a room's devices at once.",
-       "beat": "No board sold here prints a joule figure, so the surge claim stops at the MOV and cannot be compared with a Belkin-style rating. The 0.5 sq mm wire and the 6 A ceiling mean a heater and an iron on the same strip will trip it. It has one switch for four sockets, so nothing can be isolated without unplugging.",
-       "checked": "2026-12-29",
-       "why": "The one most people own, and it names what protects your things: a metal oxide varistor across the mains, not a claim."
+       "proof": "Read on 30 Dec 2026. Belkin's own India page for the Economy Series 8-socket board prints a 700 joule energy rating; the retail listing that names the model, F9E800zb2MGRY, prints 13,000 A maximum spike current, a response time under one nanosecond, a connected equipment warranty to Rs 20,000 and a five-year warranty, at Rs 1,898 in stock. Belkin prints no Indian price on its own site, so the price is the retailer's.",
+       "what": "A board that states how much surge energy it absorbs instead of only naming the part inside.",
+       "does": "It prints the joules, the spike current, the response time and a connected equipment warranty that pays to Rs 20,000 - the four numbers that say whether a board protects anything.",
+       "beat": "The Havells board that stood here named a metal oxide varistor and stopped there, which says a part is inside but not how much it takes. Nothing else in the aisle prints a joule rating at all.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Maker's own product page for the energy rating, and the retail listing naming the model for the price and the warranty terms, both read 30 Dec 2026.",
+       "why": "The only board here that prints what it absorbs: 700 joules, 13,000 A and a Rs 20,000 equipment cover."
       },
       {
        "brand": "Havells",

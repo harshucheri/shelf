@@ -1390,3 +1390,9 @@ The camera gate and blurb were rewritten: the category is no longer organised by
 The Indian price is Rs 35,990 from the DJI India Shop, the authorised India store - DJI prints no Indian price on its own site, and the card says whose number it is.
 
 **Two more price-based cards off.** Volini's gel was the card that existed to say it was the weaker one in the family ("diclofenac 1.16% against the 2% gel, at Rs 297 a gram"), so it is gone and Voltaren carries the branch on the drug's strength. Kamiliant's cabin case was a sub-brand picked for "legal cabin size", which is a price argument; the cabin branch keeps uppercase, American Tourister's Hemis and Mokobara.
+
+### Third batch: the last two fails (30 Dec)
+
+**Extension board: Belkin Economy Series 8-socket replaces the Havells four-way.** The Havells card's reason was "the one most people own", which is popularity, and its protection was a named part (a metal oxide varistor) with no measure behind it. The Belkin prints what the part does: 700 joules, 13,000 A maximum spike current, a response under one nanosecond, eight sockets on a 2 m cable, a five-year warranty and connected equipment cover to Rs 20,000. Nothing else in the aisle prints a joule rating at all. Rs 1,898 at the retailer that names the model; Belkin prints no Indian price on its own site, so the card says the price is the retailer's.
+
+**Everyday blended honey: closed rather than filled.** The Saffola card rested on a 2020 adulteration test, which is a story about the market, not a fact about the jar. A blended honey cannot be the best of anything with the raw and single-origin branches two doors away, so the branch is empty with the line written: what would open it is a blended honey that prints its own NMR results and its nectar source at a kilo price.
