@@ -1331,3 +1331,20 @@ the field - but it prints no concentration and no ageing, and Aventus is the fam
 **The price-note field.** The rupee figure on the Amouage card is a conversion, not a shop price, and a reader would have taken Rs 36,989 beside "Buy at Amouage" as the price.
 A pick can now carry `priceNote`, printed under the price line: "Converted from $395 at Rs 93.6424 to the dollar, the RBI reference rate from 29 Dec 2026. Shipping from Oman is
 $25 and duty is at the border." Use it for any converted figure and for a stockist price where the house sells the same bottle in its own shop.
+
+### Periods opened as a problem-first category, one branch carded (30 Dec)
+
+**Periods**, under health and wellness, four branches built from the problems rather than the products: the cup, cramps and heat, overnight protection, period underwear.
+The category gate: a product whose mechanism is ordinary and checkable - material, capacity, temperature, absorbency - with the figure printed by the maker and no unverified
+badge standing in for it.
+
+**The cup is carded: Sirona reusable menstrual cup, Rs 345.51, all three sizes in stock.** The maker prints 100% medical-grade silicone, up to 8 hours of wear, a 10-year life,
+and - on its own size chart - the capacity per size: Small about 15 ml, Medium about 25 ml, Large about 30 ml. Capacity is the fact that decides whether a cup works on a heavy
+day, and this is the one cup in the field that prints it per size on the maker's page. Boondh was the other candidate at Rs 500 and every colour was out of stock the same day.
+
+What is deliberately not used: the marketplace listing carries "US FDA Registered" and "Gynaecologist & Clinically-Approved" badges. No register entry was checked for either, so
+neither is claimed - the card rests on material grade and capacity, which a buyer can compare. The card also says this is product information and not medical advice, and that
+a doctor is the person to ask about fit or pain.
+
+The other three branches are closed as unread, each with the figure that would open it. The cramps branch names the Rs 1,299 belt claiming FDA, ISO and gynaecologist approval
+with nothing behind any of the three as the example of what this category exists to keep off the shelf.

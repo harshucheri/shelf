@@ -980,6 +980,84 @@
     }
    ],
    "blurb": "The numbers you can take at home: blood pressure, blood sugar, temperature, oxygen and breathing rate."
+  },
+  {
+   "slug": "periods",
+   "name": "Periods",
+   "gate": "A product whose mechanism is ordinary and checkable - material, capacity, temperature, absorbency - with the figure printed by the maker and no unverified badge standing in for it.",
+   "blurb": "This category is built from the problems first, not the products: for each one, what actually helps, whether a product is the answer at all, and only then the best one of its kind.",
+   "branches": [
+    {
+     "slug": "the-cup",
+     "name": "The cup",
+     "gate": "A cup with its silicone grade and its capacity printed by the maker, in stock, sold by the maker.",
+     "picks": [
+      {
+       "name": "Sirona reusable menstrual cup",
+       "brand": "Sirona",
+       "price": 345.51,
+       "store": "Sirona",
+       "url": "https://thesirona.com/products/sirona-reusable-menstrual-cup-for-women",
+       "image": "photos/p19/periods-sirona-cup-1.jpg",
+       "images": [
+        "photos/p19/periods-sirona-cup-1.jpg"
+       ],
+       "why": "Silicone grade and capacity both printed by the maker, 15, 25 and 30 ml by size, and capacity is what decides whether a cup holds a heavy day.",
+       "proof": "The maker's own store, read 30 Dec 2026, prints 100% medical-grade silicone, up to 8 hours of wear, a 10-year life and three sizes at one price, Rs 345.51, all in stock. The maker's own size chart prints what the product page does not: Small about 15 ml, Medium about 25 ml, Large about 30 ml, with what each usually suits. Capacity is the fact that decides whether a cup works for a heavy day, and this is the one cup in the field that prints it per size on the maker's page rather than in a marketplace title. Boondh, the Indian social-enterprise cup, was the other candidate and is Rs 500, but its store showed every colour out of stock the same day. What is deliberately not used: the marketplace listing for this cup carries 'US FDA Registered' and 'Gynaecologist & Clinically-Approved' badges. No register entry was checked for either, so neither is claimed here - the card rests on the material grade and the capacity, which the maker prints and a buyer can compare. This is general product information, not medical advice; a cup is not right for everyone and a doctor is the person to ask about fit or pain.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Material",
+         "v": "100% medical-grade silicone, printed by the maker"
+        },
+        {
+         "k": "Capacity",
+         "v": "Small 15 ml, Medium 25 ml, Large 30 ml"
+        },
+        {
+         "k": "Wear",
+         "v": "Up to 8 hours between empties"
+        },
+        {
+         "k": "Life",
+         "v": "Up to 10 years, printed by the maker"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 345.51 for any of the three sizes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cramps-and-heat",
+     "name": "Cramps and heat",
+     "gate": "A heat source that prints the temperature it holds and the time it switches itself off.",
+     "picks": [],
+     "state": "unread",
+     "emptyHead": "Not checked yet",
+     "empty": "Sustained heat at a steady temperature is what helps cramps, so the product that belongs here is a heat pad that prints the temperature it holds and the time it switches itself off. What is sold instead is a Rs 1,299 belt claiming 'FDA Registered', 'ISO Certified' and 'Gynaecologist Approved' with no register entry behind any of the three - that is exactly the kind of product this category exists to keep off the shelf. Nothing has been read at a maker yet."
+    },
+    {
+     "slug": "overnight-protection",
+     "name": "Overnight protection",
+     "gate": "A product that prints its absorbency in millilitres and the hours it is rated for.",
+     "picks": [],
+     "state": "unread",
+     "emptyHead": "Not checked yet",
+     "empty": "The honest answer overnight is absorbency that matches the flow plus a backup layer, not a longer daytime product. What would open this branch: a maker printing absorbency in millilitres and the hours the product is rated for. Nothing has been read yet."
+    },
+    {
+     "slug": "period-underwear",
+     "name": "Period underwear",
+     "gate": "A maker printing the layers, the millilitres absorbed and the fibre content.",
+     "picks": [],
+     "state": "unread",
+     "emptyHead": "Not checked yet",
+     "empty": "Period underwear is the product most often sold on adjectives and least often on numbers. What would open this branch: a maker printing the layers, the millilitres it absorbs and the fibre content. Nothing has been read yet."
+    }
+   ]
   }
  ]
 }
