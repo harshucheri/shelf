@@ -6,8 +6,8 @@
    "slug": "dosa-batter",
    "name": "Dosa batter",
    "kind": "premium",
-   "gate": "The deciding facts are what is in the batter, how it is preserved, and the date it was made.",
-   "blurb": "Batter by what is in it and when it was made, because a fermented batter is a fresh food wearing a packet.",
+   "gate": "The deciding facts are the dal-to-rice ratio and how the batter was fermented, whether it is a fresh batter with days of shelf life or a heat-treated one that keeps for months, and whether a preservative or an acidulant is declared.",
+   "blurb": "Batter by how it is made and how long it is meant to keep, because a pouch that lasts months is a different product from a batter that lasts days.",
    "branches": [
     {
      "slug": "fresh-batter",
@@ -15,7 +15,7 @@
      "gate": "",
      "state": "unread",
      "emptyHead": "Not read yet",
-     "empty": "Not read yet. What would card this is a maker who prints the grain mix, the fermentation and a use-by date that a reader can act on, at a price sold here."
+     "empty": "Read on 30 Dec 2026 through CleanPlate, which reads labels and scores them rather than testing in a lab, and through iD's own page. iD Fresh Protein-Rich Idli Dosa Batter scores C B 1: 15.2 g protein per 100 g, a short additive-free list, no added sugar. Rishta Fresh & Tasty scores E A 1: 4 g protein, five ingredients, no additives. iD's own page says no added preservatives and names urad dal and rice rava. What is missing before a card: the pack size and a price at a named seller, the shelf life and storage condition, and whether the protein is added plant protein rather than dal - the iD name says it is. A batter with added protein and a long shelf life is a formulated product, not a better dosa, and the card will say so in those words."
     }
    ]
   },

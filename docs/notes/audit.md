@@ -1478,3 +1478,14 @@ Daypack and travel pack are open and empty, each with what it needs - the same t
 **"Tested and found wanting" is not "not tested".** A lab that measured a product and found it short is a finding, and the empty branch states it. A category nobody has measured is a different empty, and the branch says nobody has measured it. The two must never read the same on the page.
 
 **Captures: use docs/notes/shot.sh.** The page fades in over 0.3s with fill-mode both, and headless Chrome screenshots on load, so a capture can record the page at forty per cent opacity - which cost a false styling bug report on 30 Dec. The script retries until a dark pixel appears in the content area (y 140-330, not the masthead, which does not fade) and only then keeps the frame.
+
+### Evidence class named on every card (30 Dec, for the traditional and wellness group)
+
+Every card states its evidence class in words, and the three never read the same:
+- **Accredited lab** - the lab's name and the test date beside the figure.
+- **Third-party label read** - who read it and when. CleanPlate's own pages say "label read on 21 October 2026"; it scores nutrition, ingredients and load, and it is not a lab test.
+- **Maker's own printed spec** - the maker's page as the source.
+
+A card that says "lab-tested" when it means somebody read the label is the bluff this shelf cannot afford.
+
+**Batter is not judged on protein.** The deciding facts are the dal-to-rice ratio and the fermentation, whether the pack is a fresh batter with days of shelf life or a heat-treated pouch that keeps for months, and whether a preservative or acidulant is declared. A batter with added plant protein and a long shelf life is a formulated product, not a better dosa. If the market turns out to be almost all pouches, that is the branch's finding and it belongs in the group line.
