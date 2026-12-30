@@ -631,3 +631,14 @@ Eleven products read across four branches, from maker specification pages, with 
 **The rule the branch turns on**: in audio the crowd score and the measured performance disagree more often than they agree. The Sony WF-1000XM5 sits at 4.2 from 831 while the Samsung Buds3 Pro sits at 4.5 from 1,379, and the lab ANC measures go the other way - 8.7/10 for the Sony, 7.6 for the Samsung. Where they disagree, the measurement wins and the card says so; a gate that tested only the crowd score would recommend the weaker product at the thing earbuds are bought for. This is the opposite of the restaurant shelf, where the crowd is the only evidence there is.
 
 **A printed claim is not a measurement**: SoundGuys measured the Marshall Emberton II's battery as falling short of its 30-hour claim, so a card that quotes the claim must say it is a claim.
+
+## The standing bar: best quality, best ingredients, best parts (30 Dec 2026)
+
+Harsh's words tonight, and they override the earlier bar: "every product on shelf must be high quality and best ingredients" and "or parts".
+
+- **What it means.** A card must be the best-quality option in its branch on the thing that actually matters: the ingredients for anything that goes on the body or in it, the parts and materials for anything you own. Clearing a gate is no longer enough - the gate is the floor, not the bar.
+- **Where nothing in a branch reaches it**, the branch stays empty with the reason, as now.
+- **The 307 cards already up are re-audited against it.** Anything merely adequate comes off. The NIVEA Body Milk at Rs 359 in body-and-bath is the example he had in mind.
+- **Not a purity spiral.** "Best ingredients" means the card can name what is in it and defend why it beats the alternative. A cheap product with a short, good ingredient list beats an expensive one with a long, mediocre list. Price is not a proxy for quality and neither is the brand.
+- **Re-audit order:** body-and-bath and personal care, then electronics, then kitchen. Reported as cards reviewed, kept, pulled, with the reason for every pull.
+- **Body lotions are with a separate deep-research task**: leave that branch alone, card nothing there, until it reports.
