@@ -532,7 +532,7 @@
        "specs": [
         {
          "k": "Sizing",
-         "v": "Seven bands by abdominal circumference, 70-80 cm up to 130-145 cm, one SKU per band; sizes 1 to 3 (70-100 cm) were in stock at the Indian seller on 30 Dec 2026, 4 to 7 were not"
+         "v": "Seven bands by waist circumference in centimetres on the maker's own size chart, 70-80 cm up to 130-145 cm; sizes 1 to 3 (70-100 cm) were in stock at the Indian distributor on 30 Dec 2026, 4 to 7 were not"
         },
         {
          "k": "Indications",
@@ -540,7 +540,7 @@
         },
         {
          "k": "Mechanism",
-         "v": "Knitted compression with a viscoelastic friction pad over the lumbar spine; the maker states that the combination relieves pain during movement and improves proprioception, which is what switches the muscles back on"
+         "v": "The maker's own description: an anatomically shaped friction pad over the lower back giving a dynamic massaging effect, with a high-low knitted fabric for compression - pain relief while moving, and the maker lists lower back pain as the indication"
         },
         {
          "k": "Construction",
@@ -551,12 +551,12 @@
          "v": "Rs 14,800 in every size at the Indian distributor; the same size 3 is listed at Rs 36,835 to Rs 44,391 on Amazon.in, which is an import price and not the one to pay"
         }
        ],
-       "proof": "Rs 14,800 on maxwellcart.com, the store of Maxwell India, a distributor of medical devices, read 30 Dec 2026 - the same price in every size and in stock in sizes 1 to 3 (70 to 100 cm). The seven size bands by abdominal circumference, the indications list and the compression-knit-with-pad mechanism are the maker's own text on that page. The same size 3 is listed on Amazon.in at Rs 36,835 to Rs 44,391, an import price rather than the Indian one, so the card uses the distributor's figure.",
+       "proof": "Rs 14,800 on maxwellcart.com, the store of Maxwell India, a distributor of medical devices, read 30 Dec 2026 - the same price in every size and in stock in sizes 1 to 3. The indications, the seven-band size chart in centimetres and the friction-pad mechanism are read on the maker's own site, bauerfeind.ie/products/lumbotrain-back-support, on the same day, where the maker states its indications and warns that between two sizes the smaller one is right because the support has to sit snug. The same size 3 is listed on Amazon.in at Rs 36,835 to Rs 44,391, an import price rather than the Indian one, so the card uses the distributor's figure.",
        "what": "A knitted compression support for the lower back with a viscoelastic pad over the spine, built in seven size bands measured in centimetres rather than five letters.",
        "does": "It is for the weeks when a lower back hurts to move and the muscles around it have stopped doing their share. The knit compresses, the pad presses on the spine, and the maker's stated mechanism is that the two together relieve pain during movement and sharpen proprioception so the muscles switch back on. It is worn during activity rather than instead of it, which is the difference between this and a stiff belt that does the work for you.",
        "beat": "Against the Tynor A05 that was here, and against the mass market generally. Tynor's belt is an elastic panel with flexible splints, five waist sizes, Rs 1,057, and its job is to hold the back still. This is the object a physiotherapist names when the problem is a back that hurts while you move: seven size bands in centimetres, an indications list that says which conditions it is made for, and a stated mechanism instead of the word support. It costs about fourteen times as much, and the price is not the reason it is here - the reason is that it is built for movement and prescribes itself by measurement. What it does not do: it is not for a leg that is numb or weak, which is a doctor's question, and the same is true of any belt. Limits worth knowing: sizes 4 to 7 were out of stock in India on the day of the read, and the evidence here is the maker's printed sizing, indications and construction plus the fact that clinics prescribe it - not a trial I have read.",
        "checked": "2026-12-30",
-       "evidenceNote": "Maker's printed spec and indications, read on the Indian distributor's product page, 30 Dec 2026; the sizing bands and the indication list are Bauerfeind's own text. No buyer count is published there, and the Amazon.in listings for the same size carry an import price, which is why the card does not use them.",
+       "evidenceNote": "The maker's own document, not a retailer's copy of it: indications, the centimetre size chart and the friction-pad mechanism are read on Bauerfeind's own site, bauerfeind.ie/products/lumbotrain-back-support, 30 Dec 2026, and the Indian price is the distributor Maxwell India's own page, same day. No buyer count is published on the Indian page, and the Amazon.in listings for the same size carry an import price, which is why the card does not use them.",
        "why": "Seven size bands in centimetres, with the indications it is made for printed by the maker.",
        "bar": "2026-12-30"
       }
