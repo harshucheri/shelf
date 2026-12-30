@@ -19,7 +19,7 @@
      "slug": "complex-npk",
      "name": "Complex NPK",
      "gate": "A complete NPK with the ratio printed on the pack and a dose written for pots rather than for a field.",
-     "empty": "On Amazon the volume seller is Go Garden NPK 19:19:19, 4.2 from about 3,300 ratings, Rs 138 for 400 g, which is a dated reading I cannot re-check now that Amazon is closed to me. What keeps the branch without a card is not that number: it is that everything else in it is the same pouch from a different printer, with no test behind it and only packaging photographs to go on. A brand that publishes its analysis and a dose for pots would fill this branch.",
+     "empty": "Read on 30 Dec 2026. SPIC Triumph 19:19:19 is the right object and prints the whole specification table - minimum 19 per cent nitrogen, 19 per cent water-soluble P2O5 and 19 per cent water-soluble K2O - with a 5 g per litre foliar dose. It cannot be carded because SPIC sells through dealers and no Indian listing with a price was found on the day. What would open this is a retail listing in stock with a price for the 1 kg pack.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -99,7 +99,7 @@
      "name": "Potting mix",
      "gate": "A mix that names what is in it and drains, and is not a bag of garden soil with a plant on the front.",
      "emptyHead": "Waiting on the recipe",
-     "empty": "Potting mix on Flipkart is sold on adjectives. The volume seller is UGAOO's organic potting mix, 5 kg at Rs 339 - Rs 68 a kilo - at 4.3 from 4,335 ratings, sold by UGAOO's own store, and its buyers rate what the mix does rather than what is in it: nutrient composition 4.2, effectiveness 4.1, texture 4.1, value for money 4.0. Neither the listing nor UGAOO's own page for the same mix names the contents: the page calls it a soil-less mix of organic matter, essential minerals and microorganisms and stops there, and Vida de Jardin's 4 kg five-in-one at Rs 775 does not name its five either. A bag at this price that will not say what is in it is what keeps the branch empty, and the card is one printed ingredient list away: a mix that names its contents, and ideally the proportions, from a maker whose buyers already back it.",
+     "empty": "Read on 30 Dec 2026. Ugaoo Pot-O-Mix 5 kg (Rs 379) names no composition, no drainage figure and no pH - its page sells on comparison tables against local nurseries. What would open this is a mix that lists its components and its drainage, which in India is usually a hydroponic or professional grower supplier rather than a consumer garden brand.",
      "state": "working"
     },
     {
@@ -107,7 +107,7 @@
      "name": "Cocopeat",
      "gate": "Coir that states its washed grade and the volume it expands to.",
      "emptyHead": "Waiting on the numbers",
-     "empty": "Cocopeat is sold as a 5 kg block, a brick or loose powder, and the listings print the weight and the pack but not the two numbers that matter: whether it is washed and what its EC is, and the litres it expands to. A card needs both. UGAOO, Evvue and Grow This all sell a 5 kg block and none of the listings I can see carries an EC figure.",
+     "empty": "Read on 30 Dec 2026. Ugaoo's Cocopeat Block 5 kg (Rs 199) is the one on sale with a real listing, and its page prints neither the volume the block expands to nor a washed or EC grade - the two facts the gate asks for, and the two that decide whether the coir will burn seedlings. What would open this is a block that states litres after expansion and an EC figure; the brands that do are hydroponic suppliers rather than garden shops.",
      "state": "working"
     },
     {
@@ -229,9 +229,52 @@
      "slug": "neem-based",
      "name": "Neem-based",
      "gate": "The azadirachtin percentage printed with the carrier and the dose, not neem oil with no number.",
-     "emptyHead": "Waiting on the numbers",
-     "empty": "Neem oil is sold by volume - 200 ml, 500 ml, 1 litre, 5 litres - and the azadirachtin percentage, the only number that says whether it will work, is not in any listing title I can see. A card needs that percentage with the carrier and a dose. Garden Genie, Loveleaf and Greenoasis all sell a bottle and none of them prints the number on the listing.",
-     "state": "working"
+     "picks": [
+      {
+       "brand": "Katyayani",
+       "name": "Dr Neem Oil 1500 PPM",
+       "price": 761,
+       "store": "Katyayani",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate found for this exact 1500 PPM pack on the day of the read, so the card carries no buyer score rather than a figure from a different pack. The label's own figure is the evidence.",
+       "url": "https://www.katyayaniorganics.com/product/katyayani-katyayan-dr-neem-1500-neem-oil-insecticide",
+       "image": "photos/p23/pest-katyayani-neem-1.jpg",
+       "images": [
+        "photos/p23/pest-katyayani-neem-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Active",
+         "v": "azadirachtin 1500 ppm, which is 0.15 per cent, in a neem oil carrier"
+        },
+        {
+         "k": "Dose",
+         "v": "5 to 7 ml per litre of water as a foliar spray, printed on the label"
+        },
+        {
+         "k": "How it acts",
+         "v": "antifeedant, stomach poison, insect growth regulator and ovicide"
+        },
+        {
+         "k": "Packs",
+         "v": "1, 3, 5 and 10 litres"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 761 for the litre pack, down from Rs 1,216"
+        }
+       ],
+       "proof": "Rs 761 for the litre pack, down from Rs 1,216, read on Katyayani's own store on 30 Dec 2026. The label figures are the maker's own from the same page: azadirachtin 1500 ppm (0.15 per cent) in neem oil, a dose of 5 to 7 ml per litre as a foliar spray, packs from 1 to 10 litres. No marketplace listing for this exact pack was found with a rating on the day, so the card carries no aggregate and says so.",
+       "what": "A neem oil that prints its azadirachtin figure and its dose, which is what makes it a pesticide rather than a bottle of oil.",
+       "does": "It controls aphids, whiteflies, thrips and larval pests on contact and as a stomach poison, and the printed dose means you can mix it without guessing. Neem is slow: it works on feeding and on growth rather than knocking insects down, so a heavy infestation needs repeat sprays rather than one.",
+       "beat": "Neem oil in this market is sold as a bottle with a leaf on it. The gate here is the azadirachtin figure and the dose, because without the percentage a buyer cannot tell 300 ppm from 1500 ppm and the two behave differently - and this is the product that prints both, on the label and on the page. It is not an instant knock-down and not a substitute for removing a badly infested plant; it is the one with the number on it.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page and label (katyayaniorganics.com) read 30 Dec 2026 for the azadirachtin figure, the dose, the modes of action and pack sizes. The label photograph on the card corroborates the 1500 figure. No marketplace aggregate for this pack was found, stated on the card.",
+       "why": "Azadirachtin 1500 ppm printed on the label, with a dose of 5 to 7 ml a litre.",
+       "bar": "2026-12-30"
+      }
+     ]
     }
    ],
    "blurb": "What you spray or hang, by the active ingredient and its strength, because a pest does not care what the bottle is called."

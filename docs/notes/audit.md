@@ -1684,3 +1684,15 @@ Both are carded with the absence stated rather than used to exclude them. The st
 ## Read but not carded: travel-and-outdoor / packs / travel-pack, 30 Dec 2026
 
 **Osprey Farpoint 40.** The right object for the branch - 40 litres, 1.48 kg, printed load range 7-16 kg, bluepass-certified recycled 210D and 420D nylon - and uncardable on price alone. adventurepoint.in lists Rs 12,600 and addventureindia.com Rs 17,900, both out of stock on 30 Dec 2026; Flipkart carries no Farpoint 40, only Osprey shoes. A price on an out-of-stock listing is not a price, so the branch note now carries both figures and the reason.
+
+## Carded: garden-and-plants / pest-control / neem-based, Katyayani Dr Neem, 30 Dec 2026
+
+**Katyayani Dr Neem Oil 1500 PPM, Rs 761 a litre.** The gate asks for the azadirachtin percentage with the carrier and the dose; this prints azadirachtin 1500 ppm (0.15 per cent) in neem oil with a 5-7 ml per litre foliar dose, and the label photograph on the card corroborates the figure. No marketplace aggregate for this exact pack was found, so the card says that rather than borrowing a neighbouring pack's score.
+
+## Garden branches finished as decisions, 30 Dec 2026
+
+Main asked that an empty garden branch say what it would take to fill it and which products get closest, naming what no maker prints. Three done this pass, each with the read and the near miss in the branch:
+
+**soil-and-compost/cocopeat** - Ugaoo's 5 kg block (Rs 199) prints neither the expansion volume nor a washed or EC grade. What would open it: litres after expansion plus an EC figure, which hydroponic suppliers print and garden shops do not.
+**soil-and-compost/potting-mix** - Ugaoo Pot-O-Mix 5 kg (Rs 379) prints no composition, drainage or pH. What would open it: a mix that lists components and drainage.
+**fertilizers/complex-npk** - SPIC Triumph 19:19:19 prints the full specification table (min 19 per cent N, 19 per cent P2O5, 19 per cent K2O) and a 5 g per litre dose, and is uncardable only because SPIC sells through dealers and no Indian listing with a price was found. What would open it: a retail listing in stock with a price.
