@@ -1509,3 +1509,11 @@ Archived before the card went on, per the branch-note rule.
 **What the sources say now.** Bauerfeind LumboTrain, Rs 14,800 in every size at Maxwell India (the Indian distributor's own store), read 30 Dec 2026: seven bands by abdominal circumference from 70-80 cm to 130-145 cm, indications printed by the maker (acute and chronic lumbar pain, degenerative conditions including osteochondrosis and spondylolysis without displacement, conservative and post-op disc prolapse, post-discectomy), a knitted compression bandage with a viscoelastic pad, and a stated mechanism - pain relief during movement and proprioception that reactivates the muscles. Sizes 1-3 in stock, 4-7 out of stock. The same size 3 is Rs 36,835 to Rs 44,391 on Amazon.in, an import price. Branch gate rewritten from five letters to centimetres plus printed indications.
 
 **Old card, for the record:** Tynor Lumbo Sacral Belt A05, Rs 1,057 on Flipkart, 4.2 from 7,961, elastic panel with flexible splints, double-pull closure, S to XXL. It is still the cheap belt to buy, and the new card says so in its comparison rather than leaving a reader to guess.
+
+## Pulled: dosa-batter / fresh-batter, Rishta card, 30 Dec 2026
+
+**Which check failed.** The rating floor (main's rule, 30 Dec 2026): a product with a rating aggregate must clear 4.0 with at least a thousand ratings, or its whole lifetime count where that is smaller. BigBasket's own page for this pouch shows 3.8 from 3,916 ratings and 279 reviews. Harsh found it himself. The card had been built on the label - stone ground, no soda, no preservatives, eleven days - and the rating was never looked at, which is the miss.
+
+**Card as it stood:** Rishta Fresh & Tasty Specialty Idli Dosa Batter, 1 kg, Rs 74.1 on bigbasket.com; why: "Named unpolished dal, a stone grind and eleven printed days. No extender, no preservative."
+
+**What would open the branch:** a packaged batter that clears 4.0 on real volume and still prints stone-ground, no preservative and a keeping time in days - or the honest conclusion that no pouch beats a fresh batter from a local shop, which is where the full survey may land.

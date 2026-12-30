@@ -544,3 +544,14 @@ Cutting the face exposed the real problem: some cards read thin once the padding
 - **When the re-read reaches a category and finds a one-fact card, there are two outcomes and never a third**: a comparison against something real that justifies the pick, or replacement. Leaving it up because it survived the cut is not allowed - a shelf of decisive-looking sentences with nothing behind them is worse than a long paragraph that at least shows the reasoning.
 - **Tracked separately from the cuts.** `python3 docs/notes/face-pass.py --one-fact` prints the count per group; the count goes to main with the replacements, because this list, not the face count, is the re-read's real worklist.
 - **Order unchanged:** the face count reaches zero before any new category opens.
+
+## The rating floor (30 Dec 2026)
+
+Harsh opened the BigBasket page for the batter card himself and found 3.8 from 3,916 ratings and 279 reviews. The card had been built on the label and the rating was never looked at. The shelf has been caught on price before; this was the first time it was caught on something else, so the rule gets teeth.
+
+1. **Any product with a rating aggregate must clear 4.0 with at least 1,000 ratings** - or the product's whole lifetime count where that is smaller - before it can be carded. Below that it is not the best in its category whatever the label says.
+2. **The rating, its count and the platform go on the card face** as one of the facts, the way size bands and indications do. A reader should see that the pick is also well regarded by the people who bought it.
+3. **Where a product has no rating aggregate** - a maker's own store, a small brand - the card says so in the open. Absence is a fact and is allowed; silence is not.
+4. **Check the rating on the platform the link goes to, at the same time as the price**, and re-check it whenever the card is revisited. A rating is as live as a price.
+
+State of the shelf at the rule's introduction (data-level scan, 30 Dec 2026, before any verification): 0 cards below 4.0 after the Rishta pull, 38 cards at 4.0 or above but with fewer than 1,000 ratings on the stored figure, 95 cards with no rating at all of which 72 carry no note saying so. The 38 and the 72 are the worklist; the numbers are from the data, not re-read from the platforms, and each gets verified as its category comes up.

@@ -13,57 +13,10 @@
      "slug": "fresh-batter",
      "name": "Fresh batter",
      "gate": "A batter that names the dal and the grind and prints how many days it keeps in the fridge.",
-     "desc": "Judged on what the pack prints about what is in it and how long it keeps. Every batter sold online in India is a refrigerated pouch with roughly a week of keeping, so there is no shelf-stable batter to separate out: the difference is in the grain list - a named unpolished dal, a real grind, no starch extender, no preservative - and in whether the keeping time is printed at all rather than left to the buyer to guess. Added protein is formulation, not quality, and the card says so when it appears.",
-     "picks": [
-      {
-       "brand": "Rishta",
-       "name": "Fresh & Tasty Specialty Idli Dosa Batter, 1 kg",
-       "price": 74,
-       "store": "bigbasket.com",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "no buyer count on the page that carries the price",
-       "url": "https://www.bigbasket.com/pd/40141024/rishta-specialty-idli-dosa-batter-1-kg-pouch/",
-       "image": "photos/p22/batter-rishta-specialty-1.jpg",
-       "images": [
-        "photos/p22/batter-rishta-specialty-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Ingredients",
-         "v": "Rice, unpolished urad dal, rock salt, methi, water - five lines, with no preservative, no acidulant and no added starch, read from the pack and from CleanPlate's label read of 21 Oct 2026"
-        },
-        {
-         "k": "Keeping time",
-         "v": "11 days from the date of packing, refrigerated - Instamart's listing metadata for this 1 kg pouch, 30 Dec 2026; the pack itself prints 'Store in fridge below 10C and re-use'"
-        },
-        {
-         "k": "Grind",
-         "v": "Stone ground, printed on the pack as 'Traditonally Stone Ground / No Preservative' - the pack's own spelling"
-        },
-        {
-         "k": "Dal",
-         "v": "Unpolished urad dal, named in the ingredient list; most batters in this set print polished dal or none at all"
-        },
-        {
-         "k": "Protein",
-         "v": "4 g per 100 g, CleanPlate's label read - a fifth of iD's 15.2 g, because iD's is added plant protein"
-        },
-        {
-         "k": "Pack",
-         "v": "1 kg pouch, resealable"
-        }
-       ],
-       "proof": "Rs 74.1 for 1 kg on bigbasket.com, product 40141024, read 30 Dec 2026 - the seller's own page with the price printed on it, not a search snippet. The ingredients, the stone-ground and no-preservative lines and the fridge-below-10C storage line are read from the pack photograph on that same listing; the 11-day keeping time from packing and the refrigerated condition come from Instamart's listing metadata for the same 1 kg pouch, read the same day. CleanPlate's third-party label read of 21 Oct 2026 gives the same five ingredients and 4 g protein per 100 g. No lab has tested a batter in this set, so every figure here is a label read.",
-       "what": "A fresh, stone-ground idli and dosa batter in a 1 kg resealable pouch, refrigerated, made to be used within eleven days of packing.",
-       "does": "It is the batter for a household that wants idli on a Tuesday without soaking rice on Monday: rice ground with unpolished urad dal and methi, salted, left to ferment in the pack, spooned out and steamed. Nothing is added at home and nothing is thawed, and the pack is meant to be opened and finished inside a week and a half.",
-       "beat": "Against iD's 1 kg pouch, which is the batter a reader will find first: iD's list puts water at 55% and rice at 33%, then fills the rest with flattened rice and puffed rice - extenders that stretch the batter and speed the ferment beyond rice and dal alone. Rishta's five lines are rice, unpolished urad dal, rock salt, methi and water, its grind is stone, and it keeps 11 days against iD's 9, both refrigerated. On the facts that decide a batter - what grain is in it, how it was ground, how long it is meant to keep - Rishta is the cleaner object. It is not the higher-protein pack: iD's protein-rich line prints 15.2 g per 100 g against Rishta's 4 g, and that protein is added, which makes a formulated product rather than a better dosa. A neighbourhood grinder's same-day batter is a better object still, and it is not carded here because no Delhi grinder publishes a price a reader can check.",
-       "checked": "2026-12-30",
-       "evidenceNote": "Label read, not a lab test: the ingredients, grind and storage condition come from the pack photograph on the BigBasket listing and from Instamart's listing metadata for the same pouch, read 30 Dec 2026, cross-checked against CleanPlate's independent label read of 21 Oct 2026. The price is BigBasket's own, printed on the product page.",
-       "why": "Named unpolished dal, a stone grind and eleven printed days. No extender, no preservative.",
-       "bar": "2026-12-30"
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "emptyHead": "Nothing cleared the bar",
+     "empty": "Surveyed on 30 Dec 2026 and left empty. The card that stood here was Rishta Fresh & Tasty at Rs 74.1 for 1 kg on BigBasket: stone ground, no preservatives, eleven days from packing, five clean ingredients - and 3.8 from 3,916 ratings with 279 reviews on the same page, which is under the floor this shelf now holds a card to. iD's 1 kg pouches read better on volume (4.5 from 17,000 on Zepto) but their ingredient list puts water at 55% and rice at 33%, then fills the rest with flattened rice and puffed rice, and their protein line is added protein rather than a better dosa. A fresh batter ground the same day at a neighbourhood shop beats every sealed pouch on the facts that matter - it has no keeping time to design around - and no shop publishes a price a reader can check. What would open this branch: a packaged batter clearing 4.0 on real volume that still prints stone-ground, no preservative and a keeping time in days, or a named local grinder with a printed price."
     }
    ]
   },
