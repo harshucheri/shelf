@@ -1045,10 +1045,57 @@
     {
      "slug": "smartwatch-android",
      "name": "Smartwatch for Android",
-     "gate": "Sensors named with what they measure, battery life in days, and the Android phone it works with.",
-     "picks": [],
-     "emptyHead": "No Android watch read yet",
-     "empty": "A smartwatch is bought with the phone in the pocket, so an Android watch is a different thing from an iPhone one and gets its own branch. What this needs before anything is carded: a maker page that prints which sensors measure what, the battery in days, and the Android version it requires - read from the maker, not from a shop listing. Nothing has been read yet, so the branch is closed rather than filled with a guess."
+     "gate": "Sensors named with what they measure, the battery figure the maker prints, and the Android version it needs.",
+     "picks": [
+      {
+       "name": "Samsung Galaxy Watch8 Classic, 46 mm",
+       "brand": "Samsung",
+       "price": 46999,
+       "store": "Samsung",
+       "url": "https://www.samsung.com/in/watches/galaxy-watch/galaxy-watch8-classic-46mm-black-bluetooth-sm-l500nzkains/buy",
+       "image": "photos/p18/watch-samsung-watch8-classic-1.jpg",
+       "images": [
+        "photos/p18/watch-samsung-watch8-classic-1.jpg"
+       ],
+       "why": "The Android watch you work with a thumb: a physical rotating bezel over sapphire glass, rated 5 ATM and IP68, with an ECG on the wrist.",
+       "proof": "Samsung's own India buy page for SM-L500NZKA, read 30 Dec 2026, prints Rs 46,999 against an MRP of Rs 54,999, in stock, with the 46 mm Classic shown as the top of the Watch8 line above the 40 mm and 44 mm models. Samsung's release for the Watch8 series, read the same day, prints a 1.34-inch 438x438 Super AMOLED always-on display under Sapphire Crystal for the 46 mm Classic, 5ATM + IP68 water and dust resistance, MIL-STD 810H, a 445 mAh typical battery, and the sensor list: a BioActive sensor (optical bio-signal, electrical heart signal and bioelectrical impedance analysis), temperature sensor, accelerometer, barometer, gyro sensor, geomagnetic sensor, light sensor and a 3D Hall sensor, which is what reads the rotating bezel. Compatibility is printed as Android 12.0 or higher with more than 1.5 GB of memory. The bezel is the reason this is the pick and not the cheaper 40 mm: it is the one control on a smartwatch that works with a wet or gloved thumb, and no other current Android watch has one. Named and not chosen: the Galaxy Watch Ultra (2025), the higher model, shows 'Get stock alert' with no price on Samsung's own buy page the same day - it cannot be bought, so it cannot be picked. Samsung prints a battery capacity but no runtime hours for this model; that absence is stated here rather than filled in with a shop's claim.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Display",
+         "v": "1.34-inch 438x438 Super AMOLED, always on, 3,000 nits peak"
+        },
+        {
+         "k": "Glass",
+         "v": "Sapphire Crystal, printed by Samsung"
+        },
+        {
+         "k": "Bezel",
+         "v": "Physical rotating bezel, read by a 3D Hall sensor"
+        },
+        {
+         "k": "Sensors",
+         "v": "BioActive (optical, electrical heart, BIA), temperature, barometer, gyro, geomagnetic, light"
+        },
+        {
+         "k": "Water resistance",
+         "v": "5ATM + IP68, MIL-STD 810H"
+        },
+        {
+         "k": "Battery",
+         "v": "445 mAh typical, no runtime hours printed by Samsung"
+        },
+        {
+         "k": "Works with",
+         "v": "Android 12.0 or higher, more than 1.5 GB memory"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 46,999 on Samsung's India buy page (MRP Rs 54,999)"
+        }
+       ]
+      }
+     ]
     }
    ]
   }

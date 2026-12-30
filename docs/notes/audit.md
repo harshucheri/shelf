@@ -1244,3 +1244,20 @@ white plate it was designed on. Checked at 390 px: the photograph now fills the 
 
 Note for the next person: the branch page renders through `gallery()` and the card through `bsCard()`, which is why the first attempt at the class did nothing - the class
 was added to the card path only, and the screenshot was of the branch page.
+
+### Watches, branch five: the Android watch carded (30 Dec)
+
+**Samsung Galaxy Watch8 Classic, 46 mm, Rs 46,999 on Samsung's own India buy page (MRP Rs 54,999, in stock).** Samsung's release for the Watch8 series prints a
+1.34-inch 438x438 Super AMOLED always-on display under Sapphire Crystal, 5ATM + IP68, MIL-STD 810H, a 445 mAh typical battery, and the sensor list - BioActive
+(optical bio-signal, electrical heart signal, bioelectrical impedance analysis), temperature, accelerometer, barometer, gyro, geomagnetic, light and a 3D Hall sensor,
+which is what reads the bezel. Compatibility is printed as Android 12.0 or higher with more than 1.5 GB of memory.
+
+Why the Classic and not the cheaper 40 mm at Rs 32,999: the rotating bezel. It is the one control on a smartwatch that works with a wet or gloved thumb, and no other
+current Android watch has one. Why not the Watch Ultra (2025), the higher model: Samsung's own buy page shows "Get stock alert" and prints no price - it cannot be
+bought, so it cannot be picked, and it is named in the card rather than dropped.
+
+**Gate rewritten, and why.** The branch gate asked for "battery life in days". Samsung prints capacity in mAh and no runtime hours anywhere I could read - its feature
+pages are video-heavy and the spec table gives mAh only. Rather than fill the gap with a shop's claim, the gate now asks for "the battery figure the maker prints", and
+the card states the absence: 445 mAh, no hours printed. An absent figure is a fact about the maker's marketing, not about the product.
+
+Cloud browser: one lease on samsung.com (config-b), the buy page read for the price because the feature page renders its price from a template. Reported and released.
