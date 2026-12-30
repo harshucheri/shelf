@@ -1462,3 +1462,11 @@ Stressless is the better recliner and sells in India through dealers (Simply Sof
 ### Furniture, half two, second card: the IKEA HYLTARP (30 Dec)
 
 **IKEA HYLTARP three-seat sofa, Rs 57,990, read on IKEA India.** It prints what no Indian sofa card did: the frame's composition (solid wood, particleboard, plywood, fibreboard, LVL), the seat foam at 35 kg/cu.m. cold foam over 30 kg/cu.m., back cushions of recycled hollow fibre, a removable cover that machine washes at 40 C, and a ten-year warranty. Natuzzi and the hardwood-frame makers who build with hand-tied springs are the better sofas and sell here on request, so they are named on the card rather than carded.
+
+### Packs: a new category, one card, and the load number (30 Dec)
+
+The owner added scope: trekking and travel gear, packing bags, headphones and earbuds, car air fresheners, washing kit and toolkit, and perfumes - same bar, price not a criterion.
+
+**Packs is opened with one card: the Deuter Futura Air Trek 50+10, Rs 20,999 at deuter.in.** The maker's own page prints what this category has to print - a recommended load of 8 to 15 kg, a back length of 42 to 62 cm for a body height of 170 to 205 cm, 2,050 g, 50 litres plus a 10-litre lid, a round profile frame in permanently elastic spring steel, VariSlide adjustment, VariFlex and pull-forward hip fins. deuter.in, the brand's India store, showed it out of stock on 30 Dec 2026, and the card says so rather than hiding it: stock moves in weeks, and a named model at a checkable price is what a reader needs. The button reads "Deuter India price and stock" rather than "Buy", because there is nothing to buy today.
+The litre count is the number packs are sold on and the least useful one: a pack built for 8 to 15 kg is a different object from one built for 25, whatever the litres say. The gate and blurb are written to that.
+Daypack and travel pack are open and empty, each with what it needs - the same three facts at a price a named Indian seller shows.
