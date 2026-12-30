@@ -493,6 +493,7 @@
         <span class="pick-brand">${esc(p.brand)}</span>
         <h1 class="p-name">${esc(nb(p.name))}</h1>
         <div class="p-buyline"><span class="p-price">${p.price ? esc(inr(p.price)) : ''}</span><span class="p-store">at ${esc(p.store)}</span></div>
+        ${p.priceNote ? `<p class="p-pricenote micro">${esc(p.priceNote)}</p>` : ''}
         ${buyRow(p)}
       </div>
       <p class="p-why">${esc(shortReason(p))}</p>

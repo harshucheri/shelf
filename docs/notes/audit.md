@@ -1313,3 +1313,21 @@ Givaudan) and Firmenich, and founded his own house near Grasse in 1992.
 That is the reason this bottle is on the shelf: a named perfumer with a traceable body of work, a printed pyramid, and a direct channel. What no page can establish is how
 it smells on a person, so the card claims the composition and its authorship and does not claim a scent. The previous note in this branch said two routes were open and
 untried - houses with their own India store, and Indian houses selling direct. This is the first, and it worked.
+
+### Perfumes: Amouage carded, Calicut moved to its own branch, and a price that is not a shop price now says so (30 Dec)
+
+**Bottles from the houses: Amouage Reflection Man, 100 ml, $395 on amouage.com.** The house prints 25% oil concentration and eight weeks of ageing - five maceration, three
+maturation - with the pyramid and the nose, Lucas Sieuzac, third generation and a pupil of Jean-Claude Ellena. That is the strongest craft evidence in the aisle and it is printed
+by the maker. Amouage's own country selector lists India (checked in the store's own selector, 30 Dec), so the house ships here from Oman: $25 Rest of World shipping and duty
+at the border.
+
+**Indian houses: Bombay Perfumery Calicut, Rs 4,000.** Kept, not dropped, in its own branch - a named Grasse perfumer, a printed pyramid, a direct Indian channel. The two
+branches answer different questions: the best bottle the field offers, and the best bottle an Indian house sells direct at a tenth of the money.
+
+Why Amouage over Creed Aventus, which was the parent's first instruction: Creed has the better channel - its own boutique at The Chanakya, Delhi, the only brand-owned shop in
+the field - but it prints no concentration and no ageing, and Aventus is the famous bottle. Fame is not a reason. Creed is named in the Amouage card's proof with its price
+(Rs 38,500 at Lavendore against an MRP of Rs 42,550) and the reason it lost, rather than being dropped.
+
+**The price-note field.** The rupee figure on the Amouage card is a conversion, not a shop price, and a reader would have taken Rs 36,989 beside "Buy at Amouage" as the price.
+A pick can now carry `priceNote`, printed under the price line: "Converted from $395 at Rs 93.6424 to the dollar, the RBI reference rate from 29 Dec 2026. Shipping from Oman is
+$25 and duty is at the border." Use it for any converted figure and for a stockist price where the house sells the same bottle in its own shop.

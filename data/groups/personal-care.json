@@ -2797,8 +2797,60 @@
     },
     {
      "slug": "bottles",
-     "name": "Full bottles",
-     "gate": "A house that prints its strength and its notes, sold through a shop it authorises here.",
+     "name": "Bottles from the houses",
+     "gate": "A house that prints its strength, its ageing and its notes, with a nose named and a channel into India.",
+     "picks": [
+      {
+       "name": "Amouage Reflection Man, 100 ml eau de parfum",
+       "brand": "Amouage",
+       "price": 36989,
+       "store": "Amouage",
+       "url": "https://amouage.com/products/reflection-man-100ml",
+       "image": "photos/p19/fragrance-amouage-reflection-man-1.jpg",
+       "images": [
+        "photos/p19/fragrance-amouage-reflection-man-1.jpg"
+       ],
+       "why": "Twenty-five per cent oil and eight weeks of ageing, printed by the house, composed by Lucas Sieuzac, a pupil of Jean-Claude Ellena.",
+       "proof": "The house's own page, read 30 Dec 2026, prints what almost nothing else in this aisle prints: 25% oil concentration and eight weeks of ageing - five weeks maceration, three weeks maturation - with the pyramid (top rosemary, red pepper berries, bitter orange leaves; heart neroli, orris, jasmine, ylang-ylang; base vetiver, patchouli, sandalwood, cedarwood) and the nose, Lucas Sieuzac, third generation of a line of perfumers and a pupil of Jean-Claude Ellena. $395 for 100 ml on amouage.com, which ships from Oman to a list that includes India, priced in USD - checked in the store's own country selector on 30 Dec 2026 - with Rest of the World shipping at $25 and duty at the border. The rupee figure on this card is a conversion, not a shop price: $395 at the RBI reference rate of Rs 93.6424 to the dollar, valid from 29 Dec 2026, which gives Rs 36,989 for the bottle before shipping and duty. What it was chosen over: Creed Aventus, Rs 38,500 at Lavendore against an MRP of Rs 42,550, with Creed's own boutique at The Chanakya in Delhi as its brand-owned channel - a fine bottle and the only one here with a house shop in India, but it prints no concentration and no ageing, and its house page credits Olivier Creed with the collection without the figures Amouage prints. Aventus is also the famous bottle, and fame is not a reason. Also compared: Ajmal Song of Oud at Rs 5,999, notes printed, no perfumer named; Roja, Xerjoff and Parfums de Marly through Maison Des Parfums at Rs 21,100 to Rs 40,500 with no page read showing the brand naming that stockist; Arabian Oud with no India channel found. No rating, review count or bestseller is used as evidence.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Concentration",
+         "v": "Eau de parfum, 25% oil, printed by the house"
+        },
+        {
+         "k": "Ageing",
+         "v": "8 weeks: 5 maceration, 3 maturation"
+        },
+        {
+         "k": "Perfumer",
+         "v": "Lucas Sieuzac, pupil of Jean-Claude Ellena"
+        },
+        {
+         "k": "Top",
+         "v": "Rosemary, red pepper berries, bitter orange leaves"
+        },
+        {
+         "k": "Heart",
+         "v": "Neroli, orris, jasmine, ylang-ylang"
+        },
+        {
+         "k": "Base",
+         "v": "Vetiver, patchouli, sandalwood, cedarwood"
+        },
+        {
+         "k": "Price",
+         "v": "$395 plus $25 shipping from Oman; about Rs 36,989 converted at Rs 93.6424/USD, duty extra"
+        }
+       ],
+       "priceNote": "Converted from $395 at Rs 93.6424 to the dollar, the RBI reference rate from 29 Dec 2026. Shipping from Oman is $25 and duty is at the border."
+      }
+     ]
+    },
+    {
+     "slug": "indian-houses",
+     "name": "Indian houses",
+     "gate": "An Indian house selling direct, that prints its concentration and its notes and names its perfumer.",
      "picks": [
       {
        "name": "Bombay Perfumery Calicut, 100 ml eau de parfum",
