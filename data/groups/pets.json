@@ -104,41 +104,44 @@
      "gate": "Complete dry food a cat will finish, with the taurine it cannot make itself.",
      "picks": [
       {
-       "brand": "Whiskas",
-       "name": "Adult dry cat food, ocean fish, 3 kg",
-       "price": 986,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 24741,
-       "url": "https://www.flipkart.com/whiskas-1-years-fish-3-kg-dry-adult-cat-food/p/itm6db1cf3cc40ec?pid=PFDE6QF9ZQEEM7GF",
-       "image": "photos/p6/catfood-whiskas-fish-3kg-1.jpg",
+       "brand": "Farmina",
+       "name": "N&D Prime adult cat food, chicken and pomegranate, 1.5 kg",
+       "price": 2232,
+       "store": "PawStore",
+       "url": "https://pawstore.in/products/farmina-n-d-prime-chicken-pomegranate-adult-cat?variant=46532393107540",
+       "image": "photos/p6/catfood-farmina-nd-prime-adult-1.jpg",
        "images": [
-        "photos/p6/catfood-whiskas-fish-3kg-1.jpg"
+        "photos/p6/catfood-farmina-nd-prime-adult-1.jpg"
        ],
        "specs": [
         {
-         "k": "Size",
-         "v": "3 kg bag"
+         "k": "Protein",
+         "v": "98% of protein is animal protein, printed on the pack"
         },
         {
-         "k": "Cost per kg",
-         "v": "Rs 329"
+         "k": "Grain",
+         "v": "None - cereal and grain free, printed by the maker"
         },
         {
-         "k": "For",
-         "v": "Adults 1 year and over"
+         "k": "Ingredients",
+         "v": "Boneless chicken 30%, dehydrated chicken protein 28%"
         },
         {
-         "k": "Daily cost",
-         "v": "Roughly Rs 20-25 a day for a 4 kg cat"
+         "k": "Sizes",
+         "v": "300 g, 1.5 kg, 3 kg, 5 kg, 10 kg"
+        },
+        {
+         "k": "Life stage",
+         "v": "Adult"
         }
        ],
-       "proof": "4.5 from 24,741 ratings on the Flipkart listing that carries the Rs 986 price for the 3 kg bag. Read 28 Dec 2026.",
-       "what": "A 3 kg bag of Whiskas adult ocean fish kibble at Rs 986, for a cat over a year old that eats dry food.",
-       "does": "The kibble is small and shaped for a cat's jaw, and the fish base is the flavour most cats accept when they are switched from whatever they ate before. It carries taurine, which a cat cannot make itself and which is the one additive that genuinely matters in cat food. A 4 kg cat eats about 60 g a day, so 3 kg is roughly seven weeks.",
-       "beat": "It is not the food for a cat that will not drink water - dry food is the reason many cats end up at the vet with urinary problems, and a wet food or a fountain is the fix. Rs 329 a kilo is mid-market, and a grain-free cat food costs about twice that. Suits a cat that drinks well and an owner who wants a food the cat will actually finish.",
-       "checked": "2026-12-29",
-       "why": "Small kibble a cat can pick up, and a fish smell that gets fussy eaters to the bowl. Good for a cat that walks away from other food."
+       "proof": "Read on Farmina's own India page and at PawStore on 30 Dec 2026. The maker prints 98% of protein animal origin, no cereals or grains, a low glycemic index, and an ingredient list that opens with boneless chicken 30% and dehydrated chicken protein 28%. PawStore, which names the SKU, lists 1.5 kg at Rs 2,232 in stock (CFODF0004ND), with 300 g at Rs 760 and 5 kg at Rs 5,560 also in stock. No buyer rating is printed on either page.",
+       "what": "A grain-free adult cat food whose protein is animal protein, not a cereal blend.",
+       "does": "It prints the animal share of its protein and the two chicken fractions at the head of the ingredient list, which is what separates it from a supermarket bag.",
+       "beat": "Whiskas, the card that stood here, argued from kibble size and a fish smell, which says nothing about what is in the bag. Farmina prints 98% of protein animal origin, no grain, and chicken as its first two ingredients.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Maker's own India product page plus the retailer listing that names the SKU, both read 30 Dec 2026.",
+       "why": "98% of its protein is animal protein and there is no grain in the bag: a food that names what it is."
       }
      ]
     }

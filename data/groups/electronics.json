@@ -433,50 +433,10 @@
      "slug": "android",
      "name": "Android",
      "gate": "",
-     "picks": [
-      {
-       "brand": "Samsung",
-       "name": "Galaxy Tab A9+, 4 GB / 64 GB, Wi-Fi",
-       "price": 15950,
-       "store": "Flipkart",
-       "rating": 4.5,
-       "ratings": 42203,
-       "countLabel": "ratings",
-       "ratingsNote": "4.5 from 42,203 ratings on the Flipkart listing, read 29 Dec 2026.",
-       "url": "https://www.flipkart.com/samsung-galaxy-tab-a9-4-gb-ram-64-rom-11-0-inch-wi-fi-only-tablet-silver/p/itm864897d1cd2d6",
-       "specs": [
-        {
-         "k": "Screen",
-         "v": "11.0 in (27.8 cm), up to 90 Hz"
-        },
-        {
-         "k": "Chip",
-         "v": "Qualcomm SM6375 (Snapdragon 695)"
-        },
-        {
-         "k": "Memory",
-         "v": "4 GB RAM, 64 GB storage, microSD to 1 TB"
-        },
-        {
-         "k": "Battery",
-         "v": "7,040 mAh"
-        },
-        {
-         "k": "Speakers",
-         "v": "Four, 1.2 W, Dolby Atmos"
-        }
-       ],
-       "proof": "Rs 15,950 against an MRP of Rs 22,999 on the Flipkart listing for the silver Wi-Fi 4 GB / 64 GB, 4.5 from 42,203 ratings, read 29 Dec 2026. The page also shows Rs 14,950 once a bank offer is applied, which is not the listed price and is not what this card carries.",
-       "what": "An Android tablet: an 11.0-inch screen at up to 90 Hz, a Qualcomm SM6375 (Snapdragon 695), 4 GB of memory, 64 GB of storage that takes a microSD card to 1 TB, four speakers with Dolby Atmos and a 7,040 mAh battery. Wi-Fi only, with no SIM slot, in Mystic Silver.",
-       "does": "Films, video calls and reading, with up to three apps on screen at once. The card slot is what makes 64 GB workable: photos, video and music can live on the card, apps cannot, so the storage figure that matters for apps stays 64 GB.",
-       "beat": "It is the one to buy here against the iPad above at Rs 12,818 more, and the case for it is the screen and the card slot rather than the chip. What it is not: an OLED or a laminated panel, so the blacks are grey next to a good phone and the screen sits a little further under the glass; 4 GB of memory, which is enough for the three-app split and not enough for heavy editing; no stylus in the box and no support for Samsung's S Pen on this model; and a mid-range chip that is fine for video and browsing and slow for games at high settings. Two traps on the listing: the same page sells 5G variants whose photos carry a 5G badge, so the frame and the badge are not this Wi-Fi tablet, and the buy price drops by Rs 1,000 with a bank offer that not every card gets.",
-       "checked": "2026-12-29",
-       "evidenceNote": "Facts from two sources, both read 29 Dec 2026. Samsung's own page for SM-X210NZSAINU gives the 11.0-inch screen at up to 90 Hz, the 4 GB memory and 64 GB storage, the microSD slot to 1 TB, four 1.2 W speakers with Dolby Atmos, the three-app multi-window and the 7,040 mAh battery. The Flipkart listing gives the price, Rs 15,950 against an MRP of Rs 22,999, the rating of 4.5 from 42,203 ratings, and the chip name, Qualcomm SM6375. The card carries no photograph, and the reason is on the card: Flipkart's frames for this listing are composites carrying a 5G badge, and Samsung's own gallery for the silver 64 GB model serves the graphite frame instead of the silver one, so the only images reachable are of a different body. A photograph of another colour or another variant standing in for this one would be worse than none.",
-       "images": [],
-       "image": "",
-       "why": "An 11-inch 90 Hz screen for films and calls at Rs 15,950, with a card slot that lifts 64 GB to 1 TB."
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "empty": "Read on 30 Dec 2026. The Galaxy Tab A9+ at Rs 15,950 was the budget pick and nothing more. The next Android tablet up, the Galaxy Tab S10 FE, does not have one price to quote: Samsung's own buy page shows Rs 54,999 for the silver 128 GB and marks it out of stock, Croma lists the same model at Rs 54,999, and Samsung's launch release says the series starts at Rs 42,999. What would open this is one buyable SKU at one price on a page that names it.",
+     "emptyHead": "No product clears the bar"
     },
     {
      "slug": "with-keyboard",
@@ -573,7 +533,7 @@
    "slug": "cameras",
    "name": "Cameras",
    "kind": "premium",
-   "gate": "The deciding fact is the printed sensor size with the lens mount and the video specification, because a camera is bought into a system.",
+   "gate": "The deciding facts are the sensor, the mount and what the body is best at - resolution, speed, video or size. A camera earns its card by being the best at one of those, never by being the best at its price.",
    "branches": [
     {
      "slug": "mirrorless",
@@ -581,41 +541,56 @@
      "gate": "",
      "picks": [
       {
+       "brand": "Sony",
+       "name": "Alpha 7R VI full-frame body, 66.8 MP fully stacked",
+       "price": 470990,
+       "store": "Sony India",
+       "url": "https://www.sony.co.in/electronics/interchangeable-lens-cameras/ilce-7rm6/specifications",
+       "image": "photos/p20/camera-sony-a7r6-1.jpg",
        "images": [
-        "photos/p5/cam-canon-r50-1.jpg"
+        "photos/p20/camera-sony-a7r6-1.jpg"
        ],
        "specs": [
         {
          "k": "Sensor",
-         "v": "24.2 MP APS-C"
-        },
-        {
-         "k": "Kit lens",
-         "v": "RF-S 18-45mm f/4.5-6.3"
+         "v": "66.8 MP effective full-frame fully stacked CMOS Exmor RS, 35.9 x 24.0 mm"
         },
         {
          "k": "Video",
-         "v": "4K30, 1080p60"
+         "v": "8K 29.97p 10-bit 4:2:2, up to 520 Mbps"
+        },
+        {
+         "k": "Stabilisation",
+         "v": "Five-axis in-body, 8.5 stops centre and 7.0 periphery, CIPA 2024"
+        },
+        {
+         "k": "Viewfinder",
+         "v": "0.64-type Quad-XGA OLED, 9.44 million dots, 0.90x"
+        },
+        {
+         "k": "Monitor",
+         "v": "3.2-inch 2.09 million dots, four-axis multi-angle"
+        },
+        {
+         "k": "Cards",
+         "v": "Two slots, each SD UHS-II or CFexpress Type A"
         },
         {
          "k": "Weight",
-         "v": "375 g body"
+         "v": "713 g with battery and card, 622 g body"
+        },
+        {
+         "k": "Battery",
+         "v": "600 shots on the finder, 710 on the LCD, CIPA"
         }
        ],
-       "brand": "Canon",
-       "name": "EOS R50 with RF-S 18-45mm kit lens",
-       "price": 67990,
-       "store": "Flipkart",
-       "rating": 4.6,
-       "ratings": 1411,
-       "url": "https://www.flipkart.com/canon-eos-r50-mirrorless-camera-body-rf-s-18-45-mm-f-4-5-6-3-stm/p/itmfdd16b16cfce4?pid=DLLGN2WBD6HHBWWE",
-       "image": "photos/p5/cam-canon-r50-1.jpg",
-       "proof": "24.2 MP APS-C sensor, RF-S 18-45mm f/4.5-6.3 kit lens, 4K30 video, dual-pixel autofocus with subject detection, 375 g body. Compared at Flipkart (4.6 from 1,411 ratings, Rs 67,990), with the frame from Croma's listing of the same body-and-kit-lens combination. The rating count is for the R50 body with the RF-S 18-45 mm kit lens on that listing, not an aggregate across variants. The alternatives at this price cannot be put up on evidence: Sony's ZV-E10 II reads 4.5 from 128 ratings and Nikon's Z30 4.3 from 160 on Flipkart, which is too few owners to stand behind either. The rating and count on this card are Flipkart's, read on 28 December 2026.",
-       "what": "A 24.2 MP APS-C mirrorless camera with the RF-S 18-45mm kit lens, 4K video and Canon's subject-detecting autofocus.",
-       "does": "The autofocus is the reason it is the right first camera: it finds an eye, a face, an animal or a vehicle and holds it while you recompose, which is the thing that used to take a beginner a year to learn. The body is 375 g, so it goes in a bag where a DSLR stays at home, and the kit lens covers wide to a short portrait. 4.6 from 1,411 ratings is the best record of any interchangeable-lens camera here.",
-       "beat": "Where it loses: the kit lens is slow at f/4.5-6.3, so indoors you will want a prime or a flash; there is no in-body stabilisation, only the lens's; the LP-E17 is a small battery - a day of stills on one charge and less if you shoot video, so a spare is part of the kit; and Canon's RF-S lens range is thinner and dearer than Sony's E-mount. Cost to own is the second lens rather than the body - budget for the 50mm f/1.8 as the first addition. It suits travel, family and a first serious camera; if you want stabilisation in the body and a deep second-hand lens market, the Sony A6600 is the step up.",
-       "checked": "2026-12-28",
-       "why": "It finds an eye and holds it while you recompose, which is what turns a first camera into good photographs."
+       "proof": "Read on Sony India's own specifications page for ILCE-7RM6 on 30 Dec 2026. It prints MRP Rs 4,70,990 including all taxes, 66.8 MP effective on a 35.9 x 24.0 mm fully stacked Exmor RS sensor (72.6 MP total), 8K at 29.97p in 10-bit 4:2:2 up to 520 Mbps, five-axis in-body stabilisation rated 8.5 stops at the centre and 7.0 at the periphery to CIPA 2024, a 9.44 million dot Quad-XGA viewfinder at 0.90x, a 3.2-inch 2.09 million dot four-axis monitor, two card slots each taking SD UHS-II or CFexpress Type A, 713 g with battery and card, and 600 shots on the finder or 710 on the LCD to CIPA. Sony prints the MRP on its own page rather than a cart price: the body is sold through Sony centres and authorised dealers in India, so the price is the house MRP and not a shop's discount.",
+       "what": "The highest-resolution full-frame body sold in India, with a stacked sensor behind it.",
+       "does": "The stacked sensor is what makes 66.8 megapixels usable: fast readout, blackout-free bursts, and an electronic finder that keeps showing the subject while the shutter runs.",
+       "beat": "The Canon EOS R50 that stood here was an entry-level kit, chosen because it finds an eye at Rs 67,990. This is the other end of the same market: the body a photographer buys when the resolution is the job, and nothing about it is there for the price.",
+       "checked": "30 Dec 2026",
+       "evidenceNote": "Sony India's own product specifications page, read 30 Dec 2026.",
+       "why": "The highest-resolution full-frame body sold here, with a stacked sensor that makes 66.8 MP usable handheld."
       }
      ]
     },
@@ -623,7 +598,7 @@
      "slug": "dslr",
      "name": "DSLR",
      "gate": "",
-     "empty": "What sells as a DSLR here is mirrorless: the EOS R50 at 4.6 from 1,411 and the A6400 at 4.6 from 1,314 are answered in the mirrorless branch. A true DSLR with a rating and a count did not come back.",
+     "empty": "Read on 30 Dec 2026. Canon and Nikon have both moved their current catalogues to mirrorless, so what is still sold here as a DSLR is old stock at old prices, which is the opposite of the bar. What would open this is a current DSLR sold in India at a maker's printed price that is better at something a photographer would name - an optical finder that runs for a week on one battery, or a body that takes the older lenses natively.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     },
@@ -689,12 +664,12 @@
      "slug": "lenses",
      "name": "Lenses",
      "gate": "",
-     "empty": "Lenses sell in small numbers: the Sony 50mm f/1.8 is 4.5 from 587 ratings and the 85mm 4.6 from 383. Nothing in the branch has a record to lean on.",
+     "empty": "Read on 30 Dec 2026. The card that stood here argued from ratings and counts, which is the frame that has just been ruled out. What would open this is a maker's own page printing the mount, the maximum aperture, the element construction and the Indian price for a lens that is the best at a use a photographer would name - a portrait prime, a fast standard zoom, a macro.",
      "emptyHead": "No product clears the bar",
      "state": "read"
     }
    ],
-   "blurb": "Cameras by the lens mount and the autofocus that finds a face, because the body is replaced and the glass is kept."
+   "blurb": "Cameras by what the body is for, because the body is replaced and the glass is kept."
   },
   {
    "slug": "wearables",

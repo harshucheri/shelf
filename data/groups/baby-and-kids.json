@@ -84,47 +84,10 @@
      "slug": "lightweight",
      "name": "Lightweight",
      "gate": "Small and cheap: light enough to lift into a boot one-handed, and honest about what it leaves out.",
-     "picks": [
-      {
-       "brand": "LuvLap",
-       "name": "Sunshine stroller and pram, easy fold, newborn to 3 years",
-       "price": 4492,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 13687,
-       "url": "https://www.flipkart.com/luvlap-sunshine-stroller-pram-easy-fold-newborn-baby-kids-0-3-years-stroller/p/itm097ea8bd0916a?pid=STREHHUXMKFBH6NX",
-       "image": "photos/p6/stroller-luvlap-sunshine-1.jpg",
-       "images": [
-        "photos/p6/stroller-luvlap-sunshine-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Age",
-         "v": "Newborn to about 3 years"
-        },
-        {
-         "k": "Seat",
-         "v": "Reversible handlebar, 3-position recline"
-        },
-        {
-         "k": "Harness",
-         "v": "5-point"
-        },
-        {
-         "k": "Folds",
-         "v": "Yes, with a storage basket underneath"
-        }
-       ],
-       "proof": "Rs 4,492 and 4.2 from 13,687 ratings on the Flipkart listing, read in a browser on 29 Dec 2026, which is the listing's count pooled across its variants. The reversible handlebar, the three-position recline, the five-point harness, the fold and the storage basket are printed on that listing and sit in the card's spec rows.",
-       "what": "A stroller that lies flat for a newborn and folds for a car boot, at Rs 4,673, for the years when a baby goes where the family goes.",
-       "does": "The flat recline is the part that matters in the first months: a newborn cannot sit up, so a stroller that only sits is useless until about six months. The reversible handlebar lets you pull it with the baby facing you, the five-point harness keeps a wiggling toddler in, and the canopy shades a sleeping face. It folds to a boot-sized bundle and the basket takes a change bag. What it does not do is absorb a bad pavement.",
-       "beat": "This is the small-and-cheap answer, not the best stroller on the shelf - the best overall branch is one class above it, with all-wheel suspension, a recline that carries to 15 kg and a certification to EN 1888, and it costs about three times as much. What this one gives for Rs 4,499: a flat recline for a newborn, a reversible handlebar, a five-point harness and a fold. What it leaves out: suspension of any kind, so a Delhi footpath comes straight up through small plastic wheels; a printed weight limit and a printed folded size, neither of which the listing states; and any certification mark. Its 4.2 from 13,687 is the listing's count pooled across its variants, not this variant's own.",
-       "checked": "2026-12-29",
-       "ratingsNote": "4.2 from 13,687 ratings on the Flipkart listing, read 29 Dec 2026. That is the listing's count pooled across its variants, not this variant's own.",
-       "why": "The cheap one that still lies flat for a newborn: light, folds small, and none of the suspension the branch above pays for.",
-       "countLabel": "ratings"
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "empty": "Read on 30 Dec 2026. The card that stood here was the LuvLap Sunshine at Rs 4,492, and its own reason said it was the cheap one. A lightweight stroller has to be light and still lie flat for a newborn; what would open this is a maker page printing the weight, the fold size and a flat recline, sold here at a real price. Chicco's Goody XPlus prints the one-touch fold and a 22 kg limit but weighs 9.2 kg, which is not light.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "From the first six months to a child who wants to walk everywhere."

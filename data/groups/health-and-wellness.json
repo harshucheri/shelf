@@ -316,49 +316,10 @@
      "slug": "instant-ice",
      "name": "Instant ice",
      "gate": "A hot-and-cold pack that prints how it is filled and has a real sample of owners behind it.",
-     "picks": [
-      {
-       "brand": "CRESCENT",
-       "name": "9 inch ice bag, hot and cold, non-electrical",
-       "price": 158,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 1646,
-       "url": "https://www.flipkart.com/crescent-9-inch-ice-bag-pain-relief-cold-hot-water-pack-non-electrical-100-ml/p/itm901e6c3c2b95c",
-       "image": "photos/p3/ice-bag-crescent-9.jpg",
-       "images": [
-        "photos/p3/ice-bag-crescent-9.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Non-electrical, cold and hot"
-        },
-        {
-         "k": "Size",
-         "v": "9 inch cap"
-        },
-        {
-         "k": "Cold use",
-         "v": "Fill with ice cubes"
-        },
-        {
-         "k": "Hot use",
-         "v": "Fill two-thirds with warm water under 60 C, as the listing's own instruction frame prints"
-        },
-        {
-         "k": "Closure",
-         "v": "Screw lid"
-        }
-       ],
-       "proof": "4.2 from 1,646 ratings at Rs 158 on Flipkart on 29 Dec 2026; the two fill instructions - ice cubes for cold, two-thirds warm water under 60 C for hot - are printed on the listing's own instruction frame, and the listing gives the size as 9 inches and the type as non-electrical. No cold duration is claimed: neither this listing nor any maker's page in this market prints one.",
-       "what": "A cloth-covered ice bag with a screw lid: fill it with ice or warm water, cap it, and lay it on the sore part.",
-       "does": "It is the cheapest way to get cold onto a knee, a shoulder or a bumped head at home, at Rs 158, and it is the only pack in this aisle with owners behind it - 4.2 from 1,646 ratings. The fill instructions are printed on the listing itself rather than left to guesswork, and the same bag takes warm water under 60 C for the hot half of the job, so one object covers the first day of an injury and the third.",
-       "beat": "It holds cold for as long as the ice in it lasts, and nobody prints how long that is - not this listing, not Dr Trust's gel pack at Rs 649. The gel pack holds its temperature longer and moulds to a joint, which is what the four-times price buys. The listing is also careless: its capacity field says 100 ml, which cannot be right for a 9-inch bag, so check the size on arrival.",
-       "checked": "2026-12-29",
-       "why": "Cold on a knee or a bumped head in seconds, with no gel pack to buy and no electricity. The one here with owners behind it."
-      }
-     ]
+     "picks": [],
+     "state": "read",
+     "empty": "Read on 30 Dec 2026. The card that stood here rested on the brand having owners behind it, which is popularity. Nothing in the aisle prints what a cold pack has to print - how long it holds a temperature, and how cold. What would open this is a maker page with a hold time and a temperature, sold here.",
+     "emptyHead": "No product clears the bar"
     }
    ],
    "blurb": "What you reach for when something happens at home: a kit, an antiseptic, a cold pack."
@@ -874,47 +835,6 @@
        "checked": "2026-12-29",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "why": "Prints its accuracy, including the worse figure for cold hands, which is what makes the number worth reading."
-      },
-      {
-       "brand": "Dr Trust",
-       "name": "Signature Series 201 fingertip pulse oximeter, midnight black",
-       "price": 1599,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 20214,
-       "url": "https://www.flipkart.com/trust-usa-signature-series-fingertip-audio-visual-alarm-water-resistant-midnight-black-pulse-oximeter/p/itmf3j842vbz9z5q?pid=POXEXFZ3VHK9RQ7G",
-       "image": "photos/p3/oximeter-drtrust-201.jpg",
-       "images": [
-        "photos/p3/oximeter-drtrust-201.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Measures",
-         "v": "SpO2, pulse rate, pulse wave and bar graph"
-        },
-        {
-         "k": "Display",
-         "v": "Rotatable multi-directional OLED"
-        },
-        {
-         "k": "Water",
-         "v": "Splash resistant, water-resistant and not waterproof"
-        },
-        {
-         "k": "In the box",
-         "v": "Oximeter, batteries, lanyard"
-        },
-        {
-         "k": "Warranty",
-         "v": "Six months, on registration"
-        }
-       ],
-       "proof": "4.4 from 20,214 ratings at Rs 1,599 on Flipkart on 29 Dec 2026, pid POXEXFZ3VHK9RQ7G; the photograph is Dr Trust's own white-ground frame of the same device, which the maker sells as the Signature 201 in black at Rs 1,399, and its record prints the splash resistance, the rotatable OLED, the pulse wave, the bar graph and the six-month warranty.",
-       "what": "The Dr Trust Signature: a black clip with a rotatable screen that shows saturation, pulse rate, a pulse wave and a strength bar at once.",
-       "does": "It carries the biggest sample in this aisle - 4.4 from 20,214 owners - which is the thing the other two cards cannot offer. The screen rotates so it reads from either side, which is what makes it usable on your own finger without turning your hand, and it is rated splash resistant rather than only splash-proof, so a wet hand does not end it. At Rs 1,599 it is the middle price of the three.",
-       "beat": "It gives up the perfusion index that the 217 prints, so the cheaper card is the one to take if you want to know whether a low reading is a weak pulse rather than low oxygen. It also costs Rs 662 more than that one, and Rs 100 less than the Professional below, which adds respiratory rate and an alarm.",
-       "checked": "2026-12-29",
-       "why": "The largest sample in the aisle, so the reading you get is the one twenty thousand others got. The screen turns to read either side."
       },
       {
        "brand": "Dr Trust",
