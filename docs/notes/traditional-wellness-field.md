@@ -15,3 +15,11 @@ Reading so far: on protein per 100 g the iD protein-rich batter leads by a wide 
 ## Other categories
 
 Nothing read yet for hing, jaggery, millets and flours, copper and brass, camphor, cotton, protein powders, makhana, kombucha. Each branch says so on the page.
+
+## Batter, second pass, 30 Dec 2026
+
+**iD Fresh plain batter, 1 kg, at Instamart.** The listing prints the ingredients and the nutrition, which is more than the maker's own page does: RO-purified water, rice 34%, urad dal, fenugreek seeds, iodised salt; 141 kcal, protein 5.5 g, carbs 26.3 g, fat 1.6 g, sodium 92 mg per 100 g. It prints **no price and no shelf life**, and its "how to use" tells the reader to thaw the pack from the freezer, which is wrong for a refrigerated batter and a sign the listing copy is not reliable. So the listing cannot be the source for either the price or the keeping time.
+
+**What is still missing for a card, and why it matters.** Pack size is known (1 kg). Price at a named seller: not yet. Shelf life and storage: not yet, from any source. Without the keeping time the branch cannot say whether a pack is a fresh batter or a heat-treated one, which is the deciding fact.
+
+**Fresh batter as a retail category in Delhi - not established.** The search for a same-day batter shop or grinder returned only quick-commerce listings of packaged batter. That is not proof none exists, but it means the fresh route has no named, checkable seller yet. If it stays that way, the branch's honest content is the packaged comparison plus a line saying a neighbourhood grinder's same-day batter is the better object and why, rather than pretending to card one.
