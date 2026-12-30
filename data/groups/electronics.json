@@ -81,40 +81,6 @@
      "name": "Camera",
      "picks": [
       {
-       "brand": "Google",
-       "name": "Pixel 9, 50 MP main camera on a 1/1.31-inch sensor",
-       "price": 79999,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
-       "image": "photos/p14/phone-pixel9-2.jpg",
-       "images": [
-        "photos/p14/phone-pixel9-2.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Main sensor",
-         "v": "1/1.31 inch, 50 MP wide"
-        },
-        {
-         "k": "Lens",
-         "v": "Wide, with a 48 MP ultrawide and 48 MP telephoto beside it"
-        },
-        {
-         "k": "Zoom",
-         "v": "Up to 120x Super Res Zoom on the Pro models; this one prints its own optical range"
-        },
-        {
-         "k": "Source",
-         "v": "Sensor size from GSMArena, megapixels from Google"
-        }
-       ],
-       "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.31 inch for the 50 MP main camera. Google's own Indian specification page prints the megapixel counts only - 50 MP wide, 48 MP ultrawide, 48 MP telephoto on the Pro - and does not print the sensor size, so the deciding figure comes from the specification database and the megapixels from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The two sources do not disagree on any figure here.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Sensor size from GSMArena, megapixels and price from the maker and the Flipkart listing, all read 29 Dec 2026.",
-       "bar": "2026-12-30",
-       "distinct": "1/1.31-inch 50 MP main sensor"
-      },
-      {
        "brand": "Apple",
        "name": "iPhone 16, 48 MP Fusion main, 26 mm f/1.6",
        "price": 69900,
@@ -192,40 +158,6 @@
      "slug": "battery-life",
      "name": "Battery life",
      "picks": [
-      {
-       "brand": "Google",
-       "name": "Pixel 9, 4,700 mAh, 27 W wired",
-       "price": 79999,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/google-pixel-9/p/itm5364256d5efe2?pid=MOBH2HJG3HNTSRYT",
-       "image": "photos/p14/phone-pixel9-3.jpg",
-       "images": [
-        "photos/p14/phone-pixel9-3.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Capacity",
-         "v": "4,700 mAh"
-        },
-        {
-         "k": "Wired charging",
-         "v": "27 W"
-        },
-        {
-         "k": "Wireless",
-         "v": "Supported, rate set by the charger"
-        },
-        {
-         "k": "Source",
-         "v": "Capacity and wattage from GSMArena"
-        }
-       ],
-       "proof": "Capacity and wired charging read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 4,700 mAh and 27 W wired. Google's own Indian specification page prints charging times rather than capacity - up to 75 per cent in about 30 minutes on a 45 W charger - so the capacity figure comes from the specification database and the charging behaviour from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 79,999 for the 256 GB model. The sources do not disagree on any figure here.",
-       "checked": "29 Dec 2026",
-       "evidenceNote": "Capacity and charging from GSMArena, charging behaviour from Google, price from the Flipkart listing, all read 29 Dec 2026.",
-       "bar": "2026-12-30",
-       "distinct": "4,700 mAh, 27 W wired"
-      },
       {
        "brand": "Samsung",
        "name": "Galaxy S25, 4,000 mAh",
