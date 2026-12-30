@@ -5607,3 +5607,13 @@ MY ARMOR was rejected by main and the reasoning is now a rule in shelf-rules.md:
 **Two facts worth keeping from today's rejects:**
 - FOVERA's page and tile disagreed on the count in the same read (4 from 1,086 against 4.4 from 8). That is the second such disagreement in one session, which says something about how far a Flipkart tile figure can be trusted on its own: always open the page.
 - Kartona's spec table says "Foot Support" for a product titled as a cervical pillow. A listing that does not describe its own product cannot be carded whatever its count, and it joins the unmatchable-makers list as a different kind of failure.
+
+## Food and pantry, first pass (31 Dec 2026)
+
+**Re-read and corrected:** Happilo almonds 2,10,683 to 2,10,741, Wonderland pistachios 46,828 to 46,830, Farmley chia 77,234 to 77,252, Indus Valley coconut oil 17,401 to 17,402, Saffola Active 1,05,973 to 1,06,037. The chia price was also stale: the listing reads Rs 133 today against the Rs 139 the card carried.
+
+**Two pack-size questions settled rather than assumed.** The Happilo card prices 1 kg and the Wonderland card prices 500 g, and both listings open on a smaller default pack, so the card price is a variant price on a listing whose count is pooled across packs. Both cards now say that on the rating line rather than leaving a reader to wonder why the page opens on a different figure.
+
+**Distincts that named a use or a category, now naming the product:** the coconut oil's "Cooking, skin, hair" is now "Extra virgin coconut oil"; Saffola's "Blended refined oil" is now "Rice bran and soyabean blend"; the chia's "Soaked, in curd or water" is now "Raw, whole chia seeds"; the almonds' "Resealable pouch" is now "Californian almonds, 1 kg"; the pistachios' "Roasted and salted" is now "Jumbo size, roasted and salted".
+
+**Crowd question for this group, recorded:** the coffee branch's whole-bean picks are maker-store cards - Blue Tokai at 4.5 from 67, Devan's and Subko with no count at all - and the extra-virgin olive oil card is Jaypore's own store with no count. No crowd-rated alternative could be read for either: the coffee brands that do carry marketplace counts sell on Amazon, which is unreadable to this account. That branch stays as it is until Amazon is readable or a Flipkart listing for the same beans surfaces.

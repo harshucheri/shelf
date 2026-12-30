@@ -202,7 +202,7 @@
        "price": 508,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 17401,
+       "ratings": 17402,
        "url": "https://www.flipkart.com/indus-valley-bio-organic-extra-virgin-coconut-oil-body-hair-skin-baby-massage-hair/p/itm6107699b284a9?pid=HOLFG6PWGRQBKQ7U",
        "image": "photos/p2/coconut-indus-1.jpg",
        "images": [
@@ -223,9 +223,9 @@
         }
        ],
        "proof": "4.3 with 17,401 ratings on the Flipkart listing that carries the price, Rs 508 for 350 ml. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-31",
        "ratingsNote": "on Flipkart",
-       "distinct": "Cooking, skin, hair"
+       "distinct": "Extra virgin coconut oil"
       }
      ]
     },
@@ -239,7 +239,7 @@
        "price": 712,
        "store": "Flipkart",
        "rating": 4.4,
-       "ratings": 105973,
+       "ratings": 106037,
        "url": "https://www.flipkart.com/saffola-active-rice-bran-soyabean-multi-source-edible-oil-less-absorption-blended/p/itm6d71afcd0f285?pid=EDOFHZYQHEAFSBZH",
        "image": "photos/p2/oil-saffola-active-1.jpg",
        "images": [
@@ -260,9 +260,9 @@
         }
        ],
        "proof": "4.4 with 1,05,973 ratings on the Flipkart listing that carries the price, Rs 712 for four 0.84 kg pouches, the pack the listing sells, about four litres of oil. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
+       "checked": "2026-12-31",
        "ratingsNote": "on Flipkart",
-       "distinct": "Blended refined oil"
+       "distinct": "Rice bran and soyabean blend"
       }
      ]
     },
@@ -473,7 +473,7 @@
          "v": "Minimum two units, so the cheapest first order is Rs 278"
         }
        ],
-       "proof": "Rs 139 for the 200 g pack, read on the Flipkart page with the 200 g option selected on 29 Dec 2026, 4.4 from 77,234 ratings. The listing sets a minimum order quantity of two units, so a first order is Rs 278. The link used to open on the 400 g pack at Rs 290.",
+       "proof": "Rs 133 for the 200 g pack, read on the Flipkart page with the 200 g option selected on 29 Dec 2026, 4.4 from 77,252 ratings. The listing sets a minimum order quantity of two units, so a first order is Rs 278. The link used to open on the 400 g pack at Rs 290.",
        "checked": "2026-12-31",
        "ratingsNote": "4.4 from 77,234 ratings on the Flipkart listing for the 200 g pack, read 29 Dec 2026.",
        "countLabel": "ratings",
