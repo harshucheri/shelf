@@ -2140,11 +2140,11 @@
      "picks": [
       {
        "brand": "Nivea Men",
-       "name": "Fresh Active deodorant roll-on, alcohol-free, 50 ml",
+       "name": "Fresh Active anti-perspirant roll-on, 50 ml",
        "price": 161,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 68094,
+       "ratings": 68136,
        "url": "https://www.flipkart.com/nivea-men-fresh-active-antibacterial-72h-protection-0-alcohol-ocean-extracts-deodorant-roll-on/p/itmecfc14a3cb49c?pid=DEOESRG8MY9SYCMH",
        "image": "photos/p2/deodorant-nivea-fresh-active-1.jpg",
        "images": [
@@ -2157,24 +2157,25 @@
         },
         {
          "k": "Type",
-         "v": "Deodorant, not an antiperspirant"
+         "v": "Anti-perspirant: the maker's own page names it Anti-Perspirant and its list carries aluminium chlorohydrate, read 30 Dec 2026"
         },
         {
          "k": "Alcohol",
-         "v": "0%, printed on the bottle"
+         "v": "No ethyl alcohol: the maker's page prints \"Contains 0% ethyl alcohol\", and the list carries benzyl alcohol, which is a different alcohol, read 30 Dec 2026"
         },
         {
-         "k": "Maker's claim",
-         "v": "72 h antibacterial odour protection, from a 2021 clinical study"
+         "k": "Protection claim",
+         "v": "48 h on the maker's page; the Flipkart listing prints 72 h for the same roll-on"
         },
         {
          "k": "Cost per 100 ml",
          "v": "Rs 322"
         }
        ],
-       "proof": "4.3 from 68,094 ratings on the Flipkart listing that carries the Rs 161 price, against an MRP of Rs 249. Read 29 Dec 2026.",
-       "checked": "2026-12-29",
-       "distinct": "Deodorant, not an antiperspirant"
+       "proof": "4.3 from 68,136 ratings on the Flipkart listing that carries the Rs 161 price, read 30 Dec 2026. The maker's own page for the same roll-on prints the full ingredient list, which opens Aqua, Aluminum Chlorohydrate and closes ... Lactic Acid, Geraniol, Benzyl Alcohol, and says \"Contains 0% ethyl alcohol\" with 48 h anti-perspirant protection. The card said \"alcohol-free\" and \"deodorant, not an antiperspirant\"; both were the listing's words, not the maker's. It is an anti-perspirant, and the alcohol it is free of is ethyl alcohol.",
+       "checked": "2026-12-30",
+       "distinct": "Anti-perspirant: aluminium chlorohydrate, 0% ethyl alcohol",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both; composition from the maker's own product page, read 30 Dec 2026."
       },
       {
        "brand": "Chemist at Play",
@@ -2182,7 +2183,7 @@
        "price": 359,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 57382,
+       "ratings": 57452,
        "url": "https://www.flipkart.com/chemist-play-5-aha-underarm-roll-on-lactic-acid-deodrants-aqua-fragrance-deodorant-roll-on-men-women/p/itmb9a7eb1a40625?pid=DEOGDRK6YKXF9CHZ",
        "image": "photos/p2/deodorant-chemist-play-aha-1.jpg",
        "images": [
@@ -2195,24 +2196,25 @@
         },
         {
          "k": "Active",
-         "v": "5% AHA (lactic acid)"
+         "v": "5% AHA (lactic acid), printed on the listing and on the maker's store"
         },
         {
-         "k": "Alcohol",
-         "v": "None"
+         "k": "Alcohol and aluminium",
+         "v": "None of either: the maker's own store prints \"No Aluminium & No Alcohol\", read 30 Dec 2026"
         },
         {
-         "k": "Maker's claims",
-         "v": "96% odour-free, 98% less pigmentation in 4 weeks, from a consumer study"
+         "k": "Maker's claim",
+         "v": "24 hour odour protection and pigmentation care, printed on the maker's store"
         },
         {
          "k": "Cost per 100 ml",
          "v": "Rs 897"
         }
        ],
-       "proof": "4.3 from 57,382 ratings on the Flipkart listing that carries the Rs 359 price; the AHA percentage and study figures are the maker's own, printed on the listing. Read 29 Dec 2026.",
-       "checked": "2026-12-29",
-       "distinct": "96% odour-free, 98% less pigmentation in 4 weeks, from a consumer study"
+       "proof": "4.3 from 57,452 ratings on the Flipkart listing that carries the Rs 359 price, read 30 Dec 2026. The 5% AHA and the no-alcohol, no-aluminium claims are now read on the maker's own store, innovist.com, which sells the same roll-on in 40 ml and 75 ml and prints \"No Aluminium & No Alcohol\" and 24 hour odour protection. The card previously carried a composition read off a decoder; the maker's store now carries it.",
+       "checked": "2026-12-30",
+       "distinct": "5% AHA (lactic acid), no aluminium and no alcohol",
+       "evidenceNote": "Price and count from the one Flipkart listing that carries both; the no-alcohol and no-aluminium claims from the maker's own store, read 30 Dec 2026. The maker sells a 75 ml at Rs 483, so the card prices the 40 ml box."
       }
      ]
     }
