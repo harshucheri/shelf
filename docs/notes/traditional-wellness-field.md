@@ -40,3 +40,16 @@ Nothing read yet for hing, jaggery, millets and flours, copper and brass, campho
 - **Still not established:** a Delhi grinder's same-day batter with a printed price. The card carries that as a line rather than pretending to card one.
 
 **What the third pass cost and what it bought.** The keeping time was the one fact that separated a fresh batter from a heat-treated one, and it exists on every pack by law but on no maker's marketing page. Reading it took a marketplace listing's metadata and a pack photograph, not a lab. That is the pattern for the rest of this group: for a packaged food, the seller's listing is often the only place the pack is legible, and the card must say it was a label read.
+
+## Copper and brass - first reads, 30 Dec 2026
+
+Read before the gate, per the rule added today. Two products read properly, one listing seen, the rest of the market only surveyed.
+
+- **Isha Life Hammered Copper Water Bottle, 950 ml - Rs 1,290, weight 325 g**, on ishalife.sadhguru.org. Uncoated: the maker sells a separate "Coated" bottle and names the difference. Capacity and weight are both printed, which is more than most of this market does.
+- **Isha Life Copper Water Bottle, 950 ml (Coated) - Rs 1,600, weight 250 g, coating type printed as "Lacquer"**, same store. The coating is the reason this one is not the pick: a lacquered interior is what the copper-water habit is not. The lighter weight for the same capacity is the thin-wall spun body, not a better bottle.
+- **Copper Master 1 litre hammered cylindrical - Rs 1,239** (coppermaster.in, seen in search results, page not yet read).
+- **The market, surveyed not read.** Most of what sells is unbranded handicraft on Amazon and Flipkart, and "lacquer coat" appears in the product titles as a selling point (Indus Valley's 1 litre, for one). Purity figures - 99.7%, 99.4% - are printed by resellers, rarely by a maker, and never with a test behind them.
+
+**What the gate will probably become, pending the third and fourth reads.** Not "the metal's purity, the weight and how it was formed" as written from expectation: purity is almost never printed by the maker, so a gate resting on it would empty the branch for a reason no reader can check. The facts a reader can actually compare are whether the inside is bare copper or lacquered, whether the maker prints a capacity and a weight, and whether the price is on a seller's page. Brass is a separate question and has not been read at all.
+
+**Next for this category:** read the Copper Master page and one bare-copper bottle from a maker who prints a purity figure with a test behind it; then rewrite the gate and card the best bare-copper bottle. If no maker prints purity, the card says so and rests on bare versus lacquered plus printed weight, which is honest and checkable.
