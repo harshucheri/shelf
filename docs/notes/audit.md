@@ -1261,3 +1261,7 @@ pages are video-heavy and the spec table gives mAh only. Rather than fill the ga
 the card states the absence: 445 mAh, no hours printed. An absent figure is a fact about the maker's marketing, not about the product.
 
 Cloud browser: one lease on samsung.com (config-b), the buy page read for the price because the feature page renders its price from a template. Reported and released.
+
+The battery clause, on the face (30 Dec, parent's instruction): the card now says "its 445 mAh is capacity, not runtime" in the reason line itself, not only in the proof, because
+the Android card and the Apple card sit in the same category and a reader will compare 445 mAh with 50 hours unless told not to. The proof says it in full: capacity, not runtime,
+not comparable with the hours quoted for other watches.
