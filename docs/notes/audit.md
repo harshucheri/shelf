@@ -1581,3 +1581,15 @@ Card as it stood: 100% natural latex pincore pillow, 27 x 15 x 5 in, with cotton
 **Borosil Klip N Store set of 3 (kitchen / glass-containers), Rs 599, 4.6 from 98.** Carded on a thin sample because nothing else in the branch has a buyer record at all; the 98 is on the face. Borosil prints expansion coefficient, strain and softening points and the chemical classes, which is the reason it is the pick rather than a set that says "borosilicate" and prints nothing.
 
 **Havells DHMGCDPF032 32 A DP MCB (electricals / mcbs), Rs 567, 4.0 from 15.** Carded on the maker's catalogue, not on a crowd: 15 ratings is the whole population of people who review a breaker. The catalogue documents the standard (IS/IEC 60898-1), 10 kA breaking capacity and the B/C/D trip multiples; the individual row for this exact code was not isolated, only the family, and the card says that in the open.
+
+## Carded: furniture / storage-and-shelving / bookcases, IKEA BILLY, 30 Dec 2026
+
+**IKEA BILLY bookcase, 80 x 28 x 202 cm, Rs 8,990, no marketplace aggregate.** The first card in the furniture group, which stood at 0 of 29 branches. It is the first bookcase read where the maker prints the material (particleboard with paper foil and plastic edging, fibreboard back), all three dimensions and a per-shelf load (30 kg), plus the shelf count. IKEA is maker and retailer in India, so there is no marketplace listing and therefore no buyer aggregate; the card says that in the open rather than borrowing IKEA's own review stars, and it also says that IKEA's own reviews include boards cracking.
+
+## Read but not carded: office chairs, three reads, 30 Dec 2026
+
+**Featherlite Astro medium-back chair, Rs 9,459.** Maker page prints the numbers the branch wanted for geometry: seat height 435-535 mm, backrest height from seat 520 mm, overall height 950-1050 mm, seat depth 420 mm, arm-to-arm 430 mm. It does not print a gas-lift class and does not print a warranty term, so it fails the branch gate on two of four.
+
+**Herman Miller Aeron, Indian specs page.** Seat height 366-490 mm across sizes, with full dimension tables per size, and a 12-year warranty the maker states elsewhere. No Indian price is published on the page, and a card cannot be priced, so it cannot be carded yet.
+
+**The gate question this raises.** None of the three chairs read prints a gas-lift class. That is the same shape as the home-gym density gate: a gate whose one component nobody publishes. The branch stays empty for now and the choice is with main - move the gate onto a printed fact (seat height range, back height, mechanism type, warranty) or keep it and keep the branch empty.

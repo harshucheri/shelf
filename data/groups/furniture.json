@@ -689,10 +689,56 @@
      "slug": "bookcases",
      "name": "Bookcases",
      "gate": "Board, three dimensions, shelf count and warranty. Nilkamal's newer listings print them; older ones don't.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Board and dimensions. What would open this is a shelf that prints its load rating per shelf and the board's grade. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "BILLY bookcase, 80 x 28 x 202 cm",
+       "price": 8990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. The reviews on IKEA's own page are mixed on board strength, and that is said on the face.",
+       "url": "https://www.ikea.com/in/en/p/billy-bookcase-white-00522047/",
+       "image": "photos/p23/bookcase-ikea-billy-1.jpg",
+       "images": [
+        "photos/p23/bookcase-ikea-billy-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "particleboard with paper foil and plastic edging for the frame and shelves; fibreboard back"
+        },
+        {
+         "k": "Size",
+         "v": "80 cm wide, 28 cm deep, 202 cm tall"
+        },
+        {
+         "k": "Load",
+         "v": "maximum 30 kg per shelf, printed by IKEA"
+        },
+        {
+         "k": "Shelves",
+         "v": "one fixed and four adjustable, with the positions pre-drilled"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 8,990 including taxes; delivery and assembly are charged separately"
+        },
+        {
+         "k": "What the buyers say",
+         "v": "IKEA's own page carries both praise for the finish and complaints that the board is weak and can crack; there is no aggregate score on it"
+        }
+       ],
+       "proof": "Rs 8,990 including taxes, read on IKEA India's own product page on 30 Dec 2026, with delivery and assembly charged separately. The facts are IKEA's own, from the same page: particleboard with paper foil and plastic edging, a fibreboard back, 80 x 28 x 202 cm, a printed maximum of 30 kg per shelf, one fixed and four adjustable shelves. No marketplace listing for it exists in India, so there is no buyer aggregate to report.",
+       "what": "The bookcase that sets the shape of the market: particleboard, 202 cm tall, with a printed load on every shelf.",
+       "does": "It holds 30 kg on a shelf, which is a stated figure rather than a hope, and the four adjustable shelves move on pre-drilled holes without tools beyond a screwdriver. It is 28 cm deep, so it fits a wall behind a door, and it stacks with an extension unit if the ceiling allows. What it does not do is survive rough handling: IKEA's own reviews include boards cracking, and the material is particleboard, not ply.",
+       "beat": "Furniture is the emptiest group on the shelf, and the reason is documentation rather than product: the Indian listings in this category print a board name and nothing that decides quality. This is the first product in the group where the maker prints the material, all three dimensions and a per-shelf load, so it is carded first. It is not the best bookcase money can buy - a plywood or solid-wood case from a carpenter will outlast it - but of the bookcases that print their facts, it is the one to buy, and the particleboard is stated rather than hidden.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, per-shelf load, shelf count and price. IKEA is both maker and retailer here, so there is no marketplace aggregate and the card says so in the open instead of borrowing IKEA's own review stars.",
+       "why": "Particleboard, 80 x 28 x 202 cm, and a printed 30 kg on every shelf.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "tv-units",
