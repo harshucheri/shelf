@@ -5551,3 +5551,15 @@ A shelf-wide scan of every `distinct` for fragments, bare model numbers, sizes a
 - **Chemist at Play 10% Vitamin C serum**: was "Stated 10% vitamin C in a 30 ml dropper bottle", the size repeated; now "10% vitamin C".
 
 The rest of what the scan flagged is legitimate: dimensions, voltages, capacities and weights are printed specs, and a spec is allowed to be a number with units.
+
+## The two flagged bedroom cards come down, with the reason read at source (31 Dec 2026)
+
+Both were held on 30 Dec with a pull date of 1 Jan 2027: a card whose only marketplace count sits on a listing that does not print the card's model name cannot stay in limbo, and the two-day window was for confirming the SKU. Neither could be confirmed, so both are off the shelf.
+
+**SleepyCat Natural Latex Mattress Topper (GOLS), Rs 10,624.** The check that failed is the SKU match. Flipkart's latex topper listing carries 2.8 from 6 ratings and does not name the GOLS certification the card rests on. SleepyCat's own page for the topper was read again today: its heading is "Natural Latex Mattress Topper", it does mention GOLS, and it sells the topper by size and thickness with **no model or variant name printed anywhere** - there is nothing on the maker's page to match against the Flipkart listing. Under the standing rule that is a pull, not a flag. The count that would have governed is also 2.8 from 6, below the 4.0 floor and too thin to weigh, so the card could not have carried it either way.
+
+**The Sleep Company Smart Ortho Cervical Pillow, Rs 2,299.** Same check, same outcome. The maker's page prints "Smart Ortho Cervical Pillow" and uses SmartGrid as the name of its technology, so the two names are not the same thing; Flipkart's listing is titled by the technology and carries 3.7 from 64 ratings, and it does not print "Smart Ortho". A Flipkart search today for the maker's SmartGrid pillow did not surface the listing at all. The 3.7 from 64 is below the floor as well, so even a confirmed match would not have given the card a governing rating.
+
+**What the branches look like now.** pillows/cervical-contour keeps Organic Sleep's natural latex contour pillow, sold direct from the maker with no count. mattress-toppers/mattress-toppers-latex is empty, which the shelf allows: the only other topper in that branch is SleepyCat's own latex topper, and nothing in the Indian market I have read prints a GOLS certification on a listing with a count behind it.
+
+**For main:** these are removals under the 1 Jan deadline, not under the quality bar. The GOLS topper may well be a good product; nothing readable ties it to a crowd, and the rule does not allow a card to stand on an unmatched listing.

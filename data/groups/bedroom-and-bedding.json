@@ -505,52 +505,6 @@
        "bar": "2026-12-30",
        "ratingsNote": "no marketplace aggregate found: the only Flipkart listing for this maker's latex pillows is the pincore one, and the maker sells direct with no count shown",
        "distinct": "100% natural latex, moulded"
-      },
-      {
-       "images": [
-        "photos/p3/pillow-cervical-smartortho.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Core",
-         "v": "SmartGRID gel grid over responsive foam"
-        },
-        {
-         "k": "Size",
-         "v": "24 x 16 x 5 in, dual height"
-        },
-        {
-         "k": "Cover",
-         "v": "Cotton, zip-off, washable"
-        },
-        {
-         "k": "Pack",
-         "v": "1 pillow"
-        },
-        {
-         "k": "Loft",
-         "v": "5 in, 12.7 cm, printed as a dual-height pillow: 24 x 16 x 5 in"
-        },
-        {
-         "k": "Adjustable",
-         "v": "Partly: the dual-height cut gives two positions, not a fill you can add to"
-        }
-       ],
-       "brand": "The Sleep Company",
-       "name": "Smart Ortho Cervical Pillow, 24 x 16 x 5 in, one pillow",
-       "price": 2299,
-       "store": "The Sleep Company",
-       "rating": 4.9,
-       "ratings": 4682,
-       "url": "https://thesleepcompany.in/products/cervical-pillow",
-       "image": "photos/p3/pillow-cervical-smartortho.jpg",
-       "proof": "Rs 2,299 for the one-pillow variant on The Sleep Company's own store, read 29 Dec 2026; 4.9 from 4,682 reviews on that same store page. Re-opened on The Sleep Company's own store on 29 Dec 2026: still Rs 2,299.",
-       "checked": "2026-12-29",
-       "evidenceNote": "The 4.9 from 4,682 is The Sleep Company's own store score, not a marketplace count, and the card shows it as the store prints it. The lead frame is the maker's own construction cutaway with the heading cropped off, kept because the layer stack is what the money buys; the firmness scale and the model shots on the same page were left out.",
-       "ratingsNote": "Flipkart lists a SmartGrid cervical pillow at 3.7 from 64 ratings, read live 30 Dec 2026; the listing does not print this card's model name, so the figure is flagged rather than counted until the SKU is confirmed; flagged 30 Dec 2026, pull by 1 Jan 2027 if the model number is not confirmed on the maker's page",
-       "countLabel": "reviews",
-       "bar": "2026-12-30",
-       "distinct": "SmartGRID gel grid over responsive foam"
       }
      ]
     }
@@ -614,7 +568,8 @@
     {
      "slug": "neck-and-travel",
      "name": "Neck and travel",
-     "state": "working"
+     "state": "working",
+     "picks": []
     },
     {
      "slug": "reading-wedge",
@@ -1235,57 +1190,8 @@
     {
      "slug": "mattress-toppers-latex",
      "name": "Latex",
-     "picks": [
-      {
-       "brand": "SleepyCat",
-       "name": "Natural latex mattress topper, GOLS-certified organic latex, queen",
-       "price": 10624,
-       "store": "SleepyCat",
-       "url": "https://sleepycat.in/products/latex-mattress-topper",
-       "image": "photos/p6/topper-sleepycat-latex-1.jpg",
-       "images": [
-        "photos/p6/topper-sleepycat-latex-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Latex",
-         "v": "100% GOLS-certified organic latex, named on the maker page"
-        },
-        {
-         "k": "Thickness",
-         "v": "1.5 inch, 3.81 cm"
-        },
-        {
-         "k": "Density",
-         "v": "Not printed"
-        },
-        {
-         "k": "Cover",
-         "v": "Removable and washable"
-        },
-        {
-         "k": "Trial",
-         "v": "7 days, not the 100 nights the maker runs on mattresses"
-        },
-        {
-         "k": "Warranty",
-         "v": "1 year, from the maker page"
-        },
-        {
-         "k": "Sizes",
-         "v": "Single 72 x 36 in to queen 72 x 60 in; Rs 7,224 to Rs 10,624"
-        }
-       ],
-       "proof": "4.56 from 229 reviews on SleepyCat's own product page for the topper, read 29 Dec 2026, where the price is Rs 10,624. The same page prints GOLS-certified natural latex and the 2.5 cm and 5 cm thicknesses.",
-       "checked": "2026-12-29",
-       "rating": 4.56,
-       "ratings": 229,
-       "countLabel": "reviews",
-       "ratingsNote": "Flipkart lists a 2-inch queen latex topper at 2.8 from 6 ratings, read live 30 Dec 2026, but that listing does not name the GOLS certification this card rests on, so the figure is not counted as this card's rating until the maker confirms the SKU; flagged 30 Dec 2026, pull by 1 Jan 2027 if the model number is not confirmed on the maker's page",
-       "bar": "2026-12-30",
-       "distinct": "100% GOLS-certified organic latex, named on the maker page"
-      }
-     ]
+     "picks": [],
+     "state": "read"
     },
     {
      "slug": "fibre-and-quilted",
