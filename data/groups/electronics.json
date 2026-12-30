@@ -900,9 +900,52 @@
      "slug": "dive-and-sports",
      "name": "Dive and sports",
      "gate": "A depth rating, a bezel that turns one way, and a crystal named.",
-     "picks": [],
-     "emptyHead": "Not checked yet",
-     "empty": "A dive watch is a tool with a printed depth rating and a unidirectional bezel. Nothing is carded until a maker prints both and the crystal and lume are named."
+     "picks": [
+      {
+       "name": "Seiko Prospex 1965 Heritage Diver's, 40 mm",
+       "brand": "Seiko",
+       "price": 125000,
+       "store": "Seiko",
+       "url": "https://www.seikowatches.com/in-en/products/prospex/spb451j1",
+       "image": "photos/p18/watch-seiko-prospex-spb451j1-1.jpg",
+       "images": [
+        "photos/p18/watch-seiko-prospex-spb451j1-1.jpg"
+       ],
+       "why": "A 300 m diver's watch: curved sapphire, a one-way bezel and 72 hours of movement in a 40 mm case that wears thin.",
+       "proof": "Seiko's own India page for SPB451J1, read 30 Dec 2026, prints the caliber 6R55, automatic with manual winding, 72 hours of reserve, +25 to -15 seconds a day, 24 jewels; a 40.0 mm case 13.0 mm thick with a 46.4 mm lug-to-lug and 168 g on the bracelet; a curved sapphire crystal with anti-reflective coating on the inner surface; LumiBrite on the hands, indices and bezel; a unidirectional rotating bezel, a screw-down crown and a screw case back; and the rating printed as 300m / 1000ft diver's. The dial in the maker's own photograph prints 'DIVER'S 300m' and 'AUTOMATIC 3 DAYS', so both the rating and the reserve are on the watch. Rs 1,25,000 on Seiko's India Prospex lineup page the same day. Seiko's India service page lists service centres in Kochi, Ahmedabad, Delhi and Bengaluru. Named and not chosen: the Tissot Seastar 1000 43 mm (T1204071704100) at Rs 90,500 on Tissot's own India site the same day - its spec table did not render to a page I could read, so its crystal, bezel insert and depth rating are not compared here, and 43 mm is a bigger watch than this one. No rating or review count is used as evidence.",
+       "checked": "2026-12-30",
+       "specs": [
+        {
+         "k": "Movement",
+         "v": "Seiko 6R55 automatic, manual winding, 24 jewels"
+        },
+        {
+         "k": "Reserve",
+         "v": "72 hours, printed on the dial as 'Automatic 3 Days'"
+        },
+        {
+         "k": "Crystal",
+         "v": "Curved sapphire, anti-reflective coating inside"
+        },
+        {
+         "k": "Depth rating",
+         "v": "300 m diver's, printed on the dial"
+        },
+        {
+         "k": "Bezel",
+         "v": "Unidirectional rotating, LumiBrite pip"
+        },
+        {
+         "k": "Case",
+         "v": "40.0 mm across, 13.0 mm thick, 46.4 mm lug-to-lug, 168 g"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 1,25,000 on Seiko's India site"
+        }
+       ]
+      }
+     ]
     },
     {
      "slug": "daily-quartz",

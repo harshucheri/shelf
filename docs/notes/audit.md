@@ -1191,3 +1191,19 @@ cuff, which is why 36 mm and 12.5 mm thick with a sapphire crystal is the shape 
 next person can pick it up if its page ever prints the two figures.
 
 Photo: the maker's own product shot, transparency flattened onto white and cropped on ingest (1102 px square to 641x1064).
+
+### Watches, branch two: dive and sports carded (30 Dec)
+
+**Seiko Prospex 1965 Heritage Diver's SPB451J1, 40 mm, Rs 1,25,000 on Seiko's India Prospex lineup page.** Caliber 6R55, automatic with manual winding, 72 hours of
+reserve, +25 to -15 seconds a day, 24 jewels; 40.0 mm case 13.0 mm thick, 46.4 mm lug-to-lug, 168 g; curved sapphire with anti-reflective coating inside; LumiBrite on
+hands, indices and bezel; unidirectional rotating bezel, screw-down crown, screw case back; rated **300m / 1000ft diver's**, and the dial prints "DIVER'S 300m" and
+"AUTOMATIC 3 DAYS" so the rating and the reserve are on the watch itself, not only on the page.
+
+Why this and not the Tissot Seastar 1000 43 mm at Rs 90,500 (Tissot's own India site, same day): the Seastar's spec table did not render to a page I could read, so its
+crystal, bezel insert and depth rating are not compared on figures I do not have - and 43 mm is a bigger watch than a diver needs to be for daily wear. The Seastar is
+named in the card's proof rather than dropped, so it can be picked up when its page prints.
+
+Note on the reason line: 144 characters fitted the data but clipped 25 px on the product page, because word lengths decide the wrap and not the character count. The
+overflow check caught it; the line is 113 characters now and says the same thing. Character count is the gate, not the proof of fit.
+
+Photo: maker's own shot, transparency flattened onto white and cropped on ingest (1102 px square to 705x1062).
