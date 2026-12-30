@@ -5540,3 +5540,14 @@ Same defect class as the hair cards - a distinct that was a size, a format, or a
 - **i-feel intimate wash**: was "3.5, printed in the product's own name", a number with no noun; now "pH 3.5, printed on the pack".
 
 The body-lotion branches were left alone, as the standing instruction says: they belong to the separate deep-research task until it reports.
+
+## Face audit across the shelf: four more distincts that named nothing (31 Dec 2026)
+
+A shelf-wide scan of every `distinct` for fragments, bare model numbers, sizes and format words turned up four that told a reader nothing, all fixed from the spec list already on the card and its source:
+
+- **Dr Trust DT-025 thermometer**: was "DT-025 (604)", a model number the card's own name already carries; now "Flexible waterproof tip, digital".
+- **Samsung MG23A3515AK grill microwave**: was "1100 W sheath", which is a grill element described in one word; now "800 W microwave with a 1100 W grill".
+- **Volini Activ pain relief spray**: was "Topical spray", which is the format and nothing else; now "2 x 60 g, topical spray".
+- **Chemist at Play 10% Vitamin C serum**: was "Stated 10% vitamin C in a 30 ml dropper bottle", the size repeated; now "10% vitamin C".
+
+The rest of what the scan flagged is legitimate: dimensions, voltages, capacities and weights are printed specs, and a spec is allowed to be a number with units.
