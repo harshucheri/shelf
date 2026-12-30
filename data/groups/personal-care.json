@@ -177,22 +177,22 @@
          "v": "31,000 brush-head vibrations per minute, printed in Philips' own specification sheet for the HX6807"
         },
         {
+         "k": "Sensor and modes",
+         "v": "Built-in pressure sensor, one cleaning mode and BrushSync, printed on Philips' own page for the HX6807/24"
+        },
+        {
          "k": "Heads",
          "v": "C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"
         },
         {
          "k": "Replacement",
          "v": "Every 3 months, the interval Philips states for its heads"
-        },
-        {
-         "k": "Cost to own",
-         "v": "About Rs 4,880 a year in heads - close to the price of the brush itself"
         }
        ],
-       "proof": "Rs 5,144 for the HX6807/24 on 1mg, read 29 Dec 2026. The frequency is printed in Philips' own specification sheet for the HX6807: 31,000 brush-head vibrations per minute. The heads are Rs 1,220 each for the C2 HX9022/10 on 1mg, and Philips states a 3-month replacement interval, which is about Rs 4,880 a year - the figure that decides whether an electric is worth owning.",
-       "checked": "2026-12-29",
-       "evidenceNote": "The 1mg listing behind the price carries no customer rating, so there is no count to show.",
-       "distinct": "C2 Optimal Plaque Defense HX9022/10, Rs 1,220 per head on 1mg"
+       "proof": "Rs 5,144 for the HX6807/24 on 1mg against an MRP of Rs 5,249.11, re-read 31 Dec 2026. Philips' own page for this model prints the built-in pressure sensor, one cleaning mode and BrushSync; its specification sheet prints 31,000 brush-head vibrations per minute. The heads are Rs 1,220 each for the C2 HX9022/10 on 1mg. The 1mg listing carries no customer rating for this model, so none is claimed.",
+       "checked": "2026-12-31",
+       "evidenceNote": "Price from the 1mg listing, read 31 Dec 2026; the sensor, mode and frequency from Philips' own page and specification sheet for this model. No count is shown because the listing prints none.",
+       "distinct": "Built-in pressure sensor, 1 cleaning mode"
       },
       {
        "brand": "Oral-B",
