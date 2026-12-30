@@ -674,3 +674,13 @@ A card has to be followable to a purchase: the maker's page has to print the mod
 Known so far, kept as a standing list:
 
 - **SleepyCat.** Its product pages are headed by product family only ("Natural Latex Mattress Topper") and sell by size and thickness. Its Flipkart listings are titled by the family too, so nothing ties a listing to a variant. Read 31 Dec 2026.
+
+## A listing whose spec table contradicts its own title cannot be carded (31 Dec 2026)
+
+Kartona's cervical pillow is titled as a memory foam orthopaedic pillow and its own spec table lists the type as "Foot Support". Whatever the count, a listing that does not describe its own product cannot be followed to a purchase, so it cannot carry a card. Same list as the unmatchable makers, different failure: the listing is matchable but not truthful about what it is.
+
+## A category is not a spec (31 Dec 2026)
+
+Main's test, 31 Dec: a card that says "memory foam with a cool-gel layer" says nothing, because a thousand pillows on the same aisle would answer to the same sentence. What a card needs before it can be called best in its branch is a printed material fact: **foam type with a density, or a certification, or a named cover composition.** A crowd is evidence that the shape works; it is not evidence that the material is good, and for anything you lie on or put on your body the material is the product.
+
+Neither latex nor a certification is required. A printed spec is.

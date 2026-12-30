@@ -5597,3 +5597,13 @@ Main's framing correction taken: the branch is cervical contour pillows, not lat
 **The honest case for it**: it is the only cervical pillow in the aisle with a count of this size whose page and tile agree and whose parts are printed at all. The case against: a latex contour pillow is the better material - breathable, resilient, no off-gassing - and the branch's last occupant was latex. Nothing readable in the Indian market ties latex to a crowd, which is why the branch is empty.
 
 **Also read and rejected today:** FOVERA's cervical pillow shows 4 from 1,086 on the tile while the page threw a 4.4 from 8 in the same read, which is exactly the count disagreement the new rule covers, so it carries neither until resolved. Kartona's memory foam pillow is 4.1 from 3,357 but its own spec table lists the type as "Foot Support", so the listing does not describe the product the branch is about.
+
+## Cervical-contour: candidate rejected, branch stays empty (31 Dec 2026)
+
+MY ARMOR was rejected by main and the reasoning is now a rule in shelf-rules.md: "memory foam with a cool-gel layer" is a category, not a spec, and a card resting on it rests on 3,983 people liking the shape and nothing at all about the foam. A pillow is foam, so the foam has to be printed.
+
+**The branch requirement, restated for the search:** a cervical pillow with a printed material fact - foam type with a density, or a certification, or a named cover composition - and a crowd whose page and tile agree. Memory foam that prints its density qualifies. Latex that prints a certification qualifies. The material is not the requirement; the printed spec is.
+
+**Two facts worth keeping from today's rejects:**
+- FOVERA's page and tile disagreed on the count in the same read (4 from 1,086 against 4.4 from 8). That is the second such disagreement in one session, which says something about how far a Flipkart tile figure can be trusted on its own: always open the page.
+- Kartona's spec table says "Foot Support" for a product titled as a cervical pillow. A listing that does not describe its own product cannot be carded whatever its count, and it joins the unmatchable-makers list as a different kind of failure.
