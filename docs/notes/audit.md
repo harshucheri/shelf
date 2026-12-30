@@ -1301,3 +1301,15 @@ longer carries its own flag; it is computed from its branches: **Not checked yet
 **Checked <date> · nothing to card** when every branch is read and empty, **Checked <date> · still being worked** when every branch is read and waiting. The date is the
 newest stateDate among its branches. The group page's category rows say the same thing in short: "2 of 3" when there are picks, "1 of 3 read" when there are none but
 branches were read, "0 of 3" only when nothing has been opened.
+
+### Perfumes: the full-bottle branch is carded (30 Dec)
+
+**Bombay Perfumery Calicut, 100 ml eau de parfum, Rs 4,000 on the house's own store.** Top elemi, bergamot, cardamom; heart nutmeg, black pepper, cedarwood; base vetiver,
+patchouli, oakmoss, musk; family spicy and woody. The page names the manufacturer (Accra Pac India, Vapi) and the company that markets it (Bombay Fragrance Products,
+Wadala, Mumbai), so the bottle is made and sold here by the house itself - the channel test the branch gate asks for is met without a retailer's word. The perfumer is
+named by the house in its own interview with Jacques Chabert, which says he worked on Les Cayes, Seven Islands and Calicut after a career at Chanel, Naarden Quest (now
+Givaudan) and Firmenich, and founded his own house near Grasse in 1992.
+
+That is the reason this bottle is on the shelf: a named perfumer with a traceable body of work, a printed pyramid, and a direct channel. What no page can establish is how
+it smells on a person, so the card claims the composition and its authorship and does not claim a scent. The previous note in this branch said two routes were open and
+untried - houses with their own India store, and Indian houses selling direct. This is the first, and it worked.
