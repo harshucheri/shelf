@@ -1680,3 +1680,7 @@ Gate as it prints on chest-of-drawers and coffee-and-side-tables/wood: "Material
 **IKEA LISABO coffee table, 70 x 70 x 50 cm, Rs 9,990.** Ash veneer over particleboard and birch plywood, solid birch legs, no warranty term printed - on the face.
 
 Both are carded with the absence stated rather than used to exclude them. The steel-almirah gate stays as it is: a lock is something a maker describes when they want to sell the thing, which is a different kind of silence.
+
+## Read but not carded: travel-and-outdoor / packs / travel-pack, 30 Dec 2026
+
+**Osprey Farpoint 40.** The right object for the branch - 40 litres, 1.48 kg, printed load range 7-16 kg, bluepass-certified recycled 210D and 420D nylon - and uncardable on price alone. adventurepoint.in lists Rs 12,600 and addventureindia.com Rs 17,900, both out of stock on 30 Dec 2026; Flipkart carries no Farpoint 40, only Osprey shoes. A price on an out-of-stock listing is not a price, so the branch note now carries both figures and the reason.
