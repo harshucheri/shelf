@@ -68,7 +68,8 @@
      "gate": "A soft bag that keeps its shape when full, with a zip and a handle that survive a baggage belt.",
      "emptyHead": "No soft bag has both a buyer base and a printed denier",
      "empty": "The soft bags in this market fail on different facts. The makers print dimensions, litres and weight but not denier: VIP Adept medium prints 69 x 43 x 29 cm, 69 litres, 4 kg and a 5-year international warranty on the page, and its own warranty terms then say soft luggage is covered for 3 years, not 5. On the marketplace the same bag is Rs 1,849 and rated 2.7 from three ratings, which is neither a sample nor a good score. Safari and Skybags soft listings show no rating count at all across the first forty results of a Flipkart search. A soft bag life is its zip and its fabric, and denier is the number that says what the fabric is; with no maker printing it and no listing carrying a buyer base, the branch stays empty rather than carding a bag on a photograph.",
-     "state": "read"
+     "state": "read",
+     "picks": []
     },
     {
      "slug": "cabin",
@@ -167,47 +168,6 @@
        "ratingsNote": "4.4 from 6,861 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "why": "Clears the cabin limits of IndiGo, Air India and Vistara, so it flies with you instead of meeting you.",
        "countLabel": "ratings"
-      },
-      {
-       "brand": "Kamiliant by American Tourister",
-       "name": "Ather expandable hardshell cabin suitcase, 55 cm, 8 wheels",
-       "price": 1699,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 2138,
-       "url": "https://www.flipkart.com/kamiliant-american-tourister-combination-lock-ather-expandable-cabin-suitcase-8-wheels-21-inches/p/itmfdfc9be800d17?pid=STCHATGGZZNDS2BE",
-       "image": "photos/p6/luggage-kamiliant-ather-cabin-1.jpg",
-       "images": [
-        "photos/p6/luggage-kamiliant-ather-cabin-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Size",
-         "v": "55 cm, 21 inch"
-        },
-        {
-         "k": "Cabin fit",
-         "v": "55 cm is the case height the maker names; overall dimensions including wheels are not printed, so the IndiGo test cannot be run from the page"
-        },
-        {
-         "k": "Shell",
-         "v": "Hardshell, expandable zip"
-        },
-        {
-         "k": "Wheels",
-         "v": "8, spinner"
-        },
-        {
-         "k": "Warranty",
-         "v": "3 years global, manufacturing defects only, repair or replacement at a service centre, limited to the bag value"
-        }
-       ],
-       "proof": "4.3 from 2,138 ratings on the Flipkart listing that carries the Rs 1,699 price. Read 28 Dec 2026.",
-       "what": "Kamiliant's cabin bag, same 55 cm and same eight wheels as the Hemis, at Rs 1,699, for anyone who wants a cabin bag without paying for the American Tourister name.",
-       "does": "It does the cabin job: legal size, spins upright, and the expansion zip buys about three centimetres of depth on the way home, which is the difference between closing it and sitting on it. Kamiliant is American Tourister's own budget brand, so the warranty is the same three years even though the shell is thinner.",
-       "beat": "The shell flexes more than the Hemis, and on a full flight the thinner polycarbonate is the part that dents rather than springs back. The wheels are the same design but the housings are lighter, and the expansion zip is a weak point that can split if it is over-packed every trip. Suits two or three trips a year and a tight budget; someone flying weekly should pay the extra Rs 1,100.",
-       "checked": "2026-12-29",
-       "why": "Legal cabin size that spins upright, with an expansion zip for the way home."
       },
       {
        "brand": "Mokobara",
@@ -471,7 +431,8 @@
      "gate": "Covers that stay on through a puddle and grip on a wet floor, not plastic bags for one walk.",
      "emptyHead": "Shoe covers are a disposable, and nothing here is more",
      "empty": "Shoe covers are silicone or plastic overshoes that split at the seam within a few wears; the listings here have no counts and no brand. What would earn the place is a pair with a stated thickness and a real record, or the honest answer that a second pair of shoes at the office beats them.",
-     "state": "read"
+     "state": "read",
+     "picks": []
     }
    ],
    "blurb": "Umbrellas, raincoats and shoe covers for a real monsoon."
