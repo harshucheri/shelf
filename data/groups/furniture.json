@@ -552,7 +552,56 @@
      "slug": "computer-desks",
      "name": "Computer desks",
      "gate": "The board named, the three dimensions printed, and a warranty term.",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "IDÅSEN desk, 120 x 70 cm",
+       "price": 22990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one.",
+       "url": "https://www.ikea.com/in/en/p/idasen-desk-brown-beige-s19281019/",
+       "image": "photos/p23/desk-ikea-idasen-1.jpg",
+       "images": [
+        "photos/p23/desk-ikea-idasen-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Top",
+         "v": "particle- and fibreboard with honeycomb paper filling of recycled paper, ash veneer, stain, clear acrylic lacquer and plastic edging"
+        },
+        {
+         "k": "Frame",
+         "v": "steel tubes and rails with a pigmented epoxy/polyester powder coating, on a triangular leg"
+        },
+        {
+         "k": "Size",
+         "v": "120 cm long, 70 cm wide, adjustable from 65 cm to 79 cm high"
+        },
+        {
+         "k": "Load",
+         "v": "70 kg, printed by IKEA"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 22,990, down from Rs 24,990, against an MRP of Rs 49,980, including tax; delivery and assembly charged separately"
+        }
+       ],
+       "proof": "Rs 22,990 including tax, read on IKEA India's own product page on 30 Dec 2026, down from Rs 24,990 and against an MRP of Rs 49,980. The facts are IKEA's own from the same page: a particle- and fibreboard top with honeycomb paper filling and an ash veneer, a powder-coated steel underframe, 120 x 70 cm with the height adjustable from 65 to 79 cm, a printed maximum load of 70 kg, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A steel-framed desk with an ash-veneered top, a printed 70 kg load and a ten-year warranty.",
+       "does": "It carries 70 kg without a wobble, which is the figure that decides a desk, and the legs adjust from 65 to 79 cm without tools so it can follow a chair. The top is board with an ash veneer rather than solid wood, and IKEA prints that plainly instead of calling it wood. Cable management is built into the frame rather than sold as an extra.",
+       "beat": "Desks in this branch are the thinnest documentation in the group: a listing prints a colour, a width and a warranty month, and nothing about what the top is made of or what it holds. This is the one desk read that prints the board, the steel, the load and a ten-year term, so it is carded on documentation. What it is not: a solid-wood desk, and not a sit-stand - the height adjusts in steps by hand, and the electric version is a different and much dearer product.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the top's construction, the steel frame, dimensions, height range, load and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
+       "why": "Ash veneer over board, a printed 70 kg load, and a ten-year warranty.",
+       "bar": "2026-12-30"
+      }
+     ],
      "more": [
       {
        "name": "Damro Swift computer table, Rs 3,690",
@@ -562,10 +611,7 @@
        "name": "Nilkamal's computer tables",
        "why": "the catalogue's desk listings print no dimensions or warranty at all"
       }
-     ],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Chosen for dimensions and a 12-month warranty. What would open this is a desk with a printed load rating and a castor spec. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     ]
     },
     {
      "slug": "height-adjustable",

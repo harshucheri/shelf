@@ -1641,3 +1641,13 @@ Main moved this gate on 30 Dec for the same reason as the office chair: the spec
 Gate as it prints on the branch: "Species named and all three dimensions printed; warranty where the maker states one, named as absent when not."
 
 **IKEA SKOGSTA dining table, 235 x 100 cm, Rs 42,990.** Solid acacia with a clear acrylic lacquer, dimensions printed, no warranty term printed - stated as absent on the card. No marketplace aggregate, because IKEA sells direct in India. The extendable gate was not moved: TONSTAD failing on a particleboard frame is correct, because the frame decides whether the table survives being pulled open.
+
+## Carded: furniture / study-and-office-desks / computer-desks, IKEA IDÅSEN, 30 Dec 2026
+
+**IKEA IDÅSEN desk, 120 x 70 cm, Rs 22,990, no marketplace aggregate.** Top is particle- and fibreboard with honeycomb paper filling and an ash veneer, frame is powder-coated steel, height adjusts 65-79 cm, printed maximum load 70 kg, 10-year warranty. The only desk read that prints the board, the load and a warranty term, so it opens the branch on documentation.
+
+## Read but not carded: height-adjustable desks, two reads, 30 Dec 2026
+
+**IKEA TROTTEN desk sit/stand, 160 x 80 cm, Rs 21,990.** Prints the height range (70-120 cm), a 50 kg load, a 10-year warranty and the crank handle that drives it - but the gate asks for an electric or gas drive, and a crank is neither. Fails on the drive, which is the fact that decides whether a desk gets raised at all during a working day.
+
+**IKEA MITTZON electric desk (120x80 and 140x80).** The page's own description names a dual motor and a 10-year warranty, but ikea.in redirects both product URLs to the products index, so the price, height range and load could not be read on the Indian site. Not carded on a description alone.
