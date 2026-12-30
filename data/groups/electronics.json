@@ -116,7 +116,7 @@
       },
       {
        "brand": "Apple",
-       "name": "iPhone 16, 48 MP Fusion on a 1/1.56-inch sensor",
+       "name": "iPhone 16, 48 MP Fusion main, 26 mm f/1.6",
        "price": 69900,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
@@ -126,30 +126,30 @@
        ],
        "specs": [
         {
-         "k": "Main sensor",
-         "v": "1/1.56 inch, 48 MP Fusion"
-        },
-        {
-         "k": "Lens",
-         "v": "26 mm, f/1.6, sensor-shift stabilisation"
+         "k": "Main camera",
+         "v": "48 MP Fusion, 26 mm, f/1.6, sensor-shift optical stabilisation, printed by Apple"
         },
         {
          "k": "Second camera",
-         "v": "12 MP 2x telephoto from the same sensor"
+         "v": "12 MP 2x telephoto at 52 mm, f/1.6, printed by Apple"
+        },
+        {
+         "k": "Zoom",
+         "v": "2x optical in, 2x out, 4x range, printed by Apple"
         },
         {
          "k": "Source",
-         "v": "Sensor size from GSMArena, lens and aperture from Apple"
+         "v": "Apple's own iPhone 16 specifications page, read 31 Dec 2026"
         }
        ],
-       "proof": "Sensor size read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch for the 48 MP Fusion main camera. Apple's own Indian specification page prints the 26 mm focal length, the f/1.6 aperture and sensor-shift stabilisation, but no sensor size, so the deciding figure comes from the specification database and the lens from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The two sources do not disagree on any figure here.",
+       "proof": "Rs 69,900 on the Flipkart listing that carries the price, read 31 Dec 2026. The camera facts are Apple's own: its iPhone 16 specifications page prints a 48 MP Fusion main camera at 26 mm and f/1.6 with sensor-shift stabilisation, and a 12 MP 2x telephoto at 52 mm. Apple prints no sensor size in inches, so the card no longer claims one - the figure it used to carry came from an aggregator.",
        "checked": "29 Dec 2026",
-       "evidenceNote": "Sensor size from GSMArena, lens and price from Apple and the Flipkart listing, all read 29 Dec 2026.",
-       "distinct": "26 mm, f/1.6, sensor-shift stabilisation"
+       "evidenceNote": "Camera specification from Apple's own page for the iPhone 16, read 31 Dec 2026; price from the Flipkart listing.",
+       "distinct": "48 MP Fusion main, 26 mm f/1.6, sensor-shift OIS"
       },
       {
        "brand": "Samsung",
-       "name": "Galaxy S25, 50 MP main camera on a 1/1.56-inch sensor",
+       "name": "Galaxy S25, 50 MP main camera, 3x optical zoom",
        "price": 63999,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-256-gb/p/itmfa24ddc3cf130?pid=MOBHQCH6G5YNGNRG",
@@ -161,22 +161,30 @@
        "ratings": 27632,
        "specs": [
         {
-         "k": "Main sensor",
-         "v": "1/1.56 inch, 50 MP"
+         "k": "Rear cameras",
+         "v": "50.0 MP + 10.0 MP + 12.0 MP, printed by Samsung"
         },
         {
-         "k": "Lens",
-         "v": "Not printed in the source read"
+         "k": "Apertures",
+         "v": "F1.8, F2.4, F2.2, printed by Samsung"
+        },
+        {
+         "k": "Stabilisation",
+         "v": "OIS on the rear camera, printed by Samsung"
+        },
+        {
+         "k": "Zoom",
+         "v": "3x optical, plus 2x optical-quality zoom, printed by Samsung"
         },
         {
          "k": "Source",
-         "v": "Sensor size and megapixels from GSMArena"
+         "v": "Samsung's own Galaxy S25 specifications page, read 31 Dec 2026"
         }
        ],
-       "proof": "Sensor size and megapixels read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: 1/1.56 inch and 50 MP for the base Galaxy S25, from Samsung's own specification as carried there. Samsung's Indian page renders its specification table by script and returned no readable camera facts to a fetch. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
+       "proof": "Rs 63,999 on the Flipkart listing that carries the price, read 31 Dec 2026. Samsung's own specifications page prints the rear camera as 50.0 MP + 10.0 MP + 12.0 MP at F1.8, F2.4 and F2.2, with OIS and 3x optical zoom. Samsung prints no sensor size in inches, so the card no longer claims one - the 1/1.56 inch figure it used to carry came from an aggregator.",
        "checked": "2026-12-31",
-       "evidenceNote": "Sensor from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
-       "distinct": "1/1.56-inch 50 MP main sensor"
+       "evidenceNote": "Camera specification from Samsung's own page for the Galaxy S25, read 31 Dec 2026; price from the Flipkart listing.",
+       "distinct": "50 MP + 10 MP + 12 MP rear, OIS, 3x optical zoom"
       }
      ]
     },
@@ -220,7 +228,7 @@
       },
       {
        "brand": "Samsung",
-       "name": "Galaxy S25, 4,000 mAh, 25 W wired",
+       "name": "Galaxy S25, 4,000 mAh",
        "price": 63999,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-256-gb/p/itmfa24ddc3cf130?pid=MOBHQCH6G5YNGNRG",
@@ -233,29 +241,25 @@
        "specs": [
         {
          "k": "Capacity",
-         "v": "4,000 mAh"
+         "v": "4,000 mAh typical, printed by Samsung"
         },
         {
-         "k": "Wired charging",
-         "v": "25 W"
-        },
-        {
-         "k": "Wireless",
-         "v": "15 W, up to 4.5 W reverse"
+         "k": "Video playback",
+         "v": "Up to 29 hours, printed by Samsung"
         },
         {
          "k": "Source",
-         "v": "Capacity and wattage from GSMArena"
+         "v": "Samsung's own Galaxy S25 specifications page, read 31 Dec 2026"
         }
        ],
-       "proof": "Capacity and charging read from GSMArena's specification read for each model on 29 Dec 2026, so every phone here is compared sensor to sensor and mAh to mAh from one source: a 4,000 mAh battery with 25 W wired, 15 W wireless and up to 4.5 W reverse. Samsung's Indian page renders by script and gave no readable battery facts to a fetch, so the figures come from the specification source. Price and sample read on the Flipkart listing on 29 Dec 2026: Rs 63,999 for the 256 GB model, 4.6 from 27,500 ratings. The sources do not disagree on any figure used.",
+       "proof": "Rs 63,999 on the Flipkart listing that carries the price, read 31 Dec 2026. Samsung's own specifications page prints a 4,000 mAh typical battery and up to 29 hours of video playback. It prints no wired charging wattage, so the card no longer states one - the 25 W figure it used to carry came from an aggregator.",
        "checked": "2026-12-31",
-       "evidenceNote": "Capacity from GSMArena, price and sample from the Flipkart listing, read 29 Dec 2026.",
-       "distinct": "15 W, up to 4.5 W reverse"
+       "evidenceNote": "Battery capacity and playback from Samsung's own page for the Galaxy S25, read 31 Dec 2026; price from the Flipkart listing.",
+       "distinct": "4,000 mAh, printed by Samsung"
       },
       {
        "brand": "Apple",
-       "name": "iPhone 16, 3,561 mAh, 20 W adapter",
+       "name": "iPhone 16, up to 22 hours video playback, 20 W fast charge",
        "price": 69900,
        "store": "Flipkart",
        "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
@@ -265,26 +269,26 @@
        ],
        "specs": [
         {
-         "k": "Capacity",
-         "v": "3,561 mAh"
+         "k": "Video playback",
+         "v": "Up to 22 hours, printed by Apple"
         },
         {
-         "k": "Charging",
-         "v": "Up to 50 per cent in 30 minutes with a 20 W adapter or higher"
+         "k": "Audio playback",
+         "v": "Up to 80 hours, printed by Apple"
         },
         {
-         "k": "Playback",
-         "v": "Up to 22 hours video, printed by Apple"
+         "k": "Fast charge",
+         "v": "Up to 50 per cent in 30 minutes with a 20 W adapter or higher, printed by Apple"
         },
         {
          "k": "Source",
-         "v": "Capacity from GSMArena, charging and playback from Apple"
+         "v": "Apple's own iPhone 16 specifications page, read 31 Dec 2026"
         }
        ],
-       "proof": "Capacity read from GSMArena's specification page for each model, read 29 Dec 2026, so both phones are compared sensor to sensor and mAh to mAh from one source: 3,561 mAh. Apple's own Indian specification page prints no capacity at all - it gives up to 22 hours of video playback and up to 50 per cent charge in 30 minutes with a 20 W adapter or higher - so the capacity comes from the specification database and the charging and playback from the maker. Price read on the Flipkart listing on 29 Dec 2026: Rs 69,900 for the 128 GB model. The sources do not disagree on any figure here.",
+       "proof": "Rs 69,900 on the Flipkart listing that carries the price, read 31 Dec 2026. Apple's own specifications page prints up to 22 hours of video playback, up to 80 hours of audio and fast charge to 50 per cent in 30 minutes with a 20 W adapter. Apple prints no battery capacity in mAh, so the card no longer states one - the 3,561 mAh it used to carry came from an aggregator.",
        "checked": "29 Dec 2026",
-       "evidenceNote": "Capacity from GSMArena, charging and playback from Apple, price from the Flipkart listing, all read 29 Dec 2026.",
-       "distinct": "Up to 50 per cent in 30 minutes with a 20 W adapter or higher"
+       "evidenceNote": "Battery figures from Apple's own page for the iPhone 16, read 31 Dec 2026; price from the Flipkart listing.",
+       "distinct": "Up to 22 hours video playback, 20 W fast charge"
       }
      ]
     }
