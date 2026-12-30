@@ -1669,3 +1669,14 @@ Gate as it prints on the branch: "Height adjustable, drive named plainly (electr
 **IKEA MALM chest of 6 drawers, 80 x 48 x 123 cm, Rs 16,990.** Board named (particleboard, acrylic paint), all three dimensions printed, and no warranty term anywhere on the page, so the chest-of-drawers gate fails on the term.
 
 **IKEA LISABO coffee table, 70 x 70 x 50 cm.** Ash veneer over particleboard and birch plywood with solid birch legs - the wood is named properly and the dimensions are printed - and again no warranty term, so the coffee-table gate fails on the same clause. Both gates stay: IKEA prints ten-year terms on BESTÅ, PAX and BILLY, so this is a maker choosing which products to back, not an impossible fact.
+
+## Warranty clause changed to a stated fact, MALM and LISABO carded, 30 Dec 2026
+
+Main moved the warranty clause on 30 Dec: excluding a real product because the maker chose not to back it turns a fact into a gap. The gate now asks for materials and dimensions, plus the warranty stated one way or the other - a term, or none printed.
+
+Gate as it prints on chest-of-drawers and coffee-and-side-tables/wood: "Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker."
+
+**IKEA MALM chest of 6 drawers, 80 x 48 x 123 cm, Rs 16,990.** Particleboard with acrylic paint and fibreboard drawer bases, six drawers, no warranty term printed - on the face.
+**IKEA LISABO coffee table, 70 x 70 x 50 cm, Rs 9,990.** Ash veneer over particleboard and birch plywood, solid birch legs, no warranty term printed - on the face.
+
+Both are carded with the absence stated rather than used to exclude them. The steel-almirah gate stays as it is: a lock is something a maker describes when they want to sell the thing, which is a different kind of silence.

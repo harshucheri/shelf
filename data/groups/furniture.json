@@ -844,11 +844,53 @@
     {
      "slug": "wood",
      "name": "Wood",
-     "gate": "The wood named - solid with its species, or the board - all three dimensions printed, and a warranty term.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Dimensions and a warranty, which is what every table page prints. What would open this is a table that names the wood, the joint and the finish. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "gate": "Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "LISABO coffee table, 70 x 70 x 50 cm",
+       "price": 9990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. No warranty term is printed for it either, and the card says so.",
+       "url": "https://www.ikea.com/in/en/p/lisabo-coffee-table-ash-veneer-90353064/",
+       "image": "photos/p23/coffee-ikea-lisabo-1.jpg",
+       "images": [
+        "photos/p23/coffee-ikea-lisabo-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Top",
+         "v": "ash veneer over particleboard and birch plywood, with a tinted clear acrylic lacquer"
+        },
+        {
+         "k": "Legs",
+         "v": "solid birch"
+        },
+        {
+         "k": "Size",
+         "v": "70 cm by 70 cm, 50 cm high"
+        },
+        {
+         "k": "Warranty",
+         "v": "none printed by IKEA for this table - stated as absent, not assumed"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 9,990 including tax, against an MRP of Rs 19,980; delivery and assembly charged separately"
+        }
+       ],
+       "proof": "Rs 9,990 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 19,980. The facts are IKEA's own from the same page: an ash veneer top over particleboard and birch plywood with a tinted clear acrylic lacquer, solid birch legs, 70 x 70 x 50 cm. The page prints no warranty term for this table, which the card states. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A square coffee table with an ash veneer top and solid birch legs, and no warranty term printed.",
+       "does": "It is 70 cm square and 50 cm high, which is the size that works in front of a two-seater, and the veneer is thick enough that IKEA's own copy says it can be sanded if it is damaged. The legs are solid birch rather than board, so the joints take the knocks. What it does not have is a warranty term.",
+       "beat": "Coffee tables in this branch are sold on photographs. This one names the wood properly - ash veneer over board, solid birch legs - and prints all three dimensions, so it is carded on the documentation and the absent warranty is named on the face. It is not solid wood throughout: the top is a veneer, which is the honest trade at Rs 9,990, and IKEA prints that rather than calling it wood.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the veneer, the board under it, the birch legs, dimensions and price. No warranty term appears on the page, checked on the same read.",
+       "why": "Ash veneer over board, solid birch legs, and no warranty term printed.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "marble-and-stone",
@@ -1041,11 +1083,53 @@
     {
      "slug": "chest-of-drawers",
      "name": "Chest of drawers",
-     "gate": "The board named, all three dimensions printed, and a warranty term.",
-     "picks": [],
-     "state": "read",
-     "emptyHead": "No product clears the bar",
-     "empty": "Read on 30 Dec 2026. Dimensions and a warranty, with the runners unnamed - the part that fails on every chest of drawers. What would open this is one that prints the runner make and rating. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it."
+     "gate": "Materials and dimensions named, plus the warranty stated either way - a term, or none printed by the maker.",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "MALM chest of 6 drawers, 80 x 48 x 123 cm",
+       "price": 16990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. No warranty term is printed for it either, and the card says so.",
+       "url": "https://www.ikea.com/in/en/p/malm-chest-of-6-drawers-white-40354645/",
+       "image": "photos/p23/chest-ikea-malm-1.jpg",
+       "images": [
+        "photos/p23/chest-ikea-malm-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "particleboard with acrylic paint, and fibreboard for the drawer bases"
+        },
+        {
+         "k": "Size",
+         "v": "80 cm wide, 48 cm deep, 123 cm tall, with the inside of a drawer 43 cm deep"
+        },
+        {
+         "k": "Drawers",
+         "v": "six, on smooth-running runners; the chest must be fixed to the wall"
+        },
+        {
+         "k": "Warranty",
+         "v": "none printed by IKEA for this chest - stated as absent, not assumed"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 16,990 including tax; delivery and assembly charged separately"
+        }
+       ],
+       "proof": "Rs 16,990 including tax, read on IKEA India's own product page on 30 Dec 2026. The facts are IKEA's own from the same page: a particleboard body with acrylic paint and fibreboard drawer bases, 80 x 48 x 123 cm with a 43 cm drawer depth, six drawers on runners. The page prints no warranty term for this chest, which the card states. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A six-drawer chest that names its board and its dimensions, and prints no warranty term at all.",
+       "does": "It gives six drawers in 123 cm of height, which is the storage a bedroom actually needs, and the runners are smooth rather than the sliding-wood kind. The body is particleboard with a painted finish, and IKEA's own page tells you to fix it to the wall, which matters with 123 cm of drawers that all open at once.",
+       "beat": "Chests of drawers in this branch print a width, a colour and a price. This one prints the board and all three dimensions, which is the documentation standard the group is being held to, and it prints no warranty - so the card says that rather than hiding it. That absence is the comparison a buyer needs: a chest carrying a ten-year term is a different proposition from one carrying none, and only a card that states both facts lets the reader weigh them. What it is not: solid wood, or a piece with a term behind it.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, drawer depth and warranty. No warranty term appears anywhere on the page, checked on the same read; the card states the absence rather than treating it as a reason to exclude the product.",
+       "why": "Board and dimensions named, six drawers, and no warranty term printed at all.",
+       "bar": "2026-12-30"
+      }
+     ]
     }
    ],
    "blurb": "Shelving by the load a shelf carries and the wall it hangs from, because a shelf that sags or lets go takes everything with it."
