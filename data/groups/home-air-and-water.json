@@ -57,7 +57,7 @@
        "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. CADR, coverage and the 33.4 dB quiet figure are on that listing; the 6 to 12 month filter advice is Xiaomi's own on mi.com, and one filter sells around Rs 3,200 (MRP Rs 3,499), so a bad Delhi year is two of those. Re-read on 29 Dec against the new gate: Xiaomi prints 360 m³/h particle CADR and a maximum of 61 dB(A), and does not print a formaldehyde CADR, a minimum noise figure, a filter grade in the H13 or H11 sense, or a filter price. The replacement filters sold for this model on Flipkart are third-party ones - the cheapest I found is Rs 1,719 from a seller that is not Xiaomi - so the card carries no rupees-a-year figure rather than one built on a copy part. Xiaomi's own Indian store does list the 4 Lite filter as a product at Rs 2,999, sold by Xiaomi Technology India, and says on the same page that it fits this model only; it prints no replacement interval there, so the card gives the price of a filter and stops short of a figure per year.",
        "ratingsNote": "4.4 from 3,016 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "Lets you shut the bedroom window in a Delhi December and still breathe, for a room up to about 25 square metres.",
+       "why": "Shut the bedroom window in a Delhi December and still breathe, to 25 sq m.",
        "countLabel": "ratings"
       },
       {
@@ -109,7 +109,7 @@
        "checked": "2026-12-29",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026, which also carries the 520 m³/h CADR, 62 m² coverage, 51.5 dB and 36 W figures. An earlier version of this card carried Rs 4,995 a year for filters; that figure rested on an assumed yearly change rather than a printed interval, and it has been removed. Re-read on 29 Dec against the new gate: Philips prints 520 m³/h CADR, a three-stage pre-filter, NanoProtect HEPA and active carbon capturing 99.97% of particles at 0.003 micron, and a lowest noise of 15 dB(A); it does not print a maximum noise figure, a formaldehyde CADR, or a filter price on the product page, and no filter price on the product page. The FY3433 HEPA filter that Flipkart sells for the 3000 series is listed by Philips' own store as the filter for AC3256 and AC3259, not for AC3221, so the card does not attach that price to this machine at all - the fit is unproven and a wrong filter price is worse than none.",
        "ratingsNote": "on Flipkart",
-       "why": "For a big room or an open plan flat: half again the air of the Xiaomi, so it holds a 40 square metre living room at clean.",
+       "why": "Half again the air of the Xiaomi, so it holds a 40 square metre room clean.",
        "bar": "2026-12-30"
       }
      ]
@@ -193,7 +193,7 @@
        "checked": "2026-12-29",
        "evidenceNote": "Flipkart carries this at Rs 15,499 with 4.5 from 18,433 ratings; Urban Company's own page prices it at Rs 15,999 and shows 4.9 from 99,352 ratings of its own, which is the seller's own scoreboard and is not used here.",
        "ratingsNote": "4.5 from 18,454 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "The filters and the service decide what a purifier really is, and this is the only one here that puts a number on both.",
+       "why": "The only purifier here that puts a number on its filters and its service.",
        "countLabel": "ratings"
       },
       {
@@ -233,7 +233,7 @@
        "checked": "2026-12-29",
        "evidenceNote": "Flipkart's Rs 7,989 sits well under Kent's own Rs 15,599 for the same SKU 111108B, which is normal for Kent on marketplaces but worth knowing before comparing it with the maker's site.",
        "ratingsNote": "4.4 from 86,470 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
-       "why": "A TDS controller for Delhi water, which is low in dissolved solids, and RO then UV; at Rs 15,599 it costs what the Urban Company above costs.",
+       "why": "A TDS controller for Delhi's low-solids water, then RO and UV.",
        "countLabel": "ratings"
       }
      ]
@@ -346,7 +346,7 @@
        "checked": "2026-12-29",
        "evidenceNote": "Air delivery, noise and warranty are Atomberg's own figures for the model; the wattage is on the listing that carries the price. The rating is Flipkart's, 4.3 from 20,364, and the maker's own store sells the same fan at the same 2,849, so there is no marketplace premium. The photograph is Atomberg's product render, trimmed and placed on a white 4:5 canvas.",
        "ratingsNote": "on Flipkart",
-       "why": "Full-size air delivery, so the low bill is not bought with a weaker breeze, and it runs quietly enough to sleep under.",
+       "why": "Full-size air delivery, so the low bill is not bought with a weaker breeze.",
        "bar": "2026-12-30"
       }
      ]
@@ -421,7 +421,7 @@
        "beat": "It loses on litres for the money: Rs 10,849 buys 15 litres here, where the V-Guard below gives 25 litres for about Rs 1,600 less. There is no digital temperature readout, so you read hot water off the indicator rather than a number, and 15 litres runs out mid-shower for a family of four. V-Guard's own store sells it at Rs 11,549 with connection pipes and installation included, which is worth weighing against Flipkart plus a plumber. Cost to own is about 2 kW for 20-30 minutes a day, plus an element every few years.",
        "ratingsNote": "on Flipkart",
        "checked": "2026-12-29",
-       "why": "A glass-lined tank with a magnesium anode, which is what stops the inside rusting and scaling, so it lasts.",
+       "why": "A glass-lined tank with a magnesium anode: that is what stops the rust.",
        "bar": "2026-12-30"
       },
       {
