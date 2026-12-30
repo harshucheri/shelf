@@ -188,9 +188,56 @@
      "slug": "grow-bags",
      "name": "Grow bags",
      "gate": "A bag with a stated volume, a UV-stabilised fabric, and handles that hold when it is full of wet soil.",
-     "emptyHead": "Waiting on the fabric",
-     "empty": "Grow bags do print their size - 12x12, 16x16, 18x18 inches - which is one of the things the branch needs and the listings supply. What they leave out is the fabric's UV stabilisation and the volume in litres, and both decide whether a bag survives two summers on a terrace. A card goes up when one names the fabric and the litres.",
-     "state": "working"
+     "picks": [
+      {
+       "brand": "Indigrow",
+       "name": "Superior geo-fabric grow bag, 15 x 15 x 15 in",
+       "price": 299,
+       "store": "Indigrow",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate for this exact bag was found on the day of the read, so the card carries no buyer score rather than a borrowed one.",
+       "url": "https://indigrowhortitech.com/products/indigrow-superior-geo-fabric-grow-bag-15x15-inch-400-gsm-heavy-duty-uv-protected-large-fabric-pot-with-handles-for-fruit-trees-banana-papaya-kitchen-garden-copy",
+       "image": "photos/p23/growbag-indigrow-1.jpg",
+       "images": [
+        "photos/p23/growbag-indigrow-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "400 GSM non-woven geotextile, printed on the product page, UV protected"
+        },
+        {
+         "k": "Size",
+         "v": "15 x 15 x 15 inches, which works out to about 55 litres by its own dimensions"
+        },
+        {
+         "k": "Handles",
+         "v": "stitched fabric handles on both sides, which is what lets you move it when it is full"
+        },
+        {
+         "k": "Roots",
+         "v": "air-pruning at the bag wall, so roots branch instead of circling"
+        },
+        {
+         "k": "Sizes and packs",
+         "v": "15, 18 and 24 inch, in packs of 1, 3 or 5; Rs 299 for one 15-inch bag"
+        },
+        {
+         "k": "One correction",
+         "v": "the page also says '10-12 litres of root space', which is a copy error from another listing - the dimensions give about 55 litres"
+        }
+       ],
+       "proof": "Rs 299 for one 15-inch bag, read on Indigrow's own store on 30 Dec 2026. The figures are the maker's own from the same page: 400 GSM non-woven geotextile, UV protected, stitched handles, 15 x 15 x 15 inches, air-pruning fabric with drainage. The page's '10-12 litres' line contradicts its own dimensions, which give about 55 litres, and the card says so rather than repeating it. No marketplace aggregate for this bag was found, stated on the card.",
+       "what": "A 400 GSM geo-fabric grow bag with stitched handles, which is the combination most bags in this market lack.",
+       "does": "It holds about 55 litres of mix, drains through the fabric and the base, and prunes roots at the wall so a tomato or a lemon does not circle itself to death. The handles are stitched rather than looped, so the bag can be lifted full. The fabric is UV protected, which is what stops it going brittle in a Delhi summer - the failure that ends most grow bags in one season.",
+       "beat": "Grow bags are sold by the litre and the photograph, and the two facts that decide whether one lasts a summer - the fabric weight and UV treatment - are usually missing. This prints 400 GSM and UV protection, and the handles are stitched on. It is not the cheapest bag on the market and the brand's own copy has a litre figure that contradicts its dimensions; the card corrects it rather than repeating it. A 15-inch bag at Rs 299 is the size to start with; the 24-inch at Rs 599 is the one for a fruit tree.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (indigrowhortitech.com) read 30 Dec 2026 for the fabric weight, UV treatment, handles, dimensions and price; the litre figure was computed from the printed dimensions because the page's own figure is a copy error. No marketplace aggregate found, stated on the card.",
+       "why": "400 GSM fabric, UV protected, stitched handles, and about 55 litres of root space.",
+       "bar": "2026-12-30"
+      }
+     ]
     },
     {
      "slug": "self-watering",

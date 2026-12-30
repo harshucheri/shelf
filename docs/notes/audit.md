@@ -1696,3 +1696,12 @@ Main asked that an empty garden branch say what it would take to fill it and whi
 **soil-and-compost/cocopeat** - Ugaoo's 5 kg block (Rs 199) prints neither the expansion volume nor a washed or EC grade. What would open it: litres after expansion plus an EC figure, which hydroponic suppliers print and garden shops do not.
 **soil-and-compost/potting-mix** - Ugaoo Pot-O-Mix 5 kg (Rs 379) prints no composition, drainage or pH. What would open it: a mix that lists components and drainage.
 **fertilizers/complex-npk** - SPIC Triumph 19:19:19 prints the full specification table (min 19 per cent N, 19 per cent P2O5, 19 per cent K2O) and a 5 g per litre dose, and is uncardable only because SPIC sells through dealers and no Indian listing with a price was found. What would open it: a retail listing in stock with a price.
+
+## Carded: garden-and-plants / pots-and-planters / grow-bags, Indigrow geo-fabric bag, 30 Dec 2026
+
+**Indigrow Superior grow bag, 15 x 15 x 15 in, Rs 299.** Prints 400 GSM non-woven geotextile and UV protection, with stitched handles - the fabric weight and UV treatment are the two facts that decide whether a bag survives a Delhi summer, and most listings print neither. Its own copy says "10-12 litres of root space" while its dimensions give about 55 litres; the card corrects the figure rather than repeating it. No marketplace aggregate for the bag was found, so the card says that.
+
+## Read but not carded: grow bags, two more, 30 Dec 2026
+
+**TrustBasket HDPE 15 x 15 x 15, Rs 835.** Prints no GSM, no UV treatment and no handles, so it fails the same gate the Indigrow passes.
+**Indigrow 24 x 24 without handles, Rs 528.** Correct fabric and UV, and no handles - the gate asks for handles that hold when the bag is full, and at 24 inches the bag is moved by two people or not at all. The handled 24-inch version exists at Rs 599 and is the one the card points at.
