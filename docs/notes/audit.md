@@ -1651,3 +1651,11 @@ Gate as it prints on the branch: "Species named and all three dimensions printed
 **IKEA TROTTEN desk sit/stand, 160 x 80 cm, Rs 21,990.** Prints the height range (70-120 cm), a 50 kg load, a 10-year warranty and the crank handle that drives it - but the gate asks for an electric or gas drive, and a crank is neither. Fails on the drive, which is the fact that decides whether a desk gets raised at all during a working day.
 
 **IKEA MITTZON electric desk (120x80 and 140x80).** The page's own description names a dual motor and a 10-year warranty, but ikea.in redirects both product URLs to the products index, so the price, height range and load could not be read on the Indian site. Not carded on a description alone.
+
+## Height-adjustable gate moved, TROTTEN carded, 30 Dec 2026
+
+Main moved this gate on 30 Dec: a hand crank is how a desk is adjusted, not a reason it is not height-adjustable, and whether people actually raise it is the reader's call, not a fact about the product.
+
+Gate as it prints on the branch: "Height adjustable, drive named plainly (electric, gas or hand crank), plus range, load and warranty."
+
+**IKEA TROTTEN desk sit/stand, 160 x 80 cm, Rs 21,990.** 70-120 cm on a hand crank, 50 kg printed load, 10-year warranty, particleboard top with melamine foil on a powder-coated steel frame. The card says "hand crank, not electric" in the specifications so nobody buys it expecting a button. MITTZON stays uncarded: both of its product URLs redirect to the products index on ikea.in, and a description is not a specification.

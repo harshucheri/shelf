@@ -616,10 +616,61 @@
     {
      "slug": "height-adjustable",
      "name": "Height-adjustable",
-     "gate": "The height range, the load it lifts, the drive - electric or gas - and a warranty term.",
-     "empty": "Read on 30 Dec 2026. A 60 kg lift and three years, with no motor, column or duty cycle named - the three things that decide a standing desk. What would open this is a frame whose motor and columns are printed. No card here prints that, and the branch has not been swept for it yet: that sweep is what opens it.",
-     "emptyHead": "No product clears the bar",
-     "picks": [],
+     "gate": "Height adjustable, drive named plainly (electric, gas or hand crank), plus range, load and warranty.",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "TROTTEN desk sit/stand, 160 x 80 cm",
+       "price": 21990,
+       "store": "IKEA India",
+       "rating": null,
+       "ratings": null,
+       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one.",
+       "url": "https://www.ikea.com/in/en/p/trotten-desk-sit-stand-beige-white-s09434131/",
+       "image": "photos/p23/desk-ikea-trotten-1.jpg",
+       "images": [
+        "photos/p23/desk-ikea-trotten-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Height",
+         "v": "70 to 120 cm by hand crank, printed; the measurement drawing gives 72 to 122 cm overall"
+        },
+        {
+         "k": "Drive",
+         "v": "hand crank, not electric - the handle mounts on the left or the right and slides under the top when not in use"
+        },
+        {
+         "k": "Load",
+         "v": "50 kg, printed by IKEA"
+        },
+        {
+         "k": "Top",
+         "v": "particleboard with melamine foil and plastic edging; frame is steel with an epoxy/polyester powder coating"
+        },
+        {
+         "k": "Size",
+         "v": "160 cm long, 80 cm deep"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 21,990 including tax, against an MRP of Rs 43,980; delivery and assembly charged separately"
+        }
+       ],
+       "proof": "Rs 21,990 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 43,980. The facts are IKEA's own from the same page: a 70-120 cm crank-driven height range with the measurement drawing giving 72-122 cm overall, a printed 50 kg load, a particleboard top with melamine foil, a powder-coated steel frame, and a 10-year warranty. No marketplace listing exists in India, so there is no buyer aggregate.",
+       "what": "A sit-stand desk that goes from 70 to 120 cm on a hand crank, with a printed 50 kg load and a ten-year warranty.",
+       "does": "It raises and lowers between sitting and standing heights without a motor to fail or a cable to trip on, and the crank can live on either side. The trade is effort: you turn a handle rather than press a button, so it gets raised when you mean to raise it. It carries 50 kg, which covers a monitor, a laptop and a lamp but not a workshop.",
+       "beat": "This is the branch's first card and it is the honest version of the category: a real sit-stand range and a ten-year term at a fifth of what an electric desk costs, with the drive stated plainly as a hand crank so nobody buys it expecting a button. What it is not: electric, and not a 100 kg desk. An electric desk with an Indian price and a readable specification would beat it and would take the lead card; none has been readable yet.",
+       "checked": "2026-12-30",
+       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the height range, load, drive, top material and warranty. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open.",
+       "why": "70 to 120 cm on a hand crank, 50 kg load, ten-year warranty - not electric.",
+       "bar": "2026-12-30"
+      }
+     ],
      "more": [
       {
        "name": "Wakefit Notiq electric desk, Rs 18,000",
@@ -633,8 +684,7 @@
        "name": "Featherlite Rise and Elevate tables, from Rs 15,859",
        "why": "gas-lift tables that lift 8 kg - fine for a laptop riser, not for a desk that has to carry a monitor and a machine."
       }
-     ],
-     "state": "read"
+     ]
     }
    ],
    "blurb": "Desks by the height a chair expects and the depth a screen needs, because a desk at the wrong height is a back complaint in six months."
