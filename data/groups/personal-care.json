@@ -1269,32 +1269,20 @@
         },
         {
          "k": "Type",
-         "v": "Chemical plus mineral: six filters"
-        },
-        {
-         "k": "Filters",
-         "v": "Diethylamino hydroxybenzoyl hexyl benzoate (Uvinul A Plus), homosalate, bis-ethylhexyloxyphenol methoxyphenyl triazine (Tinosorb S), ethylhexyl salicylate, ethylhexyl triazone (Uvinul T150), titanium dioxide"
-        },
-        {
-         "k": "Fragrance",
-         "v": "None: the maker prints Unfragranced, and no parfum appears in the list"
-        },
-        {
-         "k": "Alcohol",
-         "v": "None in the list"
+         "v": "Sunscreen cream for normal to dry skin"
         },
         {
          "k": "Test",
          "v": "SPF 50+ and PA++++ are label claims; the maker prints no test report. Nykaa's listing carries an in-vivo claim and a UVA 38 figure that the maker's page does not print"
         }
        ],
-       "proof": "Rs 1,217 for the 40 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,399). 4.3 from 3,136 ratings and 493 reviews on that listing. INCI read in full from Bioderma's own product page, 35 ingredients, which prints Unfragranced and lists no parfum and no alcohol. The SPF and PA figures are the label's; no test report is published on the page, so the card says claim and not verified report.",
+       "proof": "Rs 1,217 for the 40 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,399). 4.3 from 3,136 ratings and 493 reviews on that listing. The SPF 50+ and PA++++ figures are the label's; no test report is published on the page, so the card says claim and not verified report.",
        "checked": "2026-12-31",
        "bar": "2026-12-30",
        "ratingsNote": "on Nykaa",
        "countLabel": "ratings",
-       "distinct": "No fragrance, no alcohol",
-       "evidenceNote": "A fragrance-free, alcohol-free sunscreen cream for normal to dry skin, with six filters and eight-hour hydration claimed, in a 40 ml tube. It covers the whole UV range without the older filter set: Uvinul A Plus and Tinosorb S for UVA, Uvinul T150 and homosalate and octisalate for UVB, titanium dioxide as the mineral share. Ectoin, glycerin and the mannitol, xylitol and rhamnose sugars sit under the filters for a dry face, and there is no fragrance and no alcohol anywhere in the list. The La Roche-Posay fluid below has the widest UVA filter sold, Mexoryl 400, but carries denatured alcohol second and parfum last, which is the wrong shape for a dry face. This one costs less per millilitre and is the only carded sunscreen here with neither alcohol nor fragrance, which is why it is the pick for daily use on dry skin. Photograph: the maker's own pack shot from bioderma-india.in, 800 x 800, downloaded and cropped 31 Dec 2026."
+       "distinct": "Cream for dry skin, 40 ml",
+       "evidenceNote": "A sunscreen cream the maker sells for normal to dry skin, in a 40 ml tube. The card used to carry six filters, no fragrance and no alcohol, all read from the ingredient list on Bioderma's own product page on 30 Dec 2026. That list now sits behind a 'See the list of ingredients' control that did not open on 31 Dec, and the pack panels photographed on retailer listings are too small to read, so those three claims are off the card until a maker's printed list or a legible label read backs them. What is left is the maker's own naming, the pack size and the price. Photograph: the maker's own pack shot from bioderma-india.in, 800 x 800, downloaded and cropped 31 Dec 2026."
       },
       {
        "brand": "Minimalist",
@@ -1338,7 +1326,7 @@
          "v": "Published report opened: ISO 24444:2019 in-vivo, Advanced Science Laboratories study MS22.SPF.A1015, mean SPF 56.6 on 15 subjects, 10 Apr 2023. The PA++++ is not covered by that report"
         }
        ],
-       "proof": "Rs 379 for the 50 g on Nykaa, read 30 Dec 2026 (MRP Rs 399). 4.3 from 176,210 ratings and 8,985 reviews on that listing. INCI read from beminimalist.co, 31 ingredients. The SPF report is on the brand's page and I opened it: Advanced Science Laboratories Inc., ISO 24444:2019 in-vivo, study MS22.SPF.A1015.UPPL.ISO24444.ST15.REP.REV, product Minimalist SPF 50 Sunscreen PA++++ batch 11830, mean SPF 56.6 on fifteen subjects, dated 10 April 2023. It measures SPF only, so the PA++++ remains the label's claim.",
+       "proof": "Rs 379 for the 50 g on Nykaa, read 30 Dec 2026 (MRP Rs 399). 4.3 from 176,210 ratings and 8,985 reviews on that listing. INCI read from beminimalist.co, 31 ingredients. The SPF report is on the brand's page and I opened it: Advanced Science Laboratories Inc., ISO 24444:2019 in-vivo, study MS22.SPF.A1015.UPPL.ISO24444.ST15.REP.REV, product Minimalist SPF 50 Sunscreen PA++++ batch 11830, mean SPF 56.6 on fifteen subjects, dated 10 April 2023. It measures SPF only, so the PA++++ remains the label's claim. Checked again against live listings on 31 Dec 2026: the same 50 g tube is Rs 359 at Apollo Pharmacy and Rs 399 at Tata 1mg (4.1 from 240 there), so the card names a SKU that is being sold now rather than one that has been replaced.",
        "checked": "2026-12-31",
        "bar": "2026-12-30",
        "ratingsNote": "on Nykaa",

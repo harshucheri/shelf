@@ -5851,3 +5851,11 @@ The entry above said no clean frame existed for any of the four sunscreens. That
 **The La Roche-Posay filter detail is gone, and the fragrance claim with it.** The card's eight-filter list came from an aggregator's transcription, which is not an evidence class here. The printed ingredient panel photographed on the 1mg listing was read on 31 Dec and does back two things: alcohol denatured as the second ingredient, and no parfum in the list. So the card keeps the alcohol, drops the filter list and the fragrance row, and says in its evidence note why. The Mexoryl 400 name stays only as what the carton prints, not as a filter count.
 
 **What the five per cent bound does to this branch now:** four cards, four photographs, zero photo-less, so the branch clears the bound without needing the exception at all.
+
+## The Bioderma card's "no fragrance, no alcohol" line came off, and why (31 Dec 2026)
+
+The branch went up with the Bioderma card carrying six filters, no fragrance and no alcohol, read from the ingredient list on Bioderma's own product page on 30 Dec. Asked to show the basis on 31 Dec, the list could not be reopened: bioderma-india.in serves it behind a "See the list of ingredients" control that did not render its content in two attempts, and the ingredient panels photographed on the retailer listings are 440 to 450 pixels wide, too small to read. The maker's page HTML carries no ingredient text at all.
+
+So the three claims are off the card, on the same rule that took the La Roche-Posay filter list off: a claim needs a maker's printed list or a label read, and neither is in hand for this SKU today. What the card keeps is the maker's own naming, the 40 ml pack size, the price and the buyer record. Photoderm Crème does list alcohol denat in some formulations, which is exactly why the line cannot stand on a 30 Dec read nobody can reproduce.
+
+Minimalist was checked the other way and passed: the 50 g SPF 50 tube the card names is sold today at Rs 359 on Apollo and Rs 399 on Tata 1mg (4.1 from 240), so the SKU exists and the card records both prices.
