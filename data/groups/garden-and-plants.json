@@ -81,7 +81,43 @@
     {
      "slug": "potting-mix",
      "name": "Potting mix",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Ugaoo",
+       "name": "Pot-O-Mix Enriched Soil-less Potting Mix, 5 kg",
+       "price": 399,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1325,
+       "url": "https://www.flipkart.com/ugaoo-pot-mix-potting-soil/p/itm144f559da157d?pid=SMNGRTHU3TJEGFKZ",
+       "image": "photos/p15/soil-ugaoo-pot-o-mix.jpg",
+       "images": [
+        "photos/p15/soil-ugaoo-pot-o-mix.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "5 kg"
+        },
+        {
+         "k": "Type",
+         "v": "Enriched soil-less potting mix, organic, as the pack prints"
+        },
+        {
+         "k": "Use",
+         "v": "Potted plants and home garden, per the maker"
+        }
+       ],
+       "proof": "Rs 399 on Flipkart, 43 per cent off a Rs 699 MRP, read 31 Dec 2026, with a Buy at Rs 379 offer that is conditional and not the card's price. 4.4 from 1,325 ratings, and Flipkart's own sub-scores from verified buyers: nutrient composition 4.2, value 4.2, effectiveness 4.2, texture 4.1. Pack size, the soil-less mix and the organic marking are printed on the pack in the product photograph.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Soil-less mix, 5 kg",
+       "evidenceNote": "The potting mix that is buyable in India today and has a crowd: Ugaoo is the brand Indian home gardeners name for this, and Pot-O-Mix is its soil-less blend at 4.4 from 1,325 ratings. What the card does not carry is a composition breakdown: the pack prints 'enriched soil-less mix' and the organic mark, and Ugaoo's own percentages were not read on this pass, so the card says the type and not the recipe. The review scores are Flipkart's verified-buyer breakdown rather than a marketing figure. Photograph: the pack shot on the listing the price comes from, 1325 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "cocopeat",
