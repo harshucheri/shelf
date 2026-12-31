@@ -233,7 +233,50 @@
     {
      "slug": "steel-almirah",
      "name": "Steel almirah",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Interio by Godrej",
+       "name": "Errol 2-Door Steel Almirah, textured Phiroja Blue",
+       "price": 25190,
+       "store": "Interio by Godrej",
+       "rating": 4.7,
+       "ratings": 39,
+       "url": "https://interio.com/product/errol-2-door-steel-almirah-textured-phiroja-blue-30161803SD02137",
+       "image": "photos/p15/almirah-godrej-errol.jpg",
+       "images": [
+        "photos/p15/almirah-godrej-errol.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Two, steel, with a central lock"
+        },
+        {
+         "k": "Shelves",
+         "v": "5"
+        },
+        {
+         "k": "Storage",
+         "v": "1 locker, 1 drawer"
+        },
+        {
+         "k": "Finish",
+         "v": "Textured Phiroja Blue"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rs 25,190 against a printed MRP of Rs 45,686 on Interio by Godrej's own store, in stock, with free delivery and no-cost EMI named on the page, read 31 Dec 2026. 4.7 from 39 ratings. The maker prints the fit-out - two doors, 5 shelves, 1 locker, 1 drawer, 1-year warranty - and that is what the card carries.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Interio by Godrej",
+       "countLabel": "ratings",
+       "distinct": "5 shelves, locker and drawer in a two-door steel body",
+       "evidenceNote": "Godrej is the steel almirah in India - the family has made them since 1897 and Interio is the group's own store, so this is the maker's page and the maker's photograph. The marketplace alternative is a wall of unbranded sheesham and steel sellers at 4.0 from 82 ratings, which is why the card sits here. The count of 39 is thin and is written on the card rather than hidden. One thing the page we read does not print is the external dimensions or the steel gauge; the card therefore claims neither. Photograph: the maker's own product shot, 1920 x 1080, cropped on ingest, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     }
    ],
