@@ -1079,17 +1079,14 @@
         {
          "k": "Also sold",
          "v": "10 ml and 30 ml"
-        },
-        {
-         "k": "Photo",
-         "v": "None published of the 20 ml: every frame on the Flipkart gallery carries headline text, and Plum's own 20 ml listing tile prints \"glow boosting serum\" across the image"
         }
        ],
        "proof": "Rs 449 for the 20 ml, read in a browser on the Flipkart listing on 29 Dec 2026 with the 20 ml variant pinned, against the Rs 402 the card carried. 4.2 from 58,750 ratings on that listing, which pools its ratings across the 10, 20 and 30 ml sizes. The link now opens on the 20 ml pid; it used to open on the 10 ml, whose price is Rs 212.",
        "checked": "2026-12-29",
        "ratingsNote": "Rs 449 for the 20 ml and 4.2 from 58,750 ratings on the Flipkart listing, read in a browser with the 20 ml variant pinned on 29 Dec 2026. The listing pools its ratings across the 10, 20 and 30 ml sizes, so the count is the listing's.",
        "countLabel": "ratings",
-       "distinct": "15% vitamin C"
+       "distinct": "15% vitamin C",
+       "evidenceNote": "No image: the maker publishes only creative frames for the 20 ml, headline and comparison cards, and the retailer pack shot is the 30 ml variant with a banner burnt down its side. The card carries no image rather than a creative or a different size."
       },
       {
        "brand": "Chemist at Play",
@@ -1619,17 +1616,14 @@
         {
          "k": "Wash out",
          "v": "Yes, an hour before or the night before"
-        },
-        {
-         "k": "Photo",
-         "v": "None published of the 100 ml: the Flipkart gallery and Pilgrim's own product images all carry headlines or a THIS OR THAT comparison"
         }
        ],
        "proof": "4.2 from 17,781 ratings on the Flipkart listing that carries the Rs 336 price; its own hair-growth sub-rating is 3.9. Read 29 Dec 2026.",
        "checked": "2026-12-29",
        "countLabel": "ratings",
        "ratingsNote": "4.2 from 17,781 ratings on the Flipkart listing, read in a browser on 29 Dec 2026; its own hair-growth sub-rating is 3.9.",
-       "distinct": "Spanish rosemary, biotin, triple-oil base"
+       "distinct": "Spanish rosemary, biotin, triple-oil base",
+       "evidenceNote": "No image: the maker publishes only creative frames, and the retailer pack shot for the 100 ml carries headline copy across the frame, which leaves the bottle too small to clear the shelf floor once the copy is cropped away. The card carries no image rather than a text-burnt one."
       }
      ]
     },

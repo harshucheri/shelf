@@ -5791,3 +5791,11 @@ Inside the deadline, I went after the route the rule names - a maker's own produ
 Four cropped candidates were looked at for Plum and five for Pilgrim before this was written. The finding is that the text-burnt class is not a marketplace habit that a maker page escapes; for these two products the creative set is the product photography.
 
 **Deadline unchanged.** Both cards come off at the next three-day sweep unless a clean pack shot turns up first. The route out named in the rule - a maker's press or product image, usually clean - does not exist here, and pretending otherwise would leave two blank cards on the shelf indefinitely.
+
+## Main's ruling, 31 Dec: both cards stay, and the exception gets a bound
+
+Main kept the Plum and Pilgrim cards under the same exception as the HyFlex glove. The reasoning: I had proved these are not sourcing problems but the absence of any compliant asset, since the maker's whole image set is creative, and a rule that pulls them while keeping the glove would be a rule about how we found out rather than about what is true.
+
+The exception now reads: a card may ship without an image when no compliant image exists from the maker, whether because the asset is below the floor or because the maker publishes only creative, and the card says which in the evidence note. Bound on it: if photo-less cards in a branch reach five per cent, the branch stops taking the exception and the cards come off.
+
+Applied to both cards, and to the two "Photo" spec rows they were carrying: the reason is now in the evidence note and the spec row is gone. A "Photo" row in a spec table is an internal note in the field a reader reads for facts about the product, the same leak as a "not printed" row, and the page already prints its own line where a photograph would be.

@@ -709,3 +709,11 @@ The route out of a text-burnt marketplace gallery is the maker's own product ima
 - **Read the maker's whole image list before calling the route closed or open.** On a Shopify store the product's `.js` endpoint returns every image URL without a browser fight.
 - **A retail pack shot is only a route when it shows the card's own variant.** Nykaa's Plum pack shot was the 30 ml bottle against a 20 ml card, with a burnt banner besides.
 - **When the route out does not exist, the deadline is the answer.** The card comes off; it does not become a second photo-floor exception. The exception is for a maker photograph that is too small, not for a gallery nobody can source a clean frame from.
+
+## Main's ruling on the photo exception: no compliant image at all, and a branch bound (31 Dec 2026)
+
+The distinction that governs is between a card that has no compliant image and one whose image has not been found yet. Plum and Pilgrim turned out to be the first kind: the maker publishes only creative frames, so there is no asset to find and never will be. That is the HyFlex condition reached a different way, and pulling those two while keeping the glove would have been a rule about how the finding was reached rather than about what is true.
+
+- **The exception reads:** a card may ship without an image when no compliant image exists from the maker, whether because the asset is below the floor or because the maker publishes only creative. **The card says which**, in the evidence note, in the same terms as a fact the maker does not print. HyFlex says its photography is 1080 x 781; Plum says the maker publishes only creative and the retailer's pack shot is a different size; Pilgrim says the same plus that the retailer frame is text-burnt.
+- **The reason goes in the evidence note, never in a spec row.** The page already prints one plain line where a photograph would be. A "Photo" row in the spec table is an internal note sitting in the field a reader reads for facts about the product, which is the same leak as a "not printed" row.
+- **The bound:** if photo-less cards in a branch reach five per cent, the branch stops taking the exception and the cards come off instead. Three of three hundred is a gap; fifteen would be a shelf that does not do its job.
