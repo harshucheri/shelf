@@ -454,7 +454,39 @@
     {
      "slug": "pruners",
      "name": "Pruners",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Falcon",
+       "name": "Economy-M2 Pruning Secateur",
+       "price": 583,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 205,
+       "url": "https://www.flipkart.com/falcon-economy-m2-pruning-shears/p/itmdu8xvqjqeh2h9?pid=PNRGZHYYRRJ7AQJZ",
+       "image": "photos/p15/tool-falcon-pruner.jpg",
+       "images": [
+        "photos/p15/tool-falcon-pruner.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Bypass secateur, replaceable blade"
+        },
+        {
+         "k": "Handles",
+         "v": "Orange plastic grips with a wrist lanyard"
+        }
+       ],
+       "proof": "Rs 583 on Flipkart, 6 per cent off a Rs 620 MRP, read 31 Dec 2026, with a Buy at Rs 553 offer named as conditional. 4.4 from 205 ratings. The bypass type and the replaceable blade are what the product photograph and the listing show; the maker prints no cutting-capacity figure, so the card does not claim one.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Bypass secateur, replaceable blade",
+       "evidenceNote": "The pruner that is buyable here from a maker a gardener knows: Falcon is the Indian horticultural tool brand, and this is its bypass secateur at 4.4 from 205 ratings. The names an expert gives first, Felco and Fiskars, have no Indian listing with a buyer record; the listings that clear a thousand here are unbranded shears at 4.1. The count is written here rather than hidden. Photograph: the product shot on the listing the price comes from, 1600 x 1597, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "trowels",
@@ -500,7 +532,43 @@
     {
      "slug": "watering-cans",
      "name": "Watering cans",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Root to Life",
+       "name": "Garden Watering Can, 5 litre",
+       "price": 198,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 186,
+       "url": "https://www.flipkart.com/root-life-garden-watering-can/p/itmfab800572ecbd?pid=WRCHFNCYU7X3HKAN",
+       "image": "photos/p15/tool-watering-can.jpg",
+       "images": [
+        "photos/p15/tool-watering-can.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "5 litres"
+        },
+        {
+         "k": "Body",
+         "v": "Plastic, with a detachable rose head"
+        },
+        {
+         "k": "Use",
+         "v": "Indoor and balcony watering, per the maker"
+        }
+       ],
+       "proof": "Rs 198 on Flipkart, 80 per cent off a Rs 999 MRP, read 31 Dec 2026, with a Buy at Rs 188 offer named as conditional. 4.3 from 186 ratings. Capacity and the rose head are what the listing and the photograph show; the maker prints no material grade, so the card does not claim one.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "5 litres, rose head",
+       "evidenceNote": "The watering can that is buyable here with the best record: 4.3 from 186 ratings. The name a gardener gives for a watering can is Haws, which has no Indian listing with a buyer record; what is sold here is plastic cans from Indian sellers, and this one is the best rated of those at a size that suits pots and balconies. The count is under the shelf's thousand and is written here rather than hidden. Photograph: the product shot on the listing the price comes from, 1477 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "sprayers",
