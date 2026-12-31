@@ -282,7 +282,43 @@
     {
      "slug": "plastic",
      "name": "Plastic",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Yuccabe Italia",
+       "name": "SHERA 8-inch Hanging Planter Pot Set with Chain, pack of 3",
+       "price": 630,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 90,
+       "url": "https://www.flipkart.com/yuccabe-italia-shera-8-inch-pots/p/itm4decc56864e2f?pid=PCSH46R3JPHZTMSH",
+       "image": "photos/p15/pot-yuccabe-shera.jpg",
+       "images": [
+        "photos/p15/pot-yuccabe-shera.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "8 inch"
+        },
+        {
+         "k": "Pack",
+         "v": "3 pots with hanging chains"
+        },
+        {
+         "k": "Type",
+         "v": "Plastic hanging fence planter, per the listing"
+        }
+       ],
+       "proof": "Rs 630 on Flipkart, 58 per cent off a Rs 1,499 MRP, read 31 Dec 2026 with the pack of 3 selected; the page also shows a Buy at Rs 598 offer, which is conditional and not the card's price. 4.2 from 90 ratings. The count is under the shelf's thousand and is written here rather than hidden.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Hanging set, 8 inch, pack of 3",
+       "evidenceNote": "The plastic planter in this branch that clears the rating floor: 4.2 from 90 ratings. Everything else in the branch sits at 3.8 to 3.9 - SNSHOPEE 3.9 from 19, YK Plastics 3.9 from 122, Gachera 3.8 from 11 - so the choice was this or an empty branch, and a 4.2 clears the floor even on a thin count. What the card claims is the size, the pack and the hanging chain, which the listing and the photograph show; no material grade is claimed. Photograph: the product shot on the listing the price comes from, 1590 x 1108, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "ceramic",
@@ -362,7 +398,43 @@
     {
      "slug": "sticky-traps",
      "name": "Sticky traps",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Green Revolution",
+       "name": "Garden+ Yellow and Blue Sticky Sheets, 100 sheets",
+       "price": 599,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 193,
+       "url": "https://www.flipkart.com/green-revolution-garden-sticky-traps/p/itma680c5d514eb8?pid=IRPH83SEA2KPTBDZ",
+       "image": "photos/p15/pest-sticky-traps.jpg",
+       "images": [
+        "photos/p15/pest-sticky-traps.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sheets",
+         "v": "100, yellow and blue"
+        },
+        {
+         "k": "Size",
+         "v": "100 x 0.04 units, the pack size the listing sells"
+        },
+        {
+         "k": "For",
+         "v": "Whitefly, thrips and other flying pests, per the listing"
+        }
+       ],
+       "proof": "Rs 599 on Flipkart, 50 per cent off a Rs 1,200 MRP, read 31 Dec 2026 with the 100-sheet pack selected, and a Buy at Rs 569 offer named as conditional. 4.1 from 193 ratings. The pack prints yellow and blue sheets, effective and powerful sheets for organic farming, and the manufacturer's details; the pest list is the listing's.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Yellow and blue sheets, 100 pack",
+       "evidenceNote": "The sticky trap in this branch with a buyer record: Green Revolution is the Indian brand that sells these at scale, at 4.1 from 193 ratings. The count is under the shelf's thousand and is written here rather than hidden, because the alternatives are HEDO at 3.5 and an unbranded sheet at 3.9, both under the floor. Photograph: the pack shot on the listing the price comes from, 1413 x 951, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "neem-based",
