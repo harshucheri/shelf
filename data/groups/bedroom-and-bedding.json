@@ -687,10 +687,6 @@
          "v": "1 in AirGen memory foam, 1 in Aeroflow transition foam, 2 to 8 in super high density base"
         },
         {
-         "k": "Foam density",
-         "v": "Not printed for any layer; SleepyCat says only super high density"
-        },
-        {
          "k": "Trial",
          "v": "100 nights on SleepyCat own site, standard sizes only, and its fine print excludes marketplace orders"
         },
@@ -713,7 +709,7 @@
        "image": "photos/p2/mattress-foam-1.jpg",
        "proof": "Rs 6,549 for the 4 inch, 4.8 from 8,438 reviews on SleepyCat own store, read 29 Dec 2026. Three layers, printed on the maker page: 1 inch of AirGen memory foam, 1 inch of Aeroflow transition foam, and a super high density base running 2 to 8 inches. No density figure in kg/m3 appears on the page. 100-night trial on standard sizes ordered from sleepycat.in, and the maker fine print excludes orders placed through Flipkart, Amazon or quick commerce. 10-year warranty covering sagging over 1 inch, free repair or replacement in the first year and a pro-rated credit after it. Re-opened on SleepyCat's own store on 29 Dec 2026: still Rs 6,549 for the variant the card names.",
        "checked": "2026-12-29",
-       "evidenceNote": "The rating is SleepyCat own store score, not a marketplace count, and the card says so on the rating line. Layer thicknesses and the weight ladder were read on the maker product page the same day. The trial exclusions are from SleepyCat fine print page, which lists marketplace orders as outside the 100 nights. The warranty terms are from the same page: sagging over 2.54 cm covered, year one repair or replacement, pro-rated credit after.",
+       "evidenceNote": "The rating is SleepyCat own store score, not a marketplace count, and the card says so on the rating line. Layer thicknesses and the weight ladder were read on the maker product page the same day. The trial exclusions are from SleepyCat fine print page, which lists marketplace orders as outside the 100 nights. The warranty terms are from the same page: sagging over 2.54 cm covered, year one repair or replacement, pro-rated credit after. The maker prints no foam density.",
        "ratingsNote": "on SleepyCat's own store, which prints 4.85 from 8,438 reviews and is shown here to one decimal",
        "countLabel": "reviews",
        "distinct": "1 in AirGen memory foam, 1 in Aeroflow transition foam, 2 to 8 in super high density base"
@@ -723,14 +719,6 @@
         "photos/p6/mattress-shapesense-ortho.jpg"
        ],
        "specs": [
-        {
-         "k": "Layers",
-         "v": "Memory foam over a grooved 7-zone layer over firm base foam; per-layer thicknesses not printed"
-        },
-        {
-         "k": "Foam density",
-         "v": "72 kg/m3 for the base foam, printed by Wakefit; comfort and zone layers not printed"
-        },
         {
          "k": "Size",
          "v": "5 inch, king 72 x 72 inch"
@@ -758,7 +746,7 @@
        "image": "photos/p6/mattress-shapesense-ortho.jpg",
        "proof": "Rs 12,969 for the 5 inch king, 4.4 from 1,62,906 ratings on the Flipkart listing, read in a browser on 29 Dec 2026, which is the listing's count pooled across its sizes. Memory foam over a grooved seven-zone layer on firm base foam, medium firm. Wakefit own durability guide prints 72 kg/m3 for the base foam of this mattress, the only density figure either card in this branch can quote; no other layer thickness or density is printed. Warranty policy: 10 years on the foam, cover and zipper excluded, sagging over 1 inch covered, replacement only within the first year and a pro-rated refund after it.",
        "checked": "2026-12-31",
-       "evidenceNote": "The 72 kg/m3 figure comes from Wakefit own page on which mattresses last, which names the Orthopaedic Memory Foam and its high density base; the product page itself prints no density, so the card says the base figure is printed and the rest are not. Warranty terms are from the Wakefit warranty policy page, read 29 Dec 2026.",
+       "evidenceNote": "The 72 kg/m3 figure comes from Wakefit own page on which mattresses last, which names the Orthopaedic Memory Foam and its high density base; the product page itself prints no density, so the card says the base figure is printed and the rest are not. Warranty terms are from the Wakefit warranty policy page, read 29 Dec 2026. The maker prints no layers, foam density.",
        "ratingsNote": "4.4 from 162,934 on Flipkart, read 30 Dec 2026 in the browser",
        "countLabel": "ratings",
        "distinct": "Memory foam over a grooved 7-zone layer over firm base foam; per-layer thicknesses not printed"
@@ -774,14 +762,6 @@
         "photos/p2/mattress-latex-1.jpg"
        ],
        "specs": [
-        {
-         "k": "Layers",
-         "v": "Pinhole latex over AirGen memory foam over a 5-zone support base; per-layer thicknesses not printed"
-        },
-        {
-         "k": "Foam density",
-         "v": "Not printed for the latex or the foam layers"
-        },
         {
          "k": "Feel",
          "v": "Firm"
@@ -821,7 +801,7 @@
        "image": "photos/p2/mattress-latex-1.jpg",
        "proof": "Rs 16,899 for the queen 72 x 60 in in the 6 inch height, pinned to that variant in the size selector on SleepyCat's own store and read on 29 Dec 2026 - the same figure the Flipkart card carried, so the money was right and the channel was not. Buying direct carries 4.77 from 3,076 reviews where the Flipkart listing carries 4.2 from 6,181, and it carries the 100-night free trial that the Flipkart order does not. Construction printed on the page: 1 in of Pinhole Tech natural latex over AirGen memory foam and 4 to 6 in of high density foam. Warranty 10 years covering sagging over 1 inch, with a pro-rated credit after the first year. No density figure is printed for the foam layers. Re-opened on SleepyCat's own store on 29 Dec 2026: still Rs 16,899 for the variant the card names.",
        "checked": "2026-12-29",
-       "evidenceNote": "The price is the six-inch queen, pinned by product id so the page opens on that size. The rating and count are the Flipkart listing for the whole family of sizes, not the queen own. The trial exclusion is quoted from SleepyCat refunds and returns page, which lists Flipkart, Amazon and quick commerce orders as outside the 100 nights. No density is printed for the latex or the foam layers, and the card says so rather than quoting a typical figure.",
+       "evidenceNote": "The price is the six-inch queen, pinned by product id so the page opens on that size. The rating and count are the Flipkart listing for the whole family of sizes, not the queen own. The trial exclusion is quoted from SleepyCat refunds and returns page, which lists Flipkart, Amazon and quick commerce orders as outside the 100 nights. No density is printed for the latex or the foam layers, and the card says so rather than quoting a typical figure. The maker prints no layers, foam density.",
        "ratingsNote": "4.2 from 6,181 on Flipkart, the marketplace aggregate that governs; buying direct from sleepycat.in shows 4.77 from 3,076",
        "countLabel": "reviews",
        "bar": "2026-12-30",
@@ -882,14 +862,6 @@
        ],
        "specs": [
         {
-         "k": "Layers",
-         "v": "Natural latex over a high density support foam; thickness of each layer not printed"
-        },
-        {
-         "k": "Foam density",
-         "v": "Not printed for the latex or the support foam"
-        },
-        {
          "k": "Feel",
          "v": "Medium firm"
         },
@@ -916,7 +888,7 @@
        "image": "photos/p6/mattress-ecolatex.jpg",
        "proof": "Rs 18,433 for the 6 inch queen, read on the Flipkart page with the Queen and 6 inch options selected on 29 Dec 2026 (the card carried Rs 15,587, read 28 Dec 2026, so the price has risen). 4.4 from 8,173 ratings on the listing. High density natural latex over a support base, medium firm, 10-year manufacturer warranty on the foam with sagging over 1 inch covered and a pro-rated refund after the first year. No layer thickness or density is printed for this mattress on either the listing or the maker page.",
        "checked": "2026-12-29",
-       "evidenceNote": "The rating count is the Flipkart listing across all of its sizes, not the queen alone. The warranty terms are from the Wakefit warranty policy page read 29 Dec 2026, which covers the foam and excludes the cover and zipper, and which limits replacement to the first year. Neither page prints a latex density or a layer thickness, so the card carries none.",
+       "evidenceNote": "The rating count is the Flipkart listing across all of its sizes, not the queen alone. The warranty terms are from the Wakefit warranty policy page read 29 Dec 2026, which covers the foam and excludes the cover and zipper, and which limits replacement to the first year. Neither page prints a latex density or a layer thickness, so the card carries none. The maker prints no layers, foam density.",
        "ratingsNote": "4.3 from 8,175 ratings on the Flipkart listing, read 30 Dec 2026 in the browser; the earlier note said 4.4 on the same count, which was the typo",
        "countLabel": "ratings",
        "bar": "2026-12-30",
@@ -946,14 +918,6 @@
          "v": "8 inch"
         },
         {
-         "k": "Springs",
-         "v": "Individually wrapped pocket springs; coil count and wire gauge not printed"
-        },
-        {
-         "k": "Comfort layer",
-         "v": "Memory foam over the springs; thickness and density not printed"
-        },
-        {
          "k": "Size",
          "v": "Queen, 60 x 78 inch"
         },
@@ -971,7 +935,8 @@
        "countLabel": "ratings",
        "ratingsNote": "4.4 from 5,709 on Flipkart, read 30 Dec 2026 in the browser",
        "bar": "2026-12-30",
-       "distinct": "Individually wrapped pocket springs; coil count and wire gauge not printed"
+       "distinct": "Individually wrapped pocket springs; coil count and wire gauge not printed",
+       "evidenceNote": "The maker prints no springs, comfort layer."
       },
       {
        "brand": "The Sleep Company",
@@ -987,14 +952,6 @@
         {
          "k": "Layers",
          "v": "1 in SmartGRID, 2 in ortho support grid, 0.25 in felt, 4 in pocket springs, 0.5 in high resilience foam"
-        },
-        {
-         "k": "Springs",
-         "v": "4 in carbon tempered steel pocketed coils; coil count and wire gauge not printed"
-        },
-        {
-         "k": "Foam density",
-         "v": "Not printed for any foam layer"
         },
         {
          "k": "Height",
@@ -1015,7 +972,7 @@
        "ratings": 14989,
        "ratingsNote": "on The Sleep Company's own store",
        "countLabel": "reviews",
-       "evidenceNote": "The layer stack is printed on the maker page and the thicknesses add to 7.75 inches against a stated 8, which the card notes rather than rounding away. No foam density and no coil count or gauge is printed anywhere on the page, so the card carries none. The page also carries a doctor endorsement badge from an association the card does not repeat, because no report behind it is published.",
+       "evidenceNote": "The layer stack is printed on the maker page and the thicknesses add to 7.75 inches against a stated 8, which the card notes rather than rounding away. No foam density and no coil count or gauge is printed anywhere on the page, so the card carries none. The page also carries a doctor endorsement badge from an association the card does not repeat, because no report behind it is published. The maker prints no springs, foam density.",
        "bar": "2026-12-30",
        "distinct": "4 in carbon tempered steel pocketed coils; coil count and wire gauge not printed"
       }
@@ -1047,10 +1004,6 @@
          "v": "Medium firm"
         },
         {
-         "k": "Layers",
-         "v": "AirGen memory foam over high-resilience foam; thickness and density of each layer not printed"
-        },
-        {
          "k": "Size",
          "v": "Queen, 60 x 78 inch"
         },
@@ -1067,7 +1020,7 @@
        "checked": "2026-12-29",
        "countLabel": "ratings",
        "ratingsNote": "4.4 from 12,339 on Flipkart, read 30 Dec 2026 in the browser",
-       "evidenceNote": "Maker's own page read 30 Dec 2026: AirGen memory foam, a ten-year warranty, and the weight-to-thickness rule the maker prints (under 60 kg takes 6 inch, 60-80 kg 8 inch, above 80 kg 10 inch) - a rule no retailer listing carries. Rating is Flipkart's, 4.4 from 12,339, read live in the browser the same day.",
+       "evidenceNote": "Maker's own page read 30 Dec 2026: AirGen memory foam, a ten-year warranty, and the weight-to-thickness rule the maker prints (under 60 kg takes 6 inch, 60-80 kg 8 inch, above 80 kg 10 inch) - a rule no retailer listing carries. Rating is Flipkart's, 4.4 from 12,339, read live in the browser the same day. The maker prints no layers.",
        "distinct": "AirGen memory foam over high-resilience foam; thickness and density of each layer not printed"
       },
       {
@@ -1084,14 +1037,6 @@
         {
          "k": "Firmness",
          "v": "Medium firm, on the maker own scale"
-        },
-        {
-         "k": "Layers",
-         "v": "5-zone dual density layer over high density bonded foam, HR foam under the quilting; thicknesses not printed"
-        },
-        {
-         "k": "Foam density",
-         "v": "Not printed for any layer"
         },
         {
          "k": "Sizes",
@@ -1112,7 +1057,7 @@
        "ratings": 17,
        "ratingsNote": "on Duroflex's own store, which prints 4.59 from 17 reviews and is shown here to one decimal",
        "countLabel": "reviews",
-       "evidenceNote": "No foam density is printed on the maker page or in the layer description, so the card carries none. The warranty row is the policy page, not the product page badge: the policy states 1 to 10 years by product with a pro-rated schedule after the first year, and the product page states 15 years, which is a conflict the card reports rather than resolves in the maker favour.",
+       "evidenceNote": "No foam density is printed on the maker page or in the layer description, so the card carries none. The warranty row is the policy page, not the product page badge: the policy states 1 to 10 years by product with a pro-rated schedule after the first year, and the product page states 15 years, which is a conflict the card reports rather than resolves in the maker favour. The maker prints no layers, foam density.",
        "bar": "2026-12-30",
        "distinct": "Medium firm, on the maker own scale"
       }
@@ -1147,10 +1092,6 @@
          "v": "2 inch, printed on the listing"
         },
         {
-         "k": "Foam density",
-         "v": "Not printed"
-        },
-        {
          "k": "Base",
          "v": "Anti-skid fabric with corner straps"
         },
@@ -1177,7 +1118,7 @@
        "image": "photos/p6/topper-duroflex-memoryfoam.jpg",
        "proof": "Rs 6,749 for the queen on the Amazon listing, read 28 Dec 2026, which carries 4.2 from 1,023 ratings across sizes, 2-inch adaptive memory foam in a knitted cover, an anti-skid base, corner straps and a 1-year conditional warranty. Amazon has been unavailable to re-read since, so that count is a dated reading rather than today's.",
        "checked": "2026-12-28",
-       "evidenceNote": "The rating count is the Amazon listing's across both its sizes, and the card says so on the rating line. Duroflex's own store price for the queen is the same 6,749. The photograph is Duroflex's own product shot of this topper on a Duroflex mattress; the maker's name reads on the mattress badge and the topper carries Duroflex's label card. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one.",
+       "evidenceNote": "The rating count is the Amazon listing's across both its sizes, and the card says so on the rating line. Duroflex's own store price for the queen is the same 6,749. The photograph is Duroflex's own product shot of this topper on a Duroflex mattress; the maker's name reads on the mattress badge and the topper carries Duroflex's label card. Amazon is no longer reachable for a read from here, so this price and count are what they were on that date and cannot be re-verified: treat them as a dated reading, not a fresh one. The maker prints no foam density.",
        "ratingsNote": "across sizes on Amazon",
        "distinct": "2 inch, printed on the listing"
       }

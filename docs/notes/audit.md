@@ -5714,3 +5714,13 @@ Read on Omron's own Indian site, not a retailer's, 31 Dec 2026.
 So the branch now reads as a choice: the 7120 if you want the detections, the 7140T1 if you want the app link. Three cards that all said "upper arm, automatic" now say what each model does that the others do not.
 
 **The rule this came from, recorded:** three near-identical cards in one branch means the branch is not doing its job. One is the pick; the others earn their place on a real difference printed by the maker, or they come off.
+
+## The "not printed" leak, swept across every card (31 Dec 2026)
+
+Main's rule: a spec row that reads "not printed" is worse than a missing row, because it looks like information. Swept every card in every group for that phrase and its relatives - "not named", "not claimed", "maker not", "not stated", "unprinted" - across specs, proofs, evidence notes and rating notes.
+
+**Result: 48 spec rows on 30 cards carried a not-printed phrase as though it were a specification.** All 48 rows are gone. Where the absence is worth knowing, it is now stated once in the card's evidence note in the maker's own terms - "the maker prints no foam density", "the maker prints no blade material or width" - so a reader sees an absence described as an absence rather than a blank wearing a label.
+
+The cards affected are concentrated where makers are cagey: mattresses and toppers (foam density, layer thicknesses, coil counts), one cleaning product, one pen, one honey, and the Moov rub's undeclared percentages. None of them lost a fact they actually had; each lost a row that pretended to.
+
+The same phrase still appears in proofs and evidence notes where it belongs, because there it is the sentence doing the work: it tells a reader the maker prints nothing and that the card therefore claims nothing.

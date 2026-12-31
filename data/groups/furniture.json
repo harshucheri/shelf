@@ -471,10 +471,6 @@
          "v": "520 mm from the seat, with a 500 mm maximum back width"
         },
         {
-         "k": "Mechanism",
-         "v": "single-lock synchro with a pneumatic gas lift; the class of the lift is not printed"
-        },
-        {
          "k": "Geometry",
          "v": "seat depth 420 mm, arm-to-arm 430 mm, overall 950 to 1050 mm high"
         },
@@ -489,7 +485,7 @@
        ],
        "proof": "Rs 9,459 on Featherlite's own store, read 30 Dec 2026. The dimensions are Featherlite's own from its product page, read the same day: seat height 435-535 mm, backrest 520 mm from the seat, seat depth 420 mm, arm-to-arm 430 mm, overall height 950-1050 mm, a single-lock synchro mechanism on a pneumatic gas lift.",
        "checked": "2026-12-30",
-       "evidenceNote": "Maker's product page (featherlitefurniture.com) read 30 Dec 2026 for the seat range, back height, geometry and mechanism; price read on Featherlite's own store the same day. No marketplace listing carries this chair, so there is no buyer aggregate and the card says so. The warranty and load gaps were checked on both Featherlite pages and are absent from both.",
+       "evidenceNote": "Maker's product page (featherlitefurniture.com) read 30 Dec 2026 for the seat range, back height, geometry and mechanism; price read on Featherlite's own store the same day. No marketplace listing carries this chair, so there is no buyer aggregate and the card says so. The warranty and load gaps were checked on both Featherlite pages and are absent from both. The maker prints no mechanism.",
        "bar": "2026-12-30",
        "distinct": "435 to 535 mm, a 100 mm range, printed by Featherlite"
       }

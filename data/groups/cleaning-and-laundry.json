@@ -505,17 +505,13 @@
          "v": "No, printed on the listing spec table"
         },
         {
-         "k": "Blade material and width",
-         "v": "Not printed by the maker"
-        },
-        {
          "k": "Consumable",
          "v": "The whole squeegee, since the blade is moulded to the handle"
         }
        ],
        "proof": "Rs 425, 4.6 from 98 ratings on the Flipkart listing, read 29 Dec 2026. 3M own page for the Dual Blade Squeegee prints two blades and states that the blade is moulded to the wiper handle; the listing spec table prints Replaceable Head: No and Adjustable Handle: No. Neither the blade material nor its width is printed anywhere on the maker page.",
        "checked": "2026-12-29",
-       "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print.",
+       "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print. The maker prints no blade material and width.",
        "distinct": "Two, and 3M prints that the blade is moulded to the wiper handle"
       }
      ]

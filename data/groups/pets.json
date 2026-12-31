@@ -49,13 +49,9 @@
         {
          "k": "Fibre and ash",
          "v": "Crude fibre 2.90%, crude ash 7.00%, calcium 0.90%, phosphorus 0.80% (maker's analytical constituents)"
-        },
-        {
-         "k": "Where it is made",
-         "v": "Not printed on the maker's page read; the brand is Italian but the country of manufacture is not stated there"
         }
        ],
-       "evidenceNote": "Source classes. The maker, Farmina's own page for this recipe, for the composition percentages, the analytical constituents, the complete-food statement and the absence of cereals and artificial preservatives. The retailer, Flipkart, for the price (Rs 2,635 for 2.5 kg) on a listing naming the SKU. Not found, and therefore not claimed: an AAFCO or FEDIAF statement in the text read, the country of manufacture, and any independent laboratory test of this recipe in India. The rating (4.7 from 10) is recorded as a footnote with its sample size and is not part of the reason the card gives.",
+       "evidenceNote": "Source classes. The maker, Farmina's own page for this recipe, for the composition percentages, the analytical constituents, the complete-food statement and the absence of cereals and artificial preservatives. The retailer, Flipkart, for the price (Rs 2,635 for 2.5 kg) on a listing naming the SKU. Not found, and therefore not claimed: an AAFCO or FEDIAF statement in the text read, the country of manufacture, and any independent laboratory test of this recipe in India. The rating (4.7 from 10) is recorded as a footnote with its sample size and is not part of the reason the card gives. The maker prints no where it is made.",
        "bar": "2026-12-30",
        "distinct": "30% as fed, about 33% on a dry-matter basis (30% protein, 9% moisture)"
       },
