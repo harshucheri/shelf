@@ -87,7 +87,71 @@
     {
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Havells",
+       "name": "Trim Surface Panel 20 W Round 3-in-1",
+       "price": 875,
+       "store": "Havells India",
+       "rating": null,
+       "ratings": null,
+       "url": "https://havells.com/lighting/trim-surface-panel-20-w-round-3-in-1-lheabmp9ul1w020.html",
+       "image": "photos/p15/panel-havells-trim20.jpg",
+       "images": [
+        "photos/p15/panel-havells-trim20.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Light output",
+         "v": "2,100 lumens"
+        },
+        {
+         "k": "Efficiency",
+         "v": "105 lumens per watt at 4,000 K"
+        },
+        {
+         "k": "Colour quality",
+         "v": "CRI 80 or better"
+        },
+        {
+         "k": "Colour temperature",
+         "v": "Switchable 3000 / 4000 / 6500 K"
+        },
+        {
+         "k": "Build",
+         "v": "185 mm round, 40 mm deep, polycarbonate, integrated driver, bezel-free"
+        },
+        {
+         "k": "Protection",
+         "v": "3 kV in-built surge, 400 V high-voltage cut-out, IP20"
+        },
+        {
+         "k": "Life",
+         "v": "25,000 hours"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        },
+        {
+         "k": "Certification",
+         "v": "BIS"
+        },
+        {
+         "k": "Made by",
+         "v": "Havells India Ltd., India"
+        }
+       ],
+       "proof": "Rs 875 including all taxes, in stock on Havells' own store, read 31 Dec 2026. Every figure above comes from the technical table on that page. No rating exists for this model: the page reads 'be the first to review this product' and Flipkart carries no listing for it.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "105 lm/W, CRI 80+, switchable 3000/4000/6500 K, 3 kV surge, 2-year warranty",
+       "evidenceNote": "This is the branch where the datasheet is the better proof. A panel's quality is its efficiency, its colour rendering, its surge protection and its warranty, and Havells prints all four. The panels that do carry marketplace ratings are dealer pack-of-two brands with counts in the hundreds and no spec sheet at all. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "surface-mounted",
@@ -127,7 +191,55 @@
     {
      "slug": "track-lights",
      "name": "Track lights",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Philips",
+       "name": "Wi-Fi Tunable White LED Track Light, 15 W",
+       "price": 4590,
+       "store": "Philips Lighting India",
+       "rating": null,
+       "ratings": null,
+       "url": "https://in.shop.lighting.philips.com/products/philips-wi-fi-tunable-white-led-track-light?variant=45967164965054",
+       "image": "photos/p15/track-philips-wiz-tw.png",
+       "images": [
+        "photos/p15/track-philips-wiz-tw.png"
+       ],
+       "specs": [
+        {
+         "k": "Light output",
+         "v": "1,350 lumens at 15 W"
+        },
+        {
+         "k": "Colour temperature",
+         "v": "Tunable 2,700 to 6,500 K"
+        },
+        {
+         "k": "Control",
+         "v": "Wi-Fi through the WiZ app, Alexa and Google Assistant, no hub"
+        },
+        {
+         "k": "Body",
+         "v": "Aluminium, standard track-fit mount"
+        },
+        {
+         "k": "Warranty",
+         "v": "1+1 year, printed on the pack"
+        },
+        {
+         "k": "Made by",
+         "v": "Signify Innovations India Ltd., India"
+        }
+       ],
+       "proof": "Rs 4,590 including all taxes on Philips' own Indian store, listed against a printed MRP of Rs 6,499, in stock when read 31 Dec 2026. Output, colour range and control come from the product table on that page; the 1+1 year warranty is printed on the pack the store photographs. The store showed one unit left. No rating on the store.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "Tunable 2,700-6,500 K from a phone, 1,350 lumens, standard track fit",
+       "evidenceNote": "A track head is the piece that decides whether the art on the wall looks like the art on the wall: beam, output and colour temperature. Philips prints all three and adds phone control, which no other track head sold in India prints. It is one head: the track rail is bought separately, and the store showed a single unit left at read time. Photograph: the maker's own pack and product shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     }
    ],
    "blurb": "Ceiling lights, by the lumens they put out and the colour they put them out at, because a fitting that is the wrong size for the room is the wrong fitting however it looks."
@@ -313,7 +425,55 @@
     {
      "slug": "strips",
      "name": "Strips",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Philips",
+       "name": "Smart Wi-Fi Tunable White LED Strip, 5 m",
+       "price": 4889,
+       "store": "Philips Lighting India",
+       "rating": null,
+       "ratings": null,
+       "url": "https://in.shop.lighting.philips.com/products/philips-smart-wi-fi-tunable-white-led-strip",
+       "image": "photos/p15/strip-philips-wiz-tunable.jpg",
+       "images": [
+        "photos/p15/strip-philips-wiz-tunable.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Length",
+         "v": "5 metres, cuttable"
+        },
+        {
+         "k": "Power and output",
+         "v": "25 W, 2,000 lumens, printed on the pack"
+        },
+        {
+         "k": "Light",
+         "v": "Tunable warm to cool white"
+        },
+        {
+         "k": "Control",
+         "v": "Wi-Fi through the Philips Smart / WiZ app, voice assistants, no hub"
+        },
+        {
+         "k": "Install",
+         "v": "Adhesive backing, no driver box"
+        },
+        {
+         "k": "Warranty",
+         "v": "1+1 year, printed on the pack"
+        }
+       ],
+       "proof": "Rs 4,889 including all taxes, in stock on Philips' own Indian store, read 31 Dec 2026. The power, output, length and warranty are printed on the pack the store photographs; the control and light description are from the product page. The 5 m RGB version is Rs 6,299 but out of stock, so it is not a price a buyer can act on. No rating on the store.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "Tunable white 5 m strip, 2,000 lumens, Wi-Fi without a hub",
+       "evidenceNote": "Under-cabinet and behind-television lighting is where a strip earns its place, and the thing that matters is even white light at a colour temperature you choose rather than a colour-changing toy. This one is 2,000 lumens of tunable white with no hub. Photograph: the maker's own pack shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "panels",
