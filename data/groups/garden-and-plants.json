@@ -347,7 +347,43 @@
     {
      "slug": "trowels",
      "name": "Trowels",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Ugaoo",
+       "name": "Gardening Trowel with PVC Handle",
+       "price": 99,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 153,
+       "url": "https://www.flipkart.com/ugaoo-gardening-trowel-hand-tools/p/itmbfb4f5887da3c?pid=GTSH7RGPJGGRAEZE",
+       "image": "photos/p15/tool-ugaoo-trowel.jpg",
+       "images": [
+        "photos/p15/tool-ugaoo-trowel.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Blade",
+         "v": "Steel, pointed, black-coated"
+        },
+        {
+         "k": "Handle",
+         "v": "PVC, orange"
+        },
+        {
+         "k": "Use",
+         "v": "Potting and hand digging, per the maker"
+        }
+       ],
+       "proof": "Rs 99 on Flipkart, 80 per cent off a Rs 499 MRP, read 31 Dec 2026. 4.3 from 153 ratings. The blade and handle are what the product photograph shows; Ugaoo's own page prints the PVC handle and the steel head, and no steel grade, so the card does not claim one. The count is under the shelf's thousand and is written here rather than hidden: a hand trowel is a low-volume item in India and the listings that clear a thousand in this branch are generic multi-tool kits.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Steel head, PVC handle",
+       "evidenceNote": "The hand trowel that is buyable here from a brand a gardener knows: Ugaoo again, at Rs 99, 4.3 from 153 ratings. The names an expert gives for hand tools are Felco and Niwa, and neither has an Indian listing with a buyer record, so the branch carries the best thing that is actually sold here and says so. Photograph: the product shot on the listing the price comes from, 1600 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "watering-cans",
