@@ -710,8 +710,66 @@
      "picks": [
       {
        "brand": "Sony",
+       "name": "WH-1000XM6 headphones",
+       "price": 36990,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 73,
+       "url": "https://www.flipkart.com/sony-wh-1000xm6-wireless-noise-cancellation-ai-reduction-bluetooth-wired/p/itmd27e0df955122",
+       "image": "photos/p15/headphones-sony-wh1000xm6.jpg",
+       "images": [
+        "photos/p15/headphones-sony-wh1000xm6.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Driver",
+         "v": "30 mm dynamic, neodymium magnet"
+        },
+        {
+         "k": "Weight",
+         "v": "approx. 254 g"
+        },
+        {
+         "k": "Frequency response",
+         "v": "4 Hz to 40,000 Hz (JEITA); to 40 kHz over LDAC at 96 kHz"
+        },
+        {
+         "k": "Battery",
+         "v": "30 hours with noise cancelling on, 40 with it off; about 3.5 hours to charge"
+        },
+        {
+         "k": "Codecs",
+         "v": "SBC, AAC, LDAC and LC3, Bluetooth 5.3"
+        },
+        {
+         "k": "Noise cancelling",
+         "v": "Adaptive NC optimiser, auto ambient sound, atmospheric-pressure optimising, quick attention"
+        },
+        {
+         "k": "Wired",
+         "v": "Passive operation on a detachable 3.5 mm cable"
+        },
+        {
+         "k": "Water",
+         "v": "No IP rating printed"
+        },
+        {
+         "k": "Made by",
+         "v": "Sony"
+        }
+       ],
+       "proof": "Rs 36,990 on Flipkart against an MRP of Rs 49,990, in stock, read 31 Dec 2026, with 4.5 from 73 ratings. Every technical figure is Sony's own from its India specification page read the same day. The sample is thin and the card says so: the previous model beside it carries 991 ratings.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "The current model: adaptive NC optimiser, LC3, response to 40 kHz",
+       "evidenceNote": "This card is here with its weakness stated. Against the WH-1000XM5 beside it, Sony's own sheet prints the same 30 mm driver, the same 30 hours with noise cancelling on and the same codec set, for Rs 11,001 more; what the money adds is response to 40 kHz, Bluetooth 5.3 with LC3 and the adaptive NC optimiser. It also has 73 ratings against the XM5's 991, so the older model is the better-sampled product and the one to buy unless the newer processing matters. Photograph: the listing's own product shot, cropped on ingest, checked 31 Dec 2026."
+      },
+      {
+       "brand": "Sony",
        "name": "WH-1000XM5 headphones",
-       "price": 23499,
+       "price": 25989,
        "store": "Flipkart",
        "rating": 4.5,
        "ratings": 991,
@@ -747,11 +805,77 @@
          "v": "6.3 per cent one-star, and call quality is the repeated criticism - one top review reads 'Excellent for music! Bad for calls'"
         }
        ],
-       "proof": "Rs 23,499 on Flipkart, read 30 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC.",
+       "proof": "Rs 25,989 on Flipkart, read 31 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, frequency response, battery and Bluetooth. Rating is Flipkart's, read live the same day. The call-quality criticism is from the written reviews.",
        "bar": "2026-12-30",
        "distinct": "30 mm closed dynamic, carbon-fibre composite dome, neodymium magnet"
+      },
+      {
+       "brand": "Sennheiser",
+       "name": "MOMENTUM 4 Wireless",
+       "price": 26590,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 548,
+       "url": "https://www.flipkart.com/sennheiser-momentum-4-wireless-designed-germany-adaptive-anc-60-hours-battery-bluetooth/p/itmd0a98d905bd0c",
+       "image": "photos/p15/headphones-sennheiser-momentum4.jpg",
+       "images": [
+        "photos/p15/headphones-sennheiser-momentum4.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Driver",
+         "v": "42 mm dynamic"
+        },
+        {
+         "k": "Frequency range",
+         "v": "6 Hz to 22 kHz"
+        },
+        {
+         "k": "Sensitivity",
+         "v": "106 dB SPL at 1 kHz / 0 dB FS"
+        },
+        {
+         "k": "Distortion",
+         "v": "under 0.3 per cent at 1 kHz / 100 dB SPL"
+        },
+        {
+         "k": "Noise cancelling",
+         "v": "Hybrid adaptive, with a transparency mode"
+        },
+        {
+         "k": "Battery",
+         "v": "Up to 60 hours with noise cancelling on; 10 minutes of charge gives 7 hours"
+        },
+        {
+         "k": "Codecs",
+         "v": "SBC, AAC, aptX and aptX Adaptive"
+        },
+        {
+         "k": "Bluetooth",
+         "v": "The maker's page prints 5.2 in its data table and 5.4 in a feature block on the same page; not resolved here"
+        },
+        {
+         "k": "Water",
+         "v": "Not IP rated"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        },
+        {
+         "k": "Made by",
+         "v": "Sennheiser"
+        }
+       ],
+       "proof": "Rs 26,590 on Flipkart, listed at Rs 27,990 against an MRP of Rs 34,990, in stock, read 31 Dec 2026, with 4.4 from 548 ratings. Every technical figure is Sennheiser's own from its India product page read the same day. Two things the page does not settle are left unsaid rather than guessed: it prints the Bluetooth version twice with two different values, and it prints the codecs as both aptX Adaptive and aptX Lossless in different blocks.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "60 hours with noise cancelling on, a 42 mm driver, aptX Adaptive",
+       "evidenceNote": "This is the battery card. Sixty hours with noise cancelling on is twice the Sony beside it, and a 42 mm driver is the largest in the branch. It costs Rs 27,990 against the Sony's Rs 23,499, and the Sony has the far larger buyer record (991 ratings against 548) and the better noise cancelling by owner report, so the two are here for different reasons rather than one replacing the other. Sample is under a thousand, so the count is on the card as read. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     },
@@ -899,6 +1023,56 @@
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for amplification, formats, ports and dimensions; the price read live on the Flipkart listing the same day, where a text read and an earlier browser read the same day differed by about Rs 2,600 and the later live read is the one on the card.",
        "bar": "2026-12-30",
        "distinct": "five channels, digital S-Master, 250 W total, with the subwoofer built into the bar"
+      },
+      {
+       "brand": "JBL",
+       "name": "Bar 500 soundbar with wireless subwoofer",
+       "price": 37999,
+       "store": "Flipkart",
+       "rating": 4.4,
+       "ratings": 1205,
+       "url": "https://www.flipkart.com/jbl-bar-500-dolby-atmos-wireless-3d-surround-multibeam-one-app-590-w-bluetooth-soundbar/p/itm587c16b45d9bd",
+       "image": "photos/p15/soundbar-jbl-bar500.jpg",
+       "images": [
+        "photos/p15/soundbar-jbl-bar500.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Channels",
+         "v": "5.1"
+        },
+        {
+         "k": "Drivers",
+         "v": "Soundbar: four 46 x 90 mm racetrack drivers and three 0.75 in tweeters; subwoofer: 10 in"
+        },
+        {
+         "k": "Power",
+         "v": "590 W maximum at 1 per cent distortion, split 290 W soundbar and 300 W subwoofer - a maximum, not RMS"
+        },
+        {
+         "k": "Frequency response",
+         "v": "35 Hz to 20 kHz at -6 dB"
+        },
+        {
+         "k": "Inputs",
+         "v": "HDMI in and HDMI out with eARC, HDCP 2.3, HDR10 and Dolby Vision passthrough, optical, Bluetooth, USB, Wi-Fi with AirPlay, Chromecast and Alexa Multi-Room Music"
+        },
+        {
+         "k": "Processing",
+         "v": "Dolby Atmos, MultiBeam, PureVoice dialogue enhancement, JBL One app"
+        },
+        {
+         "k": "Made by",
+         "v": "JBL"
+        }
+       ],
+       "proof": "Rs 37,999 on Flipkart against an MRP of Rs 54,999, read 31 Dec 2026, with 4.4 from 1,205 ratings. Driver count, channel count, power and response are JBL's own, printed on its product page and in the owner's manual read the same day. JBL prints the 590 W as a maximum at 1 per cent distortion and not as RMS, and the card keeps that wording.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "A real 10 in subwoofer and 1,205 ratings, for a third of the Sony beside it",
+       "evidenceNote": "The branch's other card is a Rs 51,990 Sony with 639 ratings; this is the one most people should buy. It has the only large buyer record in the branch, it comes with a genuine 10 in subwoofer rather than a built-in one, and it passes HDMI eARC, Dolby Vision and HDR10 through. What it does not have is Sony's five-channel S-Master amplification. Photograph: the listing's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     }
