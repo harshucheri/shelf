@@ -922,6 +922,52 @@
        "countLabel": "ratings",
        "distinct": "60 hours with noise cancelling on, a 42 mm driver, aptX Adaptive",
        "evidenceNote": "This is the battery card. Sixty hours with noise cancelling on is twice the Sony beside it, and a 42 mm driver is the largest in the branch. It costs Rs 27,990 against the Sony's Rs 23,499, and the Sony has the far larger buyer record (991 ratings against 548) and the better noise cancelling by owner report, so the two are here for different reasons rather than one replacing the other. Sample is under a thousand, so the count is on the card as read. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      },
+      {
+       "brand": "JBL",
+       "name": "Tune 770NC wireless headphones",
+       "price": 5499,
+       "store": "JBL India",
+       "rating": 4.2,
+       "ratings": 7808,
+       "url": "https://in.jbl.com/JBLT770NCBLK.html",
+       "image": "photos/p15/headphones-jbl-tune770nc.jpg",
+       "images": [
+        "photos/p15/headphones-jbl-tune770nc.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Noise cancelling",
+         "v": "Adaptive ANC with Smart Ambient"
+        },
+        {
+         "k": "Battery",
+         "v": "Up to 70 hours, with speed charge"
+        },
+        {
+         "k": "Bluetooth",
+         "v": "5.3, with LE Audio and connection to two devices at once"
+        },
+        {
+         "k": "Build",
+         "v": "Over-ear, flat-folding"
+        },
+        {
+         "k": "Sound",
+         "v": "JBL's Pure Bass tuning, as the maker describes it"
+        },
+        {
+         "k": "Driver",
+         "v": "Not printed on the page read; the card does not fill it from a listing"
+        }
+       ],
+       "proof": "Rs 5,499 on JBL's own Indian store, in stock, read 31 Dec 2026, and the same price on Flipkart where the model carries 4.2 from 7,808 ratings. Adaptive ANC, Bluetooth 5.3 with LE Audio, up to 70 hours, flat-folding and two-device connection are JBL's own printed features. The driver figure is not printed and is named as missing rather than borrowed.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "70 hours and adaptive ANC for Rs 5,499",
+       "evidenceNote": "The branch's budget answer, and the one that makes the shelf useful to somebody who is not spending Rs 25,000 on headphones: 70 hours of playback, adaptive noise cancelling, LE Audio and a folding body, at Rs 5,499 with 7,808 ratings behind it. What it does not have is the measured noise cancelling or the build of the Sony and Sennheiser above it, and the card says so by naming what JBL does not print. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     },
