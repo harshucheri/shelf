@@ -1461,7 +1461,56 @@
     {
      "slug": "nas",
      "name": "NAS",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Synology",
+       "name": "DiskStation DS225+ 2-bay NAS",
+       "price": 38750,
+       "store": "PrimeABGB",
+       "rating": null,
+       "ratings": null,
+       "url": "https://www.primeabgb.com/online-price-reviews-india/synology-diskstation-ds225-plus-2-bay-upto-40tb-storage-support-nas-enclosure-2/",
+       "specs": [
+        {
+         "k": "CPU",
+         "v": "Intel Celeron J4125, four cores at 2.0 GHz and 2.7 GHz turbo"
+        },
+        {
+         "k": "Memory",
+         "v": "2 GB DDR4 non-ECC in one slot, 6 GB maximum"
+        },
+        {
+         "k": "Bays",
+         "v": "Two, for 3.5 or 2.5 inch SATA drives"
+        },
+        {
+         "k": "Network",
+         "v": "One 2.5GbE port and one 1GbE port"
+        },
+        {
+         "k": "USB",
+         "v": "Two USB-A 3.2 Gen 1 ports"
+        },
+        {
+         "k": "RAID",
+         "v": "Synology Hybrid RAID, Basic, JBOD, RAID 0 and RAID 1"
+        },
+        {
+         "k": "Power",
+         "v": "16.98 W with drives active, 6.08 W hibernating"
+        },
+        {
+         "k": "Warranty",
+         "v": "Three years, limited hardware"
+        }
+       ],
+       "proof": "Rs 38,750 on PrimeABGB, read 31 Dec 2026, in stock. The CPU, the 2 GB of DDR4 with its 6 GB ceiling, the two bays, the 2.5GbE and 1GbE ports, the two USB ports, the RAID types, the 16.98 W and 6.08 W power figures and the three-year warranty are Synology's own printed specification for the DS225+. The listing prints the same CPU and ports.",
+       "checked": "2026-12-31",
+       "distinct": "A 2.5GbE port and DSM on a two-bay box",
+       "evidenceNote": "The current two-bay model, and the model number matters here: the DS224+ is what most Indian listings still push, and Synology's own product page for it now lands on the download centre rather than a product page, so the card names the DS225+ instead of the outgoing box. No rating exists on the listing, and the card claims none. The reason it is the pick is the software and the 2.5GbE port at this size - DSM is the reason people buy Synology, and the drive bays and CPU are modest by comparison. Photo-less: Synology's own render is 1200 by 628 and the retailer's is 500 by 500, both under the shelf's 800 px floor, so the card carries no picture rather than upscaling one. Disks are not included in the price."
+      }
+     ]
     }
    ],
    "blurb": "Drives by whether the disk spins and the backup you keep, because a drive is only worth the second copy."
