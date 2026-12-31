@@ -5749,3 +5749,16 @@ Main's call: keep them for one more pass, then pull what is still blank. **Deadl
 - **Ansell HyFlex 11-840 work glove** - a different problem, and the one worth separating: the block is SKU identity, not image availability. The card prices a distributor, Sarvam Safety, and I have not confirmed that Ansell's own photography is of the 15-gauge foam-nitrile 11-840 rather than a sibling in the same range. Confirm the SKU on Ansell's site first; if it matches, their image goes on the card; if it does not, the card is pricing a distributor's product under a maker's name, which is a different kind of wrong and needs saying.
 
 "Text-burnt gallery" is now a named rejection class in shelf-rules.md so it shows up as a reason rather than as a card that quietly never got a photo.
+
+## The HyFlex glove: SKU confirmed, and a claim comes off (31 Dec 2026)
+
+Main asked for the SKU to be confirmed on Ansell's own site before any photograph was used, and it is confirmed. Ansell's own page for the HyFlex 11-840, read 31 Dec 2026, prints: foam nitrile palm coating over a 15-gauge nylon and spandex liner, knitwrist, EN 388:2016 +A1:2018 code **4131A**, latex free, silicone free, Oeko-Tex certified, antistatic, Ansell Grip Technology, 200 to 275 mm across sizes 5 to 12.
+
+Two things that were on the card were not on Ansell's page:
+
+- **"EN 407 for heat"** - printed by the distributor, Sarvam Safety, and not by Ansell. It is off the card. A heat rating on a work glove is the kind of fact a buyer might act on, which is exactly why it cannot rest on a reseller's copy.
+- **"4131"** - Ansell prints **4131A**, with the A denoting the TDM cut test. The card now carries the code as the maker prints it.
+
+The price still comes from Sarvam Safety, which is the listing that names the SKU and carries Rs 480 against an MRP of Rs 799, and the card says so.
+
+**The photograph is still missing and now has a named cause:** Ansell's image host sits behind bot protection and refuses a direct download, so the image needs the browser route - open the image, capture it, then crop. That is the next pass, inside the deadline.
