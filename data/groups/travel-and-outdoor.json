@@ -412,7 +412,54 @@
      "slug": "shoe-covers",
      "name": "Shoe covers",
      "state": "read",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Gokyo",
+       "name": "Waterproof reusable shoe covers",
+       "price": 399,
+       "store": "Gokyo",
+       "rating": null,
+       "ratings": null,
+       "url": "https://gokyo.in/products/waterproof-reusable-shoe-covers",
+       "image": "photos/p15/shoecover-gokyo.jpg",
+       "images": [
+        "photos/p15/shoecover-gokyo.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Sizes",
+         "v": "EU 39-40, 41-42, 43-44 and 45-46, all in stock in blue at Rs 399"
+        },
+        {
+         "k": "Closure",
+         "v": "Zip down the front plus an adjustable drawstring at the ankle"
+        },
+        {
+         "k": "Construction",
+         "v": "A waterproof outer layer over a foldable cover"
+        },
+        {
+         "k": "Waterproof rating",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Material weight",
+         "v": "Not printed by the maker"
+        },
+        {
+         "k": "Reuse",
+         "v": "Washable and reusable"
+        }
+       ],
+       "proof": "Rs 399 on Gokyo's own store, read 31 Dec 2026, with the blue in every size from EU 39-40 to 45-46 in stock. The size table, the zip-and-drawstring closure and the reuse claim are the maker's own. The maker prints no waterproof rating and no material weight, and the card says so instead of borrowing a figure from a listing.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "A zip and an ankle drawstring, in four sizes up to EU 46, at Rs 399",
+       "evidenceNote": "This branch has no measured product in it: not one maker in the aisle prints a waterproof rating, a hydrostatic head or a material weight, and the rest of the market is unbranded silicone or PVC sold without a size table. What makes this the buyable one is that Gokyo is an Indian outdoor brand selling direct, it publishes four sizes to EU 46, and it closes the cover with a zip plus a drawstring at the ankle, which is the part that decides whether water goes over the top. It is a Rs 399 answer to a wet walk, not a piece of technical kit, and the card does not pretend otherwise. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     }
    ],
    "blurb": "Umbrellas, raincoats and shoe covers for a real monsoon."
