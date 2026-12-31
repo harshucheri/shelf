@@ -684,3 +684,11 @@ Kartona's cervical pillow is titled as a memory foam orthopaedic pillow and its 
 Main's test, 31 Dec: a card that says "memory foam with a cool-gel layer" says nothing, because a thousand pillows on the same aisle would answer to the same sentence. What a card needs before it can be called best in its branch is a printed material fact: **foam type with a density, or a certification, or a named cover composition.** A crowd is evidence that the shape works; it is not evidence that the material is good, and for anything you lie on or put on your body the material is the product.
 
 Neither latex nor a certification is required. A printed spec is.
+
+## Text-burnt gallery: a named rejection class (31 Dec 2026)
+
+A marketplace gallery where every frame carries headline text burnt into the image is unusable for a card photo. Cropping cannot remove text that sits across the product, and an image with a slogan on it is not a picture of the thing being sold.
+
+- **Record it as the reason**, by this name, in the card's photo note and in this file. A card that quietly never got a photo is indistinguishable from a card nobody looked at.
+- **The route out** is a maker's own press or product image, which is usually clean, or a photograph of the pack.
+- **A card that stays photo-less past its named deadline comes off the shelf.** A card with no image on a shelf built to be looked at is an unfinished card.

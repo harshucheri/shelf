@@ -5739,3 +5739,13 @@ Applying main's branch rule across the whole shelf - if two cards cannot be told
 - **Wonderchef's two PFAS-free pans.** Both read "ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium" - the same sentence for a 20 cm and a 24 cm pan. Now: "20 cm ceramic, PFAS-free coating" and "24 cm ceramic, PFAS-free coating". Both share the coating because the branch is about the coating; the size is what separates them.
 
 Everything else on the shelf has at least one distinct fact per card, which is the first time that has been true.
+
+## The three photo-less cards, with a deadline (31 Dec 2026)
+
+Main's call: keep them for one more pass, then pull what is still blank. **Deadline: the next three-day sweep.** If a card is still without an image after it, it comes off.
+
+- **Plum 15% Vitamin C Face Serum, 20 ml** - text-burnt gallery. Every frame on the Flipkart listing carries headline text, and Plum's own 20 ml tile prints "glow boosting serum" across the product. Needs a maker press image.
+- **Pilgrim Spanish Rosemary and Biotin hair oil, 100 ml** - same class, and no photo was ever recorded for it. Needs a maker image.
+- **Ansell HyFlex 11-840 work glove** - a different problem, and the one worth separating: the block is SKU identity, not image availability. The card prices a distributor, Sarvam Safety, and I have not confirmed that Ansell's own photography is of the 15-gauge foam-nitrile 11-840 rather than a sibling in the same range. Confirm the SKU on Ansell's site first; if it matches, their image goes on the card; if it does not, the card is pricing a distributor's product under a maker's name, which is a different kind of wrong and needs saying.
+
+"Text-burnt gallery" is now a named rejection class in shelf-rules.md so it shows up as a reason rather than as a card that quietly never got a photo.
