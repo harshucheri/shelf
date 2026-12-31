@@ -15,7 +15,47 @@
     {
      "slug": "complex-npk",
      "name": "Complex NPK",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Ugaoo",
+       "name": "InstaGrow NPK 19:19:19 Water-Soluble Fertilizer, 500 g",
+       "price": 199,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 211,
+       "url": "https://www.flipkart.com/ugaoo-instagrow-npk-19-19-19-fertilizer/p/itm8d6aedbe1be06?pid=FERHNVMJEYBH67UJ",
+       "image": "photos/p15/fert-ugaoo-npk.jpg",
+       "images": [
+        "photos/p15/fert-ugaoo-npk.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Ratio",
+         "v": "NPK 19:19:19, balanced"
+        },
+        {
+         "k": "Pack",
+         "v": "500 g"
+        },
+        {
+         "k": "Form",
+         "v": "Fully water-soluble, as the pack prints"
+        },
+        {
+         "k": "For",
+         "v": "Fruit, flowering plants, vegetables, herbs and ornamentals, per the pack"
+        }
+       ],
+       "proof": "Rs 199 on Flipkart, 50 per cent off a Rs 399 MRP, read 31 Dec 2026, with a Buy at Rs 189 offer named as conditional. 4.2 from 211 ratings. Ratio, pack size, water-solubility and the plant list are printed on the pack in the product photograph; the card does not add a dilution rate because the pack's dosage table is not readable in the shot.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Balanced NPK 19:19:19, 500 g",
+       "evidenceNote": "The balanced NPK that is buyable here from a brand with a buyer record: Ugaoo InstaGrow at 4.2 from 211 ratings. The count is under the shelf's thousand and is written here rather than hidden: water-soluble NPK sells in small volumes in India and the listings with four-figure counts in this branch are the unbranded 1 kg pouches, which are not carded. Photograph: the pack shot on the listing the price comes from, 1038 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "organic-manure",
