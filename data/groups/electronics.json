@@ -701,51 +701,6 @@
        "evidenceNote": "Maker's product page (samsung.com/in) read 30 Dec 2026 for the two-way speaker, battery in both ANC states, IP57 and the codec; the ANC figure is SoundGuys' measurement, named as one. Rating is Flipkart's, read live the same day.",
        "bar": "2026-12-30",
        "distinct": "6 hours in the buds and 26 with the case with ANC on, on Samsung's own page"
-      },
-      {
-       "brand": "Nothing",
-       "name": "Ear (a) earbuds",
-       "price": 5999,
-       "store": "Flipkart",
-       "rating": 4.1,
-       "ratings": 5397,
-       "ratingsNote": "4.1 from 5,396 ratings and 523 reviews on Flipkart, read 30 Dec 2026",
-       "url": "https://www.flipkart.com/nothing-ear-a-2024-chatgpt-compatible-hi-res-audio-ldac-bluetooth/p/itm2d49dccfaa98b",
-       "image": "photos/p22/earbuds-nothing-eara-1.jpg",
-       "images": [
-        "photos/p22/earbuds-nothing-eara-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "ANC",
-         "v": "up to 45 dB, the maker's claim, adaptive across three levels"
-        },
-        {
-         "k": "Battery",
-         "v": "5.5 hours in the buds and 24.5 with the case with ANC on; 9.5 and 42.5 with it off"
-        },
-        {
-         "k": "Codecs",
-         "v": "AAC, SBC and LDAC"
-        },
-        {
-         "k": "Water",
-         "v": "IP54 earbuds, IPX2 case"
-        },
-        {
-         "k": "Weight",
-         "v": "4.8 g an earbud, 49.2 g with the case"
-        },
-        {
-         "k": "What the buyers say",
-         "v": "Battery failure is the repeating complaint - one owner reports a side draining from full to 5 per cent in ten minutes after three months, another calls the battery 'soo poor' after a year"
-        }
-       ],
-       "proof": "Rs 5,999 on Flipkart, read 30 Dec 2026, with 4.1 from 5,396 ratings and 523 reviews. The ANC depth, battery in both ANC states, codecs, water ratings and weight are Nothing's own from its product page, read the same day: 45 dB claimed ANC, 5.5 hours with ANC on and 24.5 with the case, AAC/SBC/LDAC, IP54 buds and IPX2 case, 4.8 g an earbud.",
-       "checked": "2026-12-31",
-       "evidenceNote": "Maker's product page (nothing.tech) read 30 Dec 2026 for ANC claim, battery in both states, codecs, water and weight. Rating is Flipkart's, 4.1 from 5,396, read live. The battery complaint is from the written reviews, not from a test, and the card says so by quoting owners rather than asserting a failure rate.",
-       "bar": "2026-12-30",
-       "distinct": "up to 45 dB, the maker's claim, adaptive across three levels"
       }
      ]
     },

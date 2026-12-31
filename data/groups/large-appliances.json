@@ -709,42 +709,6 @@
        "evidenceNote": "The rating is Flipkart's, 4.3 from 17,924. The 86 out of 100, the placing, the 2,100 W draw of about 2.1 units an hour, the one-year warranty and the comparison with the cheaper Philips HD4928 are from bestappliance's induction index. The 2,100 W, the ten Indian presets, the three-hour timer and the 24-hour preset are Philips' own; Philips' own store page for the model showed no price and marked it out of stock when re-read today, so no maker price is quoted here.",
        "checked": "2026-12-29",
        "distinct": "Full glass, sensor touch"
-      },
-      {
-       "brand": "Prestige",
-       "name": "Atlas Touch Induction Cooktop, 2000 W",
-       "price": 2599,
-       "store": "Flipkart",
-       "rating": 4.2,
-       "ratings": 11503,
-       "url": "https://www.flipkart.com/prestige-2000-w-induction-cooktop-touch-panel/p/itm31b4afefdf610?pid=ICTGT3ZYFXJH2QSG",
-       "images": [
-        "photos/p9/ind-prestige-atlas.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Power",
-         "v": "2000 W"
-        },
-        {
-         "k": "Panel",
-         "v": "Full glass, touch"
-        },
-        {
-         "k": "Presets",
-         "v": "Indian menus labelled on panel"
-        },
-        {
-         "k": "Timer",
-         "v": "Yes"
-        }
-       ],
-       "proof": "4.2 from 11,492 ratings on the Flipkart listing that carries the Rs 2,599 price; Prestige's own store lists the Atlas 2.0 at Rs 3,299. Read on the listing on 29 Dec 2026, and not re-openable on 29 Dec because Flipkart answers 429 to every fetch.",
-       "image": "photos/p9/ind-prestige-atlas.jpg",
-       "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is Flipkart's, 4.2 from 11,492, on the listing that names the Atlas Touch. No independent test of this model exists in the indexes I use, and I have not borrowed a score from Prestige's PIC models to stand in for one. The 2000 W, the touch panel and the labelled Indian presets are Prestige's own.",
-       "checked": "2026-12-29",
-       "distinct": "Full glass, touch"
       }
      ]
     },

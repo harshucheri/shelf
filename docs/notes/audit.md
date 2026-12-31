@@ -5955,3 +5955,13 @@ The Wipro Aries 6W was carded at Rs 860 on 4.3 from 5,684 ratings, and it was ca
 The Wipro card is off the shelf rather than beside the Xiaomi, because two cards a buyer cannot tell apart by a fact is the thing the shelf rules forbid, and the Wipro's only claim was its count.
 
 **Follow-up the same morning:** the study lamp card now carries the three facts that make it worth three times the Wipro, read from Xiaomi's own specs page for the Mi LED Desk Lamp 1S (model MJTD01SYL): colour range 2600 K to 5000 K, CRI Ra 90, 520 lumens at 9 W rated input, 25,000-hour service life, brightness 1 to 100 per cent. Flicker is the one of the three Xiaomi does not publish, and the card says so in those words rather than leaving it out silently. The general rule this sets for the review pass: **a card is only better than the popular one if the card says why**, and replacing a crowd pick with an expensive pick and no reason is the same failure with a bigger number on it.
+
+## Review pass, first pass: two crowd picks come off (31 Dec 2026)
+
+Working the review in his order (lighting, electronics, kitchen, large appliances), the test being: does this card say why it is the best, or does it only say that people bought it?
+
+**Nothing Ear (a), Rs 5,999, 4.1 from 5,397 - off the earbuds branch.** It is the budget pick in a branch that already carries the Sony WF-1000XM5 and the Galaxy Buds3 Pro. A person who wants the best earbuds does not land on the Ear (a); it was there because it is popular and cheap, which is the reason the rule forbids. The branch keeps two cards and both are top-tier for their ecosystem.
+
+**Prestige Atlas Touch induction cooktop, Rs 2,599, 4.2 from 11,503 - off the induction hobs branch.** Two induction cooktops sat in one branch and a buyer could not tell them apart by a fact: both 2,000 to 2,100 W touch-control glass cooktops, the difference being price and count. The Philips HD4938 stays, and the branch is one card again rather than two that say the same thing.
+
+Neither removal was about quality failing; both were about the card not earning its place on the new bar. What the pass has not yet done: kitchen's kettle and OTG cards, speakers, and the hard-drive card, where the popular thing may or may not be the good thing and each needs its own evidence before it is touched.
