@@ -99,7 +99,46 @@
     {
      "slug": "sofa-cum-bed",
      "name": "Sofa cum bed",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Camden 3 Seater Pull Out Sofa Cum Bed, Smoke Grey",
+       "price": 44999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/camden-3-seater-pull-out-sofa-cum-bed-in-smoke-grey-colour-7518901-8687483",
+       "image": "photos/p15/sofabed-urbanladder-camden.jpg",
+       "images": [
+        "photos/p15/sofabed-urbanladder-camden.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Three-seater sofa with a pull-out bed"
+        },
+        {
+         "k": "Upholstery",
+         "v": "Fabric"
+        },
+        {
+         "k": "Open size",
+         "v": "1.99 m long, 1.80 m wide, 69 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "104 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Rs 44,999 against a printed MRP of Rs 79,699 (44 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026, marked Bestseller. The page prints the build: fabric upholstery, a pull-out bed, 1.99 m by 1.80 m by 69 cm when open, 104 kg, 12-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Pull-out bed inside a three-seater, 1.99 m by 1.80 m open",
+       "evidenceNote": "The sofa-cum-bed branch was empty and this is the pull-out from the maker-designer rather than the click-clack marketplace crowd, which is the difference that matters: a pull-out takes a real mattress and gets used nightly, a click-clack folds flat for guests. 104 kg of frame and the open size printed. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
@@ -231,7 +270,50 @@
     {
      "slug": "beds-and-bed-frames-metal",
      "name": "Metal",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Palmer Metal King Size Bed, Provincial Teak Finish",
+       "price": 15431,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/palmer-metal-king-size-non-storage-bed-in-provincial-teak-finish-7524504",
+       "image": "photos/p15/bed-urbanladder-palmer.jpg",
+       "images": [
+        "photos/p15/bed-urbanladder-palmer.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Metal, with wood panels in the headboard and footboard"
+        },
+        {
+         "k": "Size",
+         "v": "King, 2.08 m long, 1.88 m wide, 91 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "72 kg"
+        },
+        {
+         "k": "Storage",
+         "v": "None"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Installation",
+         "v": "Free, per the page"
+        }
+       ],
+       "proof": "Rs 15,431 against a printed MRP of Rs 20,832 (26 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: metal frame, 2.08 m by 1.88 m by 91 cm, 72 kg, no storage, 36-month warranty, free installation.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Metal frame, 36-month warranty, king size at under sixteen thousand",
+       "evidenceNote": "The metal bed branch was empty. This one carries a three-year warranty and free installation, which the marketplace metal beds do not, and at 72 kg it is a real frame rather than a folded tube. One thing said plainly: the maker's own description on this page calls it a solid wood bed while the material field says metal and the photograph shows a metal frame with wood panels, so the card follows the material field and the photograph and does not repeat the copy. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
