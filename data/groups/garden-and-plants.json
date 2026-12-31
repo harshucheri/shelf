@@ -122,7 +122,43 @@
     {
      "slug": "cocopeat",
      "name": "Cocopeat",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "brand": "Ugaoo",
+       "name": "Cocopeat Block, 5 kg",
+       "price": 399,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 10730,
+       "url": "https://www.flipkart.com/ugaoo-cocopeat-block-home-garden/p/itm10c0b2d31c344?pid=SMNGZWTZDV27YWAT",
+       "image": "photos/p15/soil-ugaoo-cocopeat.jpg",
+       "images": [
+        "photos/p15/soil-ugaoo-cocopeat.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "5 kg compressed block"
+        },
+        {
+         "k": "Type",
+         "v": "Cocopeat, compressed and sterilised, as the pack prints"
+        },
+        {
+         "k": "Use",
+         "v": "Seedlings, vegetables and flowering plants, per the pack"
+        }
+       ],
+       "proof": "Rs 399 on Flipkart, 47 per cent off a Rs 749 MRP, read 31 Dec 2026, with a Buy at Rs 379 offer named as conditional. 4.3 from 10,730 ratings. The pack in the product photograph prints compressed and sterilised, pH buffered, improves aeration, loosens heavy soils and improves water retention, and names seedlings, vegetables and flowering plants as its use.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Compressed block, 5 kg",
+       "evidenceNote": "The cocopeat that is buyable here with a real crowd: 4.3 from 10,730 ratings, from Ugaoo, which is the brand Indian home gardeners name for this. What the card claims is what the block itself prints - compressed and sterilised, pH buffered, aeration and water retention - and nothing about expansion volume, which the pack does not state in the photograph. Photograph: the pack shot on the listing the price comes from, 1600 x 1469, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "compost",
