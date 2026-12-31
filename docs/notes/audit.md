@@ -5965,3 +5965,22 @@ Working the review in his order (lighting, electronics, kitchen, large appliance
 **Prestige Atlas Touch induction cooktop, Rs 2,599, 4.2 from 11,503 - off the induction hobs branch.** Two induction cooktops sat in one branch and a buyer could not tell them apart by a fact: both 2,000 to 2,100 W touch-control glass cooktops, the difference being price and count. The Philips HD4938 stays, and the branch is one card again rather than two that say the same thing.
 
 Neither removal was about quality failing; both were about the card not earning its place on the new bar. What the pass has not yet done: kitchen's kettle and OTG cards, speakers, and the hard-drive card, where the popular thing may or may not be the good thing and each needs its own evidence before it is touched.
+
+## Garden pass closed: eleven of twenty-three branches carded, twelve empty with reasons (31 Dec 2026)
+
+The garden group was worked branch by branch on the new bar, and the honest result is that most of it has no maker behind it in India. Carded: potting mix, cocopeat, vermicompost, complex NPK, trowels, plastic pots, sticky traps, watering cans, pruners, plus the organic manure and grow bags already on the shelf. Empty, with what was found:
+
+- Seeds, vegetables: Ugaoo's own tomato seeds are 3.87 from 638 ratings and cucumber 3.95 from 598, both under the 4.0 floor; the only thing above it is a mixed vegetable seed pack at 4.1 from 20 ratings.
+- Ceramic pots: decor sellers only, the best 4.6 from 5 ratings, the rest 3.8.
+- Self-watering pots: unbranded multi-packs from marketplace sellers, no rating count at all.
+- Sprayers: the best pump sprayers are 4.1 from 26 and 4.1 from 58; the rest unbranded 3.8.
+- Perlite: 4.2 from 9 to 112 ratings, from sellers trading as sports shops, nothing a maker stands behind.
+- Straight fertilisers: best 4.2 from 27, no maker.
+- Micronutrients: best 3.9 from 65 and 3.8 from 86; the one 4.4 at 21 ratings is a crop booster powder, not a micronutrient.
+- Growth promoters: best 4.1 from 243 (a 100 ml seaweed extract) and 4.0 from 1,351 (an unbranded plant boost); no maker's label, no printed dilution.
+- Insecticide: the 4.6 from 543 listing is an unbranded seller mix at Rs 97 with no printed actives; the named ones (Katyayani 3.95, Bloomwise mealy bug 3.78) are under the floor.
+- Neem-based: Ugaoo Neemguard 3.99 from 94 ratings, under the floor; Loveleaf ready-to-use 4.1 from 63.
+
+Carding a 3.87 seed pack or an unbranded 4.1 seaweed bottle as the best vegetable seed or the best growth promoter would be worse than the empty branch, which is main's call on 31 Dec. Garden is closed for now and reopens if a maker route turns up.
+
+**Garden tools, the two that were carded.** Watering cans: Root to Life 5 litre, Rs 198, 4.3 from 186 ratings - Haws has no Indian listing with a buyer record, and this is the best-rated buyable plastic can at a size that suits pots and balconies. Pruners: Falcon Economy-M2 bypass secateur, Rs 583, 4.4 from 205 ratings - Felco and Fiskars have no Indian listing with a buyer record, the thousand-plus listings here are unbranded 4.1 shears, and Falcon is the Indian horticultural brand. Both carry their thin counts on the card, and both photographs come from the listing the price comes from.
