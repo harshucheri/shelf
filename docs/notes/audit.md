@@ -5891,3 +5891,13 @@ The first pass left this branch empty because the branded socket sets sit under 
 **Carded:** Taparia S-31MXL 1/2-inch square drive socket set, Rs 865 on Flipkart against a Rs 1,210 MRP, 4.2 from 561 ratings, checked 31 Dec. Contents from Taparia's own socket set page: 11, 14, 17, 19, 22 and 24 mm sockets. The Flipkart pack is sold as seven pieces and the pack shot shows six sockets and an L-handle, while the maker's catalogue row lists four accessories, so the card carries no piece count and says why. The page's Rs 821 offer is named in the proof as conditional; the card carries the listed Rs 865.
 
 **Next:** the Stanley STMT82672 1/4-inch drive set, 4.3 from 448 at Rs 2,330, clears the same test and is the second card for this branch.
+
+## Travel pack: every route is out of stock, so the branch stays empty (31 Dec 2026)
+
+Third of the four. The pick is not in question - the Osprey Farpoint 40 is what the category names, and it is what Osprey itself still sells as the carry-on travel pack - but nothing in the chain has one to sell today, read 31 Dec:
+
+- **Osprey Farpoint 40 at the specialists.** addventureindia.com lists it at Rs 17,900, out of stock; adventurepoint.in lists it at Rs 12,600, out of stock. Both print the full specification set (40 litres, LightWire frame, zip-away harness, 16-inch laptop sleeve, 210D nylon ripstop), which is why this is a stock failure and not a sourcing one.
+- **Deuter's own Indian store.** The Aviant travel line is the right shape and all of it reads sold out on deuter.in's own product pages: Aviant Access Pro 65 SL Rs 18,999, Aviant Duffel 50 Rs 7,999, Aviant Voyager 65+10 Rs 19,999, Aviant Access Pro 60 Rs 17,999.
+- **Nykaa Fashion**, the importer's channel: Deuter Aviant Access Pro 65 SL at Rs 18,999, and the rendered page says out of stock with no add-to-bag control.
+
+**What would open it:** any of those four listings coming back into stock, or an Indian listing for the Farpoint 40 at another specialist. A price on a sold-out page is not a price, so none of these can be carded today. The branch carries that line rather than a card, which is the difference between a shelf and a wishlist.

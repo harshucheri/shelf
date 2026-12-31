@@ -1195,7 +1195,8 @@
     {
      "slug": "travel-pack",
      "name": "Travel pack",
-     "state": "read"
+     "state": "read",
+     "picks": []
     }
    ]
   }
