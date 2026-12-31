@@ -996,7 +996,47 @@
     {
      "slug": "home-fragrance",
      "name": "Home fragrance",
-     "state": "unread"
+     "picks": [
+      {
+       "brand": "EKAM",
+       "name": "Mahogany 3-wick soy candle, 256 g",
+       "price": 919,
+       "store": "EKAM",
+       "rating": null,
+       "ratings": null,
+       "url": "https://ekamonline.com/products/more-mahogany-3-wick-soy-wax-scented-candle",
+       "image": "photos/p21/candle-ekam-mahogany-1.jpg",
+       "images": [
+        "photos/p21/candle-ekam-mahogany-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Wax",
+         "v": "Soy wax in an amber glass jar with a lid"
+        },
+        {
+         "k": "Weight",
+         "v": "256 g, printed as 9 oz on the jar"
+        },
+        {
+         "k": "Wicks",
+         "v": "Three"
+        },
+        {
+         "k": "Burn time",
+         "v": "35 hours, printed by EKAM"
+        },
+        {
+         "k": "Scent",
+         "v": "Woody: cedarwood and sandalwood, the house naming the focus rather than a full pyramid"
+        }
+       ],
+       "proof": "Rs 919.10 on EKAM's own store, read 31 Dec 2026, in stock and sold direct. The wax, the 256 g weight, the three wicks, the 35-hour burn time and the cedarwood and sandalwood focus are printed on the product page, and the jar in the photograph carries the same 256 g figure.",
+       "checked": "2026-12-31",
+       "distinct": "Soy wax, three wicks, 35 hours printed",
+       "evidenceNote": "The gate on this category is a printed composition with a burn time, and EKAM prints both: soy wax, 256 g, three wicks, 35 hours, and the woods it is scented with. What it does not print is a full pyramid, and there is no rating on the maker's page, so the card carries none rather than borrowing one from a marketplace listing. No independent test of the burn time exists that I could find; 35 hours is the house's figure. The reason this is the card and not a French or British house is the route: Diptyque and Aesop have no official Indian store, and every Indian listing for them is a reseller whose stock and authenticity cannot be checked, so the honest buyable candle is one an Indian house sells direct. Photograph is EKAM's own, 1000 px, already square and clean, so the crop script left it alone."
+      }
+     ]
     }
    ],
    "blurb": "Scent for a room, by how long it lasts and what it actually smells of."
