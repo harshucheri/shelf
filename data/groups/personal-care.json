@@ -3175,6 +3175,52 @@
        "countLabel": "no reviews",
        "distinct": "An Indian house printing its pyramid, 50 ml at Rs 3,200, in stock at a retailer",
        "evidenceNote": "The second Indian house on the shelf and the one that answers the branch's question: a house that prints its notes, sells a stated size at a stated rupee price, and can be bought from an Indian retailer that ships. ISAK's own store reads out of stock on this and its other perfumes, which is why the card is on the retailer's listing rather than the house's. No photograph: every frame in ISAK's own gallery for this scent is a creative with headline text burnt into the image, which is not a picture of the bottle, and Vanity Wagon's own product images could not be fetched. The card carries no image rather than a creative."
+      },
+      {
+       "brand": "Maison De Fouzdar",
+       "name": "Santal Safran extrait de parfum, 50 ml",
+       "price": 9800,
+       "store": "Vanity Wagon",
+       "rating": null,
+       "ratings": null,
+       "url": "https://vanitywagon.in/products/maison-de-fouzdar-santal-safran",
+       "image": "photos/p15/perfume-maison-fouzdar-santal-safran.jpg",
+       "images": [
+        "photos/p15/perfume-maison-fouzdar-santal-safran.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Concentration",
+         "v": "Extrait de parfum; the brand prints an oil concentration of 35 to 48 per cent"
+        },
+        {
+         "k": "Size",
+         "v": "50 ml at Rs 196 a millilitre; a 100 ml is Rs 13,999"
+        },
+        {
+         "k": "Notes",
+         "v": "Red sandalwood, Iranian saffron and musk"
+        },
+        {
+         "k": "House",
+         "v": "Maison De Fouzdar, made in Panchsheel Enclave, New Delhi"
+        },
+        {
+         "k": "Longevity claim",
+         "v": "The brand prints projection of 4 feet and more and longevity up to 24 hours - its claim, not a measurement"
+        },
+        {
+         "k": "Sold by",
+         "v": "Vanity Wagon, where the 50 ml showed in stock with an add-to-cart"
+        }
+       ],
+       "proof": "Rs 9,800 for 50 ml on Vanity Wagon, in stock when read 31 Dec 2026, and the same price on the house's own store with a 100 ml at Rs 13,999. The notes, the oil concentration, the shelf life and the manufacturer's Delhi address are printed on the listing and on the house's own page. The 24-hour longevity and 4-foot projection are the brand's claims and are labelled as such. No rating is printed anywhere, and none is invented.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "A Delhi house printing 35-48 per cent oil and its own address, at Rs 9,800",
+       "evidenceNote": "The third Indian house on the shelf and the most documented of them: it prints its oil concentration, its shelf life, the manufacturer's Delhi address and a full note list, which is more than most houses anywhere print. What it does not have is a buyer record or an independent measurement, and the 24-hour longevity is the house's own claim rather than a test, which the card says. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     }
