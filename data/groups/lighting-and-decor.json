@@ -409,12 +409,88 @@
     {
      "slug": "machine-made",
      "name": "Machine-made",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "STOENSE Rug, low pile, 200x300 cm, medium grey",
+       "price": 14990,
+       "store": "IKEA India",
+       "rating": 4.6,
+       "ratings": 6478,
+       "url": "https://www.ikea.com/in/en/p/stoense-rug-low-pile-medium-grey-20426832/",
+       "image": "photos/p15/rug-ikea-stoense.jpg",
+       "images": [
+        "photos/p15/rug-ikea-stoense.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Polypropylene"
+        },
+        {
+         "k": "Pile",
+         "v": "Low pile, soft and dense"
+        },
+        {
+         "k": "Size",
+         "v": "200 x 300 cm, 6 ft 7 in x 9 ft 10 in"
+        }
+       ],
+       "proof": "Rs 14,990 including all taxes on IKEA India's own page, read 31 Dec 2026, marked Top seller, 4.6 from 6,478 reviews. The page prints the build: polypropylene, low pile, 200 by 300 cm.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Polypropylene low pile, 200 x 300 cm, 4.6 from 6,478 reviews",
+       "evidenceNote": "The machine-made branch was empty. A machine-made rug is a practical object - it has to survive a vacuum and a spill without a specialist cleaner - and this is the one with the strongest record that is actually buyable: 4.6 from 6,478 reviews on the maker's own store, polypropylene rather than a wool blend that pills, and a printed size of 200 by 300 cm. IKEA prints its materials, which the marketplace listings do not. Photograph: the maker's own product shot, 1060 x 1567, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "dhurries",
      "name": "Dhurries",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Jaipur Rugs",
+       "name": "Basketweave Rayon Chenille and Jute Dhurrie, 5 ft 3 in x 7 ft 6 in, Cream",
+       "price": 24389,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/jaipur-rugs-basketweave-rayon-chenille-and-jute-5-3x7-6-feet-cream-dhurrie-carpet-10697611",
+       "image": "photos/p15/dhurrie-jaipurrugs-basketweave.jpg",
+       "images": [
+        "photos/p15/dhurrie-jaipurrugs-basketweave.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Rayon chenille and jute, a natural fibre"
+        },
+        {
+         "k": "Construction",
+         "v": "Flat-woven dhurrie"
+        },
+        {
+         "k": "Size",
+         "v": "5 ft 3 in x 7 ft 6 in, 2.29 m by 1.60 m"
+        },
+        {
+         "k": "Weight",
+         "v": "13.9 kg"
+        },
+        {
+         "k": "Origin",
+         "v": "Jaipur Rugs, India"
+        }
+       ],
+       "proof": "Rs 24,389, inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: rayon chenille and jute, flat woven, 5 ft 3 in by 7 ft 6 in (2.29 m by 1.60 m), 1 cm high, 13.9 kg, by Jaipur Rugs.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Rayon chenille and jute, 5 ft 3 in by 7 ft 6 in, by Jaipur Rugs",
+       "evidenceNote": "The dhurrie branch was empty. Dhurries are an Indian flat weave and the maker who prints what the yarn is happens to be the one whose weavers make them: rayon chenille for the sheen with jute for the body, 13.9 kg of it. The marketplace dhurries at a few hundred rupees are polyester printed flat and do not last. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot on the listing the price comes from, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ]
     }
    ],
    "blurb": "Rugs and dhurries by the pile, the material and the size in feet, because a rug that sheds or slides is a rug you roll up."
