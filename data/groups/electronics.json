@@ -1307,7 +1307,58 @@
     {
      "slug": "portable-ssd",
      "name": "Portable SSD",
-     "state": "working"
+     "state": "working",
+     "picks": [
+      {
+       "images": [
+        "photos/p5/ssd-samsung-t9-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1 TB"
+        },
+        {
+         "k": "Interface",
+         "v": "USB 3.2 Gen 2x2, 20 Gbps"
+        },
+        {
+         "k": "Speed",
+         "v": "Up to 2,000 MB/s sequential read and 1,950 MB/s write, which needs a Gen 2x2 host and UASP on"
+        },
+        {
+         "k": "Durability",
+         "v": "Up to 3-metre drop resistance; Samsung prints no water or dust rating"
+        },
+        {
+         "k": "Encryption",
+         "v": "AES 256-bit hardware encryption, Samsung Magician software"
+        },
+        {
+         "k": "Size",
+         "v": "8.8 x 6.0 x 1.4 cm, 122 g"
+        },
+        {
+         "k": "Warranty",
+         "v": "5 years, limited"
+        }
+       ],
+       "brand": "Samsung",
+       "name": "T9 Portable SSD, 1 TB",
+       "price": 28999,
+       "store": "Flipkart",
+       "rating": 4.6,
+       "ratings": 34,
+       "url": "https://www.flipkart.com/samsung-mu-pg1t0b-ww-t9-portable-usb-3-2-gen-2x2-up-2-000-mb-s-read-speed-1-tb-external-solid-state-drive-ssd/p/itma68f21c594d0b",
+       "image": "photos/p5/ssd-samsung-t9-1.jpg",
+       "checked": "2026-12-31",
+       "proof": "Rs 28,999 on Flipkart, read 31 Dec 2026, in stock, against a printed MRP of Rs 40,899, with 4.6 from 34 ratings. The specs are Samsung's own for the model on that listing, MU-PG1T0B/WW: 20 Gbps USB 3.2 Gen 2x2, up to 2,000 MB/s read and 1,950 MB/s write, 3-metre drop resistance, AES 256-bit, 122 g and a five-year limited warranty. Samsung footnotes that the full speed needs a Gen 2x2 host with UASP enabled.",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "34 ratings",
+       "distinct": "The 20 Gbps interface and a five-year warranty",
+       "evidenceNote": "This is the fastest interface a portable drive currently ships with, and the card says so rather than claiming a test result: 2,000 MB/s is Samsung's printed figure, not an independent measurement, and it only holds on a Gen 2x2 host. The rating is thin - 4.6 from 34 - so it is written on the card rather than dressed up. Samsung's own Indian store lists the same model but its price block is script-driven and rendered a sterling figure instead of rupees, so the price rests on the one retailer that prints it. What this drive does not do is water or dust: Samsung prints a drop rating only. A rugged IP65 alternative exists, but SanDisk's Indian store prints no readable rupee price either, so it is not carded."
+      }
+     ]
     },
     {
      "slug": "hard-drives",
