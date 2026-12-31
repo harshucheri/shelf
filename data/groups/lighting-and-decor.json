@@ -201,24 +201,36 @@
        "specs": [
         {
          "k": "Model",
-         "v": "Mi Smart Desk Lamp 1S"
+         "v": "MJTD01SYL"
+        },
+        {
+         "k": "Colour temperature",
+         "v": "2600 K to 5000 K, adjustable"
+        },
+        {
+         "k": "Colour rendering",
+         "v": "CRI Ra 90"
+        },
+        {
+         "k": "Brightness",
+         "v": "520 lm, 1 to 100 per cent"
+        },
+        {
+         "k": "Power",
+         "v": "9 W rated input"
         },
         {
          "k": "Control",
-         "v": "Phone app, Alexa and Google Assistant, per the maker"
-        },
-        {
-         "k": "Form",
-         "v": "LED bar on a single-arm stand with a round base"
+         "v": "Phone app, Alexa and Google Assistant"
         }
        ],
-       "proof": "Rs 2,999 on Flipkart, read 31 Dec 2026, with a Buy at Rs 2,849 offer named as conditional. 4.5 from 345 ratings. The card does not carry a colour-temperature range, a CRI figure or a flicker claim: Xiaomi prints those on its own product page and they were not read on this pass, and a light-quality claim is the one thing this branch must not assert without the maker's own print.",
+       "proof": "Rs 2,999 on Flipkart, read 31 Dec 2026, with a Buy at Rs 2,849 offer named as conditional. 4.5 from 345 ratings. Colour temperature, CRI, brightness and power come from Xiaomi's own product specs page for the Mi LED Desk Lamp 1S: model MJTD01SYL, colour range 2600 K to 5000 K, CRI Ra 90, 520 lm, brightness 1 to 100 per cent, 9 W rated input, 25,000-hour service life. Xiaomi publishes no flicker figure on that page, so the card does not claim one.",
        "checked": "2026-12-31",
        "bar": "2026-12-31",
        "ratingsNote": "on Flipkart",
        "countLabel": "ratings",
        "distinct": "App and voice control, LED bar",
-       "evidenceNote": "This card replaces the Wipro Aries 6W that was here. The Wipro was the most popular lamp on the shelf, 4.3 from 5,684 ratings at Rs 860, and it was carded because a ratings count said so - which is the wrong reason. The names for a study lamp are BenQ's WiT and Xiaomi's Mi desk lamp, judged on light quality and flicker rather than wattage; BenQ's Indian store is a JavaScript storefront that lists the ScreenBar line but would not give a rupee price or shipping terms in this pass, so the Xiaomi is the good lamp that is buyable today at Rs 2,999. It is carded although it costs three times the Wipro, because price is not the criterion. What is still missing from this branch: the maker's CRI and flicker figures, which the next pass should read off Xiaomi's own page and add to the card. Photograph: the product shot on the listing the price comes from, 1144 x 1600, checked on 31 Dec 2026."
+       "evidenceNote": "This card replaces the Wipro Aries 6W that was here. The Wipro was the most popular lamp on the shelf, 4.3 from 5,684 ratings at Rs 860, and it was carded because a ratings count said so - which is the wrong reason. The three facts that separate a good study lamp from a bad one are here, from Xiaomi's own specs page: 2600 K to 5000 K adjustable colour temperature, CRI Ra 90, 520 lumens at 9 W. Flicker is the one of the three Xiaomi does not publish, and the card says so rather than leaving it ambiguous. BenQ's WiT is the name a lighting person gives first; BenQ's Indian store lists the ScreenBar line but would not give a rupee price or shipping terms in this pass, so it is not yet a route. The card is three times the Wipro's price because price is not the criterion, and the light-quality figures are the reason it is worth it. Photograph: the product shot on the listing the price comes from, 1144 x 1600, checked on 31 Dec 2026."
       }
      ]
     },
