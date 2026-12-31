@@ -6117,3 +6117,11 @@ This gives the branch a budget answer beside the two Sony models and the Sennhei
 The branch now reads as three different answers plus the value one: Sony WF-1000XM5 for measured noise cancelling, Samsung Galaxy Buds3 Pro for IP57 and 24-bit on Android, Nothing Ear (a) at Rs 5,999 as the budget pick with its battery caveat, and this one for an iPhone.
 
 Perfume depth was attempted again this pass and blocked the same way: Ajmal India's entire EDP collection reads out of stock on its own store, Bombay Perfumery's Sulawesi is in stock at Rs 4,100 but prints no bottle size, and Nykaa does not carry Bombay Perfumery or ISAK. Indian houses stays at one card until a house prints a size and sells it.
+
+**Indian houses widened to retailers, 31 Dec 2026: ISAK Above & Beyond carded at Rs 3,200.** The parent's steer was right and my earlier search was too narrow. A house's own store being out of stock does not make the bottle unbuyable, and Indian fragrance houses sell mostly through retailers.
+
+ISAK Above & Beyond, 50 ml, Rs 3,200 at Vanity Wagon, in stock with an add-to-cart, notes printed on the listing: bergamot and lavender over rosemary and patchouli, on muguet, amber and sandalwood. The house's own store lists the same 50 ml at the same price with a 100 ml at Rs 4,450 and a 9 ml at Rs 800, which pins the size and the price independently. No rating anywhere, which the card states.
+
+Photo-less with the reason named: every frame in ISAK's own gallery for this scent is a creative with headline text burnt into it, and Vanity Wagon's product images could not be fetched, so there is no picture of the bottle to use.
+
+Retailer pass recorded, so it is not repeated: Flipkart carries Ajmal but not ISAK, Naso or Bombay Perfumery; Purplle returns nothing for ISAK or Naso; Nykaa carries neither; Vanity Wagon carries ISAK (this card) and Maison De Fouzdar; Olfacy lists Naso Mumbai High at Rs 5,500 with Rs 110 a millilitre but the page shows no buy action, consistent with the store reading it out of stock; Tata CliQ and Nykaa Fashion are JS-only and returned no readable listing.
