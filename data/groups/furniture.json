@@ -867,7 +867,54 @@
     {
      "slug": "writing-desks",
      "name": "Writing desks",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Angelou solid wood study table, walnut finish",
+       "price": 13999,
+       "store": "Urban Ladder",
+       "rating": null,
+       "ratings": null,
+       "url": "https://www.urbanladder.com/product/angelou-solid-wood-study-table-in-walnut-finish-7519515",
+       "image": "photos/p15/desk-urbanladder-angelou.jpg",
+       "images": [
+        "photos/p15/desk-urbanladder-angelou.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Solid wood - the page does not name the species"
+        },
+        {
+         "k": "Size",
+         "v": "1.15 m long, 70 cm wide, 77 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "33.35 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Assembly",
+         "v": "Pre-assembled"
+        },
+        {
+         "k": "Finish",
+         "v": "Walnut"
+        }
+       ],
+       "proof": "Rs 13,999 on Urban Ladder, read 31 Dec 2026, against an MRP of Rs 25,599. The page labels that figure its Today's Deal Price, so it is carried as the price on the day and the deal is named here rather than implied to be permanent. Material, dimensions, weight, warranty and the pre-assembled line are the maker's own product highlights. No rating is printed for this product, and none is invented.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "Solid wood, 1.15 m of desk, pre-assembled, 36-month warranty",
+       "evidenceNote": "A writing desk is judged on what the top is made of and whether it is big enough to write on. This one is solid wood rather than board with a veneer, it is 1.15 m by 70 cm - wide enough for a laptop, papers and a lamp - it arrives assembled, and the maker warrants it for three years. The species is not printed and the card does not guess it. What it lacks is a buyer record: Urban Ladder prints no rating for this product, so the case rests on the maker's sheet. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
