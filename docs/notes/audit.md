@@ -5921,3 +5921,11 @@ Fourth and last of the four. The soft cabin case is Samsonite's 73H Spinner 55/2
 **No rating, and the card says why.** There is no Indian marketplace crowd for this product outside Amazon, so the card carries no number rather than borrowing one from another colourway or another model.
 
 **That closes the four he asked for:** car air fresheners read and empty with the reason, car toolkit two cards (Taparia 1/2-inch, Stanley 1/4-inch), travel pack one card (Forclaz Travel 500 40L), soft luggage one card (Samsonite 73H).
+
+## Bar change from him: fill the branches, and the note carries the caveat (31 Dec 2026)
+
+He was looking at the shelf and asked for shelves filled rather than empty branches with notes. So from here the rule is: **every branch carries the best thing actually buyable in India, and where that is not the pick an expert would name, the evidence note says so.** Empty only when nothing buyable exists at all. The rating floor is unchanged - a 3.4-rated generic stays out; what changed is availability, not quality.
+
+**Car air fresheners, carded under the new rule:** Godrej Aer Twist Petal Crush Pink, 45 g, Rs 379 on Flipkart against a Rs 425 MRP, 4.1 from 19,816 ratings, four units left on the listing, with a Rs 360 offer named as conditional. Format, twist control, the 60-day figure and the six-fragrance line are Godrej's own printed page. The evidence note says in terms that Air Spencer CS-X3 Squash and California Scents are the ones an enthusiast names and that neither is reachable through Instinct, so nobody reads this as the expert pick.
+
+The empty-branch note above stays as the record of why the branch was empty this morning; the branch itself now carries a card, which is what he asked for.

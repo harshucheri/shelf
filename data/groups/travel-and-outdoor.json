@@ -554,7 +554,46 @@
      "slug": "car-air-fresheners",
      "name": "Car air fresheners",
      "state": "read",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Godrej Aer",
+       "name": "Twist Petal Crush Pink Car Freshener, 45 g",
+       "price": 379,
+       "store": "Flipkart",
+       "rating": 4.1,
+       "ratings": 19816,
+       "url": "https://www.flipkart.com/godrej-aer-twist-petal-crush-pink-car-freshener-diffuser/p/itm2572235ef62d0?pid=AIREJ6WHJHVDD4K2",
+       "image": "photos/p15/freshener-godrej-aer-twist.jpg",
+       "images": [
+        "photos/p15/freshener-godrej-aer-twist.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Format",
+         "v": "Dashboard gel bar, 45 g"
+        },
+        {
+         "k": "Control",
+         "v": "Twist mechanism for on, off and intensity"
+        },
+        {
+         "k": "Lasts",
+         "v": "Up to 60 days, as the maker prints"
+        },
+        {
+         "k": "Line",
+         "v": "Six fragrances in the Aer Twist range"
+        }
+       ],
+       "proof": "Rs 379 on Flipkart, 11 per cent off a Rs 425 MRP, read 31 Dec 2026, with four units left on the listing and a Buy at Rs 360 offer that is conditional and not the card's price. 4.1 from 19,816 ratings. The format, the twist control, the 60-day figure and the six-fragrance line are Godrej's own printed product page; the 45 g pack size is on the pack and the listing.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Dashboard gel bar, twist-controlled",
+       "evidenceNote": "The best car air freshener that can actually be bought in India today, and the card says plainly that it is not the one an enthusiast names: that is Air Spencer CS-X3 Squash first and California Scents second, and neither is reachable through Instinct because their Indian route is Amazon, which Instinct cannot use. What this is: a dashboard gel bar with a twist control that turns it off between drives, spill-proof, which the maker prints, and a genuine crowd at 4.1 from 19,816 ratings. The import route was checked before carding this: no Indian listing for Air Spencer or California Scents carries a buyer record, and the enthusiast-adjacent Areon sits at 88 to 172 ratings a listing. Photograph: the Flipkart pack shot, 1216 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "car-toolkit",
