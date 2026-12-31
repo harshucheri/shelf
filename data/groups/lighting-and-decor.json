@@ -504,12 +504,100 @@
     {
      "slug": "curtains-and-blinds-blackout",
      "name": "Blackout",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "ROSENMANDEL block-out curtains, 1 pair, 135x250 cm, grey",
+       "price": 2990,
+       "store": "IKEA India",
+       "rating": 4.0,
+       "ratings": 732,
+       "url": "https://www.ikea.com/in/en/p/rosenmandel-block-out-curtains-1-pair-grey-with-heading-tape-40536245/",
+       "image": "photos/p15/curtain-ikea-rosenmandel.jpg",
+       "images": [
+        "photos/p15/curtain-ikea-rosenmandel.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Block-out",
+         "v": "Yes, with a polyurethane backing"
+        },
+        {
+         "k": "Face fabric",
+         "v": "100% polyester, at least 90% recycled"
+        },
+        {
+         "k": "Size",
+         "v": "One pair, 135 x 250 cm"
+        },
+        {
+         "k": "Heading",
+         "v": "Heading tape"
+        },
+        {
+         "k": "Shrinkage",
+         "v": "Maximum 4 per cent, per the maker"
+        }
+       ],
+       "proof": "Rs 2,990 including all taxes against a printed MRP of Rs 5,980, on IKEA India's own page, read 31 Dec 2026, 4.0 from 732 reviews. The page prints the build: block-out with a polyurethane backing, a face fabric of 100 per cent polyester of which at least 90 per cent is recycled, one pair at 135 by 250 cm, heading tape.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Block-out with a PU backing, one pair 135 x 250 cm",
+       "evidenceNote": "The blackout branch was empty. What makes a blackout curtain work is the backing, and this is one of the few listings that names it: polyurethane behind a recycled polyester face, printed by the maker along with the shrinkage allowance. The marketplace blackout curtains mostly say 'blackout' in the title and nothing in the specification. 4.0 from 732 reviews is a modest crowd record and is written here rather than dressed up. Photograph: the maker's own product shot, 1100 x 1617, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "sheer",
      "name": "Sheer",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "SILVERLÖNN sheer curtains, 1 pair, 145x250 cm, white",
+       "price": 1490,
+       "store": "IKEA India",
+       "rating": 4.1,
+       "ratings": 1890,
+       "url": "https://www.ikea.com/in/en/p/silverloenn-sheer-curtains-1-pair-white-with-heading-tape-40491039/",
+       "image": "photos/p15/curtain-ikea-silverlonn.jpg",
+       "images": [
+        "photos/p15/curtain-ikea-silverlonn.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "100% cotton"
+        },
+        {
+         "k": "Type",
+         "v": "Sheer, diffuses daylight and cuts glare"
+        },
+        {
+         "k": "Size",
+         "v": "One pair, 145 x 250 cm"
+        },
+        {
+         "k": "Heading",
+         "v": "Heading tape"
+        },
+        {
+         "k": "Shrinkage",
+         "v": "Maximum 4 per cent, per the maker"
+        }
+       ],
+       "proof": "Rs 1,490 including all taxes against a printed MRP of Rs 2,980, on IKEA India's own page, read 31 Dec 2026, 4.1 from 1,890 reviews. The page prints the build: 100 per cent cotton, a sheer that diffuses daylight and softens glare, one pair at 145 by 250 cm, heading tape.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "100% cotton sheer, one pair 145 x 250 cm",
+       "evidenceNote": "The sheer branch was empty. Cotton rather than polyester is the fact that matters in a sheer: it hangs without static, washes, and does not glaze under sunlight. 4.1 from 1,890 reviews is a real crowd record for a curtain, and the maker prints the fibre and the shrinkage allowance. Photograph: the maker's own product shot, 1100 x 1624, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "roller-blinds",
