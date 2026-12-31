@@ -1164,6 +1164,50 @@
        "countLabel": "ratings",
        "distinct": "IP67 and 1,062 ratings in a metal-and-silicone body, at Rs 13,490",
        "evidenceNote": "The only speaker in the set that clears a thousand ratings at a price you can actually pay today, and the one to take outdoors: IP67, twelve hours and a body of aluminium, silicone and steel rather than plastic. What it cannot show is a driver or a wattage, because Bose prints neither, so the case rests on the build, the sealing and the sample. Photograph: the listing's own product shot, cropped on ingest, checked 31 Dec 2026."
+      },
+      {
+       "brand": "Sonos",
+       "name": "Era 100 speaker",
+       "price": 22999,
+       "store": "Sonos",
+       "rating": 4.7,
+       "ratings": 8129,
+       "ratingsNote": "on Sonos",
+       "url": "https://www.sonos.com/en-in/shop/era-100",
+       "image": "photos/p20/speaker-sonos-era-100-1.jpg",
+       "images": [
+        "photos/p20/speaker-sonos-era-100-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Drivers",
+         "v": "Two angled tweeters and one mid-woofer, driven by three class-D amplifiers"
+        },
+        {
+         "k": "Room tuning",
+         "v": "Trueplay, which uses the built-in far-field microphone array to measure the room"
+        },
+        {
+         "k": "Connections",
+         "v": "WiFi 6 on 2.4 and 5 GHz, Bluetooth 5.3, AirPlay 2, and USB-C line-in through an adapter Sonos sells separately"
+        },
+        {
+         "k": "Voice",
+         "v": "Alexa and Sonos Voice Control built in, with a microphone mute switch"
+        },
+        {
+         "k": "Size",
+         "v": "182.5 x 120 x 130.5 mm, 2.02 kg"
+        },
+        {
+         "k": "Finish",
+         "v": "Matte, in black or white at the same price"
+        }
+       ],
+       "proof": "Rs 22,999 on Sonos's own Indian store, read 31 Dec 2026, with the black and the white both listed in stock at that price, and 4.7 from 8,129 reviews on the same page. The drivers, the WiFi 6 and Bluetooth 5.3 radios, AirPlay 2, Trueplay, the microphone array and the dimensions are Sonos's own printed specification.",
+       "checked": "2026-12-31",
+       "distinct": "A room speaker with WiFi, AirPlay and tuning, not a battery",
+       "evidenceNote": "The first speaker on this branch that is not a portable: the other three are built to leave the house and this one is built to stay in a room, with WiFi 6, AirPlay 2 and Trueplay tuning that measures the room it stands in. The rating is Sonos's own store, which is a buyer record and not a test - no independent lab measurement is on the card, and Trueplay's effect is the maker's claim rather than a number. Line-in needs the adapter, which is sold separately and is not in the price. The next model up, the Era 300, is Rs 44,999 in stock at 4.7 from 4,871 if spatial audio is the point; it is not carded because this branch needed a room speaker, not two. Photograph is Sonos's own product shot, cropped on ingest and viewed."
       }
      ]
     },
