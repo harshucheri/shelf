@@ -5692,3 +5692,25 @@ Main's call: no aggregator class. The three evidence classes exist because each 
 - **The three Omron blood pressure monitors** all carried the same distinct, "Upper arm, automatic", so the shelf was showing three cards with one fact between them. Now: "HEM-7124 (IN), upper arm", "HEM-7120, upper arm" and "Bluetooth to the Omron app". That is honest but thin, and it exposes a bigger question: **three near-identical monitors in one branch is a redundancy the branch has not been audited for.** One of them should be the pick and the others should justify their place on a real difference - memory, cuff size, irregular-heartbeat detection - or come off. That needs each model read on Omron's own pages, which is the first item of the next health pass.
 
 **Blocked, not skipped:** the browser lease pool was full at the time of this pass - five open leases across all configs, one of them an unrelated task's - so no source read was possible and the Omron question could not be closed. Nothing was guessed; every change above comes from facts already recorded on the cards.
+
+## One more face that named only an absence (31 Dec 2026)
+
+SleepyCat's Hybrid Latex Mattress carried "Not printed for the latex or the foam layers" as its distinguishing fact - true, and useless, because it tells a reader what is missing rather than what is there. It now reads "Pinhole latex over AirGen memory foam, 5-zone base", which is the construction the card's own spec list records. The absence stays in the spec row where it belongs, labelled as an absence.
+
+The same card had a duplicate "Trial" key in its specs, two rows with different text, and only the first was ever rendering. The duplicate is gone; the surviving row is the one that states the trial is 100 nights buying direct and that SleepyCat's fine print excludes Flipkart orders.
+
+**Open on that card:** its name says the queen is 72 x 60 inches and its size row says 75 x 60. One of them is wrong and neither can be settled without reading SleepyCat's size selector again. Recorded rather than guessed.
+
+## The three Omron monitors, resolved (31 Dec 2026)
+
+Read on Omron's own Indian site, not a retailer's, 31 Dec 2026.
+
+**HEM-7124 (IN), Rs 1,670 on Flipkart, RRP Rs 2,166 - removed.** Omron's own feature table: cuff HEM-CR24 22-32 cm, IntelliSense, hypertension indicator, last-reading memory, one user, no Bluetooth, and **no cuff wrapping guide, no body movement detection, no irregular heartbeat detection**. It is strictly dominated by the HEM-7120 sitting beside it, which has all three of those and costs Rs 1,898 against the 7124's Rs 1,670. A card whose only argument would be Rs 228 cheaper is the card this shelf is not allowed to carry.
+
+**HEM-7120, Rs 1,898 - kept, and its face now says why.** Omron prints: cuff wrapping guide, body movement detection, irregular heartbeat detection, hypertension indicator, last-reading memory for one user, no Bluetooth. Its distinct is now "Irregular heartbeat and body movement detection", which is the difference a person choosing between it and the Bluetooth model actually faces.
+
+**HEM-7140T1, Rs 1,869 - kept.** Its difference is Bluetooth to the Omron app, which is the one thing neither sibling has.
+
+So the branch now reads as a choice: the 7120 if you want the detections, the 7140T1 if you want the app link. Three cards that all said "upper arm, automatic" now say what each model does that the others do not.
+
+**The rule this came from, recorded:** three near-identical cards in one branch means the branch is not doing its job. One is the pick; the others earn their place on a real difference printed by the maker, or they come off.
