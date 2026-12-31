@@ -300,7 +300,50 @@
     {
      "slug": "sliding",
      "name": "Sliding",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Interio by Godrej",
+       "name": "Slide N Store Pro Plus 2-Door Steel Wardrobe, Matte Sky Gray",
+       "price": 36390,
+       "store": "Interio by Godrej",
+       "rating": 4.8,
+       "ratings": 43,
+       "url": "https://interio.com/product/slide-n-store-pro-plus-2-door-steel-wardrobe-matte-sky-gray-30161803SD02003",
+       "image": "photos/p15/wardrobe-godrej-slide-n-store-pro-plus.jpg",
+       "images": [
+        "photos/p15/wardrobe-godrej-slide-n-store-pro-plus.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Two, sliding steel"
+        },
+        {
+         "k": "Shelves",
+         "v": "7"
+        },
+        {
+         "k": "Drawers",
+         "v": "2"
+        },
+        {
+         "k": "Finish",
+         "v": "Matte Sky Gray"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rs 36,390 against a printed MRP of Rs 46,346, in stock, with free delivery and no-cost EMI named on the page, read 31 Dec 2026. 4.8 from 43 ratings. The maker prints the fit-out: two sliding steel doors, 7 shelves, 2 drawers, 1-year warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Interio by Godrej",
+       "countLabel": "ratings",
+       "distinct": "7 shelves and 2 drawers behind two sliding steel doors",
+       "evidenceNote": "A sliding wardrobe in steel from the maker who owns the category, with the sliding mechanism and the fit-out printed rather than implied. The sliding branch had nothing on it; the marketplace alternative is unbranded engineered-wood sliding wardrobes at 4.0 to 4.2 with counts in the low hundreds and no warranty worth naming. The 43 count is thin and is written on the card. The page we read prints no external dimensions, so the card claims none. Photograph: the maker's own product shot, 1920 x 1080, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
