@@ -196,7 +196,50 @@
     {
      "slug": "modular",
      "name": "Modular",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Chelsea Left Aligned 3 Seater Sectional Fabric Sofa, Lapis Blue",
+       "price": 64999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/chelsea-sectional-fabric-sofa-lapis-blue-7520541",
+       "image": "photos/p15/sofa-urbanladder-chelsea.jpg",
+       "images": [
+        "photos/p15/sofa-urbanladder-chelsea.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Left-aligned sectional with a chaise"
+        },
+        {
+         "k": "Upholstery",
+         "v": "Fabric"
+        },
+        {
+         "k": "Size",
+         "v": "2.71 m long, 1.58 m deep, 75 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "73.4 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        },
+        {
+         "k": "Country of origin",
+         "v": "India"
+        }
+       ],
+       "proof": "Rs 64,999 against a printed MRP of Rs 1,56,499 (58 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: fabric upholstery, a left-aligned three-seat sectional with a chaise, 2.71 m by 1.58 m by 75 cm, 73.4 kg, 12-month warranty, made in India.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Left-aligned chaise, 2.71 m long, made in India",
+       "evidenceNote": "The modular branch was empty. What is actually buyable in India is a sectional rather than loose modules, and this is the one from the maker-designer with its footprint and weight printed: 2.71 m long, 73.4 kg. A buyer needs the alignment fact - left or right chaise - before ordering, and it is on the card. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1201, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     }
    ],
