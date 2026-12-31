@@ -163,7 +163,43 @@
     {
      "slug": "compost",
      "name": "Compost",
-     "state": "unread"
+     "state": "unread",
+     "picks": [
+      {
+       "brand": "Ugaoo",
+       "name": "Organic Vermicompost, 5 kg",
+       "price": 349,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 10892,
+       "url": "https://www.flipkart.com/ugaoo-organic-vermicompost/p/itmf79952af17038?pid=SMNGT82RDGZ6GXQ9",
+       "image": "photos/p15/soil-ugaoo-vermicompost.jpg",
+       "images": [
+        "photos/p15/soil-ugaoo-vermicompost.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "5 kg, powder"
+        },
+        {
+         "k": "Type",
+         "v": "Vermicompost, organic, as the pack prints"
+        },
+        {
+         "k": "Use",
+         "v": "Topsoil enricher, per the pack"
+        }
+       ],
+       "proof": "Rs 349 on Flipkart, 50 per cent off a Rs 699 MRP, read 31 Dec 2026, with a Buy at Rs 331 offer named as conditional. 4.3 from 10,892 ratings. The pack in the product photograph prints Vermicompost, best topsoil enricher, the organic mark and 5 kg when packed; the listing sells 2, 5, 6, 10 and 20 kg packs and the card's price is the 5 kg one, read with that quantity selected.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Vermicompost, 5 kg",
+       "evidenceNote": "The compost that is buyable here with a real crowd: 4.3 from 10,892 ratings, from Ugaoo, the brand Indian home gardeners name. It is the same maker as the potting mix and the cocopeat in this group, which is deliberate rather than lazy: Ugaoo is the one Indian brand in this category that sells all three at scale and carries a crowd for each. What the card claims is what the pack prints, and the NPK of this batch is not printed on the pack, so the card does not claim one. Photograph: the pack shot on the listing the price comes from, 1285 x 1600, checked on 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "perlite-and-vermiculite",
