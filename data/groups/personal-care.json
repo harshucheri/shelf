@@ -3038,6 +3038,52 @@
        "countLabel": "ratings",
        "distinct": "141,046 ratings at 4.4, for Rs 3,600 - the crowd this aisle actually has",
        "evidenceNote": "The cheap one that is genuinely good rather than merely cheap, and the only bottle here whose buyer record is large enough to mean something: 141,046 ratings at 4.4, against 1,880 for the Cool Water and none for the houses. It is a fresh woody daily scent at Rs 36 a millilitre, sold by a retailer that buys from the brand's authorised distributor. What it is not is a collector's bottle, and the card does not claim otherwise. No photograph: the listing's own product images are 594 x 792, below the shelf's 800 px floor, and Nautica's brand site exposes no image that can be fetched, so the card carries none rather than an upscaled one."
+      },
+      {
+       "brand": "Calvin Klein",
+       "name": "CK One Eau de Toilette, 200 ml",
+       "price": 5521,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 2526,
+       "url": "https://www.nykaa.com/calvin-klein-ck-one-for-women-men-eau-de-toilette/p/17211",
+       "image": "photos/p15/perfume-ck-one.jpg",
+       "images": [
+        "photos/p15/perfume-ck-one.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Concentration",
+         "v": "Eau de toilette, unisex"
+        },
+        {
+         "k": "Size",
+         "v": "200 ml, about Rs 28 a millilitre"
+        },
+        {
+         "k": "Top notes",
+         "v": "Bergamot, cardamom, tangerine, freesia, lavender"
+        },
+        {
+         "k": "Heart notes",
+         "v": "Green tea, violet, hedione, rose, orange flower, olibanum"
+        },
+        {
+         "k": "Base notes",
+         "v": "Musks, oakmoss, amber, woody complex"
+        },
+        {
+         "k": "Sold by",
+         "v": "Nykaa E retail, which states the stock is bought directly from Calvin Klein"
+        }
+       ],
+       "proof": "Rs 5,521 on Nykaa against an MRP of Rs 6,495, read 31 Dec 2026, with 4.4 from 2,526 ratings and 123 reviews, sold by Nykaa E retail with the page stating the stock is 100 per cent authentic and purchased directly from Calvin Klein. The note pyramid is as printed on the brand's Indian retail pages.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "The unisex classic, 200 ml at Rs 28 a millilitre",
+       "evidenceNote": "The other bottle everyone recognises, and the one that works for two people sharing a shelf: CK One is a green tea and citrus eau de toilette sold as unisex, and at 200 ml it is the cheapest per millilitre of the three designer bottles here. The sample is 2,526 ratings at 4.4, and the retailer states it buys directly from the brand. It is an eau de toilette and wears accordingly, which the card states rather than pretending otherwise. Photograph: the retailer's own product shot of this bottle, checked 31 Dec 2026."
       }
      ]
     },
