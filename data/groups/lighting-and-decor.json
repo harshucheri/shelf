@@ -810,7 +810,38 @@
     {
      "slug": "wooden-case",
      "name": "Wooden case",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Creed Solid Wood Round Wall Clock, Brown",
+       "price": 2999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/creed-brown-solid-wood-round-wall-clock-7544653",
+       "image": "photos/p15/clock-urbanladder-creed.png",
+       "images": [
+        "photos/p15/clock-urbanladder-creed.png"
+       ],
+       "specs": [
+        {
+         "k": "Case",
+         "v": "Solid wood, bark-textured round frame"
+        },
+        {
+         "k": "Size",
+         "v": "40.64 cm across, 7.62 cm deep"
+        },
+        {
+         "k": "Dial",
+         "v": "Roman numerals, analog"
+        }
+       ],
+       "proof": "Rs 2,999 against a printed MRP of Rs 4,999 (40 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: a solid wood round case with a bark texture, 40.64 cm across and 7.62 cm deep, with an analog dial.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Solid wood bark-textured case, 40.64 cm",
+       "evidenceNote": "The wooden-case clock branch was empty. Solid wood at 40 cm is the size that reads across a room, and the case is the part that ages well; the marketplace wooden clocks are MDF with a printed grain. The page prints no buyer rating and no warranty term, so the card claims neither. Photograph: the seller's product shot on the listing the price comes from, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read",
      "stateDate": "2026-12-30"
     },
