@@ -6163,3 +6163,11 @@ Beside it goes the Panasonic NN-CT645BFDG, 27 L, Rs 13,490 on Panasonic's own In
 Each now states what it actually knows: the rating from the retailer that carries the price, named, and the specification from the maker, named. Nothing was left empty by the removal, so no card failed main's test of having nothing left. Two review-sourced figures stay, labelled as a named reviewer's measurement rather than a lab result: kitchenchimney.in's 58 to 65 dB range on the Faber Sydney, and the Bosch card's decibel reading was dropped because the card never named the reviewer it came from.
 
 The Philips induction warranty came off entirely. Philips' own India store prints the 2,100 W panel, the ten presets and the timers at Rs 4,999, and prints no warranty term, so a one-year figure that came from an index was a claim about Philips that Philips has not made. That card's proof now also records the maker price, which the earlier note said was unavailable.
+
+**Ovens deepened, 31 Dec 2026: AGARO Marvel 48 L carded at Rs 7,999.** The branch held one 30-litre OTG, so it answered one size of job. The 48-litre is the other: a full tray of cakes or a whole bird on the rotisserie. Rs 7,999 on Flipkart against a printed MRP of Rs 9,999, in stock, 4.2 from 506 reviews. AGARO's own store lists the same model at Rs 8,999 but takes pre-orders for delivery two weeks out, so the buyable price is the retailer's.
+
+The mode count is a disagreement rather than a gap: the listing counts six cooking modes, AGARO's own page calls the same model three heating modes, and the card gives both instead of choosing.
+
+Photo-less, and the reason is specific: every frame AGARO publishes for this oven - on its own store and on the listing - has badges and headline text burnt into the picture. The shelf does not run text-burnt creatives, so there is no picture rather than a cropped badge.
+
+**Evidence audit note, 31 Dec 2026.** 104 cards carry no evidenceNote. Sampled ten of them: every one names its source in the proof line, which the disclosure renders under "How this was checked", so the sourcing is visible to a reader. The missing field is a copy gap from before the disclosure convention, not an unattributed fact, and no card was changed for it.

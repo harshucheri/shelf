@@ -494,6 +494,46 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.3 from 1,547, on the listing that names the 30 L 33393. The capacity, power, temperature range, timer and the five named modes are the listing's spec sheet; AGARO's own blog page for the Grand OTG 30 L says six heating modes, so the card gives the named five and says the maker counts six. There is no independent test of this model, and the maker's own store does not list a 30-litre OTG today, so the price rests on the one retailer that carries it.",
        "distinct": "Rotisserie plus five named heating modes"
+      },
+      {
+       "brand": "AGARO",
+       "name": "Marvel 48 L OTG 33310",
+       "price": 7999,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 506,
+       "ratingsNote": "on Flipkart",
+       "url": "https://www.flipkart.com/agaro-48-litre-oven-toaster-grill-otg/p/itm5dcf762b4e18f",
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "48 litres"
+        },
+        {
+         "k": "Power",
+         "v": "2000 W"
+        },
+        {
+         "k": "Heat range",
+         "v": "100 to 250 C"
+        },
+        {
+         "k": "Timer",
+         "v": "0 to 120 minutes"
+        },
+        {
+         "k": "Modes",
+         "v": "The listing counts six cooking modes including rotisserie and convection; AGARO calls the same model three heating modes on its own store"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year, manufacturer"
+        }
+       ],
+       "proof": "Rs 7,999 on Flipkart, read 31 Dec 2026, in stock, against a printed MRP of Rs 9,999, with 4.2 from 506 reviews. AGARO's own store lists the same 48-litre model at Rs 8,999 but takes pre-orders for a delivery two weeks out, so the buyable price is the retailer's. The 48 litres, 2,000 W, 100 to 250 C and the 0 to 120 minute timer are printed on both the listing and AGARO's page.",
+       "checked": "2026-12-31",
+       "distinct": "48 litres at 2,000 W, for baking and roasting",
+       "evidenceNote": "This is the capacity answer beside the 30-litre AGARO already in this branch: 48 litres is a full tray of cakes or a whole bird on the rotisserie, where the 30-litre is a family oven. The mode count is a disagreement worth stating rather than smoothing: the listing counts six cooking modes, AGARO's own page calls the same model three heating modes, and both are printed, so the card gives both. No independent test of this model is cited. Photo-less: every frame AGARO publishes for this oven, on its own store and on the listing, has badges and headline text burnt into the picture - MADE IN INDIA, 6 COOKING MODES, 48 LITRE, EVEN COOKING EVERY TIME - so there is no clean photograph to publish and none is used."
       }
      ]
     }
