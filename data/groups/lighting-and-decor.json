@@ -736,7 +736,47 @@
     {
      "slug": "roman-blinds",
      "name": "Roman blinds",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "RINGBLOMMA Roman blind, beige, 100x160 cm",
+       "price": 1890,
+       "store": "IKEA India",
+       "rating": 4.5,
+       "ratings": 1768,
+       "url": "https://www.ikea.com/in/en/p/ringblomma-roman-blind-beige-60583537/",
+       "image": "photos/p15/romanblind-ikea-ringblomma.jpg",
+       "images": [
+        "photos/p15/romanblind-ikea-ringblomma.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fabric",
+         "v": "100% polyester, all of it recycled"
+        },
+        {
+         "k": "Size",
+         "v": "100 cm wide, 160 cm drop"
+        },
+        {
+         "k": "Operation",
+         "v": "Raise and lower with magnets"
+        },
+        {
+         "k": "Care",
+         "v": "Machine wash at 30 C, iron at 150 C"
+        }
+       ],
+       "proof": "Rs 1,890 including all taxes on IKEA India's own page, read 31 Dec 2026, 4.5 from 1,768 reviews. The page prints the build: a linen-look fabric of 100 per cent recycled polyester, 100 by 160 cm, raised and lowered with magnets, machine washable at 30 C.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Magnet raise, 100% recycled polyester, 4.5 from 1,768 reviews",
+       "evidenceNote": "The roman-blind branch was empty. A fabric blind that can be machine washed is the difference between a kitchen window that stays clean and one that does not, and most roman blinds are dry-clean only. 4.5 from 1,768 reviews is a strong record, and the maker prints the fibre and the care. Photograph: the maker's own product shot, 1100 x 1100, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "motorised",
