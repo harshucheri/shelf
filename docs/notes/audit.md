@@ -5909,3 +5909,15 @@ The empty-branch note above was written when every route was sold out. Decathlon
 What the card carries and what it does not: volume 40 litres and the ten-year warranty are what Decathlon prints; its technical table does not appear in the page text, so there is no weight or dimension figure rather than a retailer's paraphrase. The crowd here is Decathlon's own review count, which is a buyer record even though it is not a marketplace.
 
 **The empty-branch note stays as history rather than as the branch's state.** For the record, at the same moment: Osprey Farpoint 40 was out of stock at both Indian specialists (Rs 17,900 and Rs 12,600), and Deuter's whole Aviant travel line was sold out on deuter.in, including the Rs 18,999 Aviant Access Pro 65 SL that also reads out of stock on Nykaa Fashion. Those names are still the ones an expert gives; they are simply not buyable today, and a price on a sold-out page is not a price.
+
+## Soft luggage: the Samsonite 73H goes in from the maker's store, with the photograph from a specialist (31 Dec 2026)
+
+Fourth and last of the four. The soft cabin case is Samsonite's 73H Spinner 55/20: **Rs 16,100 on samsonite.in, listed In Stock with delivery within five days**, read 31 Dec. Casing and material from the maker's own page: soft, 100 per cent nylon. Ten-year global warranty, TSA combination lock with an anti-theft zipper, double wheels, front pocket, smart sleeve, recessed bottom for packing volume.
+
+**Why this and not the expert names.** Travelpro and Briggs & Riley are what a luggage expert names first and neither has an Indian route except Amazon, which Instinct cannot use; Delsey was considered and left out - 40 ratings on a marketplace and no expert standing, which is the difference between a brand that is sold here and the brand to buy. The maker's own Indian store is the route that worked, the same as Decathlon for the travel pack.
+
+**The photograph came from somewhere else, and the card says so.** Samsonite's image server returns an HTML page to any request that is not a browser, with or without a referer, so the maker's own pack shot cannot be downloaded. The frame on the card is the black colourway from Roshan Bags, an Indian luggage retailer that lists the same model at the same Rs 16,100, also in stock. It clears the floor at 1500 x 1500 before cropping, 879 x 1308 after.
+
+**No rating, and the card says why.** There is no Indian marketplace crowd for this product outside Amazon, so the card carries no number rather than borrowing one from another colourway or another model.
+
+**That closes the four he asked for:** car air fresheners read and empty with the reason, car toolkit two cards (Taparia 1/2-inch, Stanley 1/4-inch), travel pack one card (Forclaz Travel 500 40L), soft luggage one card (Samsonite 73H).

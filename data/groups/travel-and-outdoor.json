@@ -58,7 +58,46 @@
      "slug": "soft",
      "name": "Soft",
      "state": "read",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Samsonite",
+       "name": "73H Spinner 55/20 Soft Cabin Trolley, 55 cm",
+       "price": 16100,
+       "store": "Samsonite",
+       "url": "https://www.samsonite.in/73h/spinner-55-20/ss-138021-9012.html",
+       "image": "photos/p15/luggage-samsonite-73h-55.jpg",
+       "images": [
+        "photos/p15/luggage-samsonite-73h-55.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Casing",
+         "v": "Soft, 100 per cent nylon"
+        },
+        {
+         "k": "Size",
+         "v": "Cabin, 55 cm"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years, global, as the maker prints"
+        },
+        {
+         "k": "Lock",
+         "v": "TSA combination lock with an anti-theft security zipper"
+        },
+        {
+         "k": "Wheels",
+         "v": "Double wheels"
+        }
+       ],
+       "proof": "Rs 16,100 on Samsonite India, read 31 Dec 2026, listed In Stock with delivery within five days of an order. The same model is Rs 16,100 at Roshan Bags, an Indian luggage retailer, also in stock, which is where the photograph comes from. Casing, material, size, warranty, lock and wheels are the maker's own printed feature list on the product page. There is no marketplace crowd for this product in India, so the card carries no rating: that is stated here rather than filled with a number from a different colourway or a different model.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Soft cabin case, 55 cm, 10-year warranty",
+       "evidenceNote": "The soft cabin case, from the maker's own Indian store: Samsonite's 73H is nylon rather than a hard shell, which is what a soft-luggage branch is for, and 55 cm is the cabin size. It is carded from samsonite.in because that is the route that carries a price and stock today: the Travelpro and Briggs & Riley names an expert gives first have no Indian route except Amazon, which Instinct cannot use, and Delsey's cabin was left out for having no crowd and no expert standing. The photograph is the black colourway from Roshan Bags because Samsonite's own image server refuses any request that is not a browser; it is the same model and the same Rs 16,100. No rating is shown because none exists in India for this product outside Amazon."
+      }
+     ]
     },
     {
      "slug": "cabin",
