@@ -5762,3 +5762,13 @@ Two things that were on the card were not on Ansell's page:
 The price still comes from Sarvam Safety, which is the listing that names the SKU and carries Rs 480 against an MRP of Rs 799, and the card says so.
 
 **The photograph is still missing and now has a named cause:** Ansell's image host sits behind bot protection and refuses a direct download, so the image needs the browser route - open the image, capture it, then crop. That is the next pass, inside the deadline.
+
+## The HyFlex photo: the browser got it, and it still cannot be used (31 Dec 2026)
+
+Main's call was to use the browser rather than treat a blocked image host as a reason for a blank card, and the browser got through - Ansell's own product photograph loaded at full size, the glove with "11-840 HyFlex" branding and the IMPROVED FORTIX TECHNOLOGY badge.
+
+**The photograph is 1080 x 781 pixels.** The shelf's floor is 800 px on the short edge, and upscaling is banned because an upscaled photograph is a lie about the resolution of the evidence. So the maker's own primary asset cannot carry this card, and neither can Ansell's secondary images, which are 480 x 320.
+
+That changes the deadline question rather than answering it: the HyFlex card has no compliant photo route from the maker at all. It comes off at the next sweep unless a larger Ansell asset turns up, and if it comes off the branch is left with nothing, because it is the only card in it.
+
+**Recorded so the next pass does not repeat the work:** the browser route works on ansell.com and the image is real; the block is pixel count, not access. The four sizes tried - 1080 wide with the resize parameters, and the same asset with the parameters stripped - all resolve to 1080 x 781.
