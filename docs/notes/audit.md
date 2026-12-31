@@ -5805,3 +5805,10 @@ Applied to both cards, and to the two "Photo" spec rows they were carrying: the 
 Twenty-one cards across five groups carried their check date as "29 Dec 2026" instead of 2026-12-29. The page compares those strings to find the oldest and newest check in a branch, a category and the whole shelf, so a non-ISO date does not sort with the rest: "29 Dec 2026" compares greater than any ISO date, which quietly makes a branch look more recently checked than it is, and the shelf footer's "oldest check" can name the wrong day.
 
 All 301 cards now carry an ISO date. Nothing else in those cards changed. Worth watching when a card is added by hand: the date field is the one place a typed value can go wrong without any check failing.
+
+## The MacBook Air has a crowd now, and the Pixel 9's spec page is gone (31 Dec 2026)
+
+Two open items from the electronics pass, both closed.
+
+- **MacBook Air 13in M5.** The card carried no rating because the Flipkart page had none when it was first read on 30 Dec. Read again on 31 Dec, the same listing carries **4.7 from 3,134 ratings**, so the card carries it now. Price unchanged at Rs 1,36,990 against a list price of Rs 1,49,900. The "no buyer aggregate yet" note is off the card because it is no longer true.
+- **Pixel 9, 256 GB.** Still buyable at Rs 79,999 with 4.6 from 18,564 ratings, read 31 Dec, so the card stands. The empty specification list has a cause worth recording: **Google's own spec page for this phone no longer resolves.** store.google.com/in/product/pixel_9/specs returns an empty page and the product URL redirects to the phones category, read 31 Dec. That is why the camera and battery claims were pulled and why they are not coming back: there is no maker page left to print them. The card says so in its evidence note and keeps the one thing Google still prints, the seven years of OS, Pixel Drops and security updates, which also appears on its current India phones page.
