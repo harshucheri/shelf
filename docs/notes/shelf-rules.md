@@ -717,3 +717,11 @@ The distinction that governs is between a card that has no compliant image and o
 - **The exception reads:** a card may ship without an image when no compliant image exists from the maker, whether because the asset is below the floor or because the maker publishes only creative. **The card says which**, in the evidence note, in the same terms as a fact the maker does not print. HyFlex says its photography is 1080 x 781; Plum says the maker publishes only creative and the retailer's pack shot is a different size; Pilgrim says the same plus that the retailer frame is text-burnt.
 - **The reason goes in the evidence note, never in a spec row.** The page already prints one plain line where a photograph would be. A "Photo" row in the spec table is an internal note sitting in the field a reader reads for facts about the product, which is the same leak as a "not printed" row.
 - **The bound:** if photo-less cards in a branch reach five per cent, the branch stops taking the exception and the cards come off instead. Three of three hundred is a gap; fifteen would be a shelf that does not do its job.
+
+## The headline price is the listed price; a deal is a fact with a date (31 Dec 2026)
+
+Main's ruling, 31 Dec, after the Bosch GLM 400 card came up carrying neither number its page showed: where a listing shows a selling price and a promotional price beside it, the card carries the **listed selling price** and the proof names the deal and what it is conditional on.
+
+- **Why:** a deal price is conditional and it expires. A card whose headline is a Wow Deal price becomes wrong the day the promotion ends, silently, with nobody editing it. A card whose headline is the listed price stays true, and the deal is a fact with a date on it.
+- **No sweep is needed** for cards that already carry the listed price and name the deal.
+- **What the proof must say:** the deal price and the condition, so a reader about to buy sees the better number where the evidence lives.
