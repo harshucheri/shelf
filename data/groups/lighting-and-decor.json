@@ -180,7 +180,55 @@
     {
      "slug": "floor-lamps",
      "name": "Floor lamps",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "ÅRSTID floor lamp, brass and white",
+       "price": 6990,
+       "store": "IKEA India",
+       "rating": 4.7,
+       "ratings": 1545,
+       "url": "https://www.ikea.com/in/en/p/arstid-floor-lamp-brass-white-20321321/",
+       "image": "photos/p15/floorlamp-ikea-arstid.jpg",
+       "images": [
+        "photos/p15/floorlamp-ikea-arstid.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Base and tube",
+         "v": "Steel, brushed nickel-plated"
+        },
+        {
+         "k": "Height",
+         "v": "155 cm"
+        },
+        {
+         "k": "Base diameter",
+         "v": "28 cm"
+        },
+        {
+         "k": "Shade diameter",
+         "v": "36 cm"
+        },
+        {
+         "k": "Cord length",
+         "v": "204 cm"
+        },
+        {
+         "k": "Bulb",
+         "v": "E27, sold separately"
+        }
+       ],
+       "proof": "Rs 6,990 including all taxes on IKEA India's own page, read 31 Dec 2026, 4.7 from 1,545 reviews. The page prints the build: steel base and tube with a brushed nickel plating, 155 cm tall, a 28 cm base, a 36 cm fabric shade, a 204 cm cord, and the bulb sold separately.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Steel base and tube, 155 cm tall, 4.7 from 1,545 reviews",
+       "evidenceNote": "The floor-lamp branch was empty, and this is the lamp with both a real crowd record and printed materials: 4.7 from 1,545 reviews, a steel base and tube rather than the hollow tube the marketplace lamps use, and a printed 155 cm height, which decides whether the shade sits at reading height. The bulb is sold separately and the card says so, because a lamp that arrives without one is a surprise worth avoiding. Photograph: the maker's own lifestyle shot, 1100 x 1100, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "lamps-study-lamps",
@@ -602,7 +650,47 @@
     {
      "slug": "roller-blinds",
      "name": "Roller blinds",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "IKEA",
+       "name": "LÅNGDANS roller blind, grey, 80x195 cm",
+       "price": 1590,
+       "store": "IKEA India",
+       "rating": 4.0,
+       "ratings": 237,
+       "url": "https://www.ikea.com/in/en/p/langdans-roller-blind-grey-70469782/",
+       "image": "photos/p15/blind-ikea-langdans.jpg",
+       "images": [
+        "photos/p15/blind-ikea-langdans.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Operation",
+         "v": "Cordless, for child safety"
+        },
+        {
+         "k": "Size",
+         "v": "80 cm wide, 195 cm drop"
+        },
+        {
+         "k": "Drop suits",
+         "v": "Tall windows and balcony doors, per the maker"
+        },
+        {
+         "k": "Adjustable",
+         "v": "Top rail can be cut by up to 20 cm"
+        }
+       ],
+       "proof": "Rs 1,590 including all taxes, reduced from Rs 1,790 and against a printed MRP of Rs 3,580, on IKEA India's own page, read 31 Dec 2026, 4.0 from 237 reviews. The page prints the build: cordless operation, 80 by 195 cm, and a top rail that can be cut by up to 20 cm.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Cordless, 195 cm drop, rail cuttable by 20 cm",
+       "evidenceNote": "The roller-blind branch was empty. Cordless is the fact that matters here: a corded roller blind is the one thing in a room a child can be strangled by, and IKEA prints the cordless mechanism and the cuttable rail, which the marketplace blinds leave out. The 195 cm drop is the tall-window and balcony-door size. 4.0 from 237 reviews is a modest record and is written here. Photograph: the maker's own product shot, 1100 x 857, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "roman-blinds",
