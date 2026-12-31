@@ -88,13 +88,159 @@
     {
      "slug": "benches",
      "name": "Benches",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "BullrocK Fitness",
+       "name": "FID Adjustable Bench OX2",
+       "price": 15990,
+       "store": "BullrocK Fitness",
+       "rating": null,
+       "ratings": null,
+       "url": "https://bullrockfitness.com/product/fid-adjustable-bench-ox2/",
+       "image": "photos/p15/bench-bullrock-ox2.jpg",
+       "images": [
+        "photos/p15/bench-bullrock-ox2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "50 x 70 mm cold-rolled steel tube with a 2 mm wall"
+        },
+        {
+         "k": "Load",
+         "v": "Static test 1,300 kg; the maker recommends a dynamic maximum of 400 kg"
+        },
+        {
+         "k": "Dimensions",
+         "v": "1211 x 737 x 450 mm"
+        },
+        {
+         "k": "Net weight",
+         "v": "27.4 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year on the pads, 5 years structural"
+        },
+        {
+         "k": "Pad thickness",
+         "v": "Not printed by the maker"
+        }
+       ],
+       "proof": "Rs 15,990 on BullrocK's own store against an MRP of Rs 28,990, in stock, read 31 Dec 2026. Frame, load, dimensions and warranty are the maker's printed figures. The maker prints no rating and no pad thickness, and neither is invented here.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "A steel frame rated 1,300 kg static and 400 kg dynamic, with a 5-year structural warranty",
+       "evidenceNote": "Four times the price of the Cult bench beside it buys a steel frame and a five-year structural warranty instead of plywood and one year, and it buys the number that matters: the maker separates a 1,300 kg static test from a 400 kg recommended dynamic maximum, which is the load a lifter actually puts through a bench. The Cult bench answers more completely on pad and base, and its 350 kg is one figure rather than two. Neither has a buyer record here. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      },
+      {
+       "brand": "FITKIT by Cult",
+       "name": "FKAB01 adjustable bench, 350 kg",
+       "price": 3999,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "ratings": 374,
+       "url": "https://www.flipkart.com/fitkit-cult-fkab01-350kg-weight-capacity-home-use-adjustable-multipurpose-fitness-bench/p/itm68c23988d6a30",
+       "image": "photos/p15/bench-cult-fkab01.jpg",
+       "images": [
+        "photos/p15/bench-cult-fkab01.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "350 kg maximum, stated to include the user and the weights"
+        },
+        {
+         "k": "Frame",
+         "v": "Heavy-duty mild steel"
+        },
+        {
+         "k": "Pad and base",
+         "v": "High-density Litlon cushioning on a 12 mm plywood base with Rexine upholstery"
+        },
+        {
+         "k": "Positions",
+         "v": "Flat, incline and decline, with backrest adjustment and a leg support"
+        },
+        {
+         "k": "Warranty",
+         "v": "6 months, stated on the listing rather than the maker page"
+        },
+        {
+         "k": "Not printed",
+         "v": "Pad density, frame tube thickness and bench weight are all absent from the maker page"
+        }
+       ],
+       "proof": "Rs 3,999 on Flipkart, read 30 Dec 2026, with 4.3 from 374 ratings and 83 reviews. Capacity, frame, pad construction and positions are Cult's own from its store page read the same day; the warranty term is the listing's. Nothing here is inferred: what the maker does not print is named in the specs.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "Pad construction printed, and 4.3 from 374, for Rs 3,999",
+       "evidenceNote": "The cheap bench that still answers the question. Cult prints what the pad sits on - high-density Litlon on a 12 mm plywood base - and that is the part of a bench that gives out, which is why it stays beside the steel BullrocK at four times the price. Its 350 kg is a single figure that includes the lifter, where BullrocK separates static from dynamic. Photograph: the listing's own product image, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "bars-and-plates",
      "name": "Bars and plates",
      "state": "read",
-     "stateDate": "2026-12-29"
+     "stateDate": "2026-12-29",
+     "picks": [
+      {
+       "brand": "BullrocK Fitness",
+       "name": "The Red Turtle Bar, 20 kg, 28 mm",
+       "price": 20990,
+       "store": "BullrocK Fitness",
+       "rating": null,
+       "ratings": null,
+       "url": "https://bullrockfitness.com/product/the-red-turtle-bar/",
+       "image": "photos/p15/bar-bullrock-red-turtle.jpg",
+       "images": [
+        "photos/p15/bar-bullrock-red-turtle.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Tensile strength",
+         "v": "210,000 PSI"
+        },
+        {
+         "k": "Maximum load",
+         "v": "1,816 lb, about 816 kg"
+        },
+        {
+         "k": "Shaft",
+         "v": "28 mm"
+        },
+        {
+         "k": "Rotation",
+         "v": "8 NK needle bearings plus 2 bronze bushings"
+        },
+        {
+         "k": "Sleeves",
+         "v": "Friction-welded, with a proprietary Tough-Coat finish"
+        },
+        {
+         "k": "Bar",
+         "v": "7 ft 2 in, 20 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years on workmanship, lifetime against bending"
+        }
+       ],
+       "proof": "Rs 20,990 on BullrocK's own store against an MRP of Rs 34,990, in stock, read 31 Dec 2026. Tensile strength, load, shaft, bearings and the warranty terms are the maker's printed figures. No buyer record exists: the maker's page prints no rating, and the card does not invent one.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "210,000 PSI and a lifetime warranty against bending, in stock",
+       "evidenceNote": "Every figure a bar buyer needs is printed, and the warranty is the strongest in the branch: three years on workmanship and a lifetime against bending. Cockatoo's ARES prints 190,000 PSI and 680 kg at Rs 13,499 but is out of stock and has no marketplace listing, so this is the bar a lifter can actually order today. No buyer record exists and the card says so. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     }
    ],
    "blurb": "The four things a home gym is actually built from, in the order most people buy them."
@@ -147,7 +293,51 @@
     {
      "slug": "blocks",
      "name": "Blocks",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Domyos by Decathlon",
+       "name": "Yoga foam block, dark grey",
+       "price": 299,
+       "store": "Decathlon India",
+       "rating": 4.8,
+       "ratings": 925,
+       "url": "https://www.decathlon.in/p/8351158/yoga-foam-block-dark-grey",
+       "image": "photos/p15/block-domyos-foam.jpg",
+       "images": [
+        "photos/p15/block-domyos-foam.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Density",
+         "v": "35 kg/m3, plus or minus 10 per cent"
+        },
+        {
+         "k": "Size",
+         "v": "22.5 x 13.5 x 7.5 cm"
+        },
+        {
+         "k": "Weight",
+         "v": "90 g"
+        },
+        {
+         "k": "Material",
+         "v": "5 per cent EVA, 95 per cent polyphenylene ether"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years"
+        }
+       ],
+       "proof": "Rs 299 on Decathlon India against an MRP of Rs 499, read 31 Dec 2026, with 4.8 from 925 reviews on Decathlon's own page. Density, dimensions, weight, composition and warranty are the maker's printed figures. The review count is Decathlon's own customer counter, labelled as such and not treated as a marketplace aggregate.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Decathlon's own store",
+       "countLabel": "reviews",
+       "distinct": "The only block that prints its density: 35 kg/m3, soft foam for seated poses",
+       "evidenceNote": "This is the block that answers with a number instead of a word. Strauss prints 'high density' and no figure at Rs 599; Decathlon prints 35 kg/m3 and a two-year warranty at Rs 299. What the number means is stated plainly: 35 kg/m3 is a soft foam, right for seated poses and for propping, and Decathlon itself points standing poses to cork or wood. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "straps",

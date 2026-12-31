@@ -972,6 +972,56 @@
        "evidenceNote": "Maker's product page (marshall.com) read 30 Dec 2026 for drivers, amplifiers, response, battery claim and IP rating. The battery measurement is SoundGuys', named on the card as a measurement and not as a maker claim. Price and rating read live on Flipkart the same day.",
        "bar": "2026-12-30",
        "distinct": "two 2-inch 10 W full-range drivers plus two passive radiators, two 10 W class-D amplifiers"
+      },
+      {
+       "brand": "Bose",
+       "name": "SoundLink Flex Portable Speaker (2nd Gen)",
+       "price": 13490,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 1062,
+       "url": "https://www.flipkart.com/bose-new-soundlink-flex-portable-2nd-gen-outdoor-hi-fi-audio-bluetooth-speaker/p/itma1f446e9a4a99",
+       "image": "photos/p15/speaker-bose-soundlink-flex2.jpg",
+       "images": [
+        "photos/p15/speaker-bose-soundlink-flex2.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Body",
+         "v": "Aluminium, fabric, nylon, plastic, silicone and steel"
+        },
+        {
+         "k": "Size and weight",
+         "v": "7.93 x 3.56 x 2.06 in, 1.291 lb (about 586 g)"
+        },
+        {
+         "k": "Water and dust",
+         "v": "IP67"
+        },
+        {
+         "k": "Battery",
+         "v": "12 hours at moderate volume, less at maximum, 4-hour charge"
+        },
+        {
+         "k": "Bluetooth",
+         "v": "5.3, up to 10 m"
+        },
+        {
+         "k": "Drivers",
+         "v": "Bose prints no driver size and no power figure - the gap is stated, not filled from a listing"
+        },
+        {
+         "k": "Features",
+         "v": "Bose app, SimpleSync pairing between two identical units, Party Mode, built-in microphone"
+        }
+       ],
+       "proof": "Rs 13,490 on Flipkart against an MRP of Rs 16,900, in stock, read 31 Dec 2026, with 4.5 from 1,062 ratings. Body, size, IP67, battery and Bluetooth are Bose's own from its specification page read the same day. Bose prints no driver size and no power figure, and the card does not borrow one from a seller's listing.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "IP67 and 1,062 ratings in a metal-and-silicone body, at Rs 13,490",
+       "evidenceNote": "The only speaker in the set that clears a thousand ratings at a price you can actually pay today, and the one to take outdoors: IP67, twelve hours and a body of aluminium, silicone and steel rather than plastic. What it cannot show is a driver or a wattage, because Bose prints neither, so the case rests on the build, the sealing and the sample. Photograph: the listing's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     },
@@ -1036,51 +1086,6 @@
        "countLabel": "ratings",
        "distinct": "Two real wireless rear speakers and a wireless sub, Rs 16,509 less than the JBL",
        "evidenceNote": "The rear channels are the reason. This box puts two separate speakers behind you, where the JBL beside it makes 5.1 out of one bar with Multibeam processing, and it costs Rs 16,509 less. It scores the same 4.4 on a smaller sample, 536 against the JBL's 1,205, and that is the only thing it loses on. The two power headlines are not the same kind of number and the cards do not treat them as equal. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
-      },
-      {
-       "brand": "Sony",
-       "name": "HT-S2000 soundbar",
-       "price": 51990,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 639,
-       "ratingsNote": "4.4 from 639 ratings and 95 reviews on Flipkart, read 30 Dec 2026",
-       "url": "https://www.flipkart.com/sony-ht-s2000-dolby-atmos-home-theatre-subwoofer-powerful-bass-dtsx-hec-app-bluetooth-soundbar/p/itm14aa1630e0a67",
-       "image": "photos/p22/soundbar-sony-hts2000-1.jpg",
-       "images": [
-        "photos/p22/soundbar-sony-hts2000-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Amplifier",
-         "v": "five channels, digital S-Master, 250 W total, with the subwoofer built into the bar"
-        },
-        {
-         "k": "Formats",
-         "v": "Dolby Atmos, Dolby TrueHD, Dolby Digital Plus, DTS:X and DTS-HD MA over eARC"
-        },
-        {
-         "k": "Connections",
-         "v": "one HDMI output with eARC/ARC, CEC and BRAVIA Sync; Bluetooth 5.2; 802.11ac"
-        },
-        {
-         "k": "Size",
-         "v": "800 x 64 x 124 mm, 3.7 kg"
-        },
-        {
-         "k": "Processing",
-         "v": "S-Force PRO Front Surround, Vertical Surround Engine, DTS Virtual:X"
-        },
-        {
-         "k": "What the buyers say",
-         "v": "5.6 per cent one-star; owners describe it as suiting small and medium rooms, which matches the independent verdict"
-        }
-       ],
-       "proof": "Rs 51,990 on Flipkart, read 30 Dec 2026, with 4.4 from 639 ratings and 95 reviews. Every technical figure is Sony's own from its specification page read the same day: five-channel S-Master amplification at 250 W total, a built-in subwoofer, Atmos/TrueHD/DD+/DTS:X/DTS-HD MA over eARC, one HDMI out, Bluetooth 5.2, 800 x 64 x 124 mm at 3.7 kg.",
-       "checked": "2026-12-30",
-       "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for amplification, formats, ports and dimensions; the price read live on the Flipkart listing the same day, where a text read and an earlier browser read the same day differed by about Rs 2,600 and the later live read is the one on the card.",
-       "bar": "2026-12-30",
-       "distinct": "five channels, digital S-Master, 250 W total, with the subwoofer built into the bar"
       },
       {
        "brand": "JBL",
