@@ -709,7 +709,46 @@
     {
      "slug": "executive",
      "name": "Executive",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Interio by Godrej",
+       "name": "Emerald High Back Leather Executive Chair, Tan",
+       "price": 81290,
+       "store": "Interio by Godrej",
+       "url": "https://interio.com/product/emerald-high-back-leather-executive-chair-56101522sd04736",
+       "image": "photos/p15/chair-godrej-emerald.jpg",
+       "images": [
+        "photos/p15/chair-godrej-emerald.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Upholstery",
+         "v": "Leather, tan"
+        },
+        {
+         "k": "Back",
+         "v": "High back, channel-stitched"
+        },
+        {
+         "k": "Height",
+         "v": "Adjustable, per the maker"
+        },
+        {
+         "k": "Base",
+         "v": "Five-star base on castors"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rs 81,290 against a printed MRP of Rs 81,321, in stock on Interio by Godrej's own store, read 31 Dec 2026. The maker prints the specification in its title and details: high-back leather executive chair, adjustable height, 1-year warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "High-back leather executive chair with adjustable height",
+       "evidenceNote": "The executive branch had nothing on it and this is the buyable chair from the maker who prints its specification and stocks it at a rupee price. Two things are said plainly rather than dressed up: the page prints no buyer rating, so the card carries none, and it prints no seat-height range or weight rating, so the card claims neither. Featherlite, the other Indian chair maker worth naming, prints full specifications on its own store but no price on the pages read, which is not a price a buyer can act on. Photograph: the maker's own product shot, 1920 x 1080, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
