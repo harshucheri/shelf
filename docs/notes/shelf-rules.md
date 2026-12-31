@@ -701,3 +701,11 @@ A card may ship without an image **when the maker's own asset is below the 800 p
 - **It is not a placeholder and not a hole.** A sentence that names the pixel count, the floor and the choice is information; a blank image slot is not.
 - **The exception does not cover a sourcing problem.** A text-burnt marketplace gallery, or a maker image nobody has found yet, keeps its deadline and comes off if no image arrives: those are sourcing failures with a route out. This exception covers the case where the maker photographs the product at a size that will never clear the floor.
 - **The recommendation is worth more than the picture.** A card that is right on price, standard and materials, with the SKU confirmed at the maker, is useful without a photograph; a photograph would make it nicer, not truer.
+
+## The maker's own gallery can be text-burnt too (31 Dec 2026)
+
+The route out of a text-burnt marketplace gallery is the maker's own product image, on the assumption that a maker's photography is clean. Check that assumption instead of trusting it: Plum and Pilgrim both publish image sets where every frame is a headline or comparison card, so the named route out does not exist for those products.
+
+- **Read the maker's whole image list before calling the route closed or open.** On a Shopify store the product's `.js` endpoint returns every image URL without a browser fight.
+- **A retail pack shot is only a route when it shows the card's own variant.** Nykaa's Plum pack shot was the 30 ml bottle against a 20 ml card, with a burnt banner besides.
+- **When the route out does not exist, the deadline is the answer.** The card comes off; it does not become a second photo-floor exception. The exception is for a maker photograph that is too small, not for a gallery nobody can source a clean frame from.

@@ -5780,3 +5780,14 @@ The card stays, with no image. Main's reasoning, recorded because it is the rule
 So the floor has one named exception, written into shelf-rules.md: a card may ship without an image when the maker's own asset is below the floor and no compliant alternative exists, and the card says so in its evidence note in the same terms as a fact the maker does not print. Plum and Pilgrim keep their deadline, because a text-burnt gallery is a sourcing problem with a route out, and the two cases should not share a rule.
 
 The HyFlex card's evidence note now ends: "The maker's own product photography is 1080 x 781, below the shelf's floor; the card carries no image rather than an upscaled one."
+
+## The two photo deadlines: every gallery is text-burnt, at the maker as well as the marketplace (31 Dec 2026)
+
+Inside the deadline, I went after the route the rule names - a maker's own product image. It does not exist for either card. Read both makers' full image sets from their own Shopify product JSON, and the retail pack shots as well.
+
+- **Plum 15% Vitamin C Face Serum, 20 ml.** plumgoodness.com/products/vitamin-c-face-serum publishes 22 images, and the 20 ml variant's frames are all creative: "REASONS TO LOVE", "CLINICALLY PROVEN DELIVERY", "GOODNESS INSIDE", "KNOW YOUR SERUM". No clean pack shot in the set. The retail pack shot on Nykaa (SKU PLUMX00000068, 800 x 800) is a clean white-background bottle but carries a burnt orange banner down the right side reading "FOR GLOWING SKIN" and the size **30 ml**, which is not the size the card prices. Text-burnt, and the wrong variant.
+- **Pilgrim Spanish Rosemary and Biotin hair oil, 100 ml.** discoverpilgrim.com publishes 9 images, every one a creative: the "NEW & IMPROVED - THIS OR THAT" packaging card, "Powerful Ingredients", a before/after pair, a lifestyle shot with a model and headline copy. The Nykaa pack shot (1000 x 1000) is a white-background bottle carrying "NEW & IMPROVED", "Rosemary Anti-Hairfall Oil" and "Enriched with Biotin" across the right half. The bottle occupies about 40% of the frame, so cropping to the bottle alone leaves well under the 800 px floor, and cropping cannot remove copy laid over the white space.
+
+Four cropped candidates were looked at for Plum and five for Pilgrim before this was written. The finding is that the text-burnt class is not a marketplace habit that a maker page escapes; for these two products the creative set is the product photography.
+
+**Deadline unchanged.** Both cards come off at the next three-day sweep unless a clean pack shot turns up first. The route out named in the rule - a maker's press or product image, usually clean - does not exist here, and pretending otherwise would leave two blank cards on the shelf indefinitely.
