@@ -5724,3 +5724,9 @@ Main's rule: a spec row that reads "not printed" is worse than a missing row, be
 The cards affected are concentrated where makers are cagey: mattresses and toppers (foam density, layer thicknesses, coil counts), one cleaning product, one pen, one honey, and the Moov rub's undeclared percentages. None of them lost a fact they actually had; each lost a row that pretended to.
 
 The same phrase still appears in proofs and evidence notes where it belongs, because there it is the sentence doing the work: it tells a reader the maker prints nothing and that the card therefore claims nothing.
+
+## SleepyCat's size contradiction, settled by dropping the numbers from the name (31 Dec 2026)
+
+The card's name said the queen was 72 x 60 inches and its size row said 75 x 60. SleepyCat's own selector lists queen options at both 72 and 75 inch lengths, so the page does not settle which one this card prices, and a buyer reading two different numbers on one card would rightly stop trusting both.
+
+The card now reads "Hybrid Latex Mattress, queen, 6 inch". The printed size row stays as it was read - 6 inch, queen 75 x 60 inch - and the evidence note says why the name no longer carries dimensions. A card that cannot say one number says none rather than two.
