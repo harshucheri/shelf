@@ -364,7 +364,47 @@
     {
      "slug": "hand-knotted",
      "name": "Hand-knotted",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Jaipur Rugs",
+       "name": "Moroccan Tribal Wool Hand Knotted Rug, 5x8 ft, Grey and Ivory",
+       "price": 59849,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/jaipur-rugs-moroccan-tribal-wool-5x8-feet-grey-and-ivory-hand-knotted-rug-carpet-10698126",
+       "image": "photos/p15/rug-jaipurrugs-moroccan-tribal.jpg",
+       "images": [
+        "photos/p15/rug-jaipurrugs-moroccan-tribal.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Wool, a natural fibre"
+        },
+        {
+         "k": "Construction",
+         "v": "Hand knotted"
+        },
+        {
+         "k": "Size",
+         "v": "5 x 8 ft, 2.44 m by 1.52 m"
+        },
+        {
+         "k": "Weight",
+         "v": "13.9 kg"
+        },
+        {
+         "k": "Origin",
+         "v": "Jaipur Rugs, India"
+        }
+       ],
+       "proof": "Rs 59,849, inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: wool, hand knotted, 5 by 8 ft (2.44 m by 1.52 m), 1 cm high, 13.9 kg, by Jaipur Rugs.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Hand knotted wool, 5 x 8 ft, by Jaipur Rugs",
+       "evidenceNote": "The hand-knotted branch was empty, and the name in hand-knotted rugs from India is Jaipur Rugs, which is who makes this one - the weaver-to-store chain is theirs, and the maker's own site prints the construction and the pile at 5 to 6 mm for the same design. Hand knotted means a rug that lasts decades and can be repaired, against a tufted or machine-made mat that cannot. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot on the listing the price comes from, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "machine-made",
