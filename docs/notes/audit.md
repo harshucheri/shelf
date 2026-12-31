@@ -5799,3 +5799,9 @@ Main kept the Plum and Pilgrim cards under the same exception as the HyFlex glov
 The exception now reads: a card may ship without an image when no compliant image exists from the maker, whether because the asset is below the floor or because the maker publishes only creative, and the card says which in the evidence note. Bound on it: if photo-less cards in a branch reach five per cent, the branch stops taking the exception and the cards come off.
 
 Applied to both cards, and to the two "Photo" spec rows they were carrying: the reason is now in the evidence note and the spec row is gone. A "Photo" row in a spec table is an internal note in the field a reader reads for facts about the product, the same leak as a "not printed" row, and the page already prints its own line where a photograph would be.
+
+## Every card's check date is one format now (31 Dec 2026)
+
+Twenty-one cards across five groups carried their check date as "29 Dec 2026" instead of 2026-12-29. The page compares those strings to find the oldest and newest check in a branch, a category and the whole shelf, so a non-ISO date does not sort with the rest: "29 Dec 2026" compares greater than any ISO date, which quietly makes a branch look more recently checked than it is, and the shelf footer's "oldest check" can name the wrong day.
+
+All 301 cards now carry an ISO date. Nothing else in those cards changed. Worth watching when a card is added by hand: the date field is the one place a typed value can go wrong without any check failing.

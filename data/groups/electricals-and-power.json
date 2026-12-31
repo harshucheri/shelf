@@ -44,7 +44,7 @@
         }
        ],
        "proof": "Read on 30 Dec 2026. Belkin's own India page for the Economy Series 8-socket board prints a 700 joule energy rating; the retail listing that names the model, F9E800zb2MGRY, prints 13,000 A maximum spike current, a response time under one nanosecond, a connected equipment warranty to Rs 20,000 and a five-year warranty, at Rs 1,898 in stock. Belkin prints no Indian price on its own site, so the price is the retailer's.",
-       "checked": "30 Dec 2026",
+       "checked": "2026-12-30",
        "evidenceNote": "Maker's own product page for the energy rating, and the retail listing naming the model for the price and the warranty terms, both read 30 Dec 2026.",
        "bar": "2026-12-30",
        "distinct": "700 joules, printed by Belkin"
