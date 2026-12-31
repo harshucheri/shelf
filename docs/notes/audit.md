@@ -5935,3 +5935,13 @@ The empty-branch note above stays as the record of why the branch was empty this
 Garden and plants had 21 of 23 branches empty, the thinnest group on the shelf. First card under the new rule: **Ugaoo Pot-O-Mix enriched soil-less potting mix, 5 kg, Rs 399 on Flipkart against a Rs 699 MRP, 4.4 from 1,325 ratings**, with Flipkart's verified-buyer sub-scores (nutrient composition 4.2, value 4.2, effectiveness 4.2, texture 4.1) recorded in the proof. Ugaoo is the brand Indian home gardeners name for potting mix. The card does not carry a composition breakdown: the pack prints "enriched soil-less mix" and the organic mark, and Ugaoo's own percentages were not read on this pass, so it says the type and not the recipe.
 
 Photograph rule from here, per his instruction: the pack shot comes from the maker's own store or from the listing the price is taken from, never from a third-party retailer. That is why the Samsonite card lost its photograph this morning rather than keep another shop's image.
+
+## The bar, restated by him on a live card: best first, availability filters it (31 Dec 2026)
+
+He opened the study lamps branch, saw the Wipro Aries 6W at Rs 860, and asked whether there is no better lamp. His answer to his own question: it is the lane's decision to choose the best.
+
+**So the fill rule is not "the most popular buyable thing". It is the best buyable thing, judged on quality, with price irrelevant.** Availability filters the field; it does not lead it. A ratings count is evidence that a thing is bought, not that it is good, and where the two diverge the card follows quality. Where the good option is expensive, it is carded and the price shows; reaching down to a cheap option to look affordable is the failure this rule exists to stop.
+
+**What that means for study lamps specifically:** BenQ (WiT, and the ScreenBar line for monitor light bars) and Xiaomi's Mi LED desk lamp are the names, with Philips and Wipro only where they genuinely compete on light quality and flicker. First check on 31 Dec: BenQ desk lamps are not on Flipkart at all (the brand's Flipkart presence is monitors), and BenQ's own Indian store is a JavaScript storefront whose products and prices need a browser session. The Mi Smart Desk Lamp 1S is on Flipkart. So the redo starts with those two routes.
+
+**And it is a review pass backwards over all 317 cards, not just new ones.** The groups where the popular thing and the good thing diverge most are lighting, electronics, kitchen and large appliances; those come first. A card that is the crowd favourite rather than the best gets replaced, and the replacement's note says what was wrong with the popular one rather than quietly swapping it.
