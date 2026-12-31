@@ -3002,6 +3002,42 @@
        "countLabel": "ratings",
        "distinct": "The aquatic benchmark, 4.4 from 1,880 ratings, sold by a retailer that buys it from Davidoff",
        "evidenceNote": "This is the bottle to buy if the answer wanted is the one everybody knows, and the card says so plainly rather than pretending it is the connoisseur's pick. Cool Water is the aquatic that defined the form, it carries the largest buyer record in this aisle at 4.4 from 1,880, and it is sold by a retailer that states it buys directly from the brand, which is the difference between a real bottle and a decant. The Amouage card is the craft answer at Rs 34,000; this is the daily one at Rs 5,040. Photograph: the retailer's own product shot of this exact 75 ml bottle, checked 31 Dec 2026."
+      },
+      {
+       "brand": "Nautica",
+       "name": "Voyage Eau de Toilette for Him, 100 ml",
+       "price": 3600,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 141046,
+       "url": "https://www.nykaa.com/nautica-voyage-eau-de-toilette/p/24550",
+       "image": null,
+       "images": [],
+       "specs": [
+        {
+         "k": "Concentration",
+         "v": "Eau de toilette"
+        },
+        {
+         "k": "Size",
+         "v": "100 ml, Rs 36 a millilitre"
+        },
+        {
+         "k": "Sold by",
+         "v": "Nykaa E retail, which states the stock is bought directly from Nautica"
+        },
+        {
+         "k": "Notes",
+         "v": "Not printed on the page read - the card does not fill this in from a seller listing"
+        }
+       ],
+       "proof": "Rs 3,600 on Nykaa against an MRP of Rs 4,500, read 31 Dec 2026, with 4.4 from 141,046 ratings and 744 reviews - the largest buyer record in this aisle by two orders of magnitude. Nykaa states the stock is 100 per cent authentic and purchased directly from Nautica, and its own authenticity certificate on the listing names Beauty Impex as Nautica Fragrances' authorised distributor. The page does not print the note pyramid, so the card does not carry one.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "141,046 ratings at 4.4, for Rs 3,600 - the crowd this aisle actually has",
+       "evidenceNote": "The cheap one that is genuinely good rather than merely cheap, and the only bottle here whose buyer record is large enough to mean something: 141,046 ratings at 4.4, against 1,880 for the Cool Water and none for the houses. It is a fresh woody daily scent at Rs 36 a millilitre, sold by a retailer that buys from the brand's authorised distributor. What it is not is a collector's bottle, and the card does not claim otherwise. No photograph: the listing's own product images are 594 x 792, below the shelf's 800 px floor, and Nautica's brand site exposes no image that can be fetched, so the card carries none rather than an upscaled one."
       }
      ]
     },
