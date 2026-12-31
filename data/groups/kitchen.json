@@ -448,6 +448,59 @@
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating is Flipkart's, 4.5 from 20,161. The review-pattern analysis of more than 1,700 verified buyers, the 40 to 45 cm cord, the capacity complaint, the lid and the intermittent-heating share are from appliancevault's review of this model. The SS304 inner body, double wall, 1,250 W, auto shut-off and two-year warranty are Havells' own.",
        "distinct": "304 stainless steel"
+      },
+      {
+       "brand": "InstaCuppa",
+       "name": "Electric Gooseneck Kettle, 1 litre, 1200 W",
+       "price": 6398,
+       "store": "Flipkart",
+       "rating": 4.8,
+       "ratings": 4,
+       "ratingsNote": "on Flipkart",
+       "countLabel": "reviews",
+       "url": "https://www.flipkart.com/instacuppa-electric-gooseneck-kettle-40-100c-temp-control-built-in-timer-auto-shut-off/p/itm2fa77a7e93156",
+       "image": "photos/p24/kettle-instacuppa-1.jpg",
+       "images": [
+        "photos/p24/kettle-instacuppa-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Capacity",
+         "v": "1 litre, with a 0.3 litre minimum"
+        },
+        {
+         "k": "Power",
+         "v": "1200 W at 230 V, a litre boiled in under five minutes"
+        },
+        {
+         "k": "Temperature",
+         "v": "40 to 100 C in 1 C steps, with a HOLD that keeps the set temperature"
+        },
+        {
+         "k": "Build",
+         "v": "304 stainless steel inside, matte black body, 360 degree base, 22 cm tall, 1.06 kg"
+        },
+        {
+         "k": "Extras",
+         "v": "A 10-minute brew timer on the base and a steel tea infuser in the box"
+        },
+        {
+         "k": "Safety",
+         "v": "Auto shut-off and boil-dry protection"
+        },
+        {
+         "k": "Warranty",
+         "v": "One year, starting from the purchase date"
+        },
+        {
+         "k": "Made in",
+         "v": "India"
+        }
+       ],
+       "proof": "Rs 6,398 on Flipkart, read 31 Dec 2026, in stock, with 4.8 from 4 reviews. InstaCuppa's own store lists the same kettle at Rs 6,499, also in stock. The 1 litre capacity with its 0.3 litre minimum, the 1200 W, the 40 to 100 C range in 1 C steps with HOLD, the 304 stainless interior, the brew timer, the tea infuser, the auto shut-off and the one-year warranty are InstaCuppa's printed specification.",
+       "checked": "2026-12-31",
+       "distinct": "Set the temperature in 1 C steps and hold it",
+       "evidenceNote": "The second kettle here, and a different job: the Havells boils water for tea and instant coffee, this one holds a chosen temperature and pours slowly, which is what pour-over coffee and green tea actually need. The rating is four reviews, a handful rather than a sample, so it sits in the disclosure and not on the card face. The maker prints the full specification including country of origin and the warranty term, and no independent test of this kettle is cited. Photograph is InstaCuppa's own 1600 px product shot, cropped and viewed."
       }
      ]
     },
