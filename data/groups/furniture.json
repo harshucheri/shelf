@@ -1098,7 +1098,50 @@
     {
      "slug": "stools",
      "name": "Stools",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Homer Solid Wood Bar Stool, Walnut Finish",
+       "price": 6887,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/homer-solid-wood-bar-stool-in-walnut-finish-7519220",
+       "image": "photos/p15/stool-urbanladder-homer.jpg",
+       "images": [
+        "photos/p15/stool-urbanladder-homer.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Solid wood, walnut finish"
+        },
+        {
+         "k": "Seat",
+         "v": "Upholstered pad"
+        },
+        {
+         "k": "Height",
+         "v": "1.00 m"
+        },
+        {
+         "k": "Size",
+         "v": "45.90 cm wide, 44.90 cm deep"
+        },
+        {
+         "k": "Weight",
+         "v": "13 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Rs 6,887 against a printed MRP of Rs 12,299 (44 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: solid wood in a walnut finish, an upholstered seat pad, 1.00 m tall, 45.90 cm by 44.90 cm, 13 kg, 36-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Solid wood bar height stool, 36-month warranty",
+       "evidenceNote": "The stool branch was empty. This is a solid wood bar stool at counter-to-bar height with a padded seat and a three-year warranty, where the marketplace stools are metal or MDF with a year or none. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     }
    ],
@@ -1205,13 +1248,83 @@
     {
      "slug": "coffee-and-side-tables-metal",
      "name": "Metal",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Dyson Rectangular Metal Coffee Table, Walnut Finish",
+       "price": 6999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/dyson-rectangular-metal-coffee-table-in-walnut-finish-7518970-9420707",
+       "image": "photos/p15/coffeetable-urbanladder-dyson.jpg",
+       "images": [
+        "photos/p15/coffeetable-urbanladder-dyson.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Metal, hairpin legs"
+        },
+        {
+         "k": "Size",
+         "v": "1.15 m long, 60 cm wide, 41 cm high"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Rs 6,999 against a printed MRP of Rs 16,199 (57 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: a metal frame on hairpin legs, 1.15 m by 60 cm by 41 cm, with a 36-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Metal hairpin frame, 36-month warranty",
+       "evidenceNote": "The metal coffee branch was empty. The other metal table in the store, the Midnight in copper, is sold by a third-party exporter with a zero-month warranty and 5 kg of frame, which is not the buyable good one; this one carries a three-year warranty and comes from the maker-designer. The page prints no buyer rating and no weight, so the card claims neither. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
      "slug": "nest-of-tables",
      "name": "Nest of tables",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Clapton Solid Wood Nested Table, set of 3, Danish Walnut",
+       "price": 8999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/clapton-nested-table-set-of-3-finish-danish-walnut-8340172",
+       "image": "photos/p15/nest-urbanladder-clapton.jpg",
+       "images": [
+        "photos/p15/nest-urbanladder-clapton.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Solid wood, Danish walnut finish"
+        },
+        {
+         "k": "Set",
+         "v": "Three tables that nest"
+        },
+        {
+         "k": "Largest",
+         "v": "37.40 cm wide, 33.90 cm deep, 31 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "14.35 kg for the set"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Rs 8,999, inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: solid wood in a Danish walnut finish, three tables that nest, the largest 37.40 cm by 33.90 cm by 31 cm, 14.35 kg for the set, free installation and a 36-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Three solid wood tables that nest, 36-month warranty",
+       "evidenceNote": "The nest-of-tables branch was empty. These are solid wood with a three-year warranty and free installation, where the marketplace nesting sets are engineered wood with a year or none. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     }
    ],
