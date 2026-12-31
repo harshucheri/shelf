@@ -5836,3 +5836,18 @@ Batch 3 was the last live refill batch: four sunscreens for a new branch, sunscr
 **The bound decides this one, not the photo exception.** The five per cent bound means a branch cannot be built out of photo-less cards: four photo-less cards in a new branch is 100 per cent. So sunscreen-dry-skin cannot go up at all until at least one of these products has a clean frame, and the Re'equil card cannot join a two-card branch at 50 per cent. That is the rule working as written; it is recorded here so the next pass does not re-hunt the same five galleries.
 
 **One evidence problem that is not about photographs:** the La Roche-Posay card's filter list comes from INCIDecoder, an aggregator, which is not one of the three evidence classes. Whatever happens about its photo, that card cannot stand as written: the filters need the maker's own printed list or a third-party label read, or the card drops the filter detail.
+
+## The sunscreen branch is up: one more pass over the pharmacy retailers found all four (31 Dec 2026)
+
+The entry above said no clean frame existed for any of the four sunscreens. That was wrong, and the way it was wrong is worth keeping: two galleries (Nykaa, then the maker's own set) are not a survey of a market where the retailer galleries are creative by default. A third pass over Apollo, Tata 1mg and the maker's India site found a usable frame for every card in the branch.
+
+- **Cetaphil Sun SPF 50+ Light Gel 50 ml.** Apollo Pharmacy's own pack shot, 1200 x 1200, white background, no burnt copy. Its second frame is the same creative as Nykaa's, so the plain one is the main image on that listing.
+- **Minimalist SPF 50, 50 g.** Apollo pack shot, 1200 x 1200, carton and tube, no burnt copy. SKU identity checked again on the same pass: both Apollo (Rs 359) and Tata 1mg (Rs 399, 4.1 from 240) list this 50 g SPF 50 tube today, so the card's name and size match what is being sold. The Light Fluid SPF 50 is a separate SKU in the same line, not a replacement for this one; the card is the 50 g tube and says so.
+- **Bioderma Photoderm Crème 40 ml.** The maker's own pack shot from bioderma-india.in, 800 x 800, white background, the plain tube. This is the best of the four because it is the maker's own asset rather than a retailer's, and 800 x 800 is exactly the floor, so no upscaling.
+- **La Roche-Posay Anthelios UVMune 400 50 ml.** The carton shot on the Tata 1mg listing, 900 x 900, white background, no burnt copy. Apollo's two frames are both creative; its second frame is a different product altogether (Brinton UV Doux), which is the failure mode to watch on that listing.
+
+**All four frames were cropped with crop-photos.py and looked at before they were used.** Source frames are 1200 x 1200, 1200 x 1200, 800 x 800 and 900 x 900; cropped files are 533 x 1199, 798 x 1162, 296 x 800 and 336 x 745, which is the same shape as the narrow tube frames already on the shelf (gel-voltaren-30g-1.jpg is 249 x 820).
+
+**The La Roche-Posay filter detail is gone, and the fragrance claim with it.** The card's eight-filter list came from an aggregator's transcription, which is not an evidence class here. The printed ingredient panel photographed on the 1mg listing was read on 31 Dec and does back two things: alcohol denatured as the second ingredient, and no parfum in the list. So the card keeps the alcohol, drops the filter list and the fragrance row, and says in its evidence note why. The Mexoryl 400 name stays only as what the carton prints, not as a filter count.
+
+**What the five per cent bound does to this branch now:** four cards, four photographs, zero photo-less, so the branch clears the bound without needing the exception at all.

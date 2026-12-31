@@ -1240,6 +1240,207 @@
      ]
     },
     {
+     "slug": "sunscreen-dry-skin",
+     "name": "Daily sunscreen for a dry face",
+     "desc": "A daily SPF for a dry face, judged on the filters, whether a test report exists, where the fragrance sits, and whether it is mineral, chemical or hybrid.",
+     "gate": "The printed filter list, the fragrance position, whether the SPF and PA figures rest on a published test report or only a claim, and a stated price per 100 ml.",
+     "note": "The shelf's existing branch is sunscreen-oily-skin. His face is dry, so this branch is written for dry skin; the same cards answer the oily version by the filter and fragrance facts.",
+     "picks": [
+      {
+       "brand": "Bioderma",
+       "name": "Photoderm Crème SPF 50+ PA++++, 40 ml",
+       "price": 1217,
+       "store": "Nykaa",
+       "rating": 4.3,
+       "ratings": 3136,
+       "url": "https://www.nykaa.com/bioderma-photoderm-max-cream-spf-50-uva-38/p/7024",
+       "image": "photos/p15/sunscreen-bioderma-photoderm-creme.jpg",
+       "images": [
+        "photos/p15/sunscreen-bioderma-photoderm-creme.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "40 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 3,043"
+        },
+        {
+         "k": "Type",
+         "v": "Chemical plus mineral: six filters"
+        },
+        {
+         "k": "Filters",
+         "v": "Diethylamino hydroxybenzoyl hexyl benzoate (Uvinul A Plus), homosalate, bis-ethylhexyloxyphenol methoxyphenyl triazine (Tinosorb S), ethylhexyl salicylate, ethylhexyl triazone (Uvinul T150), titanium dioxide"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None: the maker prints Unfragranced, and no parfum appears in the list"
+        },
+        {
+         "k": "Alcohol",
+         "v": "None in the list"
+        },
+        {
+         "k": "Test",
+         "v": "SPF 50+ and PA++++ are label claims; the maker prints no test report. Nykaa's listing carries an in-vivo claim and a UVA 38 figure that the maker's page does not print"
+        }
+       ],
+       "proof": "Rs 1,217 for the 40 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,399). 4.3 from 3,136 ratings and 493 reviews on that listing. INCI read in full from Bioderma's own product page, 35 ingredients, which prints Unfragranced and lists no parfum and no alcohol. The SPF and PA figures are the label's; no test report is published on the page, so the card says claim and not verified report.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-30",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "None",
+       "evidenceNote": "A fragrance-free, alcohol-free sunscreen cream for normal to dry skin, with six filters and eight-hour hydration claimed, in a 40 ml tube. It covers the whole UV range without the older filter set: Uvinul A Plus and Tinosorb S for UVA, Uvinul T150 and homosalate and octisalate for UVB, titanium dioxide as the mineral share. Ectoin, glycerin and the mannitol, xylitol and rhamnose sugars sit under the filters for a dry face, and there is no fragrance and no alcohol anywhere in the list. The La Roche-Posay fluid below has the widest UVA filter sold, Mexoryl 400, but carries denatured alcohol second and parfum last, which is the wrong shape for a dry face. This one costs less per millilitre and is the only carded sunscreen here with neither alcohol nor fragrance, which is why it is the pick for daily use on dry skin. Photograph: the maker's own pack shot from bioderma-india.in, 800 x 800, downloaded and cropped 31 Dec 2026."
+      },
+      {
+       "brand": "Minimalist",
+       "name": "SPF 50 PA++++ Sunscreen, 50 g",
+       "price": 379,
+       "store": "Nykaa",
+       "rating": 4.3,
+       "ratings": 176210,
+       "url": "https://www.nykaa.com/minimalist-multi-vitamin-spf-50-pa-sunscreen-for-complete-sun-protection/p/2812174",
+       "image": "photos/p15/sunscreen-minimalist-spf50.jpg",
+       "images": [
+        "photos/p15/sunscreen-minimalist-spf50.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "50 g tube"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "Rs 758"
+        },
+        {
+         "k": "Type",
+         "v": "Hybrid: three chemical filters plus titanium dioxide"
+        },
+        {
+         "k": "Filters",
+         "v": "Octocrylene, butyl methoxydibenzoylmethane (avobenzone), ethylhexyl triazone (Uvinul T150), titanium dioxide"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Niacinamide",
+         "v": "Fifth in the list"
+        },
+        {
+         "k": "Test",
+         "v": "Published report opened: ISO 24444:2019 in-vivo, Advanced Science Laboratories study MS22.SPF.A1015, mean SPF 56.6 on 15 subjects, 10 Apr 2023. The PA++++ is not covered by that report"
+        }
+       ],
+       "proof": "Rs 379 for the 50 g on Nykaa, read 30 Dec 2026 (MRP Rs 399). 4.3 from 176,210 ratings and 8,985 reviews on that listing. INCI read from beminimalist.co, 31 ingredients. The SPF report is on the brand's page and I opened it: Advanced Science Laboratories Inc., ISO 24444:2019 in-vivo, study MS22.SPF.A1015.UPPL.ISO24444.ST15.REP.REV, product Minimalist SPF 50 Sunscreen PA++++ batch 11830, mean SPF 56.6 on fifteen subjects, dated 10 April 2023. It measures SPF only, so the PA++++ remains the label's claim.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-30",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "None",
+       "evidenceNote": "A light hybrid sunscreen with niacinamide, panthenol and vitamins, fragrance-free, with its SPF test report published on the page. Octocrylene and avobenzone do the UVA work with Uvinul T150 and titanium dioxide for UVB, and niacinamide fifth plus panthenol and linoleic and linolenic acid mean it doubles as a light moisturiser on a dry face. It is the only sunscreen in this batch whose SPF figure is a measured number a reader can check, 56.6 against the 50 claimed. It costs a fifth of the Bioderma per millilitre and publishes more evidence for its SPF than any of the others. What it gives up is the filter set: octocrylene and avobenzone are the older pair, and there is no Tinosorb and no Mexoryl. Take it for the price and the published report; take the Bioderma for the cleaner filter list on dry skin. Photograph: the pack shot on the Apollo Pharmacy listing for this 50 g tube, 1200 x 1200, downloaded and cropped 31 Dec 2026."
+      },
+      {
+       "brand": "Cetaphil",
+       "name": "Sun SPF 50+ Light Gel, 50 ml",
+       "price": 1065,
+       "store": "Nykaa",
+       "rating": 4.2,
+       "ratings": 15394,
+       "url": "https://www.nykaa.com/cetaphil-sun-spf-50-gel/p/930182",
+       "image": "photos/p15/sunscreen-cetaphil-sun.jpg",
+       "images": [
+        "photos/p15/sunscreen-cetaphil-sun.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "50 ml tube"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 2,130"
+        },
+        {
+         "k": "Type",
+         "v": "Chemical plus mineral: five filters"
+        },
+        {
+         "k": "Filters",
+         "v": "Diethylamino hydroxybenzoyl hexyl benzoate (Uvinul A Plus), ethylhexyl methoxycinnamate (octinoxate), bis-ethylhexyloxyphenol methoxyphenyl triazine (Tinosorb S), ethylhexyl triazone (Uvinul T150), methylene bis-benzotriazolyl tetramethylbutylphenol (Tinosorb M)"
+        },
+        {
+         "k": "Fragrance",
+         "v": "None"
+        },
+        {
+         "k": "Alcohol",
+         "v": "Present, twelfth in the list"
+        },
+        {
+         "k": "Test",
+         "v": "SPF 50+ is the label's claim; no test report published"
+        }
+       ],
+       "proof": "Rs 1,065 for the 50 ml on Nykaa, read 30 Dec 2026 (MRP Rs 1,299). 4.2 from 15,394 ratings and 1,382 reviews on that listing. INCI read from Cetaphil's own product page, 25 ingredients, FIL.0751.V01, which prints fragrance free and paraben free.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-30",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "None",
+       "evidenceNote": "A light fragrance-free gel sunscreen with five filters including both Tinosorb filters, in a 50 ml tube. Tinosorb S and Tinosorb M together cover the long UVA that avobenzone misses, with Uvinul A Plus and Uvinul T150 for the rest, and panthenol and glycerin underneath. Fragrance-free throughout. It has the most complete modern filter set of the three cheaper options, and it loses to the Bioderma on the alcohol, which sits twelfth here, and to the Minimalist on evidence, since no report is published. Take it if a gel texture matters more than the alcohol. Photograph: the pack shot on the Apollo Pharmacy listing for this 50 ml tube, 1200 x 1200, downloaded and cropped 31 Dec 2026."
+      },
+      {
+       "brand": "La Roche-Posay",
+       "name": "Anthelios UVMune 400 Invisible Fluid SPF 50+, 50 ml",
+       "price": 1400,
+       "store": "Nykaa",
+       "rating": 4.4,
+       "ratings": 2274,
+       "url": "https://www.nykaa.com/la-roche-posay-anthelios-uvmune-400-invisible-fluid-spf-50-ultra-light-sunscreen/p/23326361",
+       "image": "photos/p15/sunscreen-lrp-uvmune-fluid.jpg",
+       "images": [
+        "photos/p15/sunscreen-lrp-uvmune-fluid.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Pack",
+         "v": "50 ml bottle"
+        },
+        {
+         "k": "Per 100 ml",
+         "v": "Rs 2,800"
+        },
+        {
+         "k": "Type",
+         "v": "Chemical"
+        },
+        {
+         "k": "Alcohol",
+         "v": "Denatured alcohol, second in the list"
+        },
+        {
+         "k": "Test",
+         "v": "SPF 50+ PA++++ is the label's claim; no report published on the page"
+        }
+       ],
+       "proof": "Rs 1,400 for the 50 ml on Nykaa, read 30 Dec 2026. 4.4 from 2,274 ratings and 503 reviews on that listing. The printed ingredient panel on the pack, read from the product photograph on the Tata 1mg listing on 31 Dec 2026, puts alcohol denatured second and lists no parfum. The maker's page prints the Mexoryl 400 story but not the ingredient list in text, and no SPF or PA test report is published, so the SPF 50+ and PA++++ figures stay label claims.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-30",
+       "ratingsNote": "on Nykaa",
+       "countLabel": "ratings",
+       "distinct": "None",
+       "evidenceNote": "A fluid sunscreen built around the maker's Mexoryl 400 filter, which the carton names, in a 50 ml bottle. What the card can back: the printed ingredient panel photographed on the pack lists alcohol denatured as the second ingredient, which is the wrong shape for a dry face as a daily base, and it lists no parfum. The fuller filter list this card used to carry came from an aggregator's transcription, which is not one of the shelf's three evidence classes, so the filter detail is dropped until the maker prints the list or the label read covers it. Read 31 Dec 2026. Photograph: the carton shot on the Tata 1mg listing for this 50 ml bottle, 900 x 900, downloaded and cropped 31 Dec 2026."
+      }
+     ]
+    },
+    {
      "slug": "oil-free-moisturiser",
      "name": "Oil-free moisturiser",
      "picks": [],
