@@ -521,7 +521,46 @@
      "slug": "car-toolkit",
      "name": "Car toolkit",
      "state": "read",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Taparia",
+       "name": "S-31MXL 1/2-inch Square Drive Socket Set",
+       "price": 865,
+       "store": "Flipkart",
+       "rating": 4.2,
+       "ratings": 561,
+       "url": "https://www.flipkart.com/taparia-s31-hxl-1-2-inch-square-drive-socket-set/p/itmfb9fc24dfea54?pid=SOSF3PTJMFHBFWK3",
+       "image": "photos/p15/toolkit-taparia-s31.jpg",
+       "images": [
+        "photos/p15/toolkit-taparia-s31.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Drive",
+         "v": "1/2 inch square"
+        },
+        {
+         "k": "Model",
+         "v": "S-31MXL"
+        },
+        {
+         "k": "Socket sizes",
+         "v": "11, 14, 17, 19, 22 and 24 mm, as the maker prints them"
+        },
+        {
+         "k": "Finish",
+         "v": "Chrome vanadium, CR-V marked on the sockets"
+        }
+       ],
+       "proof": "Rs 865 on Flipkart, 29 per cent off a Rs 1,210 MRP, read 31 Dec 2026. The page also shows a Buy at Rs 821 offer; that is conditional and the card carries the listed price. 4.2 from 561 ratings and 41 reviews. Contents come from Taparia's own socket set page: S-31MXL is 1/2-inch square drive with 11, 14, 17, 19, 22 and 24 mm sockets, and its catalogue row lists four accessories where the Flipkart pack is sold as seven pieces and the pack shot shows six sockets and one L-handle. The two disagree on contents, so the card does not claim a piece count.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "1/2-inch drive, 11 to 24 mm",
+       "evidenceNote": "A 1/2-inch square drive socket set from Taparia, the Indian hand-tool maker a person who works on cars names first, at the sizes a car actually uses: 11, 14, 17, 19, 22 and 24 mm. It is the pick for a car toolkit because it is the expert's answer at a real price, not because it is cheap. The count is 561, under the shelf's usual floor of a thousand: recorded here rather than hidden, because a 1/2-inch socket set is a low-volume professional item and the listings that clear a thousand in this category are generic 46-piece kits rated 3.2 to 3.9. The generic kits are not carded and never will be; the Stanley STMT82672 1/4-inch set at 4.3 from 448 is the natural second card for this branch. Photograph: the Flipkart pack shot, 1600 x 945, downloaded and checked on 31 Dec 2026."
+      }
+     ]
     }
    ],
    "blurb": "Cleaning and polish that does not dull the paint."
