@@ -5901,3 +5901,11 @@ Third of the four. The pick is not in question - the Osprey Farpoint 40 is what 
 - **Nykaa Fashion**, the importer's channel: Deuter Aviant Access Pro 65 SL at Rs 18,999, and the rendered page says out of stock with no add-to-bag control.
 
 **What would open it:** any of those four listings coming back into stock, or an Indian listing for the Farpoint 40 at another specialist. A price on a sold-out page is not a price, so none of these can be carded today. The branch carries that line rather than a card, which is the difference between a shelf and a wishlist.
+
+## Travel pack, second pass: Decathlon had it in stock, so the branch has a card (31 Dec 2026)
+
+The empty-branch note above was written when every route was sold out. Decathlon was the route not tried, and it answered: **Forclaz Travel Backpack 500 Organizer 40L, Rs 5,999 against an MRP of Rs 11,999 on decathlon.in, 4.8 from 3,154 reviews, in stock with delivery on 2 Jan and free store pickup**, read 31 Dec. Sold and fulfilled by Decathlon Sports India, which is the maker's own Indian store, the route that matters in this category.
+
+What the card carries and what it does not: volume 40 litres and the ten-year warranty are what Decathlon prints; its technical table does not appear in the page text, so there is no weight or dimension figure rather than a retailer's paraphrase. The crowd here is Decathlon's own review count, which is a buyer record even though it is not a marketplace.
+
+**The empty-branch note stays as history rather than as the branch's state.** For the record, at the same moment: Osprey Farpoint 40 was out of stock at both Indian specialists (Rs 17,900 and Rs 12,600), and Deuter's whole Aviant travel line was sold out on deuter.in, including the Rs 18,999 Aviant Access Pro 65 SL that also reads out of stock on Nykaa Fashion. Those names are still the ones an expert gives; they are simply not buyable today, and a price on a sold-out page is not a price.

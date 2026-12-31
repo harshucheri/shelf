@@ -1196,7 +1196,38 @@
      "slug": "travel-pack",
      "name": "Travel pack",
      "state": "read",
-     "picks": []
+     "picks": [
+      {
+       "brand": "Forclaz (Decathlon)",
+       "name": "Travel Backpack 500 Organizer 40L",
+       "price": 5999,
+       "store": "Decathlon",
+       "rating": 4.8,
+       "ratings": 3154,
+       "url": "https://www.decathlon.in/p/8735939/travel-backpack-500-oraganizer-40l-black",
+       "image": "photos/p15/pack-forclaz-travel500-40l.jpg",
+       "images": [
+        "photos/p15/pack-forclaz-travel500-40l.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Volume",
+         "v": "40 litres"
+        },
+        {
+         "k": "Warranty",
+         "v": "10 years, as the maker prints on the page"
+        }
+       ],
+       "proof": "Rs 5,999 on Decathlon India against an MRP of Rs 11,999, read 31 Dec 2026, sold and fulfilled by Decathlon Sports India with delivery on 2 Jan 2027 and free store pickup, so it is in stock today. 4.8 from 3,154 reviews, 2,682 of them five-star. Volume and the ten-year warranty are what the maker prints; Decathlon's technical table does not appear in the page text I could read, so the card carries no weight or dimension figure rather than a retailer's paraphrase.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on Decathlon",
+       "countLabel": "reviews",
+       "distinct": "40 litres, ten-year warranty",
+       "evidenceNote": "The travel pack that is actually buyable in India today: Forclaz is Decathlon's trekking line and this is its 40-litre travel pack, the size a carry-on trip needs. It is carded from the maker's own Indian store, which is the route that worked where Osprey's specialists and Deuter's Indian store were both sold out on 31 Dec. Unlike those, this listing carries a real crowd: 4.8 from 3,154 reviews on Decathlon's own site, which is a buyer record even though it is not a marketplace. Photograph: the maker's product shot at 2500 x 2500, cropped to 1674 x 1996 and checked on 31 Dec 2026."
+      }
+     ]
     }
    ]
   }
