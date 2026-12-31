@@ -526,7 +526,50 @@
     {
      "slug": "dining-tables-and-chairs-chairs",
      "name": "Chairs",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Julian Solid Wood Dining Chair, set of 2, Mahogany Finish",
+       "price": 8999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/julian-solid-wood-dining-chair-set-of-2-in-mahogany-finish-7519056",
+       "image": "photos/p15/diningchair-urbanladder-julian.jpg",
+       "images": [
+        "photos/p15/diningchair-urbanladder-julian.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Sheesham solid wood"
+        },
+        {
+         "k": "Back",
+         "v": "Slatted"
+        },
+        {
+         "k": "Size",
+         "v": "45 cm wide, 98 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "23.15 kg for the pair"
+        },
+        {
+         "k": "Assembly",
+         "v": "Pre-assembled"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Rs 8,999 for the pair against a printed MRP of Rs 16,499, inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: sheesham solid wood, slatted back, 45 cm wide by 98 cm high, 23.15 kg for the two, pre-assembled, and a 36-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Sheesham, slatted back, 36-month warranty",
+       "evidenceNote": "A dining chair branch with nothing on it, filled with the solid sheesham pair from the maker-designer that prints its wood and warrants it for three years. The marketplace alternative is unbranded engineered-wood sets at 4.0 to 4.2 with a year or none. The page prints no buyer rating, so the card carries none, and the width printed is the chair's own rather than a seat depth, so the card does not claim a seat depth. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     }
    ],
@@ -754,7 +797,62 @@
     {
      "slug": "office-chairs-gaming",
      "name": "Gaming",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Green Soul",
+       "name": "Monster Ultimate (S) Gaming Chair",
+       "price": 19990,
+       "store": "Green Soul",
+       "url": "https://www.greensoul.online/products/monster-ultimate-s-gaming-chair",
+       "image": "photos/p15/chair-greensoul-monster-ultimate-s.png",
+       "images": [
+        "photos/p15/chair-greensoul-monster-ultimate-s.png"
+       ],
+       "specs": [
+        {
+         "k": "Upholstery",
+         "v": "Spandex fabric with PU leather"
+        },
+        {
+         "k": "Foam",
+         "v": "Memory foam"
+        },
+        {
+         "k": "Frame and base",
+         "v": "Metal"
+        },
+        {
+         "k": "Armrests",
+         "v": "4D, adjustable"
+        },
+        {
+         "k": "Seat height",
+         "v": "48 cm to 56 cm"
+        },
+        {
+         "k": "Backrest",
+         "v": "88 cm tall, 51 cm across the shoulders"
+        },
+        {
+         "k": "Seat",
+         "v": "50 cm deep by 54 cm wide"
+        },
+        {
+         "k": "Height suitability",
+         "v": "5 ft 2 in to 5 ft 10 in, per the maker"
+        },
+        {
+         "k": "Warranty",
+         "v": "3 years"
+        }
+       ],
+       "proof": "Rs 19,990 against a printed MRP of Rs 35,533 (44 per cent off), inclusive of taxes, on Green Soul's own store, read 31 Dec 2026. The maker prints the whole build: spandex fabric with PU leather, memory foam, metal frame and base, 4D armrests, seat height 48 to 56 cm, an 88 cm backrest, a 50 by 54 cm seat, suitability for 5 ft 2 in to 5 ft 10 in, and a 3-year warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "4D armrests, memory foam and a metal frame with a 3-year warranty",
+       "evidenceNote": "A gaming chair from the Indian maker that prints a full specification and backs it for three years, which is the thing the marketplace crowd does not do: the gaming chairs on Flipkart are unbranded at 4.0 to 4.2 with a year at most. The printed height suitability is the useful fact most listings leave out. The maker's page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
@@ -951,7 +1049,54 @@
     {
      "slug": "shoe-racks",
      "name": "Shoe racks",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Neptune 2 Door Solid Wood Shoe Rack, Natural Finish",
+       "price": 19265,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/neptune-shoe-rack-9750417",
+       "image": "photos/p15/shoerack-urbanladder-neptune.jpg",
+       "images": [
+        "photos/p15/shoerack-urbanladder-neptune.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Sheesham solid wood"
+        },
+        {
+         "k": "Doors",
+         "v": "Two, louvred, swing"
+        },
+        {
+         "k": "Storage",
+         "v": "Closed storage, with two drawers below"
+        },
+        {
+         "k": "Size",
+         "v": "88 cm long, 45 cm deep, 90 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "43 kg"
+        },
+        {
+         "k": "Assembly",
+         "v": "Pre-assembled"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Rs 19,265 against a printed MRP of Rs 24,826 (22 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: sheesham solid wood, two louvred swing doors over closed storage with two drawers, 88 cm by 45 cm by 90 cm, 43 kg, pre-assembled, 12-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Sheesham with louvred doors, pre-assembled",
+       "evidenceNote": "The shoe-rack branch had nothing on it, and this is a solid sheesham cabinet rather than the flat-pack particleboard racks that dominate the marketplace: 43 kg of it, pre-assembled, with a 12-month warranty. Louvred doors matter in a shoe rack because they let the cupboard breathe. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
