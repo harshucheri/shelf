@@ -516,6 +516,12 @@
      "name": "Car air fresheners",
      "state": "read",
      "picks": []
+    },
+    {
+     "slug": "car-toolkit",
+     "name": "Car toolkit",
+     "state": "read",
+     "picks": []
     }
    ],
    "blurb": "Cleaning and polish that does not dull the paint."
