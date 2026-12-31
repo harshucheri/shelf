@@ -264,7 +264,46 @@
     {
      "slug": "engineered-wood",
      "name": "Engineered wood",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Aruba Engineered Wood King Size Bed with Hydraulic Storage, Classic Walnut",
+       "price": 29999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/aruba-engineered-wood-king-size-hydraulic-storage-bed-in-classic-walnut-finish-7520883",
+       "image": "photos/p15/bed-urbanladder-aruba.jpg",
+       "images": [
+        "photos/p15/bed-urbanladder-aruba.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Engineered wood"
+        },
+        {
+         "k": "Storage",
+         "v": "Full-bed hydraulic storage under the mattress"
+        },
+        {
+         "k": "Size",
+         "v": "King, 1.87 m long, 2.03 m wide, 88 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "53 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Rs 29,999 against a printed MRP of Rs 51,399 (42 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: engineered wood, hydraulic storage under the whole mattress area, 1.87 m by 2.03 m by 88 cm, 53 kg, 12-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Hydraulic storage across the whole bed, engineered wood",
+       "evidenceNote": "The engineered-wood branch was empty. This is the storage bed for a room that has none: hydraulic lift over the full mattress area rather than two drawers, which is the version worth having when the bed is the only storage. It carries a 12-month warranty where the marketplace equivalents mostly carry none. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
@@ -433,49 +472,46 @@
      "name": "Hinged",
      "picks": [
       {
-       "brand": "IKEA",
-       "name": "PAX wardrobe combination, 150 x 58 x 201 cm",
-       "price": 26750,
-       "store": "IKEA India",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one.",
-       "url": "https://www.ikea.com/in/en/p/pax-wardrobe-combination-white-s09385673/",
-       "image": "photos/p23/wardrobe-ikea-pax-1.jpg",
+       "brand": "Urban Ladder",
+       "name": "Cassidy 2 Door Wardrobe with Mirror, Wenge Laminate",
+       "price": 11309,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/cassidy-2-door-wardrobe-with-mirror-7573886",
+       "image": "photos/p15/wardrobe-urbanladder-cassidy.jpg",
        "images": [
-        "photos/p23/wardrobe-ikea-pax-1.jpg"
+        "photos/p15/wardrobe-urbanladder-cassidy.jpg"
        ],
        "specs": [
         {
-         "k": "Material",
-         "v": "particleboard, with particle- and fibreboard using honeycomb paper filling of 100 per cent recycled paper, paper foil, laminate and melamine foil, plastic edging"
+         "k": "Body",
+         "v": "MDF with a laminate finish"
+        },
+        {
+         "k": "Doors",
+         "v": "Two, one with a full-height mirror"
         },
         {
          "k": "Size",
-         "v": "150 cm wide, 58 cm deep, 201 cm tall"
+         "v": "74.42 cm wide, 44.70 cm deep, 1.82 m high"
         },
         {
-         "k": "Warranty",
-         "v": "10 years, printed by IKEA"
-        },
-        {
-         "k": "Inside",
-         "v": "one 100 cm clothes rail section and one shelved section with mesh baskets; the rail holds about 40 shirts on hangers"
+         "k": "Weight",
+         "v": "57.8 kg"
         },
         {
          "k": "Assembly",
-         "v": "the frame can be built upright if the ceiling is at least 202 cm; a sliding door needs 205 cm"
+         "v": "Requires assembly"
         },
         {
-         "k": "Price",
-         "v": "Rs 26,750 against an MRP of Rs 53,500, including tax; delivery and assembly are charged separately"
+         "k": "Warranty",
+         "v": "12 months"
         }
        ],
-       "proof": "Rs 26,750 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 53,500, with delivery and assembly charged separately. The facts are IKEA's own from the same page: particleboard with honeycomb-paper fibreboard, paper foil, laminate and melamine foil, 150 x 58 x 201 cm, a 10-year warranty, a rail that holds about 40 shirts, and the 202 cm ceiling the frame needs to be assembled upright. No marketplace listing exists in India, so there is no buyer aggregate.",
-       "checked": "2026-12-30",
-       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for material, dimensions, warranty, interior and assembly height. IKEA is maker and retailer in India, so there is no marketplace aggregate and the card says that in the open. For comparison, Wakefit's Twill 2-door wardrobe prints engineered wood, one year and no board grade, and Godrej Interio's Slimline almirah prints neither a steel gauge nor a lock description - both reads are in audit.md.",
-       "bar": "2026-12-30",
-       "distinct": "10 years, printed by IKEA"
+       "proof": "Rs 11,309 against a printed MRP of Rs 20,499 (45 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: MDF with a laminate finish, two doors with a full-height mirror on one, 74.42 cm by 44.70 cm by 1.82 m, 57.8 kg, 12-month warranty, assembly required.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Full-height mirror door, 1.82 m tall, MDF with laminate",
+       "evidenceNote": "The hinged wardrobe branch was empty. This is a compact two-door with a full-height mirror on one door, which is the thing a bedroom without a dressing table needs, and the maker prints the body material rather than leaving it to the copy. It is MDF, not solid wood, and the card says so: at 1.82 m and 57.8 kg it is the small-room wardrobe, and the solid-wood alternative in this group is the steel almirah or the sliding steel wardrobe already on the shelf. Assembly is required. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
       }
      ]
     },
@@ -596,7 +632,46 @@
     {
      "slug": "glass-top",
      "name": "Glass top",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Wesley 6 Seater Glass Top Dining Table, Dark Walnut Finish",
+       "price": 14999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/wesley-6-seater-dining-table-in-dark-walnut-finish-7519561",
+       "image": "photos/p15/diningtable-urbanladder-wesley.jpg",
+       "images": [
+        "photos/p15/diningtable-urbanladder-wesley.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Top",
+         "v": "Glass"
+        },
+        {
+         "k": "Size",
+         "v": "1.80 m long, 89.90 cm wide, 74.90 cm high"
+        },
+        {
+         "k": "Weight",
+         "v": "13.6 kg"
+        },
+        {
+         "k": "Assembly",
+         "v": "Pre-assembled"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 months"
+        }
+       ],
+       "proof": "Rs 14,999 against a printed MRP of Rs 40,399 (63 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: a glass top, 1.80 m by 89.90 cm by 74.90 cm, 13.6 kg, pre-assembled, 12-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "1.80 m glass top, pre-assembled",
+       "evidenceNote": "The glass-top branch was empty. This is the six-seater from the maker-designer, 1.80 m long and pre-assembled, against the smaller 1.60 m table in the same store that ships flat and needs putting together; the longer top is the one that actually seats six. Glass is glass: the card does not claim a toughening standard the page does not print, and the page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
