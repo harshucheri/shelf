@@ -785,16 +785,8 @@
          "v": "22 litres"
         },
         {
-         "k": "Fabric",
-         "v": "Not printed in the page text read"
-        },
-        {
          "k": "Zips",
          "v": "Maker not printed"
-        },
-        {
-         "k": "Size",
-         "v": "Not printed in the page text read"
         },
         {
          "k": "Warranty",
@@ -803,13 +795,17 @@
         {
          "k": "Returns",
          "v": "30 days"
+        },
+        {
+         "k": "Read",
+         "v": "Decathlon's page for this pack prints the capacity and the 10-year warranty; it printed no fabric, zip or size detail in the text this read could reach"
         }
        ],
        "proof": "Read on Decathlon India on 29 Dec 2026: Rs 4,999 against an MRP of Rs 9,999, 22 litres, 10-year warranty, 30-day returns, and 4.8 from 921 reviews on Decathlon's own listing. The specification block that would carry the fabric, the denier and the dimensions renders by script and did not appear in the page text, so those three facts are recorded as unread rather than absent.",
        "checked": "29 Dec 2026",
        "evidenceNote": "Maker's own Indian store listing, read 29 Dec 2026; specification block script-rendered and not readable.",
        "bar": "2026-12-30",
-       "distinct": "Not printed in the page text read"
+       "distinct": "22 litres, 10-year warranty"
       }
      ]
     },

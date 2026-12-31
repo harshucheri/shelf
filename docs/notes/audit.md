@@ -5682,3 +5682,13 @@ Main's call: no aggregator class. The three evidence classes exist because each 
 - **DJI Osmo Action 5 Pro, fixed.** The card priced DJI's own India store at Rs 35,990 with no count. Flipkart carries the same standard combo at 4.5 from 573 ratings for the same Rs 35,990 against an MRP of Rs 40,990, read today, so the card now carries both from the one listing that has both.
 - **The LG 43-inch TV has no crowd to take.** Flipkart's 43-inch LG 4K listings all read "Not deliverable" for this location and print no counts, and the specific model on the card, 43UA73506LA, does not appear in the results at all. The card stays on Reliance Digital with no count and its printed panel spec. No crowd-rated alternative exists for that model; the branch stays as it is.
 - **Sony's Alpha 7R VI and the watches** (Rolex, Grand Seiko, Apple Watch Ultra, Galaxy Watch8) are maker-store or house cards with no marketplace aggregate for the exact model. Recorded, not changed.
+
+## Travel and health, first pass (31 Dec 2026)
+
+**Five faces that carried a placeholder or an identical sentence.**
+
+- **Quechua MH500 Light 22 L**: the distinct read "Not printed in the page text read", which is a note to myself rather than a fact. Now "22 litres, 10-year warranty", both printed by Decathlon, and the specs no longer list three "not printed" rows as if they were specifications - the card says instead that Decathlon's page printed no fabric, zip or size detail this read could reach.
+- **Moov pain relief cream**: the distinct read "present, % not printed", which names nothing. Now "Turpentine oil 11% w/w, printed on the label" - the one ingredient whose percentage the label does print.
+- **The three Omron blood pressure monitors** all carried the same distinct, "Upper arm, automatic", so the shelf was showing three cards with one fact between them. Now: "HEM-7124 (IN), upper arm", "HEM-7120, upper arm" and "Bluetooth to the Omron app". That is honest but thin, and it exposes a bigger question: **three near-identical monitors in one branch is a redundancy the branch has not been audited for.** One of them should be the pick and the others should justify their place on a real difference - memory, cuff size, irregular-heartbeat detection - or come off. That needs each model read on Omron's own pages, which is the first item of the next health pass.
+
+**Blocked, not skipped:** the browser lease pool was full at the time of this pass - five open leases across all configs, one of them an unrelated task's - so no source read was possible and the Omron question could not be closed. Nothing was guessed; every change above comes from facts already recorded on the cards.
