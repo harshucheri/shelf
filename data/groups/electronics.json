@@ -747,6 +747,56 @@
        "countLabel": "ratings",
        "distinct": "42.5 hours with the case, LDAC, at Rs 5,999",
        "evidenceNote": "The cheap end of the branch, and the one to take on a flight: 42.5 hours with the case and 24.5 with noise cancelling on, plus 10 minutes of charge for 10 hours. It carries LDAC, which nothing else near its price does. The caveat is on the card because the evidence file records it: the recurring owner report is battery failure within a year, so this is the value pick rather than the built-to-last one, and the Sony and Samsung above it are the ones to buy if that matters. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
+      },
+      {
+       "brand": "Apple",
+       "name": "AirPods Pro (3rd generation)",
+       "price": 27900,
+       "store": "Apple India",
+       "rating": null,
+       "ratings": null,
+       "url": "https://www.apple.com/in/airpods-pro/",
+       "image": "photos/p15/earbuds-airpods-pro-3.jpg",
+       "images": [
+        "photos/p15/earbuds-airpods-pro-3.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Chip",
+         "v": "Apple H2, with a second-generation Ultra Wideband chip in the case"
+        },
+        {
+         "k": "Noise control",
+         "v": "Active Noise Cancellation, Adaptive Audio, Transparency and Conversation Awareness"
+        },
+        {
+         "k": "Battery",
+         "v": "Up to 8 hours of listening on one charge with noise cancelling on, 7.5 with Spatial Audio and head tracking"
+        },
+        {
+         "k": "Water and dust",
+         "v": "IP57 on the earbuds and the case"
+        },
+        {
+         "k": "Weight",
+         "v": "5.55 g an earbud, 43.99 g the case"
+        },
+        {
+         "k": "Sensors",
+         "v": "Skin-detect, motion and speech accelerometers, heart rate for workouts, dual beamforming microphones"
+        },
+        {
+         "k": "Case",
+         "v": "MagSafe charging case with USB-C"
+        }
+       ],
+       "proof": "Rs 27,900 on Apple's own Indian store, read 31 Dec 2026, with the specifications above from Apple's technical page read the same day. Apple prints no rating on its store, so this card carries none: the crowd record that exists in India is for the previous generation, 4.6 from 37,047 ratings on Flipkart, and it is named here as the earlier model's rather than presented as this one's.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "none - maker datasheet",
+       "countLabel": "no reviews",
+       "distinct": "IP57, H2, Adaptive Audio, eight hours with noise cancelling on",
+       "evidenceNote": "The earbud to buy if the phone is an iPhone, and the card says why rather than leaning on the name: Apple's own sheet prints IP57 on both the buds and the case, eight hours of listening with noise cancelling on, the H2 chip and the sensors, and the pairing and switching that only exist on iOS. The Sony and Samsung cards above are the better noise cancellers on measured evidence and the ones to buy on Android. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
       }
      ]
     },
