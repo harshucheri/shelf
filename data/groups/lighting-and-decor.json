@@ -187,40 +187,38 @@
      "name": "Study lamps",
      "picks": [
       {
+       "brand": "Xiaomi",
+       "name": "Mi Smart Desk Lamp 1S",
+       "price": 2999,
+       "store": "Flipkart",
+       "rating": 4.5,
+       "ratings": 345,
+       "url": "https://www.flipkart.com/mi-smart-desk-lamp-1s-2-bulbs-works-alexa-ga-table/p/itma8cdd4387c9ea",
+       "image": "photos/p15/lamp-mi-desk-1s.jpg",
        "images": [
-        "photos/p2/study-lamp-wipro-aries-1.jpg"
+        "photos/p15/lamp-mi-desk-1s.jpg"
        ],
        "specs": [
         {
-         "k": "Light source",
-         "v": "6 W LED, glare-free head"
+         "k": "Model",
+         "v": "Mi Smart Desk Lamp 1S"
         },
         {
-         "k": "Battery",
-         "v": "1,200 mAh, up to 5 hours claimed"
+         "k": "Control",
+         "v": "Phone app, Alexa and Google Assistant, per the maker"
         },
         {
-         "k": "Size",
-         "v": "36.3 cm tall, 11 cm base"
-        },
-        {
-         "k": "Dimming",
-         "v": "Three steps, touch control"
+         "k": "Form",
+         "v": "LED bar on a single-arm stand with a round base"
         }
        ],
-       "brand": "Wipro",
-       "name": "Aries 6W Rechargeable LED Table Lamp",
-       "price": 860,
-       "store": "Flipkart",
-       "url": "https://www.flipkart.com/wipro-aries-6w-rechargeable-led-3-grade-dimming-touch-control-upto-5-hrs-backup-table-lamp/p/itm16df7f5cdfc4f?pid=TLPGN5MHNEBYWYCN",
-       "rating": 4.3,
-       "ratings": 5684,
-       "ratingsNote": "sold by SuperComNet, with brightness rated 4.4 by those buyers",
-       "proof": "Flipkart, read on 29 Dec: Rs 860 against an MRP of Rs 1,399, sold by SuperComNet, 4.3 from 5,683 ratings with brightness rated 4.4 by the same buyers. Wipro prints 6 W of LED, a 1,200 mAh battery, up to five hours of backup, three dimming steps, a glare-free head, touch control, ABS body and a 36.3 cm height. Neither Wipro nor the listing prints a lumen output or a CRI for this lamp, so the card states none. Read 28 Dec 2026.",
+       "proof": "Rs 2,999 on Flipkart, read 31 Dec 2026, with a Buy at Rs 2,849 offer named as conditional. 4.5 from 345 ratings. The card does not carry a colour-temperature range, a CRI figure or a flicker claim: Xiaomi prints those on its own product page and they were not read on this pass, and a light-quality claim is the one thing this branch must not assert without the maker's own print.",
        "checked": "2026-12-31",
-       "evidenceNote": "Two sources, both read on 29 Dec. Flipkart's listing carries the price, Rs 860 against an MRP of Rs 1,399, the seller SuperComNet, 4.3 from 5,683 ratings, the sub-ratings (adjustability 4.4, brightness 4.4, design 4.4, build quality 4.2, energy efficiency 4.2), a six-month warranty and seven-day replacement; the specification tab prints 6 W, LED, rechargeable, 1,200 mAh, up to five hours, three-step dimming, glare-free, ABS, 36.3 cm tall and 11 cm wide. The reviews underneath it are the independent half and they include the negative the card repeats: several buyers put the real backup at about two and a half hours against the five claimed, and one calls the plastic light. No lumen figure and no CRI exist for this lamp in either source, which is the reason the card carries the buyers' brightness rating instead of a measured output. The photograph is Flipkart's transparent product image of the retail box and the lamp together, composited on white, so it is the pack that arrives rather than a promotional render. On the gate: this branch asks for the stated wattage and the colour temperatures rather than a lumen figure, because no maker checked prints lumens or CRI for a desk lamp - Philips' EyeComfort desk lamp prints 5 W and nothing else, Havells' portable lamps print wattage and CRI 80 with no lumens, Wipro's own page prints no output figure, and Flipkart's specification field for the whole study-lamp shelf is power requirement, not luminous flux. Where a maker does print lumens, the card carries it as the maker's claim.",
-       "image": "photos/p2/study-lamp-wipro-aries-1.jpg",
-       "distinct": "6 W LED, glare-free head"
+       "bar": "2026-12-31",
+       "ratingsNote": "on Flipkart",
+       "countLabel": "ratings",
+       "distinct": "App and voice control, LED bar",
+       "evidenceNote": "This card replaces the Wipro Aries 6W that was here. The Wipro was the most popular lamp on the shelf, 4.3 from 5,684 ratings at Rs 860, and it was carded because a ratings count said so - which is the wrong reason. The names for a study lamp are BenQ's WiT and Xiaomi's Mi desk lamp, judged on light quality and flicker rather than wattage; BenQ's Indian store is a JavaScript storefront that lists the ScreenBar line but would not give a rupee price or shipping terms in this pass, so the Xiaomi is the good lamp that is buyable today at Rs 2,999. It is carded although it costs three times the Wipro, because price is not the criterion. What is still missing from this branch: the maker's CRI and flicker figures, which the next pass should read off Xiaomi's own page and add to the card. Photograph: the product shot on the listing the price comes from, 1144 x 1600, checked on 31 Dec 2026."
       }
      ]
     },

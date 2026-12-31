@@ -5945,3 +5945,11 @@ He opened the study lamps branch, saw the Wipro Aries 6W at Rs 860, and asked wh
 **What that means for study lamps specifically:** BenQ (WiT, and the ScreenBar line for monitor light bars) and Xiaomi's Mi LED desk lamp are the names, with Philips and Wipro only where they genuinely compete on light quality and flicker. First check on 31 Dec: BenQ desk lamps are not on Flipkart at all (the brand's Flipkart presence is monitors), and BenQ's own Indian store is a JavaScript storefront whose products and prices need a browser session. The Mi Smart Desk Lamp 1S is on Flipkart. So the redo starts with those two routes.
 
 **And it is a review pass backwards over all 317 cards, not just new ones.** The groups where the popular thing and the good thing diverge most are lighting, electronics, kitchen and large appliances; those come first. A card that is the crowd favourite rather than the best gets replaced, and the replacement's note says what was wrong with the popular one rather than quietly swapping it.
+
+## Study lamps: the Wipro comes off and the Xiaomi goes on (31 Dec 2026)
+
+The Wipro Aries 6W was carded at Rs 860 on 4.3 from 5,684 ratings, and it was carded for the wrong reason: a ratings count is evidence that a thing is bought, not that it is good, and he caught it by asking whether there is no better lamp.
+
+**Replaced with the Xiaomi Mi Smart Desk Lamp 1S, Rs 2,999 on Flipkart (4.5 from 345), carded although it costs three times as much, because price is not the criterion.** BenQ's WiT is the name a lighting person gives first; BenQ's Indian store lists the ScreenBar line but would not give a rupee price or shipping terms in this pass, so it is not yet a route. What the card does not claim: colour temperature, CRI or flicker, because those come from Xiaomi's own page and were not read today - and a light-quality claim is exactly what this branch must not assert without the maker's print. Next pass reads them off and adds them.
+
+The Wipro card is off the shelf rather than beside the Xiaomi, because two cards a buyer cannot tell apart by a fact is the thing the shelf rules forbid, and the Wipro's only claim was its count.
