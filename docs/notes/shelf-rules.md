@@ -692,3 +692,12 @@ A marketplace gallery where every frame carries headline text burnt into the ima
 - **Record it as the reason**, by this name, in the card's photo note and in this file. A card that quietly never got a photo is indistinguishable from a card nobody looked at.
 - **The route out** is a maker's own press or product image, which is usually clean, or a photograph of the pack.
 - **A card that stays photo-less past its named deadline comes off the shelf.** A card with no image on a shelf built to be looked at is an unfinished card.
+
+## The photo floor has one named exception (31 Dec 2026)
+
+A card may ship without an image **when the maker's own asset is below the 800 px floor and no compliant alternative exists.** Upscaling stays banned: an upscaled photograph misrepresents the resolution of the evidence, and that is not negotiable.
+
+- **The card says so, in the evidence note, in the same terms as a fact the maker does not print:** "The maker's own product photography is 1080 x 781, below the shelf's floor; the card carries no image rather than an upscaled one."
+- **It is not a placeholder and not a hole.** A sentence that names the pixel count, the floor and the choice is information; a blank image slot is not.
+- **The exception does not cover a sourcing problem.** A text-burnt marketplace gallery, or a maker image nobody has found yet, keeps its deadline and comes off if no image arrives: those are sourcing failures with a route out. This exception covers the case where the maker photographs the product at a size that will never clear the floor.
+- **The recommendation is worth more than the picture.** A card that is right on price, standard and materials, with the SKU confirmed at the maker, is useful without a photograph; a photograph would make it nicer, not truer.

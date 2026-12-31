@@ -5772,3 +5772,11 @@ Main's call was to use the browser rather than treat a blocked image host as a r
 That changes the deadline question rather than answering it: the HyFlex card has no compliant photo route from the maker at all. It comes off at the next sweep unless a larger Ansell asset turns up, and if it comes off the branch is left with nothing, because it is the only card in it.
 
 **Recorded so the next pass does not repeat the work:** the browser route works on ansell.com and the image is real; the block is pixel count, not access. The four sizes tried - 1080 wide with the resize parameters, and the same asset with the parameters stripped - all resolve to 1080 x 781.
+
+## Main's ruling on the HyFlex photo: keep the card, amend the rule (31 Dec 2026)
+
+The card stays, with no image. Main's reasoning, recorded because it is the rule now: a card whose maker photographs the product at 1080 x 781 has no compliant photo route and never will, and upscaling it would misrepresent the evidence. But dropping the card leaves the shelf with no work gloves at all, and the recommendation is worth more than the picture - Rs 480 against an Rs 799 MRP, 4131A, latex free, silicone free, Oeko-Tex, the SKU confirmed on Ansell's own page.
+
+So the floor has one named exception, written into shelf-rules.md: a card may ship without an image when the maker's own asset is below the floor and no compliant alternative exists, and the card says so in its evidence note in the same terms as a fact the maker does not print. Plum and Pilgrim keep their deadline, because a text-burnt gallery is a sourcing problem with a route out, and the two cases should not share a rule.
+
+The HyFlex card's evidence note now ends: "The maker's own product photography is 1080 x 781, below the shelf's floor; the card carries no image rather than an upscaled one."
