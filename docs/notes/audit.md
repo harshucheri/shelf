@@ -5812,3 +5812,13 @@ Two open items from the electronics pass, both closed.
 
 - **MacBook Air 13in M5.** The card carried no rating because the Flipkart page had none when it was first read on 30 Dec. Read again on 31 Dec, the same listing carries **4.7 from 3,134 ratings**, so the card carries it now. Price unchanged at Rs 1,36,990 against a list price of Rs 1,49,900. The "no buyer aggregate yet" note is off the card because it is no longer true.
 - **Pixel 9, 256 GB.** Still buyable at Rs 79,999 with 4.6 from 18,564 ratings, read 31 Dec, so the card stands. The empty specification list has a cause worth recording: **Google's own spec page for this phone no longer resolves.** store.google.com/in/product/pixel_9/specs returns an empty page and the product URL redirects to the phones category, read 31 Dec. That is why the camera and battery claims were pulled and why they are not coming back: there is no maker page left to print them. The card says so in its evidence note and keeps the one thing Google still prints, the seven years of OS, Pixel Drops and security updates, which also appears on its current India phones page.
+
+## The three pages that threw E002 opened, and one price was wrong (31 Dec 2026)
+
+The Pampers Complete, LuvLap bottle and Bosch GLM 400 listings had each errored twice in the earlier pass and were carrying prices read on 28 and 29 Dec. All three opened on 31 Dec. Read off the rendered buy box, with the card's own variant pinned:
+
+- **Pampers Complete Skin Comfort pant diapers, New Born, 86 pieces.** Rs 779, struck through from Rs 1,159, 33 per cent off, Rs 9 a piece, 4.4 from 1,15,230. Price unchanged, count moved by 15.
+- **LuvLap Natural Flow wide-neck glass bottle, 150 ml.** Rs 265, 4.4 from 5,796, with the 150 ml capacity selected; the listing also offers a 250 ml. Price unchanged, count moved by 16.
+- **Bosch GLM 400 laser distance meter.** The card carried **Rs 5,600**, which was neither of the two numbers the page shows. It now carries **Rs 5,889**, 36 per cent off a struck-through Rs 9,200, 4.3 from 1,337. The page also shows a Wow Deal banner reading "Buy at Rs 5,594".
+
+**The judgment call, recorded so the next pass is consistent:** where a page shows a listed price and a Wow Deal price beside it, the card carries the listed price and the proof names the deal. A deal price is what a buyer pays only if the offer applies to them, and the card should not quote the best case as the price. If the convention should be the other way, it needs to be one rule across the shelf rather than a call per card.
