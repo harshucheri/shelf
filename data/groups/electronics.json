@@ -1329,7 +1329,15 @@
         },
         {
          "k": "Interface",
-         "v": "USB 3.0"
+         "v": "USB 3.0, also works on USB 2.0"
+        },
+        {
+         "k": "Model",
+         "v": "WDBHW0030BBK / WDBHDW0030BBK-EESN"
+        },
+        {
+         "k": "Warranty",
+         "v": "2 years limited worldwide, carry-in"
         }
        ],
        "brand": "WD",
@@ -1340,9 +1348,10 @@
        "ratings": 838,
        "url": "https://www.flipkart.com/wd-elements-1-5-tb-external-hard-disk-drive-hdd-5-gb-s-usb-3-0-cable-compatible-windows-wired/p/itmfcyh2wheuvhbk?pid=ACCFJ6Z9VB23XVYA",
        "image": "photos/p5/hdd-wd-elements-1.jpg",
-       "checked": "2026-12-29",
-       "proof": "The listing's own title reads WD Elements 3 TB External Hard Disk Drive, model STKM3000400-class portable drive in the Elements line, USB 3.0. Compared at Flipkart on the listing that carries the price: 4.4 from 838 ratings at Rs 8,667 - a real sample for this category, and the capacity and price are what decide the branch. The Seagate Expansion 2 TB is Rs 11,999, 4.4 from 11,900. The rating and count on this card are Flipkart's, read on 29 December 2026.",
-       "distinct": "3 TB, USB 3.0"
+       "checked": "2026-12-31",
+       "proof": "Rs 8,667 on Flipkart, read 31 Dec 2026, with a Rs 8,233 member price and a Rs 8,035 card price under it, sold by HydtelRETAILSsales. The listing reads WD Elements 3 TB External Hard Disk Drive, model WDBHW0030BBK / WDBHDW0030BBK-EESN, 3 TB, portable, USB 3.0, 2-year limited worldwide carry-in warranty, 4.4 from 838 ratings.",
+       "distinct": "3 TB, USB 3.0",
+       "evidenceNote": "Corrected 31 Dec 2026: the card had been carrying a Seagate model number for a Western Digital drive. The listing's own model field now reads WDBHW0030BBK / WDBHDW0030BBK-EESN and the page title reads 3 TB, which settles the capacity the URL slug leaves ambiguous. The rating is Flipkart's, 4.4 from 838, read the same day. A spinning portable drive is the answer here; the portable SSD branch is still empty and is not covered by this card."
       }
      ],
      "alt": {

@@ -470,22 +470,30 @@
         },
         {
          "k": "Modes",
-         "v": "6, plus rotisserie"
+         "v": "Motorised rotisserie plus five named heating modes: top, bottom, top and bottom, top convection, top and bottom convection. AGARO's own blog counts six"
+        },
+        {
+         "k": "Heat range",
+         "v": "90 to 230 C with a 60-minute timer, auto shut-off and a ready bell"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year, manufacturer"
         }
        ],
        "brand": "AGARO",
-       "name": "Marvel 30 L OTG 33393",
+       "name": "Grand 30 L OTG 33393",
        "price": 4999,
        "store": "Flipkart",
        "rating": 4.3,
-       "ratings": 1548,
+       "ratings": 1547,
        "url": "https://www.flipkart.com/agaro-30-litre-motorised-rotisserie-oven-toaster-grill-otg-33393-black/p/itm42ef525cce410?pid=OTNFZZ6KYBMRFHQC",
        "image": "photos/p2/otg-agaro-1.jpg",
-       "proof": "Rs 4,999 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because Flipkart answers 429 to every fetch. 30-litre cavity, 1500 W, six heating modes, motorised rotisserie rod, adjustable thermostat with auto shut-off and a ready bell",
-       "checked": "2026-12-28",
+       "proof": "Rs 4,999 on Flipkart, read 31 Dec 2026, against a printed MRP of Rs 6,499, with a Rs 4,749 card offer on top, sold by OmniTechRetail and delivering by Sunday 3 Jan. The listing's own spec sheet gives the 30-litre cavity, 1,500 W, 90 to 230 C, a 60-minute timer, the rotisserie and the five named heating modes; AGARO's own blog for this model counts six. The model is 33393, called Grand OTG-30 L on the sheet, made by Universal Corporation in Kolkata.",
+       "checked": "2026-12-31",
        "ratingsNote": "on Flipkart",
-       "evidenceNote": "The rating is Flipkart's, 4.3 from 1,548, on the listing that names the 30 L Marvel 33393. The 30 litres, 1,500 W, six modes and the rotisserie are AGARO's own. There is no independent test of this model that I could find, and the bestappliance OTG index scores AGARO's Regency rather than this Marvel, so no score has been transferred.",
-       "distinct": "6, plus rotisserie"
+       "evidenceNote": "The rating is Flipkart's, 4.3 from 1,547, on the listing that names the 30 L 33393. The capacity, power, temperature range, timer and the five named modes are the listing's spec sheet; AGARO's own blog page for the Grand OTG 30 L says six heating modes, so the card gives the named five and says the maker counts six. There is no independent test of this model, and the maker's own store does not list a 30-litre OTG today, so the price rests on the one retailer that carries it.",
+       "distinct": "Rotisserie plus five named heating modes"
       }
      ]
     }
