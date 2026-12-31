@@ -143,37 +143,46 @@
      "name": "Table lamps",
      "picks": [
       {
+       "brand": "IKEA",
+       "name": "STORSEGEL table lamp, ash and white",
+       "price": 1490,
+       "store": "IKEA India",
+       "rating": 4.8,
+       "ratings": 611,
+       "url": "https://www.ikea.com/in/en/p/storsegel-table-lamp-ash-white-80573580/",
+       "image": "photos/p15/tablelamp-ikea-storsegel.jpg",
        "images": [
-        "photos/p2/table-lamp-havells-moderna-1.jpg"
+        "photos/p15/tablelamp-ikea-storsegel.jpg"
        ],
        "specs": [
         {
-         "k": "Light source",
-         "v": "6 W integrated LED, CCT tunable"
+         "k": "Legs",
+         "v": "Solid ash"
         },
         {
-         "k": "Battery",
-         "v": "2,200 mAh, up to 5 hours at full brightness"
+         "k": "Shade",
+         "v": "100% polyester, at least 70% recycled"
         },
         {
-         "k": "Size",
-         "v": "302 mm tall, 176 x 134 mm base"
+         "k": "Diffuser",
+         "v": "Polystyrene"
         },
         {
-         "k": "Dimming",
-         "v": "Three steps, per Havells' description"
+         "k": "Holder",
+         "v": "Polycarbonate, at least 50% recycled"
+        },
+        {
+         "k": "Bulb",
+         "v": "E14, sold separately"
         }
        ],
-       "brand": "Havells",
-       "name": "LTS Moderna Plus 3 IN 1 Rechargeable Table Lamp, 6 W",
-       "price": 1110,
-       "store": "Havells",
-       "url": "https://havells.com/lighting/portable-lighting/lts-moderna-plus-3-in-1-lhexbzpncn1r006.html",
-       "proof": "Havells' own site: Rs 1,110 against an MRP of Rs 1,999, in stock. Havells prints 6 W of integrated LED, a tunable colour temperature, three dimming steps, a 2,200 mAh Li-ion battery with up to five hours at full brightness, CRI 80 or better, an integrated torch sensor, USB-C charging, 302 mm tall on a 176 x 134 mm base, and a six-month warranty. It prints no lumen output, and its own page carries no customer review, so this card carries neither. Read 28 Dec 2026. Re-opened on Havells' own store on 29 Dec 2026: still Rs 53 against an MRP of Rs 85, in stock.",
-       "checked": "2026-12-29",
-       "evidenceNote": "All of it is Havells' own, read on havells.com: Rs 1,110 special price against an MRP of Rs 1,999, in stock, 6 W LED, CCT tunable, CRI 80 or better, 2,200 mAh Li-ion, up to five hours at full brightness, a torch sensor, micro-USB charging, 302 mm x 176 mm x 134 mm, six-month warranty, made by Havells India. Havells' page does not agree with itself and the card puts that in front of the buyer rather than resolving it: the key features promise a 2,000 mAh battery and three-step dimming, the specification table prints 2,200 mAh and \"Non Dimmable\". The battery figure on the card is the specification table's, because a capacity belongs in a specification field and feature copy is where it gets rounded; the dimming claim is stated with the conflict beside it, because a card that asserts dimming and is wrong costs the reader a return. Havells prints no lumens for this lamp, and its page has no customer review, so there is neither a lumen figure nor a rating to carry. There is no independent test. The photograph is Havells' own product image on white, the lamp with its base and the wordmark on it. On the gate: this branch asks for the bulb base or the integrated wattage rather than a lumen figure because table lamps in this market do not print one - checked on Philips' own table and desk lamp range, Havells' portable lighting pages and Wipro's table lamp range, and none of them states lumens for a table lamp. The lumen requirement stays on the fixed ceiling lights, which do print it.",
-       "image": "photos/p2/table-lamp-havells-moderna-1.jpg",
-       "distinct": "6 W integrated LED, CCT tunable"
+       "proof": "Rs 1,490 including all taxes on IKEA India's own page, read 31 Dec 2026, 4.8 from 611 reviews. The page prints the build: legs in solid ash, a shade of 100 per cent polyester of which at least 70 per cent is recycled, a polystyrene diffuser and a polycarbonate holder, with the bulb sold separately.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "ratingsNote": "on IKEA India",
+       "countLabel": "reviews",
+       "distinct": "Solid ash tripod, 4.8 from 611 reviews",
+       "evidenceNote": "The table-lamp branch was empty. Solid ash legs rather than the plated tube most table lamps use, and the maker prints every material down to the diffuser. 4.8 from 611 reviews is a strong record for a small lamp. The bulb is sold separately and the card says so. Photograph: the maker's own product shot, 1100 x 1100, checked 31 Dec 2026."
       }
      ]
     },
@@ -323,7 +332,39 @@
     {
      "slug": "wall-mirrors",
      "name": "Wall mirrors",
-     "state": "read"
+     "state": "read",
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Venus Solid Wood Wall Mirror Frame, Mango Walnut",
+       "price": 4999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/venus-solid-wood-wall-mirror-frame-in-mango-walnut-finish-8340157",
+       "image": "photos/p15/mirror-urbanladder-venus.jpg",
+       "images": [
+        "photos/p15/mirror-urbanladder-venus.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Solid wood, mango walnut finish"
+        },
+        {
+         "k": "Size",
+         "v": "80 cm wide, 1.00 m high, 2.5 cm deep"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        }
+       ],
+       "proof": "Rs 4,999 against a printed MRP of Rs 8,499 (41 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: a solid wood frame in a mango walnut finish, 80 cm wide by 1.00 m high by 2.5 cm deep, with a 36-month warranty.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Solid wood frame, 80 x 100 cm, 36-month warranty",
+       "evidenceNote": "The wall-mirror branch was empty. Solid wood rather than engineered wood matters in a mirror because the frame carries the weight of the glass on a wall, and this one carries a three-year warranty. The other mirror in the store, the Viktor, is engineered wood with no warranty at all. The page prints no buyer rating and its weight figure reads 0.01 kg, which is plainly a data error, so the card claims neither. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ]
     },
     {
      "slug": "full-length",
