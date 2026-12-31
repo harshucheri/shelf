@@ -5730,3 +5730,12 @@ The same phrase still appears in proofs and evidence notes where it belongs, bec
 The card's name said the queen was 72 x 60 inches and its size row said 75 x 60. SleepyCat's own selector lists queen options at both 72 and 75 inch lengths, so the page does not settle which one this card prices, and a buyer reading two different numbers on one card would rightly stop trusting both.
 
 The card now reads "Hybrid Latex Mattress, queen, 6 inch". The printed size row stays as it was read - 6 inch, queen 75 x 60 inch - and the evidence note says why the name no longer carries dimensions. A card that cannot say one number says none rather than two.
+
+## Two branches where two cards could not be told apart (31 Dec 2026)
+
+Applying main's branch rule across the whole shelf - if two cards cannot be told apart by a fact a buyer would act on, one is not earning its place - turned up exactly two pairs with an identical distinguishing fact:
+
+- **Instant coffee.** Toffee Coffee Roasters and Rage Coffee both read "freeze-dried instant, 100% arabica". Now: Toffee's reads "Colombia and Brazil, one 100 g jar of each" and Rage's "Flavoured: orange, freeze-dried instant". A buyer is choosing between origins and a flavour, which is a real choice.
+- **Wonderchef's two PFAS-free pans.** Both read "ceramic, printed free from PFAS, PFOA, PTFE, lead and cadmium" - the same sentence for a 20 cm and a 24 cm pan. Now: "20 cm ceramic, PFAS-free coating" and "24 cm ceramic, PFAS-free coating". Both share the coating because the branch is about the coating; the size is what separates them.
+
+Everything else on the shelf has at least one distinct fact per card, which is the first time that has been true.
