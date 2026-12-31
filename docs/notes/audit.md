@@ -5859,3 +5859,13 @@ The branch went up with the Bioderma card carrying six filters, no fragrance and
 So the three claims are off the card, on the same rule that took the La Roche-Posay filter list off: a claim needs a maker's printed list or a label read, and neither is in hand for this SKU today. What the card keeps is the maker's own naming, the 40 ml pack size, the price and the buyer record. Photoderm Crème does list alcohol denat in some formulations, which is exactly why the line cannot stand on a 30 Dec read nobody can reproduce.
 
 Minimalist was checked the other way and passed: the 50 g SPF 50 tube the card names is sold today at Rs 359 on Apollo and Rs 399 on Tata 1mg (4.1 from 240), so the SKU exists and the card records both prices.
+
+## Car air fresheners: the branch is empty because the pick is not sold here (31 Dec 2026)
+
+First of the four branches Harsh asked for by name. Read across Flipkart and the makers' own pages on 31 Dec.
+
+**What the category actually names.** Among people who care about car scent, the answer is Air Spencer CS-X3 Squash (Eikosha) first, California Scents second. Both are imports here. Air Spencer's Indian route is Amazon.in, which this environment cannot reach at all today, plus import resellers (cart2india, ubuy) that carry no buyer record; California Scents is the same shape. Neither has an Indian marketplace listing with a rating crowd I can read, so neither can be carded.
+
+**What is sold here, and why it is not the card.** Godrej Aer Twist Petal Crush Pink, Rs 371 against a Rs 399 MRP on Flipkart, 4.1 from 19,814 ratings and 1,767 reviews, is the only car air freshener in this market with a real crowd. Godrej prints the useful facts on its own product page: a dashboard gel bar, spill-proof, a twist control for on and off and intensity, gel that it says keeps the car fragrant for up to 60 days, six fragrances in the line. That is enough to card it. It is not carded because it is the petrol-pump default rather than the pick: carding it would put a mass-market bar on the shelf as the best car air freshener, which is the one thing the shelf does not do. Areon, the enthusiast-adjacent Bulgarian brand, is on Flipkart with 88 to 172 ratings a listing, under any floor worth having. My Shaldan's Squash can is here at 16 to 52 ratings.
+
+**What would open it:** an Indian listing for Air Spencer CS-X3 Squash or a California Scents can that carries a rating count at or above the floor, a price, and a pack shot at 800 px on the short edge; or Amazon.in becoming reachable, since that is where both actually sell here. Until then the branch stays empty rather than carry the default.

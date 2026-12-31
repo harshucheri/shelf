@@ -510,6 +510,12 @@
        "distinct": "Edgeless, no sewn border"
       }
      ]
+    },
+    {
+     "slug": "car-air-fresheners",
+     "name": "Car air fresheners",
+     "state": "read",
+     "picks": []
     }
    ],
    "blurb": "Cleaning and polish that does not dull the paint."
