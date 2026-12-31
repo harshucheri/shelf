@@ -151,7 +151,50 @@
     {
      "slug": "storage-beds",
      "name": "Storage beds",
-     "picks": [],
+     "picks": [
+      {
+       "brand": "Urban Ladder",
+       "name": "Stockholm Solid Wood King Size Bed with Drawer Storage, Mahogany",
+       "price": 39999,
+       "store": "Urban Ladder",
+       "url": "https://www.urbanladder.com/product/stockholm-storage-bed-solid-wood-8315081",
+       "image": "photos/p15/bed-urbanladder-stockholm.jpg",
+       "images": [
+        "photos/p15/bed-urbanladder-stockholm.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Frame",
+         "v": "Sheesham wood, with plywood as the secondary material"
+        },
+        {
+         "k": "Storage",
+         "v": "Drawer storage under the frame"
+        },
+        {
+         "k": "Size",
+         "v": "King, 2.18 m long, 1.90 m wide, 1.00 m high"
+        },
+        {
+         "k": "Weight",
+         "v": "175.7 kg"
+        },
+        {
+         "k": "Warranty",
+         "v": "36 months"
+        },
+        {
+         "k": "Assembly",
+         "v": "Requires assembly; free installation named on the page"
+        }
+       ],
+       "proof": "Rs 39,999 against a printed MRP of Rs 95,696 (58 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build in full: primary material sheesham solid wood, secondary plywood, drawer storage, 2.18 m by 1.90 m by 1.00 m, 175.7 kg, 36-month warranty, manufactured in Jodhpur, sold by Reliance Retail.",
+       "checked": "2026-12-31",
+       "bar": "2026-12-31",
+       "distinct": "Sheesham frame with drawer storage, 36-month warranty",
+       "evidenceNote": "A king bed with real storage from the maker-designer that prints its build: sheesham as the primary wood, plywood as the secondary, 175.7 kg of it, and a 36-month warranty, which is the part the marketplace crowd does not offer - the Flipkart sheesham beds in this category are unbranded at 4.0 from 82 ratings, sold with a DIY assembly condition and no warranty worth the name. Urban Ladder now trades under Reliance's Swadesh and the page is served from its CDN; the maker's details and the seller are printed on the page. One thing the page does not print is a buyer rating, so the card carries none rather than borrowing one. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
+      }
+     ],
      "state": "read"
     },
     {
