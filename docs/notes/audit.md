@@ -5822,3 +5822,17 @@ The Pampers Complete, LuvLap bottle and Bosch GLM 400 listings had each errored 
 - **Bosch GLM 400 laser distance meter.** The card carried **Rs 5,600**, which was neither of the two numbers the page shows. It now carries **Rs 5,889**, 36 per cent off a struck-through Rs 9,200, 4.3 from 1,337. The page also shows a Wow Deal banner reading "Buy at Rs 5,594".
 
 **The judgment call, recorded so the next pass is consistent:** where a page shows a listed price and a Wow Deal price beside it, the card carries the listed price and the proof names the deal. A deal price is what a buyer pays only if the offer applies to them, and the card should not quote the best case as the price. If the convention should be the other way, it needs to be one rule across the shelf rather than a call per card.
+
+## The sunscreen branch and the Re'equil card: no photograph exists for any of them (31 Dec 2026)
+
+Batch 3 was the last live refill batch: four sunscreens for a new branch, sunscreen-dry-skin. Read against the sources, none of the four can carry a card, and the reason is the same one that stopped Plum and Pilgrim: **the galleries are creative, at the retailer and at the maker.**
+
+- **Bioderma Photoderm Crème 40 ml.** Nykaa frames 1 and 2 both carry copy burnt across the frame ("IN VIVO TESTED", "SPF50+ INVISIBLE SUNSCREEN", "DRY TO NORMAL SKIN"; then a filter graphic with "SUN ACTIVE DEFENCE PATENT").
+- **Minimalist SPF 50, 50 g.** Nykaa frame 1 carries "In-Vivo Tested / Lightweight Sunscreen"; frame 2 is a graphic. The maker's own image set (beminimalist.co products.json) is creative too, and its current sunscreen is a different product, **Light Fluid SPF 50, 50 ml**, not the Multi-Vitamin SPF 50 the card names. SKU identity is unresolved, which on its own stops the card.
+- **Cetaphil Sun SPF 50+ Light Gel 50 ml.** Nykaa frame 1 carries "In-Vivo Tested / LIGHT GEL / For Sensitive Skin" plus the "#1 dermatologist recommended" badge; frame 2 is a new-look-old-look comparison card.
+- **La Roche-Posay Anthelios UVMune 400 50 ml.** Nykaa frame 1 carries "SPF50+ PA++++ / FOR COMBINATION TO OILY SKIN / LIGHTWEIGHT | NO WHITE CAST" and the IN-VIVO TESTED roundel. Two separate problems here: the burnt copy, and the copy itself says the fluid is for combination to oily skin, while this branch is written for dry.
+- **Re'equil Murumuru Damage Repair Conditioner, 150 ml.** The maker's own set (reequil.com products.json) is creative: "For long-lasting, defined curls" with a three-line benefit list burnt in. The maker's current name for the product is **Damage Repair Hair Conditioner For Curly Hair**, and one of its own images is an old-versus-new comparison, so the name on the card is the old one.
+
+**The bound decides this one, not the photo exception.** The five per cent bound means a branch cannot be built out of photo-less cards: four photo-less cards in a new branch is 100 per cent. So sunscreen-dry-skin cannot go up at all until at least one of these products has a clean frame, and the Re'equil card cannot join a two-card branch at 50 per cent. That is the rule working as written; it is recorded here so the next pass does not re-hunt the same five galleries.
+
+**One evidence problem that is not about photographs:** the La Roche-Posay card's filter list comes from INCIDecoder, an aggregator, which is not one of the three evidence classes. Whatever happens about its photo, that card cannot stand as written: the filters need the maker's own printed list or a third-party label read, or the card drops the filter detail.
