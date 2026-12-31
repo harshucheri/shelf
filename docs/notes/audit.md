@@ -5929,3 +5929,9 @@ He was looking at the shelf and asked for shelves filled rather than empty branc
 **Car air fresheners, carded under the new rule:** Godrej Aer Twist Petal Crush Pink, 45 g, Rs 379 on Flipkart against a Rs 425 MRP, 4.1 from 19,816 ratings, four units left on the listing, with a Rs 360 offer named as conditional. Format, twist control, the 60-day figure and the six-fragrance line are Godrej's own printed page. The evidence note says in terms that Air Spencer CS-X3 Squash and California Scents are the ones an enthusiast names and that neither is reachable through Instinct, so nobody reads this as the expert pick.
 
 The empty-branch note above stays as the record of why the branch was empty this morning; the branch itself now carries a card, which is what he asked for.
+
+## Fill-the-shelves pass begins with garden and plants (31 Dec 2026)
+
+Garden and plants had 21 of 23 branches empty, the thinnest group on the shelf. First card under the new rule: **Ugaoo Pot-O-Mix enriched soil-less potting mix, 5 kg, Rs 399 on Flipkart against a Rs 699 MRP, 4.4 from 1,325 ratings**, with Flipkart's verified-buyer sub-scores (nutrient composition 4.2, value 4.2, effectiveness 4.2, texture 4.1) recorded in the proof. Ugaoo is the brand Indian home gardeners name for potting mix. The card does not carry a composition breakdown: the pack prints "enriched soil-less mix" and the organic mark, and Ugaoo's own percentages were not read on this pass, so it says the type and not the recipe.
+
+Photograph rule from here, per his instruction: the pack shot comes from the maker's own store or from the listing the price is taken from, never from a third-party retailer. That is why the Samsonite card lost its photograph this morning rather than keep another shop's image.
