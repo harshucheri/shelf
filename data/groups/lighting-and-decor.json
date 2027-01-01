@@ -88,70 +88,9 @@
      "slug": "ceiling-panels",
      "name": "Ceiling panels",
      "state": "working",
-     "picks": [
-      {
-       "brand": "Havells",
-       "name": "Trim Surface Panel 20 W Round 3-in-1",
-       "price": 875,
-       "store": "Havells India",
-       "rating": null,
-       "ratings": null,
-       "url": "https://havells.com/lighting/trim-surface-panel-20-w-round-3-in-1-lheabmp9ul1w020.html",
-       "image": "photos/p15/panel-havells-trim20.jpg",
-       "images": [
-        "photos/p15/panel-havells-trim20.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Light output",
-         "v": "2,100 lumens"
-        },
-        {
-         "k": "Efficiency",
-         "v": "105 lumens per watt at 4,000 K"
-        },
-        {
-         "k": "Colour quality",
-         "v": "CRI 80 or better"
-        },
-        {
-         "k": "Colour temperature",
-         "v": "Switchable 3000 / 4000 / 6500 K"
-        },
-        {
-         "k": "Build",
-         "v": "185 mm round, 40 mm deep, polycarbonate, integrated driver, bezel-free"
-        },
-        {
-         "k": "Protection",
-         "v": "3 kV in-built surge, 400 V high-voltage cut-out, IP20"
-        },
-        {
-         "k": "Life",
-         "v": "25,000 hours"
-        },
-        {
-         "k": "Warranty",
-         "v": "2 years"
-        },
-        {
-         "k": "Certification",
-         "v": "BIS"
-        },
-        {
-         "k": "Made by",
-         "v": "Havells India Ltd., India"
-        }
-       ],
-       "proof": "Rs 875 including all taxes, in stock on Havells' own store, read 31 Dec 2026. Every figure above comes from the technical table on that page. No rating exists for this model: the page reads 'be the first to review this product' and Flipkart carries no listing for it.",
-       "checked": "2026-12-31",
-       "bar": "2026-12-31",
-       "ratingsNote": "none - maker datasheet",
-       "countLabel": "no reviews",
-       "distinct": "105 lm/W, CRI 80+, switchable 3000/4000/6500 K, 3 kV surge, 2-year warranty",
-       "evidenceNote": "This is the branch where the datasheet is the better proof. A panel's quality is its efficiency, its colour rendering, its surge protection and its warranty, and Havells prints all four. The panels that do carry marketplace ratings are dealer pack-of-two brands with counts in the hundreds and no spec sheet at all. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
-      }
-     ]
+     "picks": [],
+     "stateDate": "2027-01-01",
+     "note": "The Havells Trim Surface Panel 20 W Round 3-in-1 came off on 1 Jan 2027: its product page on havells.com now returns the maker's 404 from both the lighting path and a plain product path, and no other route to that exact panel could be verified - Amazon is unavailable to this shelf. Havells still lists the Trim and Trim Neo panel ranges, so a 20 W surface panel from those ranges is the next candidate; the branch stays empty until one is read at the maker."
     },
     {
      "slug": "surface-mounted",
