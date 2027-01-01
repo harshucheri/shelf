@@ -6181,3 +6181,11 @@ Rs 6,398 on Flipkart, in stock, 4.8 from 4 reviews - a handful, so the rating st
 **3-day sweep, 1 Jan 2027: first pass over the maker-store cards.** Twenty maker-store cards checked on 28 and 29 Dec were re-read through their own stores. Nineteen matched the card exactly. One had moved: SleepyCat's SoftTouch memory foam pillow, regular 22 x 14 x 4 in, is Rs 999 on SleepyCat's own store, up Rs 100 from the Rs 899 the card carried on 29 Dec. The card now reads Rs 999 with the old figure named in the proof.
 
 Two could not be re-read and are named rather than skipped: the haus & kinder Comfy Flip comforter page answered CRAWL_NOT_FOUND to a fetch, and SleepyCat's Original Mattress answered with a JSON payload truncated at the fetch limit, so while the page showed Rs 5,999 the figure could not be tied to the 4-inch variant the card prices. Both stay as they were until a full read, and Flipkart was still rate-limiting in bursts so the marketplace cards wait for the next pass.
+
+**Sweep second pass, 1 Jan 2027: 39 more maker-store cards.** Thirty-nine re-read through their own shops. All matched their cards except two.
+
+Milton's Legend Deluxe tiffin is the change: the two-container 400 ml set the card carried at Rs 637 on 29 Dec is no longer among the store's variants. The 400 ml size now sells as a three-piece set at Rs 954, with 600 ml and 800 ml three-piece sets at Rs 680. The card now reads the three-piece 400 ml set at Rs 954, and its proof says the two-container set is gone rather than quietly swapping the price. This is a configuration change, not just a price move, so it is flagged to main.
+
+Five cards could not be re-read and are named rather than skipped: Duroflex Back Magic Pro Plus (JSON truncated at the fetch limit), Spaces Opulent bath towel (null payload), Architech Labs SwitchBot Curtain 3 (null payload), uppercase Cargo cabin trolley (null payload), and from the first pass haus & kinder Comfy Flip comforter (CRAWL_NOT_FOUND) and SleepyCat Original Mattress (truncated, price not tieable to the 4-inch variant). They stay as they were until a full read.
+
+Araku's Signature was checked specifically because its first variants read Rs 2,680: the 250 g pouch is Rs 670, so the card is right and the earlier figures were the 1 kg pouches.
