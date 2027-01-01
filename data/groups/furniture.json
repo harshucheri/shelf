@@ -147,8 +147,8 @@
      "picks": [
       {
        "brand": "SleepyCat",
-       "name": "Seika manual recliner, leatherette, 50,000 rub count",
-       "price": 20899,
+       "name": "Seika manual recliner, leatherette, mocha brown, 50,000 rub count",
+       "price": 20239,
        "store": "SleepyCat",
        "url": "https://sleepycat.in/products/seika-recliner",
        "image": "photos/p20/sofa-sleepycat-seika-recliner-2.jpg",
@@ -185,11 +185,11 @@
          "v": "Pebble Grey, Jade Green, Mocha Brown, Hazelnut Tan"
         }
        ],
-       "proof": "Read on SleepyCat's own store on 30 Dec 2026: Rs 20,899 for every colour, all four in stock, a branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, cushioning of 32D edge-support foam over 75 mm pocket springs and 25 mm each of 32D hard and 32D soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, and a 12-month warranty that covers the structure and the mechanism. The page prints no buyer rating or count.",
-       "checked": "2026-12-30",
+       "proof": "Read on SleepyCat's own store on 30 Dec 2026: Rs 20,899 for every colour, all four in stock, a branded manual R1 mechanism, 540 GSM leatherette with a 50,000 rub count, cushioning of 32D edge-support foam over 75 mm pocket springs and 25 mm each of 32D hard and 32D soft foam, a ply and solid wood frame rated to 125 kg, 40.2 x 38.9 x 29.9 inches, and a 12-month warranty that covers the structure and the mechanism. The page prints no buyer rating or count. Re-read on SleepyCat's own store 1 Jan 2027: the listing sells four colours at two prices - pebble grey and jade green at Rs 21,999, mocha brown and hazelnut tan at Rs 20,239 - and the card now names and prices mocha brown at Rs 20,239, the best value of the four, instead of the Rs 20899 it carried with no colour named. The page shows an add-to-cart rather than a sold-out notice.",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's own store, product page read 30 Dec 2026.",
        "bar": "2026-12-30",
-       "distinct": "Branded manual R1, no power"
+       "distinct": "Manual recliner, leatherette, mocha brown"
       }
      ]
     },
