@@ -218,6 +218,34 @@
      "name": "Replacement filters",
      "picks": [
       {
+       "brand": "Xiaomi",
+       "name": "Smart Air Purifier 4 Lite filter, three-layer",
+       "price": 2999,
+       "store": "Xiaomi India",
+       "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4-lite-filter/buy/",
+       "image": "photos/p27/airfilter-mi-4lite-1.jpg",
+       "images": [
+        "photos/p27/airfilter-mi-4lite-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fits",
+         "v": "Xiaomi Smart Air Purifier 4 Lite only, as the maker states"
+        },
+        {
+         "k": "Filtration",
+         "v": "Three-layer high-efficiency: PM2.5 and pollen, pet hair, odour elimination"
+        },
+        {
+         "k": "Filter life",
+         "v": "Not printed by the maker for this part"
+        }
+       ],
+       "proof": "Rs 2,999 on Xiaomi's own India pages for the 4 Lite filter, read 1 Jan 2027 on both the product page and its buy page, which print the same figure. Xiaomi prints the compatibility limit in the open - the 4 Lite and nothing else - and the three layers as PM2.5 and pollen, pet hair and odour elimination. It prints no life in hours for this part, so the card does not claim one.",
+       "checked": "2027-01-01",
+       "distinct": "The maker names the one machine it fits"
+      },
+      {
        "brand": "Philips",
        "name": "PureProtect 3200 HEPA NanoProtect filter FY3200/30, two in the pack",
        "price": 4995,
