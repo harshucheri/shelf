@@ -295,7 +295,42 @@
     {
      "slug": "liquid",
      "name": "Liquid",
-     "state": "unread"
+     "gate": "A printed ingredient line, because a liquid detergent is mostly what it leaves out.",
+     "note": "Liquid detergent is bought for two reasons: it dissolves in cold water, and it can be had without the things that irritate skin. This branch wants the maker's ingredient line on the card, and it treats a fragrance-free version at the same price as a real feature rather than a niche. Machine-specific detergents live in the front-load and top-load branches.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/bubblenut-laundry-liquid.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A hand-and-machine laundry liquid built on soapnut saponin"
+        },
+        {
+         "k": "Printed ingredients",
+         "v": "Aqueous soapnut extract; free from SLS, SLES, sulphates, phosphates, parabens, bleach, artificial colour and optical brighteners"
+        },
+        {
+         "k": "Variants",
+         "v": "With fragrance or fragrance-free, both Rs 600 for 1.8 litres"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 600 for 1.8 litres, about Rs 333 a litre; the 5-litre can is Rs 1,320"
+        }
+       ],
+       "brand": "BubbleNut Wash",
+       "name": "Natural Laundry Liquid, 1.8 litres, fragrance-free",
+       "price": 600,
+       "store": "BubbleNut Wash",
+       "url": "https://bubblenutwash.com/products/natural-laundry-detergent-1-8-lits",
+       "image": "photos/p27/bubblenut-laundry-liquid.jpg",
+       "distinct": "A liquid detergent that prints what is not in it, in a fragrance-free version",
+       "proof": "Rs 600 for 1.8 litres on bubblenutwash.com, the maker's own store, read 2 Jan 2027, in stock in both the fragranced and fragrance-free versions at the same price. The 5-litre can is Rs 1,320, which is the better buy once you know the liquid suits your clothes. The label and page print the negative list in full: no SLS, no SLES, no sulphates, no phosphates, no parabens, no bleach, no artificial colour, no optical brighteners. For anyone whose skin reacts to ordinary detergent, or who washes a baby's clothes in the same machine, the fragrance-free version is the reason to pick this over a supermarket liquid - and it is the same price as the fragranced one rather than a premium. It is a soapnut liquid, so it is gentler than a supermarket detergent and it is not the strongest stain fighter on the shelf; for a machine load of heavily soiled cottons the front-load or top-load card is the right one. This is the everyday liquid for people who read the bottle.",
+       "checked": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "bars",
