@@ -1206,40 +1206,40 @@
      "picks": [
       {
        "brand": "haus & kinder",
-       "name": "Comfy Flip reversible comforter, 220 GSM, single or double",
-       "price": 1499,
+       "name": "Comfy Flip Solid reversible comforter, double, 95 GSM shell with 120 GSM wadding",
+       "price": 1399,
        "store": "haus & kinder",
-       "url": "https://www.hausandkinder.com/products/comfy-flip-solid-reversible-comforter-sky-denim-220-gsm",
-       "image": "photos/p6/comforter-hauskinder-flip-220-1.jpg",
+       "url": "https://www.hausandkinder.com/products/comfy-flip-solid-reversible-comforter-sky-denim",
+       "image": "photos/p6/comforter-hauskinder-flip-double-1.jpg",
        "images": [
-        "photos/p6/comforter-hauskinder-flip-220-1.jpg"
+        "photos/p6/comforter-hauskinder-flip-double-1.jpg"
        ],
        "specs": [
         {
-         "k": "Fill weight",
-         "v": "220 GSM, printed on the maker's page"
+         "k": "Shell",
+         "v": "95 GSM 100% micro polyester, printed by the maker"
         },
         {
-         "k": "Material",
-         "v": "Polyester, reversible two-tone"
+         "k": "Wadding",
+         "v": "120 GSM"
         },
         {
          "k": "Sizes",
-         "v": "Single and double"
+         "v": "Double at Rs 1,399, single at Rs 1,099"
+        },
+        {
+         "k": "Set content",
+         "v": "One comforter"
         },
         {
          "k": "Care",
-         "v": "Machine wash warm, tumble dry low, no iron"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 1,499"
+         "v": "Machine wash warm, tumble dry, no bleach"
         }
        ],
-       "proof": "Rs 1,499 for the double, against Rs 1,099 for the single, read on haus & kinder's own product page on 29 Dec 2026, with the 220 GSM fill weight, the polyester shell and the care instructions printed there; the maker publishes no buyer rating. Re-opened on haus & kinder's own store on 29 Dec 2026: still Rs 3,199 for the king flat.",
-       "checked": "2026-12-29",
+       "proof": "Rs 1,399 for the double on haus & kinder's own store, read 1 Jan 2027, with the single at Rs 1,099 and both in stock. The listing prints 95 GSM micro polyester with 120 GSM wadding, one comforter in the set, and the care instructions; the maker publishes no buyer rating, so the card claims none. This card replaced a dead link: the 220 GSM comforter it used to price is no longer on the shop - that product address now lands on the store's home page - and every comforter the shop lists today is 95 or 150 GSM, so the card now describes the lighter comforter the shop actually sells rather than a winter weight it no longer stocks. An earlier version of this proof also carried a stray line about a king flat bedsheet at Rs 3,199, which belonged to a different card and is removed.",
+       "checked": "2027-01-01",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
-       "distinct": "220 GSM, printed on the maker's page"
+       "distinct": "Reversible two-tone, 95 GSM shell over 120 GSM wadding"
       }
      ]
     },
