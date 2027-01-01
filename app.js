@@ -119,7 +119,8 @@
 
   function shortReason(p) {
     /* The face carries one printed fact about the product and nothing else. The
-       reasoning behind the pick lives in docs/notes/audit.md, not here. */
+       reasoning behind the pick is kept in the shelf's working notes, which are
+       not published with the app. */
     return p.distinct || '';
   }
 
