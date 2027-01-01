@@ -212,45 +212,10 @@
      "slug": "whey",
      "name": "Whey protein",
      "gate": "A printed protein figure per serving, a named type (isolate or concentrate blend), and a price you can work out per gram of protein.",
-     "note": "Whey is sold on the protein number and the price behind it. An isolate costs more per kilogram and delivers more protein per gram of powder with less lactose; a concentrate blend is cheaper and fine if dairy does not trouble you. Both are on this shelf: this card is the isolate, and a blend card follows when a maker prints its scoop size so the servings in a bag can be counted rather than guessed.",
-     "picks": [
-      {
-       "images": [
-        "photos/p27/atom-iso-whey-gold.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Type",
-         "v": "Whey protein isolate, Belgian Chocolate"
-        },
-        {
-         "k": "Protein",
-         "v": "28 g per serving, with 12.6 g essential amino acids and 6.1 g BCAA"
-        },
-        {
-         "k": "Size",
-         "v": "1 kg"
-        },
-        {
-         "k": "Price per kg",
-         "v": "Rs 4,398.50 a kilogram, the same for all three flavours"
-        },
-        {
-         "k": "Flavours",
-         "v": "Belgian Chocolate, French Vanilla, Cookies & Cream - French Vanilla prints 29 g protein, 13.1 g EAA and 6.4 g BCAA"
-        }
-       ],
-       "brand": "AS-IT-IS",
-       "name": "ATOM ISO Whey Gold, whey protein isolate, 1 kg, Belgian Chocolate",
-       "price": 4398.5,
-       "store": "AS-IT-IS Nutrition",
-       "url": "https://asitisnutrition.com/products/as-it-is-atom-iso-whey-gold-protein",
-       "image": "photos/p27/atom-iso-whey-gold.jpg",
-       "distinct": "28 g of protein a serving from an isolate, not a concentrate blend",
-       "proof": "Rs 4,398.50 for the 1 kg on asitisnutrition.com, the maker's own store, read 2 Jan 2027, in stock in all three flavours at the same price. The maker prints 28 g of protein, 12.6 g of essential amino acids and 6.1 g of BCAA per serving for Belgian Chocolate, and 29 g protein, 13.1 g EAA and 6.4 g BCAA for French Vanilla. It is an isolate rather than a concentrate blend, which is the reason to pay for it: more protein per gram of powder and far less lactose, so it suits people who bloat on a concentrate. The page does not print the scoop size, so the card does not claim a number of servings in the bag.",
-       "checked": "2027-01-02"
-      }
-     ]
+     "note": "The category gate here is protein measured in the tub by a lab, because the label is written by the seller - and that is the right gate, since protein spiking is the oldest trick in this aisle. AS-IT-IS ATOM ISO Whey Gold was carded for an hour tonight on the maker's own printed figures (28 g protein, 12.6 g EAA, 6.1 g BCAA per serving, Rs 4,398.50 a kilo) and came off again when the gate was read properly: a label is not a lab. What goes on this branch is a whey with a third-party assay behind it, or this card with the maker's own assay certificate read and named as the seller's, not an independent one.",
+     "picks": [],
+     "state": "working",
+     "stateDate": "2027-01-02"
     }
    ]
   },
