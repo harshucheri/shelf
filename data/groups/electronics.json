@@ -70,7 +70,7 @@
        "ratings": 201717,
        "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY",
        "image": "photos/p5/phone-iphone16-1.jpg",
-       "checked": "2026-12-31",
+       "checked": "2027-01-01",
        "proof": "Flipkart spec sheet for model MYE73HN/A: A18 six-core chip, 6.1-inch Super Retina XDR OLED at 2556 x 1179, 48 MP main camera, 12 MP front, 128 GB, iOS 18, USB-C. Compared at Flipkart on the listing that carries the price: 4.6 from 201,703 ratings at Rs 69,900. It replaced the iPhone 15 on this shelf on 29 December, when the 15 was found at Rs 69,999 - Rs 99 more than its own successor. Read 28 Dec 2026.",
        "bar": "2026-12-30",
        "distinct": "6.1 in Super Retina XDR OLED"
@@ -697,7 +697,7 @@
         }
        ],
        "proof": "Rs 16,899 on Flipkart, read 30 Dec 2026, with 4.5 from 1,379 ratings and 132 reviews. The construction and battery figures are Samsung's own from its India product page read the same day: two-way planar tweeter and woofer, dual amplifier, 6 hours with ANC on and 26 with the case, IP57, Bluetooth 5.4 and the 24-bit/96 kHz SSC codec. SoundGuys measures its noise cancelling at 7.6/10.",
-       "checked": "2026-12-30",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's product page (samsung.com/in) read 30 Dec 2026 for the two-way speaker, battery in both ANC states, IP57 and the codec; the ANC figure is SoundGuys' measurement, named as one. Rating is Flipkart's, read live the same day.",
        "bar": "2026-12-30",
        "distinct": "6 hours in the buds and 26 with the case with ANC on, on Samsung's own page"
@@ -1110,7 +1110,7 @@
         }
        ],
        "proof": "Rs 14,999 on Flipkart, read 30 Dec 2026, with 4.6 from 1,613 ratings. The driver, amplifier, response, battery and IP67 figures are Marshall's own from its product page read the same day: two 2-inch 10 W full-range drivers with two passive radiators, two 10 W class-D amplifiers, 60 Hz-20 kHz, 30+ hours, 0.7 kg.",
-       "checked": "2026-12-30",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's product page (marshall.com) read 30 Dec 2026 for drivers, amplifiers, response, battery claim and IP rating. The battery measurement is SoundGuys', named on the card as a measurement and not as a maker claim. Price and rating read live on Flipkart the same day.",
        "bar": "2026-12-30",
        "distinct": "two 2-inch 10 W full-range drivers plus two passive radiators, two 10 W class-D amplifiers"
