@@ -3168,10 +3168,10 @@
        "brand": "Maison De Fouzdar",
        "name": "Santal Safran extrait de parfum, 50 ml",
        "price": 9800,
-       "store": "Vanity Wagon",
+       "store": "Maison De Fouzdar",
        "rating": null,
        "ratings": null,
-       "url": "https://vanitywagon.in/products/maison-de-fouzdar-santal-safran",
+       "url": "https://mdfparfums.com/products/santal-safran",
        "image": "photos/p15/perfume-maison-fouzdar-santal-safran.jpg",
        "images": [
         "photos/p15/perfume-maison-fouzdar-santal-safran.jpg"
@@ -3202,8 +3202,8 @@
          "v": "Vanity Wagon, where the 50 ml showed in stock with an add-to-cart"
         }
        ],
-       "proof": "Rs 9,800 for 50 ml on Vanity Wagon, in stock when read 31 Dec 2026, and the same price on the house's own store with a 100 ml at Rs 13,999. The notes, the oil concentration, the shelf life and the manufacturer's Delhi address are printed on the listing and on the house's own page. The 24-hour longevity and 4-foot projection are the brand's claims and are labelled as such. No rating is printed anywhere, and none is invented.",
-       "checked": "2026-12-31",
+       "proof": "Rs 9,800 for the 50 ml on Maison De Fouzdar's own store, read 1 Jan 2027, with the 100 ml at Rs 13,999 on the same page. The notes, the oil concentration, the shelf life and the manufacturer's Delhi address are printed there. The 24-hour longevity and 4-foot projection are the brand's claims and are labelled as such. The Vanity Wagon listing this card used to point at now returns that retailer's 404 - the second Vanity Wagon page to disappear on 1 Jan - so the card follows the house itself, at the same price. No rating is printed anywhere, and none is invented.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "none - maker datasheet",
        "countLabel": "no reviews",

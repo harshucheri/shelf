@@ -57,12 +57,12 @@
      "picks": [
       {
        "brand": "Durian",
-       "name": "Johanna Leather 3 Seater Sofa, Choco Brown",
+       "name": "Johanna Leather 3 Seater Sofa, Navy Blue",
        "price": 69660,
        "store": "Durian",
        "rating": 4.8,
        "ratings": 91,
-       "url": "https://www.durian.in/product/johanna-choco-brown-semi-aniline-leather-3-seater-sofa",
+       "url": "https://www.durian.in/product/johanna-navy-blue-semi-aniline-leather-3-seater-sofa",
        "image": "photos/p15/sofa-durian-johanna.jpg",
        "images": [
         "photos/p15/sofa-durian-johanna.jpg"
@@ -85,8 +85,8 @@
          "v": "Channel tufting, flared and cushioned"
         }
        ],
-       "proof": "Rs 69,660 against a printed MRP of Rs 1,54,800 (55 per cent off), inclusive of taxes, in stock on Durian's own store, read 31 Dec 2026, with free delivery named. 4.8 from 91 reviews. The page prints the build: genuine leather over seat, arms and back, an engineered wood frame with anti-sag construction, solid wood tapered legs and 10 mm buffers under them.",
-       "checked": "2026-12-31",
+       "proof": "Rs 69,660 against a printed MRP of Rs 1,54,800 (55 per cent off), inclusive of taxes, in stock on Durian's own store, read 31 Dec 2026, with free delivery named. 4.8 from 91 reviews. The page prints the build: genuine leather over seat, arms and back, an engineered wood frame with anti-sag construction, solid wood tapered legs and 10 mm buffers under them. Re-read 1 Jan 2027: the choco brown 3-seater this card used to point at has gone from Durian's catalogue and its address returns the maker's Page Not Found. The same sofa in navy blue is live at Rs 69,660 against an MRP of Rs 1,54,800, so the card follows the colour that can still be bought and says so.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "on Durian",
        "countLabel": "reviews",
@@ -1529,49 +1529,7 @@
     {
      "slug": "wood",
      "name": "Wood",
-     "picks": [
-      {
-       "brand": "IKEA",
-       "name": "LISABO coffee table, 70 x 70 x 50 cm",
-       "price": 9990,
-       "store": "IKEA India",
-       "rating": null,
-       "ratings": null,
-       "ratingsNote": "No marketplace aggregate exists: IKEA sells this in India only through its own store, so the card carries no buyer score rather than a borrowed one. No warranty term is printed for it either, and the card says so.",
-       "url": "https://www.ikea.com/in/en/p/lisabo-coffee-table-ash-veneer-90353064/",
-       "image": "photos/p23/coffee-ikea-lisabo-1.jpg",
-       "images": [
-        "photos/p23/coffee-ikea-lisabo-1.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Top",
-         "v": "ash veneer over particleboard and birch plywood, with a tinted clear acrylic lacquer"
-        },
-        {
-         "k": "Legs",
-         "v": "solid birch"
-        },
-        {
-         "k": "Size",
-         "v": "70 cm by 70 cm, 50 cm high"
-        },
-        {
-         "k": "Warranty",
-         "v": "none printed by IKEA for this table - stated as absent, not assumed"
-        },
-        {
-         "k": "Price",
-         "v": "Rs 9,990 including tax, against an MRP of Rs 19,980; delivery and assembly charged separately"
-        }
-       ],
-       "proof": "Rs 9,990 including tax, read on IKEA India's own product page on 30 Dec 2026, against an MRP of Rs 19,980. The facts are IKEA's own from the same page: an ash veneer top over particleboard and birch plywood with a tinted clear acrylic lacquer, solid birch legs, 70 x 70 x 50 cm. The page prints no warranty term for this table, which the card states. No marketplace listing exists in India, so there is no buyer aggregate. Re-read on the page that carries the price 1 Jan 2027: the listing still prints the same figure.",
-       "checked": "2027-01-01",
-       "evidenceNote": "Maker's own product page (ikea.com/in) read 30 Dec 2026 for the veneer, the board under it, the birch legs, dimensions and price. No warranty term appears on the page, checked on the same read.",
-       "bar": "2026-12-30",
-       "distinct": "ash veneer over particleboard and birch plywood, with a tinted clear acrylic lacquer"
-      }
-     ]
+     "picks": []
     },
     {
      "slug": "marble-and-stone",
