@@ -1205,6 +1205,42 @@
      "name": "Quilts and comforters",
      "picks": [
       {
+       "brand": "Wakefit",
+       "name": "Luxurious reversible comforter, double 100 x 90 in, 220 GSM",
+       "price": 1850,
+       "store": "Wakefit",
+       "rating": 4.4,
+       "ratings": 20397,
+       "ratingsNote": "on Wakefit",
+       "url": "https://www.wakefit.co/bedding/cotton-comforter/WSMRCTND",
+       "image": "photos/p6/comforter-wakefit-220-double-1.jpg",
+       "images": [
+        "photos/p6/comforter-wakefit-220-double-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fill",
+         "v": "220 GSM siliconised microfiber"
+        },
+        {
+         "k": "Shell",
+         "v": "Micro peach finished fabric"
+        },
+        {
+         "k": "Size",
+         "v": "Double, 100 x 90 in"
+        },
+        {
+         "k": "Type",
+         "v": "Reversible, all-season"
+        }
+       ],
+       "proof": "Rs 1,850 on Wakefit's own store against a printed MRP of Rs 2,401, read 1 Jan 2027, in stock with an add-to-cart, 4.4 from 20,397 ratings on the same page. The maker prints the 220 GSM siliconised microfiber filling, the micro peach finished shell, the 100 x 90 in double size and that it is reversible and all-season; the rating is a buyer record rather than a test, and the card says so. It is carded as the winter-weight answer beside the 95 GSM haus & kinder comforter: Rs 451 more buys 125 GSM more fill, which is what January in Delhi needs and what a 95 GSM quilt does not do.",
+       "checked": "2027-01-01",
+       "distinct": "220 GSM siliconised microfiber, reversible",
+       "evidenceNote": "Sold direct from the maker's own store, which prints the fill weight, the shell, the size and a buyer rating on the page that carries the price."
+      },
+      {
        "brand": "haus & kinder",
        "name": "Comfy Flip Solid reversible comforter, double, 95 GSM shell with 120 GSM wadding",
        "price": 1399,
@@ -1236,7 +1272,7 @@
          "v": "Machine wash warm, tumble dry, no bleach"
         }
        ],
-       "proof": "Rs 1,399 for the double on haus & kinder's own store, read 1 Jan 2027, with the single at Rs 1,099 and both in stock. The listing prints 95 GSM micro polyester with 120 GSM wadding, one comforter in the set, and the care instructions; the maker publishes no buyer rating, so the card claims none. This card replaced a dead link: the 220 GSM comforter it used to price is no longer on the shop - that product address now lands on the store's home page - and every comforter the shop lists today is 95 or 150 GSM, so the card now describes the lighter comforter the shop actually sells rather than a winter weight it no longer stocks. An earlier version of this proof also carried a stray line about a king flat bedsheet at Rs 3,199, which belonged to a different card and is removed.",
+       "proof": "Rs 1,399 for the double on haus & kinder's own store, read 1 Jan 2027, with the single at Rs 1,099 and both in stock. The listing prints 95 GSM micro polyester with 120 GSM wadding, one comforter in the set, and the care instructions; the maker publishes no buyer rating, so the card claims none. This card replaced a dead link: the 220 GSM comforter it used to price is no longer on the shop - that product address now lands on the store's home page - and every comforter the shop lists today is 95 or 150 GSM, so the card now describes the lighter comforter the shop actually sells rather than a winter weight it no longer stocks. An earlier version of this proof also carried a stray line about a king flat bedsheet at Rs 3,199, which belonged to a different card and is removed. This is the light one in the branch: 95 GSM, for an air-conditioned room rather than a Delhi January, with the 220 GSM Wakefit card beside it for the cold.",
        "checked": "2027-01-01",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "Reversible two-tone, 95 GSM shell over 120 GSM wadding"
