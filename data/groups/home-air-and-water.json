@@ -257,7 +257,7 @@
        "store": "IQAir India",
        "url": "https://www.iqair.com/in-en/products/air-purifiers/healthpro-plus",
        "image": "photos/p26/iqair-hp250.jpg",
-       "distinct": "Rs 17,000 to 24,000 of filters a year, on a machine that is Rs 1,31,800",
+       "distinct": "The one card here with a real carbon bed for smoke, plus Rs 17,000 to 24,000 a year in filters",
        "proof": "Rs 1,31,800 on iqair.com/in-en, IQAir's own India store, read 1 Jan 2027, where it is the single price the page prints. The maker's India technical spec sheet for the HealthPro 250 at 230 V prints the gas filter as a V5-Cell of MultiGas granulated activated carbon plus impregnated activated alumina, about 2.5 kg of media; the particle filter as HyperHEPA H12/13 rated 99.97% at 0.3 micron to EN1822 behind a PreMax F8 pre-filter; and the filter lives as 12-18 months for the pre-filter, 15-21 for the gas filter and 36-48 for the HEPA. Airflow at six speeds is 50, 100, 170, 240, 310 and 440 m³/h, sound pressure at those speeds 22, 31, 39, 44, 50 and 56 dB(A), sound power 32 to 67 dB(A), draw 20 to 135 W. IQAir publishes no CADR on its India product page or in that spec sheet, so this card carries none and does not convert its airflow into one. Replacement filters on the same store, read 1 Jan 2027: V5-Cell Rs 14,900, HyperHEPA Rs 19,300, the three-filter bundle Rs 39,600, which puts the pre-filter at about Rs 5,400. Our arithmetic from those prices and the printed intervals: about Rs 23,750 a year at the shortest lives, Rs 16,950 at the longest, Rs 19,800 at the midpoint - a figure IQAir does not print.",
        "checked": "2027-01-01"
       }
