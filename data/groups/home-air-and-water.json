@@ -104,6 +104,50 @@
        "ratingsNote": "on Flipkart",
        "bar": "2026-12-30",
        "distinct": "3-layer NanoProtect HEPA with active carbon"
+      },
+      {
+       "brand": "Coway",
+       "name": "AirMega 150 air purifier, AP-1019C, 33 m²",
+       "price": 17999,
+       "store": "Coway India",
+       "url": "https://cowayindia.in/coway-airmega-150",
+       "image": "photos/p27/airpurifier-coway-am150-1.jpg",
+       "images": [
+        "photos/p27/airpurifier-coway-am150-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "CADR",
+         "v": "303 m³/h"
+        },
+        {
+         "k": "Room size",
+         "v": "355 sq ft / 33 m²"
+        },
+        {
+         "k": "Noise",
+         "v": "22 to 49 dB, minimum to maximum"
+        },
+        {
+         "k": "Filter life",
+         "v": "8,500 hours printed for both the anti-flu True HEPA and the urethane carbon filter"
+        },
+        {
+         "k": "Filtration",
+         "v": "Three stages: pre-filter for PM10, urethane carbon for VOCs and odours, anti-flu True HEPA for PM2.5, viruses and allergens"
+        },
+        {
+         "k": "Power",
+         "v": "38 W"
+        },
+        {
+         "k": "Filters",
+         "v": "Cartridge type, all three removed in one pull"
+        }
+       ],
+       "proof": "Rs 17,999 against an MRP of Rs 34,900 on Coway's own India store, read 1 Jan 2027. The maker's own specification table on the same page prints a CADR of 303, a room size of 355 sq ft or 33 m², noise of 22 to 49 dB, a filter life of 8,500 hours for both the anti-flu True HEPA and the urethane carbon filter, and 38 W of power, in a three-stage stack of pre-filter for PM10, urethane carbon for VOCs and the True HEPA for PM2.5. Every figure on this card is printed there.",
+       "checked": "2027-01-01",
+       "distinct": "A filter life the maker prints in hours"
       }
      ]
     },
