@@ -206,7 +206,62 @@
     {
      "slug": "smoke-and-delhi-winter",
      "name": "Smoke and Delhi winter",
-     "state": "read"
+     "gate": "A carbon bed for smoke, not only a particle filter, with the noise at each speed.",
+     "note": "A real carbon bed is what clears this gate, and nothing below this price prints one - the machines under Rs 40,000 either carry a token layer or do not say what is in the filter. So this branch has one card and says so, rather than pretending to a choice. The Xiaomi and the Philips in Room purifiers by CADR band are the right buy for dust and for the room you sleep in; they are not the right buy for a flat that reeks of stubble smoke, and neither publishes a carbon weight.",
+     "picks": [
+      {
+       "images": [
+        "photos/p26/iqair-hp250.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Gas filter",
+         "v": "V5-Cell: MultiGas granulated activated carbon plus impregnated activated alumina, about 2.5 kg of media"
+        },
+        {
+         "k": "Particle filter",
+         "v": "HyperHEPA H12/13, 99.97% at 0.3 micron to EN1822, behind a PreMax F8 pre-filter"
+        },
+        {
+         "k": "Airflow",
+         "v": "50 / 100 / 170 / 240 / 310 / 440 m³/h across six speeds"
+        },
+        {
+         "k": "Noise",
+         "v": "22 / 31 / 39 / 44 / 50 / 56 dB(A) sound pressure, 32 to 67 dB(A) sound power"
+        },
+        {
+         "k": "CADR",
+         "v": "Not published - IQAir prints airflow and its own performance certificate instead"
+        },
+        {
+         "k": "Power",
+         "v": "20 / 36 / 54 / 74 / 105 / 135 W"
+        },
+        {
+         "k": "Filter cost",
+         "v": "Rs 14,900 gas, Rs 19,300 HEPA, Rs 39,600 for all three from IQAir India"
+        },
+        {
+         "k": "Filter lives",
+         "v": "Pre-filter 12-18 months, gas 15-21, HEPA 36-48"
+        },
+        {
+         "k": "Size",
+         "v": "710 x 380 x 410 mm, 16 kg"
+        }
+       ],
+       "brand": "IQAir",
+       "name": "HealthPro 250 air purifier with V5-Cell gas filter",
+       "price": 131800,
+       "store": "IQAir India",
+       "url": "https://www.iqair.com/in-en/products/air-purifiers/healthpro-plus",
+       "image": "photos/p26/iqair-hp250.jpg",
+       "distinct": "Rs 17,000 to 24,000 of filters a year, on a machine that is Rs 1,31,800",
+       "proof": "Rs 1,31,800 on iqair.com/in-en, IQAir's own India store, read 1 Jan 2027, where it is the single price the page prints. The maker's India technical spec sheet for the HealthPro 250 at 230 V prints the gas filter as a V5-Cell of MultiGas granulated activated carbon plus impregnated activated alumina, about 2.5 kg of media; the particle filter as HyperHEPA H12/13 rated 99.97% at 0.3 micron to EN1822 behind a PreMax F8 pre-filter; and the filter lives as 12-18 months for the pre-filter, 15-21 for the gas filter and 36-48 for the HEPA. Airflow at six speeds is 50, 100, 170, 240, 310 and 440 m³/h, sound pressure at those speeds 22, 31, 39, 44, 50 and 56 dB(A), sound power 32 to 67 dB(A), draw 20 to 135 W. IQAir publishes no CADR on its India product page or in that spec sheet, so this card carries none and does not convert its airflow into one. Replacement filters on the same store, read 1 Jan 2027: V5-Cell Rs 14,900, HyperHEPA Rs 19,300, the three-filter bundle Rs 39,600, which puts the pre-filter at about Rs 5,400. Our arithmetic from those prices and the printed intervals: about Rs 23,750 a year at the shortest lives, Rs 16,950 at the longest, Rs 19,800 at the midpoint - a figure IQAir does not print.",
+       "checked": "2027-01-01"
+      }
+     ]
     },
     {
      "slug": "car-purifiers",
