@@ -216,7 +216,40 @@
     {
      "slug": "replacement-filters",
      "name": "Replacement filters",
-     "state": "read"
+     "picks": [
+      {
+       "brand": "Philips",
+       "name": "PureProtect 3200 HEPA NanoProtect filter FY3200/30, two in the pack",
+       "price": 4995,
+       "store": "Philips India",
+       "url": "https://www.domesticappliances.philips.co.in/products/pureprotect-3200-series-hepa-nanoprotect-filter-fy3200-30",
+       "image": "photos/p27/airfilter-philips-fy3200-1.jpg",
+       "images": [
+        "photos/p27/airfilter-philips-fy3200-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Filtration",
+         "v": "Three layers: integrated HEPA, active carbon and a pre-filter, as the pack prints"
+        },
+        {
+         "k": "Captures",
+         "v": "99.97% of particles down to 0.003 µm, the maker's figure"
+        },
+        {
+         "k": "Life",
+         "v": "Up to one year, and the pack holds two"
+        },
+        {
+         "k": "Fits",
+         "v": "AC3210, AC3220 and AC3221 series; the AC3221 is the Philips purifier on this shelf"
+        }
+       ],
+       "proof": "Rs 4,995 on Philips' own India store for the FY3200/30, read 1 Jan 2027. The maker prints the three layers as an integrated HEPA, an active carbon layer and a pre-filter, a capture of 99.97% of particles down to 0.003 µm, a life of up to one year, and two filters in the box, and it names the three models the filter fits - AC3210, AC3220 and AC3221 - which is what makes this the filter for the Philips purifier already on this shelf.",
+       "checked": "2027-01-01",
+       "distinct": "A year of filters in one box, at the maker's own price"
+      }
+     ]
     }
    ],
    "blurb": "Air purifiers by the air they move and the noise they make moving it, because a purifier you turn off is not cleaning anything."
