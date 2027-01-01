@@ -441,6 +441,39 @@
      "picks": [
       {
        "images": [
+        "photos/p3/wire-havells-hrfr-1-5-a.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Size",
+         "v": "1.5 sq mm, 90 m coil, red"
+        },
+        {
+         "k": "Grade",
+         "v": "HRFR - heat resistant flame retardant PVC"
+        },
+        {
+         "k": "Voltage",
+         "v": "1100 V, to IS 694, copper conductor"
+        }
+       ],
+       "brand": "Havells",
+       "name": "LifeLine Plus S3 HRFR house wire, 1.5 sq mm, 90 m, red",
+       "price": 3432,
+       "store": "Flipkart",
+       "rating": 4.3,
+       "url": "https://www.flipkart.com/havells-hrfr-pvc-1-5-sq-mm-red-90-m-wire/p/itmfhws5hzytghze",
+       "image": "photos/p3/wire-havells-hrfr-1-5-a.jpg",
+       "proof": "Rs 3,432 for the 1.5 sq mm red 90 m coil on Flipkart, read twice at the same figure on 1 Jan 2027 - about Rs 38 a metre, with 4.3 from 6,825 ratings on the listing that carries the price. This is the standard-grade house wire a rewire buys, HRFR rather than the low-fume FR-LF grade, which is why it is the value pick here at less than half the Rs 83 a metre of the Polycab Optima Plus card beside it. The grade figures - HRFR, 1100 V, IS 694, copper conductor, RoHS - are printed on Havells' own box artwork, which is the photograph on this card. Two traps for whoever reads this branch next: the 90 m listings in the Polycab Primma and Optima Plus lines default to a 4 sq mm variant at Rs 8,200 to Rs 9,214, so the pid has to pin 1.5 sq mm or the price is a different product, and the Rs 522 wire sold alongside is copper-clad aluminium, not copper, so it never belongs in this branch however cheap it reads.",
+       "checked": "2027-01-01",
+       "evidenceNote": "First card in the wire branch. The lead frame is the maker's own box and coil on white, which for wire is the honest picture: you are buying a sealed box with a grade printed on it, and the box in the frame is the one that should arrive.",
+       "ratingsNote": "count shared across colours",
+       "ratings": 6825,
+       "bar": "2026-12-30",
+       "distinct": "1.5 sq mm HRFR, 90 m coil, red"
+      },
+      {
+       "images": [
         "photos/p3/wire-polycab-optima-1-5.jpg"
        ],
        "specs": [
@@ -468,7 +501,7 @@
        "rating": 4.4,
        "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm5e6e7af77fc78?pid=ELWGQTCTH7UYPJDW",
        "image": "photos/p3/wire-polycab-optima-1-5.jpg",
-       "proof": "Two reads on the repaired listing, 1 Jan 2027, both Rs 7,498 for the 1.5 sq mm green 90 m wire - about Rs 83 a metre. The card had carried Rs 3,717, a figure that could not be verified while the buy link was stored without its item id; with the link repaired the page reads the same named variant at double, so the page figure stands and the old one is named here rather than dropped. At Rs 83 a metre the card is under review against the rest of the category rather than standing as a value pick.",
+       "proof": "Rs 7,498 for the 1.5 sq mm green 90 m coil on Flipkart, read twice on 1 Jan 2027 after the buy link was repaired - about Rs 83 a metre. This is the Optima Plus FR-LF grade, a low-fume flame-retardant PVC, and it is carded as that: the standard-grade value pick in this branch is Havells LifeLine Plus S3 HRFR at about Rs 38 a metre, so anyone who does not need the low-smoke grade should take the Havells. The old Rs 3,717 is named here because it could not be verified while the buy link was stored without its item id; with the link repaired the page reads the same named variant at double. Two traps for whoever reads this branch next: the 90 m listings in the Polycab Primma and Optima Plus lines default to a 4 sq mm variant at Rs 8,200 to Rs 9,214, so the pid has to pin 1.5 sq mm or the price is a different product, and the Rs 522 wire sold alongside is copper-clad aluminium, not copper, so it never belongs in this branch however cheap it reads.",
        "checked": "2027-01-01",
        "evidenceNote": "First card in the wire branch. The lead frame is the maker's own box and coil on white, which for wire is the honest picture: you are buying a sealed box with a grade printed on it, and the box in the frame is the one that should arrive.",
        "ratingsNote": "count shared across colours",
