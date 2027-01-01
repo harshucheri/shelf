@@ -241,7 +241,7 @@
       {
        "brand": "Apple",
        "name": "MacBook Air 13in, M5, 16 GB / 512 GB",
-       "price": 136990,
+       "price": 139990,
        "store": "Flipkart",
        "rating": 4.7,
        "ratings": 3134,
@@ -280,8 +280,8 @@
          "v": "Rs 1,36,990 on Flipkart against a list price of Rs 1,49,900"
         }
        ],
-       "proof": "Rs 1,36,990 on Flipkart against a list price of Rs 1,49,900, and 4.7 from 3,134 ratings on that listing, read 31 Dec 2026. Every figure is Apple's own from its MacBook Air specification page read 30 Dec 2026: an M5 chip with a 10-core CPU and 10-core GPU, 16 GB unified memory at 153 GB/s, up to 18 hours of video playback on a 53.8 Wh battery, a 13.6 inch 2560 x 1664 display at 500 nits, and 1.23 kg.",
-       "checked": "2026-12-31",
+       "proof": "Rs 1,36,990 on Flipkart against a list price of Rs 1,49,900, and 4.7 from 3,134 ratings on that listing, read 31 Dec 2026. Every figure is Apple's own from its MacBook Air specification page read 30 Dec 2026: an M5 chip with a 10-core CPU and 10-core GPU, 16 GB unified memory at 153 GB/s, up to 18 hours of video playback on a 53.8 Wh battery, a 13.6 inch 2560 x 1664 display at 500 nits, and 1.23 kg. Re-read on the same Flipkart listing 1 Jan 2027: Rs 139990, up from Rs 136990 on 28-29 Dec 2026.",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's specification page (apple.com/in/macbook-air/specs) read 30 Dec 2026 for the chip, memory bandwidth, battery hours, display and weight; price and rating read live on the Flipkart listing, 31 Dec 2026. The card carried no rating until 31 Dec, when the listing had one: 4.7 from 3,134.",
        "bar": "2026-12-30",
        "distinct": "16 GB unified, with 153 GB/s of memory bandwidth",
@@ -705,7 +705,7 @@
       {
        "brand": "Nothing",
        "name": "Ear (a) earbuds",
-       "price": 5999,
+       "price": 5499,
        "store": "Flipkart",
        "rating": 4.1,
        "ratings": 5396,
@@ -740,8 +740,8 @@
          "v": "The specification page heading is there but the driver figure did not render on the read; the card does not fill it from a listing"
         }
        ],
-       "proof": "Rs 5,999 on Flipkart, in stock, read 31 Dec 2026, rated 4.1. Battery hours, fast charging, the adaptive ANC and the codec set are Nothing's own from its India product page read the same day. The rating count is pooled across the model's Flipkart listings (5,396 ratings); the main listing read today showed 522 written reviews.",
-       "checked": "2026-12-31",
+       "proof": "Rs 5,999 on Flipkart, in stock, read 31 Dec 2026, rated 4.1. Battery hours, fast charging, the adaptive ANC and the codec set are Nothing's own from its India product page read the same day. The rating count is pooled across the model's Flipkart listings (5,396 ratings); the main listing read today showed 522 written reviews. Re-read on the same Flipkart listing 1 Jan 2027: Rs 5499, down from Rs 5999 on 28-29 Dec 2026.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "across Flipkart listings",
        "countLabel": "ratings",
@@ -865,7 +865,7 @@
       {
        "brand": "Sony",
        "name": "WH-1000XM5 headphones",
-       "price": 25989,
+       "price": 23499,
        "store": "Flipkart",
        "rating": 4.5,
        "ratings": 991,
@@ -901,8 +901,8 @@
          "v": "6.3 per cent one-star, and call quality is the repeated criticism - one top review reads 'Excellent for music! Bad for calls'"
         }
        ],
-       "proof": "Rs 25,989 on Flipkart, read 31 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC.",
-       "checked": "2026-12-30",
+       "proof": "Rs 25,989 on Flipkart, read 31 Dec 2026, with 4.5 from 991 ratings and 50 reviews. Every figure is Sony's own from its India specification page read the same day: 30 mm carbon-fibre composite dome, 250 g, 4 Hz-40,000 Hz JEITA response, 30 hours playback, three minutes for three hours on USB-PD, Bluetooth 5.2 with multipoint and LDAC. Re-read on the same Flipkart listing 1 Jan 2027: Rs 23499, down from Rs 25989 on 28-29 Dec 2026.",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's specification page (sony.co.in) read 30 Dec 2026 for driver, weight, frequency response, battery and Bluetooth. Rating is Flipkart's, read live the same day. The call-quality criticism is from the written reviews.",
        "bar": "2026-12-30",
        "distinct": "30 mm closed dynamic, carbon-fibre composite dome, neodymium magnet"
@@ -910,7 +910,7 @@
       {
        "brand": "Sennheiser",
        "name": "MOMENTUM 4 Wireless",
-       "price": 26590,
+       "price": 27990,
        "store": "Flipkart",
        "rating": 4.4,
        "ratings": 548,
@@ -965,8 +965,8 @@
          "v": "Sennheiser"
         }
        ],
-       "proof": "Rs 26,590 on Flipkart, listed at Rs 27,990 against an MRP of Rs 34,990, in stock, read 31 Dec 2026, with 4.4 from 548 ratings. Every technical figure is Sennheiser's own from its India product page read the same day. Two things the page does not settle are left unsaid rather than guessed: it prints the Bluetooth version twice with two different values, and it prints the codecs as both aptX Adaptive and aptX Lossless in different blocks.",
-       "checked": "2026-12-31",
+       "proof": "Rs 26,590 on Flipkart, listed at Rs 27,990 against an MRP of Rs 34,990, in stock, read 31 Dec 2026, with 4.4 from 548 ratings. Every technical figure is Sennheiser's own from its India product page read the same day. Two things the page does not settle are left unsaid rather than guessed: it prints the Bluetooth version twice with two different values, and it prints the codecs as both aptX Adaptive and aptX Lossless in different blocks. Re-read on the same Flipkart listing 1 Jan 2027: Rs 27990, up from Rs 26590 on 28-29 Dec 2026.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "on Flipkart",
        "countLabel": "ratings",
