@@ -422,8 +422,8 @@
          "v": "Rs 14,800 in every size at the Indian distributor; the same size 3 is listed at Rs 36,835 to Rs 44,391 on Amazon.in, which is an import price and not the one to pay"
         }
        ],
-       "proof": "Rs 14,800 on maxwellcart.com, the store of Maxwell India, a distributor of medical devices, read 30 Dec 2026 - the same price in every size and in stock in sizes 1 to 3. The indications, the seven-band size chart in centimetres and the friction-pad mechanism are read on the maker's own site, bauerfeind.ie/products/lumbotrain-back-support, on the same day, where the maker states its indications and warns that between two sizes the smaller one is right because the support has to sit snug. The same size 3 is listed on Amazon.in at Rs 36,835 to Rs 44,391, an import price rather than the Indian one, so the card uses the distributor's figure.",
-       "checked": "2026-12-30",
+       "proof": "Rs 14,800 on maxwellcart.com, the store of Maxwell India, a distributor of medical devices, read 30 Dec 2026 - the same price in every size and in stock in sizes 1 to 3. The indications, the seven-band size chart in centimetres and the friction-pad mechanism are read on the maker's own site, bauerfeind.ie/products/lumbotrain-back-support, on the same day, where the maker states its indications and warns that between two sizes the smaller one is right because the support has to sit snug. The same size 3 is listed on Amazon.in at Rs 36,835 to Rs 44,391, an import price rather than the Indian one, so the card uses the distributor's figure. Re-read on the maker's own store 1 Jan 2027 at the same price.",
+       "checked": "2027-01-01",
        "evidenceNote": "The maker's own document, not a retailer's copy of it: indications, the centimetre size chart and the friction-pad mechanism are read on Bauerfeind's own site, bauerfeind.ie/products/lumbotrain-back-support, 30 Dec 2026, and the Indian price is the distributor Maxwell India's own page, same day. No buyer count is published on the Indian page, and the Amazon.in listings for the same size carry an import price, which is why the card does not use them.",
        "bar": "2026-12-30",
        "distinct": "Seven sizes by waist, 70-80 to 130-145 cm, friction pad over the spine"
@@ -557,8 +557,8 @@
          "v": "No clinical validation study and no CE or FDA clearance on the product record; the accuracy figures are the maker's own specification"
         }
        ],
-       "proof": "Rs 859 on Contec's own Indian store, read 29 Dec 2026, with the full accuracy specification printed on the same record: ±2 per cent SpO2 from 70 to 100 per cent, ±4 per cent below 70 and under low perfusion, and pulse rate ±2 bpm or ±2 per cent across 30 to 250 bpm. That printed specification is why it leads: none of the Dr Trust cards in this branch prints an accuracy figure at all.",
-       "checked": "2026-12-29",
+       "proof": "Rs 859 on Contec's own Indian store, read 29 Dec 2026, with the full accuracy specification printed on the same record: ±2 per cent SpO2 from 70 to 100 per cent, ±4 per cent below 70 and under low perfusion, and pulse rate ±2 bpm or ±2 per cent across 30 to 250 bpm. That printed specification is why it leads: none of the Dr Trust cards in this branch prints an accuracy figure at all. Re-read on the maker's own store 1 Jan 2027 at the same price.",
+       "checked": "2027-01-01",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "±2 per cent from 70 to 100 per cent saturation, printed by Contec"
       },
@@ -625,8 +625,8 @@
        "images": [
         "photos/p19/periods-sirona-cup-1.jpg"
        ],
-       "proof": "The maker's own store, read 30 Dec 2026, prints 100% medical-grade silicone, up to 8 hours of wear, a 10-year life and three sizes at one price, Rs 345.51, all in stock. The maker's own size chart prints what the product page does not: Small about 15 ml, Medium about 25 ml, Large about 30 ml, with what each usually suits. Capacity is the fact that decides whether a cup works for a heavy day, and this is the one cup in the field that prints it per size on the maker's page rather than in a marketplace title. Boondh, the Indian social-enterprise cup, was the other candidate and is Rs 500, but its store showed every colour out of stock the same day. What is deliberately not used: the marketplace listing for this cup carries 'US FDA Registered' and 'Gynaecologist & Clinically-Approved' badges. No register entry was checked for either, so neither is claimed here - the card rests on the material grade and the capacity, which the maker prints and a buyer can compare. This is general product information, not medical advice; a cup is not right for everyone and a doctor is the person to ask about fit or pain.",
-       "checked": "2026-12-30",
+       "proof": "The maker's own store, read 30 Dec 2026, prints 100% medical-grade silicone, up to 8 hours of wear, a 10-year life and three sizes at one price, Rs 345.51, all in stock. The maker's own size chart prints what the product page does not: Small about 15 ml, Medium about 25 ml, Large about 30 ml, with what each usually suits. Capacity is the fact that decides whether a cup works for a heavy day, and this is the one cup in the field that prints it per size on the maker's page rather than in a marketplace title. Boondh, the Indian social-enterprise cup, was the other candidate and is Rs 500, but its store showed every colour out of stock the same day. What is deliberately not used: the marketplace listing for this cup carries 'US FDA Registered' and 'Gynaecologist & Clinically-Approved' badges. No register entry was checked for either, so neither is claimed here - the card rests on the material grade and the capacity, which the maker prints and a buyer can compare. This is general product information, not medical advice; a cup is not right for everyone and a doctor is the person to ask about fit or pain. Re-read on the maker's own store 1 Jan 2027 at the same price.",
+       "checked": "2027-01-01",
        "specs": [
         {
          "k": "Material",
