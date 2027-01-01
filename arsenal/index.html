@@ -208,7 +208,7 @@ var GOAL = 10;
 var DOM = {
   ai:{n:"AI",c:"#7c5cff"}, money:{n:"Money",c:"#2fbf71"}, body:{n:"Body",c:"#ff6b4a"},
   mind:{n:"Mind",c:"#f2c94c"}, talk:{n:"Talk",c:"#4aa8ff"}, sci:{n:"Science",c:"#22d3ee"},
-  hist:{n:"History",c:"#c08457"}, skill:{n:"Skill",c:"#ff4d8d"}
+  hist:{n:"History",c:"#c08457"}, skill:{n:"Skill",c:"#ff4d8d"}, trade:{n:"Trading",c:"#f97316"}
 };
 var STAGE_DAYS = [1,3,7,21,60];
 
@@ -274,7 +274,13 @@ function buildQueue(){
 
 var Q = buildQueue();
 
+// The first ten cards are fixed: the strongest openers, chosen by hand, served
+// in this order before the shuffled bank. After them the queue takes over.
+var OPENER = ["mi-004","tr-005","mo-002","bo-007","ai-001","mi-010","ta-002","sc-024","hi-002","sk-003"];
+var open = OPENER.map(function(id){ return BY[id]; }).filter(Boolean);
+
 function nextCard(){
+  if(open.length) return open.shift();
   if(!Q.queue.length){
     if(Q.later.length){
       // everything is scheduled ahead: review the soonest-due half again
