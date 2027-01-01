@@ -1529,7 +1529,10 @@
     {
      "slug": "wood",
      "name": "Wood",
-     "picks": []
+     "picks": [],
+     "state": "working",
+     "stateDate": "2027-01-01",
+     "note": "The IKEA LISABO this branch carried came off on 1 Jan 2027: its product page has gone from IKEA India and IKEA is the only route to it. Nothing has replaced it yet. Checked that day: IKEA's other coffee tables are LACK in particleboard and GLADOM in metal, neither of them wood, and NODELAND at Rs 2,990 rates 3.5 from 53 reviews, under the shelf's rating floor. The next candidates are Urban Ladder's solid wood tables. The branch stays empty until one clears the same bar rather than carrying a weaker card."
     },
     {
      "slug": "marble-and-stone",
