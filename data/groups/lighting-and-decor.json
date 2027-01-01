@@ -946,7 +946,7 @@
       {
        "brand": "SwitchBot",
        "name": "Curtain 3 Rod, retrofit motor for existing curtain rods",
-       "price": 10620,
+       "price": 14250,
        "store": "Architech Labs",
        "url": "https://architechlabs.in/products/switchbot-curtain-3-rod",
        "images": [
@@ -975,8 +975,8 @@
          "v": "SwitchBot Hub for remote, Hub 2 for Matter"
         }
        ],
-       "proof": "Rs 10,620 for one Curtain 3 Rod motor: architechlabs.in prints Rs 9,000 as the online price and adds 18 per cent GST at checkout, read 29 Dec 2026. The card carried Rs 16,815 before this audit and the page no longer supports that figure for a single motor, so it has been corrected to what a buyer pays for one. The page prints 78 x 71 x 205 mm, 280 g, up to 15 kg of curtain, Bluetooth 5.0 and the requirement of a SwitchBot Hub for remote access, which is sold separately.",
-       "checked": "2026-12-29",
+       "proof": "Rs 10,620 for one Curtain 3 Rod motor: architechlabs.in prints Rs 9,000 as the online price and adds 18 per cent GST at checkout, read 29 Dec 2026. The card carried Rs 16,815 before this audit and the page no longer supports that figure for a single motor, so it has been corrected to what a buyer pays for one. The page prints 78 x 71 x 205 mm, 280 g, up to 15 kg of curtain, Bluetooth 5.0 and the requirement of a SwitchBot Hub for remote access, which is sold separately. Re-read twice on 1 Jan 2027 at Rs 14,250, up from the Rs 10,620 this card carried on 29 Dec.",
+       "checked": "2027-01-01",
        "evidenceNote": "What is in it, from SwitchBot's own product page and its Indian seller's listing: the rod version retrofits compatible curtain rods, carries up to 15 kg of curtain, runs on a rechargeable battery with Solar Panel 3 sold separately, connects over Bluetooth 5.0, and gives app control, schedules, QuietDrift and Touch & Go; remote and voice control need a compatible SwitchBot Hub and Matter needs Hub 2. The price is the Indian listing's at Architech Labs, read on 29 Dec: the page prints Rs 14,250 online plus 18% GST calculated at checkout, which is Rs 16,815, and it was Rs 9,000 plus GST when this card was first written, so the base price has risen by more than half; it is the only Indian listing I found that both stocks the rod version and publishes a price, and the page shows stock. The brand is SwitchBot, the Shenzhen smart-home maker whose business is retrofit devices that avoid rewiring. On independent evidence: no lab test of this model that I could find. The review widget on SwitchBot's own European store prints 4.64 out of 5 from 132 reviews, pooled across the rail, rod and accessory versions sold on that one page, which the card shows as 4.6 from 132; the US storefront prints a different count for the same product, and the Indian seller who carries the price publishes no ratings at all, which is why the rating line names the store it came from rather than implying it belongs to the listing being bought from. The field at this money: Aqara's C100 is the better motor on paper - mains power, Matter over Thread without any vendor hub, 1.2 N-m - but it cannot be bought in India today at a published price, and Beakn's motor is stronger still at 100 kg with a five-year warranty but has no installer in Delhi. Both are described in the branch note rather than carded. Conclusion: it wins on being the one motor you can buy in India today, on the rod you already own, without an electrician, and it is not good for heavy curtains, for anyone unwilling to buy a hub, or for anyone expecting to wave at it.",
        "ratingsNote": "no owner count claimed - the Indian store prints none, and the 132 I had was SwitchBot's European store pooled across the versions sold there, which is neither this model's count nor this market's",
        "bar": "2026-12-30",
@@ -1128,8 +1128,8 @@
          "v": "the specific alloy behind the metal frame and the clock's warranty term; both are named as absent rather than guessed"
         }
        ],
-       "proof": "Rs 2,895 on Titan's own store, read 30 Dec 2026. The specification is Titan's own from the same page: a metal-framed wall clock with a glass front, silent sweep movement, 30 x 30 cm, white dial. Flipkart lists several 30 cm Titan wall clocks between Rs 1,595 and Rs 3,095, but none could be matched to model W0007MA03 on the day, so no marketplace score is attached rather than a look-alike's.",
-       "checked": "2026-12-30",
+       "proof": "Rs 2,895 on Titan's own store, read 30 Dec 2026. The specification is Titan's own from the same page: a metal-framed wall clock with a glass front, silent sweep movement, 30 x 30 cm, white dial. Flipkart lists several 30 cm Titan wall clocks between Rs 1,595 and Rs 3,095, but none could be matched to model W0007MA03 on the day, so no marketplace score is attached rather than a look-alike's. Re-read 1 Jan 2027 at Rs 2,895, one left in stock at the time of the read.",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's product page (titan.co.in) read 30 Dec 2026 for the case, movement, size and price. Flipkart's Titan 30 cm listings were checked the same day and could not be matched to the model number, so no marketplace aggregate is attached. The alloy and warranty are not printed by either source.",
        "bar": "2026-12-30",
        "distinct": "a metal frame in rose gold, with a glass front over the dial"

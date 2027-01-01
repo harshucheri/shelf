@@ -1051,8 +1051,8 @@
          "v": "Rs 13,166 for 72 x 30 in at 6 in, up to Rs 19,150 at 72 x 35 in and 8 in"
         }
        ],
-       "proof": "Rs 13,166 for the single 72 x 30 in, against an MRP of Rs 15,133, read in a browser on Duroflex's own product page on 29 Dec 2026, where the page prints 4.6 out of 5 from 17 reviews and the size and thickness ladder and the medium firm rating are printed. That closes the open question of 29 Dec: the review widget is rendered by script, so a plain fetch showed nothing and a browser read shows 4.6 from 17. The warranty is quoted from the Duroflex warranty policy the same day, which runs 1 to 10 years by product, limits failure to sagging of the mattress core, and excludes dips under 1 inch on mattresses up to 5 inches thick and under 1.5 inches above that. The product page states a 15-year warranty and the policy caps at 10, so the card carries the policy and says the two disagree. Re-opened in a browser on Duroflex's own store on 29 Dec 2026: still Rs 13,166.",
-       "checked": "2026-12-29",
+       "proof": "Rs 13,166 for the single 72 x 30 in, against an MRP of Rs 15,133, read in a browser on Duroflex's own product page on 29 Dec 2026, where the page prints 4.6 out of 5 from 17 reviews and the size and thickness ladder and the medium firm rating are printed. That closes the open question of 29 Dec: the review widget is rendered by script, so a plain fetch showed nothing and a browser read shows 4.6 from 17. The warranty is quoted from the Duroflex warranty policy the same day, which runs 1 to 10 years by product, limits failure to sagging of the mattress core, and excludes dips under 1 inch on mattresses up to 5 inches thick and under 1.5 inches above that. The product page states a 15-year warranty and the policy caps at 10, so the card carries the policy and says the two disagree. Re-opened in a browser on Duroflex's own store on 29 Dec 2026: still Rs 13,166. Re-read 1 Jan 2027 on the maker's own page: the 72 x 30 in, 6 in variant is still Rs 13,166 and in stock.",
+       "checked": "2027-01-01",
        "rating": 4.6,
        "ratings": 17,
        "ratingsNote": "on Duroflex's own store, which prints 4.59 from 17 reviews and is shown here to one decimal",
@@ -1393,7 +1393,7 @@
        "name": "Opulent bath towel, 550 GSM, 75 x 150 cm",
        "price": 1249,
        "store": "spaces.in",
-       "url": "https://spaces.in/products/spaces-opulent-dark-blue-solid-100-cotton-550-gsm-dobby-bath-towel-75-x150-cm",
+       "url": "https://spaces.in/products/spaces-opulent-dark-violet-solid-100-cotton-550-gsm-dobby-bath-towel-75-x150-cm",
        "image": "photos/p6/towel-spaces-opulent-550-1.jpg",
        "images": [
         "photos/p6/towel-spaces-opulent-550-1.jpg"
@@ -1417,8 +1417,8 @@
          "v": "75 x 150 cm (30 x 59 in)"
         }
        ],
-       "proof": "Rs 1,249 for the 75 x 150 cm towel on Spaces' own store, read 29 Dec 2026, where the record prints 100% cotton, 550 GSM, dobby weave and the size. No owner count is claimed: the maker's page carries no review block, checked on the rendered page. Re-opened on Spaces' own store on 29 Dec 2026: still Rs 1,249, with no review block on the page.",
-       "checked": "2026-12-29",
+       "proof": "Rs 1,249 for the 75 x 150 cm towel on Spaces' own store, read 29 Dec 2026, where the record prints 100% cotton, 550 GSM, dobby weave and the size. No owner count is claimed: the maker's page carries no review block, checked on the rendered page. Re-opened on Spaces' own store on 29 Dec 2026: still Rs 1,249, with no review block on the page. Re-read 1 Jan 2027: the dark blue listing has gone and its address now lands on SPACES' home page, so this card points at the dark violet, the same 550 GSM dobby towel in the same 75 x 150 cm at the same Rs 1,249.",
+       "checked": "2027-01-01",
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "bar": "2026-12-30",
        "distinct": "550 GSM, printed on the record"

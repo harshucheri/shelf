@@ -1534,7 +1534,7 @@
       {
        "brand": "Rolex",
        "name": "Submariner Date 126610LN, Oystersteel, 41 mm",
-       "price": 1104000,
+       "price": 1206000,
        "store": "Rolex",
        "buyLabel": "Rolex India price",
        "url": "https://www.rolex.com/en-in/watches/submariner/m126610ln-0001",
@@ -1576,8 +1576,8 @@
          "v": "Five years"
         }
        ],
-       "proof": "Read on Rolex's own India pages and at Ethos, an authorised Rolex retailer, on 30 Dec 2026. Rolex prints Rs 11,04,000 for ref 126610LN on its India page, and Ethos prints the same figure as MRP inclusive of GST, so the number is the house price rather than a shop's discount. Rolex prints a 41 mm Oyster case and Oyster bracelet in Oystersteel, a unidirectional 60-minute bezel with a black Cerachrom insert and platinum-coated numerals, waterproofness to 300 m through a Triplock crown, and calibres 3230 and 3235 with the Chronergy escapement, about 70 hours of reserve, the Superlative Chronometer rate of -2 to +2 seconds a day after casing, and a five-year guarantee.",
-       "checked": "2026-12-30",
+       "proof": "Read on Rolex's own India pages and at Ethos, an authorised Rolex retailer, on 30 Dec 2026. Rolex prints Rs 11,04,000 for ref 126610LN on its India page, and Ethos prints the same figure as MRP inclusive of GST, so the number is the house price rather than a shop's discount. Rolex prints a 41 mm Oyster case and Oyster bracelet in Oystersteel, a unidirectional 60-minute bezel with a black Cerachrom insert and platinum-coated numerals, waterproofness to 300 m through a Triplock crown, and calibres 3230 and 3235 with the Chronergy escapement, about 70 hours of reserve, the Superlative Chronometer rate of -2 to +2 seconds a day after casing, and a five-year guarantee. Re-read twice on 1 Jan 2027 at Rs 12,06,000 on Rolex's own India page for reference 126610LN, up from the Rs 11,04,000 this card carried on 30 Dec.",
+       "checked": "2027-01-01",
        "evidenceNote": "Rolex's own India product and collection pages, cross-checked against an authorised retailer's listing of the same reference, read 30 Dec 2026.",
        "bar": "2026-12-30",
        "distinct": "41 mm Oyster case, Oystersteel"
@@ -1686,15 +1686,15 @@
       {
        "name": "Samsung Galaxy Watch8 Classic, 46 mm",
        "brand": "Samsung",
-       "price": 46999,
+       "price": 39999,
        "store": "Samsung",
        "url": "https://www.samsung.com/in/watches/galaxy-watch/galaxy-watch8-classic-46mm-black-bluetooth-sm-l500nzkains/buy",
        "image": "photos/p18/watch-samsung-watch8-classic-1.jpg",
        "images": [
         "photos/p18/watch-samsung-watch8-classic-1.jpg"
        ],
-       "proof": "Samsung's own India buy page for SM-L500NZKA, read 30 Dec 2026, prints Rs 46,999 against an MRP of Rs 54,999, in stock, with the 46 mm Classic shown as the top of the Watch8 line above the 40 mm and 44 mm models. Samsung's release for the Watch8 series, read the same day, prints a 1.34-inch 438x438 Super AMOLED always-on display under Sapphire Crystal for the 46 mm Classic, 5ATM + IP68 water and dust resistance, MIL-STD 810H, a 445 mAh typical battery, and the sensor list: a BioActive sensor (optical bio-signal, electrical heart signal and bioelectrical impedance analysis), temperature sensor, accelerometer, barometer, gyro sensor, geomagnetic sensor, light sensor and a 3D Hall sensor, which is what reads the rotating bezel. Compatibility is printed as Android 12.0 or higher with more than 1.5 GB of memory. The bezel is the reason this is the pick and not the cheaper 40 mm: it is the one control on a smartwatch that works with a wet or gloved thumb, and no other current Android watch has one. Named and not chosen: the Galaxy Watch Ultra (2025), the higher model, shows 'Get stock alert' with no price on Samsung's own buy page the same day - it cannot be bought, so it cannot be picked. Samsung prints a battery capacity but no runtime hours for this model; that absence is stated here rather than filled in with a shop's claim. 445 mAh is capacity, not runtime, and it is not comparable with the 50 hours printed on the Apple card - two different measurements, and putting them side by side would invite a comparison that cannot be made.",
-       "checked": "2026-12-30",
+       "proof": "Samsung's own India buy page for SM-L500NZKA, read 30 Dec 2026, prints Rs 46,999 against an MRP of Rs 54,999, in stock, with the 46 mm Classic shown as the top of the Watch8 line above the 40 mm and 44 mm models. Samsung's release for the Watch8 series, read the same day, prints a 1.34-inch 438x438 Super AMOLED always-on display under Sapphire Crystal for the 46 mm Classic, 5ATM + IP68 water and dust resistance, MIL-STD 810H, a 445 mAh typical battery, and the sensor list: a BioActive sensor (optical bio-signal, electrical heart signal and bioelectrical impedance analysis), temperature sensor, accelerometer, barometer, gyro sensor, geomagnetic sensor, light sensor and a 3D Hall sensor, which is what reads the rotating bezel. Compatibility is printed as Android 12.0 or higher with more than 1.5 GB of memory. The bezel is the reason this is the pick and not the cheaper 40 mm: it is the one control on a smartwatch that works with a wet or gloved thumb, and no other current Android watch has one. Named and not chosen: the Galaxy Watch Ultra (2025), the higher model, shows 'Get stock alert' with no price on Samsung's own buy page the same day - it cannot be bought, so it cannot be picked. Samsung prints a battery capacity but no runtime hours for this model; that absence is stated here rather than filled in with a shop's claim. 445 mAh is capacity, not runtime, and it is not comparable with the 50 hours printed on the Apple card - two different measurements, and putting them side by side would invite a comparison that cannot be made. Re-read twice on 1 Jan 2027 at Rs 39,999 against an MRP of Rs 54,999 for SM-L500NZKA, down from the Rs 46,999 this card carried on 30 Dec.",
+       "checked": "2027-01-01",
        "specs": [
         {
          "k": "Display",
