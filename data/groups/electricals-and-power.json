@@ -550,7 +550,7 @@
          "v": "DHMGCDPF032 sits inside the catalogue's DP C-curve family, which runs from DHMGCDPF006 to DHMGCDPF063"
         }
        ],
-       "proof": "Rs 567 on Flipkart, read 30 Dec 2026, with 4.0 from 15 ratings and one review. The electrical figures are Havells' own, from its consumer switchgear catalogue read the same day: conformity to IS/IEC 60898-1, 10 kA breaking capacity, 6 A to 63 A across B, C and D curves, with C tripping at 5 to 10 times rated current. The catalogue prints the DP C-curve family codes, and this model code falls inside that family.",
+       "proof": "Rs 567 on Flipkart, read 30 Dec 2026, with 4.0 from 15 ratings and one review. The electrical figures are Havells' own, from its consumer switchgear catalogue read the same day: conformity to IS/IEC 60898-1, 10 kA breaking capacity, 6 A to 63 A across B, C and D curves, with C tripping at 5 to 10 times rated current. The catalogue prints the DP C-curve family codes, and this model code falls inside that family. Unconfirmed as of 1 Jan 2027: the page carries no product data for this SKU and shows several figures between Rs 438 and Rs 670 without tying any of them to the 32 A double pole, so the price here is the last one read for this part, on the date on the card.",
        "checked": "2026-12-30",
        "evidenceNote": "Maker's consumer switchgear catalogue (havells.com) read 30 Dec 2026 for the standard, breaking capacity, current range and trip characteristics. The individual catalogue row for this exact code was not isolated - the family is documented and the code falls inside it, which is what the card says. Price and rating read live on the Flipkart listing.",
        "bar": "2026-12-30",
