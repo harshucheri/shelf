@@ -123,8 +123,8 @@
          "v": "No FSSAI licence number. What the page does print is ISO 9001:2015 and the NABL report, and it states itself that the test is composition, not food-contact migration"
         }
        ],
-       "proof": "Rs 1,239 for 1 litre on coppermaster.in, the maker's own store, read 30 Dec 2026 - the page also strikes through Rs 1,481 and shows Rs 1,115.10 beside it, and the card uses the Rs 1,239 headline rather than the deepest number on the page. The metal figures are the maker's own, taken from the NABL report it links (RTCL-41715, ULR TC668326000001859F): 99.20% Cu on a finished bottle sample, lead and cadmium below detection at under 0.005%. Weight 270 g, 22 gauge sheet and the exterior-only lacquer are printed in the same spec table on that page.",
-       "checked": "2026-12-30",
+       "proof": "Rs 1,239 for 1 litre on coppermaster.in, the maker's own store, read 30 Dec 2026 - the page also strikes through Rs 1,481 and shows Rs 1,115.10 beside it, and the card uses the Rs 1,239 headline rather than the deepest number on the page. The metal figures are the maker's own, taken from the NABL report it links (RTCL-41715, ULR TC668326000001859F): 99.20% Cu on a finished bottle sample, lead and cadmium below detection at under 0.005%. Weight 270 g, 22 gauge sheet and the exterior-only lacquer are printed in the same spec table on that page. Re-read on the page that carries the price 1 Jan 2027: the listing still prints the same figure.",
+       "checked": "2027-01-01",
        "evidenceNote": "Maker's printed spec plus an accredited lab report the maker links: NABL-accredited laboratory TC-6683, working to ISO/IEC 17025:2017, report RTCL-41715 with ULR TC668326000001859F, read 30 Dec 2026. That report is composition and heavy-metal screening of a finished bottle sample, not a food-contact migration test, and the maker states that on the page. No FSSAI licence number is printed.",
        "bar": "2026-12-30",
        "distinct": "22 gauge copper sheet, hand hammered and buffed in Moradabad, 25 cm tall"

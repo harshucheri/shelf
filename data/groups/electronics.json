@@ -428,8 +428,8 @@
          "v": "1 year"
         }
        ],
-       "proof": "Rs 36,490 against an MRP of Rs 54,390 on the Reliance Digital listing that names 43UA73506LA, read 29 Dec 2026. LG's own page for the same code gives 109.22 cm, 3840 x 2160 at 60 Hz, WebOS, and its render of the set carries the BEE label at 141.00 units a year.",
-       "checked": "2026-12-29",
+       "proof": "Rs 36,490 against an MRP of Rs 54,390 on the Reliance Digital listing that names 43UA73506LA, read 29 Dec 2026. LG's own page for the same code gives 109.22 cm, 3840 x 2160 at 60 Hz, WebOS, and its render of the set carries the BEE label at 141.00 units a year. Re-read on the page that carries the price 1 Jan 2027: the listing still prints the same figure.",
+       "checked": "2027-01-01",
        "evidenceNote": "Source classes, and which fact came from which. LG, the maker, for everything on the card except the price: 109.22 cm, 3840 x 2160 at 60 Hz, webOS 25, three HDMI inputs supporting eARC and ALLM, two USB 2.0 inputs, the BEE label at 141.00 units a year, and the white-ground render used as the photograph. Reliance Digital, the retailer, for two things only: the price, Rs 36,490 against an MRP of Rs 54,390, and the fact that its listing names 43UA73506LA. Dropped from an earlier draft of this card: a 20 W audio figure and a port count taken from the retailer's bullet list. The ports were then found on LG's own page and kept with LG as the source; the 20 W figure is not on LG's page and is off the card rather than on it flagged. No rating is claimed because the listing carries no count. This branch was a fill, not a market read: the full LED comparison under the research standard replaces it in its turn, and the card says so.",
        "images": [
         "photos/p16/tv-lg-ua7350-43-1.jpg"
@@ -501,8 +501,8 @@
          "v": "600 shots on the finder, 710 on the LCD, CIPA"
         }
        ],
-       "proof": "Read on Sony India's own specifications page for ILCE-7RM6 on 30 Dec 2026. It prints MRP Rs 4,70,990 including all taxes, 66.8 MP effective on a 35.9 x 24.0 mm fully stacked Exmor RS sensor (72.6 MP total), 8K at 29.97p in 10-bit 4:2:2 up to 520 Mbps, five-axis in-body stabilisation rated 8.5 stops at the centre and 7.0 at the periphery to CIPA 2024, a 9.44 million dot Quad-XGA viewfinder at 0.90x, a 3.2-inch 2.09 million dot four-axis monitor, two card slots each taking SD UHS-II or CFexpress Type A, 713 g with battery and card, and 600 shots on the finder or 710 on the LCD to CIPA. Sony prints the MRP on its own page rather than a cart price: the body is sold through Sony centres and authorised dealers in India, so the price is the house MRP and not a shop's discount.",
-       "checked": "2026-12-30",
+       "proof": "Read on Sony India's own specifications page for ILCE-7RM6 on 30 Dec 2026. It prints MRP Rs 4,70,990 including all taxes, 66.8 MP effective on a 35.9 x 24.0 mm fully stacked Exmor RS sensor (72.6 MP total), 8K at 29.97p in 10-bit 4:2:2 up to 520 Mbps, five-axis in-body stabilisation rated 8.5 stops at the centre and 7.0 at the periphery to CIPA 2024, a 9.44 million dot Quad-XGA viewfinder at 0.90x, a 3.2-inch 2.09 million dot four-axis monitor, two card slots each taking SD UHS-II or CFexpress Type A, 713 g with battery and card, and 600 shots on the finder or 710 on the LCD to CIPA. Sony prints the MRP on its own page rather than a cart price: the body is sold through Sony centres and authorised dealers in India, so the price is the house MRP and not a shop's discount. Re-read on the page that carries the price 1 Jan 2027: the listing still prints the same figure.",
+       "checked": "2027-01-01",
        "evidenceNote": "Sony India's own product specifications page, read 30 Dec 2026.",
        "buyLabel": "Sony India price and specs",
        "bar": "2026-12-30",
