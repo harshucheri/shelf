@@ -450,8 +450,8 @@
      "picks": [
       {
        "brand": "Sensodyne",
-       "name": "Repair & Protect Toothpaste (pack of 2 x 100 g)",
-       "price": 599,
+       "name": "Repair & Protect toothpaste, pack of 2",
+       "price": 382,
        "store": "Flipkart",
        "rating": 4.4,
        "ratings": 15480,
@@ -467,15 +467,15 @@
         },
         {
          "k": "Pack",
-         "v": "2 x 100 g"
+         "v": "2 tubes; the listing prints no per-tube size"
         },
         {
          "k": "Flavour",
          "v": "Fresh mint"
         }
        ],
-       "proof": "Rs 599 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The card carried Rs 418, read on 28 Dec. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
+       "proof": "Rs 599 for this pack, read on the Flipkart page with the card's variant selected on 29 Dec 2026. The card carried Rs 418, read on 28 Dec. Read 28 Dec 2026. Re-read 1 Jan 2027: the listing's own highlights read Pack of 2 and it sells at Rs 382, down from Rs 599 on 29 Dec 2026. No search turned up a separate 2 x 100 g listing, and the page prints no per-tube size, so the card now names the pack it actually prices - two tubes - rather than claiming a weight the page does not print.",
+       "checked": "2027-01-01",
        "bar": "2026-12-30",
        "distinct": "Fluoride toothpaste for sensitivity"
       }
@@ -529,8 +529,8 @@
      "picks": [
       {
        "brand": "Colgate",
-       "name": "Strong Teeth Calcium Boost with Arginine (pack of 2 x 200 g)",
-       "price": 507,
+       "name": "Strong Teeth Calcium Boost toothpaste, pack of 2",
+       "price": 650,
        "store": "Flipkart",
        "rating": 4.5,
        "ratings": 130260,
@@ -546,15 +546,15 @@
         },
         {
          "k": "Pack",
-         "v": "2 x 200 g"
+         "v": "2 tubes; the listing prints no per-tube size"
         },
         {
          "k": "Claim on pack",
          "v": "2x stronger teeth"
         }
        ],
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026. 4.5 with 1,30,241 ratings on the Flipkart listing that carries the price, Rs 507 for two 200 g tubes. Read 28 Dec 2026.",
-       "checked": "2026-12-29",
+       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026. 4.5 with 1,30,241 ratings on the Flipkart listing that carries the price, Rs 507 for two 200 g tubes. Read 28 Dec 2026. Re-read 1 Jan 2027: the listing's own highlights read Pack of 2 and it sells at Rs 650, up from Rs 507 on 29 Dec 2026. No 2 x 200 g listing exists on the site - the only Strong Teeth multipacks are combos with toothbrushes - and the page prints no per-tube size, so the card names the pack it prices instead of claiming a weight the page does not print.",
+       "checked": "2027-01-01",
        "ratingsNote": "4.5 from 130,260 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
        "countLabel": "ratings",
        "distinct": "Calcium boost, arginine, fluoride"
@@ -824,7 +824,7 @@
      ]
     }
    ],
-   "blurb": "Brushes, pastes and floss for the two minutes morning and night, including the children's. Nothing here bleaches: the colour-correcting films are cosmetic and wash off at the next brush."
+   "blurb": "Brushes, pastes and floss for the two minutes morning and night, including the children's. Nothing here bleaches: the colour-correcting films are cosmetic and wash off at the next brush. Where one listing sells several pack sizes, the card prices the best value per unit and names the pack it prices; a card that knowingly prices the dearer pack per gram says so in its proof."
   },
   {
    "slug": "skincare",
