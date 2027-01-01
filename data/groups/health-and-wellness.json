@@ -663,8 +663,42 @@
     {
      "slug": "overnight-protection",
      "name": "Overnight protection",
-     "picks": [],
-     "state": "unread"
+     "picks": [
+      {
+       "images": [
+        "photos/p27/sirona-superr-410.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Overnight pad, 410 mm long, XXXL, with an extra-wide back and two wings"
+        },
+        {
+         "k": "Pack",
+         "v": "10 pads"
+        },
+        {
+         "k": "Printed on the box",
+         "v": "Overnight, heavy flow and maternity; up to 8 hours; extra-wide back; dual wing support"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 266.31 for 10, about Rs 26.63 a pad"
+        }
+       ],
+       "brand": "Sirona",
+       "name": "Superr Pads 410 mm, pack of 10 (XXXL)",
+       "price": 266.31,
+       "store": "Sirona",
+       "url": "https://www.thesirona.com/products/superr-pads-410-mm-pack-of-10",
+       "image": "photos/p27/sirona-superr-410.jpg",
+       "distinct": "410 mm with an extra-wide back, so a night's turning does not end in a sheet change",
+       "proof": "Rs 266.31 for a pack of 10 on thesirona.com, the maker's own store, read 2 Jan 2027, in stock. About Rs 26.63 a pad. The box prints the three things that matter for a night: 410 mm of length, an extra-wide back, and dual wings - the length is roughly half again a standard 280 mm pad, and the maker says the extra width and wings are there to stop back leaks as you change position. The maker also describes a thick, high-capacity core for heavy flow and says the pad is dermatologically tested, which is the one quality claim on the box that is a test rather than a description. Its sibling, the Comfort+ 410 mm at Rs 177.21 for 10, is the same length with a thinner core: this one is the same shape built for heavier nights, which is why it is the pick here and not the cheaper box. The maker's leak-free and rash-free lines carry asterisks, so this card repeats the printed length, width and wings rather than the claim.",
+       "checked": "2027-01-02"
+      }
+     ],
+     "gate": "A length and a back width printed on the pack, since overnight protection is coverage first.",
+     "note": "A night pad is a coverage problem before it is anything else: a 280 mm day pad leaves the back exposed the moment you turn over. This branch is for pads long enough and wide enough at the back to last a night, so a card here prints the length and says what the back does. Reusable options - period underwear, cloth pads - belong in their own branches."
     },
     {
      "slug": "period-underwear",
