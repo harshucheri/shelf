@@ -321,7 +321,42 @@
     {
      "slug": "fabric-care",
      "name": "Fabric care",
-     "state": "read"
+     "gate": "A printed ingredient line, because fabric care is mostly about what the bottle leaves out.",
+     "note": "Delicates and woollens are not a harder wash, they are a different one: enzymes, bleach and optical brighteners that clean cotton will thin silk and felt wool over a few washes. This branch is for the bottle you keep for those clothes, so a card here prints the ingredient line and says what is absent from it. Everyday detergent belongs in the detergent branches.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/bubblenut-delicates-wash.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A silk and wool wash built on soapnut saponin instead of detergent surfactants"
+        },
+        {
+         "k": "Printed ingredients",
+         "v": "Saponin extract from soapnut, water, essential oil, gum, preservatives - five things, and no bleach, no optical brightener, no sulphate"
+        },
+        {
+         "k": "Pack",
+         "v": "1.8 litres"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 599 for 1.8 litres, about Rs 333 a litre"
+        }
+       ],
+       "brand": "BubbleNut Wash",
+       "name": "Natural Delicates Wash for silk and wool, 1.8 litres",
+       "price": 599,
+       "store": "BubbleNut Wash",
+       "url": "https://bubblenutwash.com/products/pure-soapnut-liquid-silk-and-woolen-wash",
+       "image": "photos/p27/bubblenut-delicates-wash.jpg",
+       "distinct": "Soapnut saponin and five ingredients, for the clothes a normal detergent ruins",
+       "proof": "Rs 599 for 1.8 litres on bubblenutwash.com, the maker's own store, read 2 Jan 2027, in stock. About Rs 333 a litre, against dry cleaning a single silk blouse. The ingredient line is printed and short: saponin extract from soapnut, water, essential oil, gum, preservatives. What is missing is the point - no bleach, no optical brightener, no sulphate, no enzyme cocktail, which is what actually degrades silk and wool over a few washes. Saponin is the same mild surfactant Indian households washed silk with for generations, and the maker states the wash water is biodegradable enough for plants. This is not the right bottle for a cotton load; it is the one for the sarees, the woollens and the delicates that otherwise go to the dry cleaner.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "What washes the clothes: liquid for the machine you have, a bar for the collar, and the care that keeps them lasting."
