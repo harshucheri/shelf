@@ -60,12 +60,86 @@
     {
      "slug": "millet-flour",
      "name": "Millet flours",
-     "state": "unread"
+     "gate": "A named millet, a stated process, and a price per kilogram you can compare with wheat.",
+     "note": "Millet flour is sold on the grain and the milling. Sprouted and stone-ground is the better end: the sprouting cuts the phytate that locks up the minerals, and stone-grinding keeps the bran in. This branch prices every card per kilogram so a 500 g pack of ragi can be held against a 5 kg bag of atta.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/two-brothers-ragi-flour.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Grain",
+         "v": "Ragi (finger millet), sprouted: soaked over 24 hours, sprouted in cotton cloth, sun-dried"
+        },
+        {
+         "k": "Milled",
+         "v": "Stone-ground, unpolished"
+        },
+        {
+         "k": "Pack",
+         "v": "500 g"
+        },
+        {
+         "k": "Price per kg",
+         "v": "Rs 642 a kilogram at this pack size"
+        }
+       ],
+       "brand": "Two Brothers Organic Farms",
+       "name": "Sprouted Ragi Flour (Nachni Satva), stoneground, 500 g",
+       "price": 321,
+       "store": "Two Brothers Organic Farms",
+       "url": "https://twobrothersindiashop.com/products/sprouted-ragi-flour-nachni-satva-500g-copy",
+       "image": "photos/p27/two-brothers-ragi-flour.jpg",
+       "distinct": "Ragi that was sprouted before it was stoneground, not just milled",
+       "proof": "Rs 321 for 500 g on twobrothersindiashop.com, the farm's own store, read 2 Jan 2027, in stock. The maker prints the process rather than just the grain: ragi soaked for over 24 hours, sprouted wrapped in cotton cloth, sun-dried, then stone-ground unpolished. Sprouting is the reason to buy this over a plain ragi flour - it lowers the phytate that binds the grain's calcium and iron, which is the whole point of eating ragi, and it is a step a mill cannot skip and still call the flour sprouted. The pack prints 500 g and the card prices it per kilogram so it can be compared with a plain ragi flour.",
+       "checked": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "atta",
      "name": "Atta and wheat flour",
-     "state": "unread"
+     "gate": "A stated wheat - ideally khapli or another heirloom - a stated blend, and a price per kilogram.",
+     "note": "Atta is the flour a household buys most and reads least. The card that matters is the one that says what the wheat is, whether anything else is in the blend, and what a kilogram costs - not the one that says 'chakki fresh'.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/two-brothers-khapli-atta.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Base",
+         "v": "Khapli (emmer wheat), 50 per cent of the blend by the pack's own print, with 50 per cent other grains"
+        },
+        {
+         "k": "Grains listed",
+         "v": "The maker's page names eight: khapli, jowar, jau, ragi, soybean, kulthi, chana and alsi"
+        },
+        {
+         "k": "Milled",
+         "v": "Stone-ground"
+        },
+        {
+         "k": "Pack",
+         "v": "5 kg, best before 9 months from packing"
+        },
+        {
+         "k": "Price per kg",
+         "v": "Rs 160.60 a kilogram at the 5 kg pack"
+        }
+       ],
+       "brand": "Two Brothers Organic Farms",
+       "name": "Khapli Multigrain Atta, stoneground, 5 kg",
+       "price": 803,
+       "store": "Two Brothers Organic Farms",
+       "url": "https://twobrothersindiashop.com/products/khapli-multigrain-atta-5kg-10kg",
+       "image": "photos/p27/two-brothers-khapli-atta.jpg",
+       "distinct": "Half emmer wheat, half other grains, stone-ground - not just wheat with a claim",
+       "proof": "Rs 803 for 5 kg on twobrothersindiashop.com, the farm's own store, read 2 Jan 2027, in stock; the 10 kg is Rs 1,396. Khapli is emmer wheat, an heirloom grain with a lower glycemic response than the modern hybrid wheats most atta is milled from, and the pack prints 50 per cent khapli wheat with 50 per cent supergrains, stone-ground, rich in protein and dietary fibre, and NABL lab tested. One thing the card will not smooth over: the pack prints 50/50 and lists six grains on the front, while the maker's own page describes eight - khapli, jowar, jau, ragi, soybean, kulthi, chana and alsi. The card carries the pack's split and the page's list, and does not pick one. The page prints no protein or fibre number, so the card does not claim one.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ]
   },
