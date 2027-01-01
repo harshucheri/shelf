@@ -13,370 +13,217 @@
 <style>
 :root{
   --bg:#07080a; --fg:#f4f5f7; --muted:#8b9099; --line:rgba(255,255,255,.09);
-  --ok:#2fbf71; --no:#ff5252; --accent:#7c5cff;
-  --pad:22px;
+  --accent:#7c5cff; --pad:24px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   -webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
 body{height:100dvh;overflow:hidden}
-
-/* ---------- feed ---------- */
-#feed{
-  height:100dvh;overflow-y:scroll;overflow-x:hidden;
-  scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;
-  scrollbar-width:none;
-}
+#feed{height:100dvh;overflow-y:scroll;overflow-x:hidden;scroll-snap-type:y mandatory;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
 #feed::-webkit-scrollbar{display:none}
 
 .card{
-  position:relative;height:100dvh;width:100%;
-  scroll-snap-align:start;scroll-snap-stop:always;
-  display:flex;flex-direction:column;
-  padding:calc(env(safe-area-inset-top) + 52px) var(--pad) calc(env(safe-area-inset-bottom) + 26px);
-  background:radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, var(--c) 12%, transparent) 0%, transparent 62%), var(--bg);
-  border-bottom:1px solid var(--line);
+  position:relative;height:100dvh;width:100%;scroll-snap-align:start;scroll-snap-stop:always;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:calc(env(safe-area-inset-top) + 64px) var(--pad) calc(env(safe-area-inset-bottom) + 40px);
+  background:radial-gradient(120% 70% at 50% 0%, color-mix(in srgb, var(--c) 13%, transparent) 0%, transparent 60%), var(--bg);
 }
 .card .chip{
-  display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
-  font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);
-  background:color-mix(in srgb,var(--c) 12%,transparent);
-  padding:6px 10px;border-radius:999px;
+  position:absolute;top:calc(env(safe-area-inset-top) + 56px);left:var(--pad);
+  font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c);opacity:.9;
 }
-.card .mid{
-  flex:1;display:flex;flex-direction:column;justify-content:center;
-  padding:14px 0 10px;overflow-y:auto;scrollbar-width:none;
-}
-.card .mid::-webkit-scrollbar{display:none}
-.card h2{
-  margin:0 0 14px;font-size:clamp(24px,7.2vw,32px);line-height:1.12;
-  letter-spacing:-.02em;font-weight:800;
-}
-.card .body{
-  margin:0;font-size:clamp(16.5px,4.7vw,19px);line-height:1.45;color:#e6e8ec;
-  letter-spacing:-.005em;
-}
-.card .body b{color:#fff}
 .card .src{
-  margin:14px 0 0;font-size:12px;line-height:1.4;color:var(--muted);
-  border-left:2px solid color-mix(in srgb,var(--c) 55%,transparent);padding-left:9px;
+  margin:20px 0 0;font-size:12px;line-height:1.45;color:var(--muted);
+  border-left:2px solid color-mix(in srgb,var(--c) 55%,transparent);padding-left:10px;
 }
+.card .src b{color:#b9bec6;font-weight:600}
 
-/* ---------- quiz ---------- */
-.quiz{margin-top:auto}
-.quiz .q{
-  margin:0 0 10px;font-size:15px;line-height:1.35;font-weight:650;color:#fff;
-}
-.opts{display:flex;flex-direction:column;gap:8px}
-.opt{
-  appearance:none;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.045);
-  color:var(--fg);font:inherit;font-size:15.5px;line-height:1.3;font-weight:550;
-  text-align:left;padding:13px 14px;border-radius:14px;width:100%;
-  transition:background .13s ease,border-color .13s ease,transform .1s ease;
-}
-.opt:active{transform:scale(.985)}
-.opt.right{background:rgba(47,191,113,.18);border-color:var(--ok);color:#b9ffd8}
-.opt.wrong{background:rgba(255,82,82,.16);border-color:var(--no);color:#ffc4c4}
-.opt.dim{opacity:.45}
-.exp{
-  margin:11px 0 0;font-size:13.5px;line-height:1.4;color:#c9cdd4;
-  max-height:0;overflow:hidden;transition:max-height .22s ease;
-}
-.exp.show{max-height:300px}
-.exp b{color:#fff}
-.next{
-  text-align:right;margin-top:10px;height:14px;
-  opacity:0;transition:opacity .2s ease;
-  font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--muted);pointer-events:none;
-}
-.next.show{opacity:1}
+/* shape: body */
+.body h2{margin:0 0 16px;font-size:clamp(25px,7.4vw,34px);line-height:1.1;letter-spacing:-.025em;font-weight:820}
+.body p{margin:0;font-size:clamp(16.5px,4.8vw,19.5px);line-height:1.45;color:#e6e8ec}
 
-/* ---------- hud ---------- */
-#hud{
-  position:fixed;top:0;left:0;right:0;z-index:20;
-  padding:calc(env(safe-area-inset-top) + 10px) 16px 10px;
+/* shape: statement - one big line, nothing else */
+.statement h2{margin:0;font-size:clamp(32px,9.6vw,46px);line-height:1.04;letter-spacing:-.035em;font-weight:860}
+
+/* shape: stat - a huge number and one line */
+.stat .big{
+  font-size:clamp(78px,26vw,140px);line-height:.86;letter-spacing:-.05em;font-weight:900;
+  color:#fff;margin:0 0 18px;
+}
+.stat .big small{display:block;font-size:clamp(15px,4.4vw,18px);font-weight:700;letter-spacing:.02em;
+  color:var(--c);margin-top:14px;text-transform:none}
+.stat p{margin:0;font-size:clamp(17px,4.9vw,20px);line-height:1.4;color:#e6e8ec}
+
+/* shape: quote - the line, then who said it */
+.quote blockquote{margin:0;font-size:clamp(24px,6.8vw,31px);line-height:1.22;letter-spacing:-.02em;font-weight:700;color:#fff}
+.quote blockquote:before{content:"";display:block;width:34px;height:3px;background:var(--c);margin-bottom:20px;border-radius:2px}
+.quote p{margin:18px 0 0;font-size:15px;line-height:1.45;color:#c9cdd4}
+
+/* shape: list - three short lines */
+.list h2{margin:0 0 20px;font-size:clamp(23px,6.6vw,29px);line-height:1.15;letter-spacing:-.02em;font-weight:820}
+.list ul{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding-left:26px;margin-bottom:14px;font-size:clamp(16px,4.6vw,18.5px);line-height:1.38;color:#e6e8ec}
+.list li:before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:var(--c)}
+
+/* shape: compare - two sides */
+.compare .vs{display:flex;gap:14px;margin:0 0 18px}
+.compare .side{flex:1;border-top:2px solid var(--c);padding-top:12px}
+.compare .side .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:8px}
+.compare .side .v{font-size:clamp(17px,4.8vw,20px);line-height:1.3;font-weight:700;color:#fff}
+.compare p{margin:0;font-size:clamp(15.5px,4.4vw,17.5px);line-height:1.45;color:#c9cdd4}
+
+/* hud */
+#hud{position:fixed;top:0;left:0;right:0;z-index:20;
+  padding:calc(env(safe-area-inset-top) + 12px) 18px 10px;
   display:flex;align-items:center;justify-content:space-between;gap:10px;
-  background:linear-gradient(to bottom,rgba(7,8,10,.94),rgba(7,8,10,0));
-  pointer-events:none;
-}
-#hud .left{display:flex;align-items:center;gap:12px;pointer-events:auto}
-#hud .stat{display:flex;align-items:baseline;gap:5px;font-size:13px;color:var(--muted);font-weight:650}
-#hud .stat b{font-size:16px;color:#fff;font-weight:800;letter-spacing:-.01em}
-#hud .brand{font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#fff;opacity:.5}
-#hud button{
-  pointer-events:auto;appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.05);
-  color:#fff;font:inherit;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px;
-}
-#bar{position:fixed;top:0;left:0;height:2px;background:#fff;opacity:.55;z-index:21;width:0;transition:width .3s ease}
+  background:linear-gradient(to bottom,rgba(7,8,10,.92),rgba(7,8,10,0));pointer-events:none}
+#hud .brand{font-size:11px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:#fff;opacity:.42}
+#hud .right{display:flex;align-items:baseline;gap:6px;font-size:12px;color:var(--muted);font-weight:650;pointer-events:none}
+#hud .right b{font-size:14px;color:#fff;font-weight:800}
+#bar{position:fixed;top:0;left:0;height:2px;background:#fff;opacity:.5;z-index:21;width:0;transition:width .4s ease}
 
-/* ---------- intro ---------- */
+/* intro */
 #intro[hidden]{display:none}
-#intro{
-  position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column;
-  justify-content:center;padding:28px;gap:16px;
-  padding-top:calc(env(safe-area-inset-top) + 28px);padding-bottom:calc(env(safe-area-inset-bottom) + 28px);
-}
-#intro h1{margin:0;font-size:40px;line-height:1;letter-spacing:-.035em;font-weight:900}
-#intro .sub{margin:0;color:var(--muted);font-size:15px;line-height:1.45}
-#intro ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:11px}
-#intro li{display:flex;gap:11px;font-size:15.5px;line-height:1.35;color:#dfe2e7}
-#intro li span{color:var(--accent);font-weight:900}
-#intro .go{
-  appearance:none;border:0;background:#fff;color:#07080a;font:inherit;font-weight:800;font-size:17px;
-  padding:17px;border-radius:16px;margin-top:8px;
-}
+#intro{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column;
+  justify-content:center;padding:30px;gap:14px;
+  padding-top:calc(env(safe-area-inset-top) + 30px);padding-bottom:calc(env(safe-area-inset-bottom) + 30px)}
+#intro h1{margin:0;font-size:44px;line-height:.95;letter-spacing:-.045em;font-weight:900}
+#intro .sub{margin:0;color:var(--muted);font-size:16px;line-height:1.4}
+#intro .go{appearance:none;border:0;background:#fff;color:#07080a;font:inherit;font-weight:800;font-size:17px;
+  padding:18px;border-radius:16px;margin-top:10px}
 #intro .tiny{font-size:12px;color:#5f646c;text-align:center}
-
-/* ---------- stats sheet ---------- */
-#sheet{
-  position:fixed;inset:0;z-index:45;background:rgba(4,5,6,.86);backdrop-filter:blur(10px);
-  display:none;flex-direction:column;justify-content:flex-end;
-}
-#sheet.open{display:flex}
-#sheet .panel{
-  background:#0d0f13;border-top:1px solid var(--line);border-radius:22px 22px 0 0;
-  padding:20px 20px calc(env(safe-area-inset-bottom) + 22px);max-height:88dvh;overflow-y:auto;
-}
-#sheet h3{margin:0 0 4px;font-size:20px;letter-spacing:-.02em}
-#sheet .sub{color:var(--muted);font-size:13px;margin:0 0 16px}
-.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
-.row:last-child{border-bottom:0}
-.row .k{color:#dfe2e7;display:flex;align-items:center;gap:8px}
-.dot{width:8px;height:8px;border-radius:50%}
-.row .v{color:var(--muted);font-variant-numeric:tabular-nums}
-.row .v b{color:#fff}
-#sheet .close{margin-top:14px;width:100%;appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-weight:700;padding:14px;border-radius:14px}
-.big{display:flex;gap:10px;margin-bottom:6px}
-.big div{flex:1;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:12px}
-.big span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.big b{display:block;font-size:24px;margin-top:4px;letter-spacing:-.02em}
 </style>
 </head>
 <body>
 
 <div id="bar"></div>
 <div id="hud">
-  <div class="left">
-    <div class="stat"><b id="h-streak">0</b>day streak</div>
-    <div class="stat"><b id="h-known">0</b>known</div>
-  </div>
-  <button id="h-more">Progress</button>
+  <div class="brand">Arsenal</div>
+  <div class="right"><b id="h-streak">0</b> day streak · <b id="h-read">0</b> read</div>
 </div>
 
-<main id="feed" aria-live="polite"></main>
+<main id="feed"></main>
 
 <div id="intro" hidden>
   <h1>Arsenal</h1>
-  <p class="sub">One idea per card. Twenty seconds. Tap the answer and it tells you if you actually got it.</p>
-  <ul>
-    <li><span>01</span>Swipe up. There is no end and nothing to buy.</li>
-    <li><span>02</span>Miss one and it comes back later in this same run.</li>
-    <li><span>03</span>Know it and it stops showing up. That is the only way a card retires.</li>
-    <li><span>04</span>Ten cards a day keeps the streak.</li>
-  </ul>
+  <p class="sub">Swipe up. One idea per screen. Nothing to answer, nothing to buy.</p>
   <button class="go" id="start">Start</button>
-  <p class="tiny">Everything here is checkable. Sources sit on the cards that use a number.</p>
+  <p class="tiny">Ten cards a day keeps the streak. What you have already read will not come back.</p>
 </div>
 
-<div id="sheet">
-  <div class="panel">
-    <h3>What you know</h3>
-    <p class="sub" id="s-sub"></p>
-    <div class="big">
-      <div><span>Streak</span><b id="s-streak">0</b></div>
-      <div><span>Today</span><b id="s-today">0</b></div>
-      <div><span>Known</span><b id="s-known">0</b></div>
-    </div>
-    <div id="s-rows"></div>
-    <button class="close" id="s-close">Back to the feed</button>
-  </div>
-</div>
-
-<script src="cards.js?v=336"></script>
+<script src="cards.js?v=309"></script>
 <script>
 (function(){
 "use strict";
 var ALL = window.ARSENAL || [];
-var BY = {};
-ALL.forEach(function(c){ BY[c.id] = c; });
+var BY = {}; ALL.forEach(function(c){ BY[c.id] = c; });
 
-var KEY = "arsenal.v1";
+var KEY = "arsenal.v2";
 var GOAL = 10;
 var DOM = {
   ai:{n:"AI",c:"#7c5cff"}, money:{n:"Money",c:"#2fbf71"}, body:{n:"Body",c:"#ff6b4a"},
   mind:{n:"Mind",c:"#f2c94c"}, talk:{n:"Talk",c:"#4aa8ff"}, sci:{n:"Science",c:"#22d3ee"},
   hist:{n:"History",c:"#c08457"}, skill:{n:"Skill",c:"#ff4d8d"}, trade:{n:"Trading",c:"#f97316"}
 };
-var STAGE_DAYS = [1,3,7,21,60];
 
 function load(){
-  try{ var s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1) return s; }catch(e){}
-  return {v:1, cards:{}, days:{}, seen:0, right:0};
+  try{ var s = JSON.parse(localStorage.getItem(KEY)); if(s && s.v===2) return s; }catch(e){}
+  return {v:2, seen:{}, days:{}, count:0};
 }
 var S = load();
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
-
-function today(){ var d=new Date(); return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate()); }
 function p2(n){ return n<10?"0"+n:""+n; }
+function today(){ var d=new Date(); return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate()); }
 function dayShift(n){ var d=new Date(); d.setDate(d.getDate()+n); return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate()); }
-function rec(id){ return S.cards[id] || (S.cards[id] = {st:0,due:0,ok:0,no:0}); }
-function stageOf(id){ var r=S.cards[id]; return r?r.st:0; }
-
 function streak(){
-  var n=0, i=0, t=today();
-  if((S.days[t]||0) < GOAL) i=-1;           // today not counted yet, start from yesterday
+  var n=0, i = ((S.days[today()]||0) >= GOAL) ? 0 : -1;
   while(true){
-    var d = dayShift(i); var c = S.days[d]||0;
-    if(c>=GOAL){ n++; i--; } else break;
-    if(n>400) break;
+    if((S.days[dayShift(i)]||0) >= GOAL){ n++; i--; } else break;
+    if(n>500) break;
   }
   return n;
 }
-function knownCount(){ var n=0; for(var id in S.cards){ if(S.cards[id].st>=3) n++; } return n; }
-function learnedCount(){ var n=0; for(var id in S.cards){ if(S.cards[id].ok>0) n++; } return n; }
+function hud(){
+  document.getElementById("h-streak").textContent = streak();
+  document.getElementById("h-read").textContent = S.count || 0;
+  document.getElementById("bar").style.width = Math.min(100, ((S.days[today()]||0)/GOAL)*100) + "%";
+}
 
-/* ---------- scheduling ---------- */
 function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
-
 function interleave(list){
-  // order a list so no two neighbours share a domain when avoidable
   var out=[], pool=list.slice(), last=null;
   while(pool.length){
     var pick=-1;
     for(var i=0;i<pool.length;i++){ if(pool[i].d!==last){ pick=i; break; } }
     if(pick<0) pick=0;
-    var c = pool.splice(pick,1)[0];
-    out.push(c); last = c.d;
+    var c=pool.splice(pick,1)[0]; out.push(c); last=c.d;
   }
   return out;
 }
-
-function buildQueue(){
-  var now = Date.now(), due=[], fresh=[], later=[];
-  ALL.forEach(function(c){
-    var r = S.cards[c.id];
-    if(!r || (r.ok===0 && r.st===0)) fresh.push(c);
-    else if(r.due<=now) due.push(c);
-    else later.push(c);
-  });
-  shuffle(due); shuffle(fresh);
-  var q=[], a=due, b=fresh, turn=0;
-  while(a.length||b.length){
-    var src = (turn%2===0) ? a : b;
-    if(!src.length) src = (src===a)?b:a;
-    q.push(src.pop()); turn++;
-  }
-  return {queue: interleave(q), later: shuffle(later)};
+function fresh(){ return ALL.filter(function(c){ return !S.seen[c.id]; }); }
+function queue(){
+  var f = fresh();
+  if(!f.length){ S.seen = {}; save(); f = ALL.slice(); }   // read everything: start again
+  return interleave(shuffle(f));
 }
+var Q = queue();
 
-var Q = buildQueue();
-
-// The first ten cards are fixed: the strongest openers, chosen by hand, served
-// in this order before the shuffled bank. After them the queue takes over.
 var OPENER = ["mi-004","tr-005","mo-002","bo-007","ai-001","mi-010","ta-002","sc-024","hi-002","sk-003"];
 var open = OPENER.map(function(id){ return BY[id]; }).filter(Boolean);
 
 function nextCard(){
-  if(open.length) return open.shift();
-  if(!Q.queue.length){
-    if(Q.later.length){
-      // everything is scheduled ahead: review the soonest-due half again
-      Q.later.sort(function(x,y){ return (S.cards[x.id]||{due:0}).due - (S.cards[y.id]||{due:0}).due; });
-      Q.queue = interleave(Q.later.splice(0, Math.ceil(Q.later.length/2)));
-    } else {
-      Q = buildQueue();
-    }
+  while(open.length){
+    var o = open.shift();
+    if(!S.seen[o.id]) return o;
   }
-  return Q.queue.shift() || null;
+  while(Q.length){
+    var c = Q.shift();
+    if(!S.seen[c.id]) return c;
+  }
+  Q = queue();
+  return Q.shift() || null;
 }
 
-/* ---------- rendering ---------- */
 var feed = document.getElementById("feed");
-var built = 0, live = [];   // live card elements with unanswered quizzes
-
 function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
-
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
 function renderCard(c){
-  var d = DOM[c.d] || {n:c.d,c:"#7c5cff"};
-  var sec = el("section","card");
+  var d = DOM[c.d] || {n:c.d, c:"#7c5cff"};
+  var sh = c.sh || "body";
+  var sec = el("section","card "+sh);
   sec.style.setProperty("--c", d.c);
   sec.dataset.id = c.id;
-
   sec.appendChild(el("div","chip", esc(d.n)));
 
-  var mid = el("div","mid");
-  mid.appendChild(el("h2",null, esc(c.t)));
-  mid.appendChild(el("p","body", c.b));
-  if(c.s) mid.appendChild(el("p","src", "Source: "+esc(c.s)));
-  sec.appendChild(mid);
-
-  var quiz = el("div","quiz");
-  quiz.appendChild(el("p","q", esc(c.q)));
-  var opts = el("div","opts");
-  var btns = [];
-  var order = c.o.map(function(_, i){ return i; });
-  shuffle(order);
-  order.forEach(function(oi){
-    var b = el("button","opt", esc(c.o[oi]));
-    b.type="button";
-    b.dataset.i = oi;
-    b.addEventListener("click", function(){ answer(sec, c, oi, btns, exp, nx); });
-    opts.appendChild(b); btns.push(b);
-  });
-  quiz.appendChild(opts);
-  var exp = el("p","exp", c.e ? esc(c.e) : "");
-  quiz.appendChild(exp);
-  sec.appendChild(quiz);
-  var nx = el("div","next","Swipe up");
-  sec.appendChild(nx);
-
-  return sec;
-}
-
-function answer(sec, c, choice, btns, exp, nx){
-  if(sec.dataset.done) return;
-  sec.dataset.done = "1";
-  var right = (choice === c.a);
-  var r = rec(c.id);
-  var t = today();
-
-  btns.forEach(function(b){
-    var i = parseInt(b.dataset.i, 10);
-    if(i===c.a) b.classList.add("right");
-    else if(i===choice) b.classList.add("wrong");
-    else b.classList.add("dim");
-    b.disabled = true;
-  });
-  if(exp.textContent) exp.classList.add("show");
-  nx.classList.add("show");
-
-  S.seen = (S.seen||0)+1;
-  S.days[t] = (S.days[t]||0) + 1;
-  if(right){
-    S.right = (S.right||0)+1;
-    r.ok++;
-    r.st = Math.min(5, r.st+1);
-    r.due = Date.now() + STAGE_DAYS[Math.min(STAGE_DAYS.length-1, r.st-1)]*86400000;
+  if(sh === "stat" && c.big){
+    sec.appendChild(el("div","big", esc(c.big) + (c.bigsub ? "<small>"+esc(c.bigsub)+"</small>" : "")));
+    sec.appendChild(el("p", null, c.b));
+  } else if(sh === "statement"){
+    sec.appendChild(el("h2", null, esc(c.t)));
+    if(c.b) sec.appendChild(el("p", null, c.b));
+  } else if(sh === "quote"){
+    sec.appendChild(el("blockquote", null, esc(c.t)));
+    sec.appendChild(el("p", null, c.b));
+  } else if(sh === "list" && c.items){
+    sec.appendChild(el("h2", null, esc(c.t)));
+    var ul = el("ul");
+    c.items.forEach(function(it){ ul.appendChild(el("li", null, esc(it))); });
+    sec.appendChild(ul);
+  } else if(sh === "compare" && c.a1){
+    var wrap = el("div","vs");
+    wrap.appendChild(el("div","side", '<div class="k">'+esc(c.k1||"One")+'</div><div class="v">'+esc(c.a1)+'</div>'));
+    wrap.appendChild(el("div","side", '<div class="k">'+esc(c.k2||"Other")+'</div><div class="v">'+esc(c.a2)+'</div>'));
+    sec.appendChild(wrap);
+    sec.appendChild(el("p", null, c.b));
   } else {
-    r.no++;
-    r.st = 0;
-    r.due = Date.now() + 10*60000;      // back in this run, then tomorrow
-    Q.queue.splice(Math.min(5, Q.queue.length), 0, c);  // missed cards come back soon
+    sec.appendChild(el("h2", null, esc(c.t)));
+    sec.appendChild(el("p", null, c.b));
   }
-  save(); hud();
-  if(navigator.vibrate) navigator.vibrate(right?12:[8,40,8]);
-}
-
-function hud(){
-  document.getElementById("h-streak").textContent = streak();
-  document.getElementById("h-known").textContent = knownCount();
-  var t = S.days[today()]||0;
-  document.getElementById("bar").style.width = Math.min(100, (t/GOAL)*100) + "%";
+  if(c.s) sec.appendChild(el("p","src", "<b>Source:</b> "+esc(c.s)));
+  return sec;
 }
 
 var appending = false;
@@ -396,57 +243,38 @@ feed.addEventListener("scroll", function(){
   if(!cards.length) return;
   var i = Math.round(feed.scrollTop / feed.clientHeight);
   if(i >= cards.length - 3) fill();
+  // mark the card he has actually reached as read, once
+  var cur = cards[i];
+  if(cur && !cur.dataset.read){
+    cur.dataset.read = "1";
+    S.seen[cur.dataset.id] = 1;
+    S.count = (S.count||0) + 1;
+    var t = today();
+    S.days[t] = (S.days[t]||0) + 1;
+    save(); hud();
+  }
 }, {passive:true});
 
-/* ---------- stats sheet ---------- */
-function openSheet(){
-  var total = ALL.length, known = knownCount(), learned = learnedCount();
-  var t = S.days[today()]||0;
-  document.getElementById("s-sub").textContent =
-    learned + " of " + total + " cards answered right at least once. A card counts as known after three correct answers on separate days.";
-  document.getElementById("s-streak").textContent = streak();
-  document.getElementById("s-today").textContent = t + "/" + GOAL;
-  document.getElementById("s-known").textContent = known;
-  var rows = document.getElementById("s-rows"); rows.innerHTML="";
-  Object.keys(DOM).forEach(function(k){
-    var n=0, kn=0;
-    ALL.forEach(function(c){
-      if(c.d!==k) return; n++;
-      var r=S.cards[c.id]; if(r && r.st>=3) kn++;
-    });
-    if(!n) return;
-    var row = el("div","row");
-    row.appendChild(el("div","k", '<span class="dot" style="background:'+DOM[k].c+'"></span>'+esc(DOM[k].n)));
-    row.appendChild(el("div","v", "<b>"+kn+"</b> / "+n));
-    rows.appendChild(row);
-  });
-  var row2 = el("div","row");
-  row2.appendChild(el("div","k","Cards in the bank"));
-  row2.appendChild(el("div","v","<b>"+total+"</b>"));
-  rows.appendChild(row2);
-  document.getElementById("sheet").classList.add("open");
-}
-
-document.getElementById("h-more").addEventListener("click", openSheet);
-document.getElementById("s-close").addEventListener("click", function(){ document.getElementById("sheet").classList.remove("open"); });
-
-/* ---------- boot ---------- */
-var seenIntro = false;
-try{ seenIntro = localStorage.getItem("arsenal.intro")==="1"; }catch(e){}
-var intro = document.getElementById("intro");
-if(!seenIntro){ intro.hidden = false; }
-document.getElementById("start").addEventListener("click", function(){
-  intro.hidden = true;
-  try{ localStorage.setItem("arsenal.intro","1"); }catch(e){}
-  feed.scrollTop = 0;
-  fill();
-});
-
-fill(); hud();
 document.addEventListener("keydown", function(e){
   if(e.key==="ArrowDown"||e.key===" "){ e.preventDefault(); feed.scrollBy({top: feed.clientHeight, behavior:"smooth"}); }
 });
-window.ARSENAL_DEBUG = { total: ALL.length, queue: function(){ return Q.queue.length; }, state: function(){ return S; } };
+
+var seenIntro = false;
+try{ seenIntro = localStorage.getItem("arsenal.intro2")==="1"; }catch(e){}
+var intro = document.getElementById("intro");
+if(!seenIntro) intro.hidden = false;
+document.getElementById("start").addEventListener("click", function(){
+  intro.hidden = true;
+  try{ localStorage.setItem("arsenal.intro2","1"); }catch(e){}
+  feed.scrollTop = 0;
+  fill();
+  var first = feed.querySelector(".card");
+  if(first && !first.dataset.read){ first.dataset.read="1"; S.seen[first.dataset.id]=1; S.count=(S.count||0)+1;
+    var t=today(); S.days[t]=(S.days[t]||0)+1; save(); hud(); }
+});
+
+fill(); hud();
+window.ARSENAL_DEBUG = { total: ALL.length, state: function(){ return S; } };
 })();
 </script>
 </body>
