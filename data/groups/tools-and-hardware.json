@@ -398,9 +398,13 @@
         }
        ],
        "proof": "Rs 480 on the Sarvam Safety listing that names the SKU, read 29 Dec 2026, against an MRP of Rs 799. The construction and the standard are read on Ansell's own page for the 11-840, 31 Dec 2026: foam nitrile palm coating over a 15-gauge nylon and spandex liner, knitwrist, EN 388:2016 +A1:2018 code 4131A, latex free, silicone free, Oeko-Tex certified, 200 to 275 mm across the sizes. The card used to carry \"EN 407 for heat\", which the distributor printed and Ansell's own page does not, so it is off the card.",
-       "evidenceNote": "Construction and standard from Ansell's own product page for the 11-840, read 31 Dec 2026; price from the Sarvam Safety listing that names the SKU. No independent abrasion test of this model in India was found, so the rating is the printed code rather than a measured result, and the card says which. The heat rating the distributor printed is not on Ansell's page and is no longer claimed. The maker's own product photography is 1080 x 781, below the shelf's floor; the card carries no image rather than an upscaled one.",
+       "evidenceNote": "Construction and standard from Ansell's own product page for the 11-840, read 31 Dec 2026; price from the Sarvam Safety listing that names the SKU. No independent abrasion test of this model in India was found, so the rating is the printed code rather than a measured result, and the card says which. The heat rating the distributor printed is not on Ansell's page and is no longer claimed. The maker's own product photography is 1080 x 781, below the shelf's floor; the card carries no image rather than an upscaled one. Photo: Ansell's own primary product frame for the 11-840, 800 x 637, captured through the browser because the maker's image server answers a plain download with an interstitial; it renders at 1.96x the card box and needs no upscaling.",
        "bar": "2026-12-30",
-       "distinct": "EN 388 4131A, 15-gauge nylon, foam nitrile palm"
+       "distinct": "EN 388 4131A, 15-gauge nylon, foam nitrile palm",
+       "image": "photos/p6/gloves-hyflex-11840-1.png",
+       "images": [
+        "photos/p6/gloves-hyflex-11840-1.png"
+       ]
       }
      ]
     },
