@@ -134,7 +134,42 @@
     {
      "slug": "brass-utensils",
      "name": "Brass utensils",
-     "state": "unread"
+     "gate": "A brass vessel that is safe to cook in, which means a kalai lining and a stated capacity, not a decorative piece.",
+     "note": "Bare brass reacts with acidic food - tamarind, tomato, curd - which is why traditional Indian brass cookware is tinned inside and why a brass pot without a kalai lining is a serving piece rather than a cooking one. This branch wants the lined kind, with the capacity printed and a maker who says what the lining is.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/ptal-brass-degchi.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Pure brass, handcrafted, with a traditional food-safe kalai (tin) lining"
+        },
+        {
+         "k": "Capacity",
+         "v": "4 litres"
+        },
+        {
+         "k": "Form",
+         "v": "Degchi with a fitted lid and side-ring handles"
+        },
+        {
+         "k": "Use",
+         "v": "Slow cooking: biryani, curries, daal and one-pot dishes"
+        }
+       ],
+       "brand": "P-TAL",
+       "name": "Brass Degchi, 4 L, kalai lined",
+       "price": 8999,
+       "store": "P-TAL",
+       "url": "https://www.ptal.in/products/brass-degchi",
+       "image": "photos/p27/ptal-brass-degchi.jpg",
+       "distinct": "Brass you can actually cook in: a 4 L degchi with a food-safe kalai lining",
+       "proof": "Rs 8,999 on ptal.in, P-TAL's own store, read 2 Jan 2027, in stock. The maker describes it as handcrafted in brass with a traditional food-safe kalai lining, a 4 litre capacity, a fitted lid and side-ring handles, and it is sold for slow cooking - biryani, curries, daal and one-pot dishes that want steady heat. The kalai lining is the part that matters: bare brass reacts with acidic food, which is why traditional Indian brass cookware is tinned inside, and this card would not exist without it. The page prints no weight and no metal gauge, so the card carries neither.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ]
   },
@@ -176,7 +211,46 @@
     {
      "slug": "whey",
      "name": "Whey protein",
-     "state": "unread"
+     "gate": "A printed protein figure per serving, a named type (isolate or concentrate blend), and a price you can work out per gram of protein.",
+     "note": "Whey is sold on the protein number and the price behind it. An isolate costs more per kilogram and delivers more protein per gram of powder with less lactose; a concentrate blend is cheaper and fine if dairy does not trouble you. Both are on this shelf: this card is the isolate, and a blend card follows when a maker prints its scoop size so the servings in a bag can be counted rather than guessed.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/atom-iso-whey-gold.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Type",
+         "v": "Whey protein isolate, Belgian Chocolate"
+        },
+        {
+         "k": "Protein",
+         "v": "28 g per serving, with 12.6 g essential amino acids and 6.1 g BCAA"
+        },
+        {
+         "k": "Size",
+         "v": "1 kg"
+        },
+        {
+         "k": "Price per kg",
+         "v": "Rs 4,398.50 a kilogram, the same for all three flavours"
+        },
+        {
+         "k": "Flavours",
+         "v": "Belgian Chocolate, French Vanilla, Cookies & Cream - French Vanilla prints 29 g protein, 13.1 g EAA and 6.4 g BCAA"
+        }
+       ],
+       "brand": "AS-IT-IS",
+       "name": "ATOM ISO Whey Gold, whey protein isolate, 1 kg, Belgian Chocolate",
+       "price": 4398.5,
+       "store": "AS-IT-IS Nutrition",
+       "url": "https://asitisnutrition.com/products/as-it-is-atom-iso-whey-gold-protein",
+       "image": "photos/p27/atom-iso-whey-gold.jpg",
+       "distinct": "28 g of protein a serving from an isolate, not a concentrate blend",
+       "proof": "Rs 4,398.50 for the 1 kg on asitisnutrition.com, the maker's own store, read 2 Jan 2027, in stock in all three flavours at the same price. The maker prints 28 g of protein, 12.6 g of essential amino acids and 6.1 g of BCAA per serving for Belgian Chocolate, and 29 g protein, 13.1 g EAA and 6.4 g BCAA for French Vanilla. It is an isolate rather than a concentrate blend, which is the reason to pay for it: more protein per gram of powder and far less lactose, so it suits people who bloat on a concentrate. The page does not print the scoop size, so the card does not claim a number of servings in the bag.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ]
   },
