@@ -657,8 +657,42 @@
     {
      "slug": "cramps-and-heat",
      "name": "Cramps and heat",
-     "picks": [],
-     "state": "unread"
+     "picks": [
+      {
+       "images": [
+        "photos/p27/sirona-electric-hot-water-bag.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "An electric hot water bag - pre-filled and sealed, so it heats itself from the mains instead of a kettle"
+        },
+        {
+         "k": "Printed on the listing",
+         "v": "10-minute charge, 2-hour heat retention, automatic shut-off, shockproof build, leak-proof, CE-certified heating component, 1-year warranty"
+        },
+        {
+         "k": "Weight",
+         "v": "Light enough to hold against the lower back or belly while it heats"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 685.02, one purchase, nothing to rebuy"
+        }
+       ],
+       "brand": "Sirona",
+       "name": "Cute Teddy Electric Hot Water Bag",
+       "price": 685.02,
+       "store": "Sirona",
+       "url": "https://www.thesirona.com/products/electric-hot-water-bag",
+       "image": "photos/p27/sirona-electric-hot-water-bag.jpg",
+       "distinct": "Heat that holds two hours without a kettle, and switches itself off",
+       "proof": "Rs 685.02 on thesirona.com, the maker's own store, read 2 Jan 2027, in stock. The listing prints the things that decide whether a heat bag is any good: a CE-certified heating component, a 10-minute charge, 2-hour heat retention, automatic shut-off, a shockproof build, a leak-proof sealed body and a one-year warranty. It arrives pre-filled and sealed, so there is no water to boil, no refilling and no risk of a wet bed at 2am. The other answer to this branch is a wearable belt with adjustable heat, and the two I could read are not cardable today: Frido's Cramp Relief Belt (Rs 1,799, three heat levels, 30-minute auto shut-off) shows Notify Me on its own store, and the other belts on sale are unbranded with no named safety mark on the page. So this is the heat source that is buyable and names its certification. The teddy cover is styling; the heat and the shut-off are the product.",
+       "checked": "2027-01-02"
+      }
+     ],
+     "gate": "A named safety certification and a stated heat duration, since this is a thing that gets plugged in and held against skin.",
+     "note": "Cramps are a heat problem first and a medicine problem second: warmth on the lower abdomen relaxes the muscle that is cramping. This branch is for the heat itself, so a card here names how long it stays hot, how it is heated, and what safety mark the maker puts on it. Pain-relief patches are a different answer - Sirona's own pack says No heat on it - and belong with the medicines, not here."
     },
     {
      "slug": "overnight-protection",
