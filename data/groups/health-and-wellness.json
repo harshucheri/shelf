@@ -352,7 +352,7 @@
       {
        "brand": "CRETO",
        "name": "Electric Gel Heating Pad, 1 L",
-       "price": 216,
+       "price": 192,
        "store": "Flipkart",
        "rating": 4.3,
        "ratings": 39735,
@@ -375,8 +375,8 @@
          "v": "Mains, with cord"
         }
        ],
-       "proof": "4.3 with 39,735 ratings on the Flipkart listing that carries the price, Rs 216. Read 29 Dec 2026.",
-       "checked": "2026-12-29",
+       "proof": "4.3 with 39,735 ratings on the Flipkart listing that carries the price, Rs 216. Read 29 Dec 2026. Re-read on the same Flipkart listing 1 Jan 2027: Rs 192, down from Rs 216 on 29 Dec 2026.",
+       "checked": "2027-01-01",
        "ratingsNote": "on Flipkart",
        "evidenceNote": "The rating and price are the Flipkart listing's, 4.3 from 39,735 at Rs 216, re-read on the rendered search page today. The burn figures are from Kornhaber et al, Wounds 2020, an integrative review of burns from body heating devices. On the modern shape: CRETO also sells a cordless rechargeable version of this pad at Rs 225, and it has 18 ratings, while a second cordless model has 13. The cordless idea is the better one - you are not tethered to a socket - but with eighteen owners behind it there is nothing to judge, so the corded pad with 39,735 owners carries the card and the beat says the cord is the trade.",
        "distinct": "Mains, with cord"
@@ -451,7 +451,7 @@
       {
        "brand": "Dr. Morepen",
        "name": "Gluco One BG-03 Glucometer Kit with 50 Strips",
-       "price": 779,
+       "price": 799,
        "store": "Flipkart",
        "rating": 4.2,
        "ratings": 66632,
@@ -474,8 +474,8 @@
          "v": "0.6 microlitre"
         }
        ],
-       "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 779 for the kit with 50 strips. Read 28 Dec 2026.",
-       "checked": "2026-12-28",
+       "proof": "4.2 with 66,632 ratings on the Flipkart listing that carries the price, Rs 779 for the kit with 50 strips. Read 28 Dec 2026. Re-read on the same Flipkart listing 1 Jan 2027: Rs 799, up from Rs 779 on 29 Dec 2026.",
+       "checked": "2027-01-01",
        "ratingsNote": "on Flipkart",
        "distinct": "Meter, 50 strips, lancing device"
       }
