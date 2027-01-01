@@ -44,12 +44,10 @@
        "brand": "Xiaomi",
        "name": "Mi Smart Air Purifier 4 Lite",
        "price": 12999,
-       "store": "Flipkart",
-       "rating": 4.4,
-       "ratings": 3016,
-       "url": "https://www.flipkart.com/mi-smart-air-purifier-4-lite-room/p/itm3d370544ad832?pid=APFGZNV6HUBTGG8F",
+       "store": "Xiaomi India",
+       "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4-lite/",
        "image": "photos/p2/purifier-mi-1.jpg",
-       "proof": "Read in a browser on the Flipkart listing on 29 Dec 2026: Rs 10,999 unchanged, 4.4 from 3,016 ratings for the 4 Lite. Rs 10,999 on the listing that carries it, read 28 Dec 2026 and not re-openable on 29 Dec because the marketplace answers 429 to every fetch. 360 m³/h particle CADR and 120 m³/h formaldehyde CADR, three-stage composite filter (primary, true HEPA, activated carbon), real-time PM2.5 display, app and voice control, filter-life countdown. Rated 4.4 from 3,015 ratings on Flipkart, read on 29 Dec on Flipkart. Xiaomi's own specification page prints a particle CADR of 360 m³/h and a maximum noise of 61 dB(A). Re-read on the same Flipkart listing 1 Jan 2027: Rs 12999, up from Rs 10999 on 29 Dec 2026.",
+       "proof": "Rs 12,999 on Xiaomi's own India page for the Smart Air Purifier 4 Lite, read 1 Jan 2027, where it is the single price the page prints, against a marketing price of Rs 14,999. Xiaomi's own specification prints a particle CADR of 360 m³/h and a formaldehyde CADR of 120 m³/h, a three-stage filter of primary mesh, true HEPA and activated carbon, 33.4 dB on its quiet setting and 61 dB(A) at its highest, coverage to 43 m², and a replacement filter at Rs 2,999. The earlier version of this card mixed a Rs 10,999 marketplace figure into the same paragraph as its own Rs 12,999 and could not be read straight; the maker's page settles it at Rs 12,999.",
        "checked": "2027-01-01",
        "evidenceNote": "Rating, count and price read from the Flipkart listing on 28 Dec 2026. CADR, coverage and the 33.4 dB quiet figure are on that listing; the 6 to 12 month filter advice is Xiaomi's own on mi.com, and one filter sells around Rs 3,200 (MRP Rs 3,499), so a bad Delhi year is two of those. Re-read on 29 Dec against the new gate: Xiaomi prints 360 m³/h particle CADR and a maximum of 61 dB(A), and does not print a formaldehyde CADR, a minimum noise figure, a filter grade in the H13 or H11 sense, or a filter price. The replacement filters sold for this model on Flipkart are third-party ones - the cheapest I found is Rs 1,719 from a seller that is not Xiaomi - so the card carries no rupees-a-year figure rather than one built on a copy part. Xiaomi's own Indian store does list the 4 Lite filter as a product at Rs 2,999, sold by Xiaomi Technology India, and says on the same page that it fits this model only; it prints no replacement interval there, so the card gives the price of a filter and stops short of a figure per year.",
        "ratingsNote": "4.4 from 3,016 ratings on the Flipkart listing, read 29 Dec 2026, which pools its count across the listing's sizes.",
@@ -148,6 +146,60 @@
        "proof": "Rs 17,999 against an MRP of Rs 34,900 on Coway's own India store, read 1 Jan 2027. The maker's own specification table on the same page prints a CADR of 303, a room size of 355 sq ft or 33 m², noise of 22 to 49 dB, a filter life of 8,500 hours for both the anti-flu True HEPA and the urethane carbon filter, and 38 W of power, in a three-stage stack of pre-filter for PM10, urethane carbon for VOCs and the True HEPA for PM2.5. Every figure on this card is printed there.",
        "checked": "2027-01-01",
        "distinct": "A filter life the maker prints in hours"
+      }
+     ]
+    },
+    {
+     "slug": "sealed-filter-and-gas",
+     "name": "Sealed filter and gas capture",
+     "picks": [
+      {
+       "brand": "Dyson",
+       "name": "Purifier Cool TP07 air purifier and fan, white and silver",
+       "price": 47900,
+       "store": "Dyson India",
+       "url": "https://www.dyson.in/dyson-purifier-cool-white-silver",
+       "image": "photos/p27/dyson-tp07-cand-01.jpg",
+       "images": [
+        "photos/p27/dyson-tp07-cand-01.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Filter",
+         "v": "Sealed 360° glass HEPA of H13 grade, borosilicate microfibres pleated hundreds of times, with an activated carbon layer"
+        },
+        {
+         "k": "Particles",
+         "v": "99.95% of ultrafine particles down to 0.1 micron on the first pass, tested to EN1822"
+        },
+        {
+         "k": "Gases",
+         "v": "Formaldehyde and benzene capture tested to GB/T18801; NO2 named by the maker"
+        },
+        {
+         "k": "Filter life",
+         "v": "12 months at 12 hours a day"
+        },
+        {
+         "k": "CADR",
+         "v": "Not published, by the maker's choice: Dyson argues CADR measures a test chamber rather than a whole room"
+        },
+        {
+         "k": "Airflow",
+         "v": "Over 290 litres a second, oscillating up to 350°"
+        },
+        {
+         "k": "Controls",
+         "v": "10 airflow settings, magnetised remote, draught-free diffused mode"
+        },
+        {
+         "k": "Warranty",
+         "v": "Two years"
+        }
+       ],
+       "proof": "Rs 47,900 on Dyson's own India store, read 1 Jan 2027, with a two-year warranty and a 10-day return. What the maker prints: a sealed 360° glass HEPA of H13 grade capturing 99.95% of ultrafine particles down to 0.1 micron on the first pass to EN1822, an activated carbon layer for gases including NO2, formaldehyde and benzene capture tested to GB/T18801, and a filter life of 12 months at 12 hours a day. What it does not print is CADR, and that is a choice the maker states: Dyson argues CADR tests a small chamber with a mixing fan rather than a real room, and tests to its own method TM-003711 in a 27 m² room instead. So this card is here for the sealed-filter and gas case, not as a smoke or Delhi-winter pick, and the missing CADR is the trade a buyer is making.",
+       "checked": "2027-01-01",
+       "distinct": "A sealed H13 filter, and a maker who declines to quote CADR"
       }
      ]
     },
