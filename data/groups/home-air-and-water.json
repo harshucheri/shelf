@@ -462,12 +462,98 @@
     {
      "slug": "uv-and-uf",
      "name": "UV and UF",
-     "state": "read"
+     "gate": "Municipal water at low TDS, where RO wastes water and money for nothing, and the disinfection is done properly.",
+     "note": "A UV purifier is the right machine only when the water is already low in dissolved solids: it kills what is alive in the water and leaves the minerals, where RO takes a third of the input as reject water to do the same job on water that never needed it. If the supply is borewell or tanker water above about 200 ppm TDS, the RO branch is the one to read instead - a UV machine will not take the salt out.",
+     "picks": [
+      {
+       "images": [
+        "photos/p26/aos-intelli-uv-pro.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Purification",
+         "v": "UV + UF + SCMT, six stages: pre-filter, sediment, carbon block, Lead Shield, dual-pass UV, ultra-fine membrane"
+        },
+        {
+         "k": "Storage",
+         "v": "9.2 L ambient plus a 0.8 L stainless-steel hot tank, 10 L in all"
+        },
+        {
+         "k": "Flow rate",
+         "v": "30 litres an hour at 15 psi feed pressure"
+        },
+        {
+         "k": "Power",
+         "v": "36 W, with an 11 W UV lamp"
+        },
+        {
+         "k": "Water it suits",
+         "v": "Municipal supply at low TDS, about 200 ppm"
+        },
+        {
+         "k": "Hot water",
+         "v": "45 °C and 80 °C, night assist, digital display"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year comprehensive"
+        }
+       ],
+       "brand": "A. O. Smith",
+       "name": "Intelli UV Pro water purifier, UV + UF + SCMT, 10 L",
+       "price": 20200,
+       "store": "A. O. Smith India",
+       "url": "https://www.aosmithindia.com/product/intelli-uv-pro/",
+       "image": "photos/p26/aos-intelli-uv-pro.jpg",
+       "distinct": "Hot water at 45 and 80 degrees from a 10 L tank, on municipal water",
+       "proof": "Rs 20,200 on aosmithindia.com, A. O. Smith's own India store, read 1 Jan 2027 - the single price the page prints. The maker's page gives six stages (pre-filter, sediment, carbon block, Lead Shield, dual-pass UV and an ultra-fine membrane with silver-charged SCMT), a 9.2 L ambient tank plus a 0.8 L stainless-steel hot tank, 30 litres an hour at 15 psi, 36 W with an 11 W UV lamp, hot water at 45 °C and 80 °C, night assist, a digital display, and a 1-year comprehensive warranty. It is built for municipal supply at low TDS, about 200 ppm, which is the point of a UV purifier: it disinfects water that is already low in dissolved solids instead of rejecting a third of it down the drain as RO does. The page does not print a cartridge price or a filter life, so this card carries neither and does not guess them.",
+       "checked": "2027-01-01"
+      }
+     ]
     },
     {
      "slug": "gravity-non-electric",
      "name": "Gravity, non-electric",
-     "state": "read"
+     "gate": "No electricity and no chemicals: it has to work in a power cut and leave the minerals in the water.",
+     "note": "A gravity purifier is the right machine where the supply is low-TDS municipal water and the power is not reliable - it needs no pump, no electricity and no plumbing, and it wastes no water. It is the wrong machine for borewell or tanker water: gravity with a UF membrane takes out bacteria and cysts, not dissolved salt, so above roughly 500 ppm TDS the RO branch is the one to read. Pureit's Classic 23 L was the other candidate and is not carded: pureitwater.com shows no price for it at all, only 'available at a store near you', and a card cannot carry a price its own link does not charge.",
+     "picks": [
+      {
+       "images": [
+        "photos/p26/kent-gold-gravity.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Purification",
+         "v": "Hollow-fibre UF membrane, 0.1 micron pore size, no chlorine, bromine or iodine"
+        },
+        {
+         "k": "Storage",
+         "v": "20 L in all: 7 L unfiltered on top, 13 L purified below"
+        },
+        {
+         "k": "Electricity",
+         "v": "None - it runs on gravity"
+        },
+        {
+         "k": "Water it suits",
+         "v": "Low-TDS tap or municipal supply"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "brand": "KENT",
+       "name": "Gold gravity water purifier, 20 L, UF",
+       "price": 3299,
+       "store": "KENT",
+       "url": "https://www.kent.co.in/products/kent-gold",
+       "image": "photos/p26/kent-gold-gravity.jpg",
+       "distinct": "No electricity, no chemicals: a 0.1-micron UF membrane for low-TDS water",
+       "proof": "Rs 3,299 on kent.co.in, KENT's own store, read 1 Jan 2027, where the page's product data marks it in stock at that price. KENT's page prints the filter as a hollow-fibre hydrophilic UF membrane with a 0.1 micron pore size, which takes out bacteria and cysts without chlorine, bromine or iodine; 20 litres of storage split into 7 litres of unfiltered water on top and 13 litres of purified water below; no electricity at all; a high-base stand so a glass fits under the tap; and a 1-year warranty. It is built for low-TDS tap or municipal water. The page prints no flow rate, no cartridge price and no filter life, so this card carries none of the three rather than borrowing them from a listing.",
+       "checked": "2027-01-01"
+      }
+     ]
     },
     {
      "slug": "alkaline",
