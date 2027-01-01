@@ -749,7 +749,7 @@
        "specs": [
         {
          "k": "Containers",
-         "v": "3 x 400 ml, stainless steel"
+         "v": "3 x 600 ml, stainless steel"
         },
         {
          "k": "Outer",
@@ -765,18 +765,18 @@
         }
        ],
        "brand": "Milton",
-       "name": "Legend Deluxe insulated tiffin box, 3 x 400 ml",
-       "price": 954,
+       "name": "Legend Deluxe insulated tiffin box, 3 x 600 ml",
+       "price": 680,
        "store": "Milton",
        "url": "https://milton.in/products/legend-deluxe-insulated-tiffin-box",
        "image": "photos/p3/tiffin-milton-legend.jpg",
-       "proof": "Rs 954 for the three-container 400 ml set on Milton's own store, re-read 1 Jan 2027. The two-container set the card carried at Rs 637 on 29 Dec is no longer among the store's variants; the 400 ml size now sells as a three-piece set at Rs 954, with 600 ml and 800 ml three-piece sets at Rs 680. The page states stainless steel containers in an insulated outer body, food-grade materials, a steam vent, leak-proof storage and dishwasher safe, and prints 4.8 from 15 reviews, a thin sample the card states.",
+       "proof": "Rs 680 for the three-container 600 ml set on Milton's own store, re-read 1 Jan 2027. The two-container 400 ml set the card carried at Rs 637 on 29 Dec is no longer among the store's variants: the line now sells 400 ml as a three-piece set at Rs 954 and 600 ml and 800 ml as three-piece sets at Rs 680, so the card takes the 600 ml on main's rule that more capacity for less money wins inside the same line. The page states stainless steel containers in an insulated outer body, food-grade materials, a steam vent, leak-proof storage and dishwasher safe, and prints 4.8 from 15 reviews, a thin sample the card states.",
        "checked": "2027-01-01",
        "evidenceNote": "The count is 15 reviews from the maker's rendered product page, which is the only place Milton prints it; the product record carries no rating field, so the card says where the number came from rather than calling it absent. Fifteen is a thin sample and the card says so.",
        "rating": 4.8,
        "ratings": 15,
        "countLabel": "reviews",
-       "distinct": "2 x 400 ml, stainless steel"
+       "distinct": "3 x 600 ml, stainless steel"
       }
      ]
     }
