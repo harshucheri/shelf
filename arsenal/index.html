@@ -27,7 +27,7 @@ body{height:100dvh;overflow:hidden}
 .card{
   position:relative;height:100dvh;width:100%;scroll-snap-align:start;scroll-snap-stop:always;
   display:flex;flex-direction:column;justify-content:center;
-  padding:calc(env(safe-area-inset-top) + 64px) var(--pad) calc(env(safe-area-inset-bottom) + 40px);
+  padding:calc(env(safe-area-inset-top) + 46px) var(--pad) calc(env(safe-area-inset-bottom) + 96px);
   background:radial-gradient(120% 70% at 50% 0%, color-mix(in srgb, var(--c) 13%, transparent) 0%, transparent 60%), var(--bg);
 }
 .card .chip{
@@ -114,7 +114,7 @@ body{height:100dvh;overflow:hidden}
   <p class="tiny">Ten cards a day keeps the streak. What you have already read will not come back.</p>
 </div>
 
-<script src="cards.js?v=363"></script>
+<script src="cards.js?v=387"></script>
 <script>
 (function(){
 "use strict";
@@ -124,7 +124,7 @@ var BY = {}; ALL.forEach(function(c){ BY[c.id] = c; });
 var KEY = "arsenal.v2";
 var GOAL = 10;
 var DOM = {
-  ai:{n:"AI",c:"#7c5cff"}, money:{n:"Money",c:"#2fbf71"}, body:{n:"Body",c:"#ff6b4a"},
+  ai:{n:"AI",c:"#7c5cff"}, money:{n:"Money",c:"#2fbf71"}, body:{n:"Health",c:"#ff6b4a"},
   mind:{n:"Mind",c:"#f2c94c"}, talk:{n:"Talk",c:"#4aa8ff"}, sci:{n:"Science",c:"#22d3ee"},
   hist:{n:"History",c:"#c08457"}, skill:{n:"Skill",c:"#ff4d8d"}, trade:{n:"Trading",c:"#f97316"}
 };
@@ -213,13 +213,16 @@ function renderCard(c){
     var ul = el("ul");
     c.items.forEach(function(it){ ul.appendChild(el("li", null, esc(it))); });
     sec.appendChild(ul);
-  } else if(sh === "compare" && c.a1){
+  } else if(sh === "compare"){
     if(c.t) sec.appendChild(el("h2", "cmp-title", esc(c.t)));
+    var s1 = c.a1 || c.k1, s2 = c.a2 || c.k2;
+    var l1 = c.a1 ? '<div class="k">'+esc(c.k1||"One")+'</div>' : '';
+    var l2 = c.a2 ? '<div class="k">'+esc(c.k2||"Other")+'</div>' : '';
     var wrap = el("div","vs");
-    wrap.appendChild(el("div","side", '<div class="k">'+esc(c.k1||"One")+'</div><div class="v">'+esc(c.a1)+'</div>'));
-    wrap.appendChild(el("div","side", '<div class="k">'+esc(c.k2||"Other")+'</div><div class="v">'+esc(c.a2)+'</div>'));
+    wrap.appendChild(el("div","side", l1+'<div class="v">'+esc(s1)+'</div>'));
+    wrap.appendChild(el("div","side", l2+'<div class="v">'+esc(s2)+'</div>'));
     sec.appendChild(wrap);
-    sec.appendChild(el("p", null, c.b));
+    if(c.b) sec.appendChild(el("p", null, c.b));
   } else {
     sec.appendChild(el("h2", null, esc(c.t)));
     sec.appendChild(el("p", null, c.b));
