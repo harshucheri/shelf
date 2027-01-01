@@ -248,6 +248,38 @@
        "proof": "Rs 4,995 on Philips' own India store for the FY3200/30, read 1 Jan 2027. The maker prints the three layers as an integrated HEPA, an active carbon layer and a pre-filter, a capture of 99.97% of particles down to 0.003 µm, a life of up to one year, and two filters in the box, and it names the three models the filter fits - AC3210, AC3220 and AC3221 - which is what makes this the filter for the Philips purifier already on this shelf.",
        "checked": "2027-01-01",
        "distinct": "A year of filters in one box, at the maker's own price"
+      },
+      {
+       "brand": "Blueair",
+       "name": "311i max PAC filter, particle and carbon, for the 3350i",
+       "price": 5310,
+       "store": "Blueair India",
+       "url": "https://www.blueairindia.in/products/blueair-311i-max-pac-filter",
+       "image": "photos/p27/airfilter-blueair-pac-1.jpg",
+       "images": [
+        "photos/p27/airfilter-blueair-pac-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Fits",
+         "v": "Blueair 311i max, model 3350i"
+        },
+        {
+         "k": "Type",
+         "v": "PAC: particle filter with activated carbon, as the maker names it"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 5,310 against a regular Rs 5,900 on the maker's own store"
+        },
+        {
+         "k": "Capture figure",
+         "v": "Not printed on this listing; Blueair prints it on the purifier page, not here"
+        }
+       ],
+       "proof": "Rs 5,310 against a regular Rs 5,900 on Blueair's own India store, read 1 Jan 2027. The maker names it as the PAC filter - particle with activated carbon - for the 311i max, model 3350i, and that is all this listing prints: no capture percentage and no filter life, so this card claims neither. The photograph is the maker's own product frame, cropped to 603 x 832 and looked at; the second frame in its gallery is a text-burnt comparison card and was not used.",
+       "checked": "2027-01-01",
+       "distinct": "The maker's own consumable, at the maker's own price"
       }
      ]
     }
