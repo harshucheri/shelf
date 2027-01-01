@@ -27,7 +27,42 @@
     {
      "slug": "compounded-hing",
      "name": "Compounded hing",
-     "state": "unread"
+     "gate": "A printed ingredient list, so the flour content is visible, and a price that makes sense against pure hing.",
+     "note": "Hing is sold in two forms and most buyers are not told which they are getting. Compounded hing is asafoetida cut with wheat flour and gum arabic - often 40 per cent flour or more - which is why it is cheap and why a teaspoon of it does less than a pinch of the pure resin. This branch is for the compounded kind, and every card here carries the flour percentage the pack prints. The pure branch is for 100 per cent asafoetida and stays empty until a maker prints that on the pack.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/patanjali-bandhani-hing.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Compounded asafoetida - hing cut with wheat flour and gum arabic, which is what most hing sold in India is"
+        },
+        {
+         "k": "Printed ingredients",
+         "v": "Asafoetida, wheat flour about 40 per cent, gum arabic"
+        },
+        {
+         "k": "Pack",
+         "v": "25 g jar, also sold in 50 g and 100 g"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 62.12 against a printed MRP of Rs 65"
+        }
+       ],
+       "brand": "Patanjali",
+       "name": "Bandhani Hing (compounded asafoetida), 25 g",
+       "price": 62.12,
+       "store": "Patanjali Ayurved",
+       "url": "https://www.patanjaliayurved.net/product/natural-food-products/spices/patanjali-bandhani-hing/671",
+       "image": "photos/p27/patanjali-bandhani-hing.jpg",
+       "distinct": "Hing with its 40 per cent wheat flour printed on the jar, not hidden",
+       "proof": "Rs 62.12 against a printed MRP of Rs 65 on patanjaliayurved.net, Patanjali's own store, read 2 Jan 2027, in stock in 25 g, 50 g and 100 g. The jar prints what is in it: asafoetida, wheat flour at about 40 per cent, and gum arabic. That is what compounded hing is, and it is why this card sits in the compounded branch rather than the pure one - most hing sold in India carries a flour base, and a card that did not say so would be selling a filler as a spice. The pure branch stays empty until a maker prints 100 per cent asafoetida on the pack, because a label that lists flour is the only honest way to tell the two apart.",
+       "checked": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "pure-hing",
@@ -46,7 +81,46 @@
     {
      "slug": "block-jaggery",
      "name": "Block jaggery",
-     "state": "unread"
+     "gate": "A block, a stated cane, and something a third party has tested - not just the word natural.",
+     "note": "Jaggery is the one sweetener in an Indian kitchen that is usually bought loose and unlabelled. The card that earns its place says what the cane was, how the juice was clarified, and whether anything independent has tested it - because 'natural' on a jaggery block means nothing on its own.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/two-brothers-jaggery-block.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Grain",
+         "v": "Native heirloom sugarcane"
+        },
+        {
+         "k": "Made",
+         "v": "Slow-cooked in an iron kadai over firewood; juice clarified with okra pulp, no chemical clarifiers"
+        },
+        {
+         "k": "Printed on the pack",
+         "v": "Sulphur-free, GMO-free, lab tested, 900 g"
+        },
+        {
+         "k": "Certification",
+         "v": "Glyphosate-free, certified by The Detox Project"
+        },
+        {
+         "k": "Price per kg",
+         "v": "Rs 283 a kilogram at the 900 g block"
+        }
+       ],
+       "brand": "Two Brothers Organic Farms",
+       "name": "Sugarcane Jaggery Block (Desi Gud), 900 g",
+       "price": 255,
+       "store": "Two Brothers Organic Farms",
+       "url": "https://twobrothersindiashop.com/products/two-brothers-india-farms-amorearth-jaggery",
+       "image": "photos/p27/two-brothers-jaggery-block.jpg",
+       "distinct": "Jaggery certified glyphosate-free, cooked in an iron kadai over firewood",
+       "proof": "Rs 255 for the 900 g block on twobrothersindiashop.com, the farm's own store, read 2 Jan 2027, in stock. Two things put this above a supermarket block. The process: juice from native heirloom cane, slow-cooked in an iron kadai over firewood, clarified with okra pulp instead of the chemical clarifiers and sulphur that most commercial jaggery uses. And the certification: glyphosate-free, certified by The Detox Project, which is a third party rather than the seller's own word. The maker calls it India's only certified glyphosate-free jaggery; that superlative is theirs, the certificate is the fact. The pack also prints sulphur-free, GMO-free and lab tested. At 900 g it works out at Rs 283 a kilogram.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ]
   },
