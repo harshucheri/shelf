@@ -737,8 +737,46 @@
     {
      "slug": "period-underwear",
      "name": "Period underwear",
-     "picks": [],
-     "state": "unread"
+     "picks": [
+      {
+       "images": [
+        "photos/p27/superbottoms-period-underwear-black.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Reusable period underwear, one pair, worn in place of a pad"
+        },
+        {
+         "k": "Fabric",
+         "v": "50% bamboo, 45% cotton, 5% elastane - printed by the maker"
+        },
+        {
+         "k": "Sizes",
+         "v": "XXS to XXXL, all in stock in black at this price"
+        },
+        {
+         "k": "Maker's absorbency claim",
+         "v": "Ultra 6X absorbent, up to 8 hours of wear"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 649 a pair, Rs 2,999 for five"
+        }
+       ],
+       "brand": "SuperBottoms",
+       "name": "MaxAbsorb Ultra 6X Period Underwear, single pair (Black)",
+       "price": 649,
+       "store": "SuperBottoms",
+       "url": "https://www.superbottoms.com/products/reusable-period-underwear-black",
+       "image": "photos/p27/superbottoms-period-underwear-black.jpg",
+       "distinct": "One pair that replaces a pad for eight hours and then goes in the wash",
+       "proof": "Rs 649 for one pair on superbottoms.com, the maker's own store, read 2 Jan 2027, every size from XXS to XXXL in stock; the five-pack is Rs 2,999, or about Rs 600 a pair. The maker prints what the garment is made of - 50 per cent bamboo, 45 per cent cotton, 5 per cent elastane - which is more than most period underwear on Indian shelves tells you, and the absorbency is their own claim of Ultra 6X for up to eight hours of wear. Bamboo and cotton against skin is the reason this is the pick over the synthetic-only pairs: it is breathable and it does not hold odour the way polyester does. The absorbency figure is the maker's, not a lab's, so treat the eight hours as the claim it is and wear the first pair at home on a light day.",
+       "checked": "2027-01-02"
+      }
+     ],
+     "gate": "A printed fibre composition and a stated absorbency, since a reusable pair is worn against skin for hours and has to be washed for years.",
+     "note": "Reusable period underwear replaces the pad, so the two things that decide whether a pair is any good are what it is made of and how much it holds. This branch wants the fibre percentages printed by the maker rather than a marketing word, and a stated absorbency - even a maker's own claim, as long as the card says that is what it is. Disposable period panties belong with the pads, not here."
     }
    ]
   }
