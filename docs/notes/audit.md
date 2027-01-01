@@ -6225,3 +6225,5 @@ Ratings were not touched this pass: the price is what moved, and a ratings count
 The RESONATE RouterUPS proof now also records the one unchecked thing about its Rs 1,899: the seller line does not render on that listing in either read.
 
 No other buy URL on the shelf is malformed. The wider 404 sweep of all 375 links, as main asked, runs in the next pass rather than this one.
+
+**Polycab repriced to Rs 7,498, 1 Jan 2027, on main's rule.** The rule now stands for the shelf: a card's price is what the buy link charges for the named variant, and an unverified low figure is worse than a verified high one, because the reader clicks and sees double. Rs 3,717 was defensible only while the page could not be read as that variant; with the repaired link it reads Rs 7,498 twice for the same 1.5 sq mm green 90 m wire. The card carries that figure with both reads in the proof and the old number named. At about Rs 83 a metre it no longer stands as a value pick, so a candidate for the branch is being read against the rest of the category and goes to main before the card changes again.
