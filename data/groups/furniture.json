@@ -503,24 +503,294 @@
    "slug": "wardrobes",
    "name": "Wardrobes",
    "kind": "mainstream",
-   "gate": "The deciding fact is the printed carcass material with the shutter type and the internal dimensions, since a wardrobe is bought for what fits inside.",
+   "gate": "The deciding facts are the printed carcass material, the door type, the internal fit-out and the guarantee. A wardrobe is bought for what fits inside it and for who fixes the hinge in year four.",
+   "blurb": "Wardrobes by the door that clears the room and the design that earns the wall, with steel judged on hardware and guarantee rather than on print.",
    "branches": [
+    {
+     "slug": "steel-almirah",
+     "name": "Steel almirah",
+     "picks": [
+      {
+       "brand": "Chawla Cabinets",
+       "name": "Ghaghra Prime 1 Two-Door Steel Almirah, 36 in",
+       "price": 15434,
+       "store": "Chawla Cabinets",
+       "url": "https://www.chawlacabinets.com/products/ghaghra-prime-1",
+       "image": "photos/alm/alm-chawla-ghaghra-prime-1.jpg",
+       "images": [
+        "photos/alm/alm-chawla-ghaghra-prime-1.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Two, flush, with recessed pocket handles"
+        },
+        {
+         "k": "Lock",
+         "v": "Key lock, plus a lockable inner locker"
+        },
+        {
+         "k": "Inside",
+         "v": "Full-width hanging rod, adjustable shelves"
+        },
+        {
+         "k": "Size",
+         "v": "36 x 21 x 78 in (91 x 53 x 198 cm)"
+        },
+        {
+         "k": "Finish",
+         "v": "Body and doors in one colour; the colour list is by WhatsApp"
+        },
+        {
+         "k": "Mirror",
+         "v": "Optional on the door"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed"
+        }
+       ],
+       "proof": "Rs 15,434 against a printed MRP of Rs 30,892, in stock and orderable on the maker's own site, read 1 Jan 2027. Freight is extra and quoted by town. Chawla Ispat builds it at its own factory in Pantnagar, Uttarakhand, and sells direct or through dealers. The page prints the fit-out: two flush doors with recessed pocket handles, a key lock, a full-width hanging rod, a lockable inner locker and adjustable shelving.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "countLabel": "ratings",
+       "distinct": "Flush doors and pocket handles in one colour, from the factory that makes it",
+       "evidenceNote": "Chawla is a 61-model almirah factory with its own online store, so the photograph and the fit-out are the maker's. The photograph shows the mint; the colour list is the page's one gap - it says colours are not listed yet and to ask on WhatsApp. No steel gauge and no warranty are printed, so the card claims neither.",
+       "buyLabel": "Buy at Chawla Cabinets"
+      }
+     ],
+     "state": "read"
+    },
+    {
+     "slug": "steel-almirah-colour",
+     "name": "Steel almirah in colour",
+     "picks": [
+      {
+       "brand": "Zakkaa",
+       "name": "HANA 42 Two-Door Steel Almirah, PP Biscuit",
+       "price": 24750,
+       "store": "Zakkaa",
+       "url": "https://zakkaa.com/products/zakkaa-hana-42",
+       "image": "photos/alm/alm-zakkaa-hana-42.jpg",
+       "images": [
+        "photos/alm/alm-zakkaa-hana-42.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Tata CRCA steel, powder coated"
+        },
+        {
+         "k": "Lock",
+         "v": "3-way EBCO lock"
+        },
+        {
+         "k": "Hinges",
+         "v": "0-degree crank, EBCO"
+        },
+        {
+         "k": "Inside",
+         "v": "Partition, built-in locker, adjustable shelves"
+        },
+        {
+         "k": "Size",
+         "v": "1086 x 560 x 2010 mm"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 years"
+        }
+       ],
+       "proof": "Rs 24,750 against a printed MRP of Rs 33,000, in stock and ready to ship from the maker's own store, read 1 Jan 2027. Zakkaa builds in Gurugram and sells direct. The page names the hardware - a 3-way EBCO lock and 0-degree crank EBCO hinges - with a partition, a built-in locker, adjustable shelves, knock-down construction and a 12-year warranty.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "countLabel": "ratings",
+       "distinct": "EBCO lock and hinges in Tata CRCA steel, with a 12-year warranty",
+       "evidenceNote": "The maker's own photograph. No steel gauge and no shelf count are printed, so the card carries neither; PP Biscuit is the maker's name for the colour.",
+       "buyLabel": "Buy at Zakkaa"
+      }
+     ],
+     "state": "read"
+    },
+    {
+     "slug": "steel-almirah-mirror",
+     "name": "Steel almirah with mirror",
+     "picks": [
+      {
+       "brand": "Zakkaa",
+       "name": "NAOMI 42 Two-Door Steel Almirah with Full-Length Mirror, Sim Grey",
+       "price": 27000,
+       "store": "Zakkaa",
+       "url": "https://zakkaa.com/products/zakkaa-naomi-42",
+       "image": "photos/alm/alm-zakkaa-naomi-42.jpg",
+       "images": [
+        "photos/alm/alm-zakkaa-naomi-42.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Material",
+         "v": "Tata CRCA steel"
+        },
+        {
+         "k": "Mirror",
+         "v": "Full length, on one door"
+        },
+        {
+         "k": "Drawers",
+         "v": "Two, under the doors, as the photograph shows"
+        },
+        {
+         "k": "Warranty",
+         "v": "12 years"
+        },
+        {
+         "k": "Finish",
+         "v": "Sim Grey"
+        },
+        {
+         "k": "Size",
+         "v": "Not printed"
+        }
+       ],
+       "proof": "Rs 27,000 against a printed MRP of Rs 36,000, with two left in stock on the maker's own store, read 1 Jan 2027. The page prints Tata CRCA steel, a full-length mirror and a 12-year warranty; the maker's photograph shows the two drawers.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "countLabel": "ratings",
+       "distinct": "A full-length mirror on the door and two drawers under it, in 12-year steel",
+       "evidenceNote": "Two left is the page's own stock count and is the thin part of this card. No external dimensions and no gauge are printed, so the card claims neither.",
+       "buyLabel": "Buy at Zakkaa"
+      }
+     ],
+     "state": "read"
+    },
+    {
+     "slug": "steel-almirah-curved",
+     "name": "Curved-door almirah",
+     "picks": [
+      {
+       "brand": "Triveni Almirah",
+       "name": "Mohini-3 Curved-Door Steel Almirah, Yellow",
+       "price": 29100,
+       "store": "Triveni Almirah",
+       "url": "https://www.trivenialmirah.com/product/mohini-3-model-yellow",
+       "image": "photos/alm/alm-triveni-mohini-3.jpg",
+       "images": [
+        "photos/alm/alm-triveni-mohini-3.jpg"
+       ],
+       "pictureNote": "The maker publishes this at 600 x 720; no larger clean photograph exists.",
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Two, curved, on slide hinges"
+        },
+        {
+         "k": "Body",
+         "v": "CR sheet, metallic finish"
+        },
+        {
+         "k": "Size",
+         "v": "2200 x 1066 x 590 mm"
+        },
+        {
+         "k": "Guarantee",
+         "v": "10 years on paint and locks"
+        },
+        {
+         "k": "Inside",
+         "v": "Mirror inside the door, folding shelf, telescopic drawer, bangle drawer"
+        },
+        {
+         "k": "Hangers",
+         "v": "10 SS pin-rail hangers on a hanging rod"
+        },
+        {
+         "k": "Base",
+         "v": "Adjustable chrome-plated legs"
+        }
+       ],
+       "proof": "Rs 29,100, MRP, inclusive of taxes, in stock and buyable on the maker's own site, read 1 Jan 2027. Triveni Almirah Pvt Ltd in Noida prints the spec: CR sheet, 2200 x 1066 x 590 mm, two curved doors on slide hinges, a mirror inside the door, a folding shelf, a telescopic drawer, a bangle drawer, 10 pin-rail hangers and a 10-year guarantee on paint and locks. Free home delivery is named on the page.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "countLabel": "ratings",
+       "distinct": "Curved doors, a mirror inside one of them and a 10-year guarantee on paint and lock",
+       "evidenceNote": "The one range here whose front is shaped rather than printed, and the only maker in this set that prints a ten-year guarantee on the lock. The photograph is the maker's own, published at 600 x 720, so it reads softer than the rest.",
+       "buyLabel": "Buy at Triveni Almirah"
+      }
+     ],
+     "state": "read"
+    },
+    {
+     "slug": "steel-almirah-three-door",
+     "name": "Three-door almirah",
+     "picks": [
+      {
+       "brand": "Interio by Godrej",
+       "name": "Slimline 3-Door Steel Almirah with Plain Mirror, Winter Berry",
+       "price": 44490,
+       "store": "Interio by Godrej",
+       "url": "https://interio.com/product/slimline-3-door-steel-almirah-with-plain-mirror-winter-berry-SLIM3DRLBWINBR06",
+       "image": "photos/alm/alm-godrej-slimline-3-door.jpg",
+       "images": [
+        "photos/alm/alm-godrej-slimline-3-door.jpg"
+       ],
+       "rating": 4.6,
+       "ratings": 32,
+       "ratingsNote": "on Interio by Godrej",
+       "countLabel": "ratings",
+       "specs": [
+        {
+         "k": "Doors",
+         "v": "Three, steel"
+        },
+        {
+         "k": "Shelves",
+         "v": "7"
+        },
+        {
+         "k": "Locker",
+         "v": "1"
+        },
+        {
+         "k": "Mirror",
+         "v": "Plain, on one door"
+        },
+        {
+         "k": "Finish",
+         "v": "Winter Berry"
+        },
+        {
+         "k": "Warranty",
+         "v": "1 year"
+        }
+       ],
+       "proof": "Rs 44,490 against a printed MRP of Rs 58,096, in stock on Interio's own store, read 1 Jan 2027, 4.6 from 32 ratings. The maker prints three doors, seven shelves, one locker, a plain mirror and a one-year warranty.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "distinct": "Three doors, seven shelves and a full-height mirror in one deep red",
+       "evidenceNote": "Kept as the benchmark rather than for the design: Slimline is the range Godrej has sold for years and the service network behind it is the widest in the country. This is the best-looking configuration in it. The one-year warranty is the weakest fact on the card and is printed as it stands.",
+       "buyLabel": "Buy at Interio by Godrej"
+      }
+     ],
+     "state": "read"
+    },
     {
      "slug": "sliding",
      "name": "Sliding",
      "picks": [
       {
        "brand": "Interio by Godrej",
-       "name": "Slide N Store Pro Plus 2-Door Steel Wardrobe, Matte Sky Gray",
-       "price": 36390,
+       "name": "Slide N Store 2-Door Steel Wardrobe with Mirror, Matte Sky Gray",
+       "price": 48690,
        "store": "Interio by Godrej",
+       "url": "https://interio.com/product/slide-n-store-pro-2-door-steel-wardrobe-with-mirror-matte-sky-gray-SNSPROSKYGR",
+       "image": "photos/alm/alm-godrej-slide-n-store-2-door.jpg",
+       "images": [
+        "photos/alm/alm-godrej-slide-n-store-2-door.jpg"
+       ],
        "rating": 4.8,
        "ratings": 43,
-       "url": "https://interio.com/product/slide-n-store-pro-plus-2-door-steel-wardrobe-matte-sky-gray-30161803SD02003",
-       "image": "photos/p15/wardrobe-godrej-slide-n-store-pro-plus.jpg",
-       "images": [
-        "photos/p15/wardrobe-godrej-slide-n-store-pro-plus.jpg"
-       ],
+       "ratingsNote": "on Interio by Godrej",
+       "countLabel": "ratings",
        "specs": [
         {
          "k": "Doors",
@@ -528,11 +798,15 @@
         },
         {
          "k": "Shelves",
-         "v": "7"
+         "v": "5"
         },
         {
          "k": "Drawers",
          "v": "2"
+        },
+        {
+         "k": "Mirror",
+         "v": "On one door"
         },
         {
          "k": "Finish",
@@ -543,13 +817,72 @@
          "v": "1 year"
         }
        ],
-       "proof": "Rs 36,390 against a printed MRP of Rs 46,346, in stock, with free delivery and no-cost EMI named on the page, read 31 Dec 2026. 4.8 from 43 ratings. The maker prints the fit-out: two sliding steel doors, 7 shelves, 2 drawers, 1-year warranty.",
-       "checked": "2026-12-31",
-       "bar": "2026-12-31",
-       "ratingsNote": "on Interio by Godrej",
+       "proof": "Rs 48,690 against a printed MRP of Rs 62,131, in stock, read 1 Jan 2027, 4.8 from 43 ratings. Godrej prints two sliding steel doors, five shelves, two drawers, a mirror on one door and a one-year warranty. The card this replaces read Rs 36,390 on 31 Dec; the product page now resolves to this model at this price.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
+       "distinct": "Sliding doors that clear the room, with five shelves, two drawers and a mirror",
+       "evidenceNote": "The sliding answer: it is the only kind that works where a hinged door would hit the bed. The older card's price was stale by Rs 12,300 and its link now lands on this model, which is why the card is re-cut rather than kept.",
+       "buyLabel": "Buy at Interio by Godrej"
+      }
+     ],
+     "state": "read"
+    },
+    {
+     "slug": "steel-wardrobe-bespoke",
+     "name": "Made to measure",
+     "picks": [
+      {
+       "brand": "GLANZ",
+       "name": "Made-to-measure steel wardrobe with glass shutters",
+       "store": "GLANZ",
+       "url": "https://www.modularsteelkitchen.com/steel-wardrobes.html",
+       "image": "photos/alm/alm-glanz-bespoke.jpg",
+       "images": [
+        "photos/alm/alm-glanz-bespoke.jpg"
+       ],
+       "priceNote": "No price published; quoted per project after a design consultation and a site measure.",
+       "pictureNote": "The maker's own design visualisation; it publishes no photograph of an installed wardrobe.",
+       "specs": [
+        {
+         "k": "Build",
+         "v": "Steel cabinet construction, made to your dimensions"
+        },
+        {
+         "k": "Shutters",
+         "v": "Solid, tinted or fluted glass"
+        },
+        {
+         "k": "Finish",
+         "v": "Colour and finish chosen per project"
+        },
+        {
+         "k": "Inside",
+         "v": "Hanging, folded and accessory zones planned with you"
+        },
+        {
+         "k": "Extras",
+         "v": "Integrated lighting, dressing mirror, walk-in layouts"
+        },
+        {
+         "k": "Where",
+         "v": "Made in Faridabad for Delhi NCR and project sites"
+        },
+        {
+         "k": "How to buy",
+         "v": "Design consultation, then a written quote"
+        },
+        {
+         "k": "Warranty",
+         "v": "Not printed"
+        }
+       ],
+       "proof": "No price is published. GLANZ quotes per project after a design consultation and a site measure, and names Delhi NCR as its service area with other project locations on request. The page prints steel cabinet construction, custom sizes and colours, solid, tinted or fluted glass shutters, integrated lighting, and delivery with installation. Read on the maker's own page 1 Jan 2027, which prints no price.",
+       "checked": "2027-01-01",
+       "bar": "2027-01-01",
        "countLabel": "ratings",
-       "distinct": "7 shelves and 2 drawers behind two sliding steel doors",
-       "evidenceNote": "A sliding wardrobe in steel from the maker who owns the category, with the sliding mechanism and the fit-out printed rather than implied. The sliding branch had nothing on it; the marketplace alternative is unbranded engineered-wood sliding wardrobes at 4.0 to 4.2 with counts in the low hundreds and no warranty worth naming. The 43 count is thin and is written on the card. The page we read prints no external dimensions, so the card claims none. Photograph: the maker's own product shot, 1920 x 1080, checked 31 Dec 2026."
+       "distinct": "Steel cabinets built to the room, with fluted glass shutters and lighting",
+       "evidenceNote": "The one card where the design cannot be bought off a page: the wardrobe is drawn around the room, which is why it is here and why it carries no price. Everything on the card is what the maker prints; nothing is measured.",
+       "buyLabel": "Ask GLANZ for a quote"
       }
      ],
      "state": "read"
@@ -594,8 +927,8 @@
          "v": "12 months"
         }
        ],
-       "proof": "Rs 11,309 against a printed MRP of Rs 20,499 (45 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: MDF with a laminate finish, two doors with a full-height mirror on one, 74.42 cm by 44.70 cm by 1.82 m, 57.8 kg, 12-month warranty, assembly required.",
-       "checked": "2026-12-31",
+       "proof": "Rs 11,309 against a printed MRP of Rs 20,499 (45 per cent off), inclusive of taxes, on Urban Ladder's own page, read 31 Dec 2026. The page prints the build: MDF with a laminate finish, two doors with a full-height mirror on one, 74.42 cm by 44.70 cm by 1.82 m, 57.8 kg, 12-month warranty, assembly required. Re-read on Urban Ladder's own page 1 Jan 2027 at the same Rs 11,309.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "distinct": "Full-height mirror door, 1.82 m tall, MDF with laminate",
        "evidenceNote": "The hinged wardrobe branch was empty. This is a compact two-door with a full-height mirror on one door, which is the thing a bedroom without a dressing table needs, and the maker prints the body material rather than leaving it to the copy. It is MDF, not solid wood, and the card says so: at 1.82 m and 57.8 kg it is the small-room wardrobe, and the solid-wood alternative in this group is the steel almirah or the sliding steel wardrobe already on the shelf. Assembly is required. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
@@ -606,58 +939,8 @@
      "slug": "walk-in",
      "name": "Walk-in",
      "state": "read"
-    },
-    {
-     "slug": "steel-almirah",
-     "name": "Steel almirah",
-     "picks": [
-      {
-       "brand": "Interio by Godrej",
-       "name": "Errol 2-Door Steel Almirah, textured Phiroja Blue",
-       "price": 25190,
-       "store": "Interio by Godrej",
-       "rating": 4.7,
-       "ratings": 39,
-       "url": "https://interio.com/product/errol-2-door-steel-almirah-textured-phiroja-blue-30161803SD02137",
-       "image": "photos/p15/almirah-godrej-errol.jpg",
-       "images": [
-        "photos/p15/almirah-godrej-errol.jpg"
-       ],
-       "specs": [
-        {
-         "k": "Doors",
-         "v": "Two, steel, with a central lock"
-        },
-        {
-         "k": "Shelves",
-         "v": "5"
-        },
-        {
-         "k": "Storage",
-         "v": "1 locker, 1 drawer"
-        },
-        {
-         "k": "Finish",
-         "v": "Textured Phiroja Blue"
-        },
-        {
-         "k": "Warranty",
-         "v": "1 year"
-        }
-       ],
-       "proof": "Rs 25,190 against a printed MRP of Rs 45,686 on Interio by Godrej's own store, in stock, with free delivery and no-cost EMI named on the page, read 31 Dec 2026. 4.7 from 39 ratings. The maker prints the fit-out - two doors, 5 shelves, 1 locker, 1 drawer, 1-year warranty - and that is what the card carries.",
-       "checked": "2026-12-31",
-       "bar": "2026-12-31",
-       "ratingsNote": "on Interio by Godrej",
-       "countLabel": "ratings",
-       "distinct": "5 shelves, locker and drawer in a two-door steel body",
-       "evidenceNote": "Godrej is the steel almirah in India - the family has made them since 1897 and Interio is the group's own store, so this is the maker's page and the maker's photograph. The marketplace alternative is a wall of unbranded sheesham and steel sellers at 4.0 from 82 ratings, which is why the card sits here. The count of 39 is thin and is written on the card rather than hidden. One thing the page we read does not print is the external dimensions or the steel gauge; the card therefore claims neither. Photograph: the maker's own product shot, 1920 x 1080, cropped on ingest, checked 31 Dec 2026."
-      }
-     ],
-     "state": "read"
     }
-   ],
-   "blurb": "Wardrobes by the space they fit and the door that clears the room, because the wrong one blocks a doorway for as long as you own it."
+   ]
   },
   {
    "slug": "dining-tables-and-chairs",
