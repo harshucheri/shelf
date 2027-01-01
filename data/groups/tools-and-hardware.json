@@ -39,7 +39,46 @@
     {
      "slug": "screwdriver-sets",
      "name": "Screwdriver sets",
-     "state": "read"
+     "gate": "A printed blade steel and a set that says how many drivers are in it, since a screwdriver is its tip.",
+     "note": "A screwdriver set lives or dies on the tip: chrome vanadium or S2 steel holds an edge, mild steel rounds off and starts chewing screw heads. This branch wants the maker's printed blade steel and the piece count, and it reads an insulation claim strictly - no voltage class printed means the card does not call it safe for live work. A bit set for a drill belongs with the drill, not here.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/deneers-screwdriver-kit-8.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Eight screwdrivers in a tube, with a neon tester bulb in the kit"
+        },
+        {
+         "k": "Blades",
+         "v": "Chrome vanadium steel, hardened and tempered"
+        },
+        {
+         "k": "The useful detail",
+         "v": "Round blades with flats at the shank, so a spanner can be put on for extra torque on a stubborn screw"
+        },
+        {
+         "k": "Maker",
+         "v": "De Neers, an ISO 9001:2015 certified Indian tool maker"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 350 on the maker's store, against an MRP of Rs 300 printed on the pack"
+        }
+       ],
+       "brand": "De Neers",
+       "name": "Screwdriver Kit, 8 pieces with neon tester (Model 800 I)",
+       "price": 350,
+       "store": "De Neers",
+       "url": "https://www.deneers.com/products/de-neers-screwdriver-set-round-blade-insulated-round-blade-set-800-i",
+       "image": "photos/p27/deneers-screwdriver-kit-8.jpg",
+       "distinct": "Eight chrome vanadium drivers whose round blades take a spanner when a screw will not move",
+       "proof": "Rs 350 for the set of eight on deneers.com, the maker's own store, read 2 Jan 2027, in stock. The pack in the maker's own photograph prints Screwdriver Kit 8pcs, with neon bulb, and an MRP of Rs 300, so the store is charging a little over the printed maximum retail price. The specification the maker prints is chrome vanadium steel, hardened and tempered, in slotted and Phillips tips - the steel is what separates a driver that keeps its tip from one that rounds off in a year. The detail worth paying for is the round blade: it carries flats at the shank so a spanner can be added for torque on a seized screw, which is the trick that saves a chewed screw head. The kit also carries a neon tester bulb. De Neers is an Indian manufacturer and posts its ISO 9001:2015 certificate on the site. One thing the card will not claim: the set is sold as insulated, but neither the page nor the pack prints a voltage class or a VDE mark, so treat the insulation as grip rather than as protection and do not put these in a live consumer unit.",
+       "checked": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "spanners",
