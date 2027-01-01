@@ -2994,13 +2994,15 @@
       {
        "brand": "Nautica",
        "name": "Voyage Eau de Toilette for Him, 100 ml",
-       "price": 3600,
+       "price": 3825,
        "store": "Nykaa",
        "rating": 4.4,
        "ratings": 141046,
        "url": "https://www.nykaa.com/nautica-voyage-eau-de-toilette/p/24550",
-       "image": null,
-       "images": [],
+       "image": "photos/nautica-voyage.jpg",
+       "images": [
+        "photos/nautica-voyage.jpg"
+       ],
        "specs": [
         {
          "k": "Concentration",
@@ -3019,8 +3021,8 @@
          "v": "Not printed on the page read - the card does not fill this in from a seller listing"
         }
        ],
-       "proof": "Rs 3,600 on Nykaa against an MRP of Rs 4,500, read 31 Dec 2026, with 4.4 from 141,046 ratings and 744 reviews - the largest buyer record in this aisle by two orders of magnitude. Nykaa states the stock is 100 per cent authentic and purchased directly from Nautica, and its own authenticity certificate on the listing names Beauty Impex as Nautica Fragrances' authorised distributor. The page does not print the note pyramid, so the card does not carry one.",
-       "checked": "2026-12-31",
+       "proof": "Rs 3,825 on Nykaa against an MRP of Rs 4,500, read 1 Jan 2027 (it was Rs 3,600 when first read on 31 Dec, so the card carries the newer figure), with 4.4 from 141,046 ratings and 744 reviews - the largest buyer record in this aisle by two orders of magnitude. Nykaa states the stock is 100 per cent authentic and purchased directly from Nautica, and its own authenticity certificate on the listing names Beauty Impex as Nautica Fragrances' authorised distributor. The page does not print the note pyramid, so the card does not carry one.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "on Nykaa",
        "countLabel": "ratings",
