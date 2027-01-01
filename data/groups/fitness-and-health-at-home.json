@@ -345,33 +345,35 @@
      "picks": [
       {
        "brand": "Boldfit",
-       "name": "Cotton yoga belt and stretching strap, 9 ft, with loop",
-       "price": 146,
-       "store": "Flipkart",
-       "rating": 4.3,
-       "ratings": 1211,
-       "url": "https://www.flipkart.com/boldfit-yoga-belt-women-men-stretching-strap-exercise-workout-mat-cotton/p/itm32207a82a2c93",
-       "image": "photos/p6/strap-boldfit-yoga-belt-1.jpg",
+       "name": "Yoga strap and stretching belt, blue",
+       "price": 299,
+       "store": "Boldfit",
+       "url": "https://www.boldfit.com/products/yoga-strap-belt-for-workout-exercise?variant=40482410496087",
+       "image": "photos/p26/strap-boldfit-yoga-belt-blue.jpg",
        "images": [
-        "photos/p6/strap-boldfit-yoga-belt-1.jpg"
+        "photos/p26/strap-boldfit-yoga-belt-blue.jpg"
        ],
        "specs": [
         {
-         "k": "Length",
-         "v": "9 ft cotton strap"
+         "k": "Colour",
+         "v": "Blue; the purple is out of stock at the same price"
         },
         {
          "k": "Hardware",
-         "v": "Metal D-ring at one end"
+         "v": "Metal D-ring, as the maker's own photograph shows"
+        },
+        {
+         "k": "Printed specification",
+         "v": "The maker prints the colour and the price and nothing else - no length, no material, no weight rating"
         },
         {
          "k": "Cost",
-         "v": "Rs 146, nothing to replace"
+         "v": "Rs 299, nothing to replace"
         }
        ],
-       "proof": "4.3 from 1,211 ratings on the Flipkart listing that carries the Rs 146 price; the pack shot is Boldfit's own, from boldfit.com. Read 29 Dec 2026. Its Flipkart listing has gone as of 1 Jan 2027: the address now returns Flipkart's generic front page with no product on it, so this buy link is dead and the card needs a new route before it can be bought from.",
-       "checked": "2026-12-29",
-       "distinct": "Metal D-ring at one end"
+       "proof": "Rs 299 for the blue on Boldfit's own store, read 1 Jan 2027, where the purple is out of stock at the same price. The maker's page prints only the colour, so this card carries no length, material or hardware claim: the 9 ft cotton strap and metal D-ring that an earlier version of this card described came from its Flipkart listing, and that listing has gone - its address now returns Flipkart's front page.",
+       "checked": "2027-01-01",
+       "distinct": "Bought from the maker directly"
       }
      ]
     }
