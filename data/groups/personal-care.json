@@ -3124,11 +3124,11 @@
        "brand": "ISAK",
        "name": "Above & Beyond perfume, 50 ml",
        "price": 3200,
-       "store": "Vanity Wagon",
+       "store": "ISAK Fragrances",
        "rating": null,
        "ratings": null,
-       "url": "https://vanitywagon.in/products/isak-fragrances-above-and-beyond-perfume",
-       "image": null,
+       "url": "https://www.isakfragrances.com/products/above-beyond",
+       "image": "",
        "images": [],
        "specs": [
         {
@@ -3156,13 +3156,13 @@
          "v": "Vanity Wagon, an Indian beauty retailer, where the 50 ml showed in stock with an add-to-cart"
         }
        ],
-       "proof": "Rs 3,200 for 50 ml on Vanity Wagon, in stock when read 31 Dec 2026, with the note pyramid printed on the listing. The house's own store lists the same 50 ml at the same Rs 3,200 alongside a 100 ml at Rs 4,450 and a 9 ml at Rs 800, which establishes the size and the price independently of the retailer. No rating is printed at either, and none is invented.",
-       "checked": "2026-12-31",
+       "proof": "Rs 3,200 for the 50 ml on ISAK's own store, read 1 Jan 2027, with the 100 ml at Rs 4,450 and the 9 ml at Rs 800 on the same page and the note pyramid printed beside them. The Vanity Wagon listing this card used to point at has gone: that address now returns the retailer's 404 page, and the maker's own store carries the same 50 ml at the same Rs 3,200, so the card follows the maker. No rating is printed anywhere in the chain, and none is invented.",
+       "checked": "2027-01-01",
        "bar": "2026-12-31",
        "ratingsNote": "none - maker datasheet",
        "countLabel": "no reviews",
        "distinct": "An Indian house printing its pyramid, 50 ml at Rs 3,200, in stock at a retailer",
-       "evidenceNote": "The second Indian house on the shelf and the one that answers the branch's question: a house that prints its notes, sells a stated size at a stated rupee price, and can be bought from an Indian retailer that ships. ISAK's own store reads out of stock on this and its other perfumes, which is why the card is on the retailer's listing rather than the house's. No photograph: every frame in ISAK's own gallery for this scent is a creative with headline text burnt into the image, which is not a picture of the bottle, and Vanity Wagon's own product images could not be fetched. The card carries no image rather than a creative."
+       "evidenceNote": "No image: ISAK publishes only creative frames for this perfume - each one carries a headline, a note pyramid or badge roundels burnt into the frame - and the retailer listing that once carried a plain pack shot has gone. The card carries no image rather than a text-burnt one."
       },
       {
        "brand": "Maison De Fouzdar",

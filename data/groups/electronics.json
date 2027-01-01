@@ -1508,7 +1508,11 @@
        "proof": "Rs 38,750 on PrimeABGB, read 31 Dec 2026, in stock. The CPU, the 2 GB of DDR4 with its 6 GB ceiling, the two bays, the 2.5GbE and 1GbE ports, the two USB ports, the RAID types, the 16.98 W and 6.08 W power figures and the three-year warranty are Synology's own printed specification for the DS225+. The listing prints the same CPU and ports.",
        "checked": "2026-12-31",
        "distinct": "A 2.5GbE port and DSM on a two-bay box",
-       "evidenceNote": "The current two-bay model, and the model number matters here: the DS224+ is what most Indian listings still push, and Synology's own product page for it now lands on the download centre rather than a product page, so the card names the DS225+ instead of the outgoing box. No rating exists on the listing, and the card claims none. The reason it is the pick is the software and the 2.5GbE port at this size - DSM is the reason people buy Synology, and the drive bays and CPU are modest by comparison. Photo-less: Synology's own render is 1200 by 628 and the retailer's is 500 by 500, both under the shelf's 800 px floor, so the card carries no picture rather than upscaling one. Disks are not included in the price."
+       "evidenceNote": "The current two-bay model, and the model number matters here: the DS224+ is what most Indian listings still push, and Synology's own product page for it now lands on the download centre rather than a product page, so the card names the DS225+ instead of the outgoing box. No rating exists on the listing, and the card claims none. The reason it is the pick is the software and the 2.5GbE port at this size - DSM is the reason people buy Synology, and the drive bays and CPU are modest by comparison. Photo-less: Synology's own render is 1200 by 628 and the retailer's is 500 by 500, both under the shelf's 800 px floor, so the card carries no picture rather than upscaling one. Disks are not included in the price. Photo: Synology's own product render of the DS225+, 1024 x 1024 at source, cropped to 493 x 763 - 2.3x the card box on the governing dimension.",
+       "image": "photos/p6/nas-synology-ds225-1.png",
+       "images": [
+        "photos/p6/nas-synology-ds225-1.png"
+       ]
       }
      ]
     }

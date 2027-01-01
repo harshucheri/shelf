@@ -65,8 +65,10 @@
        "price": 16100,
        "store": "Samsonite",
        "url": "https://www.samsonite.in/73h/spinner-55-20/ss-138021-9012.html",
-       "image": "",
-       "images": [],
+       "image": "photos/p6/luggage-samsonite-73h-1.png",
+       "images": [
+        "photos/p6/luggage-samsonite-73h-1.png"
+       ],
        "specs": [
         {
          "k": "Casing",
@@ -93,7 +95,7 @@
        "checked": "2026-12-31",
        "bar": "2026-12-31",
        "distinct": "Soft cabin case, 55 cm, 10-year warranty",
-       "evidenceNote": "The soft cabin case, from the maker's own Indian store: Samsonite's 73H is nylon rather than a hard shell, which is what a soft-luggage branch is for, and 55 cm is the cabin size. Carded from samsonite.in because that is the route that carries a price and stock today: Travelpro and Briggs & Riley, the names an expert gives first, have no Indian route except Amazon, which Instinct cannot use, and Delsey's cabin was left out for having no crowd and no expert standing. No image: Samsonite's image server returns an HTML page to any request that is not a browser, and although the asset renders in a browser at 1200 x 1800 it cannot be captured at that resolution from here. The card carries no photograph rather than another shop's photograph of the same case. No rating either, because there is no Indian marketplace crowd for this product outside Amazon."
+       "evidenceNote": "The soft cabin case, from the maker's own Indian store: Samsonite's 73H is nylon rather than a hard shell, which is what a soft-luggage branch is for, and 55 cm is the cabin size. Carded from samsonite.in because that is the route that carries a price and stock today: Travelpro and Briggs & Riley, the names an expert gives first, have no Indian route except Amazon, which Instinct cannot use, and Delsey's cabin was left out for having no crowd and no expert standing. No image: Samsonite's image server returns an HTML page to any request that is not a browser, and although the asset renders in a browser at 1200 x 1800 it cannot be captured at that resolution from here. The card carries no photograph rather than another shop's photograph of the same case. No rating either, because there is no Indian marketplace crowd for this product outside Amazon. Photo: Samsonite's own studio frame of the 55 cm 73H in taupe, 900 x 1350 at source, captured through the browser at 498 x 720 after cropping - 2.1x the card box on the governing dimension."
       }
      ]
     },
