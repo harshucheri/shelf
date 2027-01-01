@@ -6219,3 +6219,9 @@ RESONATE's figure is the one to keep an eye on: the card had Rs 4,491 and both r
 Tata Sampann's coriander keeps Rs 80, the last real price, and its proof now says the listing shows the 200 g pack out of stock at a placeholder Rs 1. The shelf has no stock field, so that is where it lives until main wants one on the card face.
 
 Ratings were not touched this pass: the price is what moved, and a ratings count that has drifted is a separate change.
+
+**Buy links repaired, 1 Jan 2027: two cards, Exide and Polycab.** A structural sweep of all 375 buy URLs found exactly two with the item id missing from a Flipkart product path - the Exide Star 12V 900VA inverter and the Polycab Optima Plus 1.5 sq mm wire - both stored as "/p/itm?pid=..." with no item id. Both now point at the real product path with the same pid. Exide's listing reads Rs 6,149, which is the card's figure, so nothing but the link changed. Polycab is the interesting one: with the repaired link the page reads Rs 7,498 for a product named 1.5 sq/mm Green 90 m Wire, the same variant the card prices at Rs 3,717, on two reads. Main's ruling was not to reprice Polycab, so the card keeps its figure and its proof records the Rs 7,498 reading and that the price is under review.
+
+The RESONATE RouterUPS proof now also records the one unchecked thing about its Rs 1,899: the seller line does not render on that listing in either read.
+
+No other buy URL on the shelf is malformed. The wider 404 sweep of all 375 links, as main asked, runs in the next pass rather than this one.

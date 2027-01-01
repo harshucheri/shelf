@@ -324,9 +324,9 @@
        "store": "Flipkart",
        "rating": 4.3,
        "ratings": 1121,
-       "url": "https://www.flipkart.com/exide-star12v900-42-months-warranty-pure-sine-wave-inverter/p/itm?pid=INVHBRZFGDMWJSV5",
+       "url": "https://www.flipkart.com/exide-star-900va-pure-sine-wave-inverter/p/itm22a49542e9944?pid=INVHBRZFGDMWJSV5",
        "image": "photos/p3/inverter-exide-star-900.jpg",
-       "proof": "Rs 6,149 and 4.3 from 1,121 ratings read on the Flipkart listing for pid INVHBRZFGDMWJSV5 on 29 Dec 2026; the 900 VA rating, the 12 V system voltage, the pure sine wave output, the 180-270 V input range, the 9.5 kg weight, the LCD and the 42-month warranty are printed on that listing and in its own feature frame",
+       "proof": "Rs 6,149 and 4.3 from 1,121 ratings read on the Flipkart listing for pid INVHBRZFGDMWJSV5 on 29 Dec 2026; the 900 VA rating, the 12 V system voltage, the pure sine wave output, the 180-270 V input range, the 9.5 kg weight, the LCD and the 42-month warranty are printed on that listing and in its own feature frame The buy link was repaired 1 Jan 2027: it had been stored with the item id missing from the product path, and the page it now points at is the same listing at the same Rs 6149.",
        "checked": "2026-12-29",
        "evidenceNote": "First card in the electricals lane, and the branch it fills is the one where the printed number decides everything: a VA rating and a sine wave claim are on the box, and a buyer who cannot see them is buying a red metal case. Lead frame is the listing's white-ground product shot with the marketing heading cropped off the top.",
        "bar": "2026-12-30",
@@ -376,7 +376,7 @@
          "v": "Your router must be 12 V and 2 A or less; Jio and Airtel AirFiber are not supported"
         }
        ],
-       "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price. Read 29 Dec 2026. Re-read on the same Flipkart listing 1 Jan 2027: Rs 1899, down from Rs 4491 on 29 Dec 2026.",
+       "proof": "4.4 from 13,425 ratings on the Flipkart listing that carries the Rs 4,491 price. Read 29 Dec 2026. Re-read on the same Flipkart listing 1 Jan 2027: Rs 1899, down from Rs 4491 on 29 Dec 2026. The seller line does not render on this listing in either of the two reads on 1 Jan 2027, so the seller is the one thing on this price that is unchecked.",
        "checked": "2027-01-01",
        "bar": "2026-12-30",
        "distinct": "A 12 V router and its ONT, nothing else"
@@ -466,9 +466,9 @@
        "price": 3717,
        "store": "Flipkart",
        "rating": 4.4,
-       "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm?pid=ELWGQTCTH7UYPJDW",
+       "url": "https://www.flipkart.com/polycab-optima-plus-1-5-sq-mm-green-90-m-wire/p/itm5e6e7af77fc78?pid=ELWGQTCTH7UYPJDW",
        "image": "photos/p3/wire-polycab-optima-1-5.jpg",
-       "proof": "Rs 3,717 and 4.4 read on the Flipkart listing for pid ELWGQTCTH7UYPJDW on 29 Dec 2026, with the coil's 1.5 sq mm cross-section, 90 m length, stranded copper conductor and FR-LF insulation printed on that listing and on the maker's box in the lead frame. The listing shows 20,079 ratings, but the same 20,079 appears on the yellow variant of the same coil, so the card claims no count - it is one counter across the colours, not this coil's own sample. The struck MRP of Rs 6,300 is not repeated: nothing suggests anyone paid it. 4.4 from 20,079 ratings on the Flipkart listing that carries the Rs 3,717 price, read 29 Dec 2026.",
+       "proof": "Rs 3,717 and 4.4 read on the Flipkart listing for pid ELWGQTCTH7UYPJDW on 29 Dec 2026, with the coil's 1.5 sq mm cross-section, 90 m length, stranded copper conductor and FR-LF insulation printed on that listing and on the maker's box in the lead frame. The listing shows 20,079 ratings, but the same 20,079 appears on the yellow variant of the same coil, so the card claims no count - it is one counter across the colours, not this coil's own sample. The struck MRP of Rs 6,300 is not repeated: nothing suggests anyone paid it. 4.4 from 20,079 ratings on the Flipkart listing that carries the Rs 3,717 price, read 29 Dec 2026. The buy link was repaired 1 Jan 2027 - it had been stored with the item id missing from the product path, which is why the page could not be read as this variant. With the repaired link the listing reads Rs 7,498 for the same 1.5 sq mm green 90 m wire, so the card's Rs 3,717 is under review rather than confirmed, and it stays until main rules on it.",
        "checked": "2026-12-29",
        "evidenceNote": "First card in the wire branch. The lead frame is the maker's own box and coil on white, which for wire is the honest picture: you are buying a sealed box with a grade printed on it, and the box in the frame is the one that should arrive.",
        "ratingsNote": "count shared across colours",
