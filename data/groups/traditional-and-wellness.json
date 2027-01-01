@@ -377,7 +377,42 @@
     {
      "slug": "makhana",
      "name": "Makhana",
-     "state": "unread"
+     "gate": "One ingredient - makhana - with the pack's own ingredient line, since seasoned makhana hides fillers behind the seasoning.",
+     "note": "Makhana sold as a snack is mostly seasoning by weight: the flavoured packs on Indian shelves list maltodextrin, anti-caking agent and starch alongside the lotus seed. This branch is for fox nuts you can cook with, so a card here prints an ingredient line that starts and ends with makhana. Roasted and salted makhana is a different thing and does not belong here.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/veda-raw-makhana.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Raw fox nuts - lotus seeds, popped, nothing added and nothing roasted"
+        },
+        {
+         "k": "Ingredients",
+         "v": "Makhana, and nothing else"
+        },
+        {
+         "k": "Pack",
+         "v": "100 g pouch, also sold as a 200 g pouch"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 220 for 100 g, Rs 2,200 a kilo"
+        }
+       ],
+       "brand": "Mr. Makhana",
+       "name": "Veda Premium Raw Makhana, 100 g",
+       "price": 220,
+       "store": "Mr. Makhana",
+       "url": "https://mrmakhana.com/products/veda",
+       "image": "photos/p27/veda-raw-makhana.jpg",
+       "distinct": "The one makhana on the store with nothing but makhana in it",
+       "proof": "Rs 220 for 100 g and Rs 440 for 200 g on mrmakhana.com, the maker's own store, read 2 Jan 2027, both in stock. The same store sells eleven seasoned makhana - truffle, piri piri, cream and onion, cheese - and every one of them carries maltodextrin, anti-caking agents and a starch thickener behind the makhana. This is the only one whose ingredient line is makhana alone, which is what you want if you are roasting and salting it yourself rather than buying a snack. What the pack does not print is a grade or sutta size, so this card makes no claim about how large the pops are: if size matters to you, ask the maker before ordering. Raw means unroasted - it needs a few minutes in a pan or oven, and it is the reason it keeps.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ]
   },
