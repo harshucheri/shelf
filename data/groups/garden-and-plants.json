@@ -338,7 +338,56 @@
     {
      "slug": "vegetables",
      "name": "Vegetables",
-     "state": "working"
+     "state": "working",
+     "gate": "A named variety with its seed type, its days to maturity and one disease or climate fact printed, because a packet that names none of those is a picture of a tomato.",
+     "note": "Seed sold for the home garden is mostly a photograph and a sowing line. The three facts that make a packet worth buying: whether the seed is open-pollinated or hybrid, how long to the first picking, and what it resists. AllThatGrows prints all three on its tomato lines; Ugaoo prints germination on only 5 of its 152 seed lines.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/allthatgrows-tomato-oval.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seed",
+         "v": "Non-hybrid, open pollinated and non-GMO; 100 seeds in the packet"
+        },
+        {
+         "k": "Plant",
+         "v": "Determinate with good foliage"
+        },
+        {
+         "k": "Fruit",
+         "v": "Oval, 90 to 100 g, firm glossy skin, red with a green tinge at the shoulders"
+        },
+        {
+         "k": "Days to first picking",
+         "v": "65 to 70 days from transplanting"
+        },
+        {
+         "k": "Printed tolerance",
+         "v": "Bacterial wilt and leaf curl, and it performs round the year"
+        },
+        {
+         "k": "Sowing",
+         "v": "August to November; 1 ft plant to plant, 2.5 ft line to line"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 80 for 100 seeds"
+        }
+       ],
+       "brand": "AllThatGrows",
+       "name": "Tomato seeds, oval, 100 seeds",
+       "price": 80,
+       "store": "AllThatGrows",
+       "url": "https://www.allthatgrows.in/products/tomato-oval",
+       "image": "photos/p28/allthatgrows-tomato-oval.jpg",
+       "distinct": "Open-pollinated tomato seed that names the two diseases it resists",
+       "proof": "Rs 80 for a packet of 100 seeds on allthatgrows.in, the maker's own store, read 2 Jan 2027, in stock. What the packet's specification list prints: non-hybrid, open pollinated and non-GMO; determinate with good foliage; oval fruit of 90 to 100 g with firm glossy skin, red with a green tinge at the shoulders; first picking 65 to 70 days from transplanting; tolerant to bacterial wilt and leaf curl; sow August to November, 1 ft plant to plant and 2.5 ft line to line. A germination percentage is not printed on the page - it is on the physical packet - so the card does not claim one, and the seller's own disclaimer says the crop depends on local conditions. Open-pollinated seed is the reason to buy this rather than a hybrid at the same money: seed saved from the best fruit grows true the next season, which hybrid seed does not.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "flowers",
