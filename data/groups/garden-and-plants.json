@@ -403,7 +403,48 @@
     {
      "slug": "ceramic",
      "name": "Ceramic",
-     "state": "working"
+     "state": "working",
+     "gate": "A printed material, a drainage hole and a size, because a ceramic pot with no hole is a cachepot and one sold without a size is a photograph.",
+     "note": "Glazed ceramic is the pot that lasts and holds a large plant upright. The three things that decide whether it is a pot or an ornament: a drainage hole, a size in the maker's own copy, and a material named. Ugaoo prints all three on this one.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/ugaoo-phoenix-ceramic-12in.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Glazed ceramic planter, one seamless piece on a weighted base"
+        },
+        {
+         "k": "Drainage",
+         "v": "Drainage hole in the base, printed in the maker's description"
+        },
+        {
+         "k": "Size",
+         "v": "12.5 inch (about 31.7 cm) across"
+        },
+        {
+         "k": "Colours",
+         "v": "White or grey, both at Rs 3,499"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 3,499"
+        }
+       ],
+       "brand": "Ugaoo",
+       "name": "Phoenix ceramic pot, 12.5 inch, grey",
+       "price": 3499,
+       "store": "Ugaoo",
+       "url": "https://www.ugaoo.com/products/phoenix-ceramic-pot-12-5-inch-diameter",
+       "image": "photos/p28/ugaoo-phoenix-ceramic-12in.jpg",
+       "distinct": "A large glazed pot that drains, so a big plant can stay in it",
+       "proof": "Rs 3,499 on ugaoo.com, the maker's own store, read 2 Jan 2027, in stock in white and in grey. The maker prints what decides whether a ceramic pot is a pot or an ornament: made in India, crafted as a single seamless piece with a weighted base with a drainage hole and a high-end glossy finish, 12.5 inch across. The drainage hole is the reason it is here - most decorative ceramic sold in India has none, which makes it a cachepot that holds water against the roots. Nothing is printed about firing temperature, frost resistance or the weight of the piece, so the card claims none of them; the maker's own copy places it indoors. The card names the grey because that is the frame the maker publishes; white is the same money.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "grow-bags",
