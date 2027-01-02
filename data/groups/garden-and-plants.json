@@ -517,8 +517,55 @@
     {
      "slug": "neem-based",
      "name": "Neem-based",
-     "picks": [],
-     "state": "read"
+     "picks": [
+      {
+       "images": [
+        "photos/p28/kaybee-neem-orga-3000.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Neem oil emulsifiable concentrate, azadirachtin 0.3% w/w minimum (3000 ppm)"
+        },
+        {
+         "k": "Printed on the pack",
+         "v": "Registration CIR/H/2017/2019-NEEM, neem oil based EC containing azadirachtin 0.3% w/w min [3000 PPM], insecticide"
+        },
+        {
+         "k": "Dose",
+         "v": "3 to 4 ml a litre of water, from the maker's usage table"
+        },
+        {
+         "k": "When to spray",
+         "v": "Morning or evening; the maker says avoid midday heat"
+        },
+        {
+         "k": "Do not mix with",
+         "v": "Sulphur, copper fungicides or Bordeaux mixture, per the maker"
+        },
+        {
+         "k": "Sizes",
+         "v": "100 ml at Rs 280, 250 ml at Rs 565, 500 ml at Rs 1,092, 1 L at Rs 2,164, 5 L at Rs 10,021"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 280 for 100 ml"
+        }
+       ],
+       "brand": "Kay Bee",
+       "name": "OrgaNeem 3000 PPM neem oil, 100 ml",
+       "price": 280,
+       "store": "Kay Bee Bio-Organics",
+       "url": "https://kaybeebio.com/product/organeem-3000-ppm/",
+       "image": "photos/p28/kaybee-neem-orga-3000.jpg",
+       "distinct": "The neem oil whose own label prints its azadirachtin figure and its registration number",
+       "proof": "Rs 280 for 100 ml on kaybeebio.com, the maker's own store, read 2 Jan 2027, in stock. The ladder runs 250 ml at Rs 565, 500 ml at Rs 1,092, 1 L at Rs 2,164 and 5 L at Rs 10,021, which is Rs 2,164 a litre at the top against Rs 2,800 for this 100 ml bottle, so buy the litre if the garden is large. What lifts this above the other neem oils read today is what the label prints: azadirachtin 0.3 per cent w/w minimum, given as 3000 ppm on the front, a registration number, CIR/H/2017/2019-NEEM, and the formulation named as a neem oil based EC. Ugaoo's neem oil prints no azadirachtin figure at all, so it cannot be carded on its own label. The maker's usage table prints 3 to 4 ml a litre, says to spray in the morning or evening rather than at midday, and names the mixes to avoid: sulphur, copper fungicides and Bordeaux mixture. It is an emulsifiable concentrate, so it dilutes straight into water; a plain cold-pressed neem oil needs soap or an emulsifier to do the same. At 3 ml a litre this 100 ml bottle makes about 33 litres of spray. The maker's pest claims are its own, not a lab's.",
+       "checked": "2027-01-02"
+      }
+     ],
+     "state": "read",
+     "gate": "A printed azadirachtin figure and a registration number on the maker's own label.",
+     "note": "Neem sold as a plant spray is mostly oil with no figure on the bottle, so the branch takes only a label that prints its azadirachtin content and its registration. Ugaoo's neem oil prints no azadirachtin figure at all. OC Farms' 3000 ppm listing (250 ml Rs 429, 500 ml Rs 749) states the figure in its page copy, but the whole gallery is generated creative with text burnt in and there is no plain pack shot, so it cannot carry a card."
     }
    ],
    "blurb": "What you spray or hang, by the active ingredient and its strength, because a pest does not care what the bottle is called."
