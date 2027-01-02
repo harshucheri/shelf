@@ -53,7 +53,8 @@
        "proof": "Rs 110 for the 1 kg pouch on BigBasket, read on the rendered page on 2 Jan 2027 with the delivery location set to 110001, Connaught Place, New Delhi; the same page prices the 1.5 kg pouch at Rs 116, which is Rs 7.73 a 100 g against Rs 11 a 100 g for this one. BigBasket sets price and availability by delivery pincode, so the card carries the figure that page showed for Delhi rather than a national one. The label: CleanPlate read the pack and scores it E B 1, recording five ingredients - RO-purified water 55 per cent, rice 34 per cent, urad dal, fenugreek, iodised salt - no additives at all, 138.7 kcal, 0 g sugar, 1.7 g protein, 1.9 g fibre and 142.4 mg sodium per 100 g, and that the pack cooks about 20 idlies or 14 dosas. That is a third party's read of the label, not a lab test, and the card says so. The nearest alternative read the same day was Asal, Milky Mist's batter, whose label is the same five ingredients but which CleanPlate scores D A 1 on a printed total sugar of 25.8 g per 100 g; on that reading iD is the batter to buy. No rating of the food itself is invented here: the 3.8 from 35,452 ratings is BigBasket's own count and says the pouch is bought, not that it is good.",
        "evidenceNote": "No photograph: iD Fresh's own product image for this batter is 213 x 190 px and BigBasket's pack shot is 500 x 500, both under the 314 x 676 floor, so the card carries none and says why.",
        "checked": "2027-01-02",
-       "bar": "2027-01-02"
+       "bar": "2027-01-02",
+       "priceNote": "Delhi pincode 110001; BigBasket prices by pincode"
       }
      ],
      "state": "working",
