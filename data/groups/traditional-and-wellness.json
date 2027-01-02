@@ -12,8 +12,53 @@
     {
      "slug": "fresh-batter",
      "name": "Fresh batter",
-     "picks": [],
-     "state": "read"
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "iD Fresh",
+       "name": "Idly Dosa Batter, 1 kg",
+       "price": 110,
+       "store": "BigBasket",
+       "url": "https://www.bigbasket.com/pd/271205/id-fresho-idly-dosa-batter-1-kg/",
+       "rating": 3.8,
+       "ratings": 35452,
+       "distinct": "Five ingredients and nothing added, with a third party's label read behind it",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A refrigerated, ready-to-cook rice and urad dal batter, fermented and sold chilled"
+        },
+        {
+         "k": "What is in it",
+         "v": "Five things - RO-purified water at 55%, rice at 34%, urad dal, fenugreek, iodised salt - with no preservatives, no soda and no additives"
+        },
+        {
+         "k": "Per 100 g",
+         "v": "138.7 kcal, 0 g sugar, 1.7 g protein, 1.9 g fibre, 142.4 mg sodium, from the label read"
+        },
+        {
+         "k": "What it cooks",
+         "v": "About 20 idlis or 14 dosas from the 1 kg pouch, by the maker's own count"
+        },
+        {
+         "k": "Sizes",
+         "v": "1 kg at Rs 110, which is Rs 11 a 100 g; the 1.5 kg pouch at Rs 116, which is Rs 7.73 a 100 g"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 110 for 1 kg"
+        }
+       ],
+       "proof": "Rs 110 for the 1 kg pouch on BigBasket, read on the rendered page on 2 Jan 2027 with the delivery location set to 110001, Connaught Place, New Delhi; the same page prices the 1.5 kg pouch at Rs 116, which is Rs 7.73 a 100 g against Rs 11 a 100 g for this one. BigBasket sets price and availability by delivery pincode, so the card carries the figure that page showed for Delhi rather than a national one. The label: CleanPlate read the pack and scores it E B 1, recording five ingredients - RO-purified water 55 per cent, rice 34 per cent, urad dal, fenugreek, iodised salt - no additives at all, 138.7 kcal, 0 g sugar, 1.7 g protein, 1.9 g fibre and 142.4 mg sodium per 100 g, and that the pack cooks about 20 idlies or 14 dosas. That is a third party's read of the label, not a lab test, and the card says so. The nearest alternative read the same day was Asal, Milky Mist's batter, whose label is the same five ingredients but which CleanPlate scores D A 1 on a printed total sugar of 25.8 g per 100 g; on that reading iD is the batter to buy. No rating of the food itself is invented here: the 3.8 from 35,452 ratings is BigBasket's own count and says the pouch is bought, not that it is good.",
+       "evidenceNote": "No photograph: iD Fresh's own product image for this batter is 213 x 190 px and BigBasket's pack shot is 500 x 500, both under the 314 x 676 floor, so the card carries none and says why.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ],
+     "state": "working",
+     "gate": "A printed ingredient list that is short and additive-free, and a third party's label read or the maker's own nutrition panel, because a batter is rice, urad dal and salt or it is rice, urad dal, salt and something to keep it alive on a shelf.",
+     "note": "Fresh batter is the one thing in this group sold through quick commerce rather than a maker's own checkout, so the price and the link belong to a retailer and move with the delivery pincode. What does not move is the label: a batter is either rice, urad dal, fenugreek and salt, or it carries preservatives and soda to sit on a shelf for a week. This branch takes a five-ingredient list and a label that has been read by someone other than the maker, and it says which retailer's page the price came from."
     }
    ]
   },
