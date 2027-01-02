@@ -10,7 +10,46 @@
     {
      "slug": "straight",
      "name": "Straight",
-     "state": "unread"
+     "gate": "A printed nutrient analysis and a named salt, because straight feeds are bought for one nutrient and the salt decides what else comes with it.",
+     "note": "A straight feed delivers one nutrient, and the salt it arrives as is the part the label rarely explains: muriate of potash brings chloride with its potash, sulphate of potash does not, and a nitrate brings quick nitrogen. This branch wants the printed analysis and the salt named, so a reader can tell what is riding along. Balanced and multi-nutrient feeds belong in the complex NPK branch.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/ugaoo-instagrow-13-00-45.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Potassium nitrate - a straight potassium feed at 13:00:45, for the fruiting stage"
+        },
+        {
+         "k": "Printed composition",
+         "v": "13% nitrate nitrogen, 45% water-soluble potash (K2O)"
+        },
+        {
+         "k": "Why this one",
+         "v": "Chloride-free and fully water-soluble, so it goes through a drip line or a sprayer without blocking it"
+        },
+        {
+         "k": "Dose",
+         "v": "2 to 3 g in a litre, every 7 to 10 days while fruit is filling"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 249 for 250 g, about Rs 1 a gram"
+        }
+       ],
+       "brand": "Ugaoo",
+       "name": "InstaGrow NPK 13:00:45 (potassium nitrate), 250 g",
+       "price": 249,
+       "store": "Ugaoo",
+       "url": "https://www.ugaoo.com/products/instagrow-npk-13-00-45-fertilizer",
+       "image": "photos/p27/ugaoo-instagrow-13-00-45.jpg",
+       "distinct": "Potassium with no chloride, for the weeks a plant is filling fruit",
+       "proof": "Rs 249 for 250 g on ugaoo.com, the maker's own store, read 2 Jan 2027, in stock. The pack prints 13:00:45 and the maker's page prints the composition in full: 13 per cent nitrate nitrogen and 45 per cent water-soluble potash, chloride-free, with a dose of 2 to 3 g a litre every 7 to 10 days. The reason this is the straight feed worth having is the chloride. The cheap potassium in every agri shop is muriate of potash, potassium chloride, and the chloride is what salts up a pot and burns the edges of a tomato or a capsicum over a season. Potassium nitrate carries the same potash with none of it, and because it is fully soluble it can go through a drip line or a foliar spray instead of being scratched into the surface. This is not the everyday feed: it is the one for the fortnight when fruit is swelling, with the complex NPK card for the rest of the cycle.",
+       "checked": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "complex-npk",
