@@ -443,7 +443,56 @@
     {
      "slug": "handloom-cotton",
      "name": "Handloom cotton",
-     "state": "unread"
+     "state": "working",
+     "gate": "A printed yarn count and a maker who says what the making was - handwoven, and whether the yarn itself was handspun - because 'handloom' on a label covers everything from mill-spun yarn on a handloom to handspun khadi, and the difference is the cloth.",
+     "note": "Handloom is a claim before it is a fabric. Almost everything sold as handloom cotton in India is woven on a handloom from mill-spun yarn, which is honest but is not khadi; the handspun version starts at the charkha and has the slubs and the softness that no mill yarn reproduces. The count is the other half - a 60s yarn is fine and light where a 20s is coarse - so this branch takes a printed count and a named making, and says plainly when the maker claims no more than handwoven.",
+     "picks": [
+      {
+       "images": [
+        "photos/p29/eleven11-crow-shirt-ecru.jpg"
+       ],
+       "image": "photos/p29/eleven11-crow-shirt-ecru.jpg",
+       "brand": "11.11",
+       "name": "Crow Shirt in Ecru, 60s-count khadi cotton",
+       "price": 19900,
+       "store": "11.11 / eleven eleven",
+       "url": "https://11-11.in/products/crow-shirt-in-ecru-men",
+       "distinct": "Handspun as well as handwoven, in a printed 60s count - khadi, not just 'handloom'",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A long-sleeved shirt in handspun, handwoven cotton khadi, ecru - the colour of the unbleached fabric"
+        },
+        {
+         "k": "The cotton",
+         "v": "100% cotton, yarn-dyed, woven from varied handwoven warp stripes"
+        },
+        {
+         "k": "The count",
+         "v": "Fine 60s-count yarn, printed by the maker and carried in the SKU (A/CROW/K60)"
+        },
+        {
+         "k": "The making",
+         "v": "Yarn handspun on a multi-spindle charkha - which is what makes it khadi - then handwoven on a frame loom in Orissa"
+        },
+        {
+         "k": "The maker's claim",
+         "v": "Four artisans, one hour of listed craft time per shirt, on the maker's own page"
+        },
+        {
+         "k": "Sizes",
+         "v": "XS to XL, all five in stock at the same price"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 19,900"
+        }
+       ],
+       "proof": "Rs 19,900 on 11-11.in, the maker's own store, read 2 Jan 2027 in the browser after the store refused a plain fetch; the page shows it as the sale price with no compare-at figure beside it, and all five sizes XS to XL are in stock. What the page prints: fine 60s-count yarn-dyed cotton, handspun yarn made on a multi-spindle charkha and woven on a handloom - which is the maker's own definition of khadi - handwoven on a frame loom in Orissa, ecru as the colour of the unbleached fabric, 75 cm garment length, and four artisans in one listed hour of craft. The count is in the SKU as well as the copy, A/CROW/K60. No Handloom Mark number and no lab test is printed anywhere on the page, so the card claims neither; what it can say is that the yarn was handspun and not only handwoven, which is the line most 'handloom cotton' in India does not cross. The photograph is the maker's own front view, 2000 x 3000, cropped to the card's frame with the shirt whole and nothing added to the background. The alternative read the same day was Vidyarthi's handwoven ikat shirt at Rs 1,049, which prints a 2/60s count in the variant name and says handwoven but makes no handspun claim, so it sits below this on the making rather than beside it on price.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ]
   },
