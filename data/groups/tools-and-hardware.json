@@ -680,7 +680,51 @@
     {
      "slug": "dust-masks",
      "name": "Dust masks",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed filtration class and the standard it is certified to, because a dust mask is its certification and an unclassified mask is a cloth on the face.",
+     "note": "A dust mask is the one thing in this group where the protection is a number rather than a material: FFP2 is 94 per cent filtration, FFP3 is 99, and a mask sold without a class has no figure at all. This branch takes the maker's printed class and what it says the mask is for, and it prefers a valved cup for workshop work because an unvalved mask that fogs up is a mask that comes off.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "3M",
+       "name": "8822 FFP2 valved respirator, pack of 10",
+       "price": 921,
+       "store": "Safetify",
+       "url": "https://safetify.co.in/products/3m-cupped-particulate-respirator-8822",
+       "distinct": "FFP2 at 94 per cent filtration, with a valve so it stays wearable",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A valved cup respirator with a mouldable nose clip, sold in packs of 10"
+        },
+        {
+         "k": "The class",
+         "v": "FFP2, which the maker prints as 94 per cent particulate filtration"
+        },
+        {
+         "k": "What it is for",
+         "v": "Medium levels of fine dust when sanding, drilling or sawing - softwood, gypsum, plaster, cement or steel, in 3M's own words"
+        },
+        {
+         "k": "The valve",
+         "v": "A Cool Flow exhalation valve, which lets hot air out so the mask is bearable for a long job"
+        },
+        {
+         "k": "Pack economics",
+         "v": "Rs 921 for 10 is Rs 92 a mask; the 240 pack at Rs 21,993 is Rs 91.6, so there is nothing to gain by bulk buying unless the job is a site"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 921 for a pack of 10"
+        }
+       ],
+       "proof": "Rs 921 for a pack of 10 on safetify.co.in, an Indian PPE retailer, read on the rendered page on 2 Jan 2027 with the pack shown in stock; the same page prices a 240 pack at Rs 21,993, which is Rs 91.6 a mask against Rs 92.1, so the small pack costs nothing to choose. The classification is the maker's, from 3M's own product page for the 8822 read the same day: FFP2, valved, 10 per pack, described as FFP2 protection with 94 per cent particulate filtration, for medium levels of fine dust from sanding, drilling and sawing softwood, gypsum, plaster, cement or steel. No lab test and no certificate number is printed on either page, so the card claims the class the maker prints and nothing more; anyone who needs the certificate for workplace use should ask the seller for it. No photograph: the retailer's only image is 422 x 422 px, under the 314 x 676 floor, and 3M's own page would not serve a usable image, so the card carries none and says why.",
+       "evidenceNote": "No photograph: the retailer's only image is 422 x 422 px, under the 314 x 676 floor, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "surgical-masks",
