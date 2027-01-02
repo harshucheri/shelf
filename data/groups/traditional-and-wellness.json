@@ -68,7 +68,7 @@
     {
      "slug": "pure-hing",
      "name": "Pure resin",
-     "state": "unread",
+     "state": "working",
      "gate": "Resin that says uncompounded and names what is not in it, because compounded hing is resin stretched with wheat flour and gum.",
      "note": "Hing is bought two ways. Compounded hing is resin cut with wheat flour, maida, gum or starch, which is what most tins hold and what the other branch covers. Pure resin is the thing itself, used in pinches. The gate here is a maker who says uncompounded and names the fillers it does not use.",
      "picks": [
@@ -378,7 +378,7 @@
     {
      "slug": "camphor-tablets",
      "name": "Tablets",
-     "state": "unread",
+     "state": "working",
      "gate": "A printed purity statement and a named source, because tablets cut with paraffin or naphthalene are sold in the same jar at half the money.",
      "note": "Camphor is bought for the way it burns: pure camphor evaporates completely, a tablet with paraffin or naphthalene in it leaves residue and smokes. The only evidence a buyer can get before lighting one is what the maker prints, so this branch takes a stated purity and a named source.",
      "picks": [
@@ -519,7 +519,54 @@
     {
      "slug": "kombucha",
      "name": "Kombucha",
-     "state": "unread"
+     "state": "working",
+     "gate": "A printed nutrition panel that shows the sugar the fermentation left behind, and a pack that says it is raw or unpasteurised, because a pasteurised kombucha has no live culture left in it and the panel is the only way to see how much sugar is still in the bottle.",
+     "note": "Kombucha is sold on the word probiotic, which no Indian pack has to prove. What a buyer can actually check is on the panel: the sugar left after fermentation, and whether anything was added back. A kombucha that is pasteurised for shelf life has the same label and none of the culture, so the pack has to say raw or unpasteurised and ask for refrigeration. This branch takes a printed panel and a raw claim together, and treats a third party's label read as the stronger version of the same evidence.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "Bombucha",
+       "name": "Classic Original kombucha, 500 ml",
+       "price": 260,
+       "store": "Bombucha",
+       "url": "https://bombucha.in/products/kombucha-classic-original-500ml",
+       "distinct": "The lowest sugar of the live kombuchas read, and a third party has read the label",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Raw, unpasteurised kombucha brewed from black and green tea, drunk cold"
+        },
+        {
+         "k": "What is in it",
+         "v": "Water, kombucha culture, raw cane sugar, black tea, green tea - the sugar is the fermentation feed, not a sweetener left in the bottle"
+        },
+        {
+         "k": "Sugar per 100 ml",
+         "v": "1.71 g total sugar and 0 g added sugar, at 12.1 kcal, printed on the pack"
+        },
+        {
+         "k": "Live",
+         "v": "Made with live cultures, slow brewed in glass vats, no preservatives; keep at 4-8 C and finish within 7 days of opening"
+        },
+        {
+         "k": "How much to drink",
+         "v": "100 ml to start, building to 200-500 ml a day, per the pack"
+        },
+        {
+         "k": "Sizes",
+         "v": "500 ml at Rs 260, which is Rs 52 a 100 ml; the 300 ml sold on quick commerce works out at Rs 60 a 100 ml"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 260 for 500 ml"
+        }
+       ],
+       "proof": "Rs 260 for the 500 ml bottle on bombucha.in, the maker's own store, read 2 Jan 2027 in the browser after the store refused a plain fetch, in stock in Mumbai, Bengaluru and Delhi NCR at the same price. The pack's own nutrition panel, read from that page the same day: per 100 ml, 12.1 kcal, 3.03 g carbohydrate, 1.71 g total sugar, 0 g added sugar, 2.1 mg sodium, at five 100 ml servings in the bottle - about 8.6 g of sugar in the whole 500 ml. Ingredients: water, kombucha culture, raw cane sugar, black tea, green tea, with the pack noting that the sugar is consumed by the yeast and bacteria during fermentation. The same panel prints made with live cultures, slow brewed in glass vats, no artificial flavours, no preservatives, and refrigerate at 4-8 C. Independent of the maker, CleanPlate read this brand's Merry Berry pack on 4 November 2026 and scored it E A 1, recording 2.17 g sugar per 100 ml, no additives at all on the ingredient list, and that the drink is raw and unpasteurised with active cultures; that is a third party's read of a sister pack rather than of this bottle, and the card says so. The nearest alternative read today was Pro Mojo's Classic at Rs 300 for 500 ml, whose own panel prints 3.1 g sugar per 100 ml, close to twice this. No photograph: every image on the listing is generated rather than photographed - the files carry the Google Imagen hostcomputer tag imagery4, two are named like camera output but are square renders, and the label text is garbled at the bottle's edge - so the card carries no picture and says why instead of showing a frame that is not the product.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ]
   }
