@@ -147,7 +147,56 @@
     {
      "slug": "growth-promoters",
      "name": "Growth promoters",
-     "state": "working"
+     "state": "working",
+     "gate": "A printed active content and a dose, because a growth promoter that names neither is a bottle of brown water.",
+     "note": "Growth promoters are sold on adjectives. The two facts that make one worth buying are what is in it, as a percentage, and how much to use. IFFCO prints both for Sagarika, and it is the only one read today that does: Ugaoo's seaweed tonic and humic-fulvic bottle print neither a content figure nor a dose.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/iffco-sagarika-500ml.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Seaweed extract biostimulant, 28% w/w total soluble solids"
+        },
+        {
+         "k": "Source",
+         "v": "Kappaphycus alvarezii and Sargassum swartzii, 1:1, as printed on the bottle"
+        },
+        {
+         "k": "Contains",
+         "v": "Naturally occurring auxins, cytokinins and gibberellins, amino acids, bio-potash 8 to 10 per cent"
+        },
+        {
+         "k": "Dose",
+         "v": "2.5 to 5 ml a litre of water, or 250 ml an acre"
+        },
+        {
+         "k": "When",
+         "v": "Three sprays - establishment, pre-flowering and post-flowering - early morning after the dew"
+        },
+        {
+         "k": "Sizes",
+         "v": "500 ml at Rs 250, 1 L at Rs 549"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 250 for 500 ml"
+        }
+       ],
+       "brand": "IFFCO",
+       "name": "Sagarika seaweed biostimulant, 500 ml",
+       "price": 250,
+       "store": "BigHaat",
+       "url": "https://www.bighaat.com/products/sagarika-bio-activator",
+       "image": "photos/p28/iffco-sagarika-500ml.jpg",
+       "distinct": "The seaweed tonic that prints its active content and its dose",
+       "proof": "Rs 250 for 500 ml at BigHaat, which stocks it, read 2 Jan 2027; the 1 L is Rs 549, so the 500 ml is the cheaper way in at Rs 500 a litre against Rs 549. What IFFCO prints on its own page and on the bottle: Sagarika is a seaweed extract concentrate of 28% w/w total soluble solids, made from red and brown marine algae, printed on the bottle as Kappaphycus alvarezii and Sargassum swartzii in a 1:1 ratio, carrying naturally occurring auxins, cytokinins and gibberellins, amino acids, and bio-potash at 8 to 10 per cent. The dose is printed as 2.5 to 5 ml a litre of water, sprayed at establishment, pre-flowering and post-flowering, early in the morning after the dew. IFFCO's own Bazar lists the pack sizes but no price, so the buy link is BigHaat. The photograph is IFFCO's own bottle image. Ugaoo's seaweed tonic and its humic-fulvic bottle print neither a content figure nor a dose, which is why they are not carded.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Feeds for pots and beds, by what is printed on the bag, because a plant cannot read a marketing word."
