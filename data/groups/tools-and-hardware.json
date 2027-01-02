@@ -133,7 +133,50 @@
     {
      "slug": "spanners",
      "name": "Spanners",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed steel, the sizes in the set, and the standard the maker says it conforms to - because a spanner is its steel and its jaw fit, and a set that skips the size you need is a set you buy twice.",
+     "note": "Spanners are sold by the piece count and bought by the sizes. What decides a set is whether the steel is a forged chrome vanadium and whether the maker names the standard the jaws conform to - IS 2028 for open ends, IS 2029 for rings - because an undersized jaw rounds the nut it is supposed to hold. This branch takes a printed material, the size list, and the standard, and prices the whole set rather than the cheapest few pieces.",
+     "picks": [
+      {
+       "images": [
+        "photos/p30/taparia-css12.jpg"
+       ],
+       "image": "photos/p30/taparia-css12.jpg",
+       "brand": "Taparia",
+       "name": "CSS12 combination spanner set",
+       "price": 754,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/taparia-css12-combination-spanner-set-double-sided-wrench/p/itmc0f1dcf93b289",
+       "rating": 4.2,
+       "ratings": 173,
+       "distinct": "Twelve forged chrome vanadium spanners, 6 to 22 mm, and a named standard",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A 12-piece combination set - an open jaw at one end and a ring at the other on every spanner"
+        },
+        {
+         "k": "Sizes",
+         "v": "6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19 and 22 mm, so the set covers a bicycle to a car without a gap"
+        },
+        {
+         "k": "Material",
+         "v": "Chrome vanadium steel, rust resistant, printed on the listing"
+        },
+        {
+         "k": "What the maker prints",
+         "v": "Taparia's own range is stated as generally conforming to IS 2028-2004 for open ends and IS 2029-1998 for rings, drop-forged, hardened and tempered, chrome plated"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 754 for the set"
+        }
+       ],
+       "proof": "Rs 754 for the 12-piece CSS12 set on Flipkart, read on the rendered page on 2 Jan 2027, which shows it as 25 per cent off a printed Rs 999 and adds that offers bring it to Rs 716; the card carries the listed selling price and the deal is named here. 4.2 from 173 ratings on that listing, sold by HakimiAgencies with delivery by 9 January, and no delivery location set on the page, so the delivery date is the listing's own and not a promise for a pincode. The listing prints the sizes - 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19 and 22 mm - the material as chrome vanadium steel, and rust resistance. Taparia's own site does not print a page for this set, but it prints the range's standard: open ends generally conforming to IS 2028-2004, rings to IS 2029-1998, drop-forged from high grade steel, hardened and tempered, chrome plated for rust prevention. No lab test and no hardness figure is printed for this set specifically, so the card claims neither. The photograph is Flipkart's own listing shot of this set, 800 x 920 px, scaled to 900 wide and padded top and bottom with the photograph's own white to fill the card frame, with no part of the set cropped.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "pliers",
