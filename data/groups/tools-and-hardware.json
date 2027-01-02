@@ -73,7 +73,55 @@
     {
      "slug": "rotary-hammers",
      "name": "Rotary hammers",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed impact energy in joules and a printed drilling capacity in concrete, because a rotary hammer is bought for the joules it puts into the wall and the hole it will take.",
+     "note": "A rotary hammer is the tool you buy when a drill stops at the wall. What decides it is impact energy in joules - 2.7 J is a serious SDS-plus tool and 1.2 J is a light one - together with the concrete capacity and the vibration the maker prints, which is the figure that decides whether you can hold it for an afternoon. This branch takes all three from the maker's own table and prices the tool with its case and handle.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "Bosch Professional",
+       "name": "GBH 2-26 RE rotary hammer, SDS plus",
+       "price": 13399,
+       "store": "Bosch Professional",
+       "url": "https://www.bosch-professional.com/in/en/products/gbh-2-26-re-0611251755",
+       "distinct": "2.7 joules of impact energy in a 2.7 kg body, with the vibration printed",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A corded SDS-plus rotary hammer with rotation stop for chiselling, in a case with an auxiliary handle and depth stop"
+        },
+        {
+         "k": "Impact energy",
+         "v": "2.7 J, the maker's printed figure"
+        },
+        {
+         "k": "Motor",
+         "v": "800 W, 0-900 rpm, 0-4,000 blows a minute"
+        },
+        {
+         "k": "Capacity",
+         "v": "4 to 26 mm in concrete with hammer drill bits, 8 to 16 mm the optimum range, 16 mm with core cutters"
+        },
+        {
+         "k": "Weight",
+         "v": "2.7 kg"
+        },
+        {
+         "k": "Vibration",
+         "v": "15 m/s² when hammer drilling and 14 m/s² when chiselling, uncertainty 1.5 - printed, and worth weighing for long sessions"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 13,399"
+        }
+       ],
+       "proof": "Rs 13,399 on Bosch's own store in India, rendered and read on 2 Jan 2027, against a printed MRP of Rs 29,480 - a 54 per cent reduction - shown available with a 2-5 working day delivery. Every figure on the card is from the maker's technical table on that page: impact energy 2.7 J, rated input power 800 W, 0-900 rpm and 0-4,000 bpm, SDS-plus tool holder, drilling 4-26 mm in concrete with hammer bits and 8-16 mm as the optimum range, 16 mm with core cutters, 2.7 kg, and vibration of 15 m/s² hammer drilling and 14 m/s² chiselling with 1.5 m/s² uncertainty. That vibration figure is the one a buyer should weigh: it is normal for a corded SDS tool of this class and it is still a figure that argues for gloves and breaks rather than an afternoon of overhead work. The kit includes the carrying case, auxiliary handle and a 210 mm depth stop. No rating is printed on the maker's page, so none is claimed. No photograph: Bosch's own images for this tool are 892 x 589 and 800 x 528 px, under the 314 x 676 floor on height, so the card carries none and says why.",
+       "evidenceNote": "No photograph: the maker's own images are 892 x 589 and 800 x 528 px, under the 314 x 676 floor on height, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Drills by the chuck, the clutch and the battery platform, because the kit you buy decides every tool you add later."
