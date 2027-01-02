@@ -63,7 +63,55 @@
     {
      "slug": "impact-drivers",
      "name": "Impact drivers",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed maximum torque in newton-metres and the bit holder, because an impact driver is bought to break a screw loose and a driver without a torque figure is a screwdriver with a battery.",
+     "note": "An impact driver is not a drill with a different chuck: it hits as it turns, which is why it drives long screws a drill cannot and why the torque figure matters more than the volts. This branch takes the maker's printed maximum torque, the impact rate and the holder, and it prices the kit with its batteries - a bare body is not a tool.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "Bosch Professional",
+       "name": "GDR 120-LI impact driver, two-battery kit",
+       "price": 10196,
+       "store": "Bosch Professional",
+       "url": "https://www.bosch-professional.com/in/en/products/gdr-120-li-06019F00F0",
+       "distinct": "100 Nm of torque from a 12 V body, in two power levels",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A 12 V cordless impact driver with two power levels, in a case with charger and two batteries"
+        },
+        {
+         "k": "Torque",
+         "v": "100 Nm maximum, the maker's printed figure"
+        },
+        {
+         "k": "Speed",
+         "v": "0-1,300 rpm on the first level and 0-2,600 rpm on the second, at an impact rate of 0-3,200 blows a minute"
+        },
+        {
+         "k": "Holder",
+         "v": "1/4 inch hex, so standard driver bits fit directly"
+        },
+        {
+         "k": "Weight",
+         "v": "1.1 kg including the battery"
+        },
+        {
+         "k": "In the kit",
+         "v": "Two GBA 12V 2.0 Ah batteries, charger, carrying case and one PH2 bit"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 10,196"
+        }
+       ],
+       "proof": "Rs 10,196 on Bosch's own store in India, rendered and read on 2 Jan 2027, against a printed MRP of Rs 25,230 - a 59 per cent reduction - shown available with a 2-5 working day delivery. From the maker's technical table on the same page: maximum torque 100 Nm, 12.0 V, no-load speed 1,300 rpm on the first level and 2,600 rpm on the second, impact rate 0-3,200 bpm, 1/4 inch hex tool holder, 1.1 kg with the battery. The kit carries two GBA 12V 2.0 Ah batteries, a charger, the carrying case and one PH2 bit, which is what makes it usable out of the box. No rating is printed on the maker's page, so none is claimed. A specialist retailer listed the same kit at Rs 12,361 on the same day, so the maker's own store is the cheaper of the two and is where the card points. No photograph: Bosch's own images for this tool are landscape and under the 314 x 676 floor on height, and the retailers listing it either show no usable gallery or a different kit, so the card carries none and says why.",
+       "evidenceNote": "No photograph: the maker's images are landscape and under the 314 x 676 floor on height, and the retailer galleries either would not load or show a different kit, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "hammer-drills",
