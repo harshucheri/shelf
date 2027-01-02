@@ -68,7 +68,52 @@
     {
      "slug": "pure-hing",
      "name": "Pure resin",
-     "state": "unread"
+     "state": "unread",
+     "gate": "Resin that says uncompounded and names what is not in it, because compounded hing is resin stretched with wheat flour and gum.",
+     "note": "Hing is bought two ways. Compounded hing is resin cut with wheat flour, maida, gum or starch, which is what most tins hold and what the other branch covers. Pure resin is the thing itself, used in pinches. The gate here is a maker who says uncompounded and names the fillers it does not use.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/mypahadidukan-hing-10g.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Uncompounded asafoetida resin crystals, sold in a small glass jar"
+        },
+        {
+         "k": "Origin",
+         "v": "Afghanistan, named by the maker"
+        },
+        {
+         "k": "What is not in it",
+         "v": "No wheat flour, maida, gum, starch or fillers, per the maker"
+        },
+        {
+         "k": "Label",
+         "v": "Heeng, Uncompounded Asafoetida, with the green vegetarian mark"
+        },
+        {
+         "k": "Sizes",
+         "v": "10 g at Rs 517, 20 g at Rs 909, 50 g at Rs 1,819 - Rs 52, Rs 45 and Rs 36 a gram"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 517 for 10 g"
+        }
+       ],
+       "brand": "My Pahadi Dukan",
+       "name": "Afghani hing resin, uncompounded, 10 g",
+       "price": 517,
+       "store": "My Pahadi Dukan",
+       "url": "https://mypahadidukan.com/products/afghani-pahadi-hing-my-pahadi-dukan",
+       "image": "photos/p28/mypahadidukan-hing-10g.jpg",
+       "distinct": "Hing with nothing added, and the jar says so",
+       "proof": "Rs 517 for a 10 g jar on mypahadidukan.com, the maker's own store, read 2 Jan 2027, in stock, against a compare-at price of Rs 698.60 printed on the listing. The ladder runs 20 g at Rs 909 and 50 g at Rs 1,819, which is Rs 45 and Rs 36 a gram against Rs 52 for this jar. What the page and the jar print: Afghani pahadi hing, uncompounded asafoetida crystal resin sourced from Afghanistan, with no wheat flour, maida, gum, starch or fillers - the things a compounded hing carries to stretch it. The jar's own label reads Heeng, Uncompounded Asafoetida. No grade name (nukra or kabuli) and no lab test is printed, so the card claims neither; what it can say is that this is the resin rather than the compounded powder, which is the difference that decides how much you use and what you are tasting. The price moved while I was reading: an earlier render of the same page showed Rs 369 for this jar, the live page and the store's own data both say Rs 517, and the card carries the live figure.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ]
   },
