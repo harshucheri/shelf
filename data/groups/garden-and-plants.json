@@ -459,7 +459,52 @@
     {
      "slug": "self-watering",
      "name": "Self-watering",
-     "state": "working"
+     "state": "working",
+     "gate": "A printed material and a water-level indicator, because a reservoir you cannot see is a pot that quietly rots roots.",
+     "note": "A self-watering pot earns its place on two facts: what it is made of, and whether it tells you the reservoir is empty. Cheap Indian sets (TrustBasket Titan and Adam, Rs 649-669 for five) are wick pots with no indicator; they work, but the card here is the one a person buys when they want the pot to last a decade.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/lechuza-classico21-black.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Sub-irrigation planter with a sealed reservoir and a water-level indicator"
+        },
+        {
+         "k": "Material",
+         "v": "Polypropylene, frost and UV resistant, made in Germany"
+        },
+        {
+         "k": "Watering",
+         "v": "Inorganic granulate carries water up to the roots; the indicator shows when to refill"
+        },
+        {
+         "k": "Outdoors",
+         "v": "Drainage plug lets excess rainwater out when it stands outside"
+        },
+        {
+         "k": "Size",
+         "v": "21 cm across, 20 cm high"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 4,950"
+        }
+       ],
+       "brand": "Lechuza",
+       "name": "ClassicoLS 21 self-watering planter, black",
+       "price": 4950,
+       "store": "Green Carpet",
+       "url": "https://www.greencarpet.in/products/lechuza-classico-21-black-self-watering-planter",
+       "image": "photos/p28/lechuza-classico21-black.jpg",
+       "distinct": "The planter that shows you when the reservoir is empty",
+       "proof": "Rs 4,950 on greencarpet.in, the Indian retailer that stocks Lechuza, read 2 Jan 2027, in stock. What the listing prints, in Lechuza's own words: polypropylene, frost and UV resistant, made in Germany; a self-watering kit with an inorganic granulate that carries water to the roots; a drainage plug so excess rainwater can leave when it stands outdoors; and a water-level indicator that says when to refill. Size 21 x 20 cm, diameter by height. The reservoir volume is not printed on this listing, so the card does not state one. Photograph is the maker's own product frame, LECHUZA marked. Why this one and not a five-pack of plastic wick pots at Rs 669: those have no indicator and no drainage plug, so a plant in one either sits wet or dries out without telling you, which is the failure a self-watering pot exists to prevent.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Pots by size and drainage, because a root ball needs room and a plant drowns without a hole."
