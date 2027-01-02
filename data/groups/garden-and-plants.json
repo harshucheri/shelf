@@ -283,7 +283,46 @@
     {
      "slug": "perlite-and-vermiculite",
      "name": "Perlite and vermiculite",
-     "state": "working"
+     "gate": "A stated grade and pH, since both minerals are sold ungraded by the scoop in most nurseries.",
+     "note": "Perlite and vermiculite are the two minerals that fix opposite problems: perlite drains and aerates, vermiculite holds water for seed raising. This branch wants a card that names which job it does, with the grade and pH the maker prints, because the loose stuff sold by volume at a nursery tells you neither. Cocopeat and compost are their own branches.",
+     "picks": [
+      {
+       "images": [
+        "photos/p27/trustbasket-perlite.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Expanded volcanic glass, horticultural grade, for lightening a potting mix"
+        },
+        {
+         "k": "Printed on the pack and page",
+         "v": "pH 6.5 to 7.5, sterile, free of pathogens and weed seeds"
+        },
+        {
+         "k": "Dose",
+         "v": "20 to 25 per cent of the mix by volume"
+        },
+        {
+         "k": "Sizes",
+         "v": "450 g at Rs 429, 900 g at Rs 599, 1.8 kg at Rs 733, 4.5 kg at Rs 1,429, 9 kg at Rs 2,249"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 429 for 450 g"
+        }
+       ],
+       "brand": "TrustBasket",
+       "name": "Perlite, horticultural grade, 450 g",
+       "price": 429,
+       "store": "TrustBasket",
+       "url": "https://www.trustbasket.com/products/perlite-450-gms",
+       "image": "photos/p27/trustbasket-perlite.jpg",
+       "distinct": "The white grit that keeps a heavy potting mix from drowning a root",
+       "proof": "Rs 429 for 450 g on trustbasket.com, the maker's own store, read 2 Jan 2027, in stock; the same perlite runs to a 9 kg bag at Rs 2,249, which is Rs 250 a kilo against Rs 953 for this bag, so buy the size that matches the garden. The page prints what matters for a soil amendment: horticultural grade, pH between 6.5 and 7.5, sterile and free of pathogens and weed seeds, used at 20 to 25 per cent of the mix. Perlite is popped volcanic glass, so it does not break down in the pot the way cocopeat does and it keeps air moving to the roots - which is the whole reason a bagged mix in India, heavy on soil and compost, drowns cuttings and seedlings. Vermiculite is the other mineral in this branch and does the opposite job: it holds water and suits seed raising, where perlite drains. If the mix already holds too much water, this is the bag to add.",
+       "checked": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "What you fill a pot with, by what is in the bag and how it drains, because that decides whether a plant survives a Delhi summer."
