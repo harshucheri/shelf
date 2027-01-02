@@ -58,7 +58,8 @@
        "bar": "2026-12-30",
        "distinct": "950 ppm, printed as the fluoride value on the maker's Swiss page for the Be You range"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "toothbrush",
@@ -105,7 +106,8 @@
        "distinct": "0.1 mm, printed on the maker's Swiss page for this brush",
        "countLabel": "ratings"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "interdental",
@@ -152,7 +154,8 @@
        "bar": "2026-12-30",
        "distinct": "ISO 2, printed on the pack as \"ISO 2 NARROW GAP\" in the maker's own photograph"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "electric",
@@ -228,7 +231,8 @@
        "bar": "2026-12-31",
        "distinct": "7 modes with a pressure sensor"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -280,7 +284,8 @@
        "checked": "2026-12-28",
        "distinct": "Sonic, 31,000 strokes/min"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "purple-toothpaste",
@@ -322,7 +327,8 @@
        "countLabel": "ratings",
        "distinct": "Fluoride paste with a purple colour-correcting film"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "manual-toothbrush",
@@ -360,7 +366,8 @@
        "countLabel": "ratings",
        "distinct": "Ultra soft bristles, pack of 4"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "kids-toothpaste",
@@ -406,7 +413,8 @@
        "countLabel": "ratings",
        "distinct": "2 to 5 years, printed on the tube"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "kids-toothbrush",
@@ -442,7 +450,8 @@
        "checked": "2026-12-28",
        "distinct": "Ultra soft bristles, ages 5 and up, pack of 2"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "sensitive-teeth",
@@ -479,7 +488,8 @@
        "bar": "2026-12-30",
        "distinct": "Fluoride toothpaste for sensitivity"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "gum-care",
@@ -521,7 +531,8 @@
        "ratingsNote": "4.4 from 33,611 ratings on the 4 x 120 g selection of the Flipkart page, read 29 Dec 2026; that is the count for this pack, not the listing's default 150 g.",
        "distinct": "Antibacterial fluoride paste"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "enamel-repair",
@@ -559,7 +570,8 @@
        "countLabel": "ratings",
        "distinct": "Calcium boost, arginine, fluoride"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "fluoride-free",
@@ -611,7 +623,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "10% nano-hydroxyapatite (nHA), stated as a percentage"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "everyday-toothpaste",
@@ -659,7 +672,8 @@
        "countLabel": "ratings",
        "distinct": "Waxed, shred resistant"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "mouthwash",
@@ -699,7 +713,8 @@
        "ratingsNote": "no marketplace aggregate readable: Amazon.in is unavailable to this account, and Himalaya's own store shows 5.0 from 3 reviews, which is not a crowd",
        "distinct": "Miswak, stated to inhibit plaque build-up"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "tongue-cleaner",
@@ -737,7 +752,8 @@
        "countLabel": "ratings",
        "distinct": "Copper, pack of 5"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "water-flosser",
@@ -821,7 +837,8 @@
        "distinct": "4 (Clean, Shoot, Pulse, Custom)",
        "ratingsNote": "no count claimed: the maker's page shows 4.2 from 1,538 reviews shared across the OC200 variants, and Flipkart's 4.3 from 207 is the eight-tip Pro listing, read 30 Dec 2026"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Brushes, pastes and floss for the two minutes morning and night, including the children's. Nothing here bleaches: the colour-correcting films are cosmetic and wash off at the next brush. Where one listing sells several pack sizes, the card prices the best value per unit and names the pack it prices; a card that knowingly prices the dearer pack per gram says so in its proof."
@@ -1047,7 +1064,8 @@
        "bar": "2026-12-30",
        "distinct": "Salicylic acid 2%"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "vitamin-c-serum",
@@ -1120,7 +1138,8 @@
        "countLabel": "ratings",
        "distinct": "10% vitamin C"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "niacinamide-serum",
@@ -1164,7 +1183,8 @@
        "bar": "2026-12-30",
        "distinct": "10% niacinamide with zinc"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "sunscreen-oily-skin",
@@ -1237,7 +1257,8 @@
        "evidenceNote": "What is in it, from the Flipkart listing and the tube in the photograph: SPF 50+, PA+++, 40 g, gel, non-comedogenic printed on the tube, and the listing's own title claims lightweight and no white cast. The brand is Fixderma, which sells through dermatologists and pharmacies as well as marketplaces. The price is Flipkart's, Rs 404 against an MRP of Rs 425, read on the pid today. On independent evidence: no lab test of this sunscreen that I could find, so the card rests on the maker's labels and on the listing's buyer record, 4.3 from 26,528 ratings; the PA+++ against the Re'equil's PA++++ is a comparison of what the two packs print, not of measured UVA protection, and the card says so. The photograph is the listing's own frame showing the tube and its carton. Conclusion: it earns the second card in this branch as the cheaper, lighter gel with one grade less UVA cover, and it is not good for anyone who needs the top UVA grade or a matte finish.",
        "distinct": "SPF 50+ with PA+++, in a gel base"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "sunscreen-dry-skin",
@@ -1426,7 +1447,8 @@
        "distinct": "Mexoryl 400, alcohol second",
        "evidenceNote": "A fluid sunscreen built around the maker's Mexoryl 400 filter, which the carton names, in a 50 ml bottle. What the card can back: the printed ingredient panel photographed on the pack lists alcohol denatured as the second ingredient, which is the wrong shape for a dry face as a daily base, and it lists no parfum. The fuller filter list this card used to carry came from an aggregator's transcription, which is not one of the shelf's three evidence classes, so the filter detail is dropped until the maker prints the list or the label read covers it. Read 31 Dec 2026. Photograph: the carton shot on the Tata 1mg listing for this 50 ml bottle, 900 x 900, downloaded and cropped 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "oil-free-moisturiser",
@@ -1469,7 +1491,8 @@
        "bar": "2026-12-30",
        "distinct": "Alpha arbutin 2%"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "acne-treatment",
@@ -1626,7 +1649,8 @@
        "bar": "2026-12-30",
        "distinct": "Ketoconazole IP 2% w/v, printed on the carton"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "hair-fall",
@@ -1682,7 +1706,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own. The maker prints no ph.",
        "distinct": "Glucoside and glutamate surfactants, no sulphate"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "everyday",
@@ -1725,7 +1750,8 @@
        "countLabel": "ratings",
        "bar": "2026-12-31"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "conditioner",
@@ -1769,7 +1795,8 @@
        "checked": "2026-12-28",
        "distinct": "Hyaluronic acid"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "hair-oil",
@@ -1814,7 +1841,8 @@
        "distinct": "Spanish rosemary, biotin, triple-oil base",
        "evidenceNote": "No image: the maker publishes only creative frames, and the retailer pack shot for the 100 ml carries headline copy across the frame, which leaves the bottle too small to clear the shelf floor once the copy is cropped away. The card carries no image rather than a text-burnt one."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "leave-in-serum",
@@ -1896,7 +1924,8 @@
        "checked": "2027-01-01",
        "distinct": "Argan oil, paraben and sulphate free"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "colour",
@@ -1987,7 +2016,8 @@
        "checked": "2027-01-01",
        "distinct": "30 minutes, mix equal parts"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "styling",
@@ -2075,7 +2105,8 @@
        "countLabel": "ratings",
        "bar": "2026-12-31"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "tools",
@@ -2157,7 +2188,8 @@
        "checked": "2027-01-01",
        "distinct": "Folds at the hinge, 1400 W"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "A shampoo is chosen by what is wrong with the scalp, not by which bottle wins. Four jobs, four gates, and no card without a printed formula. Gate set from D'Souza and Rathi, Indian J Dermatol 2015;60(3):248-254, on the five detergent classes and which suits which scalp, and from Vaidya, Patel and Sonar, Int J Trichology 2025;17(6):450-457, on sulfate-free cleansers as adjunct therapy - a retrospective chart review of one cleanser rather than a class-wide trial, with an adverse-event rate worth quoting beside the improvement figures."
@@ -2199,7 +2231,8 @@
        "bar": "2026-12-30",
        "distinct": "Handle, one cartridge, stand"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "trimmers",
@@ -2248,7 +2281,8 @@
        "bar": "2026-12-30",
        "distinct": "7: beard, body, nose and ear, detailer, plus combs"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "shaving-gel-and-cream",
@@ -2288,7 +2322,8 @@
        "checked": "2027-01-01",
        "distinct": "Sensitive skin with aloe, 60 g tube"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "aftercare",
@@ -2378,7 +2413,8 @@
        "distinct": "5% AHA (lactic acid), no aluminium and no alcohol",
        "evidenceNote": "Price and count from the one Flipkart listing that carries both; the no-alcohol and no-aluminium claims from the maker's own store, read 30 Dec 2026. The maker sells a 75 ml at Rs 483, so the card prices the 40 ml box."
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Blades, trimmers, and what goes on the skin before and after."
@@ -2434,7 +2470,8 @@
        "bar": "2026-12-30",
        "distinct": "Cocamidopropyl hydroxysultaine and sodium lauroyl sarcosinate, no SLS"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "body-lotion",
@@ -2520,7 +2557,8 @@
        "bar": "2026-12-30",
        "distinct": "Petrolatum 3rd, glycerin 2nd, dimethicone"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "body-lotion-very-dry",
@@ -2610,7 +2648,8 @@
        "bar": "2026-12-30",
        "distinct": "Colloidal oatmeal: kernel flour, oil and extract"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "body-lotion-rough-bumpy",
@@ -2700,7 +2739,8 @@
        "bar": "2026-12-30",
        "distinct": "10% urea, claimed on the label and the listing title"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "body-lotion-scented",
@@ -2742,7 +2782,8 @@
        "bar": "2026-12-30",
        "distinct": "No ceramide, no urea, no petrolatum, no niacinamide"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "foot-care",
@@ -2835,7 +2876,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "pH 3.5, printed on the pack"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Wash, lotion and foot care for the skin below the neck."
@@ -2892,7 +2934,8 @@
        "bar": "2026-12-30",
        "distinct": "Extrait de parfum, over 20 per cent oil, aged six months, printed by the house"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "bottles",
@@ -3075,7 +3118,8 @@
        "distinct": "The unisex classic, 200 ml at Rs 28 a millilitre",
        "evidenceNote": "The other bottle everyone recognises, and the one that works for two people sharing a shelf: CK One is a green tea and citrus eau de toilette sold as unisex, and at 200 ml it is the cheapest per millilitre of the three designer bottles here. The sample is 2,526 ratings at 4.4, and the retailer states it buys directly from the brand. It is an eau de toilette and wears accordingly, which the card states rather than pretending otherwise. Photograph: the retailer's own product shot of this bottle, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "indian-houses",
@@ -3212,7 +3256,8 @@
        "distinct": "A Delhi house printing 35-48 per cent oil and its own address, at Rs 9,800",
        "evidenceNote": "The third Indian house on the shelf and the most documented of them: it prints its oil concentration, its shelf life, the manufacturer's Delhi address and a full note list, which is more than most houses anywhere print. What it does not have is a buyer record or an independent measurement, and the 24-hour longevity is the house's own claim rather than a test, which the card says. Photograph: the maker's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

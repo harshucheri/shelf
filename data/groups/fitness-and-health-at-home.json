@@ -43,7 +43,8 @@
        "ratingsNote": "across weights on Amazon",
        "distinct": "Cast hex, rubber coated"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "resistance-bands",
@@ -83,7 +84,8 @@
        "checked": "2027-01-01",
        "distinct": "5 loop bands, 10 lb to 40 lb by the listing chart"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "benches",
@@ -288,7 +290,8 @@
        "evidenceNote": "Boldfit prints no rating or count on its own product page, and its description carries no specification beyond the options, so nothing here is claimed that the page does not say. The lead frame is the maker's white-ground shot of the mat and its strap; the frame with the 6MM COMFORT CUSHIONING heading and the Optimum Cushion badge was refused as a claim graphic.",
        "distinct": "Mat with alignment markings, strap included"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "blocks",
@@ -375,7 +378,8 @@
        "checked": "2027-01-01",
        "distinct": "Bought from the maker directly"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Mats, blocks and straps for floor work at home."
@@ -430,7 +434,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "25 W, up to 3,500 strokes a minute"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "massage-chairs",
@@ -472,7 +477,8 @@
        "evidenceNote": "This fills a branch that was empty for a month on a photograph rather than on the product: the earlier card described a grid roller whose listing had changed hands. The roller itself is unremarkable and the branch is a one-card branch because it should be - a foam roller is a Rs 345 object with one job, and the second-best in this market is rated from 654 ratings or fewer.",
        "distinct": "EVA foam, hollow core"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "compression",

@@ -69,7 +69,8 @@
        "bar": "2026-12-30",
        "distinct": "EN 1888-2:2018 +A1:2022 (printed in Joie's instruction manual)"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "lightweight",
@@ -128,7 +129,8 @@
        "bar": "2026-12-30",
        "distinct": "40 to 105 cm, birth to about 4 years"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "booster",
@@ -167,7 +169,8 @@
        "evidenceNote": "No buyer rating or count: R for Rabbit prints none. The lead frame is the maker's product-only dimension drawing with the heading cropped and the three technical badges kept - age band, weight, certification - because whether the seat fits the child and the car is the decision; every other frame in the gallery shows a child in the seat. The 12 kg badge is reproduced in the frame but not quoted in the card, because it contradicts the 7 to 12 year band and a height-rated booster has no weight limit at all.",
        "distinct": "125 to 150 cm, about 7 to 12 years"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Seats that are certified, rear-facing long enough, and fitted properly."
@@ -229,7 +232,8 @@
        "ratingsNote": "4.4 from 13,215 on Flipkart, read 30 Dec 2026; Pampers publishes no technical spec sheet for this diaper, so the card rests on the pack's claims and this aggregate",
        "distinct": "Adjustable tabs, re-fastenable"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "pants",
@@ -301,7 +305,8 @@
        "ratingsNote": "4.4 from 26,767 on Flipkart, read 30 Dec 2026; no maker spec sheet exists for the diaper itself",
        "distinct": "Softer top sheet and a wetness indicator than the Complete range"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Taped and pull-on, sized by weight rather than by month."
@@ -387,7 +392,8 @@
        "ratingsNote": "4.4 from 1,772 on Flipkart, read 30 Dec 2026; the maker's own datasheet (documents.philips.com, SCF010/17) describes the wide breast-shaped nipple and natural latch-on",
        "distinct": "BPA-free plastic, silicone Natural teat"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "breast-pumps",
@@ -439,7 +445,8 @@
        "bar": "2026-12-30",
        "distinct": "0 to 250 mmHg, printed in the maker regulatory filing"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Bottles and pumps for the first year of feeding."

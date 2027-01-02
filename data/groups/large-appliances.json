@@ -131,7 +131,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "2 years on the machine"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "top-load",
@@ -173,7 +174,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Top load, fully automatic"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "semi-automatic",
@@ -215,7 +217,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Semi automatic, top load"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "washer-dryer",
@@ -272,7 +275,8 @@
        "bar": "2026-12-30",
        "distinct": "PM0.1 filter"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "window",
@@ -318,7 +322,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "ISEER 3.8 on R32 refrigerant, 5 star"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cassette",
@@ -375,7 +380,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "20 L, 800 W, solo"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "grill",
@@ -417,7 +423,8 @@
        "checked": "2027-01-01",
        "distinct": "800 W microwave with a 1100 W grill"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "convection",
@@ -500,7 +507,8 @@
        "distinct": "A grill from the top and the back, and five years on the magnetron",
        "evidenceNote": "Here beside the LG for a reason a reader can check: two grills, top and back, rather than one, and a magnetron warranted for five years against the usual one. Both are printed by Panasonic, and the price and stock come from the maker's own Indian store rather than a marketplace. The rating is six reviews, which is a handful rather than a sample, so it sits in the disclosure and not on the card face. No independent test of this model is cited. Photograph is Panasonic's own gallery shot at 1600 px, the plain one rather than the marketing board with badges burnt into it, cropped and viewed."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "built-in-ovens",
@@ -565,7 +573,8 @@
        "bar": "2026-12-30",
        "distinct": "14 on Bosch's sheet (Flipkart lists 13)"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "built-in",
@@ -663,7 +672,8 @@
        "checked": "2027-01-01",
        "distinct": "Touch and gesture"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "gas-hobs",
@@ -709,7 +719,8 @@
        "checked": "2027-01-01",
        "distinct": "3 brass: 2 medium, 1 small"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "induction-hobs",
@@ -751,7 +762,8 @@
        "checked": "2027-01-01",
        "distinct": "Full glass, sensor touch"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "hobs-and-chimney-sets",

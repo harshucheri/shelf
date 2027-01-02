@@ -49,7 +49,8 @@
        "bar": "2026-12-30",
        "distinct": "Solid wood, particleboard, plywood, fibreboard and laminated veneer lumber"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "leather",
@@ -191,7 +192,8 @@
        "bar": "2026-12-30",
        "distinct": "Manual recliner, leatherette, mocha brown"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "modular",
@@ -933,7 +935,8 @@
        "distinct": "Full-height mirror door, 1.82 m tall, MDF with laminate",
        "evidenceNote": "The hinged wardrobe branch was empty. This is a compact two-door with a full-height mirror on one door, which is the thing a bedroom without a dressing table needs, and the maker prints the body material rather than leaving it to the copy. It is MDF, not solid wood, and the card says so: at 1.82 m and 57.8 kg it is the small-room wardrobe, and the solid-wood alternative in this group is the steel almirah or the sliding steel wardrobe already on the shelf. Assembly is required. The page prints no buyer rating, so the card carries none. Photograph: the maker's own product shot, 1200 x 1200, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "walk-in",
@@ -997,7 +1000,8 @@
        "bar": "2026-12-30",
        "distinct": "solid acacia, with a clear acrylic lacquer on the top and a painted frame"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "glass-top",
@@ -1249,7 +1253,8 @@
        "bar": "2026-12-30",
        "distinct": "steel tubes and rails with a pigmented epoxy/polyester powder coating, on a triangular leg"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "height-adjustable",
@@ -1304,7 +1309,8 @@
        "bar": "2026-12-30",
        "distinct": "70 to 120 cm by hand crank, printed; the measurement drawing gives 72 to 122 cm overall"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Desks by the height a chair expects and the depth a screen needs, because a desk at the wrong height is a back complaint in six months."
@@ -1360,7 +1366,8 @@
        "bar": "2026-12-30",
        "distinct": "435 to 535 mm, a 100 mm range, printed by Featherlite"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "executive",
@@ -1719,7 +1726,8 @@
        "bar": "2026-12-30",
        "distinct": "particleboard with paper foil and plastic edging for the frame and shelves; fibreboard back"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "tv-units",
@@ -1770,7 +1778,8 @@
        "bar": "2026-12-30",
        "distinct": "Particleboard and fibreboard over honeycomb paper fill, 10-year warranty"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "shoe-racks",
@@ -1870,7 +1879,8 @@
        "bar": "2026-12-30",
        "distinct": "particleboard with acrylic paint, and fibreboard for the drawer bases"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Shelving by the load a shelf carries and the wall it hangs from, because a shelf that sags or lets go takes everything with it."

@@ -41,7 +41,8 @@
        "bar": "2026-12-30",
        "distinct": "6,000 Pa suction, 5,200 mAh battery, self-emptying dock"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cordless-stick",
@@ -127,7 +128,8 @@
        "ratingsNote": "on Amazon",
        "distinct": "Cordless stick, 2-in-1 handheld"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "wet-and-dry",
@@ -174,7 +176,8 @@
        "bar": "2026-12-30",
        "distinct": "Cordless hard-floor washer, vacuums and mops"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "manual-mops",
@@ -239,7 +242,8 @@
        "countLabel": "ratings",
        "distinct": "Front-load machines only"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "top-load",
@@ -290,7 +294,8 @@
        "countLabel": "ratings",
        "distinct": "Top-load machines"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "liquid",
@@ -331,7 +336,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "bars",
@@ -352,7 +358,8 @@
        "specs": [],
        "distinct": "Saponin from soapnuts with saponified coconut oil, no synthetic surfactant"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "fabric-care",
@@ -393,7 +400,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "What washes the clothes: liquid for the machine you have, a bar for the collar, and the care that keeps them lasting."
@@ -453,7 +461,8 @@
        "evidenceNote": "Price, rating and the unit price per 100 ml are from the Flipkart listing. The dose is the product usage direction, one teaspoon in a bowl of water; the pack front itself prints no dose, which the card says. Washes per pouch is 3,000 ml divided by 5 ml, so it is arithmetic on the printed dose rather than a test. No surfactant percentage is published, and the 100+ odours claim is printed as the maker claim it is.",
        "distinct": "About 600 washes at that dose, so about Rs 0.73 a wash"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "dishwash-bars",
@@ -504,7 +513,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "All in 1 - detergent, rinse aid and salt action"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Washing up by hand and in a machine, from a gel that cuts grease to tablets that leave the glass clear."
@@ -586,7 +596,8 @@
        "evidenceNote": "The dual blade and the moulded construction are printed on 3M own product page for the Dual Blade Squeegee; the replaceable-head and adjustable-handle answers are from the Flipkart spec table; the rating and price are the Flipkart listing. The gate was rewritten from \"blade material and width\" because no maker prints either, and the rewritten gate asks for the fact that decides cost of ownership instead, which the listing does print. The maker prints no blade material and width.",
        "distinct": "Two, and 3M prints that the blade is moulded to the wiper handle"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "gloves",

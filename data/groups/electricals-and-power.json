@@ -87,7 +87,8 @@
        "checked": "2027-01-01",
        "distinct": "Four universal"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "plain",
@@ -139,7 +140,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "7 universal AC, 2500 W across the board"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "with-usb",
@@ -187,7 +189,8 @@
        "checked": "2026-12-29",
        "distinct": "5 universal, each with its own switch"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Boards that take the plugs you own, with the rating printed on them."
@@ -239,7 +242,8 @@
        "bar": "2026-12-30",
        "distinct": "AC up to 1.5 ton"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "for-fridge",
@@ -282,7 +286,8 @@
        "bar": "2026-12-30",
        "distinct": "Fridge up to 300 L"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "inverters",
@@ -332,7 +337,8 @@
        "bar": "2026-12-30",
        "distinct": "900 VA, 12 V"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "small-ups",
@@ -381,7 +387,8 @@
        "bar": "2026-12-30",
        "distinct": "A 12 V router and its ONT, nothing else"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Protection for an AC, a fridge or a router through a Delhi summer."
@@ -433,7 +440,8 @@
        "evidenceNote": "This branch was closed on \"the 6 A modules have no owners to judge\". Checked at the maker: Havells prints the rating, the material, the contacts and the warranty on its own product page, and sells the module direct at Rs 53. The branch's gate asks for a printed 6 A or 16 A rating from a brand whose plates you can still buy, which is a spec question rather than a review question - so the card is built on the spec, and the absence of reviews is stated on it rather than hidden.",
        "distinct": "6 A, one way"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "wire",
@@ -509,7 +517,8 @@
        "bar": "2026-12-30",
        "distinct": "Stranded copper, 99.97% pure per the maker"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "mcbs",
@@ -556,7 +565,8 @@
        "bar": "2026-12-30",
        "distinct": "IS/IEC 60898-1 for the range, the Indian standard for household circuit breakers"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Switches, breakers and wire, by the rating printed on them."
@@ -601,7 +611,8 @@
        "checked": "2027-01-01",
        "distinct": "Alkaline 1.5 V cells, pack of 10"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "rechargeable",
@@ -647,7 +658,8 @@
        "evidenceNote": "What is in it, from the cells' own wrapper and the listing: four AA Ni-MH cells at 2800 mAh, printed charge of about 16 hours at 280 mA and 70 per cent charge retained after two years, in an ECR 11 MC SprintX charger with an LCD, two or four bays, and AA/AAA Ni-MH and Ni-Cd support. The brand is Envie, an Indian battery brand whose rechargeable line is sold through Croma as well as the marketplaces; I could not find a maker spec sheet online that prints more than the wrapper does, so nothing beyond the wrapper and the listing is claimed here. The price, rating and count are the Flipkart listing's, Rs 807 and 4.1 from 2,948 ratings, read on the rendered product page today with this product id pinned. On independent evidence: no lab test of this bundle that I could find; the case rests on the printed capacity and on 2,948 owners, and the rating is honest about the product being competent rather than excellent. The field at this money: the same charger sells body-only at Rs 299 from 4,977 at 3.8, and with the four cells at Rs 749 from 1,959 at 3.9 on a second listing; ECR 31 Rapide is Rs 649 from 780, and Envie's Ni-Cd 1000 mAh four-pack is Rs 394 from 855 at 4.1, which is the cheap route if the devices are low-drain. Panasonic's Eneloop, the usual answer elsewhere, is not sold on Flipkart India at all. Conclusion: it wins on being the rechargeable kit with the biggest owner base at a price a household recovers quickly, and it is not good for anyone who needs a cell charged in an hour, for lithium devices, or for a house that will not keep the charger somewhere visible.",
        "distinct": "LCD, 2 or 4 cells"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "button-cells",

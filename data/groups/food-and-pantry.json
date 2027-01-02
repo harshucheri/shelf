@@ -67,7 +67,8 @@
        "bar": "2026-12-30",
        "distinct": "263+, the same grade on the other scale"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "raw-and-unprocessed",
@@ -109,7 +110,8 @@
        "evidenceNote": "The purity row separates what the maker claims from what a buyer can check: the claim is on the maker trust page read 29 Dec 2026, and no laboratory name or report is published there or on the product page. The FSSAI point is the CSE 2020 investigation, which found 77 per cent of the honey it bought on the Indian market adulterated despite licences, so a licence is not evidence that a jar is honey.",
        "distinct": "Raw, unprocessed, unheated"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "single-origin-floral",
@@ -160,7 +162,8 @@
        "evidenceNote": "The price ladder, the region, the monofloral claim and the NMR statement are from the maker product page read 29 Dec 2026. No laboratory name or batch report is published there, so the card calls the testing a claim rather than a verification. The rating is the maker own store, where 59 reviews average 4.8; several reviews repeat the same sentence about the flavour being more delicate than regular honey, which the card notes rather than hiding. The maker prints no moisture.",
        "distinct": "Litchi blossom, Litchi chinensis, monofloral"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "everyday-blended",
@@ -223,7 +226,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Extra virgin coconut oil"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "refined",
@@ -260,7 +264,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Rice bran and soyabean blend"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "extra-virgin-olive",
@@ -308,7 +313,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "September 2026, printed for the current batch"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "a2-ghee",
@@ -350,7 +356,8 @@
        "bar": "2026-12-30",
        "distinct": "A2, Hallikar cow"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "What you cook in and what you dress with, and the smoke point that decides which."
@@ -396,7 +403,8 @@
        "ratingsNote": "4.3 from 2,10,741 ratings on the Flipkart listing, which pools its count across the pack sizes; the price is the listing's 1 kg option",
        "distinct": "Californian almonds, 1 kg"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "roasted-and-salted",
@@ -433,7 +441,8 @@
        "ratingsNote": "4.2 from 46,830 ratings on the Flipkart listing, which pools its count across the pack sizes; the price is the listing's 500 g option",
        "distinct": "Jumbo size, roasted and salted"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "seeds",
@@ -475,7 +484,8 @@
        "countLabel": "ratings",
        "distinct": "Raw, whole chia seeds"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "trail-mixes",
@@ -512,7 +522,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Trail mix, berry mix, seed mix"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Almonds, cashews, seeds and mixes, by the kilo and by the handful."
@@ -565,7 +576,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Ground coriander"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "blends",
@@ -624,7 +636,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Assam CTC blend"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "green-and-herbal",
@@ -661,7 +674,8 @@
        "ratingsNote": "on Flipkart",
        "distinct": "Green tea with tulsi"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Leaf and green, for a kettle that runs all day."
@@ -799,7 +813,8 @@
        "bar": "2026-12-30",
        "distinct": "Paderu, Andhra Pradesh"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "ground-coffee",
@@ -887,7 +902,8 @@
        "bar": "2026-12-30",
        "distinct": "Washed and natural blend"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "coffee-instant",
@@ -964,7 +980,8 @@
        "checked": "2027-01-01",
        "distinct": "Flavoured: orange, freeze-dried instant"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cold-brew",
@@ -1008,7 +1025,8 @@
        "checked": "2026-12-28",
        "distinct": "Cold brew bags, coarse ground"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "decaf",
@@ -1052,7 +1070,8 @@
        "checked": "2026-12-28",
        "distinct": "Decaf instant, freeze dried"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "desc": "Freshness is the number that decides coffee, and almost nobody prints it: not one of the twelve Indian roasters checked puts a roast date on its product record, and one - Third Wave - states on its own FAQ that every order is roasted to order and shipped within two days. Where a roast date is missing the card says so, and the pick rests on the process, the varietal and the altitude the roaster does print."

@@ -52,7 +52,8 @@
        "countLabel": "ratings",
        "distinct": "45 x 68 x 27 cm, printed by the maker"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "soft",
@@ -230,7 +231,8 @@
        "evidenceNote": "Dimensions, capacity, weight, the Makrolon shell and the 3-year Transit warranty are from the maker product page and warranty page read 29 Dec 2026. The IndiGo allowance was read at source on goindigo.in: 55 x 35 x 25 cm, 115 cm sum, 7 kg, measured including handles and wheels. The fit is arithmetic on the printed dimensions. No rating is published for this product.",
        "distinct": "54 x 37.5 x 23.5 cm, printed by the maker"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Cabin and check-in bags, by shell, wheels and warranty."
@@ -278,7 +280,8 @@
        "bar": "2026-12-30",
        "distinct": "10 A maximum, 10 A fuse"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Plugs for the countries you are going to."
@@ -327,7 +330,8 @@
        "checked": "2027-01-01",
        "distinct": "3-fold, compact"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "raincoats",
@@ -408,7 +412,8 @@
        "countLabel": "reviews",
        "distinct": "5,000 mm H2O, coating"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "shoe-covers",
@@ -513,7 +518,8 @@
        "ratingsNote": "4.2 from 81 ratings on Flipkart, read 30 Dec 2026, the marketplace figure that governs; the maker's own store shows 4.69 from 45, a self-selected sample",
        "distinct": "20 ml per 3 to 4 L of water for a bucket wash; 100 ml per 900 ml for a foam wash"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "polish",
@@ -552,7 +558,8 @@
        "evidenceNote": "Marketplace only: Flipkart 4.4 from 565 ratings and 36 reviews, read 30 Dec 2026. No 3M maker document was read, which the card states rather than implies. The one-star share is computed from the listing's own distribution (22 of 565). The comparison: Formula 1 Carnauba Paste Wax is Rs 195 for 230 g with 4.2 from 1,399 ratings, which is Rs 0.85 a gram against this card's Rs 2.64. The 3M's case is not price - it is a smaller one-star share, 3.9 per cent against 5.8 - and the card says so rather than implying the dearer tin is simply better.",
        "distinct": "Clear-coat safe synthetic wax, no carnauba content printed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "accessories",
@@ -595,7 +602,8 @@
        "ratingsNote": "no Flipkart listing for this exact towel was found on 30 Dec 2026; the maker's store carries six reviews, which is not a sample",
        "distinct": "Edgeless, no sewn border"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "car-air-fresheners",
@@ -872,7 +880,8 @@
        "evidenceNote": "Maker's own store, printed specification, read 29 Dec 2026. The maker prints no warranty.",
        "distinct": "Vegetable-tanned full grain, unsealed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "work-backpack",
@@ -998,7 +1007,8 @@
        "bar": "2026-12-30",
        "distinct": "22 litres, 10-year warranty"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "compact-carry",
@@ -1067,7 +1077,8 @@
        "evidenceNote": "Maker's own store, printed product record, read 29 Dec 2026. The maker prints no leather, warranty.",
        "distinct": "Natural grain Soweto leather, grade not named"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "handbag",
@@ -1198,7 +1209,8 @@
        "evidenceNote": "Maker's own Indian store, printed product details, read 29 Dec 2026. The maker prints no leather, hardware, warranty.",
        "distinct": "Cowhide leather, grade not named"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -1264,7 +1276,8 @@
        "bar": "2026-12-30",
        "distinct": "8-15 kg recommended, printed by the maker"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "daypack",
@@ -1315,7 +1328,8 @@
        "bar": "2026-12-30",
        "distinct": "930 g for 24 litres, 57 x 30 x 23 cm"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "travel-pack",

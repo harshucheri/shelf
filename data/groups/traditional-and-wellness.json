@@ -63,7 +63,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "pure-hing",
@@ -167,7 +168,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -216,7 +218,8 @@
        "proof": "Rs 321 for 500 g on twobrothersindiashop.com, the farm's own store, read 2 Jan 2027, in stock. The maker prints the process rather than just the grain: ragi soaked for over 24 hours, sprouted wrapped in cotton cloth, sun-dried, then stone-ground unpolished. Sprouting is the reason to buy this over a plain ragi flour - it lowers the phytate that binds the grain's calcium and iron, which is the whole point of eating ragi, and it is a step a mill cannot skip and still call the flour sprouted. The pack prints 500 g and the card prices it per kilogram so it can be compared with a plain ragi flour.",
        "checked": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "atta",
@@ -260,7 +263,8 @@
        "proof": "Rs 803 for 5 kg on twobrothersindiashop.com, the farm's own store, read 2 Jan 2027, in stock; the 10 kg is Rs 1,396. Khapli is emmer wheat, an heirloom grain with a lower glycemic response than the modern hybrid wheats most atta is milled from, and the pack prints 50 per cent khapli wheat with 50 per cent supergrains, stone-ground, rich in protein and dietary fibre, and NABL lab tested. One thing the card will not smooth over: the pack prints 50/50 and lists six grains on the front, while the maker's own page describes eight - khapli, jowar, jau, ragi, soybean, kulthi, chana and alsi. The card carries the pack's split and the page's list, and does not pick one. The page prints no protein or fibre number, so the card does not claim one.",
        "checked": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -324,7 +328,8 @@
        "bar": "2026-12-30",
        "distinct": "22 gauge copper sheet, hand hammered and buffed in Moradabad, 25 cm tall"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "brass-utensils",
@@ -364,7 +369,8 @@
        "proof": "Rs 8,999 on ptal.in, P-TAL's own store, read 2 Jan 2027, in stock. The maker describes it as handcrafted in brass with a traditional food-safe kalai lining, a 4 litre capacity, a fitted lid and side-ring handles, and it is sold for slow cooking - biryani, curries, daal and one-pot dishes that want steady heat. The kalai lining is the part that matters: bare brass reacts with acidic food, which is why traditional Indian brass cookware is tinned inside, and this card would not exist without it. The page prints no weight and no metal gauge, so the card carries neither.",
        "checked": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -505,7 +511,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },

@@ -72,7 +72,8 @@
        "specs": [],
        "distinct": "Protein 25.0 per cent, fat 14.0 per cent, dehydrated poultry protein first"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Complete dry food by the kilo, for an adult dog that eats the same thing daily."
@@ -121,7 +122,8 @@
        "bar": "2026-12-30",
        "distinct": "98% of protein is animal protein, printed on the pack"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Dry food a cat will finish, with the taurine it cannot make itself."
@@ -231,7 +233,8 @@
        "checked": "2027-01-01",
        "distinct": "Lavender fragrance"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Litter that clumps, and the tray that goes under it."
@@ -311,7 +314,8 @@
        "evidenceNote": "The smaller and cheaper of the branch's two carriers, carded on its printed size and limit rather than on any rating. Between the two cards a reader can see the trade the category is actually about: height against cabin allowance, and 5 kg against 8 kg.",
        "distinct": "19 x 13 x 12 in (49 x 33 x 30 cm)"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "gate": "A carrier is bought against a limit, so its outside size and the weight it holds come first."

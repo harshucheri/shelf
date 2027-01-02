@@ -147,7 +147,8 @@
        "checked": "2027-01-01",
        "distinct": "A filter life the maker prints in hours"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "sealed-filter-and-gas",
@@ -201,7 +202,8 @@
        "checked": "2027-01-01",
        "distinct": "A sealed H13 filter, and a maker who declines to quote CADR"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "smoke-and-delhi-winter",
@@ -261,7 +263,8 @@
        "proof": "Rs 1,31,800 on iqair.com/in-en, IQAir's own India store, read 1 Jan 2027, where it is the single price the page prints. The maker's India technical spec sheet for the HealthPro 250 at 230 V prints the gas filter as a V5-Cell of MultiGas granulated activated carbon plus impregnated activated alumina, about 2.5 kg of media; the particle filter as HyperHEPA H12/13 rated 99.97% at 0.3 micron to EN1822 behind a PreMax F8 pre-filter; and the filter lives as 12-18 months for the pre-filter, 15-21 for the gas filter and 36-48 for the HEPA. Airflow at six speeds is 50, 100, 170, 240, 310 and 440 m³/h, sound pressure at those speeds 22, 31, 39, 44, 50 and 56 dB(A), sound power 32 to 67 dB(A), draw 20 to 135 W. IQAir publishes no CADR on its India product page or in that spec sheet, so this card carries none and does not convert its airflow into one. Replacement filters on the same store, read 1 Jan 2027: V5-Cell Rs 14,900, HyperHEPA Rs 19,300, the three-filter bundle Rs 39,600, which puts the pre-filter at about Rs 5,400. Our arithmetic from those prices and the printed intervals: about Rs 23,750 a year at the shortest lives, Rs 16,950 at the longest, Rs 19,800 at the midpoint - a figure IQAir does not print.",
        "checked": "2027-01-01"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "car-purifiers",
@@ -364,7 +367,8 @@
        "checked": "2027-01-01",
        "distinct": "The maker's own consumable, at the maker's own price"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Air purifiers by the air they move and the noise they make moving it, because a purifier you turn off is not cleaning anything."
@@ -457,7 +461,8 @@
        "countLabel": "ratings",
        "distinct": "RO + UV + UF + alkaline + copper + TDS control"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "uv-and-uf",
@@ -509,7 +514,8 @@
        "proof": "Rs 20,200 on aosmithindia.com, A. O. Smith's own India store, read 1 Jan 2027 - the single price the page prints. The maker's page gives six stages (pre-filter, sediment, carbon block, Lead Shield, dual-pass UV and an ultra-fine membrane with silver-charged SCMT), a 9.2 L ambient tank plus a 0.8 L stainless-steel hot tank, 30 litres an hour at 15 psi, 36 W with an 11 W UV lamp, hot water at 45 °C and 80 °C, night assist, a digital display, and a 1-year comprehensive warranty. It is built for municipal supply at low TDS, about 200 ppm, which is the point of a UV purifier: it disinfects water that is already low in dissolved solids instead of rejecting a third of it down the drain as RO does. The page does not print a cartridge price or a filter life, so this card carries neither and does not guess them.",
        "checked": "2027-01-01"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "gravity-non-electric",
@@ -553,7 +559,8 @@
        "proof": "Rs 3,299 on kent.co.in, KENT's own store, read 1 Jan 2027, where the page's product data marks it in stock at that price. KENT's page prints the filter as a hollow-fibre hydrophilic UF membrane with a 0.1 micron pore size, which takes out bacteria and cysts without chlorine, bromine or iodine; 20 litres of storage split into 7 litres of unfiltered water on top and 13 litres of purified water below; no electricity at all; a high-base stand so a glass fits under the tap; and a 1-year warranty. It is built for low-TDS tap or municipal water. The page prints no flow rate, no cartridge price and no filter life, so this card carries none of the three rather than borrowing them from a listing.",
        "checked": "2027-01-01"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "alkaline",
@@ -634,7 +641,8 @@
        "bar": "2026-12-30",
        "distinct": "1200 mm, 3 blades"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "table-and-pedestal",
@@ -679,7 +687,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "air-coolers",
@@ -774,7 +783,8 @@
        "checked": "2027-01-01",
        "distinct": "Digital, live temperature"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "instant",

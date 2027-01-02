@@ -43,7 +43,8 @@
        "countLabel": "reviews",
        "distinct": "Integrated 7 W LED"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "chandeliers",
@@ -82,7 +83,8 @@
        "image": "photos/p2/chandelier-philips-magnifiq-1.jpg",
        "distinct": "34 G9 heads, 4 W bulbs included"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "ceiling-panels",
@@ -125,7 +127,8 @@
        "image": "photos/p2/surface-light-philips-1.jpg",
        "distinct": "1,800 lm, printed on the pack"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "track-lights",
@@ -235,7 +238,8 @@
        "distinct": "Solid ash tripod, 4.8 from 611 reviews",
        "evidenceNote": "The table-lamp branch was empty. Solid ash legs rather than the plated tube most table lamps use, and the maker prints every material down to the diffuser. 4.8 from 611 reviews is a strong record for a small lamp. The bulb is sold separately and the card says so. Photograph: the maker's own product shot, 1100 x 1100, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "floor-lamps",
@@ -340,7 +344,8 @@
        "distinct": "App and voice control, LED bar",
        "evidenceNote": "This card replaces the Wipro Aries 6W that was here. The Wipro was the most popular lamp on the shelf, 4.3 from 5,684 ratings at Rs 860, and it was carded because a ratings count said so - which is the wrong reason. The three facts that separate a good study lamp from a bad one are here, from Xiaomi's own specs page: 2600 K to 5000 K adjustable colour temperature, CRI Ra 90, 520 lumens at 9 W. Flicker is the one of the three Xiaomi does not publish, and the card says so rather than leaving it ambiguous. BenQ's WiT is the name a lighting person gives first; BenQ's Indian store lists the ScreenBar line but would not give a rupee price or shipping terms in this pass, so it is not yet a route. The card is three times the Wipro's price because price is not the criterion, and the light-quality figures are the reason it is worth it. Photograph: the product shot on the listing the price comes from, 1144 x 1600, checked on 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "lamps-monitor-light-bars",
@@ -514,7 +519,8 @@
        "bar": "2026-12-30",
        "distinct": "aluminium alloy with an MDF backing, powder-coated and described by the maker as rust-resistant"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "bathroom",
@@ -883,7 +889,8 @@
        "bar": "2026-12-30",
        "distinct": "Curtain rods (rod version)"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Curtains and blinds by how much light they stop and how they hang, in the size the window actually is."
@@ -937,7 +944,8 @@
        "distinct": "Soy wax, three wicks, 35 hours printed",
        "evidenceNote": "The gate on this category is a printed composition with a burn time, and EKAM prints both: soy wax, 256 g, three wicks, 35 hours, and the woods it is scented with. What it does not print is a full pyramid. The page was opened in a browser as the rules require before claiming no rating, because most Shopify stores render their review widget by script and a text fetch sees nothing either way - the rendered page carries no rating and no review widget, so the card carries none and its own page says so in words. No independent test of the 35-hour burn exists that I could find; 35 hours is the house's figure. The reason this is the card and not a French or British house is the route: Diptyque and Aesop have no official Indian store, and every Indian listing for them is a reseller whose stock and authenticity cannot be checked, so the honest buyable candle is one an Indian house sells direct. Photograph is EKAM's own, 1000 px, already square and clean, so the crop script left it alone."
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Scent for a room, by how long it lasts and what it actually smells of."
@@ -1035,7 +1043,8 @@
        "bar": "2026-12-30",
        "distinct": "a metal frame in rose gold, with a glass front over the dial"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

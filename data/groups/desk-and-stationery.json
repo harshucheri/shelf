@@ -54,7 +54,8 @@
        "evidenceNote": "The expensive end of the branch, and carded because the market prints the fact that matters - colour temperature - only at this price. The cheap end sits directly below: the Philips Breeze at Rs 298 with a far larger sample and no colour temperature stated at all, which is the trade this branch exists to make plain. The lead frame is Havells' own white-ground studio shot of the lamp, 1200 px square, from the product page for LHEXBZPNCN1R006; every frame on the Flipkart listing is a claim graphic, a hand on the touch sensor or a model reading.",
        "distinct": "6 W, rechargeable (2200 mAh Li-ion)"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "desk-lamps-monitor-light-bars",
@@ -163,7 +164,8 @@
        "specs": [],
        "distinct": "Single-piece aluminium, a 15.2 cm raise and a cable outlet"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "monitor-arms",
@@ -236,7 +238,8 @@
        "bar": "2026-12-30",
        "distinct": "0.5 mm needle point, printed on the barrel and in the listing title"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "ball-points",
@@ -273,7 +276,8 @@
        "distinct": "Ball point, blue, as ticked on the jar label",
        "evidenceNote": "The maker prints no tip."
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

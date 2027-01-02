@@ -48,7 +48,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "Percale, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cotton-sateen",
@@ -98,7 +99,8 @@
        "ratingsNote": "4.0 from 39 on Flipkart's king flat listing, read live 30 Dec 2026 - the whole lifetime count on that listing, and thin, so the count stays on the face",
        "distinct": "300 TC, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "linen",
@@ -146,7 +148,8 @@
        "evidenceNote": "Maker's own page read 30 Dec 2026: 100% Euroflax linen, 150 GSM, 92 thread count, pre-washed, OEKO-TEX certified, 106x106 inch king with two 20x30 inch pillow covers. No marketplace rating exists for this maker in India, which the card states rather than leaving blank.",
        "distinct": "100% Euroflax linen, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "bamboo-or-modal",
@@ -190,7 +193,8 @@
        "ratingsNote": "no marketplace aggregate found on 30 Dec 2026: the maker sells direct and no Flipkart listing was found, so the maker's printed spec carries the weight - 100% organic bamboo, 300 TC",
        "distinct": "100% organic bamboo, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "hotel-weight",
@@ -233,7 +237,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "300 thread count, 100% fine cotton"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "floor": {
@@ -348,7 +353,8 @@
        "bar": "2026-12-30",
        "distinct": "Gel-infused memory foam"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "fibre-and-everyday",
@@ -399,7 +405,8 @@
        "countLabel": "reviews",
        "distinct": "Siliconized hollow fibre, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "pillows-latex",
@@ -457,7 +464,8 @@
        "bar": "2026-12-30",
        "distinct": "30% white duck down, 70% white duck feather, printed on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cervical-contour",
@@ -506,7 +514,8 @@
        "ratingsNote": "no marketplace aggregate found: the only Flipkart listing for this maker's latex pillows is the pincore one, and the maker sells direct with no count shown",
        "distinct": "100% natural latex, moulded"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "floor": {
@@ -563,7 +572,8 @@
        "bar": "2026-12-30",
        "distinct": "Memory foam, stated on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "neck-and-travel",
@@ -611,7 +621,8 @@
        "ratingsNote": "on Amazon",
        "distinct": "1 inch memory foam over high-resilience foam"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "seat-and-chair",
@@ -657,7 +668,8 @@
        "countLabel": "reviews",
        "distinct": "Cooling gel memory foam, stated on the maker's page"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "floor": {
@@ -751,7 +763,8 @@
        "countLabel": "ratings",
        "distinct": "Memory foam over a grooved 7-zone layer over firm base foam; per-layer thicknesses not printed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "mattresses-latex",
@@ -894,7 +907,8 @@
        "bar": "2026-12-30",
        "distinct": "Natural latex over a high density support foam; thickness of each layer not printed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "pocket-spring",
@@ -976,7 +990,8 @@
        "bar": "2026-12-30",
        "distinct": "4 in carbon tempered steel pocketed coils; coil count and wire gauge not printed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "orthopaedic-firm",
@@ -1061,7 +1076,8 @@
        "bar": "2026-12-30",
        "distinct": "Medium firm, on the maker own scale"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "floor": {
@@ -1122,7 +1138,8 @@
        "ratingsNote": "across sizes on Amazon",
        "distinct": "2 inch, printed on the listing"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "mattress-toppers-latex",
@@ -1183,7 +1200,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "Virgin microfiber, stated on the maker page"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   },
@@ -1277,7 +1295,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "Reversible two-tone, 95 GSM shell over 120 GSM wadding"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "blankets",
@@ -1319,7 +1338,8 @@
        "ratingsNote": "4.2 from 1,693 on Flipkart, read 30 Dec 2026 in the browser",
        "distinct": "240 GSM soft fleece"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Covers, quilts and blankets for a winter that is three weeks long."
@@ -1457,7 +1477,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "450 GSM, printed on the record"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

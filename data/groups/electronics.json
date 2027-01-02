@@ -30,7 +30,8 @@
        "distinct": "Seven years of OS and security updates, printed by Google",
        "evidenceNote": "The update commitment is Google's own, printed in its India announcement for the Pixel 9. The card carries no specification rows because Google's own spec page for this phone no longer resolves: store.google.com/in/product/pixel_9/specs returns an empty page and the product URL redirects to the phones category, read 31 Dec 2026. The camera and battery claims that used to sit here were pulled for the same reason and are not coming back without a maker page that prints them."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "compact",
@@ -75,7 +76,8 @@
        "bar": "2026-12-30",
        "distinct": "6.1 in Super Retina XDR OLED"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "camera",
@@ -153,7 +155,8 @@
        "evidenceNote": "Camera specification from Samsung's own page for the Galaxy S25, read 31 Dec 2026; price from the Flipkart listing.",
        "distinct": "50 MP + 10 MP + 12 MP rear, OIS, 3x optical zoom"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "battery-life",
@@ -223,7 +226,8 @@
        "evidenceNote": "Battery figures from Apple's own page for the iPhone 16, read 31 Dec 2026; price from the Flipkart listing.",
        "distinct": "Up to 22 hours video playback, 20 W fast charge"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Phones by the software support and the battery that still lasts at year three, because a phone is a four-year purchase in a two-year market."
@@ -287,7 +291,8 @@
        "distinct": "16 GB unified, with 153 GB/s of memory bandwidth",
        "countLabel": "ratings"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "laptops-gaming",
@@ -364,7 +369,8 @@
       "rating": 4.5,
       "ratings": 42203,
       "url": "https://www.flipkart.com/samsung-galaxy-tab-a9-4-gb-ram-64-rom-11-0-inch-wi-fi-only-tablet-silver/p/itm864897d1cd2d6?pid=TABGTF4GXH4BZBNK"
-     }
+     },
+     "state": "read"
     },
     {
      "slug": "android",
@@ -437,7 +443,8 @@
        "image": "photos/p16/tv-lg-ua7350-43-1.jpg",
        "distinct": "LED, 3840 x 2160, 60 Hz"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "projectors",
@@ -508,7 +515,8 @@
        "bar": "2026-12-30",
        "distinct": "66.8 MP effective full-frame fully stacked CMOS Exmor RS, 35.9 x 24.0 mm"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "dslr",
@@ -568,7 +576,8 @@
        "ratings": 573,
        "countLabel": "ratings"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "lenses",
@@ -798,7 +807,8 @@
        "distinct": "IP57, H2, Adaptive Audio, eight hours with noise cancelling on",
        "evidenceNote": "The earbud to buy if the phone is an iPhone, and the card says why rather than leaning on the name: Apple's own sheet prints IP57 on both the buds and the case, eight hours of listening with noise cancelling on, the H2 chip and the sensors, and the pairing and switching that only exist on iOS. The Sony and Samsung cards above are the better noise cancellers on measured evidence and the ones to buy on Android. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "headphones",
@@ -1019,7 +1029,8 @@
        "distinct": "70 hours and adaptive ANC for Rs 5,499",
        "evidenceNote": "The branch's budget answer, and the one that makes the shelf useful to somebody who is not spending Rs 25,000 on headphones: 70 hours of playback, adaptive noise cancelling, LE Audio and a folding body, at Rs 5,499 with 7,808 ratings behind it. What it does not have is the measured noise cancelling or the build of the Sony and Sennheiser above it, and the card says so by naming what JBL does not print. Photograph: the maker's own product image, cropped on ingest, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "speakers",
@@ -1209,7 +1220,8 @@
        "distinct": "A room speaker with WiFi, AirPlay and tuning, not a battery",
        "evidenceNote": "The first speaker on this branch that is not a portable: the other three are built to leave the house and this one is built to stay in a room, with WiFi 6, AirPlay 2 and Trueplay tuning that measures the room it stands in. The rating is Sonos's own store, which is a buyer record and not a test - no independent lab measurement is on the card, and Trueplay's effect is the maker's claim rather than a number. Line-in needs the adapter, which is sold separately and is not in the price. The next model up, the Era 300, is Rs 44,999 in stock at 4.7 from 4,871 if spatial audio is the point; it is not carded because this branch needed a room speaker, not two. Photograph is Sonos's own product shot, cropped on ingest and viewed."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "soundbars",
@@ -1323,7 +1335,8 @@
        "distinct": "A real 10 in subwoofer and 1,205 ratings, for a third of the Sony beside it",
        "evidenceNote": "The branch's other card is a Rs 51,990 Sony with 639 ratings; this is the one most people should buy. It has the only large buyer record in the branch, it comes with a genuine 10 in subwoofer rather than a built-in one, and it passes HDMI eARC, Dolby Vision and HDR10 through. What it does not have is Sony's five-channel S-Master amplification. Photograph: the listing's own product shot, cropped on ingest, checked 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Audio by the fit in your ear and the codec your phone supports, because the driver on the box is the last thing you hear."
@@ -1456,7 +1469,8 @@
       "rating": 4.4,
       "ratings": 11900,
       "url": "https://www.flipkart.com/seagate-expansion-windows-mac-3-years-data-recovery-services-portable-2-tb-external-hard-disk-drive/p/itm9dfe3462c3843?pid=ACCG3FE4ABHXBYZD"
-     }
+     },
+     "state": "read"
     },
     {
      "slug": "nas",
@@ -1586,7 +1600,8 @@
        "bar": "2026-12-30",
        "distinct": "41 mm Oyster case, Oystersteel"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "daily-quartz",
@@ -1633,7 +1648,8 @@
        "bar": "2026-12-30",
        "distinct": "Grand Seiko 9F62 quartz"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "smartwatch-iphone",
@@ -1681,7 +1697,8 @@
        "bar": "2026-12-30",
        "distinct": "Grade 5 titanium, 49 x 44 x 12 mm, 63 g"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "smartwatch-android",
@@ -1736,7 +1753,8 @@
        "bar": "2026-12-30",
        "distinct": "1.34-inch 438x438 Super AMOLED, always on, 3,000 nits peak"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

@@ -79,7 +79,8 @@
        "checked": "2027-01-02",
        "bar": "2027-01-02"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "spanners",
@@ -134,7 +135,8 @@
       "rating": 4.4,
       "ratings": 17692,
       "url": "https://www.flipkart.com/stanley-70-482-lineman-plier/p/itmc9ce35075d989?pid=PLIDTWZDGSUQFDWB"
-     }
+     },
+     "state": "read"
     },
     {
      "slug": "claw-hammers",
@@ -202,7 +204,8 @@
        "checked": "2027-01-01",
        "distinct": "Six, 30 x 20 cm treads"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "extension-ladders",
@@ -281,7 +284,8 @@
        "distinct": "0.15 to 40 m",
        "ratingsNote": "4.3 from 1,337 ratings on the Flipkart listing, read 31 Dec 2026."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "tape-measures",
@@ -330,7 +334,8 @@
       "rating": 4.4,
       "ratings": 499,
       "url": "https://www.flipkart.com/stanley-stht36067-812-measurement-tape/p/itmf4gfzzqpzjbux?pid=LVLE39QKQV6AGHHB"
-     }
+     },
+     "state": "read"
     },
     {
      "slug": "spirit-levels",
@@ -392,7 +397,8 @@
        "bar": "2026-12-30",
        "distinct": "ECE 22.06 and ISI 4151:2015, both printed"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "site-helmets",
@@ -446,7 +452,8 @@
         "photos/p6/gloves-hyflex-11840-1.png"
        ]
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "goggles",
@@ -485,7 +492,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "EN 166:2001, marked 3-1.2"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "dust-masks",
@@ -554,7 +562,8 @@
        "checked": "2027-01-01",
        "distinct": "4 to 6, printed in the sheet"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "epoxy",
@@ -598,7 +607,8 @@
        "checked": "2027-01-01",
        "distinct": "Two-part epoxy, resin and hardener, mixed one to one"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }

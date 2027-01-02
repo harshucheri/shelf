@@ -72,7 +72,8 @@
        "checked": "2027-01-01",
        "distinct": "Triply, 2.5 mm body, rivet-free"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "cast-iron",
@@ -112,7 +113,8 @@
        "bar": "2026-12-30",
        "distinct": "25 cm cast iron, 3.2 litres, 3.3 kg"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "non-stick-pfas-free",
@@ -200,7 +202,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "24 cm ceramic, PFAS-free coating"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "pressure-cookers",
@@ -277,7 +280,8 @@
        "countLabel": "ratings",
        "distinct": "3.25 mm aluminium"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "bakeware",
@@ -325,7 +329,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "Borosilicate glass, BPA free"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Kadhais, pressure cookers and bakeware, by the metal and the base, because that is what decides how a pan heats and how long it lasts."
@@ -373,7 +378,8 @@
        "bar": "2026-12-30",
        "distinct": "1000 W, copper winding"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "air-fryers",
@@ -411,7 +417,8 @@
        "evidenceNote": "The rating is Flipkart's, 4.4 from 25,554. The 4.2 litres, 1,500 W, Rapid Air and two-year warranty are Philips' own printed specification. This card used to carry a score out of 100, a placing, a running-cost estimate and a no-window point; the score, the placing and the running cost came from a third-party appliance index, which is not one of the shelf's three evidence classes, and the no-window point went with them rather than standing on its own.",
        "distinct": "4.2 litres, 1,500 W"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "kettles",
@@ -502,7 +509,8 @@
        "distinct": "Set the temperature in 1 C steps and hold it",
        "evidenceNote": "The second kettle here, and a different job: the Havells boils water for tea and instant coffee, this one holds a chosen temperature and pours slowly, which is what pour-over coffee and green tea actually need. The rating is four reviews, a handful rather than a sample, so it sits in the disclosure and not on the card face. The maker prints the full specification including country of origin and the warranty term, and no independent test of this kettle is cited. Photograph is InstaCuppa's own 1600 px product shot, cropped and viewed."
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "ovens",
@@ -590,7 +598,8 @@
        "image": "",
        "images": []
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Mixers, air fryers, kettles and ovens, by the motor, the wattage and the cavity, which decide what they can actually cook."
@@ -640,7 +649,8 @@
        "evidenceNote": "The lead frame is Milton's construction cutaway from the Flipkart gallery with the heading cropped off, kept because the double wall, the vacuum gap and the copper coating are what the money buys on a flask. The bottle-beside-its-box shot and the coloured claim graphics on the same gallery were refused.",
        "distinct": "SS304 inside and outside"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "plastic-bottles",
@@ -687,7 +697,8 @@
        "bar": "2026-12-30",
        "distinct": "BPA-free, leakproof, reusable, printed on the maker's Hector page"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "glass-containers",
@@ -738,7 +749,8 @@
        "bar": "2026-12-30",
        "distinct": "low-alkali borosilicate Type 3.3, arsenic- and heavy-metal-free"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "lunch-boxes",
@@ -780,7 +792,8 @@
        "countLabel": "reviews",
        "distinct": "3 x 600 ml, stainless steel"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Bottles, boxes and containers, by what they are made of and whether they seal, because a bottle that leaks is not a bottle."
@@ -832,7 +845,8 @@
        "evidenceNote": "This branch was closed on \"branded porcelain has no buyer record\". Checked at the maker: the spec is complete and the single plates are sold separately, which answers the branch's gate. Lead frame is the maker's own photograph of a single dinner plate with the plate as the subject - the styling is linen and sprigs around it, which is a table rather than a claim, so it is a usable frame under the rule that a styled still life is fine when the product is the subject rather than a prop.",
        "distinct": "13 pieces: 4 dinner plates, 4 quarter plates, 4 katoris, 1 serving bowl"
       }
-     ]
+     ],
+     "state": "read"
     },
     {
      "slug": "melamine",
@@ -881,7 +895,8 @@
        "evidenceNote": "No per-product buyer count: Wonderchef's store prints the same 4.5 from 20 on unrelated products in its range, so it is a shop-wide average and the card claims neither score nor count. The lead frame is the maker's white-ground shot of the six plates stacked; the styled table shot with the 30 cm dimension callout was left out because it carries the maker's banner.",
        "distinct": "SS304, food grade"
       }
-     ]
+     ],
+     "state": "read"
     }
    ],
    "blurb": "Plates and bowls for the table, by the material and the glaze, because that is what decides whether they chip, stain or go in the dishwasher."
@@ -935,7 +950,8 @@
        "evidenceNote": "Sold direct from the maker's own store, which publishes no customer ratings, so there is no count to show; the price is the maker's own.",
        "distinct": "11 micron, printed on the record"
       }
-     ]
+     ],
+     "state": "read"
     }
    ]
   }
