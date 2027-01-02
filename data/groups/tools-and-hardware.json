@@ -478,7 +478,51 @@
     {
      "slug": "spirit-levels",
      "name": "Spirit levels",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed accuracy figure in millimetres per metre, because every level looks straight and only the maker's own tolerance tells you whether it is.",
+     "note": "A spirit level is a promise about accuracy, and the only part of that promise a buyer can check before using it is the number the maker prints. Half a millimetre per metre is the professional figure and 1 mm/m is the budget one; a level sold without a figure is a level whose maker will not say. The vial and the frame matter too, which is why this branch also takes the profile and whether the vials can be re-set.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "Stabila",
+       "name": "Type 96-2 spirit level, 60 cm",
+       "price": 4944,
+       "store": "Goodwill Tools",
+       "url": "https://goodwill.in/stabila-96-2-spirit-level-60cm-15226-0.html",
+       "distinct": "Half a millimetre per metre in the normal position, printed by the maker",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A 60 cm box-section spirit level with two vertical vials, for reading in any position"
+        },
+        {
+         "k": "Accuracy",
+         "v": "Plus or minus 0.50 mm/m in the normal position and 0.75 mm/m in the reverse position, the maker's own figures"
+        },
+        {
+         "k": "The body",
+         "v": "Ultra-rigid aluminium profile with reinforcing ribs, with the STABILA locked vial system"
+        },
+        {
+         "k": "End caps",
+         "v": "Removable, shock-absorbing, with slip-stoppers, so a drop does not end the level's accuracy"
+        },
+        {
+         "k": "Measuring surfaces",
+         "v": "Two, which is what allows the reverse-position reading"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 4,944"
+        }
+       ],
+       "proof": "Rs 4,944 including GST for the 60 cm 96-2 at Goodwill Tools, a specialist Indian tool retailer, read on the rendered page on 2 Jan 2027 and shown in stock. The accuracy figures are the maker's own, from Stabila's product page read the same day: plus or minus 0.50 mm/m in the normal position, 0.75 mm/m in the reverse position, two measuring surfaces, an ultra-rigid aluminium profile with reinforcing ribs, and removable shock-absorbing end caps with slip-stoppers. That 0.50 mm/m is the number this branch exists for - it is the professional tolerance, and a level whose maker prints no figure cannot be held against it. No rating is printed on the retailer's page, so none is claimed. No photograph: Stabila's own product images for the 96-2 are 820 x 520 and 920 x 477 px, under the 314 x 676 floor on height, and the retailer's 700 x 700 shot sits on a banded background with two inset thumbnails in the frame, so it cannot be padded with its own background and cannot be cropped without losing part of the level; the card carries no picture rather than a dressed-up one.",
+       "evidenceNote": "No photograph: the maker's own images are 820 x 520 and 920 x 477 px, under the floor on height, and the retailer's 700 x 700 shot has a banded background and inset thumbnails, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Measuring tools by the accuracy they hold and the way they read in daylight, because a measurement you cannot trust is worse than none."
