@@ -10,7 +10,55 @@
     {
      "slug": "cordless-drills",
      "name": "Cordless drills",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed torque figure, a printed chuck capacity and a stated battery - because a cordless drill is sold on volts and looks the same as a toy without the newton-metres behind it.",
+     "note": "Volts sell drills and torque does the work. A 12 V driver with 30 Nm will put a screw into hardwood and a 18 V with 25 Nm will not, so this branch takes the maker's own hard-torque figure, the chuck it takes and the battery in the kit, and prices the kit rather than the bare body - a drill with no battery is not a drill.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "Bosch Professional",
+       "name": "GSR 120-LI cordless drill/driver, two-battery kit",
+       "price": 5617,
+       "store": "Bosch Professional",
+       "url": "https://www.bosch-professional.com/in/en/products/gsr-120-li-06019G80F0",
+       "distinct": "30 Nm of hard torque in a 0.8 kg body, with two batteries in the kit",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A 12 V cordless drill/driver, two-speed, in a carrying case with charger and two batteries"
+        },
+        {
+         "k": "Torque",
+         "v": "14 Nm soft, 30 Nm hard, with 20+1 clutch settings - the maker's own figures"
+        },
+        {
+         "k": "Speed",
+         "v": "Two gears, 0-400 and 0-1,500 rpm"
+        },
+        {
+         "k": "Chuck",
+         "v": "0.8 to 10 mm, so it takes bits down to the small stuff"
+        },
+        {
+         "k": "Weight",
+         "v": "0.8 kg without the battery"
+        },
+        {
+         "k": "In the kit",
+         "v": "Two GBA 12V 2.0 Ah batteries, a GAL 1210 CV charger and a carrying case"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 5,617 for the two-battery kit"
+        }
+       ],
+       "proof": "Read on Bosch's own store in India, rendered, on 2 Jan 2027. The two-battery kit, order number 0 601 9G8 0F0, is Rs 5,617 against a printed MRP of Rs 18,310, a 69 per cent reduction; the one-battery kit, 0 601 9G8 0F1, is Rs 5,220 against an MRP of Rs 11,550, a 54 per cent reduction, so the second battery costs Rs 397. Both were shown as available with a 2-5 working day delivery. The technical table on the same page prints 14 Nm soft and 30 Nm hard torque, 20+1 torque settings, 0-400 and 0-1,500 rpm in two gears, a 0.8 to 10 mm chuck, 0.8 kg without the battery, and lithium-ion cells; the table also lists a 1.5 Ah battery capacity, which is the base kit's cell, while the variant bought here ships two GBA 12V 2.0 Ah batteries - the maker's page disagrees with itself on that figure and the card follows the variant. No rating is printed on the maker's page, so none is claimed. No photograph: Bosch's own gallery images for this drill are 600 x 600 and 473 x 600 px, under the 314 x 676 floor, and the retailer's photograph is of the one-battery kit rather than this two-battery one, so the card carries no picture rather than one of a different kit.",
+       "evidenceNote": "No photograph: the maker's own images for this drill are 600 x 600 and 473 x 600 px, under the 314 x 676 floor, and the retailer's shot is the single-battery kit, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "impact-drivers",
