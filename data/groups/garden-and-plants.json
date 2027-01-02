@@ -441,12 +441,102 @@
     {
      "slug": "flowers",
      "name": "Flowers",
-     "state": "working"
+     "state": "working",
+     "gate": "A named variety with its seed type, days to flowering and one fact about the plant itself, because a packet that names none of those is a picture of a flower.",
+     "note": "Flower seed is sold on colour. What decides a packet: the variety by name, whether the seed is open-pollinated or hybrid, how long to flower, and what the plant does - height, habit, whether it is any good cut. AllThatGrows prints all of it on its marigold and zinnia lines.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/allthatgrows-french-marigold.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seed",
+         "v": "French marigold, Tagetes patula; non-hybrid, open pollinated and non-GMO; 250 seeds"
+        },
+        {
+         "k": "Plant",
+         "v": "Compact and mounded"
+        },
+        {
+         "k": "Flower",
+         "v": "Round, double or semi-double, densely petalled, pom-pom like; red and yellow"
+        },
+        {
+         "k": "Days to flowering",
+         "v": "45 to 60 days"
+        },
+        {
+         "k": "Sowing",
+         "v": "June to July or September to October, 0.5 to 1 cm deep, 20 to 25 cm apart"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 130 for 250 seeds"
+        }
+       ],
+       "brand": "AllThatGrows",
+       "name": "French marigold seeds, 250 seeds",
+       "price": 130,
+       "store": "AllThatGrows",
+       "url": "https://www.allthatgrows.in/products/french-marigold-flower-seeds",
+       "image": "photos/p28/allthatgrows-french-marigold.jpg",
+       "distinct": "A compact marigold that flowers in 45 to 60 days and can be cut",
+       "proof": "Rs 130 for a packet of 250 seeds on allthatgrows.in, the maker's own store, read 2 Jan 2027, in stock. The packet's specification list prints: French marigold, Tagetes patula; non-hybrid, open pollinated and non-GMO; compact and mounded; round, double or semi-double flowers, densely petalled and pom-pom like, in red and yellow; sow June to July or September to October at 0.5 to 1 cm deep and 20 to 25 cm apart; 45 to 60 days to flower. The compact habit is why this one is here rather than a tall African marigold: it holds its shape in a pot and in a bed edge without staking. Germination is printed on the packet, not on the page, so the card claims no figure.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "herbs",
      "name": "Herbs",
-     "state": "working"
+     "state": "working",
+     "gate": "A named herb variety with its seed type, days to harvest and its growing habit printed, because herb seed sold on a photograph tells you nothing about what you will cook with.",
+     "note": "Herb seed is judged on the variety and on how fast it gets to the kitchen. AllThatGrows prints variety, seed type, habit and days to harvest on its basil lines. The sweet basil line is Rs 105 for 600 seeds with a 30 to 35 day harvest, but every frame of it on the store is 500 px square, under the photo floor, so it cannot carry a card until a larger frame exists; Thai basil's frame is 600 px and passes.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/allthatgrows-thai-basil.jpg"
+       ],
+       "specs": [
+        {
+         "k": "Seed",
+         "v": "Thai basil; non-hybrid, open pollinated and non-GMO; 100 seeds"
+        },
+        {
+         "k": "Plant",
+         "v": "Dense shrub up to 12 to 15 inches"
+        },
+        {
+         "k": "Leaf",
+         "v": "Pointed, light green; the maker notes it stands cooking heat"
+        },
+        {
+         "k": "Days to harvest",
+         "v": "50 to 60 days after sowing"
+        },
+        {
+         "k": "Sowing",
+         "v": "Any month except December to February; 12 to 18 inches plant to plant, 20 to 25 inches line to line"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 155 for 100 seeds"
+        }
+       ],
+       "brand": "AllThatGrows",
+       "name": "Thai basil seeds, 100 seeds",
+       "price": 155,
+       "store": "AllThatGrows",
+       "url": "https://www.allthatgrows.in/products/thai-basil-seeds",
+       "image": "photos/p28/allthatgrows-thai-basil.jpg",
+       "distinct": "The basil that keeps its flavour in a hot pan",
+       "proof": "Rs 155 for a packet of 100 seeds on allthatgrows.in, the maker's own store, read 2 Jan 2027, in stock. The packet's specification list prints: Thai basil; non-hybrid, open pollinated and non-GMO; a dense shrub up to 12 to 15 inches with pointed light green leaves; harvest 50 to 60 days after sowing; sow any month except December to February, 12 to 18 inches plant to plant and 20 to 25 inches line to line. The maker's own copy says this is the basil that withstands cooking temperatures, which is the reason to grow it beside sweet basil rather than instead of it. Germination is printed on the packet, not on the page, so the card claims no figure. Sweet basil (Rs 105 for 600 seeds, 30 to 35 days) is the better value of the two, but every image of it on the store is 500 px square, under the shelf's photo floor, so it cannot be carded until a larger frame exists.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Seed by variety and date, because a seed that will not germinate is a packet of hope."
