@@ -333,7 +333,52 @@
     {
      "slug": "camphor-tablets",
      "name": "Tablets",
-     "state": "unread"
+     "state": "unread",
+     "gate": "A printed purity statement and a named source, because tablets cut with paraffin or naphthalene are sold in the same jar at half the money.",
+     "note": "Camphor is bought for the way it burns: pure camphor evaporates completely, a tablet with paraffin or naphthalene in it leaves residue and smokes. The only evidence a buyer can get before lighting one is what the maker prints, so this branch takes a stated purity and a named source.",
+     "picks": [
+      {
+       "images": [
+        "photos/p28/cycle-karpure-bhimseni-250g.jpg"
+       ],
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "Bhimseni camphor tablets for puja, 250 g in an airtight jar"
+        },
+        {
+         "k": "Printed purity",
+         "v": "100% pure camphor; the maker says the tablets evaporate completely and leave no residue"
+        },
+        {
+         "k": "Source",
+         "v": "Dryobalanops camphora, named on the maker's page; the label reads 'Contains: Bhimseni Kapur'"
+        },
+        {
+         "k": "Packing",
+         "v": "Airtight jar, which the maker says slows sublimation and evaporation"
+        },
+        {
+         "k": "Label prices",
+         "v": "MRP Rs 649; unit sale price Rs 2.60 a gram printed on the jar"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 584 for 250 g"
+        }
+       ],
+       "brand": "Cycle",
+       "name": "Karpure Bhimseni camphor tablets, 250 g",
+       "price": 584,
+       "store": "Cycle",
+       "url": "https://cycle.in/products/bhimseni-camphor-250gm",
+       "image": "photos/p28/cycle-karpure-bhimseni-250g.jpg",
+       "distinct": "Bhimseni camphor that prints its purity and its price per gram",
+       "proof": "Rs 584 for a 250 g jar on cycle.in, the maker's own store - House of Cycle Pure, N. Ranga Rao & Sons, in the trade since 1943 - read 2 Jan 2027, in stock. The jar itself prints MRP Rs 649 and a unit sale price of Rs 2.60 a gram, so the store price is below the label. What the maker prints about the contents: Bhimseni camphor, 100% pure, occurring naturally in the stems of Dryobalanops camphora, tablets that evaporate completely and leave no residue, packed in an airtight container to slow sublimation. Purity is the fact that matters here and it is the maker's claim, not a lab's - the card records what Cycle prints and says so. What a buyer can check at home is the burn: pure camphor goes off without residue or soot, which is the test the trade itself describes. The airtight jar matters in a humid city, because camphor sublimes away in an open box.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ]
   },
