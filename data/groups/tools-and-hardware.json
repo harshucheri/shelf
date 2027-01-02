@@ -232,7 +232,54 @@
     {
      "slug": "claw-hammers",
      "name": "Claw hammers",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed head steel, a printed striking-face hardness and the standard the maker says it conforms to, because a hammer is its head and a soft face peens over.",
+     "note": "A claw hammer is a forged head on a wooden handle and almost nothing else, so the facts that decide it are the steel, the hardness of the striking face and whether the head is fixed to the handle well enough to stay there. Taparia prints all three for its range and names IS 6546-1989 for the claw pattern; a hammer sold on weight alone says nothing about the part that matters.",
+     "picks": [
+      {
+       "images": [
+        "photos/p30/taparia-clh450.jpg"
+       ],
+       "image": "photos/p30/taparia-clh450.jpg",
+       "brand": "Taparia",
+       "name": "CLH 450 curved claw hammer, 450 g",
+       "price": 544,
+       "store": "Flipkart",
+       "url": "https://www.flipkart.com/taparia-clh-450-curved-claw-hammer/p/itmdtxfbzrxxhdmw",
+       "rating": 4.2,
+       "ratings": 18,
+       "distinct": "A forged head with striking faces at 55-58 HRC, on axle wood",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A curved claw hammer with a forged head on a wooden handle"
+        },
+        {
+         "k": "The head",
+         "v": "Drop forged from high grade carbon steel, differentially heat treated, striking faces hardened to 55-58 HRC"
+        },
+        {
+         "k": "The handle",
+         "v": "High quality axle wood, fixed to the head so it does not work loose, per the maker"
+        },
+        {
+         "k": "The standard",
+         "v": "Taparia states the claw hammer as generally conforming to IS 6546-1989"
+        },
+        {
+         "k": "Weight",
+         "v": "0.5 kg all in, printed on the listing"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 544"
+        }
+       ],
+       "proof": "Rs 544 for the 450 g CLH 450 on Flipkart, read on the rendered page on 2 Jan 2027, shown as one per cent off a printed Rs 549 with offers bringing it to Rs 516; the card carries the listed selling price and the deal is named here. It is sold by DVLES with delivery by 9 January and no delivery location set on the page, so that date is the listing's own. The rating is 4.2 from 18 ratings, which is a handful of people rather than a sample, and the card does not put it on the face. What Taparia prints for the range, on its own site: heads drop forged from high grade carbon steel, differentially heat treated, striking surfaces hardened to 55 to 58 HRC, phosphated and painted against rust, handles in high quality axle wood fixed firmly to the head; the claw hammer with handle is stated as generally conforming to IS 6546-1989. No lab test is printed and none is claimed. The photograph is Flipkart's own shot of this hammer on white, 465 x 1109 px, scaled to the card frame and padded at the sides with the photograph's own white, with no part of the hammer cropped.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     },
     {
      "slug": "club-hammers",
