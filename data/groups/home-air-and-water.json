@@ -676,7 +676,8 @@
        "image": "photos/p27/atomberg-renesa-table-fan.jpg",
        "distinct": "A 400 mm fan rated at 35 watts, with six speeds and a remote",
        "proof": "Rs 3,299 against a printed MRP of Rs 5,200 on atomberg.com, the maker's own store, read 2 Jan 2027, in stock in black and white. The figure that decides a fan is the wattage, and Atomberg prints 35 W for this 400 mm table fan. An ordinary 400 mm table fan of the kind sold in most Indian shops is rated well above that, which is the whole reason a BLDC motor is worth paying for: the fan that runs eight hours a night for five months spends its cost in electricity, not in the box. It also runs six speeds off a remote that works the oscillation, and the maker gives two years on the fan. The same maker's 400 mm pedestal version is Rs 4,799 if the fan has to stand on the floor and reach a bed.",
-       "checked": "2027-01-02"
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
       }
      ]
     },
