@@ -825,7 +825,51 @@
     {
      "slug": "surgical-masks",
      "name": "Surgical masks",
-     "state": "read"
+     "state": "working",
+     "gate": "A printed bacterial and particulate filtration figure with the particle size beside it, because a surgical mask sold on the word 'certified' with no number is a tissue on elastic.",
+     "note": "Surgical masks are sold by the box and bought on two numbers: bacterial filtration efficiency and particulate filtration efficiency, each meaningful only with the particle size it was measured at. A box that prints 98 per cent and no micron is quoting the friendlier of two tests; a box that prints both, with the sizes, is telling you what it actually filters. This branch takes both figures with their test conditions, and treats an unnumbered certification claim as a claim.",
+     "picks": [
+      {
+       "images": [],
+       "image": "",
+       "brand": "QUARANT",
+       "name": "3-ply surgical mask, pack of 100",
+       "price": 429,
+       "store": "QUARANT",
+       "url": "https://quarant.co.in/products/3ply-surgical-green",
+       "distinct": "98 per cent bacterial filtration with the micron size printed beside it",
+       "specs": [
+        {
+         "k": "What it is",
+         "v": "A disposable 3-ply surgical mask with an adjustable nose pin, sold in boxes of 50, 100 and 500"
+        },
+        {
+         "k": "Filtration",
+         "v": "BFE above 98 per cent at 3.0 microns and PFE above 95 per cent at 0.3 microns, printed by the maker with the sizes"
+        },
+        {
+         "k": "The layers",
+         "v": "Three-ply SMMS with a melt-blown layer, the middle layer that does the filtering"
+        },
+        {
+         "k": "Fit",
+         "v": "Metal nose pin and elastic ear loops, which is what keeps the top edge closed"
+        },
+        {
+         "k": "The certification claim",
+         "v": "ISI, BIS, CE and ISO are claimed on the pack; no certificate or licence number is printed, so treat that line as a claim"
+        },
+        {
+         "k": "Price",
+         "v": "Rs 429 for 100, which is Rs 4.29 a mask"
+        }
+       ],
+       "proof": "Rs 429 for the box of 100 on quarant.co.in, the maker's own store, read on the rendered page on 2 Jan 2027, against a printed regular price of Rs 1,200, and shown in stock. The filtration figures are the maker's, printed with their test conditions rather than as a bare percentage: bacterial filtration efficiency above 98 per cent at 3.0 microns and particulate filtration efficiency above 95 per cent at 0.3 microns, over a three-ply SMMS construction with a melt-blown layer, a metal nose pin and elastic ear loops. That pairing is why this box takes the branch: the 0.3 micron figure is the one that matters for anything airborne and most boxes quote only the 3 micron number. What the pack does not print is a certificate or licence number for the ISI, BIS, CE and ISO marks it claims, so the card repeats them as claims and not as verification, and no lab test is claimed. No photograph: every image on the maker's listing is a generated render rather than a photograph - the files carry the Google Imagen hostcomputer tag imagery4 - so the card carries no picture and says why, as with Ayuda's hing and Bombucha's bottles.",
+       "evidenceNote": "No photograph: every image on the maker's listing is a generated render (EXIF hostcomputer imagery4), not a photograph of the pack, so none is used.",
+       "checked": "2027-01-02",
+       "bar": "2027-01-02"
+      }
+     ]
     }
    ],
    "blurb": "Safety gear by the standard it is certified to, because a helmet or a glove is the one purchase where the claim is the product."
